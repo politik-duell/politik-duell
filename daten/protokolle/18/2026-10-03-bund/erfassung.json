@@ -575,6 +575,80 @@
           "grund": "Keine Zusage zu Elementarschadenversicherung; Treffer 'Soforthilfe' betrifft Kommunalfinanzen."
         }
       ]
+    },
+    {
+      "partei_id": 17,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Nationalen CO2-Preis abschaffen.",
+          "ursachen_ids": [
+            1801
+          ],
+          "buendel": "CO₂-Bepreisung und Emissionshandel",
+          "zitat": "Den CO2-Preis, der alles teurer macht, ohne dass es für die meisten Menschen Alternativen gibt, wollen wir abschaffen.",
+          "seite": 10
+        },
+        {
+          "beschreibung": "Verbrenner-Verbot zurücknehmen.",
+          "ursachen_ids": [
+            1801
+          ],
+          "buendel": "Verkehr und Antriebe",
+          "zitat": "Das Verbrennerverbot wollen wir kippen.",
+          "seite": 29
+        },
+        {
+          "beschreibung": "Heizungsgesetz sofort abschaffen und durch andere Regelungen ersetzen.",
+          "ursachen_ids": [
+            1801
+          ],
+          "buendel": "Wärme und Gebäude",
+          "zitat": "Habecks Heizungsgesetz wollen wir sofort abschaffen und durch sinnvolle Regelungen ersetzen.",
+          "seite": 10
+        },
+        {
+          "beschreibung": "Bau von CCS- und CCU-Anlagen durch Superabschreibungen oder öffentliche Kredite fördern.",
+          "ursachen_ids": [
+            1801
+          ],
+          "buendel": "CO₂-Abscheidung und Negativemissionen",
+          "zitat": "Den Bau von CCS- oder CCU-Anlagen wollen wir mithilfe von Superabschreibungen oder öffentlicher Kredite fördern.",
+          "seite": 12
+        },
+        {
+          "beschreibung": "Repowering-Programm: alte Windanlagen durch neue ersetzen.",
+          "ursachen_ids": [
+            1801
+          ],
+          "buendel": "Ausbau erneuerbarer Stromerzeugung",
+          "zitat": "Im Bereich der Erneuerbaren Energien fordern wir ein „Repowering“-Programm. Alte Windanlagen wollen wir durch neue ersetzen.",
+          "seite": 11
+        },
+        {
+          "beschreibung": "Fernwärme ausbauen und auf erneuerbare Quellen umstellen, Geothermie-Ausbauziele anheben.",
+          "ursachen_ids": [
+            1801
+          ],
+          "zitat": "Fernwärme wird in Zukunft eine wichtigere Rolle spielen, wir unterstützen ihren Ausbau und die Umstellung auf erneuerbare Energiequellen. Geothermie wollen wir ausbauen.",
+          "seite": 12
+        },
+        {
+          "beschreibung": "Mittel für Auf- und Ausbau von Deichen und Dämmen bereitstellen, Folgen von Hochwasser abmildern.",
+          "ursachen_ids": [
+            1805
+          ],
+          "zitat": "Wir wollen den Katastrophenschutz stärken, Hochwasserereignisse in ihren Folgen abmildern, Mittel für Auf- und Ausbau von Deichen und Dämmen zur Verfügung stellen",
+          "seite": 20
+        }
+      ],
+      "neue_buendel": [
+        {
+          "ursache": 1801,
+          "name": "Fernwärme und Geothermie",
+          "seite": 12
+        }
+      ]
     }
   ],
   "suchbegriffe": {
@@ -1681,6 +1755,165 @@
             },
             "Freiwillige Versicherung, staatliche Hilfen": {
               "soforthilfe": 1,
+              "aufbauhilfe": 0,
+              "fluthilfe": 0,
+              "katastrophenhilfe": 0,
+              "eigenverantwortung": 0
+            }
+          }
+        }
+      },
+      {
+        "partei_id": 17,
+        "land": null,
+        "ursachen": {
+          "1801": {
+            "Erwärmung begrenzen, Emissionen senken": {
+              "klimaschutzgesetz": 0,
+              "treibhausgas": 0,
+              "klimaneutral": 5,
+              "klimaziel": 0,
+              "emissionshandel": 2,
+              "co2-preis": 1,
+              "co₂-preis": 0,
+              "co2-bepreisung": 0,
+              "co₂-bepreisung": 0,
+              "pariser": 1,
+              "klimaschutzziel": 0,
+              "klimaschutzpolitik": 0,
+              "klimaschutzprogramm": 0,
+              "klimaschutzvertr": 0
+            },
+            "Klimaschutz begrenzen, Kosten senken": {
+              "klimapolitik": 0,
+              "heizungsgesetz": 5,
+              "gebäudeenergiegesetz": 0,
+              "verbrennerverbot": 3,
+              "green deal": 0,
+              "klimaideologie": 0,
+              "dekarbonisierung": 0
+            },
+            "Energie und Emissionsquellen": {
+              "erneuerbare energie": 2,
+              "windkraft": 0,
+              "windenergie": 0,
+              "kernkraft": 0,
+              "kernenergie": 0,
+              "atomkraft": 2,
+              "kohleausstieg": 1,
+              "kohlekraft": 2,
+              "abscheidung": 1,
+              "wiedervernässung": 0,
+              "aufforstung": 0
+            },
+            "Hitzeanpassung": {
+              "klimaanpassung": 0,
+              "anpassung an den klimawandel": 0,
+              "klimafolgen": 0,
+              "klimawandel": 2,
+              "erderwärmung": 0,
+              "klimaresilien": 0
+            }
+          },
+          "1802": {
+            "Hitzeaktionspläne, Warnung, Schutz Verletzlicher": {
+              "hitze": 0,
+              "trinkbrunnen": 0,
+              "trinkwasserbrunnen": 0,
+              "kühlräume": 0,
+              "kühle orte": 0,
+              "tropennacht": 0
+            }
+          },
+          "1803": {
+            "Stadtgrün, Verschattung, Frischluft": {
+              "stadtgrün": 0,
+              "stadtbäume": 0,
+              "straßenbäume": 0,
+              "stadtbaum": 0,
+              "begrünung": 0,
+              "gründach": 0,
+              "grünfläche": 0,
+              "frischluft": 0,
+              "kaltluft": 0,
+              "verschattung": 0,
+              "wärmeinsel": 0,
+              "stadtklima": 0
+            },
+            "Bauvorschriften und Gebäudehitzeschutz": {
+              "sommerlicher wärmeschutz": 0,
+              "außenverschattung": 0,
+              "kühlung": 0
+            },
+            "Nachverdichtung nicht bremsen": {
+              "nachverdichtung": 0,
+              "innenentwicklung": 0
+            }
+          },
+          "1804": {
+            "Entsiegelung, Schwammstadt, Flächenverbrauch begrenzen": {
+              "entsiegel": 0,
+              "versiegel": 0,
+              "schwammstadt": 0,
+              "flächenverbrauch": 0,
+              "flächenfraß": 0,
+              "flächenneuinanspruchnahme": 0
+            },
+            "Technischer Rückhalt, Kanal und Speicher": {
+              "regenwasser": 0,
+              "versicker": 1,
+              "starkregen": 0,
+              "kanalisation": 0,
+              "regenrückhalt": 0,
+              "abwasser": 0
+            },
+            "Bauland ausweisen, Bauen nicht verteuern": {
+              "baulandausweisung": 0,
+              "neubaugebiet": 0,
+              "flächenausweisung": 0,
+              "bauland": 1
+            }
+          },
+          "1805": {
+            "Bauverbot, Flächen freihalten, Rückbau": {
+              "überschwemmungsgebiet": 0,
+              "überschwemmung": 0,
+              "bauverbot": 0,
+              "retention": 0,
+              "flussauen": 0,
+              "auenschutz": 0,
+              "deichrückverlegung": 0
+            },
+            "Technischer Hochwasserschutz": {
+              "hochwasser": 1,
+              "deich": 1,
+              "polder": 0,
+              "rückhaltebecken": 0,
+              "überflutung": 0,
+              "flutkatastrophe": 0,
+              "ahrtal": 0
+            },
+            "Bauvorsorge der Eigentümer": {
+              "objektschutz": 0,
+              "bauvorsorge": 0,
+              "eigenvorsorge": 0
+            }
+          },
+          "1806": {
+            "Pflichtversicherung, Angebotspflicht": {
+              "elementarschaden": 0,
+              "elementarversicherung": 0,
+              "pflichtversicherung": 0,
+              "versicherungspflicht": 1,
+              "opt-out": 0,
+              "naturgefahren": 0
+            },
+            "Rückversicherung, Prävention": {
+              "rückversicherung": 0,
+              "versicherungsschutz": 0
+            },
+            "Freiwillige Versicherung, staatliche Hilfen": {
+              "soforthilfe": 0,
               "aufbauhilfe": 0,
               "fluthilfe": 0,
               "katastrophenhilfe": 0,
