@@ -9,7 +9,7 @@ import { BETREIBER } from '../rechtliches/betreiber'
 import type { Massnahme } from '../data/types'
 import { Folgen } from './Folgen'
 import { ohneTreffer } from '../logic/ohneTreffer'
-import type { RundenErgebnis, Spieler } from '../spiel'
+import { gleicherSatz, kurzfassungIstEingabe, type RundenErgebnis, type Spieler } from '../spiel'
 import { ENTWURF_BLIND, ENTWURF_NICHT_BLIND, KI_ENTWURF, KI_HINWEIS, MassnahmeBelege, NICHT_BLIND, VORLAEUFIG, VORLAEUFIG_ERKLAERUNG } from './belege'
 import { ForderungsKarte } from './ForderungsKarte'
 import { Kreuzfeld } from './Kreuz'
@@ -308,7 +308,8 @@ function Duell({ runde, spieler }: { runde: RundenErgebnis; spieler: [Spieler, S
             const pb = punkteVon(b, id)
             return (
               <li key={id} style={{ ['--zeile' as string]: i }}>
-                <details className="duell-zeile">
+                {/* Eine einzige Ursache steht gleich offen – sonst sieht man Maßnahmen und Belege erst nach einem Tipp. */}
+                <details className="duell-zeile" open={ursachenIds.length === 1 || undefined}>
                   <summary>
                     <span className="duell-ursache">
                       <span>
@@ -327,6 +328,9 @@ function Duell({ runde, spieler }: { runde: RundenErgebnis; spieler: [Spieler, S
                     <span className="duell-balken" aria-hidden="true">
                       <Halbbalken ergebnis={a} punkte={pa} vorne={(pa ?? 0) > 0 && (pa ?? 0) >= (pb ?? 0)} />
                       <Halbbalken ergebnis={b} punkte={pb} vorne={(pb ?? 0) > 0 && (pb ?? 0) >= (pa ?? 0)} />
+                    </span>
+                    <span className="duell-tipp" aria-hidden="true">
+                      Antippen für Maßnahmen und Belege
                     </span>
                     <span className="sr-only">
                       {a.partei.kurzname}: {pa === null ? 'keine Wertung' : punkteText(pa)}, {b.partei.kurzname}:{' '}
@@ -438,7 +442,12 @@ export function Aufloesung({
   // Kurzfassung der KI gleich dem Ursachensatz darunter? Dann nicht zweimal zeigen (Überschrift entfällt).
   const zusammenfassungDoppelt =
     !!runde.eingaben?.length &&
-    (runde.ursachen_ids ?? []).some((id) => ursachen.find((u) => u.id === id)?.alltag?.trim() === runde.zusammenfassung.trim())
+    (runde.ursachen_ids ?? []).some((id) => {
+      const alltag = ursachen.find((u) => u.id === id)?.alltag
+      return !!alltag && gleicherSatz(alltag, runde.zusammenfassung)
+    })
+  // Keine Kurzfassung der KI, nur die eigenen Worte: dann als „Deine Eingabe“, nicht als KI-Zitat.
+  const eigeneWorte = kurzfassungIstEingabe(runde)
   // Der Vergleich aller Parteien nutzt nur, was beide Seiten gleich gewählt haben (vergleichsSeite).
   const abweichend = [
     ...(spieler[0].land !== spieler[1].land ? [['Bundesländer', 'nur mit den Bundeswahlprogrammen']] : []),
@@ -450,8 +459,7 @@ export function Aufloesung({
     <main className="seite aufloesung">
       <h2 className="sr-only">Das Problem</h2>
       {/* Die eigene Eingabe im Wortlaut über der Kurzfassung – nicht, wenn beide gleich lauten. */}
-      {runde.eingaben?.length &&
-      (zusammenfassungDoppelt || !(runde.eingaben.length === 1 && runde.eingaben[0].trim() === runde.zusammenfassung.trim())) ? (
+      {runde.eingaben?.length ? (
         <div className="deine-eingabe">
           <span className="deine-eingabe-label">{runde.eingaben.length > 1 ? 'Deine Eingaben' : 'Deine Eingabe'}</span>
           {runde.eingaben.map((t, i) => (
@@ -461,7 +469,7 @@ export function Aufloesung({
           ))}
         </div>
       ) : null}
-      {!zusammenfassungDoppelt && (
+      {!zusammenfassungDoppelt && !eigeneWorte && (
         <blockquote className="problem-zitat" {...KI_ERZEUGT}>
           <KiMarke />
           <span className="problem-zitat-text">{runde.zusammenfassung}</span>
@@ -538,7 +546,7 @@ export function Aufloesung({
             ) : (
               runde.beste.map((b) => (
                 <div key={b.partei.id} className="beste-zeile" style={parteiStil(b.partei.farbe)}>
-                  <strong>{b.partei.name}</strong> mit {punkteText(b.punkte)} Punkten
+                  <strong title={b.partei.name}>{b.partei.kurzname}</strong> mit {punkteText(b.punkte)} Punkten
                   {b.ki_entwurf && ` (${VORLAEUFIG})`}
                   {b.treffer.map((t) => (
                     <p key={t.massnahme.id} className="beste-massnahme">

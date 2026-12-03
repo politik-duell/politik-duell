@@ -15,7 +15,7 @@ delete from public.pruef_einheiten where thema_id not in (1, 2, 3, 4, 5, 6, 7, 8
 delete from public.instrumente where thema_id not in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45);
 
 insert into public.parteien (id, name, kurzname, farbe, programm_url, programm_stand) values
-  (11, 'CDU/CSU', 'Union', '#8a96a3', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf', '2024-12-17'),
+  (11, 'CDU/CSU', 'CDU/CSU', '#8a96a3', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf', '2024-12-17'),
   (12, 'SPD', 'SPD', '#f0605d', 'https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf', '2025-01-11'),
   (13, 'Bündnis 90/Die Grünen', 'Grüne', '#6fbf4a', 'https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf', '2025-01-26'),
   (14, 'FDP', 'FDP', '#ffe74d', 'https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf', '2025-02-09'),
