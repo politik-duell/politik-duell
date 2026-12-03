@@ -107,7 +107,7 @@ Beim Gegenlesen der Testfälle festgelegt – je über die bestehenden Skills (`
 | Bestätigung immer oder nur bei Unsicherheit? | **Immer.** Keine Runde wird gewertet, ohne dass die Person die Ursachen bestätigt hat (Grundprinzip 2 ohne Ausnahme). |
 | Vorauswahl durch die KI? | **Nur wenn sie sicher ist.** Bei Unsicherheit ist nichts vorausgewählt – ein unsicherer Vorschlag würde sonst ungelesen bestätigt. |
 | „Nichts davon passt“ anbieten? | **Immer**, in jeder Bestätigung. |
-| Texte | Sicher: „So habe ich dich verstanden“, Knöpfe „Stimmt so“ und „Nichts davon passt“. Unsicher: „Was davon trifft bei dir zu?“, Knöpfe „Damit werten“ (wie heute) und „Nichts davon passt“. In beiden darüber „Thema: *Name*“ (ohne Themenwechsel). |
+| Texte | Sicher: „So habe ich dich verstanden“. Unsicher: „Was davon trifft bei dir zu?“. In beiden die Knöpfe „Weiter (n gewählt)“ (gesperrt, solange nichts gewählt ist; seit Dezember 2026 statt „Stimmt so“ und „Damit werten“) und „Nichts davon passt“. In beiden darüber „Thema: *Name*“ (ohne Themenwechsel). |
 
 **Folge der Entscheidungen:** Ob die KI sicher ist, entscheidet jetzt nur noch, ob etwas vorausgewählt ist. Das Risiko verschiebt sich: Eine falsche Vorauswahl kann ungelesen bestätigt werden. Die Fehler aus den Testpartien („Bus fährt kaum“ → Gesundheitssystem) hatte die KI als sicher behandelt. Deshalb verlässt sich der Plan nicht allein auf die Selbsteinschätzung der KI, sondern ergänzt feste Auslöser im Code (siehe „Wann gilt eine Zuordnung als unsicher?“).
 
@@ -178,7 +178,7 @@ Nach jeder Eingabe mit Thema erscheint vor der Auflösung eine von zwei Ansichte
 
 - Angezeigt werden in beiden Fällen alle Ursachen des Themas in der `alltag`-Fassung. Höchstens `MAX_AUSWAHL` lassen sich wählen; die Vorauswahl lässt sich ändern.
 - Einen Wechsel zu einem anderen Thema gibt es nicht (früher „anderes Thema“): Damit ließ sich zu einem Thema springen, das gar nicht zur Schilderung passt. Passt das Thema nicht, führt „Nichts davon passt“ zur Runde ohne Wertung; die Eingabe zeigt in der Durchsicht, wo die Zuordnung danebenlag.
-- „Stimmt so“ und „Damit werten“ schicken die Auswahl wie heute über `auswahl` an `analyse` – gewertet wird ohne weiteren KI-Aufruf. In der Auflösung steht „Von dir bestätigt“ statt „Deine Worte: …“.
+- „Weiter (n gewählt)“ (früher „Stimmt so“ bzw. „Damit werten“) schickt die Auswahl wie heute über `auswahl` an `analyse` – gewertet wird ohne weiteren KI-Aufruf. In der Auflösung steht „Von dir bestätigt“ statt „Deine Worte: …“.
 - Die bestehende Auswahl nach einer Nachfrage (`UrsachenAuswahl`) geht in der Ansicht ohne Vorauswahl auf; die Nachfrage selbst entfällt im Fall „problem mit Thema“, weil diese Ansicht ihre Aufgabe übernimmt.
 
 ### 5. „Nichts davon passt“

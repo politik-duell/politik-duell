@@ -74,8 +74,8 @@ function SpielerWahl({
               aria-pressed={gewaehlt}
               onClick={() => onChange({ ...auswahl, partei: p })}
             >
-              <span className="partei-zeile-name">
-                {p.name}
+              <span className="partei-zeile-name" title={p.name}>
+                {p.kurzname}
                 {belegt && <small> vergeben</small>}
               </span>
               <Kreuzfeld />
@@ -108,7 +108,7 @@ function ParteiTabelle({
         className={`tabelle-kreuz${gewaehlt ? ' gewaehlt' : ''}`}
         disabled={fremd.partei?.id === p.id}
         aria-pressed={gewaehlt}
-        aria-label={`${seite}: ${p.name}`}
+        aria-label={`${seite}: ${p.kurzname}`}
         onClick={() => onChange({ ...eigen, partei: p })}
       >
         <Kreuzfeld />
@@ -126,7 +126,9 @@ function ParteiTabelle({
       {parteien.map((p) => (
         <div key={p.id} className="partei-tabelle-zeile" style={parteiStil(p.farbe)}>
           {feld('Spieler:in A', p, a, b, onA)}
-          <span className="partei-tabelle-name">{p.name}</span>
+          <span className="partei-tabelle-name" title={p.name}>
+            {p.kurzname}
+          </span>
           {feld('Spieler:in B', p, b, a, onB)}
         </div>
       ))}

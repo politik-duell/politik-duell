@@ -101,3 +101,18 @@ export function gesamtpunkte(runden: RundenErgebnis[]): [number, number] {
   return runden.reduce<[number, number]>((s, r) => [s[0] + r.punkte[0], s[1] + r.punkte[1]], [0, 0])
 }
 
+
+/** Für Textvergleiche: Leerraum zusammenfassen, Satzzeichen am Ende weglassen. */
+const vergleichsText = (s: string) => s.trim().replace(/\s+/g, ' ').replace(/[.!?…]+$/, '')
+
+/**
+ * Ist die „Kurzfassung“ in Wahrheit die eigene Eingabe? Liefert die KI keine Kurzfassung, nimmt die Edge Function
+ * den (gekürzten) letzten Text der Person. Dann darf er nicht als KI-Zitat erscheinen.
+ */
+export function kurzfassungIstEingabe(r: Pick<RundenErgebnis, 'zusammenfassung' | 'eingaben'>): boolean {
+  const z = vergleichsText(r.zusammenfassung)
+  return z.length > 0 && (r.eingaben ?? []).some((t) => vergleichsText(t).startsWith(z))
+}
+
+/** Gleicher Satz, abgesehen von Leerraum und Satzzeichen am Ende? */
+export const gleicherSatz = (a: string, b: string) => vergleichsText(a) === vergleichsText(b)
