@@ -600,7 +600,7 @@ export function Themenstand({
       <p>
         Wir werten die Wahlprogramme Thema für Thema aus. Hier siehst du, zu welchen Alltagsproblemen das Spiel
         schon etwas sagen kann. Gewertet wird eine Runde nur, wenn das Thema für beide gewählten Parteien ausgewertet
-        ist – fehlende Daten kosten keine Partei einen Punkt.
+        ist – fehlende Daten kosten keine Partei eine Runde.
       </p>
       <p className="meta">
         Die Übersicht zeigt nur, <strong>wie weit die Auswertung ist</strong> – nicht, welche Partei die besseren
