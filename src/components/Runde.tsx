@@ -52,6 +52,13 @@ function passtNichtAntwort(themaName: string | null): string {
 }
 
 /**
+ * Problem ohne passendes Thema im Katalog: Die Runde läuft weiter, statt ohne Wertung verbraucht zu werden – man kann
+ * ein anderes Problem nennen oder das Fehlende ausdrücklich vorschlagen (Formular darunter). Gespeichert wird nichts.
+ */
+const UNBEKANNT_ANTWORT =
+  'Dazu haben wir noch keine Daten, deshalb zählt das nicht als Runde. Magst du ein anderes Problem nennen? Oder schlag vor, was fehlt.'
+
+/**
  * Schalter „nur Alltagsprobleme“ fürs Zufallsbeispiel: gilt für alle Runden bis zum Neuladen. Bewusst nicht im
  * Browser gespeichert – sonst bräuchte es einen Eintrag in der Datenschutzerklärung (§ 25 TDDDG).
  */
@@ -149,6 +156,13 @@ export function Runde({
    */
   const [vorher, setVorher] = useState<Nachricht[]>([])
   const [hinweis, setHinweis] = useState<string | null>(null)
+  /**
+   * Nachfrage der KI mit Ursachen zum Antippen: Zuerst gibt es nur die Auswahl (ein Weg). Wer lieber schreibt, blendet
+   * Nachfrage und Eingabefeld ein – dann ohne Auswahl, bis man zurückgeht oder absendet.
+   */
+  const [selbstSchreiben, setSelbstSchreiben] = useState(false)
+  /** Kurze, ungeprüfte Einschätzung der KI zu einem Problem ohne Thema im Katalog (ohne Punkte und Links). */
+  const [einschaetzung, setEinschaetzung] = useState<string | null>(null)
   /** Stammt `hinweis` von der KI (Rückmeldung) oder ist es ein fester Satz des Spiels? */
   const [hinweisVonKi, setHinweisVonKi] = useState(false)
   const [eingabe, setEingabe] = useState('')
@@ -226,6 +240,8 @@ export function Runde({
     setBeispiel(null)
     setHinweis(null)
     setHinweisVonKi(false)
+    setEinschaetzung(null)
+    setSelbstSchreiben(false)
     setVorPasstNicht(null)
     setFehler(null)
     setAngebot(null)
@@ -316,6 +332,15 @@ export function Runde({
       // Gewertet wird erst, was die Person bestätigt: die Ursachen der KI vorausgewählt (sie war sicher).
       setAngebot({ thema_id: analyse.thema_id, vorauswahl: analyse.ursachen_ids, symptom: analyse.symptom })
       setZusammenfassung(analyse.zusammenfassung || null)
+    } else if (!daten.themen.some((t) => t.id === analyse.thema_id)) {
+      // Thema nicht im Katalog: keine Wertung, aber die Runde bleibt offen (kein verbrauchter Versuch).
+      setVerlauf([])
+      setVorher(neu)
+      setZusammenfassung(null)
+      setEinschaetzung(analyse.einschaetzung || null)
+      setHinweis(UNBEKANNT_ANTWORT)
+      setHinweisVonKi(false)
+      setVorschlagen(true)
     } else {
       onErgebnis({ ...werteAus(analyse, nr, spieler, daten, forderung ?? undefined, rundenKarten), eingaben: spielerTexte(neu) })
     }
@@ -397,7 +422,10 @@ export function Runde({
    * Nur antippen, nicht tippen: Stehen die Ursachen zur Auswahl und wartet keine Rückfrage der KI auf Antwort, ist das
    * Eingabefeld ausgeblendet. „Nichts davon passt“ bringt es zurück.
    */
-  const nurAuswahl = !!angebotThema && verlauf.at(-1)?.von !== 'ki'
+  const mitNachfrage = !!angebotThema && verlauf.at(-1)?.von === 'ki'
+  const nurAuswahl = !!angebotThema && (!mitNachfrage || !selbstSchreiben)
+  /** Die Nachfrage steht nur da, wenn man selbst schreibt – neben der Auswahl wäre sie eine zweite Aufforderung. */
+  const sichtbarerVerlauf = mitNachfrage && !selbstSchreiben ? verlauf.slice(0, -1) : verlauf
   const angebotGruppe = angebot?.symptom !== undefined ? angebotThema?.symptome?.find((g) => g.nr === angebot.symptom) : undefined
 
   return (
@@ -416,8 +444,13 @@ export function Runde({
             </p>
           ),
         )}
+        {einschaetzung && (
+          <KiBlase erzeugt>
+            <strong>Vorläufige Einschätzung (ungeprüft):</strong> {einschaetzung}
+          </KiBlase>
+        )}
         {hinweis && <KiBlase erzeugt={hinweisVonKi}>{hinweis}</KiBlase>}
-        {verlauf.map((n, i) =>
+        {sichtbarerVerlauf.map((n, i) =>
           n.von === 'ki' ? (
             <KiBlase key={i} erzeugt>
               {n.text}
@@ -459,7 +492,13 @@ export function Runde({
         />
       )}
 
-      {angebot && angebotThema && (
+      {angebot && angebotThema && mitNachfrage && selbstSchreiben && (
+        <button type="button" className="knopf-link zurueck-auswahl" onClick={() => setSelbstSchreiben(false)} disabled={denkt}>
+          ← Zurück zur Auswahl
+        </button>
+      )}
+
+      {angebot && angebotThema && nurAuswahl && (
         <UrsachenAuswahl
           key={`${angebotThema.id}-${verlauf.length}-${angebot.vorauswahl.join(',')}`}
           thema={angebotThema}
@@ -473,6 +512,11 @@ export function Runde({
           }
           onPasstNicht={() => passtNicht(angebotThema.id)}
         />
+      )}
+      {angebot && angebotThema && mitNachfrage && !selbstSchreiben && (
+        <button type="button" className="knopf-link selbst-schreiben" onClick={() => setSelbstSchreiben(true)} disabled={denkt}>
+          Lieber mit eigenen Worten antworten
+        </button>
       )}
 
       {forderung && (

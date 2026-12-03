@@ -117,7 +117,7 @@ Beim Gegenlesen der Testfälle festgelegt – je über die bestehenden Skills (`
 flowchart TD
     E[Eingabe] --> K1[KI, Schritt 1:<br/>Typ und Thema]
     K1 -->|forderung / wert / grenze| W[wie bisher]
-    K1 -->|kein Thema| U[ungeprüft, ohne Wertung]
+    K1 -->|kein Thema| U[ungeprüft, Runde läuft weiter]
     K1 -->|problem + Thema| K2[KI, Schritt 2:<br/>Ursachen nur dieses Themas]
     K2 --> P{sicher?<br/>KI und Prüfung im Code}
     P -->|ja| S["mit Vorauswahl:<br/>„So habe ich dich verstanden“"]
