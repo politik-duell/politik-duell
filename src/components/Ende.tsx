@@ -7,8 +7,7 @@ import { punkteText } from '../logic/bewertung'
 import { forderungskarte } from '../logic/forderung'
 import { haltungskarte } from '../logic/haltung'
 import { useDaten, useLandName } from '../data/kontext'
-import { Belege, KI_ENTWURF, KI_HINWEIS, NICHT_BLIND } from './Aufloesung'
-import { KI_ENTWURF_ERKLAERUNG, NICHT_BLIND_ERKLAERUNG } from './belege'
+import { Belege, KI_HINWEIS, VORLAEUFIG } from './Aufloesung'
 import { ForderungsKarte } from './ForderungsKarte'
 import { HaltungsKarte } from './HaltungsKarte'
 import { Kreuz } from './Kreuz'
@@ -62,6 +61,7 @@ export function Ende({
           <span style={parteiStil(spieler[0].partei.farbe)}>{spieler[0].partei.kurzname}</span> {pa} : {pb}{' '}
           <span style={parteiStil(spieler[1].partei.farbe)}>{spieler[1].partei.kurzname}</span>
         </p>
+        <p className="endstand-einheit">gewonnene Runden</p>
         <p className="sieger">
           {sieger
             ? `Bei ${gewertet === 1 ? 'eurem Problem' : 'euren Problemen'} hatte ${sieger.partei.kurzname} öfter die wirksamere Lösung.`
@@ -70,8 +70,8 @@ export function Ende({
         <p className="ende-frage">Was hat euch überrascht? Und welches Problem seht ihr beide gleich?</p>
         {mitKi && (
           <p className="ki-hinweis" role="note">
-            <strong>{KI_HINWEIS}.</strong> Das Ergebnis beruht teilweise auf KI-Entwürfen aus der Testphase. {KI_ENTWURF_ERKLAERUNG}
-            {runden.some((r) => r.ergebnisse?.some((e) => e.nicht_blind)) && ` ${NICHT_BLIND_ERKLAERUNG}`}
+            <strong>Vorläufig:</strong> Ein Teil der Bewertungen ist ein KI-Entwurf, den Menschen noch prüfen. Einzelheiten
+            stehen in jeder Runde.
           </p>
         )}
       </div>
@@ -87,7 +87,9 @@ export function Ende({
                 {r.ergebnisse?.some((e) => e.ki_entwurf) && (
                   <>
                     {' '}
-                    <span className="badge-ungeprueft">{r.ergebnisse.some((e) => e.nicht_blind) ? NICHT_BLIND : KI_ENTWURF}</span>
+                    <span className="badge-ungeprueft" title={KI_HINWEIS}>
+                      {VORLAEUFIG}
+                    </span>
                   </>
                 )}
                 {r.status === 'unvollstaendig' && (
@@ -110,7 +112,7 @@ export function Ende({
                           {e.partei.kurzname}: {e.abdeckung ? `${punkteText(e.punkte)} P.` : '–'} {r.punkte[i] === 1 && (
                             <>
                               <Kreuz className="kreuz-klein" />
-                              <span className="sr-only">Punkt</span>
+                              <span className="sr-only">Runde gewonnen</span>
                             </>
                           )}
                         </span>

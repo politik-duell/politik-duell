@@ -12,7 +12,7 @@ Grundprinzipien: [CLAUDE.md](CLAUDE.md); Konzept und Meilensteine: [docs/konzept
 - Mock-Analyse im Format der späteren Edge Function `analyse` (`problem` | `forderung` | `wert`)
   - Forderung → höchstens 2 Nachfragen nach dem Alltagsproblem
   - Wert → respektvoller Hinweis, Runde wird nicht gewertet, neues Problem möglich
-  - Unbekanntes Thema → „ungeprüft – keine Wertung", keine Punkte, keine Links, Review-Warteschlange
+  - Unbekanntes Thema → vorläufige Einschätzung (ungeprüft), keine Punkte, keine Links; die Runde zählt nicht und läuft weiter
 - Deterministische Punktevergabe aus Mock-Daten (3 Themen: Arzttermine, Miete, Energiepreise)
 - Auflösung mit Maßnahme, Punktzahl, Begründung, Beleg-Links und bester Partei insgesamt
 - Endbildschirm mit Gesamtsieger, Rundenübersicht mit Links und Teilen-Button

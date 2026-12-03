@@ -128,8 +128,9 @@ export function Methode() {
       </p>
       <p>
         <strong>In der Beta</strong> zählen auch vorläufige Bewertungen, die eine KI nach dieser Methode ohne
-        Parteinamen erstellt hat und die Menschen noch nicht geprüft haben. Sie sind an jedem Ergebnis als „KI-Entwurf“
-        gekennzeichnet. Geprüft wird zuerst, was im Spiel am häufigsten vorkommt.
+        Parteinamen erstellt hat und die Menschen noch nicht geprüft haben. Sie sind an jedem Ergebnis als „vorläufig“
+        gekennzeichnet; bei jeder Maßnahme steht in der Rechnung, ob der KI-Entwurf ohne oder mit Kenntnis der Partei
+        entstanden ist. Geprüft wird zuerst, was im Spiel am häufigsten vorkommt.
       </p>
       <p>
         <strong>Was als Maßnahme zählt:</strong> eine Zusage, etwas zu tun. Ein Ziel oder Leitbild ohne Handlung
@@ -214,8 +215,8 @@ export function Methode() {
           drei); du kannst einzelne abwählen. Welche Ursachen zu einer Folge gehören, steht fest im Katalog.
         </li>
         <li>
-          Die höhere Summe bekommt den Spielpunkt. Liegt die niedrigere höchstens 10 % darunter, sind beide gleichauf und
-          bekommen den Punkt: So knapp sagt der Abstand nicht, welche Lösung besser ist.
+          Die höhere Summe gewinnt die Runde. Liegt die niedrigere höchstens 10 % darunter, sind beide gleichauf, und
+          die Runde zählt für beide: So knapp sagt der Abstand nicht, welche Lösung besser ist.
         </li>
         <li>
           Wählt ihr ein Bundesland für die Partie, zählt für beide Parteien bei Ursachen, für die vor allem die Länder zuständig sind (etwa Lehrkräfte oder
@@ -231,12 +232,12 @@ export function Methode() {
         <li>
           Haben wir das Programm einer Partei zu einem Thema noch nicht vollständig ausgewertet und geprüft – auch wenn
           es nur nach einer später ergänzten Ursache noch nicht durchsucht ist –, zeigen wir „noch nicht erfasst“. Dann
-          wird die Runde nicht gewertet: Fehlende Daten sollen keiner Partei einen Punkt
+          wird die Runde nicht gewertet: Fehlende Daten sollen keiner Partei eine Runde
           kosten. Bei der besten Lösung aller Parteien vergleichen wir nur Parteien, für die das Thema erfasst ist.
         </li>
         <li>
-          Themen, die wir noch nicht bewertet haben, zeigen wir als „ungeprüft – keine Wertung“, ohne Punkte und ohne
-          Links.
+          Zu Themen, die wir noch nicht bewertet haben, gibt es höchstens eine ungeprüfte Einschätzung, ohne Punkte und
+          ohne Links. Die Runde zählt dann nicht: Ihr nennt ein anderes Problem oder schlagt das Thema vor.
         </li>
       </ul>
 

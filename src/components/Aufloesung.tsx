@@ -10,14 +10,14 @@ import type { Massnahme } from '../data/types'
 import { Folgen } from './Folgen'
 import { ohneTreffer } from '../logic/ohneTreffer'
 import type { RundenErgebnis, Spieler } from '../spiel'
-import { KI_ENTWURF, KI_ENTWURF_ERKLAERUNG, KI_HINWEIS, MassnahmeBelege, NICHT_BLIND, NICHT_BLIND_ERKLAERUNG } from './belege'
+import { ENTWURF_BLIND, ENTWURF_NICHT_BLIND, KI_ENTWURF, KI_HINWEIS, MassnahmeBelege, NICHT_BLIND, VORLAEUFIG, VORLAEUFIG_ERKLAERUNG } from './belege'
 import { ForderungsKarte } from './ForderungsKarte'
 import { Kreuzfeld } from './Kreuz'
 import { parteiStil } from './stil'
 import { VorschlagFormular } from './ThemaVorschlag'
 
 // Gemeinsame Bausteine liegen in belege.tsx (auch die Forderungskarte nutzt sie); hier weiter exportiert.
-export { KI_ENTWURF, KI_HINWEIS, MassnahmeBelege, NICHT_BLIND }
+export { KI_ENTWURF, KI_HINWEIS, MassnahmeBelege, NICHT_BLIND, VORLAEUFIG }
 
 export function Belege({ ergebnis }: { ergebnis: ParteiErgebnis }) {
   // Mehrere Maßnahmen von derselben Programmseite: ein Link genügt.
@@ -118,7 +118,11 @@ function DuellKopf({
       {(leer?.badge || ergebnis.ki_entwurf) && (
         <span className="duell-marke">
           {leer?.badge && <span className="badge-ungeprueft">{leer.badge}</span>}
-          {ergebnis.ki_entwurf && <span className="badge-ungeprueft">{ergebnis.nicht_blind ? NICHT_BLIND : KI_ENTWURF}</span>}
+          {ergebnis.ki_entwurf && (
+            <span className="badge-ungeprueft" title={KI_HINWEIS}>
+              {VORLAEUFIG}
+            </span>
+          )}
         </span>
       )}
     </div>
@@ -184,6 +188,12 @@ function MassnahmeInhalt({ t, gewicht, mehrere }: { t: Treffer; gewicht: number;
         rechnung={
           <>
             wirkt {t.wirksamkeit}/3 × umsetzbar {t.massnahme.umsetzbarkeit}/3 = <strong>{t.punkteJeUrsache}</strong>
+            {t.massnahme.ki_entwurf && (
+              <>
+                <br />
+                <small>{t.massnahme.entwurf_herkunft === 'blind' ? ENTWURF_BLIND : ENTWURF_NICHT_BLIND}</small>
+              </>
+            )}
           </>
         }
       />
@@ -490,15 +500,15 @@ export function Aufloesung({
                 : `Keine Wertung: Für ${ohneWertung.map((e) => e.partei.kurzname).join(' und ')} noch nicht erfasst.`
               : runde.punkte[0] === 1 && runde.punkte[1] === 1
                 ? runde.ergebnisse[0].punkte === runde.ergebnisse[1].punkte
-                  ? 'Gleichstand – beide bekommen einen Punkt.'
-                  : 'Gleichauf – höchstens 10 % Abstand, beide bekommen einen Punkt.'
+                  ? 'Gleichstand – die Runde zählt für beide.'
+                  : 'Fast gleich (höchstens 10 % Abstand) – die Runde zählt für beide.'
                 : runde.punkte[0] === 1
-                  ? `Punkt für ${spieler[0].name} (${spieler[0].partei.kurzname})!`
+                  ? `Runde für ${spieler[0].partei.kurzname}!`
                   : runde.punkte[1] === 1
-                    ? `Punkt für ${spieler[1].name} (${spieler[1].partei.kurzname})!`
-                    : 'Kein Punkt – beide haben dazu nichts im Programm.'}
+                    ? `Runde für ${spieler[1].partei.kurzname}!`
+                    : 'Niemand gewinnt die Runde – beide haben dazu nichts im Programm.'}
             {runde.status === 'unvollstaendig' && (
-              <span className="rundensieger-zusatz">Fehlende Daten kosten keine Partei einen Punkt.</span>
+              <span className="rundensieger-zusatz">Fehlende Daten kosten keine Partei eine Runde.</span>
             )}
           </p>
           {runde.ergebnisse.some((e) => e.ki_entwurf) && (
@@ -506,9 +516,7 @@ export function Aufloesung({
               <summary>
                 <strong>{KI_HINWEIS}</strong>
               </summary>
-              Maßnahmen und Punkte sind in der Testphase ein Entwurf, den eine KI nach der offenen Methode erstellt hat.
-              Zitat und Seite im Programm lassen sich über die Links prüfen. {KI_ENTWURF_ERKLAERUNG}
-              {runde.ergebnisse.some((e) => e.nicht_blind) && ` ${NICHT_BLIND_ERKLAERUNG}`}
+              {VORLAEUFIG_ERKLAERUNG} Wie der Entwurf entstanden ist, steht bei jeder Maßnahme unter ⓘ.
             </details>
           )}
           <FuerEuch ergebnisse={runde.ergebnisse} />
@@ -531,7 +539,7 @@ export function Aufloesung({
               runde.beste.map((b) => (
                 <div key={b.partei.id} className="beste-zeile" style={parteiStil(b.partei.farbe)}>
                   <strong>{b.partei.name}</strong> mit {punkteText(b.punkte)} Punkten
-                  {b.ki_entwurf && ` (${b.nicht_blind ? NICHT_BLIND : KI_ENTWURF})`}
+                  {b.ki_entwurf && ` (${VORLAEUFIG})`}
                   {b.treffer.map((t) => (
                     <p key={t.massnahme.id} className="beste-massnahme">
                       {t.massnahme.beschreibung} <MassnahmeBelege massnahme={t.massnahme} />
