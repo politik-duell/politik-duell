@@ -11,6 +11,19 @@ export const KI_HINWEIS = 'Vorläufige KI-Bewertung – noch nicht von Menschen 
 export const KI_ENTWURF = 'KI-Entwurf'
 /** KI-Entwurf, dessen Werte mit Kenntnis der Partei vergeben oder geändert wurden (oder vor der Blindbewertung entstanden). */
 export const NICHT_BLIND = 'KI-Entwurf, nicht blind'
+/**
+ * Kurzes Kennzeichen an Ergebnissen, die (teilweise) auf ungeprüften KI-Entwürfen beruhen. Wie der Entwurf
+ * entstanden ist (blind oder nicht), steht bei jeder Maßnahme in der Rechnung (`ENTWURF_BLIND`, `ENTWURF_NICHT_BLIND`).
+ */
+export const VORLAEUFIG = 'vorläufig'
+/** Kurzer Hinweis unter einem vorläufigen Ergebnis – Einzelheiten stehen bei den Maßnahmen. */
+export const VORLAEUFIG_ERKLAERUNG =
+  'Eine KI hat die Maßnahmen nach der offenen Methode bewertet; Menschen prüfen die Werte noch. Zitat und Seite im ' +
+  'Programm lassen sich über die Links prüfen.'
+/** Herkunft eines KI-Entwurfs für die Rechnung einer Maßnahme (`blind` oder alles andere). */
+export const ENTWURF_BLIND = 'KI-Entwurf ohne Kenntnis der Partei, noch nicht von Menschen geprüft'
+export const ENTWURF_NICHT_BLIND =
+  'KI-Entwurf mit Kenntnis der Partei oder vor der Blindbewertung entstanden, noch nicht von Menschen geprüft'
 /** Erklärung beider Kennzeichen – überall, wo sie erscheinen, im selben Wortlaut. */
 export const KI_ENTWURF_ERKLAERUNG =
   '„KI-Entwurf“ heißt: Eine KI hat die Maßnahme nach der offenen Methode bewertet, ohne die Partei zu kennen; ' +

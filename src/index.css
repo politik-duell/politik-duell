@@ -659,7 +659,7 @@ textarea {
   align-items: center;
   gap: 8px;
   margin: 0 -16px 8px;
-  padding: 10px 16px;
+  padding: 8px 16px 16px;
   background: rgb(238 241 245 / 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1.5px solid var(--tinte);
@@ -695,10 +695,25 @@ textarea {
   border-radius: 50%;
 }
 .team-punkte {
+  position: relative;
+  line-height: 1;
   font-family: var(--schrift-titel);
   font-size: 1.8rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
+}
+/* Unter der Zahl, ohne die Breite zu ändern – sonst kürzt ein schmales Telefon den Parteinamen. */
+.team-einheit {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 1px;
+  white-space: nowrap;
+  font-family: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--text-leise);
 }
 .runden-anzeige {
   display: flex;
@@ -1335,6 +1350,11 @@ textarea {
   font-weight: 800;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.02em;
+}
+.endstand-einheit {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-leise);
 }
 .endstand span {
   border-bottom: 5px solid var(--partei-linie);
@@ -3101,4 +3121,11 @@ textarea {
   line-height: 1.5;
   vertical-align: 0.15em;
   color: var(--text-leise);
+}
+
+/* Runde: Nachfrage mit Auswahl – Schreiben ist der zweite Weg, Zurück führt zur Auswahl. */
+.selbst-schreiben,
+.zurueck-auswahl {
+  display: block;
+  margin: 0.6rem 0;
 }
