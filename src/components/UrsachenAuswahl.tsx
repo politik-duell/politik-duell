@@ -47,7 +47,6 @@ export function UrsachenAuswahl({
   if (!liste.length) return null
   const sichtbar = alle ? liste : liste.slice(0, SICHTBAR)
   const verstanden = vorgeschlagen.length > 0
-  const unveraendert = verstanden && gewaehlt.length === vorgeschlagen.length && gewaehlt.every((id) => vorgeschlagen.includes(id))
 
   const moeglich = (g: number[], id: number) => auswahlErlaubt([...g, id], gruppe)
   const umschalten = (id: number) =>
@@ -97,11 +96,12 @@ export function UrsachenAuswahl({
       <div className="ursachen-knoepfe">
         <button
           type="button"
-          className={verstanden ? 'knopf' : 'knopf knopf-zweit'}
+          className={gewaehlt.length ? 'knopf' : 'knopf knopf-zweit'}
           disabled={gesperrt || gewaehlt.length === 0}
           onClick={() => onWaehlen(gewaehlt)}
         >
-          {unveraendert ? 'Stimmt so' : gewaehlt.length ? `Damit werten (${gewaehlt.length})` : 'Damit werten'}
+          {/* Immer derselbe Wortlaut – wechselnde Beschriftungen verunsichern; gesperrt, solange nichts gewählt ist. */}
+          Weiter ({gewaehlt.length} gewählt)
         </button>
         <button type="button" className="knopf-link" disabled={gesperrt} onClick={onPasstNicht}>
           Nichts davon passt

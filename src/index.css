@@ -3129,3 +3129,14 @@ textarea {
   display: block;
   margin: 0.6rem 0;
 }
+
+/* Auflösung: sichtbarer Hinweis unter den Balken, solange die Zeile zu ist. */
+.duell-tipp {
+  justify-self: center;
+  font-size: 0.8rem;
+  color: var(--akzent-text);
+  text-decoration: underline;
+}
+.duell-zeile[open] .duell-tipp {
+  display: none;
+}
