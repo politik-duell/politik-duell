@@ -24,9 +24,7 @@ export function Folgen({ hinweise }: { hinweise?: Nebenwirkung[] | null }) {
   if (!hinweise.length) return <p className="folgen folgen-leer">Keine wesentlichen Folgen über das Thema hinaus belegt.</p>
   return (
     <div className="folgen">
-      <p className="folgen-titel">
-        Folgen über das Thema hinaus <span>· zählen nicht zu den Punkten</span>
-      </p>
+      <p className="folgen-titel">Folgen über das Thema hinaus</p>
       <ul>
         {hinweise.map((h) => (
           <li key={h.bereich}>

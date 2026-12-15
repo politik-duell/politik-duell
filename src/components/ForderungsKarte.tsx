@@ -82,8 +82,7 @@ export function ForderungsKarte({
       )}
       <p className="meta">
         Eingeordnet wird der Lösungsweg, nicht die Partei. „Zu diesem Thema nicht gefunden“ heißt: Gesucht wurde
-        nach Maßnahmen zu den Ursachen des Themas, nicht nach jeder Erwähnung im Programm. Punkte gibt es nur für
-        Lösungen zu einem Alltagsproblem.
+        nach Maßnahmen zu den Ursachen des Themas, nicht nach jeder Erwähnung im Programm.
       </p>
     </section>
   )

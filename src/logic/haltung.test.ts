@@ -85,17 +85,26 @@ describe('teilenText', () => {
   const runde = (status: RundenErgebnis['status'], name?: string) =>
     ({ status, thema: name ? { id: 1, name, beschreibung: '' } : null }) as RundenErgebnis
 
-  it('nennt die Themen der gewerteten Runden, je einmal, ohne Parteien und Punkte', () => {
-    const t = teilenText([runde('gewertet', 'Miete'), runde('ungeprueft'), runde('gewertet', 'Rente'), runde('unvollstaendig', 'Pflege'), runde('gewertet', 'Miete')], null)
-    expect(t).toBe(
-      'Wir haben im Politik-Duell 5 Alltagsprobleme durchgespielt: Miete, Rente. Welche Partei hat dafür die wirksamste Lösung – mit Beleg? Spielt es selbst. Versprechen kann jeder.',
+  it('nennt die besprochenen Themen, je einmal, ohne Parteien, Punkte, Sieger oder Rangfolge', () => {
+    const t = teilenText(
+      [
+        runde('vollstaendig', 'Miete'),
+        runde('ungeprueft'),
+        runde('vollstaendig', 'Rente'),
+        runde('unvollstaendig', 'Pflege'),
+        runde('vollstaendig', 'Miete'),
+      ],
+      null,
     )
-    expect(t).not.toMatch(/\d+ : \d+/)
+    expect(t).toBe(
+      'Wir haben im Politik-Duell 5 Alltagsprobleme verglichen: Miete, Rente, Pflege. Welcher Lösungsweg überzeugt euch – mit Beleg? Spielt es selbst.',
+    )
+    expect(t).not.toMatch(/\d+ : \d+|Punkte|Sieger|wirksamste|gewonnen/i)
   })
 
-  it('kommt ohne gewertete Runde aus und nennt den Hinweis der Testphase', () => {
+  it('kommt ohne bekanntes Thema aus und nennt den Hinweis der Testphase', () => {
     expect(teilenText([runde('ungeprueft')], 'KI-Entwurf')).toBe(
-      'Wir haben im Politik-Duell ein Alltagsproblem durchgespielt. Welche Partei hat dafür die wirksamste Lösung – mit Beleg? Spielt es selbst. (Testphase – KI-Entwurf.) Versprechen kann jeder.',
+      'Wir haben im Politik-Duell ein Alltagsproblem verglichen. Welcher Lösungsweg überzeugt euch – mit Beleg? Spielt es selbst. (Testphase – KI-Entwurf.)',
     )
   })
 })
