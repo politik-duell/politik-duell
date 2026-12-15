@@ -1,4 +1,5 @@
 import type { Nebenwirkung, Partei } from '../data/types'
+import type { ParteiAuswahl } from './auswahl'
 import type { ParteiErgebnis } from './bewertung'
 
 /** Was die Lösungswege beider Parteien für die Spielenden selbst heißen – für alle Parteien gleich, ohne Punkte. */
@@ -24,5 +25,26 @@ export function fuerEuch(ergebnisse: ParteiErgebnis[]): FuerEuch {
       }),
     ),
   )
+  return { verteilung }
+}
+
+/** Belegte Verteilungsfolgen aus der fairen Auswahl (`ParteiAuswahl[]`), je Partei ohne Doppelungen. */
+export function fuerEuchAusAuswahl(seiten: readonly ParteiAuswahl[]): FuerEuch {
+  const gesehen = new Set<string>()
+  const verteilung: { partei: Partei; hinweis: Nebenwirkung }[] = []
+  for (const seite of seiten) {
+    for (const weg of seite.wege) {
+      const nebenwirkungen = [
+        ...(weg.einordnung.nebenwirkungen ?? []),
+        ...weg.beitraege.flatMap((b) => b.massnahmen.flatMap((m) => m.nebenwirkungen ?? [])),
+      ]
+      for (const hinweis of nebenwirkungen) {
+        const schluessel = `${seite.partei.id}|${hinweis.text}`
+        if (hinweis.bereich !== 'verteilung' || gesehen.has(schluessel)) continue
+        gesehen.add(schluessel)
+        verteilung.push({ partei: seite.partei, hinweis })
+      }
+    }
+  }
   return { verteilung }
 }

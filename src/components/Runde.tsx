@@ -1,11 +1,10 @@
 import { useState } from 'react'
 import { useDaten } from '../data/kontext'
-import { analysiere, AnalyseFehler, ebenenFuer, type Daten } from '../data/quelle'
+import { analysiere, AnalyseFehler } from '../data/quelle'
 import type { AnalyseAntwort, Nachricht, Seite } from '../data/types'
-import { besteParteien, bewertePartei, werteRunde } from '../logic/bewertung'
 import { haltungskarte } from '../logic/haltung'
 import { zufallsBeispiel, type BeispielArt } from '../logic/zufall'
-import { mitKarte, vergleichsSeite, type Karte, type RundenErgebnis, type Spieler } from '../spiel'
+import { erstelleRundenErgebnis, mitKarte, type Karte, type RundenErgebnis, type Spieler } from '../spiel'
 import { ForderungsKarte } from './ForderungsKarte'
 import { HALTUNG_EINLEITUNG, HaltungsKarte } from './HaltungsKarte'
 import { VorschlagFormular } from './ThemaVorschlag'
@@ -24,17 +23,17 @@ const WERT_ANTWORT =
 const GRENZE_ANTWORT = 'Darauf geht das Spiel nicht ein. Magst du ein Problem aus deinem Alltag nennen?'
 
 /** Nach einem Pauschalurteil ohne Alltagsproblem: das Urteil nicht als „Forderung“ bestätigen. */
-const PAUSCHAL_ANTWORT = 'Gewertet werden hier Lösungen für konkrete Alltagsprobleme. Magst du eins nennen?'
+const PAUSCHAL_ANTWORT = 'Verglichen werden hier Lösungen für konkrete Alltagsprobleme. Magst du eins nennen?'
 
 /**
- * Fester Satz zu einer Forderung ohne Alltagsproblem nach zwei Nachfragen (keine Wertung, neues Problem
- * möglich) – wenn die KI keine eigene Rückmeldung liefert.
+ * Fester Satz zu einer Forderung ohne Alltagsproblem nach zwei Nachfragen (neues Problem möglich) –
+ * wenn die KI keine eigene Rückmeldung liefert.
  */
 function forderungAntwort(themaName: string | null): string {
   return (
     'Deine Forderung haben wir verstanden' +
     (themaName ? ` – sie gehört zum Thema „${themaName}“` : '') +
-    '. Gewertet werden hier Lösungen für konkrete Alltagsprobleme. Magst du eins nennen?'
+    '. Verglichen werden hier Lösungen für konkrete Alltagsprobleme. Magst du eins nennen?'
   )
 }
 
@@ -70,9 +69,9 @@ const merkeNurProbleme = (an: boolean) => {
 
 /** Was das Zufallsbeispiel in der Eingabe ist – damit klar ist, was die Runde damit macht. */
 const BEISPIEL_TEXT: Record<BeispielArt, string> = {
-  problem: 'Beispiel-Problem aus der Datenbank (wird gewertet)',
-  forderung: 'Beispiel-Forderung aus der Datenbank (Nachfrage und Forderungskarte, ohne Punkte)',
-  wert: 'Beispiel-Haltung aus der Datenbank (Haltungskarte, ohne Punkte)',
+  problem: 'Beispiel-Problem aus der Datenbank (zeigt Lösungswege)',
+  forderung: 'Beispiel-Forderung aus der Datenbank (Nachfrage und Forderungskarte)',
+  wert: 'Beispiel-Haltung aus der Datenbank (Haltungskarte)',
 }
 
 /** Zwei sich kreuzende Pfeile (Zufallswiedergabe) – eigenes Symbol. */
@@ -92,53 +91,6 @@ function ShuffleSymbol() {
 }
 
 const spielerTexte = (v: Nachricht[]) => v.filter((n) => n.von === 'spieler').map((n) => n.text)
-
-/**
- * Jede Partei wird mit dem Bundesland ihrer Seite gewertet – gleich, wer das Problem nennt. Der Vergleich aller
- * Parteien nutzt das Land nur, wenn beide Seiten dasselbe gewählt haben (siehe vergleichsSeite). Ohne Rolle: Rollen
- * sind ausgesetzt (docs/methode.md).
- */
-function werteAus(
-  analyse: AnalyseAntwort,
-  nr: number,
-  spieler: [Spieler, Spieler],
-  daten: Daten,
-  forderung?: RundenErgebnis['forderung'],
-  karten: Karte[] = [],
-): RundenErgebnis {
-  const { themen, parteien, massnahmen, abdeckung } = daten
-  const thema = themen.find((t) => t.id === analyse.thema_id) ?? null
-
-  // Ohne Thema in der Datenbank: ungeprüft. Die Review-Warteschlange füllt die Edge Function.
-  if (!thema) {
-    return {
-      nr, thema: null, status: 'ungeprueft', ...(forderung ? { forderung } : {}), ...(karten.length ? { karten } : {}),
-      zusammenfassung: analyse.zusammenfassung, einschaetzung: analyse.einschaetzung ?? null,
-      ergebnisse: null, punkte: [0, 0], beste: [], nichtErfasst: [],
-    }
-  }
-
-  const [ea, eb] = spieler.map((s) =>
-    bewertePartei(s.partei, thema.id, analyse.ursachen_ids, null, massnahmen, abdeckung, ebenenFuer(daten, s.land)),
-  )
-  const { status, punkte } = werteRunde(ea, eb)
-  const { land } = vergleichsSeite(spieler)
-  const ebenen = ebenenFuer(daten, land)
-  return {
-    nr, thema, status, ...(forderung ? { forderung } : {}), ...(karten.length ? { karten } : {}),
-    ursachen_ids: analyse.ursachen_ids,
-    ...(analyse.ursachen_belege ? { ursachen_belege: analyse.ursachen_belege } : {}),
-    ...(analyse.symptom !== undefined ? { symptom: analyse.symptom } : {}),
-    zusammenfassung: analyse.zusammenfassung,
-    einschaetzung: null,
-    ergebnisse: [ea, eb],
-    punkte,
-    beste: besteParteien(parteien, thema.id, analyse.ursachen_ids, null, massnahmen, abdeckung, ebenen),
-    nichtErfasst: parteien.filter(
-      (p) => !bewertePartei(p, thema.id, analyse.ursachen_ids, null, massnahmen, abdeckung, ebenen).abdeckung,
-    ),
-  }
-}
 
 export function Runde({
   nr,
@@ -342,7 +294,13 @@ export function Runde({
       setHinweisVonKi(false)
       setVorschlagen(true)
     } else {
-      onErgebnis({ ...werteAus(analyse, nr, spieler, daten, forderung ?? undefined, rundenKarten), eingaben: spielerTexte(neu) })
+      onErgebnis({
+        ...erstelleRundenErgebnis(analyse, nr, spieler, daten, {
+          ...(forderung ? { forderung } : {}),
+          karten: rundenKarten,
+        }),
+        eingaben: spielerTexte(neu),
+      })
     }
     setKarten(rundenKarten)
   }
@@ -380,7 +338,7 @@ export function Runde({
   }
 
   /**
-   * Angetippte Ursachen werten: ohne KI und ohne Speichern (die Edge Function prüft nur die Auswahl). `symptom`: die vorgeschlagene
+   * Angetippte Ursachen prüfen: ohne KI und ohne Speichern (die Edge Function prüft nur die Auswahl). `symptom`: die vorgeschlagene
    * Symptomgruppe – ihre Ursachen zählen nicht zur Höchstzahl.
    */
   async function auswaehlen(themaId: number, ursachenIds: number[], symptom?: number) {
@@ -396,7 +354,7 @@ export function Runde({
         auswahl: { thema_id: themaId, ursachen_ids: ursachenIds, ...(symptom !== undefined ? { symptom } : {}) },
       })
     } catch (err) {
-      setFehler(err instanceof AnalyseFehler ? err.message : 'Die Wertung hat gerade nicht geklappt.')
+      setFehler(err instanceof AnalyseFehler ? err.message : 'Die Auswahl hat gerade nicht geklappt.')
       return
     } finally {
       setDenkt(false)
@@ -404,14 +362,17 @@ export function Runde({
     // Angetippt nach einer Nachfrage: das bisherige Gespräch; nach einer Haltungskarte: die Haltung davor.
     const eingaben = spielerTexte(verlauf.length ? verlauf : vorher)
     // Die Kurzfassung der KI nur, wenn die Person ihren Vorschlag unverändert bestätigt hat – sonst die bestätigten
-    // Sätze, damit Kurzfassung und gewertete Ursachen einander nicht widersprechen (Hautarzt/Hausarzt).
+    // Sätze, damit Kurzfassung und bestätigte Ursachen einander nicht widersprechen (Hautarzt/Hausarzt).
     const vorschlag = angebot?.thema_id === themaId ? angebot.vorauswahl : []
     const unveraendert =
       vorschlag.length > 0 && vorschlag.length === ursachenIds.length && ursachenIds.every((id) => vorschlag.includes(id))
     onErgebnis({
-      ...werteAus(
+      ...erstelleRundenErgebnis(
         { ...analyse, zusammenfassung: (unveraendert && zusammenfassung) || analyse.zusammenfassung },
-        nr, spieler, daten, forderung ?? undefined, karten,
+        nr,
+        spieler,
+        daten,
+        { ...(forderung ? { forderung } : {}), karten },
       ),
       ...(eingaben.length ? { eingaben } : {}),
     })
