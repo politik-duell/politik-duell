@@ -102,7 +102,8 @@ describe('Invarianz gegen interne Punktwerte (#162)', () => {
     expect(signatur(ergebnisA)).toEqual(signatur(original))
     expect(signatur(ergebnisB)).toEqual(signatur(original))
 
-    // Auch die gerenderte Vergleichs-Oberfläche ist byte-identisch – interne Punktwerte erzeugen keine Empfehlung.
+    // Die kompakte Vergleichs-Oberfläche (außerhalb der zugeklappten „Fachlichen Einordnung“) ist byte-identisch –
+    // interne Punktwerte erzeugen weder Vorauswahl, Reihenfolge noch Empfehlung.
     const htmlA = renderMitDaten(
       extremDatenA,
       <Aufloesung
@@ -123,7 +124,17 @@ describe('Invarianz gegen interne Punktwerte (#162)', () => {
         onBeenden={() => {}}
       />,
     )
-    expect(htmlA).toBe(htmlB)
+    // Die Fachliche Einordnung ist standardmäßig zugeklappt (kein `open`-Attribut).
+    expect(htmlA).not.toMatch(/<details class="weg-details weg-einordnung"[^>]*open/)
+    expect(htmlB).not.toMatch(/<details class="weg-details weg-einordnung"[^>]*open/)
+    const ohneEinordnung = (html: string) =>
+      html.replace(/<details class="weg-details weg-einordnung">[\s\S]*?<\/details>/g, '<details class="weg-details weg-einordnung"></details>')
+    expect(ohneEinordnung(htmlA)).toBe(ohneEinordnung(htmlB))
+    // Innerhalb der zugeklappten Einordnung stehen rein sprachliche Einschätzungen (ohne Ziffern/Punkte).
+    expect(htmlA).toContain('hilft nicht')
+    expect(htmlA).toContain('hilft stark')
+    expect(htmlB).toContain('hilft nicht')
+    expect(htmlB).toContain('hilft stark')
   })
 
   it('bleibt auch auf echten Katalogdaten (daten/themen/02-miete.json) vollständig punktunabhängig', () => {
