@@ -14,6 +14,7 @@
     "seed": "node --experimental-strip-types scripts/erzeuge-seed.ts",
     "dashboard": "npm run seed && node --experimental-strip-types scripts/erzeuge-dashboard.ts",
     "daten:pruefen": "node --experimental-strip-types scripts/pruefe-daten.ts",
+    "daten:bestand": "node --experimental-strip-types scripts/bestand.ts",
     "ki:varianten": "node --experimental-strip-types --no-warnings scripts/ki-varianten.ts",
     "ki:testset": "node --experimental-strip-types --no-warnings scripts/ki-testset.ts",
     "eval:e2e": "node --experimental-strip-types --no-warnings scripts/eval-e2e.ts",

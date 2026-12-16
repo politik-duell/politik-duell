@@ -1,14 +1,54 @@
 # Datenkatalog
 
-Hier liegen alle Daten, aus denen das Politik-Duell Punkte vergibt: Parteien, Themen, Ursachen und Maßnahmen – dazu die Haltungen (Wertfragen ohne Punkte, `haltungen/`). Die KI liest diese Daten nur, um ein Problem einem Thema und seinen Ursachen zuzuordnen. **Punkte und Links kommen ausschließlich von hier.**
+Hier liegen alle kuratierten Daten des Politik-Duells: Parteien, Themen, Ursachen, Lösungswege (Instrumente) und Maßnahmen mit wörtlichen Programmzitaten – dazu die Haltungen (Wertfragen in `haltungen/`). Die KI liest diese Daten nur, um ein Anliegen einem Thema, seinen Ursachen, einer Forderung oder einer Haltung zuzuordnen. **Alle Lösungswege, fachlichen Einordnungen und Quellenlinks im Spiel kommen ausschließlich von hier.**
 
-Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und Begründungen. Die wörtlichen Zitate aus Wahlprogrammen und die verlinkten Quellen sind davon nicht erfasst. Mit einem Pull Request stellst du deinen Beitrag unter dieselbe Lizenz.
+Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Einordnungen und Begründungen. Die wörtlichen Zitate aus Wahlprogrammen und die verlinkten Quellen sind davon nicht erfasst. Mit einem Pull Request stellst du deinen Beitrag unter dieselbe Lizenz.
 
 Änderungen laufen per Pull Request mit Quellenpflicht. Jeder Pull Request wird automatisch geprüft (`npm run daten:pruefen`).
 
-> **Echte Daten, im Aufbau.** Parteien und Programme siehe unten („Programme“). Maßnahmen sind für alle achtzehn Themen erfasst (als KI-Entwurf aus allen sieben Bundesprogrammen; Schule, Zuwanderung und Integration, Pflege (Investitionskosten der Heime), Miete (Sozialwohnungen), Bus und Bahn (Angebot, Fahrpersonal, Ticketpreise), Straßen und Brücken (kommunale Straßen, Bauverwaltung, Radverkehr), Behördengänge (Online-Angebote, Personal), Heizungstausch (Wärmeplanung) sowie Kita-Betreuung zusätzlich aus allen 21 Landesprogrammen für ST, MV und BE) und noch nicht geprüft – öffentlich gilt deshalb vorerst alles als „noch nicht erfasst“; KI-Entwürfe erscheinen nur in der geschlossenen Testphase. Gleiche Lösungswege sind als 308 Instrumente zusammengefasst (siehe „Instrumente“). Sicherheit ist neu angelegt (Ziel und Ursachen am 2. 10. 2026 freigegeben, die bisherigen Maßnahmen stillgelegt in `ids.json`) und neu aus den sieben Bundesprogrammen und den 21 Landesprogrammen für ST, MV und BE erfasst. Hitze und Unwetter ist aus den sieben Bundesprogrammen erfasst (KI-Entwurf vom 3. 10. 2026; die Landesprogramme folgen).
+## Aktueller Bestand
+
+> **Zentrale Quelle für Bestandszahlen (Single Source of Truth).** Alle übrigen Dokumente (`README.md`, `CLAUDE.md`, `docs/konzept.md`, `docs/methode.md`, `docs/datenmodell.md`) verweisen auf diesen Abschnitt sowie auf die Live-Übersicht `#/themen` in der App. Die Zahlen werden ohne Handzählung direkt aus `daten/` ermittelt:
 >
-> Die fiktiven Beispieldaten für „Mit Beispieldaten spielen“ und die Tests liegen getrennt in [`beispiel/`](beispiel/) und werden nicht weiter gepflegt.
+> ```bash
+> npm run daten:bestand            # Markdown-Übersicht (erfasst vs. Prüfstatus, Bund vs. Länder)
+> npm run daten:bestand -- --json  # strukturierte JSON-Ausgabe
+> ```
+
+**Stand:** 16. 12. 2026 (jüngster Datenstand in `daten/`: `2026-10-23`, geprüft mit `npm run daten:bestand`).
+**Grundlage:** 7 Parteien (7 Bundesprogramme zur BTW 2025) und 3 Bundesländer (21 aktuelle Landesprogramme: BE, MV, ST zu den Landtagswahlen 2026).
+
+**Abdeckung und Prüfstatus sind getrennt:** *Erfasst* bedeutet, dass die Einträge im Repository vorliegen. *Fachlich geprüft* bzw. *öffentlich spielbar* sind Einträge erst nach unabhängiger Prüfung (`geprueft: true` bzw. `bewertung.anzahl >= 2` + Belegprüfung). In der geschlossenen Testphase und in der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) sind zusätzlich gekennzeichnete **KI-Entwürfe** spielbar (mit deutlichem Hinweis am Ergebnis).
+
+| Bereich | Erfasst | Fachlich geprüft | Öffentlich spielbar | Testphase / Beta (KI-Entwurf) |
+| --- | ---: | ---: | ---: | ---: |
+| Themen (alle Bundesprogramme) | 45 (45 vollst.) | 0 | 0 | 45 |
+| Ursachen (Bund / Land) | 190 (116 / 74) | – | – | – |
+| Instrumente (Bund / Land) | 814 (399 / 415) | 0 | 0 | 814 |
+| Einzelmaßnahmen (Bund / Land) | 796 (553 / 243) | 0 | 0 | 796 |
+| Maßnahmen gesamt (Bund / Land) | 4.003 (1.584 / 2.419) | 0 | 0 | 4.003 |
+| – davon über Instrument gebündelt | 3.207 | – | – | – |
+| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.610 | – | – | – |
+| Haltungen (alle Parteien / ohne Positionen) | 37 (25 vollst., 12 ohne Pos.) | 2 | 2 | 23 |
+| Haltungspositionen (Bund) | 175 / 259 | 14 | 14 | 161 |
+
+**Abdeckung Bund vs. Länder (laufende Wahlperiode):**
+
+| Ebene | Erfasst / möglich | Mit Maßnahmen / keine | Geprüft | Öffentlich spielbar | Testphase / Beta (KI-Entwurf) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Bund (45 Themen × 7 Parteien) | 315 / 315 | 294 / 21 | 0 | 0 | 315 |
+| Länder gesamt (28 Themen mit Landesursachen) | 588 / 588 | 516 / 72 | 0 | 0 | 588 |
+| – Berlin (BE, Wahl 2026-09-20, 7 Programme) | 196 / 196 (28/28 Themen vollst.) | 177 / 19 | 0 | 0 | 196 |
+| – Mecklenburg-Vorpommern (MV, Wahl 2026-09-20, 7 Programme) | 196 / 196 (28/28 Themen vollst.) | 164 / 32 | 0 | 0 | 196 |
+| – Sachsen-Anhalt (ST, Wahl 2026-09-06, 7 Programme) | 196 / 196 (28/28 Themen vollst.) | 175 / 21 | 0 | 0 | 196 |
+
+**Freigaben, Symptomgruppen und Nebenwirkungen:**
+- **Themen-Freigabe (Phase A):** 3 durch Betreiberin, 27 KI-Freigabe, 15 Altbestand ohne Freigabe-Feld (vor 2. 10. 2026).
+- **Haltungen-Freigabe (Phase A):** 3 durch Betreiberin, 34 KI-Freigabe; insgesamt 92 Zielkonflikte. Öffentlich vollständig geprüft und spielbar sind bisher 2 Haltungen (`01-tempolimit`, `02-zuwanderung`; 14 Positionen).
+- **Symptomgruppen:** 22 gesamt (alle 22 gegengelesen).
+- **Nebenwirkungen an Prüfeinheiten:** 316 erfasst (142 Instrumente, 174 Einzelmaßnahmen; alle 316 als KI-Entwurf).
+
+Die fiktiven Beispieldaten für „Mit Beispieldaten spielen“ und einen Teil der Tests liegen getrennt in [`beispiel/`](beispiel/) und werden nicht weiter gepflegt.
 
 ## Ablauf für ein neues Thema
 
@@ -24,14 +64,14 @@ Die Reihenfolge ist wichtig für die Neutralität.
 3. **Entwurf bewerten** nach dem Maßstab unten, möglichst **ohne Parteinamen** (Maßnahmentext allein beurteilen). Schlägt ein anderes Programm denselben Lösungsweg vor, auf dessen **Instrument** verweisen statt neu zu bewerten; kommt ein Lösungsweg in mehreren Programmen vor, ein Instrument anlegen (siehe „Instrumente“). Die Entwurfswerte sind die „Empfehlung“, die Prüfende erst nach ihrer eigenen Bewertung sehen.
 4. **Prüfen:** Eingeladene Prüfende bewerten in der App, die Betreiberin prüft die Belege und setzt `"geprueft": true` (siehe „Prüfung“).
 
-Ins Spiel kommt ein Thema für eine Partei erst, wenn der **ganze Eintrag** geprüft ist: alle Maßnahmen der Partei zum Thema bzw. `keine_massnahme`. Bis dahin gilt es als **„noch nicht erfasst“** – die App zeigt das so an und wertet Runden mit dieser Partei zu diesem Thema nicht (fehlende Daten sollen keiner Partei einen Punkt kosten). Ungeprüfte Einträge bleiben als Entwurf im Repo und landen nicht in der Datenbank. Bei fiktiven Daten zählt alles.
+Im regulären Spiel zählt ein Thema für eine Partei erst, wenn der **ganze Eintrag** geprüft ist: alle Maßnahmen der Partei zum Thema bzw. `keine_massnahme`. Bis dahin gilt es öffentlich als **„noch nicht erfasst“** – die App erklärt das transparent und legt fehlende Daten keiner Partei als Lücke aus. In der geschlossenen Testphase und der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) erscheinen zusätzlich Einträge mit `ki_entwurf: true` – deutlich als vorläufiger KI-Entwurf gekennzeichnet. Bei fiktiven Daten zählt alles.
 
-| In `daten/` | Anzeige im Spiel | Punkte |
-| --- | --- | --- |
-| Maßnahmen zum Thema, alle geprüft; eine passt zu den Ursachen | Maßnahme mit Bewertung und Belegen | nach Bewertung |
-| Maßnahmen zum Thema, alle geprüft; keine passt zu den Ursachen | „keine Maßnahme zu diesen Ursachen“ | 0 |
-| `keine_massnahme`, geprüft | „enthält keine Maßnahme zu diesem Thema“ + Begründung | 0 |
-| Eintrag (teilweise) ungeprüft oder Partei fehlt in `abdeckung` | „noch nicht erfasst“ | Runde wird nicht gewertet |
+| In `daten/` | Anzeige im Spiel (ohne Punkte) |
+| --- | --- |
+| Maßnahmen zum Thema, alle geprüft (oder in Testphase/Beta als `ki_entwurf`); mindestens eine passt zu den Ursachen | Kompakter Lösungsweg; sachliche Einordnung (sprachliche Wirksamkeit/Umsetzbarkeit, Begründung, Forschung, Folgen) und Programmbelege aufklappbar |
+| Maßnahmen zum Thema, alle geprüft (bzw. `ki_entwurf`); keine passt zu den Ursachen | „Im Programm keine Maßnahme zu diesen Ursachen gefunden“ (mit Programmstand und Link) |
+| `keine_massnahme`, geprüft (bzw. `ki_entwurf`) | „Das Programm enthält keine Maßnahme zu diesem Thema“ + Begründung, was durchsucht wurde |
+| Eintrag (teilweise) ungeprüft (und nicht als KI-Entwurf freigeschaltet) oder Partei fehlt in `abdeckung` | „noch nicht erfasst“ – transparent erklärt, ohne Nachteil für die Partei |
 
 ## Prüfung
 
@@ -41,13 +81,13 @@ Ein Pull Request pro Thema. Die Prüfung hat zwei Teile: Die **Bewertung** über
 
 1. **Einladen:** In der Admin-Ansicht (`#/admin` → „Prüfung“) je Person eine Einladung mit Name und Themen anlegen. Der Link wird nur einmal angezeigt – kopieren und persönlich schicken.
 2. **Bewerten:** Die Person willigt ein und bewertet in der App (`#/pruefen/…`) jede **Prüfeinheit** des Themas – ein Instrument einmal für alle Programme, die es vorschlagen (die Formulierungen aus den Programmen stehen dabei), sonst die einzelne Maßnahme: ohne Parteinamen, in gemischter Reihenfolge, ohne die Bewertungen der anderen zu sehen. Die Empfehlung (Entwurfswerte und Begründung) wird erst nach der eigenen Bewertung sichtbar; Änderungen danach werden vermerkt. Am Ende „Absenden“.
-3. **Auswerten:** Admin → „Prüfung“ → „Auswertung“ zeigt je Prüfeinheit alle Einzelwerte, Median Wirksamkeit, Median Umsetzbarkeit, Punkte (= Median W × Median U) und Spannweite. Es zählen nur abgesendete Bewertungen nicht gesperrter Einladungen.
+3. **Auswerten:** Admin → „Prüfung“ → „Auswertung“ zeigt je Prüfeinheit alle Einzelwerte, Median Wirksamkeit, Median Umsetzbarkeit, internen Kennwert (`Median W × Median U`, nur für Qualitätssicherung/Analyse) und Spannweite. Es zählen nur abgesendete Bewertungen nicht gesperrter Einladungen.
 4. **Übernehmen:** „Export (ohne Namen)“ herunterladen, dann `npm run pruefung:uebernehmen -- <export.json>`. Das Skript schreibt die Mediane als `wirksamkeit`/`umsetzbarkeit` an das Instrument bzw. die Maßnahme ohne Instrument und hält in `bewertung` Anzahl, Mediane, Spannweite, Datum und die ursprünglichen Entwurfswerte fest. Den Export legt es unter `pruefungen/thema-NN-<datum>.json` ab – er kommt mit ins Repository: Er enthält nur Zahlen (je Prüfeinheit Anzahl, Mediane, Spannweite und die sortierten Einzelwerte, ohne Zuordnung zu Personen), und `npm run daten:pruefen` gleicht jede `bewertung` im Katalog damit ab. Ein von Hand eingetragenes Prüfergebnis fällt so auf.
 
 Regeln:
 
 - **Mindestens 2, besser 3** unabhängige Bewertungen je Thema. Bei echten Daten darf eine Maßnahme erst mit `bewertung.anzahl` ≥ 2 `geprueft: true` sein – bei Maßnahmen mit Instrument zählt die `bewertung` des Instruments (prüft `npm run daten:pruefen`).
-- **Median je Kriterium**, Punkte erst daraus. Bei gerader Anzahl mit zwei verschiedenen mittleren Werten (z. B. 2,5) entscheidet die Betreiberin zwischen diesen beiden, trägt den Wert in der Exportdatei ein und begründet es im Pull Request – das Skript nimmt vorher nichts an.
+- **Median je Kriterium** (getrennt für Wirksamkeit und Umsetzbarkeit). Bei gerader Anzahl mit zwei verschiedenen mittleren Werten (z. B. 2,5) entscheidet die Betreiberin zwischen diesen beiden, trägt den Wert in der Exportdatei ein und begründet es im Pull Request – das Skript nimmt vorher nichts an.
 - **Spannweite ≥ 2:** vor der Übernahme klären – Maßstab hier präzisieren oder bei den Prüfenden nachfragen. Danach übernehmen mit `--geklaert`.
 - **Namen nie ins Repo.** Im Datenkatalog stehen nur Anzahl, Median, Spannweite und Datum; die Zuordnung Person ↔ Bewertung bleibt in Supabase. Die Methodenseite nennt Namen nur von Personen, die der öffentlichen Nennung zugestimmt haben, sonst „von n unabhängigen Prüfenden“.
 - **Löschen:** Auf Wunsch die Einladung in der Admin-Ansicht löschen (löscht alle Bewertungen der Person) – oder die Person widerruft selbst auf der Prüfseite.
@@ -154,34 +194,29 @@ Bewusst nicht als eigenes Thema aufgenommen:
 
 ### Kandidaten für später
 
-Noch nicht aufgenommen. Jedes Thema wird einzeln mit `/thema-anlegen` geprüft (Umfragebeleg, Überschneidung, Wertfrage) und erst danach mit `/thema-erfassen` erfasst; ein Eintrag hier ist noch keine Entscheidung für die Aufnahme. Häufige Einträge in der Review-Warteschlange sind ein weiterer Hinweis.
+Noch nicht aufgenommen. Jedes Thema wird einzeln mit `/thema-anlegen` geprüft (Umfragebeleg, Überschneidung, Wertfrage) und erst danach mit `/thema-erfassen` erfasst; ein Eintrag hier ist noch keine Entscheidung für die Aufnahme. Häufige Einträge aus „Thema vorschlagen“ (`themen_vorschlaege`) sind ein weiterer Hinweis.
 
-**Abgleich (1. 10. 2026):** Die Betreiberin hat eine erweiterte Liste mit zehn Themenkomplexen vorgelegt (zusätzlich zu den acht oben: „Identity Politics, Gesellschaftsklima und Sprachkritik“ sowie „Social-Media-Dynamiken und Polarisierung im Netz“). Schon abgedeckt sind daraus Lebenshaltungskosten (Miete, Energiepreise, Preise und Löhne), Arbeitsplatzverlust (Arbeitsplätze), überlastete Kommunen, Integration und Sicherheit (Zuwanderung und Integration, Sicherheit), Heizungsgesetz (Heizungstausch), Bahn, Brücken, Lehrermangel, Funklöcher und Behörden (Bus und Bahn, Straßen und Brücken, Schule, Internet und Mobilfunk, Behördengänge), Spritpreise, Ladesäulen und Radwege (Autofahren, Straßen und Brücken), Altersarmut, Pflegekosten und Ärztemangel auf dem Land (Rente, Pflege, Arzttermine). Krieg und Verteidigung, Vertrauen in Politik und Medien sowie Gendern und Quoten bleiben aus den oben genannten Gründen draußen. Nicht abgedeckt sind die folgenden Aspekte:
+**Hinweis zum Stand:** Über die oben dokumentierten ersten 18 Themen hinaus wurde der Katalog bis Oktober 2026 schrittweise auf die im Abschnitt [Aktueller Bestand](#aktueller-bestand) ausgewiesenen 45 Themen erweitert (vollständige Liste in `daten/themen/` und `#/themen`). Aus dem untenstehenden Abgleich vom 1. 10. 2026 sind inzwischen fünf der sieben Kandidaten als eigene Themen angelegt (`21-armut-und-kinderarmut`, `24-abwanderung-aus-strukturschwachen-regionen`, `25-hass-und-anfeindungen-im-internet`, `29-einsamkeit-und-psychische-belastung`, `33-mediennutzung-von-kindern-und-jugendlichen`). Weiter offen als Kandidaten sind:
 
 | Kandidat | Aus dem Komplex bzw. Anlass | Hinweis für `/thema-anlegen` |
 | --- | --- | --- |
-| Psychotherapie-Plätze | Verunsicherung jüngerer Generationen (Komplex 6), Gesundheit/Pflege (MV 10 %) | Arzttermine (1) hat nur Ursachen zu Haus- und Facharztpraxen. Prüfen, ob eigenes Thema oder neue Ursache in Arzttermine. |
-| Hass und Desinformation im Netz | Social-Media-Dynamiken (Komplex 10), Vorwürfe der Manipulation (Komplex 8) | Abgrenzen von Sicherheit (Cyberkriminalität, politisch motivierte Kriminalität). Perspektivenprüfung: Maßnahmen berühren die Meinungsfreiheit; das Ziel muss beide Sorgen fassen (Schutz vor Hass und vor Überregulierung). |
-| Kinder und Jugendliche in sozialen Netzwerken | Social-Media-Dynamiken (Komplex 10), Verunsicherung jüngerer Generationen (Komplex 6) | Ggf. mit „Hass und Desinformation im Netz“ zusammenlegen; Abgrenzung zu Schule (Medienbildung). |
 | Sichere Stromversorgung | Unsicherheit über die künftige Energieversorgung (Komplex 3) | Prüfen, ob Menschen Stromausfälle selbst als Problem erleben oder nur befürchten (Umfragebeleg nötig); abgrenzen von Energiepreise (Preis, nicht Versorgung). |
-| Armut und soziale Ungerechtigkeit | Ungerechtigkeit bei Sozialleistungen (Komplex 9), MV 8 % | Abgrenzen von Preise und Löhne, Rente und Arbeitsplätze (Ursache Hinzuverdienst im Bürgergeld). „Gerechtigkeit“ der Verteilung ist teils Wertfrage; greifbar sind etwa Kinderarmut oder nicht abgerufene Leistungen. |
-| Ländlicher Raum und Abwanderung | Veröden des ländlichen Raums (Komplex 9), Abwanderung junger Menschen (Sachsen-Anhalt) | Ärztemangel und ÖPNV sind schon in Arzttermine und Bus und Bahn; offen sind etwa Abwanderung, fehlende Läden und Treffpunkte. |
 | Müll | Berlin, im Wahlkampf genannt | Fast nur Länder- und Kommunalzuständigkeit; nur mit Landesprogrammen sinnvoll. |
 
 ## Bewertungsmaßstab
 
-Maßgeblich ist die Methodenseite der App (`src/rechtliches/Methode.tsx`, in der App unter „So bewerten wir“). Die Tabellen hier geben sie wieder und ergänzen Beispiele – bei Änderungen beide anpassen.
+Maßgeblich ist die Methodenseite der App (`src/rechtliches/Methode.tsx`, in der App unter „So bewerten wir“). Im Spiel erscheinen Wirksamkeit und Umsetzbarkeit **rein sprachlich** und auf Wunsch aufklappbar – ohne Ziffern, Formel, Balken oder automatische Sieger. Die Ziffern `0–3` im Datenkatalog dienen der einheitlichen Erfassung, der Median-Bildung durch Prüfende sowie internen Qualitätsanalysen (`supabase/functions/_shared/bewertung.ts`) und beeinflussen im Spiel weder Auswahl noch Reihenfolge der Lösungswege.
 
 ### Wirksamkeit (0–3): Wie stark bringt die Maßnahme das Ziel des Themas voran?
 
-Jedes Thema hat ein **Ziel aus Sicht der Betroffenen** (`ziel`, z. B. Miete: „Mieterinnen und Mieter finden eine passende Wohnung und können sich die Miete dauerhaft leisten.“). Gemessen wird, wie stark die Maßnahme über die Ursache, an der sie ansetzt, zu diesem Ziel beiträgt. Vor- oder Nachteile für andere Gruppen (z. B. Vermieter) gehören nicht in die Wirksamkeit, sondern höchstens in den Rollen-Modifikator.
+Jedes Thema hat ein **Ziel aus Sicht der Betroffenen** (`ziel`, z. B. Miete: „Mieterinnen und Mieter finden eine passende Wohnung und können sich die Miete dauerhaft leisten.“). Gemessen wird, wie stark die Maßnahme über die Ursache, an der sie ansetzt, zu diesem Ziel beiträgt. Vor- oder Nachteile für andere Gruppen (z. B. Vermieter) gehören nicht in die Wirksamkeit, sondern in die belegten Nebenwirkungen („Folgen über das Thema hinaus“).
 
-| Wert | Bedeutung |
-| --- | --- |
-| 0 | hilft beim Ziel nicht: setzt an keiner der erfassten Ursachen an |
-| 1 | hilft kaum: berührt eine Ursache nur am Rand oder lindert nur Folgen (z. B. einmalige Entlastung, Zuschuss ohne mehr Angebot) |
-| 2 | hilft spürbar: setzt an einer Ursache an, eine deutliche Verbesserung ist zu erwarten |
-| 3 | hilft stark: setzt direkt an einer Hauptursache an; die Wirkung ist gut belegt (Studie oder Erfahrungen anderswo) |
+| Wert | Anzeige im Spiel | Bedeutung |
+| --- | --- | --- |
+| 0 | `hilft nicht` | setzt an keiner der erfassten Ursachen an |
+| 1 | `hilft kaum` | berührt eine Ursache nur am Rand oder lindert nur Folgen (z. B. einmalige Entlastung, Zuschuss ohne mehr Angebot) |
+| 2 | `hilft spürbar` | setzt an einer Ursache an, eine deutliche Verbesserung ist zu erwarten |
+| 3 | `hilft stark` | setzt direkt an einer Hauptursache an; die Wirkung ist gut belegt (Studie oder Erfahrungen anderswo) |
 
 **Ablehnungen:** Lehnt eine Maßnahme ein Mittel ab oder nimmt es zurück, zählt nur, was sie selbst zum Ziel beiträgt. Ist das abgelehnte Mittel nicht selbst Teil des Problems (anders als etwa ein CO₂-Preis bei Energiekosten), ist die Wirksamkeit 0 – auch wenn das Mittel nur schwach wirkt. Was das Programm stattdessen vorschlägt, wird als eigene Maßnahme bewertet (Entscheidung der Betreiberin, 2. 10. 2026).
 
@@ -193,16 +228,16 @@ Steht eine Maßnahme im **Bundesprogramm**, betrifft aber Länderzuständigkeit 
 
 Hängt eine Maßnahme ganz oder teilweise von EU-Entscheidungen ab, die Deutschland nicht allein treffen kann (etwa EU-Emissionshandel, EU-Berichtspflichten, Sanktionen), gilt 1; ist sie klar EU-rechtswidrig, 0. Hängt sie von der Zustimmung anderer Staaten ab (etwa Rücknahmeabkommen mit Herkunftsstaaten), gilt höchstens 2.
 
-| Wert | Bedeutung |
-| --- | --- |
-| 0 | rechtlich oder finanziell derzeit nicht umsetzbar (z. B. verfassungs- oder EU-rechtswidrig) |
-| 1 | nur mit großen Hürden umsetzbar (z. B. Verfassungsänderung, ungeklärte Finanzierung) |
-| 2 | umsetzbar mit Aufwand oder in mehreren Jahren |
-| 3 | rechtlich möglich, finanziert und innerhalb einer Wahlperiode realistisch |
+| Wert | Anzeige im Spiel | Bedeutung |
+| --- | --- | --- |
+| 0 | `derzeit nicht umsetzbar` | rechtlich oder finanziell derzeit nicht umsetzbar (z. B. verfassungs- oder EU-rechtswidrig) |
+| 1 | `nur mit großen Hürden` | nur mit großen Hürden umsetzbar (z. B. Verfassungsänderung, ungeklärte Finanzierung) |
+| 2 | `umsetzbar mit Aufwand` | umsetzbar mit Aufwand oder in mehreren Jahren |
+| 3 | `in einer Wahlperiode realistisch` | rechtlich möglich, finanziert und innerhalb einer Wahlperiode realistisch |
 
 ### Rollen-Modifikator (−2 bis +2, optional – vorerst ausgesetzt)
 
-**Zählt vorerst nicht** (seit 25. 10. 2026, `docs/methode.md` → „Rollen“): Das Spiel bietet keine Rollenwahl, die Wertung nutzt nur den Grundwert. Vorhandene Modifikatoren bleiben und werden weiter geprüft; neue nicht nachtragen, `/rollen-erfassen` ruht.
+**Zählt vorerst nicht** (seit 25. 10. 2026, `docs/methode.md` → „Rollen“): Das Spiel bietet keine Rollenwahl, und alle Lösungswege erhalten eine einheitliche sachliche Einordnung. Vorhandene Modifikatoren bleiben und werden weiter geprüft; neue nicht nachtragen, `/rollen-erfassen` ruht.
 
 Nur wenn eine Maßnahme für eine Rolle nachweislich deutlich besser oder schlechter wirkt (z. B. Mietrecht für Mieter:innen vs. Eigentümer:innen). Immer mit Begründung und Beleg: `{ "wert": 1, "begruendung": "…", "quelle_url": "https://…" }` (ohne `quelle_url` warnt die Prüfung). Nachgetragen werden Modifikatoren mit `/rollen-erfassen` – ohne Parteinamen, jeder mit wörtlichem Beleg im Protokoll (`daten/protokolle/rollen-<ID>/`), als KI-Entwurf (`"ki_entwurf": true` am Modifikator). Auf Wirksamkeit 3 hebt der Modifikator nur bei `evidenz: belegt`; sonst zählt er höchstens bis 2 (die Prüfung warnt). Rollen: `mieter`, `eigentuemer`, `angestellt`, `selbststaendig`, `rentner`, `arbeitslos`, `studierend`, `vermoegend`.
 
@@ -216,15 +251,15 @@ Ein bis zwei neutrale Sätze: was dafür, was dagegen spricht. Keine Wertung der
 
 ### Instrumente
 
-Viele Programme schlagen denselben Lösungsweg vor – etwa ein Handyverbot an Schulen oder mehr Schulsozialarbeit. Damit er überall gleich bewertet wird, auch in anderen Ländern und späteren Wahlperioden, stehen Wirksamkeit, Umsetzbarkeit, Begründung, Forschungsstand und Studie **einmal** am Instrument (`instrumente` in der Themendatei). Jede Maßnahme, die ihn vorschlägt, verweist mit `instrument` darauf und hat selbst nur Beschreibung, Ursachen, Zitat und Beleg. Prüfende bewerten das Instrument einmal; das Ergebnis gilt für alle Maßnahmen dahinter.
+Viele Programme schlagen denselben Lösungsweg vor – etwa ein Handyverbot an Schulen oder mehr Schulsozialarbeit. Damit er überall gleich eingeordnet wird, auch in anderen Ländern und späteren Wahlperioden, stehen Wirksamkeit, Umsetzbarkeit, Begründung, Forschungsstand und Studie **einmal** am Instrument (`instrumente` in der Themendatei). Jede Maßnahme, die ihn vorschlägt, verweist mit `instrument` darauf und hat selbst nur Beschreibung, Ursachen, Zitat und Beleg. Prüfende bewerten das Instrument einmal; das Ergebnis gilt für alle Maßnahmen dahinter. Im Spiel macht `instrument` zugleich gemeinsame Lösungswege mehrerer Parteien sichtbar (sowohl im Parteien-Duell als auch im Blind-Duell und auf der Forderungskarte), während die parteispezifischen Beschreibungen und Belege erhalten bleiben (`src/logic/auswahl.ts`, Pilotprüfung: [`docs/pilot-miete-auswahl.md`](../docs/pilot-miete-auswahl.md)).
 
 - **Gleicher Lösungsweg, gleiches Instrument.** Unterscheidet sich eine Maßnahme so, dass sie anders zu bewerten ist – etwa ein Schulbauprogramm mit Betrag statt ohne –, bekommt sie ein eigenes Instrument (bei nur einem Programm: eigene Bewertung ohne Instrument).
 - **Eine Ebene je Instrument.** Die Umsetzbarkeit wird aus Sicht von Bund oder Land bewertet; dasselbe Vorhaben im Bundes- und im Landesprogramm braucht deshalb zwei Instrumente.
 - Instrumente und Maßnahmen teilen sich einen Nummernkreis (siehe „IDs“).
 - **Bund ↔ Land: `entspricht`.** Weil ein Instrument nur für eine Ebene gilt, bekommt der gleiche Lösungsweg im Bundes- und im Landesprogramm zwei Instrumente. Mit dem optionalen Feld `entspricht` (ID des Gegenstücks im selben Thema) verweist jedes auf das andere; die Forderungskarte zeigt dann bei gewähltem Bundesland beide Blöcke. Die Prüfung verlangt, dass das Gegenstück existiert, zur anderen Ebene gehört und zurückverweist. `entspricht` ändert keine Bewertung.
-- **Forderungskarte:** Die Karte zeigt zu einem erkannten Instrument Name, Forschungsstand (`evidenz`), Begründung, Studie und welche Parteien es vorschlagen – ohne Wirksamkeit und Umsetzbarkeit. Je Partei steht dort „steht im Programm“ (mit den Maßnahmen und Belegen), „zu diesem Thema nicht gefunden“ oder „noch nicht erfasst“ (aus `abdeckung`). Deshalb: Name so wählen, dass Spielende ihre Forderung darin erkennen („Asylsuchende an den Binnengrenzen zurückweisen“), und `begruendung` neutral halten.
+- **Forderungskarte:** Die Karte zeigt zu einem erkannten Instrument Name, Forschungsstand (`evidenz`), Begründung, Studie und welche Parteien es vorschlagen – ohne Ziffern oder Rangfolge. Je Partei steht dort „steht im Programm“ (mit den Maßnahmen und Belegen), „zu diesem Thema nicht gefunden“ oder „noch nicht erfasst“ (aus `abdeckung`). Deshalb: Name so wählen, dass Spielende ihre Forderung darin erkennen („Asylsuchende an den Binnengrenzen zurückweisen“), und `begruendung` neutral halten.
 - `schlagwoerter` (optional, nur für den Mock ohne KI): Wörter, an denen die Mock-Analyse eine Forderung diesem Instrument zuordnet.
-- **Instrument ist nicht Bündel.** Ein *Instrument* ist die Einheit der Bewertung (gleicher Lösungsweg, gleiche Werte) und wird bei der Bewertung festgelegt. Ein *Bündel* (Erfassungsleitfaden, siehe „Mit KI-Agenten“) begrenzt nur die Erfassung: je Programm und Bündel höchstens eine Maßnahme, und nur für gleichartige Einzelzusagen. Zwei verschiedene Zusagen werden nie zusammengefasst, nur um die Bündelregel einzuhalten.
+- **Instrument ist nicht Bündel.** Ein *Instrument* ist die Einheit der Einordnung (gleicher Lösungsweg, gleiche Werte) und wird bei der Bewertung festgelegt. Ein *Bündel* (Erfassungsleitfaden, siehe „Mit KI-Agenten“) begrenzt nur die Erfassung: je Programm und Bündel höchstens eine Maßnahme, und nur für gleichartige Einzelzusagen. Zwei verschiedene Zusagen werden nie zusammengefasst, nur um die Bündelregel einzuhalten.
 
 ## Dateiformat
 
@@ -561,6 +596,8 @@ Was technisch abgesichert ist, damit Eingriffe des Koordinators (der die Parteie
 ```bash
 npm run daten:pruefen              # Dateien prüfen
 npm run daten:pruefen -- --links   # zusätzlich alle Links abrufen
+npm run daten:bestand              # Bestandszahlen aus daten/ ermitteln (Abdeckung & Prüfstatus getrennt)
+npm run daten:bestand -- --json    # dieselben Bestandszahlen als JSON
 npm run seed                       # supabase/seed.sql neu erzeugen
 npm run dashboard                  # zusätzlich Dateien fürs Supabase-Dashboard
 npm run pruefung:uebernehmen -- export.json   # Ergebnis der Prüfung übernehmen

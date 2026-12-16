@@ -1,8 +1,8 @@
 # Plan: Neuausrichtung Politik-Duell (#161–#167)
 
-Stand: 15. 12. 2026 · Status: abgestimmter Umsetzungsplan (noch nicht umgesetzt).
+Stand: 16. 12. 2026 · Status: umgesetzt (PR 1–7 für [#161](https://github.com/politik-duell/politik-duell/issues/161)–[#167](https://github.com/politik-duell/politik-duell/issues/167); aktuelle Regeln in [`docs/konzept.md`](konzept.md) und [`docs/methode.md`](methode.md), Bestandszahlen in [`daten/README.md`](../daten/README.md#aktueller-bestand)).
 
-Dieser Plan fasst die Entscheidungen für die sieben offenen Issues ([#161](https://github.com/politik-duell/politik-duell/issues/161)–[#167](https://github.com/politik-duell/politik-duell/issues/167)) zusammen und gliedert die Umsetzung in sieben aufeinander aufbauende Einzel-PRs.
+Dieser Plan fasst die Entscheidungen für die sieben Issues ([#161](https://github.com/politik-duell/politik-duell/issues/161)–[#167](https://github.com/politik-duell/politik-duell/issues/167)) zusammen und gliedert die Umsetzung in sieben aufeinander aufbauende Einzel-PRs.
 
 ## Kernprinzipien über alle 7 PRs hinweg
 
