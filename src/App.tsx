@@ -25,15 +25,20 @@ import {
 } from './data/quelle'
 import { themenWoerter } from './data/wortwolke'
 import { useHash, zurueck } from './navigation'
-import { RUNDEN_GESAMT, type RundenErgebnis, type Spieler } from './spiel'
-
-
-type Phase = 'start' | 'setup' | 'runde' | 'aufloesung' | 'ende'
+import {
+  anfangsZustand,
+  einschaetzungAktualisieren,
+  naechstesThema,
+  rundeAbschliessen,
+  spielBeenden,
+  spielZuruecksetzen,
+  type SpielPhase,
+  type SpielZustand,
+} from './spiel'
 
 export default function App() {
-  const [phase, setPhase] = useState<Phase>('start')
-  const [spieler, setSpieler] = useState<[Spieler, Spieler] | null>(null)
-  const [runden, setRunden] = useState<RundenErgebnis[]>([])
+  const [zustand, setZustand] = useState<SpielZustand>(() => anfangsZustand())
+  const { phase, modus, spieler, runden } = zustand
   const [daten, setDaten] = useState<Daten | null>(null)
   const [ladeFehler, setLadeFehler] = useState<string | null>(null)
   const [zugangsHinweis, setZugangsHinweis] = useState<string | null>(null)
@@ -64,10 +69,8 @@ export default function App() {
 
   const aktuelleNr = runden.length + 1
 
-  function neuesSpiel(ziel: Phase = 'setup') {
-    setSpieler(null)
-    setRunden([])
-    setPhase(ziel)
+  function neuesSpiel(ziel: SpielPhase = 'setup') {
+    setZustand(spielZuruecksetzen(ziel))
     scrollTo({ top: 0 })
   }
 
@@ -123,19 +126,20 @@ export default function App() {
               setLadeFehler(null)
               setDaten(MOCK_DATEN)
             }}
-            onStart={() => setPhase('setup')}
+            onStart={() => setZustand((alt) => ({ ...alt, phase: 'setup' }))}
           />
         )}
         {phase === 'setup' && (
           <Setup
             onFertig={(s) => {
-              setSpieler(s)
-              setPhase('runde')
+              setZustand((alt) => ({ ...alt, spieler: s, phase: 'runde' }))
+              scrollTo({ top: 0 })
             }}
           />
         )}
         {spieler && (phase === 'runde' || phase === 'aufloesung') && (
           <Punktestand
+            modus={modus}
             spieler={spieler}
             aktuelleRunde={phase === 'aufloesung' ? runden.length : aktuelleNr}
           />
@@ -146,8 +150,8 @@ export default function App() {
             nr={aktuelleNr}
             spieler={spieler}
             onErgebnis={(r) => {
-              setRunden((alt) => [...alt, r])
-              setPhase('aufloesung')
+              setZustand((alt) => rundeAbschliessen(alt, r))
+              scrollTo({ top: 0 })
             }}
           />
         )}
@@ -155,16 +159,18 @@ export default function App() {
           <Aufloesung
             runde={runden[runden.length - 1]}
             spieler={spieler}
-            letzte={runden.length >= RUNDEN_GESAMT}
-            onEinschaetzung={(neu) =>
-              setRunden((alt) =>
-                alt.map((r, i) => (i === alt.length - 1 ? { ...r, eigeneEinschaetzung: neu } : r)),
-              )
-            }
-            onWeiter={() => setPhase(runden.length >= RUNDEN_GESAMT ? 'ende' : 'runde')}
+            onEinschaetzung={(neu) => setZustand((alt) => einschaetzungAktualisieren(alt, neu))}
+            onNeuesThema={() => {
+              setZustand(naechstesThema)
+              scrollTo({ top: 0 })
+            }}
+            onBeenden={() => {
+              setZustand(spielBeenden)
+              scrollTo({ top: 0 })
+            }}
           />
         )}
-        {phase === 'ende' && spieler && <Ende spieler={spieler} runden={runden} onNeu={() => neuesSpiel()} />}
+        {phase === 'ende' && spieler && <Ende spieler={spieler} runden={runden} onNeu={() => neuesSpiel('setup')} />}
         <Fusszeile />
       </div>
     </DatenKontext.Provider>
