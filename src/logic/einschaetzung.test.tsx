@@ -105,11 +105,23 @@ describe('Invarianz gegen interne Punktwerte (#162)', () => {
     // Auch die gerenderte Vergleichs-Oberfläche ist byte-identisch – interne Punktwerte erzeugen keine Empfehlung.
     const htmlA = renderMitDaten(
       extremDatenA,
-      <Aufloesung runde={ergebnisA} spieler={spieler} letzte={false} onEinschaetzung={() => {}} onWeiter={() => {}} />,
+      <Aufloesung
+        runde={ergebnisA}
+        spieler={spieler}
+        onEinschaetzung={() => {}}
+        onNeuesThema={() => {}}
+        onBeenden={() => {}}
+      />,
     )
     const htmlB = renderMitDaten(
       extremDatenB,
-      <Aufloesung runde={ergebnisB} spieler={spieler} letzte={false} onEinschaetzung={() => {}} onWeiter={() => {}} />,
+      <Aufloesung
+        runde={ergebnisB}
+        spieler={spieler}
+        onEinschaetzung={() => {}}
+        onNeuesThema={() => {}}
+        onBeenden={() => {}}
+      />,
     )
     expect(htmlA).toBe(htmlB)
   })
@@ -177,15 +189,16 @@ describe('Invarianz gegen interne Punktwerte (#162)', () => {
 const sichtbarerText = (html: string) => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
 
 describe('Punkte- und siegerfreie Oberfläche (#162)', () => {
-  it('Kopfleiste (Punktestand) zeigt Parteien und Runde ohne Punkte oder gewonnene Runden', () => {
+  it('Kopfleiste (Punktestand) zeigt Modus, Parteien und Themennummer ohne Rundenziel oder Punkte', () => {
     const spieler = spielerPaar(MOCK_DATEN, 1, 2)
-    const html = renderMitDaten(MOCK_DATEN, <Punktestand spieler={spieler} aktuelleRunde={2} />)
+    const html = renderMitDaten(MOCK_DATEN, <Punktestand modus="parteien" spieler={spieler} aktuelleRunde={2} />)
     const text = sichtbarerText(html)
 
     expect(text).toContain(spieler[0].partei.kurzname)
     expect(text).toContain(spieler[1].partei.kurzname)
-    expect(text).toContain('Runde 2')
-    expect(text).not.toMatch(/gewonnen|Punkte/i)
+    expect(text).toContain('Thema 2')
+    expect(text).toContain('Parteien-Duell')
+    expect(text).not.toMatch(/von 5|gewonnen|Punkte/i)
     expect(html).not.toMatch(/team-punkte|team-einheit/i)
   })
 
@@ -198,7 +211,13 @@ describe('Punkte- und siegerfreie Oberfläche (#162)', () => {
 
     const html = renderMitDaten(
       MOCK_DATEN,
-      <Aufloesung runde={runde} spieler={spieler} letzte={false} onEinschaetzung={() => {}} onWeiter={() => {}} />,
+      <Aufloesung
+        runde={runde}
+        spieler={spieler}
+        onEinschaetzung={() => {}}
+        onNeuesThema={() => {}}
+        onBeenden={() => {}}
+      />,
     )
 
     // Beide Parteien und die Ersatz-Sektion „Weitere Lösungswege / Andere Parteien“ sind sichtbar.
@@ -208,8 +227,9 @@ describe('Punkte- und siegerfreie Oberfläche (#162)', () => {
     expect(html).toContain('Welcher Weg überzeugt euch?')
     // Forderungskarte bleibt erhalten.
     expect(html).toContain('Deine Forderung')
-    // Weiter-Knopf ist auch ohne abgegebene Einschätzung aktiv (nicht disabled).
-    expect(html).toContain('<button class="knopf knopf-gross">Nächste Runde</button>')
+    // Beide Abschluss-Knöpfe („Neues Thema“ und „Beenden“) sind auch ohne abgegebene Einschätzung aktiv.
+    expect(html).toContain('<button type="button" class="knopf">Neues Thema</button>')
+    expect(html).toContain('<button type="button" class="knopf knopf-zweit">Beenden</button>')
 
     // Keinerlei Punkte, Halbbalken, Siegerkreuze, Formeln, 10-%-Gleichstand oder alte „Beste Lösung“.
     expect(html).not.toMatch(
@@ -389,7 +409,13 @@ describe('Transparenter Umgang mit fehlenden Daten (#162)', () => {
 
     const html = renderMitDaten(
       ohneAlpha,
-      <Aufloesung runde={runde} spieler={spieler} letzte={false} onEinschaetzung={() => {}} onWeiter={() => {}} />,
+      <Aufloesung
+        runde={runde}
+        spieler={spieler}
+        onEinschaetzung={() => {}}
+        onNeuesThema={() => {}}
+        onBeenden={() => {}}
+      />,
     )
     expect(html).toContain('noch nicht erfasst')
     expect(html).toContain('Fehlende Daten werden keiner Partei als Nachteil ausgelegt.')
@@ -433,7 +459,13 @@ describe('Transparenter Umgang mit fehlenden Daten (#162)', () => {
 
     const html = renderMitDaten(
       mitLand,
-      <Aufloesung runde={runde} spieler={spieler} letzte={false} onEinschaetzung={() => {}} onWeiter={() => {}} />,
+      <Aufloesung
+        runde={runde}
+        spieler={spieler}
+        onEinschaetzung={() => {}}
+        onNeuesThema={() => {}}
+        onBeenden={() => {}}
+      />,
     )
     expect(html).toContain('kein Landesprogramm')
     expect(html).toContain('Nicht zur Landtagswahl angetreten.')

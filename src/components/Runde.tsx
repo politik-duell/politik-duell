@@ -1,12 +1,19 @@
 import { useState } from 'react'
 import { useDaten } from '../data/kontext'
-import { analysiere, AnalyseFehler } from '../data/quelle'
+import { analysiere, AnalyseFehler, type Daten } from '../data/quelle'
 import type { AnalyseAntwort, Nachricht, Seite } from '../data/types'
+import { forderungskarte } from '../logic/forderung'
 import { haltungskarte } from '../logic/haltung'
 import { zufallsBeispiel, type BeispielArt } from '../logic/zufall'
-import { erstelleRundenErgebnis, mitKarte, type Karte, type RundenErgebnis, type Spieler } from '../spiel'
-import { ForderungsKarte } from './ForderungsKarte'
-import { HALTUNG_EINLEITUNG, HaltungsKarte } from './HaltungsKarte'
+import {
+  erstelleForderungsErgebnis,
+  erstelleHaltungsErgebnis,
+  erstelleRundenErgebnis,
+  mitKarte,
+  type Karte,
+  type RundenErgebnis,
+  type Spieler,
+} from '../spiel'
 import { VorschlagFormular } from './ThemaVorschlag'
 import { KiBlase } from './KiText'
 import { UrsachenAuswahl } from './UrsachenAuswahl'
@@ -18,7 +25,7 @@ const WERT_ANTWORT =
 
 /**
  * Grenze (Abwertung, Gewalt, Beleidigung): ohne Belehrung, ohne Wiedergabe, ohne Karte – nur die Einladung
- * zu einem Alltagsproblem. Die Runde läuft weiter.
+ * zu einem Alltagsproblem. Das Thema bleibt offen.
  */
 const GRENZE_ANTWORT = 'Darauf geht das Spiel nicht ein. Magst du ein Problem aus deinem Alltag nennen?'
 
@@ -51,14 +58,14 @@ function passtNichtAntwort(themaName: string | null): string {
 }
 
 /**
- * Problem ohne passendes Thema im Katalog: Die Runde läuft weiter, statt ohne Wertung verbraucht zu werden – man kann
- * ein anderes Problem nennen oder das Fehlende ausdrücklich vorschlagen (Formular darunter). Gespeichert wird nichts.
+ * Problem ohne passendes Thema im Katalog: Das Spiel lädt zu einem anderen Problem oder einem Themenvorschlag ein.
+ * Gespeichert wird nichts.
  */
 const UNBEKANNT_ANTWORT =
-  'Dazu haben wir noch keine Daten, deshalb zählt das nicht als Runde. Magst du ein anderes Problem nennen? Oder schlag vor, was fehlt.'
+  'Dazu haben wir noch keine Daten im Katalog. Magst du ein anderes Problem nennen? Oder schlag vor, was fehlt.'
 
 /**
- * Schalter „nur Alltagsprobleme“ fürs Zufallsbeispiel: gilt für alle Runden bis zum Neuladen. Bewusst nicht im
+ * Schalter „nur Alltagsprobleme“ fürs Zufallsbeispiel: gilt für alle Themen bis zum Neuladen. Bewusst nicht im
  * Browser gespeichert – sonst bräuchte es einen Eintrag in der Datenschutzerklärung (§ 25 TDDDG).
  */
 let nurProblemeGewaehlt = false
@@ -67,11 +74,62 @@ const merkeNurProbleme = (an: boolean) => {
   nurProblemeGewaehlt = an
 }
 
-/** Was das Zufallsbeispiel in der Eingabe ist – damit klar ist, was die Runde damit macht. */
+/** Was das Zufallsbeispiel in der Eingabe ist – damit klar ist, was das Spiel damit macht. */
 const BEISPIEL_TEXT: Record<BeispielArt, string> = {
   problem: 'Beispiel-Problem aus der Datenbank (zeigt Lösungswege)',
-  forderung: 'Beispiel-Forderung aus der Datenbank (Nachfrage und Forderungskarte)',
-  wert: 'Beispiel-Haltung aus der Datenbank (Haltungskarte)',
+  forderung: 'Beispiel-Forderung aus der Datenbank (Nachfrage und direkter Abschluss möglich)',
+  wert: 'Beispiel-Haltung aus der Datenbank (Nachfrage und direkter Abschluss möglich)',
+}
+
+/** Erkannte Forderung mit gültiger Forderungskarte für den direkten Abschluss (#161). */
+export interface DirektForderung {
+  instrument_id: number
+  thema_id: number
+}
+
+export type AnalyseDirektSchritt =
+  | { aktion: 'direkt_forderung'; forderung: DirektForderung }
+  | { aktion: 'direkt_haltung'; haltung_id: number }
+  | { aktion: 'weiter'; forderung: DirektForderung | null; haltung_id: number | null }
+
+/**
+ * Entscheidet nach einer KI-Analyse, ob eine erkannte Forderung (`instrument_id`) oder Haltung (`haltung_id`)
+ * unmittelbar in die passende Auflösung führt (nach ausgeschöpfter Rückfrage ohne Alltagsproblem) oder ob die
+ * Rückfrage nach dem konkreten Alltagsproblem der Hauptweg bleibt – mit sekundärem Knopf „Direkt … anschauen“ (#161).
+ */
+export function entscheideDirektAbschluss(
+  analyse: AnalyseAntwort,
+  daten: Daten,
+  laender: (string | null)[],
+  bisher: { forderung: DirektForderung | null; haltung: number | null; imGespraech: boolean },
+): AnalyseDirektSchritt {
+  if (analyse.typ === 'forderung') {
+    const karte = analyse.instrument_id != null ? forderungskarte(daten, analyse.instrument_id, laender) : null
+    const erkannt: DirektForderung | null = karte
+      ? { instrument_id: analyse.instrument_id!, thema_id: analyse.thema_id ?? karte.instrument.thema_id }
+      : bisher.imGespraech
+        ? bisher.forderung
+        : null
+    if (erkannt && !analyse.nachfrage) {
+      return { aktion: 'direkt_forderung', forderung: erkannt }
+    }
+    return { aktion: 'weiter', forderung: erkannt, haltung_id: null }
+  }
+  if (analyse.typ === 'wert') {
+    const haltungId =
+      analyse.haltung_id != null && haltungskarte(daten, analyse.haltung_id) ? analyse.haltung_id : null
+    if (!analyse.nachfrage && haltungId !== null && bisher.haltung === haltungId) {
+      return { aktion: 'direkt_haltung', haltung_id: haltungId }
+    }
+    if (!analyse.nachfrage && haltungId === null && bisher.imGespraech && bisher.haltung !== null) {
+      return { aktion: 'direkt_haltung', haltung_id: bisher.haltung }
+    }
+    return { aktion: 'weiter', forderung: null, haltung_id: haltungId }
+  }
+  if (analyse.typ === 'grenze') {
+    return { aktion: 'weiter', forderung: null, haltung_id: null }
+  }
+  return { aktion: 'weiter', forderung: bisher.forderung, haltung_id: null }
 }
 
 /** Zwei sich kreuzende Pfeile (Zufallswiedergabe) – eigenes Symbol. */
@@ -103,7 +161,7 @@ export function Runde({
 }) {
   const [verlauf, setVerlauf] = useState<Nachricht[]>([])
   /**
-   * Gespräch des letzten Versuchs, der ohne Wertung endete (Haltung, Forderung, Grenze): bleibt oben stehen,
+   * Gespräch des letzten Versuchs, der noch nicht abgeschlossen wurde (Haltung, Forderung, Grenze): bleibt oben stehen,
    * damit man sieht, was man eingegeben hat – bis zur nächsten Eingabe. Geht nicht an die KI.
    */
   const [vorher, setVorher] = useState<Nachricht[]>([])
@@ -152,16 +210,13 @@ export function Runde({
    */
   const [zusammenfassung, setZusammenfassung] = useState<string | null>(null)
   /**
-   * Lösungsweg, dem die genannte Forderung entspricht (Forderungskarte, ohne Punkte). Bleibt für den Rest der
-   * Runde: Wird danach ein Problem gewertet, erscheint die Karte zusätzlich in der Auflösung.
+   * Erkannte Forderung mit gültiger Forderungskarte: bietet den sekundären Knopf „Direkt diese Forderung anschauen“
+   * und erscheint zusätzlich in der Auflösung, wenn danach ein Alltagsproblem bestätigt wird.
    */
-  const [forderung, setForderung] = useState<{ instrument_id: number; thema_id: number } | null>(null)
-  const [karteOffen, setKarteOffen] = useState(false)
-  /** Haltung, deren Karte gerade unter dem Verlauf steht (bis zur nächsten Eingabe). */
+  const [forderung, setForderung] = useState<DirektForderung | null>(null)
+  /** Erkannte Haltung mit gültiger Haltungskarte: bietet den sekundären Knopf „Direkt diese Haltung anschauen“. */
   const [haltung, setHaltung] = useState<number | null>(null)
-  /** Höchstens eine Haltungskarte je Runde (B4) – sonst würden fünf Runden zu fünf Haltungsdebatten. */
-  const [haltungGezeigt, setHaltungGezeigt] = useState(false)
-  /** Karten dieser Runde (ohne Punkte) für den Endbildschirm. */
+  /** Karten dieses Themas für den Endbildschirm („Worüber ihr gesprochen habt“). */
   const [karten, setKarten] = useState<Karte[]>([])
   /** Art des Zufallsbeispiels, das gerade in der Eingabe steht (bis man es ändert oder absendet). */
   const [beispiel, setBeispiel] = useState<BeispielArt | null>(null)
@@ -171,7 +226,7 @@ export function Runde({
   const laender = seiten.map((s) => s.land)
   const parteiIds: [number, number] = [spieler[0].partei.id, spieler[1].partei.id]
   const [nurProbleme, setNurProbleme] = useState(liesNurProbleme)
-  const beispielOptionen = { parteiIds, laender, mitHaltung: !haltungGezeigt, nurProbleme }
+  const beispielOptionen = { parteiIds, laender, mitHaltung: haltung === null, nurProbleme }
 
   function wuerfeln() {
     const b = zufallsBeispiel(daten, beispielOptionen, eingabe.trim() || null)
@@ -180,12 +235,40 @@ export function Runde({
     setBeispiel(b.art)
   }
 
+  /** Sekundärer Direktweg: erkannte Forderung unmittelbar als vollständiges Einzelduell in der Auflösung öffnen. */
+  function forderungAbschliessen() {
+    if (!forderung || denkt) return
+    const eingaben = spielerTexte(verlauf.length ? verlauf : vorher)
+    onErgebnis(
+      erstelleForderungsErgebnis(forderung.instrument_id, nr, spieler, daten, {
+        themaId: forderung.thema_id,
+        eingaben,
+        karten,
+      }),
+    )
+  }
+
+  /** Sekundärer Direktweg: erkannte Haltung unmittelbar als vollständiges Einzelduell in der Auflösung öffnen. */
+  function haltungAbschliessen() {
+    if (haltung === null || denkt) return
+    const eingaben = spielerTexte(verlauf.length ? verlauf : vorher)
+    onErgebnis(
+      erstelleHaltungsErgebnis(haltung, nr, daten, {
+        eingaben,
+        karten,
+      }),
+    )
+  }
+
   async function absenden(e: { preventDefault(): void }) {
     e.preventDefault()
     const text = eingabe.trim()
     if (!text || denkt) return
     const neu: Nachricht[] = [...verlauf, { von: 'spieler', text }]
     const vorherAlt = vorher
+    const forderungAlt = forderung
+    const haltungAlt = haltung
+    const imGespraech = verlauf.length > 0
     setVerlauf(neu)
     setVorher([])
     setEingabe('')
@@ -197,7 +280,6 @@ export function Runde({
     setVorPasstNicht(null)
     setFehler(null)
     setAngebot(null)
-    setHaltung(null)
     setVorschlagen(false)
     setDenkt(true)
     let analyse: AnalyseAntwort
@@ -218,31 +300,59 @@ export function Runde({
       setDenkt(false)
     }
 
-    // Forderungskarte nur, wenn die Forderung eindeutig einem bekannten Lösungsweg entspricht.
-    // Eine Haltung („wert“) setzt sie zurück; ein Problem lässt sie unverändert.
+    const schritt = entscheideDirektAbschluss(analyse, daten, laender, {
+      forderung: forderungAlt,
+      haltung: haltungAlt,
+      imGespraech,
+    })
+
     let rundenKarten = karten
-    if (analyse.typ === 'forderung') {
-      const bekannt = analyse.instrument_id != null && daten.instrumente.some((i) => i.id === analyse.instrument_id)
-      setForderung(bekannt && analyse.thema_id !== null ? { instrument_id: analyse.instrument_id!, thema_id: analyse.thema_id } : null)
-      // Nach der letzten Nachfrage („Forderung bleibt“) zeigt die Runde die Karte gleich.
-      setKarteOffen(bekannt && !analyse.nachfrage)
-      if (bekannt && analyse.thema_id !== null)
-        rundenKarten = mitKarte(rundenKarten, { art: 'forderung', instrument_id: analyse.instrument_id! })
-    } else if (analyse.typ === 'wert' || analyse.typ === 'grenze') {
-      setForderung(null)
-      setKarteOffen(false)
+    if (schritt.aktion === 'direkt_forderung') {
+      rundenKarten = mitKarte(rundenKarten, { art: 'forderung', instrument_id: schritt.forderung.instrument_id })
+      setKarten(rundenKarten)
+      onErgebnis(
+        erstelleForderungsErgebnis(schritt.forderung.instrument_id, nr, spieler, daten, {
+          themaId: schritt.forderung.thema_id,
+          zusammenfassung: analyse.zusammenfassung || undefined,
+          eingaben: spielerTexte(neu),
+          karten: rundenKarten,
+        }),
+      )
+      return
+    }
+    if (schritt.aktion === 'direkt_haltung') {
+      rundenKarten = mitKarte(rundenKarten, { art: 'haltung', haltung_id: schritt.haltung_id })
+      setKarten(rundenKarten)
+      onErgebnis(
+        erstelleHaltungsErgebnis(schritt.haltung_id, nr, daten, {
+          zusammenfassung: analyse.zusammenfassung || undefined,
+          eingaben: spielerTexte(neu),
+          karten: rundenKarten,
+        }),
+      )
+      return
+    }
+
+    setForderung(schritt.forderung)
+    setHaltung(schritt.haltung_id)
+    if (schritt.forderung) {
+      rundenKarten = mitKarte(rundenKarten, { art: 'forderung', instrument_id: schritt.forderung.instrument_id })
+    }
+    if (schritt.haltung_id !== null) {
+      rundenKarten = mitKarte(rundenKarten, { art: 'haltung', haltung_id: schritt.haltung_id })
     }
 
     if (analyse.typ === 'grenze') {
-      // Die Runde beginnt von vorn; die eigene Eingabe bleibt zum Nachlesen stehen (die Antwort gibt sie nicht wieder).
+      // Die Eingabe bleibt zum Nachlesen stehen (die Antwort gibt sie nicht wieder).
       setVerlauf([])
       setVorher(neu)
       setZusammenfassung(null)
       setHinweis(GRENZE_ANTWORT)
+      setKarten(rundenKarten)
       return
     }
 
-    // Nachfrage bei einer Forderung oder wenn keine Ursache erkennbar ist – mit erkanntem Thema
+    // Nachfrage bei einer Forderung, einer Haltung oder wenn keine Ursache erkennbar ist – mit erkanntem Thema
     // zusätzlich dessen Ursachen zum Antippen (nicht bei Pauschalurteilen über Gruppen).
     if (analyse.nachfrage) {
       setVerlauf([...neu, { von: 'ki', text: analyse.nachfrage }])
@@ -257,35 +367,23 @@ export function Runde({
       )
       setZusammenfassung(analyse.typ === 'problem' ? analyse.zusammenfassung || null : null)
     } else if (analyse.typ === 'wert' || analyse.typ === 'forderung') {
-      // Runde ohne Wertung – ein neues Problem kann genannt werden.
+      // Rückfrage nach dem konkreten Alltagsproblem bleibt der Hauptweg; bekannte Haltungen bieten daneben den
+      // direkten Abschluss über „Direkt diese Haltung anschauen“.
       const thema = daten.themen.find((t) => t.id === analyse.thema_id)?.name ?? null
       setVerlauf([])
       setVorher(neu)
       setZusammenfassung(null)
-      // Haltung zu einer vollständig erfassten Wertfrage: die Haltungskarte (einmal je Runde), sonst ein Satz.
-      const karte =
-        analyse.typ === 'wert' && analyse.haltung_id != null && !haltungGezeigt && haltungskarte(daten, analyse.haltung_id)
-          ? analyse.haltung_id
-          : null
-      if (karte !== null) {
-        setHaltung(karte)
-        setHaltungGezeigt(true)
-        rundenKarten = mitKarte(rundenKarten, { art: 'haltung', haltung_id: karte })
-        setHinweis(HALTUNG_EINLEITUNG)
-      } else {
-        // Die KI greift die Äußerung auf; ohne brauchbare Rückmeldung (oder bei Pauschalurteilen) ein fester Satz.
-        setHinweis(
-          analyse.rueckmeldung ||
-            (analyse.typ === 'wert' ? WERT_ANTWORT : analyse.pauschal ? PAUSCHAL_ANTWORT : forderungAntwort(thema)),
-        )
-        setHinweisVonKi(Boolean(analyse.rueckmeldung))
-      }
+      setHinweis(
+        analyse.rueckmeldung ||
+          (analyse.typ === 'wert' ? WERT_ANTWORT : analyse.pauschal ? PAUSCHAL_ANTWORT : forderungAntwort(thema)),
+      )
+      setHinweisVonKi(Boolean(analyse.rueckmeldung))
     } else if (analyse.typ === 'problem' && analyse.thema_id !== null && analyse.ursachen_ids.length > 0) {
-      // Gewertet wird erst, was die Person bestätigt: die Ursachen der KI vorausgewählt (sie war sicher).
+      // Bestätigung: die Ursachen der KI vorausgewählt (sie war sicher).
       setAngebot({ thema_id: analyse.thema_id, vorauswahl: analyse.ursachen_ids, symptom: analyse.symptom })
       setZusammenfassung(analyse.zusammenfassung || null)
     } else if (!daten.themen.some((t) => t.id === analyse.thema_id)) {
-      // Thema nicht im Katalog: keine Wertung, aber die Runde bleibt offen (kein verbrauchter Versuch).
+      // Thema nicht im Katalog: das Spiel lädt zu einem anderen Problem oder einem Themenvorschlag ein.
       setVerlauf([])
       setVorher(neu)
       setZusammenfassung(null)
@@ -296,7 +394,7 @@ export function Runde({
     } else {
       onErgebnis({
         ...erstelleRundenErgebnis(analyse, nr, spieler, daten, {
-          ...(forderung ? { forderung } : {}),
+          ...(schritt.forderung ? { forderung: schritt.forderung } : {}),
           karten: rundenKarten,
         }),
         eingaben: spielerTexte(neu),
@@ -306,7 +404,7 @@ export function Runde({
   }
 
   /**
-   * „Nichts davon passt“: Runde ohne Wertung, ohne Anfrage an den Server – gespeichert wird nichts. Danach kann ein
+   * „Nichts davon passt“: ohne Anfrage an den Server – gespeichert wird nichts. Danach kann ein
    * neues Problem genannt oder das Fehlende ausdrücklich vorgeschlagen werden.
    */
   function passtNicht(themaId: number) {
@@ -359,7 +457,7 @@ export function Runde({
     } finally {
       setDenkt(false)
     }
-    // Angetippt nach einer Nachfrage: das bisherige Gespräch; nach einer Haltungskarte: die Haltung davor.
+    // Angetippt nach einer Nachfrage: das bisherige Gespräch; nach einer Haltung: die Haltung davor.
     const eingaben = spielerTexte(verlauf.length ? verlauf : vorher)
     // Die Kurzfassung der KI nur, wenn die Person ihren Vorschlag unverändert bestätigt hat – sonst die bestätigten
     // Sätze, damit Kurzfassung und bestätigte Ursachen einander nicht widersprechen (Hautarzt/Hausarzt).
@@ -379,6 +477,7 @@ export function Runde({
   }
 
   const angebotThema = angebot ? (daten.themen.find((t) => t.id === angebot.thema_id) ?? null) : null
+  const haltungInfo = haltung !== null ? haltungskarte(daten, haltung) : null
   /**
    * Nur antippen, nicht tippen: Stehen die Ursachen zur Auswahl und wartet keine Rückfrage der KI auf Antwort, ist das
    * Eingabefeld ausgeblendet. „Nichts davon passt“ bringt es zurück.
@@ -442,15 +541,28 @@ export function Runde({
 
       {vorschlagen && <VorschlagFormular offen />}
 
-      {haltung !== null && (
-        <HaltungsKarte
-          haltungId={haltung}
-          onThema={(id) => {
-            // Ein Tipp füllt das Eingabefeld nicht vor, sondern zeigt die Ursachen des Themas zum Antippen (A2).
-            setAngebot({ thema_id: id, vorauswahl: [] })
-            setZusammenfassung(null)
-          }}
-        />
+      {haltungInfo && !angebot && haltungInfo.themen.length > 0 && (
+        <div className="haltung-themen haltung-themen-box">
+          <h3>Welches Alltagsproblem hängt für dich damit zusammen?</h3>
+          <ul className="haltung-themen-liste">
+            {haltungInfo.themen.map((t) => (
+              <li key={t.id}>
+                <button
+                  type="button"
+                  className="ursache-chip"
+                  disabled={denkt}
+                  onClick={() => {
+                    // Ein Tipp füllt das Eingabefeld nicht vor, sondern zeigt die Ursachen des Themas zum Antippen (A2).
+                    setAngebot({ thema_id: t.id, vorauswahl: [] })
+                    setZusammenfassung(null)
+                  }}
+                >
+                  {t.name}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
 
       {angebot && angebotThema && mitNachfrage && selbstSchreiben && (
@@ -481,20 +593,18 @@ export function Runde({
       )}
 
       {forderung && (
-        <div className="forderung-knopf">
-          {!karteOffen && (
-            <button type="button" className="knopf knopf-zweit" onClick={() => setKarteOffen(true)}>
-              Zeig mir, wer das fordert
-            </button>
-          )}
-          {karteOffen && (
-            <>
-              <ForderungsKarte instrumentId={forderung.instrument_id} laender={laender} />
-              <button type="button" className="knopf-link" onClick={() => setKarteOffen(false)}>
-                Karte ausblenden
-              </button>
-            </>
-          )}
+        <div className="forderung-knopf direkt-abschluss">
+          <button type="button" className="knopf knopf-zweit" onClick={forderungAbschliessen} disabled={denkt}>
+            Direkt diese Forderung anschauen
+          </button>
+        </div>
+      )}
+
+      {haltungInfo && (
+        <div className="forderung-knopf direkt-abschluss">
+          <button type="button" className="knopf knopf-zweit" onClick={haltungAbschliessen} disabled={denkt}>
+            Direkt diese Haltung anschauen
+          </button>
         </div>
       )}
 

@@ -1,8 +1,9 @@
 import { useDaten, useLandName } from '../data/kontext'
 import type { Massnahme } from '../data/types'
 import type { Loesungsweg, ParteiAuswahl } from '../logic/auswahl'
-import { EVIDENZ_TEXT } from '../logic/forderung'
+import { EVIDENZ_TEXT, forderungskarte } from '../logic/forderung'
 import { fuerEuchAusAuswahl } from '../logic/fuerEuch'
+import { haltungskarte } from '../logic/haltung'
 import { abdeckungHinweis } from '../logic/ohneTreffer'
 import { BETREIBER } from '../rechtliches/betreiber'
 import {
@@ -26,6 +27,7 @@ import {
 import { EigeneEinschaetzung } from './EigeneEinschaetzung'
 import { Folgen } from './Folgen'
 import { ForderungsKarte } from './ForderungsKarte'
+import { HaltungsKarte } from './HaltungsKarte'
 import { KiMarke } from './KiText'
 import { KI_ERZEUGT } from './kiKennzeichnung'
 import { parteiStil } from './stil'
@@ -405,17 +407,23 @@ function WeitereParteien({
 export function Aufloesung({
   runde,
   spieler,
-  letzte,
   onEinschaetzung,
-  onWeiter,
+  onNeuesThema,
+  onBeenden,
 }: {
   runde: RundenErgebnis
   spieler: [Spieler, Spieler]
-  letzte: boolean
   onEinschaetzung: (neu: RundenEinschaetzung) => void
-  onWeiter: () => void
+  onNeuesThema: () => void
+  onBeenden: () => void
 }) {
-  const { ursachen } = useDaten()
+  const daten = useDaten()
+  const { ursachen } = daten
+  const art = runde.art ?? 'problem'
+  const laender = spieler.map((s) => s.land)
+  const forderungInfo =
+    art === 'forderung' && runde.forderung ? forderungskarte(daten, runde.forderung.instrument_id, laender) : null
+  const haltungInfo = art === 'haltung' && runde.haltung ? haltungskarte(daten, runde.haltung.haltung_id) : null
   // Kurzfassung der KI gleich dem Ursachensatz darunter? Dann nicht zweimal zeigen (Überschrift entfällt).
   const zusammenfassungDoppelt =
     !!runde.eingaben?.length &&
@@ -426,10 +434,21 @@ export function Aufloesung({
   // Keine Kurzfassung der KI, nur die eigenen Worte: dann als „Deine Eingabe“, nicht als KI-Zitat.
   const eigeneWorte = kurzfassungIstEingabe(runde)
   const optionen = parteiOptionen(runde.auswahl)
+  const kopfTitel = art === 'forderung' ? 'Deine Forderung' : art === 'haltung' ? 'Deine Haltung' : 'Das Problem'
+  const metaText =
+    art === 'forderung'
+      ? runde.thema
+        ? `Forderung · Thema: ${runde.thema.name}`
+        : 'Forderung'
+      : art === 'haltung'
+        ? 'Haltung'
+        : runde.thema
+          ? `Thema: ${runde.thema.name}`
+          : 'Thema nicht in der Datenbank'
 
   return (
     <main className="seite aufloesung">
-      <h2 className="sr-only">Das Problem</h2>
+      <h2 className="sr-only">{kopfTitel}</h2>
       {/* Die eigene Eingabe im Wortlaut über der Kurzfassung – nicht, wenn beide gleich lauten. */}
       {runde.eingaben?.length ? (
         <div className="deine-eingabe">
@@ -441,15 +460,53 @@ export function Aufloesung({
           ))}
         </div>
       ) : null}
-      {!zusammenfassungDoppelt && !eigeneWorte && (
+      {art === 'problem' && !zusammenfassungDoppelt && !eigeneWorte && (
         <blockquote className="problem-zitat" {...KI_ERZEUGT}>
           <KiMarke />
           <span className="problem-zitat-text">{runde.zusammenfassung}</span>
         </blockquote>
       )}
-      <p className="meta">{runde.thema ? `Thema: ${runde.thema.name}` : 'Thema nicht in der Datenbank'}</p>
+      <p className="meta">{metaText}</p>
 
-      {runde.status === 'ungeprueft' || !runde.auswahl ? (
+      {art === 'forderung' ? (
+        forderungInfo && runde.forderung ? (
+          <>
+            <ForderungsKarte
+              instrumentId={runde.forderung.instrument_id}
+              laender={laender}
+              titel="Deine Forderung"
+            />
+            {runde.status === 'unvollstaendig' && (
+              <p className="hinweis hinweis-daten" role="note">
+                Für mindestens eine Partei liegen zu dieser Forderung noch nicht alle Programmdaten vor. Fehlende Daten
+                werden keiner Partei als Nachteil ausgelegt.
+              </p>
+            )}
+          </>
+        ) : (
+          <section className="ungeprueft">
+            <span className="badge-ungeprueft">Daten fehlen</span>
+            <p>
+              Zu dieser Forderung liegen noch keine vollständigen Katalogdaten vor. Fehlende Daten werden keiner Partei
+              als Nachteil ausgelegt.
+            </p>
+            <VorschlagFormular anlass="Soll das Spiel diese Forderung kennen?" />
+          </section>
+        )
+      ) : art === 'haltung' ? (
+        haltungInfo && runde.haltung ? (
+          <HaltungsKarte haltungId={runde.haltung.haltung_id} />
+        ) : (
+          <section className="ungeprueft">
+            <span className="badge-ungeprueft">Daten unvollständig</span>
+            <p>
+              Zu dieser Haltung sind noch nicht alle Parteien vollständig erfasst. Deshalb zeigen wir keine unvollständige
+              Übersicht – fehlende Daten werden keiner Partei als Nachteil ausgelegt.
+            </p>
+            <VorschlagFormular anlass="Soll das Spiel diese Haltung vollständig erfassen?" />
+          </section>
+        )
+      ) : runde.status === 'ungeprueft' || !runde.auswahl ? (
         <section className="ungeprueft">
           <span className="badge-ungeprueft">ungeprüft – Thema noch nicht im Katalog</span>
           <p>Zu diesem Problem liegen noch keine geprüften Daten vor. Deshalb zeigen wir dazu keine Lösungswege und keine Links.</p>
@@ -489,26 +546,31 @@ export function Aufloesung({
 
           <FuerEuch seiten={runde.auswahl.seiten} />
           <WeitereParteien runde={runde} spieler={spieler} />
+
+          {runde.forderung && (
+            <ForderungsKarte
+              instrumentId={runde.forderung.instrument_id}
+              laender={laender}
+              titel="Deine Forderung"
+            />
+          )}
         </>
       )}
 
-      {runde.forderung && (
-        <ForderungsKarte
-          instrumentId={runde.forderung.instrument_id}
-          laender={spieler.map((s) => s.land)}
-          titel="Deine Forderung"
-        />
-      )}
-
-      {runde.auswahl && (
+      {(runde.auswahl || forderungInfo || haltungInfo) && (
         <p className="hinweis methode-link">
           Sachliche Übersicht nach offener Methode, kein Urteil über Parteien.{' '}
           <a href="#/methode">Zur Methode · Fehler melden</a>
         </p>
       )}
-      <button className="knopf knopf-gross" onClick={onWeiter}>
-        {letzte ? 'Zur Zusammenfassung' : 'Nächste Runde'}
-      </button>
+      <div className="knopf-reihe aufloesung-aktionen">
+        <button type="button" className="knopf" onClick={onNeuesThema}>
+          Neues Thema
+        </button>
+        <button type="button" className="knopf knopf-zweit" onClick={onBeenden}>
+          Beenden
+        </button>
+      </div>
     </main>
   )
 }
