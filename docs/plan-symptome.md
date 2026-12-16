@@ -1,5 +1,7 @@
 # Plan: Symptomgruppen und Geltungsbereich – eine Folge, mehrere Ursachen
 
+> **Historischer Plan (Hinweis Stand 16. 12. 2026):** Symptomgruppen und Geltungsbereiche sind umgesetzt und live. Verweise auf Punkte und fünf Runden stammen aus dem damaligen Stand; seit [`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md) arbeitet die Spieloberfläche punktefrei und ohne Rundenpflicht. **Aktuelle Regeln:** [`docs/konzept.md`](konzept.md) und [`docs/methode.md`](methode.md).
+
 Stand: 18. 10. 2026 · Umgesetzt: Code, Datenformat und 22 Symptomgruppen in 18 Themen, von der Betreiberin gegengelesen (Zuwanderung bewusst nur 604 und 605). Noch nicht live: Migration, Seed, Edge Function.
 
 ## Anlass
