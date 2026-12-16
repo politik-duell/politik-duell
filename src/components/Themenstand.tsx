@@ -525,8 +525,8 @@ function Aufbau({ s, testphase }: { s: Statistik; testphase: boolean }) {
     <div className="aufbau">
       <Strang
         name="Probleme"
-        hinweis="Ein Alltagsproblem wird Thema und Ursachen zugeordnet; die Maßnahmen an diesen Ursachen bringen Punkte."
-        ergebnis="Wertung mit Punkten"
+        hinweis="Ein Alltagsproblem wird Thema und Ursachen zugeordnet; verglichen werden die Maßnahmen, die an diesen Ursachen ansetzen."
+        ergebnis="Vergleich mit Beleg"
         glieder={[
           { label: 'Themen', wert: zahl(s.themen) },
           { label: 'Ursachen', wert: zahl(s.ursachen), zusatz: 'mit Quelle belegt' },
@@ -536,7 +536,7 @@ function Aufbau({ s, testphase }: { s: Statistik; testphase: boolean }) {
       <Strang
         name="Forderungen"
         hinweis="Eine Forderung wird einem Lösungsweg zugeordnet; die Karte zeigt, in welchen Programmen er steht."
-        ergebnis="Forderungskarte, ohne Punkte"
+        ergebnis="Forderungskarte"
         glieder={[
           { label: 'Themen', wert: zahl(s.themen), zusatz: 'dieselben wie oben' },
           {
@@ -554,7 +554,7 @@ function Aufbau({ s, testphase }: { s: Statistik; testphase: boolean }) {
       <Strang
         name="Haltungen"
         hinweis="Eine Wertfrage, über die man verschieden denken kann – mit der Position jeder Partei und den Zielkonflikten."
-        ergebnis="Haltungskarte, ohne Punkte"
+        ergebnis="Haltungskarte"
         glieder={[
           {
             label: 'Haltungen',
@@ -599,8 +599,8 @@ export function Themenstand({
       <h1>Was das Spiel schon kennt</h1>
       <p>
         Wir werten die Wahlprogramme Thema für Thema aus. Hier siehst du, zu welchen Alltagsproblemen das Spiel
-        schon etwas sagen kann. Gewertet wird eine Runde nur, wenn das Thema für beide gewählten Parteien ausgewertet
-        ist – fehlende Daten kosten keine Partei eine Runde.
+        schon etwas sagen kann. Ist ein Thema für eine Partei noch nicht erfasst, weist das Spiel das transparent aus –
+        fehlende Daten werden keiner Partei als Lücke ausgelegt.
       </p>
       <p className="meta">
         Die Übersicht zeigt nur, <strong>wie weit die Auswertung ist</strong> – nicht, welche Partei die besseren
@@ -640,14 +640,14 @@ function Inhalt({ daten }: { daten: Daten }) {
       {testphase && (
         <p className="recht-warnung">
           {daten.testphase ? 'Geschlossene Testphase' : 'Beta'}: Die Zahlen enthalten vorläufige KI-Entwürfe, die noch
-          nicht von Menschen geprüft sind. Sie zählen im Spiel mit Hinweis am Ergebnis.
+          nicht von Menschen geprüft sind. Sie erscheinen im Spiel mit Hinweis am Ergebnis.
         </p>
       )}
       <h2>So ist die Datengrundlage aufgebaut</h2>
       <p>
         Das Spiel unterscheidet, was jemand nennt: ein <strong>Problem</strong> aus dem Alltag, eine{' '}
         <strong>Forderung</strong> nach einer bestimmten Lösung oder eine <strong>Haltung</strong>. Für jedes gibt es
-        einen eigenen Teil der Daten. Nur Probleme werden mit Punkten gewertet.
+        einen eigenen Teil der Daten – ohne Punkte oder Rangliste.
       </p>
       <Aufbau s={s} testphase={testphase} />
       <h2>Stand der Erfassung</h2>
@@ -666,7 +666,7 @@ function Inhalt({ daten }: { daten: Daten }) {
 
       <h2>Dein Thema fehlt?</h2>
       <p>
-        Du kannst es trotzdem nennen: Das Spiel gibt dann eine vorläufige Einschätzung ohne Wertung. Gespeichert wird
+        Du kannst es trotzdem nennen: Das Spiel gibt dann eine vorläufige, ungeprüfte Einschätzung ohne Katalogbelege. Gespeichert wird
         aus dem Spiel nichts – damit wir das Thema aufnehmen können, <a href="#/vorschlag">schlag es vor</a>. Wie wir
         bewerten, steht unter <a href="#/methode">So bewerten wir</a>; alle
         Daten mit Belegen liegen im <a href={BETREIBER.quellcode}>öffentlichen Quellcode</a>.
