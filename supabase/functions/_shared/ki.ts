@@ -563,19 +563,27 @@ export function pruefeAnfrage(roh: unknown): AnalyseAnfrage {
   }
   if (!auswahl && a.verlauf[a.verlauf.length - 1].von !== 'spieler')
     throw new EingabeFehler('Letzte Nachricht muss vom Spieler sein.')
-  if (
-    !Array.isArray(a.parteien) ||
-    a.parteien.length !== 2 ||
-    !a.parteien.every((p) => Number.isInteger(p)) ||
-    a.parteien[0] === a.parteien[1]
-  )
-    throw new EingabeFehler('Ungültige Parteien.')
+  let parteien: [number, number] | null = null
+  if (a.parteien !== undefined && a.parteien !== null) {
+    if (
+      !Array.isArray(a.parteien) ||
+      a.parteien.length !== 2 ||
+      !a.parteien.every((p) => Number.isInteger(p)) ||
+      a.parteien[0] === a.parteien[1]
+    )
+      throw new EingabeFehler('Ungültige Parteien.')
+    parteien = [a.parteien[0], a.parteien[1]]
+  }
   const seiten = pruefeSeiten(a)
   // Zugang zur Testphase: nur das Format prüfen; ob er gültig ist, entscheidet die Datenbank.
   if (a.zugang !== null && a.zugang !== undefined && (typeof a.zugang !== 'string' || !/^[A-Za-z0-9_-]{43}$/.test(a.zugang)))
     throw new EingabeFehler('Ungültiger Zugang zur Testphase.')
   return {
-    sitzung: a.sitzung, verlauf: a.verlauf, seiten, zugang: a.zugang ?? null, parteien: a.parteien,
+    sitzung: a.sitzung,
+    verlauf: a.verlauf,
+    seiten,
+    zugang: a.zugang ?? null,
+    ...(parteien ? { parteien } : {}),
     auswahl,
   }
 }

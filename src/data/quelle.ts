@@ -254,6 +254,27 @@ function sitzung(): string {
 
 export class AnalyseFehler extends Error {}
 
+/**
+ * Neutraler Fallback für `parteien` im Request-Body der Edge Function `analyse` (Blind-Duell):
+ * `analyse` nutzt `parteien` für die Einordnung nicht, aber ältere, noch nicht neu ausgerollte
+ * Edge-Function-Fassungen verlangen zwei unterschiedliche ganze Zahlen.
+ */
+export const BLIND_PARTEIEN_FALLBACK: [number, number] = [1, 2]
+
+/** Baut den Request-Body für die Edge Function `analyse` inkl. neutralem Fallback im Blind-Duell. */
+export function analyseAnfrageBody(
+  anfrage: Omit<AnalyseAnfrage, 'sitzung'>,
+  sitzungId: string,
+  zugang: string | null = null,
+): AnalyseAnfrage {
+  return {
+    ...anfrage,
+    parteien: anfrage.parteien ?? BLIND_PARTEIEN_FALLBACK,
+    sitzung: sitzungId,
+    ...(zugang ? { zugang } : {}),
+  }
+}
+
 export async function analysiere(
   daten: Daten,
   anfrage: Omit<AnalyseAnfrage, 'sitzung'>,
@@ -269,7 +290,7 @@ export async function analysiere(
   }
   const zugang = daten.testphase ? gespeicherterZugang() : null
   const { data, error } = await supabase.functions.invoke<AnalyseAntwort>('analyse', {
-    body: { ...anfrage, sitzung: sitzung(), ...(zugang ? { zugang } : {}) },
+    body: analyseAnfrageBody(anfrage, sitzung(), zugang),
   })
   if (error) {
     // Fehlertext der Funktion anzeigen, wenn vorhanden.

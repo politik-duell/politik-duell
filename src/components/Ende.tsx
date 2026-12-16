@@ -8,13 +8,17 @@ import {
   einschaetzungText,
   gespraechsKarten,
   kurzfassungIstEingabe,
-  parteiOptionen,
+  MODUS_LABEL,
+  rundeOptionen,
+  STANDARD_SPIELER_NAMEN,
   teilenText,
   type Karte,
   type RundenErgebnis,
+  type SpielModus,
   type Spieler,
 } from '../spiel'
-import { AuswahlBelege, KI_HINWEIS, VORLAEUFIG } from './Aufloesung'
+import { AuswahlBelege, KI_HINWEIS, MassnahmeBelege, VORLAEUFIG } from './Aufloesung'
+import { blindWegLabel } from './BlindDuell'
 import { ForderungsKarte } from './ForderungsKarte'
 import { HaltungsKarte } from './HaltungsKarte'
 import { KiMarke } from './KiText'
@@ -23,21 +27,27 @@ import { Logo } from './Logo'
 import { parteiStil } from './stil'
 
 export function Ende({
+  modus = 'parteien',
   spieler,
+  land = null,
   runden,
   onNeu,
 }: {
-  spieler: [Spieler, Spieler]
+  modus?: SpielModus
+  spieler: [Spieler, Spieler] | null
+  land?: string | null
   runden: RundenErgebnis[]
   onNeu: () => void
 }) {
   const daten = useDaten()
   const landName = useLandName()
   const [geteilt, setGeteilt] = useState<string | null>(null)
-  const laender = spieler.map((s) => s.land)
+  const laender = spieler ? spieler.map((s) => s.land) : [land]
+  const spielerNamen = spieler ? ([spieler[0].name, spieler[1].name] as const) : STANDARD_SPIELER_NAMEN
   const hatKiEntwurf = (r: RundenErgebnis) =>
     Boolean(
       r.auswahl?.seiten.some((s) => s.ki_entwurf) ||
+        r.blindAuswahl?.duellWege.some((w) => w.einordnung.ki_entwurf) ||
         (r.art === 'forderung' && r.forderung && forderungskarte(daten, r.forderung.instrument_id, laender)?.ki_entwurf) ||
         (r.art === 'haltung' && r.haltung && haltungskarte(daten, r.haltung.haltung_id)?.ki_entwurf),
     )
@@ -69,11 +79,18 @@ export function Ende({
         <Logo groesse={72} />
         <h2 className="sr-only">Zusammenfassung</h2>
         {themen.length > 0 && <p className="ende-themen">Ihr habt über {themen.join(', ')} gesprochen.</p>}
-        <p className="endstand endstand-vergleich">
-          <span style={parteiStil(spieler[0].partei.farbe)}>{spieler[0].partei.kurzname}</span>
-          {' & '}
-          <span style={parteiStil(spieler[1].partei.farbe)}>{spieler[1].partei.kurzname}</span>
-        </p>
+        {spieler ? (
+          <p className="endstand endstand-vergleich">
+            <span style={parteiStil(spieler[0].partei.farbe)}>{spieler[0].partei.kurzname}</span>
+            {' & '}
+            <span style={parteiStil(spieler[1].partei.farbe)}>{spieler[1].partei.kurzname}</span>
+          </p>
+        ) : (
+          <p className="endstand endstand-vergleich">
+            {MODUS_LABEL[modus]}
+            {land ? ` · ${landName(land)}` : ''}
+          </p>
+        )}
         <p className="ende-frage">Was hat euch überrascht? Wo wart ihr euch einig – und wo nicht?</p>
         {mitKi && (
           <p className="ki-hinweis" role="note">
@@ -88,7 +105,7 @@ export function Ende({
         <ol className="zusammenfassung">
           {runden.map((r) => {
             const art = r.art ?? 'problem'
-            const optionen = parteiOptionen(r.auswahl)
+            const optionen = rundeOptionen(r)
             const [wahlA, wahlB] = r.eigeneEinschaetzung
             const hatEinschaetzung = wahlA !== null || wahlB !== null
             const forderungInfo =
@@ -155,6 +172,50 @@ export function Ende({
                     })}
                   </div>
                 )}
+                {r.blindAuswahl && r.blindAuswahl.duellWege.length > 0 && (
+                  <div className={`zf-parteien zf-blind-wege${r.blindAuswahl.duellWege.length === 1 ? ' zf-blind-einzeln' : ''}`}>
+                    {r.blindAuswahl.duellWege.map((weg, i) => {
+                      const massnahmen = weg.beitraege.flatMap((b) => b.massnahmen)
+                      const einmal = massnahmen.filter(
+                        (m, idx, alle) =>
+                          alle.findIndex(
+                            (x) =>
+                              x.beleg_programm_url === m.beleg_programm_url &&
+                              (x.beleg_studie_url ?? null) === (m.beleg_studie_url ?? null),
+                          ) === idx,
+                      )
+                      return (
+                        <div key={weg.schluessel} className="zf-blind-weg">
+                          <span className="duell-massnahme-partei">
+                            {blindWegLabel(i, r.blindAuswahl!.duellWege.length)}
+                          </span>
+                          <div className="blind-partei-liste">
+                            {weg.beitraege.map((b) => (
+                              <span
+                                key={b.partei.id}
+                                className="blind-partei-chip"
+                                style={parteiStil(b.partei.farbe)}
+                                title={b.partei.name}
+                              >
+                                {b.partei.kurzname}
+                              </span>
+                            ))}
+                          </div>
+                          <p className="zf-weg">{weg.titel}</p>
+                          {einmal.length > 0 && (
+                            <ul className="belege-liste">
+                              {einmal.map((m) => (
+                                <li key={m.id}>
+                                  <MassnahmeBelege massnahme={m} />
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      )
+                    })}
+                  </div>
+                )}
                 {r.auswahl && r.auswahl.gemeinsameWege.length > 0 && (
                   <p className="zf-gemeinsam">
                     Gemeinsamer Ansatz: {r.auswahl.gemeinsameWege.map((w) => w.titel).join(', ')}
@@ -164,12 +225,12 @@ export function Ende({
                   <div className="zf-einschaetzung">
                     <span className="zf-einschaetzung-titel">Eure Einschätzung:</span>{' '}
                     <span>
-                      {spieler[0].name}:{' '}
+                      {spielerNamen[0]}:{' '}
                       <strong>{wahlA ? einschaetzungText(wahlA, optionen) : 'keine Angabe'}</strong>
                     </span>
                     {' · '}
                     <span>
-                      {spieler[1].name}:{' '}
+                      {spielerNamen[1]}:{' '}
                       <strong>{wahlB ? einschaetzungText(wahlB, optionen) : 'keine Angabe'}</strong>
                     </span>
                   </div>
