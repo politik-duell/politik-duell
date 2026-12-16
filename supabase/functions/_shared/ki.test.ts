@@ -332,6 +332,10 @@ describe('pruefeAnfrage', () => {
     expect(pruefeAnfrage(gueltig).zugang).toBeNull()
     const zugang = 'a'.repeat(43)
     expect(pruefeAnfrage({ ...gueltig, zugang }).zugang).toBe(zugang)
+    // Im Blind-Duell sind `parteien` optional (fehlend oder null).
+    const { parteien: _weg, ...ohneParteien } = gueltig
+    expect(pruefeAnfrage(ohneParteien).parteien).toBeUndefined()
+    expect(pruefeAnfrage({ ...ohneParteien, parteien: null }).parteien).toBeUndefined()
   })
 
   it.each([

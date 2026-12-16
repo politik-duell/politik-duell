@@ -10,12 +10,22 @@ import {
 export interface EigeneEinschaetzungProps {
   /** Namen bzw. Bezeichnungen der beiden Spielenden (Standard: Spieler:in A / Spieler:in B). */
   spielerNamen: readonly [string, string]
-  /** Beschriftungen für Weg 1 / Weg 2 (leer, wenn eine Seite keinen passenden Lösungsweg hat). */
+  /** Beschriftungen für die wählbaren Optionen (leer, wenn nichts zur Wahl steht). */
   optionen: EinschaetzungOptionen
   /** Aktueller Stand der unabhängigen Einschätzungen (`[wahlA, wahlB]`). */
   wert: RundenEinschaetzung
   /** Wird bei jeder Auswahl oder beim Zurücksetzen aufgerufen. */
   onChange: (neu: RundenEinschaetzung) => void
+  /** Optionale Überschrift (Standard: „Welcher Weg überzeugt euch?“). */
+  titel?: string
+  /** Optionaler Hinweistext unter der Überschrift. */
+  hinweis?: string
+  /** Optionale Frage je Person (Standard: „<Name>: Was überzeugt dich?“). */
+  frageText?: (name: string) => string
+  /** Ob nach beiden Wahlen ein Zurücksetzen angeboten wird (Standard: true; im Blind-Duell nach Auflösung false). */
+  erlaubeReset?: boolean
+  /** Optional im Blind-Duell vor der Auflösung: direkt auflösen, ohne dass beide abstimmen müssen. */
+  onDirektAufloesen?: () => void
 }
 
 /** Ermittelt, wer gerade an der Reihe ist (null, sobald beide gewählt haben). */
@@ -31,12 +41,22 @@ export function istWahlVerdeckt(wert: RundenEinschaetzung, index: 0 | 1): boolea
 }
 
 /**
- * Unabhängige Zwei-Personen-Einschätzung direkt an einem Gerät (#162):
+ * Unabhängige Zwei-Personen-Einschätzung direkt an einem Gerät (#162, #165):
  * - Keine Vorauswahl, keine Empfehlung, keine Punkte.
  * - Die erste abgegebene Wahl bleibt strikt verdeckt, bis die zweite Person gewählt hat.
- * - Vollständig freiwillig: blockiert weder „Nächste Runde“ noch „Beenden“ / „Zur Zusammenfassung“.
+ * - Vollständig freiwillig: blockiert weder „Neues Thema“ noch „Beenden“.
  */
-export function EigeneEinschaetzung({ spielerNamen, optionen, wert, onChange }: EigeneEinschaetzungProps) {
+export function EigeneEinschaetzung({
+  spielerNamen,
+  optionen,
+  wert,
+  onChange,
+  titel = 'Welcher Weg überzeugt euch?',
+  hinweis = 'Eure eigene Einschätzung – freiwillig und unabhängig. Die erste Wahl bleibt verdeckt, bis beide gewählt haben.',
+  frageText = (name) => `${name}: Was überzeugt dich?`,
+  erlaubeReset = true,
+  onDirektAufloesen,
+}: EigeneEinschaetzungProps) {
   const [startPerson, setStartPerson] = useState<0 | 1>(0)
   const liste = einschaetzungOptionen(optionen)
   if (!liste.length) return null
@@ -59,10 +79,8 @@ export function EigeneEinschaetzung({ spielerNamen, optionen, wert, onChange }: 
   return (
     <section className="einschaetzung-box" aria-label="Eigene Einschätzung">
       <div className="einschaetzung-kopf">
-        <h3>Welcher Weg überzeugt euch?</h3>
-        <p className="einschaetzung-hinweis">
-          Eure eigene Einschätzung – freiwillig und unabhängig. Die erste Wahl bleibt verdeckt, bis beide gewählt haben.
-        </p>
+        <h3>{titel}</h3>
+        <p className="einschaetzung-hinweis">{hinweis}</p>
       </div>
 
       {beideFertig ? (
@@ -80,16 +98,18 @@ export function EigeneEinschaetzung({ spielerNamen, optionen, wert, onChange }: 
               ? 'Ihr seid euch hier einig.'
               : 'Ihr seht das unterschiedlich – ein guter Anlass zum Weiterreden.'}
           </p>
-          <button
-            type="button"
-            className="knopf-link einschaetzung-reset"
-            onClick={() => {
-              setStartPerson(0)
-              onChange([null, null])
-            }}
-          >
-            Einschätzung neu abgeben
-          </button>
+          {erlaubeReset && (
+            <button
+              type="button"
+              className="knopf-link einschaetzung-reset"
+              onClick={() => {
+                setStartPerson(0)
+                onChange([null, null])
+              }}
+            >
+              Einschätzung neu abgeben
+            </button>
+          )}
         </div>
       ) : (
         dran !== null &&
@@ -123,7 +143,7 @@ export function EigeneEinschaetzung({ spielerNamen, optionen, wert, onChange }: 
             </div>
 
             <fieldset className="einschaetzung-optionen">
-              <legend>{spielerNamen[dran]}: Was überzeugt dich?</legend>
+              <legend>{frageText(spielerNamen[dran])}</legend>
               <div className="einschaetzung-knoepfe">
                 {liste.map((opt) => (
                   <button
@@ -138,6 +158,12 @@ export function EigeneEinschaetzung({ spielerNamen, optionen, wert, onChange }: 
                 ))}
               </div>
             </fieldset>
+
+            {onDirektAufloesen && (
+              <button type="button" className="knopf-link blind-direkt-aufloesen" onClick={onDirektAufloesen}>
+                Direkt auflösen (ohne Einschätzung)
+              </button>
+            )}
           </div>
         )
       )}

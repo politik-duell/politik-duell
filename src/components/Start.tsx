@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import type { SpielModus } from '../spiel'
 import { Kreuzfeld } from './Kreuz'
 import { Logo } from './Logo'
 
@@ -38,7 +39,7 @@ export function Start({
   onEinverstanden: (ja: boolean) => void
   ladeFehler: string | null
   onBeispieldaten: () => void
-  onStart: () => void
+  onStart: (modus: SpielModus) => void
 }) {
   const id = useId()
   return (
@@ -57,7 +58,7 @@ export function Start({
             <SchrittBild art="partei" />
             <span>
               <strong>Partei wählen</strong>
-              <small>jede Seite eine</small>
+              <small>oder blind spielen</small>
             </span>
           </li>
           <li>
@@ -75,7 +76,10 @@ export function Start({
             </span>
           </li>
         </ol>
-        <p className="erklaerung">Zu zweit, fünf Runden. Gewinnt, wessen Partei die besseren Lösungen hat.</p>
+        <p className="erklaerung">
+          Zu zweit am selben Gerät: Wählt zwei Parteien zum direkten Vergleich – oder startet im Blind-Duell ohne
+          Parteiwahl.
+        </p>
         <p className="start-themen">
           <a href="#/themen">Welche Themen das Spiel schon kennt</a>
         </p>
@@ -103,9 +107,31 @@ export function Start({
               </span>
               <Kreuzfeld />
             </label>
-            <button className="knopf knopf-gross" onClick={onStart} disabled={!bereit || !einverstanden}>
-              {bereit ? 'Spiel starten' : 'Lade Spieldaten …'}
-            </button>
+            {!bereit && (
+              <p className="meta start-laden" aria-live="polite">
+                Lade Spieldaten …
+              </p>
+            )}
+            <div className="modus-wahl" role="group" aria-label="Spielmodus wählen">
+              <button
+                type="button"
+                className="knopf knopf-modus"
+                onClick={() => onStart('parteien')}
+                disabled={!bereit || !einverstanden}
+              >
+                <span className="modus-titel">Parteien-Duell</span>
+                <span className="modus-kurz">Zwei Parteien wählen und vergleichen</span>
+              </button>
+              <button
+                type="button"
+                className="knopf knopf-zweit knopf-modus"
+                onClick={() => onStart('blind')}
+                disabled={!bereit || !einverstanden}
+              >
+                <span className="modus-titel">Blind-Duell</span>
+                <span className="modus-kurz">Ohne Parteiwahl – Wege zuerst vergleichen</span>
+              </button>
+            </div>
           </>
         )}
         <details className="datenschutz">
