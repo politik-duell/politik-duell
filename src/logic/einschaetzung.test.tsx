@@ -440,3 +440,14 @@ describe('Transparenter Umgang mit fehlenden Daten (#162)', () => {
     expect(html).not.toMatch(/Runde für|gewonnen|Sieger|Punkte/i)
   })
 })
+
+it('hält eine einzelne Wahl auch in der Zusammenfassung verdeckt', () => {
+  const spieler = spielerPaar(MOCK_DATEN, 1, 2)
+  const runde = erstelleRundenErgebnis(beispielAnalyse(), 1, spieler, MOCK_DATEN)
+  function ende(eigeneEinschaetzung: RundenEinschaetzung) {
+    return renderMitDaten(MOCK_DATEN, <Ende spieler={spieler} runden={[{ ...runde, eigeneEinschaetzung }]} onNeu={() => {}} />)
+  }
+  expect(ende(['a', null])).toBe(ende(['b', null]))
+  expect(ende([null, 'beide'])).toBe(ende([null, 'keiner']))
+  expect(ende(['a', 'b'])).toContain('Eure Einschätzung')
+})
