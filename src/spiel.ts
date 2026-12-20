@@ -71,6 +71,7 @@ export function landAktualisieren(zustand: SpielZustand, land: string | null): S
 
 /** Schließt ein einzelnes Anliegen (Problem, Forderung oder Haltung) mit direktem Übergang in die Auflösung ab. */
 export function rundeAbschliessen(zustand: SpielZustand, ergebnis: RundenErgebnis): SpielZustand {
+  if (zustand.phase !== 'runde') return zustand
   return { ...zustand, runden: [...zustand.runden, ergebnis], phase: 'aufloesung' }
 }
 
