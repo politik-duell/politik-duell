@@ -16,6 +16,7 @@ import {
   spielbareMassnahmen,
   type Katalog,
 } from '../src/data/katalog.ts'
+import { vollstaendigDurchsucht } from '../src/logic/abdeckung.ts'
 import { vollstaendigeHaltungen } from '../supabase/functions/_shared/haltung.ts'
 import { pruefeDatenordner } from './katalog-laden.ts'
 
@@ -200,10 +201,14 @@ export function ermittleBestand(k: Katalog): Bestand {
   const oeffLandAbdeckung = oeffAbdeckung.filter((a) => !!a.land)
   const testLandAbdeckung = testAbdeckung.filter((a) => !!a.land)
 
-  const zaehleVollstaendigeThemen = (themenIds: number[], liste: { thema_id: number; partei_id: number }[], ziel: number) =>
-    ziel > 0
-      ? themenIds.filter((tid) => new Set(liste.filter((a) => a.thema_id === tid).map((a) => a.partei_id)).size >= ziel).length
-      : 0
+  const zaehleVollstaendigeThemen = (themenIds: number[], liste: ReturnType<typeof spielbareAbdeckung>, ziel: number) => {
+    if (!ziel) return 0
+    const vollstaendig = liste.filter((a) => vollstaendigDurchsucht(a, k.ursachen))
+    return themenIds.filter((tid) => {
+      const ids = vollstaendig.filter((a) => a.thema_id === tid).map((a) => a.partei_id)
+      return new Set(ids).size >= ziel
+    }).length
+  }
 
   const alleThemenIds = k.themen.map((t) => t.id)
   const landesThemenListe = [...landesThemenIds]
@@ -295,6 +300,11 @@ export function ermittleBestand(k: Katalog): Bestand {
   ).length
 
   // Haltungen
+  // Im Spiel erscheint eine Karte erst, wenn zu jeder Partei eine Position vorliegt.
+  const spielbareIds = (daten: typeof oeffHaltungen) =>
+    new Set(vollstaendigeHaltungen(daten.haltungen, daten.positionen, k.parteien).map((h) => h.id))
+  const oeffKarten = spielbareIds(oeffHaltungen)
+  const testKarten = spielbareIds(testHaltungen)
   const allePositionen = k.haltungen.flatMap((h) => h.positionen)
   let vollstaendigErfasstHaltungen = 0
   let teilweiseErfasstHaltungen = 0
@@ -306,7 +316,7 @@ export function ermittleBestand(k: Katalog): Bestand {
     else ohnePositionenHaltungen++
   }
 
-  // Jüngstes Datum im Katalog
+  // Stand der Programmeinträge und Freigaben, unabhängig von später ergänzten Ursachen.
   const datenStempel = [
     ...aktuelleAbdeckung.map((a) => a.stand),
     ...aktuelleMassnahmen.map((m) => m.stand),
@@ -395,13 +405,13 @@ export function ermittleBestand(k: Katalog): Bestand {
       positionenMoeglich: k.haltungen.length * parteien,
       positionenErfasst: allePositionen.length,
       positionenGeprueft: allePositionen.filter((p) => p.geprueft).length,
-      positionenOeffentlichSpielbar: oeffHaltungen.positionen.length,
-      positionenTestphaseKiEntwurf: testHaltungen.positionen.filter((p) => p.ki_entwurf).length,
+      positionenOeffentlichSpielbar: oeffHaltungen.positionen.filter((p) => oeffKarten.has(p.haltung_id)).length,
+      positionenTestphaseKiEntwurf: testHaltungen.positionen.filter((p) => p.ki_entwurf && testKarten.has(p.haltung_id)).length,
       vollstaendigErfasst: vollstaendigErfasstHaltungen,
       teilweiseErfasst: teilweiseErfasstHaltungen,
       ohnePositionen: ohnePositionenHaltungen,
-      oeffentlichSpielbar: vollstaendigeHaltungen(oeffHaltungen.haltungen, oeffHaltungen.positionen, k.parteien).length,
-      testphaseSpielbar: vollstaendigeHaltungen(testHaltungen.haltungen, testHaltungen.positionen, k.parteien).length,
+      oeffentlichSpielbar: oeffKarten.size,
+      testphaseSpielbar: testKarten.size,
     },
   }
 }
@@ -413,7 +423,7 @@ export function formatiereBestandMarkdown(b: Bestand): string {
   const zeilen: string[] = [
     `# Bestandsübersicht Datenkatalog${b.fiktiv ? ' (FIKTIVE DATEN)' : ''}`,
     '',
-    `- Jüngster Datenstand in \`daten/\`: ${b.letzterStand ?? 'unbekannt'}`,
+    `- Jüngster Stand der Programmeinträge und Freigaben: ${b.letzterStand ?? 'unbekannt'}`,
     `- Parteien & Programme: ${z(b.parteien)} Parteien (${z(b.bundesprogramme)} Bundesprogramme), ${z(b.laender)} Bundesländer (${z(b.landesprogrammeAktuell)} aktuelle Landesprogramme${b.landesprogrammeKeinProgramm ? `, ${z(b.landesprogrammeKeinProgramm)} ohne Programm` : ''})`,
     '',
     '## 1. Kernbestand (erfasst vs. Prüfstatus)',

@@ -15,14 +15,14 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Einordnungen und 
 > npm run daten:bestand -- --json  # strukturierte JSON-Ausgabe
 > ```
 
-**Stand:** 16. 12. 2026 (jüngster Datenstand in `daten/`: `2026-10-23`, geprüft mit `npm run daten:bestand`).
+**Stand:** 20. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-10-23`, geprüft mit `npm run daten:bestand`).
 **Grundlage:** 7 Parteien (7 Bundesprogramme zur BTW 2025) und 3 Bundesländer (21 aktuelle Landesprogramme: BE, MV, ST zu den Landtagswahlen 2026).
 
 **Abdeckung und Prüfstatus sind getrennt:** *Erfasst* bedeutet, dass die Einträge im Repository vorliegen. *Fachlich geprüft* bzw. *öffentlich spielbar* sind Einträge erst nach unabhängiger Prüfung (`geprueft: true` bzw. `bewertung.anzahl >= 2` + Belegprüfung). In der geschlossenen Testphase und in der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) sind zusätzlich gekennzeichnete **KI-Entwürfe** spielbar (mit deutlichem Hinweis am Ergebnis).
 
 | Bereich | Erfasst | Fachlich geprüft | Öffentlich spielbar | Testphase / Beta (KI-Entwurf) |
 | --- | ---: | ---: | ---: | ---: |
-| Themen (alle Bundesprogramme) | 45 (45 vollst.) | 0 | 0 | 45 |
+| Themen (alle Bundesprogramme) | 45 (44 vollst.) | 0 | 0 | 44 |
 | Ursachen (Bund / Land) | 190 (116 / 74) | – | – | – |
 | Instrumente (Bund / Land) | 814 (399 / 415) | 0 | 0 | 814 |
 | Einzelmaßnahmen (Bund / Land) | 796 (553 / 243) | 0 | 0 | 796 |
@@ -31,6 +31,8 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Einordnungen und 
 | Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.610 | – | – | – |
 | Haltungen (alle Parteien / ohne Positionen) | 37 (25 vollst., 12 ohne Pos.) | 2 | 2 | 23 |
 | Haltungspositionen (Bund) | 175 / 259 | 14 | 14 | 161 |
+
+Ein Thema zählt als vollständig, wenn alle aktuellen Programme der jeweiligen Ebene nach allen relevanten Ursachen durchsucht wurden. Die Abdeckung unten zählt auch teilweise durchsuchte Programme. Für „Steuern und Abgaben“ sind alle sieben Bundesprogramme erfasst. Die nachträglich ergänzte Ursache 4204 zur Besteuerung von Zinsen ist in allen sieben noch offen.
 
 **Abdeckung Bund vs. Länder (laufende Wahlperiode):**
 

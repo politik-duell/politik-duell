@@ -5,6 +5,7 @@
 import type { Daten } from '../data/quelle'
 import type { Ebene, Evidenz } from '../data/types'
 import { vollstaendigeHaltungen } from '../../supabase/functions/_shared/haltung.ts'
+import { vollstaendigDurchsucht } from './abdeckung'
 import { findeAbdeckung } from './bewertung'
 import { forderungErfassung } from './forderung'
 
@@ -85,7 +86,7 @@ export interface Fortschritt {
 
 /**
  * Fortschritt der Erfassung je Art. Vollständig heißt jeweils: Für alle Parteien liegt eine Auswertung vor –
- * Themen: alle Bundesprogramme ausgewertet (sonst wird die Runde nicht gewertet); Forderungen (Lösungswege):
+ * Themen: alle Bundesprogramme für alle Ursachen ausgewertet; Forderungen (Lösungswege):
  * keine Partei mehr „noch nicht erfasst“ auf der Forderungskarte; Haltungen: Positionen aller Parteien (Karte im Spiel).
  */
 export function fortschritt(daten: Daten): { themen: Fortschritt; forderungen: Fortschritt; haltungen: Fortschritt } {
@@ -96,7 +97,11 @@ export function fortschritt(daten: Daten): { themen: Fortschritt; forderungen: F
   })
   const art = (vollstaendig: boolean, begonnen: boolean) => (vollstaendig ? 'vollstaendig' : begonnen ? 'begonnen' : 'offen')
   return {
-    themen: zaehle(themenStand(daten).map((t) => art(t.zaehlung.offen === 0, t.zaehlung.offen < t.parteien.length))),
+    themen: zaehle(daten.themen.map((t) => {
+      const eintraege = daten.parteien.map((p) => findeAbdeckung(daten.abdeckung, p.id, t.id))
+      const fertig = eintraege.length > 0 && eintraege.every((a) => a && vollstaendigDurchsucht(a, daten.ursachen))
+      return art(fertig, eintraege.some(Boolean))
+    })),
     forderungen: zaehle(daten.instrumente.map((i) => forderungErfassung(daten, i))),
     haltungen: zaehle(haltungStand(daten).map((h) => art(h.vollstaendig, h.positionen + h.positionenEntwurf > 0))),
   }
