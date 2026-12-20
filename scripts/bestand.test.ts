@@ -364,3 +364,26 @@ describe('ermittleBestand', () => {
     expect(md).toContain('Testphase / Beta (KI-Entwurf)')
   })
 })
+
+it('unterscheidet erfasste Programme von vollständig durchsuchten Themen', () => {
+  const k = beispielKatalog()
+  const eintrag = k.abdeckung.find((a) => !a.land && a.thema_id === 1)!
+  eintrag.durchsucht_fuer = [101]
+  const b = ermittleBestand(k)
+  expect(b.abdeckung.bund.erfasst).toBe(4)
+  expect(b.themen.bundVollstaendigErfasst).toBe(1)
+  expect(b.themen.bundOeffentlichVollstaendig).toBe(0)
+  expect(b.themen.bundTestphaseVollstaendig).toBe(0)
+  expect(b.abdeckung.jeLand[0].themenVollstaendigErfasst).toBe(1)
+})
+
+it('zählt einzelne Positionen ohne vollständige Haltungskarte nicht als spielbar', () => {
+  const k = beispielKatalog()
+  k.haltungen[0].positionen.pop()
+  k.haltungen[1].positionen.pop()
+  const { haltungen } = ermittleBestand(k)
+  expect(haltungen.positionenErfasst).toBe(2)
+  expect(haltungen.positionenGeprueft).toBe(1)
+  expect(haltungen.positionenOeffentlichSpielbar).toBe(0)
+  expect(haltungen.positionenTestphaseKiEntwurf).toBe(0)
+})
