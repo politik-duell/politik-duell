@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useDaten } from '../data/kontext'
 import { analysiere, AnalyseFehler, type Daten } from '../data/quelle'
 import type { AnalyseAntwort, Nachricht, Seite } from '../data/types'
@@ -159,6 +159,13 @@ export function Runde({
   spieler: [Spieler, Spieler]
   onErgebnis: (r: RundenErgebnis) => void
 }) {
+  // Nach einem Neustart gehört selbst eine neue erste Runde nicht mehr zu dieser Anfrage.
+  const aktiv = useRef(true)
+  useEffect(() => {
+    aktiv.current = true
+    return () => { aktiv.current = false }
+  }, [])
+
   const [verlauf, setVerlauf] = useState<Nachricht[]>([])
   /**
    * Gespräch des letzten Versuchs, der noch nicht abgeschlossen wurde (Haltung, Forderung, Grenze): bleibt oben stehen,
@@ -300,6 +307,7 @@ export function Runde({
       setDenkt(false)
     }
 
+    if (!aktiv.current) return
     const schritt = entscheideDirektAbschluss(analyse, daten, laender, {
       forderung: forderungAlt,
       haltung: haltungAlt,
