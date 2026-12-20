@@ -36,7 +36,7 @@ export interface AuswahlAnfrage {
   ursachenIds: number[]
   /** Gewähltes Bundesland (Kürzel wie „BE“) oder null (dann zählen überall die Bundesprogramme). */
   land: string | null
-  /** Optional: Auswahl auf bestimmte Parteien eingrenzen (leer/fehlend = alle Parteien im Katalog). */
+  /** Optional: Auswahl auf bestimmte Parteien eingrenzen (fehlend = alle, leere Liste = keine). */
   parteiIds?: readonly number[]
 }
 
@@ -229,7 +229,7 @@ interface ParteiAbdeckungPruefung {
   erfassteUrsachenJeLand: Map<string | null, Set<number>>
 }
 
-/** Bereinigt Ursachen-IDs: eindeutig, in Eingabereihenfolge, ohne fremde Themen-Ursachen. */
+/** Bereinigt Ursachen-IDs: eindeutig, in Eingabereihenfolge, nur bekannte Ursachen des Themas. */
 function normalisiereUrsachen(daten: AuswahlDaten, themaId: number, ursachenIds: readonly number[]): number[] {
   const nachId = new Map(daten.ursachen.map((u) => [u.id, u]))
   const gesehen = new Set<number>()
@@ -237,7 +237,7 @@ function normalisiereUrsachen(daten: AuswahlDaten, themaId: number, ursachenIds:
   for (const id of ursachenIds) {
     if (gesehen.has(id)) continue
     const u = nachId.get(id)
-    if (u && u.thema_id !== themaId) continue
+    if (u?.thema_id !== themaId) continue
     gesehen.add(id)
     ergebnis.push(id)
   }
@@ -563,9 +563,14 @@ export function waehleParteienDuell(
 
   // Gemeinsame Instrumente beider Seiten (bei gleichem Bundesland bzw. gleicher Ebene je Weg).
   const gemeinsameLand = landA === landB ? landA : null
+  // Bei verschiedenen Ländern sind nur Bundesursachen auf beiden Seiten vergleichbar.
+  // Der Überblick über andere Parteien bleibt dann wie bisher auf Bundesprogramme beschränkt.
+  const gemeinsameUrsachen = landA === landB
+    ? anfrage.ursachenIds
+    : anfrage.ursachenIds.filter((id) => daten.ursachen.find((u) => u.id === id)?.ebene !== 'land')
   const duellWegeGebuendelt = passendeLoesungswege(
     daten,
-    { themaId: anfrage.themaId, ursachenIds: anfrage.ursachenIds, land: gemeinsameLand, parteiIds: [parteiAId, parteiBId] },
+    { themaId: anfrage.themaId, ursachenIds: gemeinsameUrsachen, land: gemeinsameLand, parteiIds: [parteiAId, parteiBId] },
     { festeReihenfolge: true },
   )
   const gemeinsameWege = duellWegeGebuendelt.filter(
