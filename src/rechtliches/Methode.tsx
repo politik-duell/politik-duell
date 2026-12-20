@@ -221,9 +221,8 @@ export function Methode() {
         <li>
           <strong>Zwei Modi, freie Dauer:</strong> Im <em>Parteien-Duell</em> wählt ihr vorab zwei Parteien und
           vergleicht ihre Lösungswege direkt mit Belegen. Im <em>Blind-Duell</em> startet ihr ohne Parteiwahl: Ihr
-          vergleicht zwei unterschiedliche Lösungswege erst ohne Parteinamen, gebt verdeckt eure Einschätzung ab und
-          deckt danach auf, welche Parteien dahinterstehen. Ihr spielt ein einzelnes Thema oder so viele ihr wollt –
-          ohne Pflicht zu fünf Runden.
+          seht bis zu zwei unterschiedliche Lösungswege ohne Parteinamen. Ihr könnt verdeckt abstimmen oder direkt
+          auflösen. Ihr spielt ein einzelnes Thema oder so viele ihr wollt.
         </li>
         <li>
           <strong>Punktefreie, faire Auswahl:</strong> Gefiltert wird nach bestätigtem Thema, bestätigten Ursachen und
@@ -234,14 +233,15 @@ export function Methode() {
         </li>
         <li>
           <strong>Gemeinsame Lösungswege sichtbar machen:</strong> Schlagen mehrere Parteien denselben Lösungsweg vor,
-          bündeln wir ihn über das gemeinsame Instrument – so werden Gemeinsamkeiten sofort erkennbar, während
-          parteispezifische Beschreibungen, Zitate und Quellen erhalten bleiben.
+          bündeln wir ihre Vorschläge. Im Blind-Duell zählt jede bestätigte Ursache, die mindestens einer dieser
+          Vorschläge aufgreift, genau einmal. Welche Ausgestaltung die einzelne Partei vorsieht, zeigen wir mit
+          Zitaten und Quellen nach der Auflösung.
         </li>
         <li>
           <strong>Eigene Einschätzung statt automatischer Sieger:</strong> Es gibt keine Punktzahlen, keine Balken,
           keine Rundensieger und keine Gleichstandsregeln. Beide Personen wählen am selben Gerät nacheinander verdeckt,
-          welcher Weg sie überzeugt – und sehen danach das Ergebnis gemeinsam. Die Einschätzung ist freiwillig und
-          blockiert das Weitergehen nicht.
+          welcher Weg sie überzeugt. Erst wenn beide gewählt haben, seht ihr die beiden Stimmen. Eine einzelne Stimme
+          bleibt auch im Rückblick verdeckt. Ihr könnt jederzeit ohne Einschätzung weiterspielen oder aufhören.
         </li>
         <li>
           <strong>Mehrere Ursachen und Symptomgruppen:</strong> Du kannst bis zu drei Ursachen bestätigen. Manche

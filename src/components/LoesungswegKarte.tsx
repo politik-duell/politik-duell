@@ -129,7 +129,7 @@ export function LoesungswegKarte({
                   </>
                 )}
                 {einordnung.evidenz && einordnung.beleg_studie_url && ' · '}
-                {einordnung.beleg_studie_url && <StudienLink url={einordnung.beleg_studie_url} />}
+                {einordnung.beleg_studie_url && <StudienLink url={einordnung.beleg_studie_url} verdeckt={verdeckt} />}
               </p>
             )}
 
