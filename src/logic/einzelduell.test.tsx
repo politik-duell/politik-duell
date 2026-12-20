@@ -385,3 +385,12 @@ describe('Fehlende Daten im Einzelduell (#161)', () => {
     expect(forderungHtml).toContain('Beenden')
   })
 })
+
+it('ignoriert verspätete Analyseergebnisse nach einem Neustart oder Abschluss', () => {
+  const spieler = spielerPaar(MOCK_DATEN, 1, 2)
+  const ergebnis = erstelleRundenErgebnis(problemAnalyse(2, [201]), 1, spieler, MOCK_DATEN)
+  const start = spielZuruecksetzen('start')
+  expect(rundeAbschliessen(start, ergebnis)).toBe(start)
+  const fertig = rundeAbschliessen({ ...anfangsZustand('runde'), spieler }, ergebnis)
+  expect(rundeAbschliessen(fertig, ergebnis)).toBe(fertig)
+})

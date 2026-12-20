@@ -71,7 +71,9 @@ export function landAktualisieren(zustand: SpielZustand, land: string | null): S
 
 /** Schließt ein einzelnes Anliegen (Problem, Forderung oder Haltung) mit direktem Übergang in die Auflösung ab. */
 export function rundeAbschliessen(zustand: SpielZustand, ergebnis: RundenErgebnis): SpielZustand {
-  return { ...zustand, runden: [...zustand.runden, ergebnis], phase: 'aufloesung' }
+  if (zustand.phase !== 'runde') return zustand
+  const runde = zustand.modus === 'blind' ? { ...ergebnis, land: aktivesLand(zustand) } : ergebnis
+  return { ...zustand, runden: [...zustand.runden, runde], phase: 'aufloesung' }
 }
 
 /**
@@ -99,7 +101,11 @@ export function blindAufloesen(zustand: SpielZustand): SpielZustand {
   if (!zustand.runden.length) return zustand
   return {
     ...zustand,
-    runden: zustand.runden.map((r, i) => (i === zustand.runden.length - 1 ? { ...r, blindAufgeloest: true } : r)),
+    runden: zustand.runden.map((r, i) => {
+      if (i !== zustand.runden.length - 1 || r.modus !== 'blind' || r.blindAufgeloest) return r
+      // Eine einzelne Stimme bleibt auch beim Überspringen geheim.
+      return { ...r, blindAufgeloest: true, eigeneEinschaetzung: [null, null] }
+    }),
   }
 }
 
@@ -141,6 +147,8 @@ export interface EinschaetzungOption {
 }
 
 export interface RundenErgebnis {
+  /** Bundesland beim Abschluss im Blind-Duell. Ein späterer Wechsel ändert den Rückblick nicht. */
+  land?: string | null
   nr: number
   /** Spielmodus der Runde; fehlt er bei älteren Testdaten, gilt `parteien`. */
   modus?: SpielModus

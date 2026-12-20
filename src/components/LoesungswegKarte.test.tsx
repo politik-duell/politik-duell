@@ -489,3 +489,14 @@ describe('Lange Texte, Tastaturbedienung und schmaler Bildschirm (#163)', () => 
     expect(html).not.toMatch(/\/3|Punkte|duell-balken|Gleichstand/i)
   })
 })
+
+it('zeigt eine Studien-URL mit Parteinamen erst nach der Auflösung', () => {
+  const weg = beispielWeg()
+  // Wie beim Jugendstrafrecht (Instrument 7641) ist bereits der Link selbst verräterisch.
+  const url = 'https://example.org/stellungnahme-zur-forderung-durch-cdu-generalsekretaer'
+  weg.einordnung.beleg_studie_url = url
+  const vorher = renderMitDaten(<LoesungswegKarte weg={weg} verdeckt />)
+  expect(vorher).not.toContain('cdu')
+  expect(vorher).toContain('Studienlink nach der Auflösung')
+  expect(renderMitDaten(<LoesungswegKarte weg={weg} />)).toContain(url)
+})
