@@ -544,3 +544,22 @@ describe('Pilot Miete (echte Daten aus daten/themen/02-miete.json)', () => {
     expect(geaendert.alleWege.map((w) => w.schluessel)).toEqual(vorher.alleWege.map((w) => w.schluessel))
   })
 })
+
+describe('Grenzen der bestätigten Auswahl', () => {
+  it('ignoriert unbekannte IDs auch bei der Prüfung der Programmabdeckung', () => {
+    const anfrage = { themaId: 2, ursachenIds: [206, 999], land: 'BE', parteiId: 1 }
+    const seite = waehleFuerPartei(basisDaten(), anfrage)
+    expect(seite.programme.map((p) => p.land)).toEqual(['BE'])
+  })
+
+  it('zeigt bei verschiedenen Ländern keinen gemeinsamen Weg aus nicht gewählten Bundesprogrammen', () => {
+    const daten = basisDaten({
+      massnahmen: BASIS_MASSNAHMEN.map((m) => m.id === 1002 ? { ...m, ursachen_ids: [201, 206] } : m),
+    })
+    const anfrage = { themaId: 2, land: ['ST', 'BE'], parteiIds: [1, 2] } as const
+    const duell = waehleParteienDuell(daten, { ...anfrage, ursachenIds: [206] })
+    expect(duell.gemeinsameWege).toEqual([])
+    const gemischt = waehleParteienDuell(daten, { ...anfrage, ursachenIds: [201, 206] })
+    expect(gemischt.gemeinsameWege.map((w) => w.ursachen_ids)).toEqual([[201]])
+  })
+})
