@@ -142,7 +142,7 @@ export function EigeneEinschaetzung({
               )}
             </div>
 
-            <fieldset className="einschaetzung-optionen">
+            <fieldset key={dran} className="einschaetzung-optionen">
               <legend>{frageText(spielerNamen[dran])}</legend>
               <div className="einschaetzung-knoepfe">
                 {liste.map((opt) => (

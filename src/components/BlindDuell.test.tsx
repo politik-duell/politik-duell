@@ -664,3 +664,29 @@ describe('Blind-Duell bei reinen Haltungen und direkten Forderungen (#165)', () 
     for (const p of MOCK_DATEN.parteien) expect(htmlNachher).toContain(p.kurzname)
   })
 })
+
+it('verwirft eine einzelne verdeckte Stimme bei direkter Auflösung, egal wer beginnt', () => {
+  const runde = erstelleBlindRundenErgebnis(beispielAnalyse(), 1, null, MOCK_DATEN)
+  const start = rundeAbschliessen(spielStarten('blind'), runde)
+  for (const wahl of [['a', null], [null, 'b']] as RundenEinschaetzung[]) {
+    const direkt = blindAufloesen(einschaetzungAktualisieren(start, wahl))
+    expect(direkt.runden[0].blindAufgeloest).toBe(true)
+    expect(direkt.runden[0].eigeneEinschaetzung).toEqual([null, null])
+  }
+  const beide = einschaetzungAktualisieren(start, ['a', 'b'])
+  expect(blindAufloesen(beide).runden[0].eigeneEinschaetzung).toEqual(['a', 'b'])
+})
+
+it('erhält bei einem Landeswechsel die ursprünglichen Programme der Forderung im Rückblick', () => {
+  const daten: Daten = {
+    ...MOCK_DATEN,
+    laender: [{ id: 'ST', name: 'Sachsen-Anhalt', letzte_wahl: '2026-09-06' }],
+    instrumente: MOCK_DATEN.instrumente.map((i) => i.id === 90 ? { ...i, ebene: 'land' } : i),
+  }
+  const forderung = erstelleForderungsErgebnis(90, 1, null, daten, { land: 'ST' })
+  const erste = rundeAbschliessen(landAktualisieren(spielStarten('blind'), 'ST'), forderung)
+  const zweite = landAktualisieren(naechstesThema(erste), null)
+  const ende = rundeAbschliessen(zweite, erstelleBlindRundenErgebnis(beispielAnalyse(), 2, null, daten))
+  const html = renderMitDaten(<Ende modus="blind" spieler={null} runden={ende.runden} onNeu={() => {}} />, daten)
+  expect(html).toContain('Landeswahlprogramme Sachsen-Anhalt')
+})

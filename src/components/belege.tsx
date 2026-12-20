@@ -159,7 +159,15 @@ export function ProgrammLink({ url, land = false }: { url: string; land?: boolea
 }
 
 /** Link auf eine unabhängige Studie – parteineutral, auch vor der Auflösung im Blind-Duell nutzbar. */
-export function StudienLink({ url, label = 'Unabhängige Studie' }: { url: string; label?: string }) {
+export function StudienLink({ url, label = 'Unabhängige Studie', verdeckt = false }: {
+  url: string
+  label?: string
+  verdeckt?: boolean
+}) {
+  // Auch eine unabhängige Quelle kann im Link eine Partei nennen (z. B. Instrument 7641).
+  if (verdeckt && /\b(cdu|csu|spd|afd|fdp|bsw|gr[üu]e?nen?|linke|volt)\b/i.test(url)) {
+    return <span>Studienlink nach der Auflösung</span>
+  }
   return (
     <span className="belege">
       <a href={url} target="_blank" rel="noopener noreferrer">
