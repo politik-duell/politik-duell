@@ -5,7 +5,6 @@ import { haltungskarte } from '../logic/haltung'
 import {
   blindForderungOptionen,
   blindOptionen,
-  einschaetzungText,
   haltungOptionen,
   STANDARD_SPIELER_NAMEN,
   type EinschaetzungOptionen,
@@ -87,15 +86,6 @@ function BlindEntscheidungen({
         hinweis="Eure unabhängigen Entscheidungen vor der Auflösung:"
         erlaubeReset={false}
       />
-    )
-  }
-  if (wahlA !== null || wahlB !== null) {
-    const person = wahlA !== null ? STANDARD_SPIELER_NAMEN[0] : STANDARD_SPIELER_NAMEN[1]
-    const wahl = (wahlA ?? wahlB)!
-    return (
-      <p className="hinweis blind-ohne-wahl" role="note">
-        Direkt aufgelöst · {person}: <strong>{einschaetzungText(wahl, optionen)}</strong>.
-      </p>
     )
   }
   return (
@@ -522,7 +512,7 @@ function BlindForderungAnsicht({
                   </p>
                 )}
                 {instrument.begruendung && <p className="massnahme-begruendung weg-begruendung">{instrument.begruendung}</p>}
-                {instrument.beleg_studie_url && <StudienLink url={instrument.beleg_studie_url} />}
+                {instrument.beleg_studie_url && <StudienLink url={instrument.beleg_studie_url} verdeckt />}
                 <Folgen hinweise={instrument.nebenwirkungen} />
               </div>
             </details>
