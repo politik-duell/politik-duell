@@ -107,7 +107,7 @@ export function Ende({
             const art = r.art ?? 'problem'
             const optionen = rundeOptionen(r)
             const [wahlA, wahlB] = r.eigeneEinschaetzung
-            const hatEinschaetzung = wahlA !== null || wahlB !== null
+            const beideGewaehlt = wahlA !== null && wahlB !== null
             const forderungInfo =
               art === 'forderung' && r.forderung ? forderungskarte(daten, r.forderung.instrument_id, laender) : null
             const haltungInfo = art === 'haltung' && r.haltung ? haltungskarte(daten, r.haltung.haltung_id) : null
@@ -221,17 +221,17 @@ export function Ende({
                     Gemeinsamer Ansatz: {r.auswahl.gemeinsameWege.map((w) => w.titel).join(', ')}
                   </p>
                 )}
-                {hatEinschaetzung && (
+                {beideGewaehlt && (
                   <div className="zf-einschaetzung">
                     <span className="zf-einschaetzung-titel">Eure Einschätzung:</span>{' '}
                     <span>
                       {spielerNamen[0]}:{' '}
-                      <strong>{wahlA ? einschaetzungText(wahlA, optionen) : 'keine Angabe'}</strong>
+                      <strong>{einschaetzungText(wahlA, optionen)}</strong>
                     </span>
                     {' · '}
                     <span>
                       {spielerNamen[1]}:{' '}
-                      <strong>{wahlB ? einschaetzungText(wahlB, optionen) : 'keine Angabe'}</strong>
+                      <strong>{einschaetzungText(wahlB, optionen)}</strong>
                     </span>
                   </div>
                 )}
