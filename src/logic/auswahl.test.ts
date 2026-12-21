@@ -243,7 +243,7 @@ describe('identische Wege (instrument) und Einzelmaßnahmen', () => {
     })
   })
 
-  it('macht im Parteien-Duell gemeinsame Wege beider Parteien sichtbar und stellt weitere Parteien wertungsfrei bereit', () => {
+  it('macht im Parteien-Duell gemeinsame Wege beider Parteien sichtbar und wählt den Hauptweg nach Punkten', () => {
     const duell = waehleParteienDuell(
       basisDaten(),
       { parteiIds: [1, 2], themaId: 2, ursachenIds: [201, 202], land: null },
@@ -251,9 +251,10 @@ describe('identische Wege (instrument) und Einzelmaßnahmen', () => {
     )
     expect(duell.gemeinsameWege.map((w) => w.id)).toEqual([900])
     expect(duell.gemeinsameWege[0].beitraege.map((b) => b.partei.id)).toEqual([1, 2])
-    // Alpha hat 3 passende Wege (M1005 mit 2 Ursachen als Hauptweg, plus I900 und M1003 unter weitereWege)
-    expect(duell.seiten[0].hauptweg?.id).toBe(1005)
-    expect(duell.seiten[0].weitereWege.map((w) => w.id).sort((a, b) => a - b)).toEqual([900, 1003])
+    // Alpha hat 3 passende Wege: M1003 (3×3 = 9 Punkte) als Hauptweg, dann I900 (1 Punkt) und M1005 (0×0, 2 Ursachen).
+    expect(duell.seiten[0].hauptweg?.id).toBe(1003)
+    expect(duell.seiten[0].hauptweg?.punkteSumme).toBe(9)
+    expect(duell.seiten[0].weitereWege.map((w) => w.id)).toEqual([900, 1005])
     // Gamma hat keine Maßnahme zum Thema → weitereParteienWege leer
     expect(duell.weitereParteienWege).toEqual([])
   })
@@ -355,21 +356,30 @@ describe('Bund- und Land-Zuständigkeit', () => {
 })
 
 // ---------------------------------------------------------------------------
-// 4. Punktefreie Sortierung, Punkt-Unabhängigkeit & fairer Tie-Breaker
+// 4. Sortierung nach Punkten & fairer Tie-Breaker
 // ---------------------------------------------------------------------------
 
-describe('punktefreie Sortierung und fairer Tie-Breaker', () => {
-  it('sortiert primär streng nach Anzahl abgedeckter Ursachen – auch wenn die Maßnahme 0×0 hat', () => {
-    // M1005 hat wirksamkeit=0, umsetzbarkeit=0, deckt aber [201, 202] (2 Ursachen); M1003 hat 3×3, deckt nur [202] (1 Ursache).
+describe('Sortierung nach Punkten und fairer Tie-Breaker', () => {
+  it('sortiert primär nach Punktesumme – mehr Ursachen helfen einem Weg mit 0×0 nicht', () => {
+    // M1005 hat wirksamkeit=0, umsetzbarkeit=0, deckt aber [201, 202]; M1003 hat 3×3 und deckt nur [202].
     const res = waehleFuerPartei(basisDaten(), { parteiId: 1, themaId: 2, ursachenIds: [201, 202], land: null }, { seed: 'test-prim' })
-    expect(res.hauptweg?.id).toBe(1005)
-    expect(res.hauptweg?.abdeckung_anzahl).toBe(2)
-    expect(res.weitereWege.every((w) => w.abdeckung_anzahl === 1)).toBe(true)
+    expect(res.hauptweg?.id).toBe(1003)
+    expect(res.hauptweg?.punkte).toBe(9)
+    expect(res.weitereWege.map((w) => [w.id, w.punkteSumme])).toEqual([
+      [900, 1],
+      [1005, 0],
+    ])
   })
 
-  it('ist vollständig invariant gegenüber Änderungen an wirksamkeit und umsetzbarkeit', () => {
+  it('rechnet Punkte wie bewertung.ts (Wirksamkeit × Umsetzbarkeit je Ursache) und dreht mit den Bewertungen die Reihenfolge', () => {
     const anfrage = { themaId: 2, ursachenIds: [201, 202], land: null }
-    const original = passendeLoesungswege(basisDaten(), anfrage, { seed: 'invarianz-42' })
+    const original = passendeLoesungswege(basisDaten(), anfrage, { seed: 'punkte-42' })
+    expect(original.map((w) => [w.schluessel, w.punkteSumme])).toEqual([
+      ['m1003', 9],
+      ['m1004', 4],
+      ['i900', 1],
+      ['m1005', 0],
+    ])
     const invertiert = passendeLoesungswege(
       basisDaten({
         massnahmen: BASIS_MASSNAHMEN.map((m) => ({
@@ -379,18 +389,18 @@ describe('punktefreie Sortierung und fairer Tie-Breaker', () => {
         })),
       }),
       anfrage,
-      { seed: 'invarianz-42' },
+      { seed: 'punkte-42' },
     )
-    const alleNull = passendeLoesungswege(
-      basisDaten({
-        massnahmen: BASIS_MASSNAHMEN.map((m) => ({ ...m, wirksamkeit: 0, umsetzbarkeit: 0 })),
-      }),
-      anfrage,
-      { seed: 'invarianz-42' },
-    )
-
-    expect(invertiert.map((w) => w.schluessel)).toEqual(original.map((w) => w.schluessel))
-    expect(alleNull.map((w) => w.schluessel)).toEqual(original.map((w) => w.schluessel))
+    // M1005: 3 × 3 = 9 je Ursache, 2 Ursachen = 18.
+    const m1005 = invertiert.find((w) => w.schluessel === 'm1005')!
+    expect(m1005.wirksamkeitGezaehlt).toBe(3)
+    expect(m1005.punkteJeUrsache).toEqual({ 201: 9, 202: 9 })
+    expect(invertiert.map((w) => [w.schluessel, w.punkteSumme])).toEqual([
+      ['m1005', 18],
+      ['i900', 4],
+      ['m1004', 1],
+      ['m1003', 0],
+    ])
   })
 
   it('liefert bei gleichem Seed 100 % deterministische Ergebnisse unabhängig von der Eingangsreihenfolge', () => {
@@ -404,12 +414,13 @@ describe('punktefreie Sortierung und fairer Tie-Breaker', () => {
     expect(rueckwaerts.map((w) => w.schluessel)).toEqual(vorwaerts.map((w) => w.schluessel))
   })
 
-  it('verteilt gleichrangige Lösungswege über verschiedene Seeds fair (keine ID- oder Parteibevorzugung)', () => {
-    // Bei Ursache 202 liegen drei Wege gleichauf (je abdeckung_anzahl = 1): m1003, m1004, m1005.
+  it('verteilt Lösungswege mit gleichen Punkten über verschiedene Seeds fair (keine ID- oder Parteibevorzugung)', () => {
+    // Mit überall 2 × 2 liegen bei Ursache 202 drei Wege gleichauf (je 4 Punkte, je 1 Ursache): m1003, m1004, m1005.
+    const gleich = basisDaten({ massnahmen: BASIS_MASSNAHMEN.map((m) => ({ ...m, wirksamkeit: 2, umsetzbarkeit: 2 })) })
     const zaehler = new Map<string, number>()
     const durchlaeufe = 600
     for (let s = 0; s < durchlaeufe; s++) {
-      const erster = passendeLoesungswege(basisDaten(), { themaId: 2, ursachenIds: [202], land: null }, { seed: `duell-${s}` })[0]
+      const erster = passendeLoesungswege(gleich, { themaId: 2, ursachenIds: [202], land: null }, { seed: `duell-${s}` })[0]
       zaehler.set(erster.schluessel, (zaehler.get(erster.schluessel) ?? 0) + 1)
     }
     expect([...zaehler.keys()].sort()).toEqual(['m1003', 'm1004', 'm1005'])
@@ -523,25 +534,22 @@ describe('Pilot Miete (echte Daten aus daten/themen/02-miete.json)', () => {
     expect(fdpSt.hauptweg).toBeNull()
   })
 
-  it('wählt im echten Miete-Katalog vollständig punktunabhängig aus', () => {
+  it('zieht im echten Miete-Katalog die zwei Wege mit den meisten Punkten – in zufälliger Reihenfolge', () => {
     const anfrage = { themaId: 2, ursachenIds: [201, 203, 205], land: null }
     const vorher = waehleBlindDuell(mieteDaten, anfrage, { seed: 'miete-pilot' })
-    const geaendert = waehleBlindDuell(
-      {
-        ...mieteDaten,
-        massnahmen: mieteDaten.massnahmen.map((m) => ({
-          ...m,
-          wirksamkeit: (3 - m.wirksamkeit) as Massnahme['wirksamkeit'],
-          umsetzbarkeit: (3 - m.umsetzbarkeit) as Massnahme['umsetzbarkeit'],
-        })),
-      },
-      anfrage,
-      { seed: 'miete-pilot' },
-    )
+    const nochmal = waehleBlindDuell(mieteDaten, anfrage, { seed: 'miete-pilot' })
     expect(vorher.duellWege).toHaveLength(2)
-    // M2001 (CDU) und M2023 (Grüne) decken alle 3 Ursachen [201, 203, 205] ab → müssen beide im Duell stehen!
-    expect(vorher.duellWege.map((w) => w.id).sort((a, b) => a - b)).toEqual([2001, 2023])
-    expect(geaendert.alleWege.map((w) => w.schluessel)).toEqual(vorher.alleWege.map((w) => w.schluessel))
+    expect(nochmal.alleWege.map((w) => w.schluessel)).toEqual(vorher.alleWege.map((w) => w.schluessel))
+    const schwaechsterImDuell = Math.min(...vorher.duellWege.map((w) => w.punkteSumme))
+    expect(vorher.weitereWege.every((w) => w.punkteSumme <= schwaechsterImDuell)).toBe(true)
+    // Weg A ist nicht immer der stärkere: Bei 9 gegen 4 Punkten steht über viele Seeds mal der eine, mal der andere vorne.
+    const ersterWeg = new Set<string>()
+    for (let s = 0; s < 40; s++) {
+      const d = waehleBlindDuell(basisDaten(), { themaId: 2, ursachenIds: [202], land: null }, { seed: `pos-${s}` })
+      expect(d.duellWege.map((w) => w.schluessel).sort()).toEqual(['m1003', 'm1004'])
+      ersterWeg.add(d.duellWege[0].schluessel)
+    }
+    expect(ersterWeg.size).toBe(2)
   })
 })
 

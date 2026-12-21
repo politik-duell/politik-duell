@@ -33,10 +33,10 @@ Abschätzung.
    `analyse` (Supabase, Frankfurt). Diese fragt Mistral AI (Paris) mit festem Katalog, striktem JSON,
    Temperatur 0,1.
 4. Die KI schlägt Typ, Thema und Ursachen (bzw. bekannte Forderung/Haltung) vor; bei Problemen bestätigt
-   die Person die Ursachen. Die Lösungswege wählt die App punktefrei aus der kuratierten Datenbank
-   (`src/logic/auswahl.ts`) – nie die KI; Punkte oder automatische Sieger gibt es im Spiel nicht.
+   die Person die Ursachen. Punkte rechnet die App deterministisch aus der kuratierten Datenbank – nie
+   die KI (`src/logic/bewertung.ts`, Auswahl der Lösungswege `src/logic/auswahl.ts`).
 5. **Nichts aus dem Spiel wird gespeichert** – weder Wortlaut noch Kurzfassung, Thema, Parteien oder
-   eigene Einschätzungen. Der Spielverlauf liegt nur im Arbeitsspeicher des Tabs.
+   Punkte oder Tipps. Der Spielverlauf liegt nur im Arbeitsspeicher des Tabs.
 6. Wer ein Thema vermisst, kann es freiwillig über „Thema vorschlagen“ schicken – ohne KI, nur der selbst
    geschriebene Text und der Zeitpunkt (`themen_vorschlaege`, nur Admins, höchstens 180 Tage).
 7. Rate-Limit über eine zufällige Sitzungsnummer (sessionStorage, Server ≤ 1 Tag; für Vorschläge ein
@@ -68,7 +68,7 @@ Bewertung nach den Maßnahmen in Abschnitt 5.
 | R4 | Unbefugter Zugriff auf `themen_vorschlaege` | gering (RLS, nur Admins) | mittel | gering |
 | R5 | Auswertung der Vorschläge mit einem KI-Werkzeug ohne Vertrag zur Auftragsverarbeitung (O7) | mittel, solange offen | mittel | mittel → O7 |
 | R6 | Jugendliche unter 16 willigen ohne Zustimmung der Eltern ein | mittel | gering (nichts gespeichert) | gering bis mittel |
-| R7 | Fehleinordnung durch die KI führt zu falschem Eindruck über Parteien | mittel | gering für die Person (Auswahl nicht von der KI; keine Punkte/Sieger; Person bestätigt) | gering |
+| R7 | Fehleinordnung durch die KI führt zu falschem Eindruck über Parteien | mittel | gering für die Person (Punkte und Auswahl nicht von der KI; Person bestätigt) | gering |
 | R8 | Server-Logs von Vercel/Supabase (IP) in Verbindung mit Anfragen | gering (keine Verknüpfung durch uns) | mittel | gering |
 
 ## 5. Maßnahmen
@@ -83,7 +83,7 @@ Bewertung nach den Maßnahmen in Abschnitt 5.
 | M6 | RLS: Frontend liest nur; Vorschläge lesen, abhaken, löschen nur Admins | umgesetzt |
 | M7 | Löschung der Vorschläge nach 180 Tagen (Trigger + `pg_cron`) | umgesetzt, `pg_cron` prüfen (O3) |
 | M8 | Datenbank und Edge Functions in Frankfurt, KI bei EU-Anbieter, Training abgeschaltet | umgesetzt |
-| M9 | KI trifft keine Wertungen und wählt keine Lösungswege aus; Bestätigung durch die Person; Methode und Daten offen | umgesetzt |
+| M9 | KI vergibt keine Punkte und wählt keine Lösungswege aus; Bestätigung durch die Person; Methode und Daten offen | umgesetzt |
 | M10 | KI-Kennzeichnung im Spiel (sichtbar und maschinenlesbar, `src/components/KiText.tsx`) | umgesetzt |
 
 ## 6. Offene Punkte vor dem öffentlichen Start

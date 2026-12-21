@@ -152,8 +152,7 @@ function Datenschutz() {
         Wenn du ein Problem eingibst oder einsprichst, schickt die App den Text (im Parteien-Duell zusammen mit den
         beiden gewählten Parteien) an unsere Funktion bei Supabase (Frankfurt). Diese bittet Mistral AI SAS (Paris,
         Frankreich) um eine Einordnung: Ist es ein Problem, eine Forderung oder eine Haltung, und zu welchem Thema
-        gehört es? Die Lösungswege, Belege und fachlichen Einschätzungen stammen nicht von der KI im Gespräch, sondern
-        aus unserem kuratierten Datenkatalog.
+        gehört es? Die Punkte vergibt nicht die KI, sondern unsere feste Bewertungstabelle.
       </p>
       <p>
         Deine Eingaben können politische Meinungen erkennen lassen – das sind besonders geschützte Daten (Art. 9
@@ -168,16 +167,16 @@ function Datenschutz() {
       <p>
         <strong>KI-Kennzeichnung:</strong> Antworten der KI im Gespräch und die Kurzfassung deines Problems sind mit
         „KI“ gekennzeichnet; von der KI formulierte Texte tragen zusätzlich eine maschinenlesbare Markierung
-        (EU-KI-Verordnung, Art. 50). Lösungswege und Belege stammen nie von der KI im Gespräch.
+        (EU-KI-Verordnung, Art. 50). Die Punkte stammen nie von der KI.
       </p>
       <p>
         Mistral verarbeitet den Text als Auftragsverarbeiter nur für die Einordnung und nicht zum Training seiner
         Modelle; nach seinen Bedingungen kann Mistral Anfragen für begrenzte Zeit zur Missbrauchserkennung aufbewahren.
-        Die Antwort der KI geht nur an deinen Browser zurück.
+        Die Antwort der KI und die Punkte gehen nur an deinen Browser zurück.
       </p>
       <p>
         <strong>Was wir speichern:</strong> nichts aus deinen Eingaben. Weder dein Text noch eine Kurzfassung, ein
-        Stichwort, das erkannte Thema, die gewählten Parteien oder deine eigene Einschätzung landen in unserer Datenbank;
+        Stichwort, das erkannte Thema, die gewählten Parteien, Punkte oder eure Tipps landen in unserer Datenbank;
         der Verlauf deines Spiels steht nur im Arbeitsspeicher deines Browsers und ist mit dem Schließen des Tabs weg.
         Dein Name im Spiel verlässt deinen Browser nicht; ein gewähltes Bundesland wird nur für die passende Auswahl der
         Landesprogramme genutzt.
@@ -260,7 +259,7 @@ function Datenschutz() {
       </p>
       <p>
         <strong>Speicherdauer und Löschung:</strong> Wir löschen Einladung und Bewertungen, sobald sie für die
-        Nachvollziehbarkeit der Einschätzungen nicht mehr gebraucht werden, spätestens mit dem Ende des Projekts. Die
+        Nachvollziehbarkeit der Punkte nicht mehr gebraucht werden, spätestens mit dem Ende des Projekts. Die
         Einwilligung lässt sich jederzeit auf der Prüfseite widerrufen („Einwilligung widerrufen und alles löschen“)
         oder per E-Mail. Dann löschen wir alle Bewertungen der Person sofort, auf Wunsch auch die Einladung mit dem
         Namen. Bereits übernommene Mediane enthalten keine personenbezogenen Daten und bleiben bestehen.

@@ -2,6 +2,8 @@
 
 Stand: 16. 12. 2026 · Status: umgesetzt (PR 1–7 für [#161](https://github.com/politik-duell/politik-duell/issues/161)–[#167](https://github.com/politik-duell/politik-duell/issues/167); aktuelle Regeln in [`docs/konzept.md`](konzept.md) und [`docs/methode.md`](methode.md), Bestandszahlen in [`daten/README.md`](../daten/README.md#aktueller-bestand)).
 
+> **Nachtrag 21. 12. 2026 – Punkte wieder eingeführt:** Nach einer Testrunde hat die Betreiberin die punktefreien Teile zurückgenommen. Ohne Punkte war nicht erkennbar, wer gewonnen hat und welcher Weg umsetzbar ist. **Zurückgenommen:** „Keine Punkte, Balken, Rundensieger“ und die eigene Einschätzung (PR 2, #162) – es gelten wieder Punkte je Ursache, Rundensieger mit 10-%-Gleichauf, „beste Lösung aller Parteien“ und ein Gesamtsieger (bei offener Dauer: gewonnene Runden). Der Hauptweg ist der Weg mit den meisten Punkten. **Beibehalten:** Einzelduelle mit offener Dauer, Blind-Duell (jetzt mit Tipps: erst raten, wer dahintersteckt, dann Parteien und Punkte; je richtiger Tipp ein Punkt), kompakte Karten mit Details auf Wunsch, faire Bündelung und Zufallslos bei Gleichstand, aktualisierte Doku und Startseite („Entdecken. Vergleichen. Hinterfragen.“). Aktuelle Regeln: [`docs/methode.md`](methode.md).
+
 Dieser Plan fasst die Entscheidungen für die sieben Issues ([#161](https://github.com/politik-duell/politik-duell/issues/161)–[#167](https://github.com/politik-duell/politik-duell/issues/167)) zusammen und gliedert die Umsetzung in sieben aufeinander aufbauende Einzel-PRs.
 
 ## Kernprinzipien über alle 7 PRs hinweg
