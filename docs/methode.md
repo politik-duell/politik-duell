@@ -1,24 +1,24 @@
 # Politik-Duell – Methodenpapier
 
-Stand: 16. 12. 2026
+Stand: 21. 12. 2026
 
-**Entdecken. Vergleichen. Hinterfragen.** *Welcher Weg überzeugt dich?* Das Politik-Duell stellt für reale Alltagsprobleme gegenüber, welche Lösungswege die Parteien in ihren Wahlprogrammen anbieten – nach denselben Regeln für alle, mit wörtlichem Beleg und aufklappbarer sachlicher Einordnung, ohne Punkte, Ranglisten oder automatische Sieger.
+**Entdecken. Vergleichen. Hinterfragen.** *Wer hat die wirksamere Lösung?* Das Politik-Duell vergleicht Parteien daran, ob ihre Wahlprogramme für reale Alltagsprobleme wirksame und umsetzbare Lösungen anbieten – nach denselben Regeln für alle, mit Punkten aus einer offenen Methode und wörtlichem Beleg für jede Bewertung.
 
 ## Worum es geht
 
-Das Politik-Duell ist ein Spiel für zwei Personen an einem Gerät – wahlweise im **Parteien-Duell** (beide wählen vorab je eine Partei) oder im **Blind-Duell** (ohne Parteiwahl: erst Lösungswege vergleichen und verdeckt einschätzen, dann Parteien aufdecken). Es gibt keine Pflicht zu fünf Runden: Jedes einzelne Anliegen – etwa „Ich finde keinen Facharzttermin“ oder „Meine Miete frisst mein halbes Gehalt“ – ergibt bereits ein vollständiges Duell mit direktem Abschluss. Zu jedem Lösungsweg gibt es die aufklappbare sachliche Einordnung und den wörtlichen Beleg mit Link auf die Seite im Wahlprogramm.
+Das Politik-Duell ist ein Spiel für zwei Personen an einem Gerät – wahlweise im **Parteien-Duell** (beide wählen vorab je eine Partei) oder im **Blind-Duell** (ohne Parteiwahl: erst tippen, welche Partei hinter einem Lösungsweg steckt, dann Parteien und Punkte aufdecken). Es gibt keine Pflicht zu fünf Runden: Jedes einzelne Anliegen – etwa „Ich finde keinen Facharzttermin“ oder „Meine Miete frisst mein halbes Gehalt“ – ergibt bereits ein vollständiges Duell mit direktem Abschluss. Das Spiel zeigt, welche Partei dafür die wirksamere und umsetzbare Lösung im Programm hat. Zu jeder Bewertung gibt es die aufklappbare Begründung und den wörtlichen Beleg mit Link auf die Seite im Wahlprogramm.
 
-Das Ziel: Politik an konkreten Lösungswegen für Alltagsprobleme vergleichen, nicht an Schlagworten, Sympathie oder Lautstärke. Das Spiel ist keine Wahlempfehlung und kein Gesamturteil über eine Partei – am Ende urteilen die Spielenden selbst.
+Das Ziel: Politik an konkreten Lösungswegen für Alltagsprobleme vergleichen, nicht an Schlagworten, Sympathie oder Lautstärke. Das Spiel ist keine Wahlempfehlung und kein Gesamturteil über eine Partei: Es misst nur die Probleme, die die Spielenden genannt haben, an den Programmen.
 
 ## Grundprinzipien
 
 Fünf Regeln gelten ohne Ausnahme:
 
-1. **Neutrale Methode, kein vorgegebenes Ergebnis.** Alle Parteien werden nach denselben Kriterien eingeordnet. Es gibt in der Spieloberfläche keine Punkte, keine Balken und keine automatischen Sieger – die Spielenden bilden sich selbst ein Urteil.
-2. **Die KI trifft keine politischen Wertungen und wählt keine Lösungswege aus.** Sie führt nur das Gespräch und schlägt vor, zu welchem Thema, welchen Ursachen oder welcher bekannten Forderung bzw. Haltung eine Äußerung gehört. Verglichen wird nur, was die Person bestätigt hat. Lösungswege, Belege und fachliche Einordnungen kommen deterministisch aus der kuratierten Datenbank (`src/logic/auswahl.ts`).
-3. **Jede Einordnung hat einen Beleg.** Quellen und Links stammen nur aus der Datenbank, die KI erfindet keine. Jede Maßnahme ist mit wörtlichem Zitat und Seitenangabe im Wahlprogramm belegt.
+1. **Neutrale Methode, kein vorgegebenes Ergebnis.** Alle Parteien werden nach denselben Kriterien bewertet. Bietet eine Partei nachweislich die beste Lösung, gewinnt sie – egal welche.
+2. **Die KI vergibt keine Punkte und wählt keine Lösungswege aus.** Sie führt nur das Gespräch und schlägt vor, zu welchem Thema, welchen Ursachen oder welcher bekannten Forderung bzw. Haltung eine Äußerung gehört. Gewertet wird nur, was die Person bestätigt hat. Punkte, Lösungswege und Belege kommen deterministisch aus der kuratierten Datenbank (`src/logic/bewertung.ts`, `src/logic/auswahl.ts`).
+3. **Jede Bewertung hat einen Beleg.** Quellen und Links stammen nur aus der Datenbank, die KI erfindet keine. Jede Maßnahme ist mit wörtlichem Zitat und Seitenangabe im Wahlprogramm belegt.
 4. **Forderung ist nicht gleich Problem.** Sagt jemand „weniger X“, fragt das Spiel als Hauptweg nach dem konkreten Alltagsproblem dahinter. Wurde eine bekannte Forderung oder Haltung erkannt, führt ein sekundärer Knopf auf Wunsch direkt zur jeweiligen Karte.
-5. **Datenschutz.** Politische Meinungen sind besonders geschützte Daten (Art. 9 DSGVO). Es gibt keine Konten, keine IP-Adressen und kein Audio. Aus den Eingaben im Spiel wird **nichts gespeichert** – weder Wortlaut noch Kurzfassung, Thema, Parteien oder Einschätzungen (Migration `20261103000000_keine_eingaben_speichern.sql`). Gespeichert wird nur, was jemand freiwillig und ausdrücklich über „Thema vorschlagen“ abschickt (ohne KI, nur der Text in `themen_vorschlaege`, nur Admins, gelöscht nach höchstens 180 Tagen).
+5. **Datenschutz.** Politische Meinungen sind besonders geschützte Daten (Art. 9 DSGVO). Es gibt keine Konten, keine IP-Adressen und kein Audio. Aus den Eingaben im Spiel wird **nichts gespeichert** – weder Wortlaut noch Kurzfassung, Thema, Parteien, Punkte oder Tipps (Migration `20261103000000_keine_eingaben_speichern.sql`). Gespeichert wird nur, was jemand freiwillig und ausdrücklich über „Thema vorschlagen“ abschickt (ohne KI, nur der Text in `themen_vorschlaege`, nur Admins, gelöscht nach höchstens 180 Tagen).
 
 ## Datengrundlage
 
@@ -85,30 +85,34 @@ Für jede Partei und jedes Thema gibt es genau einen von zwei Einträgen:
 
 Alle Daten liegen offen als Dateien im Quellcode ([`daten/`](../daten/README.md)). Änderungen sind nachvollziehbar und brauchen immer eine Quelle; eine automatische Prüfung kontrolliert Pflichtfelder, Wertebereiche und dass jeder Beleg ins Programm der richtigen Partei zeigt.
 
-## Qualitative Einordnung im Spiel
+## Bewertung
 
-Jeder Lösungsweg wird getrennt nach zwei Kriterien eingeordnet – **Wirksamkeit** und **Umsetzbarkeit**. In der Spieloberfläche erscheinen ausschließlich die vier **sprachlichen Stufen**, kompakt und auf Wunsch aufklappbar – ohne Ziffern (`0–3`), ohne Multiplikationsformel, ohne Balken und ohne automatische Sieger.
+Jede Maßnahme bekommt zwei Werte von 0 bis 3. Ihre Punkte sind das Produkt, also 0 bis 9:
 
-| Interne Stufe (Katalog/Prüfung) | Wirksamkeit: Wie stark hilft der Weg den Betroffenen? | Umsetzbarkeit: Ist der Weg realistisch? |
+> Punkte = Wirksamkeit × Umsetzbarkeit
+
+Das Produkt ist Absicht: Eine Maßnahme ohne Wirkung bringt keine Punkte, auch wenn sie leicht umzusetzen wäre – und eine wirksame, die sich nicht umsetzen lässt, ebenso wenig.
+
+| Wert | Wirksamkeit: Wie stark hilft sie den Betroffenen? | Umsetzbarkeit: Ist sie realistisch? |
 | --- | --- | --- |
-| 0 | **hilft nicht** – setzt an keiner der erfassten Ursachen an | **derzeit nicht umsetzbar** – rechtlich oder finanziell derzeit nicht umsetzbar (z. B. verfassungs- oder EU-rechtswidrig) |
-| 1 | **hilft kaum** – berührt eine Ursache nur am Rand oder lindert nur Folgen | **nur mit großen Hürden** – z. B. Verfassungsänderung, ungeklärte Finanzierung |
-| 2 | **hilft spürbar** – setzt an einer Ursache an, deutliche Verbesserung zu erwarten | **umsetzbar mit Aufwand** – umsetzbar mit Aufwand oder in mehreren Jahren |
-| 3 | **hilft stark** – setzt direkt an einer Hauptursache an, Wirkung gut belegt | **in einer Wahlperiode realistisch** – rechtlich möglich, finanziert, in einer Wahlperiode realistisch |
+| 0 | hilft nicht: setzt an keiner der erfassten Ursachen an | rechtlich oder finanziell derzeit nicht umsetzbar (z. B. verfassungs- oder EU-rechtswidrig) |
+| 1 | hilft kaum: berührt eine Ursache nur am Rand oder lindert nur Folgen | nur mit großen Hürden (z. B. Verfassungsänderung, ungeklärte Finanzierung) |
+| 2 | hilft spürbar: setzt an einer Ursache an, deutliche Verbesserung zu erwarten | umsetzbar mit Aufwand oder in mehreren Jahren |
+| 3 | hilft stark: setzt direkt an einer Hauptursache an, Wirkung gut belegt | rechtlich möglich, finanziert, in einer Wahlperiode realistisch |
 
-*(Fehlt eine Einschätzung, zeigt die Oberfläche transparent „keine Einschätzung vorliegend“.)*
+Wirksamkeit misst den Beitrag zum Ziel der Betroffenen; Vor- und Nachteile für andere Gruppen zählen hier nicht (sie stehen ohne Punkte unter „Folgen über das Thema hinaus“). Umsetzbarkeit fragt, ob die Regierung der Ebene, aus deren Programm die Maßnahme stammt – Bund oder Land –, sie in einer Wahlperiode rechtlich und finanziell umsetzen könnte. Ob sie politisch mehrheitsfähig ist, spielt keine Rolle. Zu jeder Bewertung gehört eine Begründung in ein bis zwei neutralen Sätzen: was dafür, was dagegen spricht.
 
-Wirksamkeit betrachtet den Beitrag zum Ziel der Betroffenen; Vor- und Nachteile für andere Gruppen fließen hier nicht ein (sie stehen getrennt unter „Folgen über das Thema hinaus“). Umsetzbarkeit fragt, ob die Regierung der Ebene, aus deren Programm die Maßnahme stammt – Bund oder Land –, sie in einer Wahlperiode rechtlich und finanziell umsetzen könnte. Ob sie politisch mehrheitsfähig ist, spielt keine Rolle. Zu jeder Einordnung gehört eine Begründung in ein bis zwei neutralen Sätzen: was dafür, was dagegen spricht.
+**Stand der Forschung.** Zu jeder Maßnahme wird festgehalten, wie gut ihre Wirkung belegt ist: *belegt* (übereinstimmende Studien oder Erfahrungen anderswo), *gemischt* (Studien kommen zu unterschiedlichen Ergebnissen) oder *offen* (kaum untersucht). Wirksamkeit 3 setzt *belegt* voraus und misst die erwartete Verbesserung für die Betroffenen, nicht, ob eine Zielzahl aus der Quelle genau erreicht wird. Ist die Wirkung umstritten, zeigt das Spiel das an („Wirkung in der Forschung umstritten“) und nennt in der Begründung beide Seiten.
 
-**Stand der Forschung.** Zu jedem Lösungsweg wird festgehalten, wie gut seine Wirkung belegt ist: *belegt* (übereinstimmende Studien oder Erfahrungen anderswo), *gemischt* (Studien kommen zu unterschiedlichen Ergebnissen) oder *offen* (kaum untersucht). Die höchste Wirksamkeitsstufe (*hilft stark*, intern 3) setzt *belegt* voraus und betrachtet die erwartete Verbesserung für die Betroffenen, nicht, ob eine Zielzahl aus einer Studie genau erreicht wird. Ist die Wirkung umstritten, zeigt das Spiel das an („Wirkung in der Forschung umstritten“) und nennt in der Begründung beide Seiten.
+**Verschiedene Wege, ähnliche Punkte.** Für die meisten Probleme gibt es nicht die eine richtige Lösung. Parteien setzen oft an verschiedenen Ursachen an – die eine beim Angebot, die andere bei den Kosten. Weil jede Ursache für sich zählt, können sehr unterschiedliche Programme ähnlich viele Punkte erreichen. Ein Gleichstand ist dann kein Mangel, sondern ein Ergebnis: Beide haben einen tragfähigen Weg.
 
-**Rollen (vorerst ausgesetzt, 25. 10. 2026).** Bis auf Weiteres gibt es keine Rollenwahl: Jede Maßnahme erhält eine einheitliche sachliche Einordnung. Gründe: Modifikatoren lagen nur bei wenigen Maßnahmen vor, das belegte Nachtragen (`/rollen-erfassen`) kostet viel und bringt wenig, und je Rolle verschiedene Bewertungen wären die angreifbarste Stelle der Methode. Bestehende `rollen_modifikator` bleiben in den Daten und werden geprüft, fließen aber nicht ein; die KI erfährt keine Rolle. Wen eine Maßnahme belegt be- oder entlastet, zeigt „Was heißt das für euch?“ über die Verteilungsfolgen. Das Bundesland gilt für das gesamte Spiel und damit für alle verglichenen Parteien gleich.
+**Rollen (vorerst ausgesetzt, 25. 10. 2026).** Bis auf Weiteres gibt es keine Rollenwahl: Jede Maßnahme zählt für alle mit demselben Grundwert. Gründe: Modifikatoren lagen nur bei wenigen Maßnahmen vor, das belegte Nachtragen (`/rollen-erfassen`) kostet viel und bringt wenig, und je Rolle verschiedene Punkte wären die angreifbarste Stelle der Methode. Bestehende `rollen_modifikator` bleiben in den Daten und werden geprüft, aber nicht gezählt; die KI erfährt keine Rolle. Wer belegt be- oder entlastet wird, steht bei jedem Lösungsweg unter „Folgen über das Thema hinaus“ (Bereich Verteilung, ohne Punkte). Das Bundesland gilt für die ganze Partie und damit für beide Parteien gleich: Wer gegeneinander spielt, sitzt in der Regel im selben Land, und beide Parteien werden an den Programmen desselben Landes gemessen; der Vergleich aller Parteien („Beste Lösung aller Parteien“) nutzt es ebenso.
 
-**Gleicher Vorschlag, gleiche Einordnung (`instrument`).** Schlagen mehrere Programme denselben Lösungsweg vor – etwa ein Handyverbot an Schulen –, wird er einmal eingeordnet und begründet (als *Instrument* im Datenkatalog). Die Einordnung gilt dann für jede Partei, jedes Land und jede spätere Wahlperiode, in der er vorkommt; die parteispezifischen Beschreibungen, wörtlichen Zitate und Programmlinks bleiben erhalten. Im Spiel macht das gemeinsame Instrument Übereinstimmungen sichtbar. Unterscheidet sich ein Vorschlag in einem relevanten Punkt – etwa ein Schulbauprogramm mit Betrag statt ohne –, bleibt er ein eigener Lösungsweg (Pilotprüfung: [`docs/pilot-miete-auswahl.md`](pilot-miete-auswahl.md)).
+**Gleicher Vorschlag, gleiche Bewertung.** Schlagen mehrere Programme denselben Lösungsweg vor – etwa ein Handyverbot an Schulen –, wird er einmal bewertet und begründet (als *Instrument* im Datenkatalog). Die Bewertung gilt dann für jede Partei, jedes Land und jede spätere Wahlperiode, in der er vorkommt; nur Beschreibung, Zitat und Beleg sind je Programm eigene. Im Spiel macht das gemeinsame Instrument Übereinstimmungen sichtbar. Unterscheidet sich ein Vorschlag in einem bewertungsrelevanten Punkt – etwa ein Schulbauprogramm mit Betrag statt ohne –, gilt er als eigener Lösungsweg (Pilotprüfung: [`docs/pilot-miete-auswahl.md`](pilot-miete-auswahl.md)).
 
 ### Folgen über das Thema hinaus
 
-Wirksamkeit und Umsetzbarkeit betrachten nur den Beitrag zum Ziel der Betroffenen. Was eine Maßnahme darüber hinaus bewirkt – Kosten für den Staat, Lasten für andere, Folgen für Umwelt und Klima –, zeigt das Spiel als belegte Hinweise in der aufklappbaren sachlichen Einordnung, ohne Gesamtnote: Wie stark solche Folgen zählen sollen, ist genau die politische Abwägung, die das Spiel den Spielenden überlässt.
+Die Punkte messen nur den Beitrag zum Ziel der Betroffenen. Was eine Maßnahme darüber hinaus bewirkt – Kosten für den Staat, Lasten für andere, Folgen für Umwelt und Klima –, zeigt das Spiel als belegte Hinweise in der aufklappbaren Einordnung, **ohne Punkte**: Wie stark solche Folgen zählen sollen, ist genau die politische Abwägung, die das Spiel den Spielenden überlässt.
 
 - **Sechs Bereiche**, nach der Gesetzesfolgenabschätzung der Bundesministerien (§ 44 GGO): öffentliche Haushalte; Wirtschaft, Preise und Verbraucher; Bürokratie und Aufwand; Umwelt, Klima und langfristige Folgen. Ergänzt um zwei Bereiche, die EU-Folgenabschätzung, UN-Nachhaltigkeitsziele und OECD übereinstimmend nennen: Verteilung und soziale Gerechtigkeit; Grundrechte, Gleichbehandlung und Gesundheit.
 - **Beide Richtungen:** Jeder Lösungsweg wird in allen sechs Bereichen nach Vor- und nach Nachteilen durchsucht; die Suchanfragen stehen im Protokoll.
@@ -118,36 +122,43 @@ Wirksamkeit und Umsetzbarkeit betrachten nur den Beitrag zum Ziel der Betroffene
 
 Ablauf und Begründung: [`docs/plan-nebenwirkungen.md`](plan-nebenwirkungen.md).
 
-### Spielmodi, faire Auswahl und eigene Einschätzung
+### Punkte in der Runde
 
-1. **Zwei Spielmodi, freie Dauer:**
-   - **Parteien-Duell:** Beide Personen wählen vorab zwei unterschiedliche Parteien (und optional ein Bundesland) und vergleichen die Lösungswege offen mit Belegen.
-   - **Blind-Duell:** Start ohne Parteiwahl direkt ins Statement-Feld (mit optionalem Bundesland). Vor der Aufdeckung werden bis zu zwei unterschiedliche Lösungswege aus dem Gesamtkatalog (bzw. bei Haltungen die parteineutralen „Ja“- und „Nein“-Argumente aus `zielkonflikte`) strikt ohne Parteinamen, Parteifarben, Logos oder Programmlinks gegenübergestellt; aufklappbar sind vorab nur die neutralen Fachdetails. Nach beiden Stimmen oder über „Direkt auflösen“ zeigt das Spiel die belegten Parteien und ihre Programmzitate. Eine einzelne Stimme bleibt auch im Rückblick verdeckt.
-   - **Einzelduelle ohne Rundenpflicht:** Jedes einzelne Anliegen ergibt bereits ein vollständiges Duell mit direktem Abschluss („Neues Thema“ oder „Beenden“). Es gibt keine Pflicht zu fünf Runden.
-2. **Zuordnung und Bestätigung vor jedem Vergleich:** Die KI ordnet in zwei Schritten zu – erst das Thema, dann nur unter dessen Ursachen; je Ursache nennt sie die Wörter der Schilderung, die sie stützen. Vor jedem Vergleich sieht die Person die Ursachen des Themas in der Sprache der Betroffenen (höchstens drei einzeln, außer bei einer kuratierten **Symptomgruppe**, bei der alle zugehörigen Ursachen vorausgewählt sind und einzeln abgewählt werden können):
-   - Ist die Zuordnung sicher, sind die Ursachen der KI vorausgewählt („So habe ich dich verstanden“ · „Stimmt so“); die Person bestätigt oder ändert die Auswahl.
-   - Ist sie unsicher (unsicheres Thema, mehrere Themen, unsichere Ursachen oder abweichender Geltungsbereich `gilt_fuer`), ist nichts vorausgewählt („Was davon trifft bei dir zu?“); Nachfrage und Eingabefeld erscheinen erst über „Lieber mit eigenen Worten antworten“.
-   - Immer gibt es „Nichts davon passt“ (kein Themenwechsel); das Spiel weist dann transparent aus, dass dieser Teil noch nicht erfasst ist, und verweist auf „Thema vorschlagen“.
-3. **Punktefreie, faire Auswahl (`src/logic/auswahl.ts`):**
-   - Filterung nach bestätigtem Thema, bestätigten Ursachen und Zuständigkeitsebene (gewähltes Bundesland bei `ebene: "land"`, sonst Bund).
-   - Bei einem gemeinsamen Instrument zählt im Blind-Duell jede bestätigte Ursache aus den passenden Beiträgen aller Parteien genau einmal. Im Parteien-Duell zählen für jede Seite nur die eigenen Beiträge. Die einzelnen Beschreibungen und Belege bleiben erhalten.
-   - Primäre Sortierung ausschließlich nach **Anzahl der abgedeckten bestätigten Ursachen** – ohne jeden Rückgriff auf `wirksamkeit`, `umsetzbarkeit` oder interne Punktzahlen.
-   - Bei Gleichstand entscheidet ein faires Zufallslos je Duell (injizierbarer Zufallsgenerator/Seed für deterministische Tests). Alle übrigen passenden Vorschläge bleiben unter „Weitere passende Vorschläge“ erreichbar; andere Parteien lassen sich im Parteien-Duell in fester Katalogreihenfolge aufklappen (ohne Rangliste).
-4. **Kompakte Karten & getrennter Prüfstatus:** Jeder Lösungsweg erscheint mobil-first kompakt; *sachliche Einordnung* und *parteibezogene Belege* sind getrennt aufklappbar. Der Prüfstatus trennt ehrlich zwischen **Quellenprüfung** (Zitat und Programmseite geprüft) und **fachlicher Bewertung** (KI-Entwurf vs. von Menschen geprüft).
-5. **Eigene Einschätzung statt automatischer Sieger:** Beide Personen wählen am selben Gerät nacheinander verdeckt, welcher Weg sie überzeugt (*Weg 1 / Weg 2 / Beide überzeugen / Keiner überzeugt / Unsicher* bzw. *Ja / Nein / Beides nachvollziehbar / Unsicher* bei blinden Haltungen) – ohne das Weitergehen zu blockieren.
+1. Pro Ursache zählen die verschiedenen Lösungswege einer Partei mit abnehmendem Gewicht: der beste voll, der zweite zur Hälfte, der dritte zu einem Viertel und so weiter, zusammen höchstens 9 Punkte – so viel wie eine einzelne Maßnahme mit Bestwerten. Mehrere Maßnahmen zum selben Lösungsweg (Instrument) zählen nur einmal. Begründung und Beispiel im nächsten Abschnitt.
+2. Die Rundenpunkte sind die Summe über alle Ursachen, die die Person für ihr Problem bestätigt hat. Höchstens drei einzelne – nicht alle Ursachen des Themas, sonst gewänne bei vagen Problemen, wer zum Thema die meisten Maßnahmen hat. Ausnahme **Symptomgruppe**: Beschreibt die Person eine Folge, die mehrere Ursachen gemeinsam haben, oder erkennt die KI eine Ursache, die zu einer solchen Gruppe gehört, sind alle Ursachen der Gruppe vorausgewählt und zählen nicht zu den drei; die Person kann einzelne abwählen. Ob jemand die Folge oder einen ihrer Gründe schildert, entscheidet die KI nicht verlässlich – deshalb zählt immer die ganze Gruppe. Beide Parteien werden an denselben Ursachen gemessen; mehr Ursachen erhöhen die Zahlen, nicht den Vorteil einer Seite. Setzt eine Maßnahme an mehreren der bestätigten Ursachen an, zählt sie bei jeder davon; die Auflösung weist darauf hin.
+   **Zuordnung und Bestätigung** (Begründung: `docs/plan-zuordnung.md`): Die KI ordnet in zwei Schritten zu – erst das Thema, dann nur unter dessen Ursachen; je Ursache nennt sie die Wörter der Schilderung, die sie stützen. Vor jeder Wertung sieht die Person die Ursachen des Themas in der Sprache der Betroffenen:
+   - Ist die Zuordnung sicher, sind die Ursachen der KI vorausgewählt („So habe ich dich verstanden“); die Person bestätigt („Weiter (n gewählt)“) oder ändert die Auswahl.
+   - Ist sie unsicher, ist nichts vorausgewählt („Was davon trifft bei dir zu?“). Unsicher heißt: Die KI ist beim Thema unsicher, ein anderes Thema kommt in Frage, die Schilderung nennt mehrere Probleme aus verschiedenen Themen, die KI ist bei den Ursachen unsicher, oder die nächstliegende Ursache passt nur teilweise (andere Lage als ihr Geltungsbereich, etwa Zahnarzt statt Hausarzt) – dann steht über der Auswahl, was abweicht. Ein Beleg, der kein Wort mit seiner Ursache teilt, verwirft diese Ursache; bleibt keine übrig, ist die Zuordnung unsicher. Eine erkannte Symptomgruppe gilt trotz unsicherer Ursachen; nur ein unsicheres Thema verhindert sie.
+   - In der Auflösung steht als Überschrift je Ursache der bestätigte Alltagssatz; der Befund mit Quelle steht im aufgeklappten Detail. Die Kurzfassung der KI erscheint nur, wenn die Person ihren Vorschlag unverändert bestätigt hat – sonst die bestätigten Sätze.
+   - Immer gibt es „Nichts davon passt“; zu einem anderen Thema wechseln lässt sich nicht, damit niemand zu einem Thema springt, das gar nicht zur Schilderung passt. Dann wird die Runde nicht gewertet, das Spiel sagt, dass dieser Teil des Themas noch nicht erfasst ist, und verweist auf „Thema vorschlagen“ – gespeichert wird nur, was jemand dort ausdrücklich abschickt (Grundprinzip 5).
 
-### Interne Skala und Bewertungslogik (Qualitätssicherung und Analyse)
+   Ist keine Ursache erkennbar, fragt das Spiel zusätzlich nach, woran es konkret hakt (zusammen mit Nachfragen zu Forderungen höchstens zweimal); man kann antippen oder weiterschreiben. Bleibt es unklar, wird die Runde nicht gewertet. Bei pauschalen Urteilen über Gruppen gibt es keine Auswahl, nur die Nachfrage nach dem Erlebten.
+3. Die höhere Summe bekommt den Spielpunkt. Liegt die niedrigere höchstens 10 % unter der höheren, sind beide **gleichauf** und bekommen den Punkt – wie bei Gleichstand. Bewertungen sind Einschätzungen (siehe „Grenzen der Methode“); ein so knapper Abstand trägt kein Urteil darüber, welche Lösung besser ist, und das Spiel ruft dann keinen Sieger aus. Die Schwelle ist gesetzt wie die Gewichte ½, ¼ …: Über alle Themen und Parteipaare macht sie 5 % der Siege zu „gleichauf“ (Gleichstände insgesamt 17 % statt 12 %) und trifft alle Parteien ähnlich (`scripts/gleichauf-auswertung.ts`, Stand 25. 10. 2026; `docs/plan-duell-regeln.md`).
+4. Es gibt keine feste Rundenzahl: Jedes Anliegen ist ein eigenes Duell, danach geht es mit „Neues Thema“ weiter oder mit „Beenden“ zum Endstand. Gesamtsieger ist, wer mehr Runden gewonnen hat. Zusätzlich zeigt jede Runde, welche aller sieben Parteien die beste Lösung hätte – mit allen, die gleichauf damit liegen.
 
-> **Ausschließlich intern:** Die im folgenden Abschnitt beschriebene numerische Berechnung in [`supabase/functions/_shared/bewertung.ts`](../supabase/functions/_shared/bewertung.ts) wird **nicht** in der Spieloberfläche oder beim Teilen angezeigt und beeinflusst weder Auswahl noch Reihenfolge der Lösungswege (`src/logic/auswahl.ts`). Sie bleibt ausschließlich intern erhalten, um Mediane unabhängiger Prüfender auszuwerten, Konsistenzprüfungen durchzuführen (`npm run punkte`, `scripts/gleichauf-auswertung.ts`) und systematische Verzerrungen im Katalog (z. B. Zusammenhang von Programmlänge und Abdeckung) messbar zu machen.
+### Mehrere Lösungswege je Ursache
 
-- **Numerische Skala (`0–3`) & internes Produkt:** Für Median-Berechnungen der Prüfenden und interne Analysen entsprechen die vier sprachlichen Stufen den ganzen Zahlen `0–3`; das interne Produkt lautet `Wirksamkeit × Umsetzbarkeit` (`0–9`). Eine Maßnahme ohne Wirkung ergibt 0, ebenso eine rechtlich oder finanziell derzeit nicht umsetzbare Maßnahme.
-- **Mehrere Lösungswege je Ursache (interne Aggregation):** `Punkte je Ursache = beste Maßnahme + ½ × zweitbeste + ¼ × drittbeste + …`, auf eine Nachkommastelle gerundet und bei 9 gedeckelt (je Instrument zählt nur die beste Maßnahme der Partei; Einzelmaßnahmen ohne Instrument zählen als eigener Weg). Beispiel: Drei Wege einer Partei mit 6, 4 und 2 ergeben `6 + 4 × ½ + 2 × ¼ = 8,5`.
-- **Warum diese interne Gewichtung?** Ein bloßes Maximum ignoriert einen breiten Policy-Mix; eine ungedeckelte Summe bevorzugt lange Programme allein wegen der Menge an Einzelforderungen. Die abnehmenden Gewichte `1, ½, ¼ …` und der Deckel bei 9 stützen sich auf die Policy-Mix- und Entscheidungstheorie:
-  - **Mehrere Instrumente sind oft nötig** (Tinbergen-Regel, Tinbergen 1952; Policy-Mix-Forschung: Rogge & Reichardt 2016; Howlett & Rayner 2007; OECD 2007).
-  - **Instrumente addieren sich nicht einfach**, da sie sich überschneiden oder gegenseitig abschwächen können – etwa der „Wasserbetteffekt“ im EU-Emissionshandel (Fankhauser, Hepburn & Park 2010; Perino 2018; Entscheidungstheorie: Keeney & Raiffa 1976).
-  - **Textumfang ist nicht Qualität** (Manifesto Project, WZB).
+> Punkte je Ursache = beste Maßnahme + ½ × zweitbeste + ¼ × drittbeste + …, höchstens 9
 
-**Literatur (zur internen Policy-Mix-Analyse):**
+Gezählt werden **Lösungswege**, nicht Textstellen: Je Instrument (gleicher Lösungsweg, siehe „Gleicher Vorschlag, gleiche Bewertung“) zählt nur die beste Maßnahme der Partei; eine Maßnahme ohne Instrument gilt als eigener Weg. Die Wege werden nach ihren Punkten geordnet und mit 1, ½, ¼, ⅛ … gewichtet. Die Summe wird auf eine Nachkommastelle gerundet und bei 9 gedeckelt. Die Auflösung zeigt die Rechnung.
+
+**Beispiel.** Partei A setzt bei einer Ursache mit drei verschiedenen Instrumenten an (6, 4 und 2 Punkte): 6 + 4 × ½ + 2 × ¼ = **8,5**. Partei B hat eine einzige Maßnahme mit Bestwerten: **9**. Partei C hat vier schwache Wege mit je 4 Punkten: 4 + 2 + 1 + 0,5 = **7,5**. Ein durchdachter Mix wird also belohnt, eine sehr gute Einzelmaßnahme bleibt konkurrenzfähig, und Menge allein schlägt Qualität nicht.
+
+**Warum nicht nur die beste Maßnahme?** Bis zum 5. Oktober 2026 zählte je Ursache nur die beste Maßnahme. Das bewertete eine Partei, die ein Problem auf mehreren Wegen angeht, genauso wie eine mit einer einzigen Idee – obwohl beide Programme die Möglichkeit hatten, mehr zu nennen. In den erfassten Bundesprogrammen hat eine Partei bei fast der Hälfte der Ursachen, zu denen sie etwas vorschlägt, mehr als einen Lösungsweg (Stand Oktober 2026).
+
+**Warum nicht einfach alles addieren?** Dann gewänne, wer mehr Einzelforderungen aufschreibt, nicht wer besser ansetzt: Bei bis zu neun Lösungswegen für eine Ursache wären 81 Punkte möglich, eine einzelne Ursache entschiede die ganze Runde, und lange Programme hätten einen Vorteil nur durch ihre Länge.
+
+**Was die Forschung dazu sagt:**
+
+- **Mehrere Instrumente sind oft nötig.** Nach der Tinbergen-Regel braucht jedes eigenständige Ziel ein eigenes Instrument (Tinbergen 1952). Hat ein Problem mehrere Hebel, deckt ein einzelnes Instrument meist nur einen Teil ab.
+- **Gute Politik ist ein Mix.** Die Forschung zu Policy-Mixes bewertet Bündel von Instrumenten unter anderem danach, wie umfassend sie die relevanten Ursachen eines Problems abdecken und wie stimmig sie zusammenwirken (Rogge & Reichardt 2016; Howlett & Rayner 2007; OECD 2007). Das spricht dafür, weitere Wege zu belohnen.
+- **Instrumente addieren sich nicht einfach.** Mehrere Instrumente für dasselbe Ziel überschneiden sich oft oder heben sich teilweise auf (Fankhauser, Hepburn & Park 2010). Bekanntes Beispiel ist der „Wasserbetteffekt“ im EU-Emissionshandel: Zusätzliche nationale Maßnahmen in den erfassten Sektoren senkten die Emissionen dort insgesamt nicht, solange die Obergrenze des Handels feststand – die frei gewordenen Zertifikate wurden anderswo genutzt; erst die Marktstabilitätsreserve hat das zeitweise geändert (Perino 2018). Deshalb zählt jeder weitere Weg weniger als der vorige.
+- **Bewertungsverfahren addieren nur Unabhängiges.** In der Entscheidungstheorie setzt eine einfache Summe voraus, dass sich die Teile nicht gegenseitig beeinflussen (Keeney & Raiffa 1976). Maßnahmen zur selben Ursache erfüllen das am wenigsten; ein abnehmendes Gewicht bildet diesen Zusammenhang vorsichtig ab, ohne jede Wechselwirkung einzeln bewerten zu müssen.
+- **Viel Text heißt Wichtigkeit, nicht Qualität.** Die vergleichende Programmforschung (Manifesto Project) misst mit dem Textanteil eines Themas, wie wichtig es einer Partei ist – nicht, wie gut ihre Lösung ist. Der Deckel verhindert, dass Ausführlichkeit allein Punkte bringt.
+
+**Was gesetzt ist.** Die Gewichte ½, ¼ … und der Deckel bei 9 folgen keiner Naturkonstante. Gewählt wurden sie, weil sie einfach nachzurechnen sind, weitere Wege spürbar, aber immer schwächer belohnen und jede Ursache gleich viel wert lassen. Sie gelten für alle Parteien gleich und können nach Prüfung durch den Methodenbeirat geändert werden.
+
+**Literatur**
 
 - Fankhauser, S., Hepburn, C. & Park, J. (2010): Combining multiple climate policy instruments: how not to do it. *Climate Change Economics* 1(3), 209–225.
 - Howlett, M. & Rayner, J. (2007): Design principles for policy mixes: cohesion and coherence in 'new governance arrangements'. *Policy and Society* 26(4), 1–18.
@@ -157,6 +168,19 @@ Ablauf und Begründung: [`docs/plan-nebenwirkungen.md`](plan-nebenwirkungen.md).
 - Rogge, K. S. & Reichardt, K. (2016): Policy mixes for sustainability transitions: an extended concept and framework for analysis. *Research Policy* 45(8), 1620–1635.
 - Tinbergen, J. (1952): *On the Theory of Economic Policy.* Amsterdam: North-Holland.
 - Manifesto Project (WZB): https://manifesto-project.wzb.eu
+
+### Spielmodi, Auswahl und Tipps
+
+1. **Zwei Spielmodi, freie Dauer:**
+   - **Parteien-Duell:** Beide Personen wählen vorab zwei unterschiedliche Parteien (und optional ein Bundesland). Je Anliegen zeigt das Spiel beide Seiten mit Punkten je Ursache, den Rundensieger und die beste Lösung aller Parteien. Der Punktestand zählt gewonnene Runden.
+   - **Blind-Duell:** Start ohne Parteiwahl (mit optionalem Bundesland). Das Spiel zeigt die zwei Lösungswege mit den meisten Punkten aus allen Parteien – ohne Parteinamen, Parteifarben, Logos, Programmlinks und Punkte, in zufälliger Reihenfolge als Weg A und Weg B; aufklappbar sind vorab nur die neutralen Fachdetails. Beide Personen tippen je Weg, welche Partei dahintersteckt (die Liste nennt immer alle Parteien). Erst danach zeigt das Spiel Parteien, Zitate und Punkte. Ein Tipp ist richtig, wenn die Partei den Weg im Programm hat; jeder richtige Tipp zählt einen Punkt. Wer ohne Tipps auflöst, bekommt in dieser Runde keine Punkte. Der Punktestand zählt richtige Tipps.
+   - **Haltungen und Forderungen** bekommen in beiden Modi keine Punkte; im Blind-Duell werden die Parteipositionen nur aufgedeckt.
+   - **Einzelduelle ohne Rundenpflicht:** Jedes Anliegen ergibt ein vollständiges Duell mit direktem Abschluss („Neues Thema“ oder „Beenden“). Der Endbildschirm zeigt den Gesamtsieger und alle Runden mit Belegen.
+2. **Auswahl der Lösungswege (`src/logic/auswahl.ts`):**
+   - Filterung nach bestätigtem Thema, bestätigten Ursachen und Zuständigkeitsebene (gewähltes Bundesland bei `ebene: "land"`, sonst Bund). Maßnahmen mit demselben Instrument werden zu einem Lösungsweg gebündelt; die einzelnen Beschreibungen und Belege bleiben erhalten.
+   - Sortierung zuerst nach den **Punkten des Wegs** (Summe über die bestätigten Ursachen), dann nach der Anzahl abgedeckter Ursachen; bei Gleichstand entscheidet ein faires Zufallslos je Duell (injizierbarer Zufallsgenerator/Seed für deterministische Tests). Der erste Weg ist der Hauptweg einer Partei; alle übrigen bleiben unter „Weitere passende Vorschläge“ erreichbar.
+   - Bei einem gemeinsamen Instrument zählt im Blind-Duell jede bestätigte Ursache aus den passenden Beiträgen aller Parteien genau einmal. Im Parteien-Duell zählen für jede Seite nur die eigenen Beiträge.
+3. **Kompakte Karten & getrennter Prüfstatus:** Jeder Lösungsweg erscheint mobil-first kompakt mit seinen Punkten; der Rechenweg (Wirksamkeit × Umsetzbarkeit), die *sachliche Einordnung* und die *parteibezogenen Belege* sind getrennt aufklappbar. Der Prüfstatus trennt zwischen **Quellenprüfung** (Zitat und Programmseite geprüft) und **fachlicher Bewertung** (KI-Entwurf vs. von Menschen geprüft).
 
 ### Bund und Länder
 
@@ -171,22 +195,22 @@ Es zählt immer genau ein Programm je Partei und Ursache. So hat keine Partei me
 
 ### Sonderfälle
 
-| Lage in der Datenbank | Anzeige im Spiel (ohne Punkte) |
-| --- | --- |
-| Maßnahme zu den Ursachen vorhanden, geprüft (oder in Testphase/Beta als KI-Entwurf) | Kompakter Lösungsweg; sachliche Einordnung (sprachliche Wirksamkeit/Umsetzbarkeit, Begründung, Forschung, Folgen) und Programmbelege getrennt aufklappbar |
-| Maßnahmen zum Thema, aber keine zu diesen Ursachen | „Im Programm keine Maßnahme zu diesen Ursachen gefunden“ (mit Programmstand und Link) |
-| Programm enthält nichts zum Thema, geprüft (bzw. KI-Entwurf) | „Das Programm enthält keine Maßnahme zu diesem Thema“ + Begründung, was durchsucht wurde |
-| Thema für diese Partei noch nicht vollständig geprüft (und nicht als KI-Entwurf freigeschaltet), oder Programm nach einer später ergänzten Ursache noch nicht durchsucht | „noch nicht erfasst“ – transparent erklärt, ohne Nachteil für die Partei |
-| Ursache auf Landesebene, Partei hat im gewählten Land kein aktuelles Programm | „kein aktuelles Landesprogramm“ – transparent erklärt, ohne Nachteil für die Partei |
-| Thema gar nicht in der Datenbank | vorläufige, klar als ungeprüft gekennzeichnete Einschätzung ohne Katalogbelege – anderes Problem nennen oder „Thema vorschlagen“ |
-| Spieler:in nennt eine Forderung, die eindeutig einem erfassten Lösungsweg entspricht | Rückfrage nach dem Alltagsproblem als Hauptweg; daneben ein sekundärer Knopf „Direkt diese Forderung anschauen“ zur **Forderungskarte** (welche Parteien den Lösungsweg im Programm haben, Belege, Forschungsstand und Begründung; im Blind-Duell vor der Auflösung ohne Parteibezug) |
-| Spieler:in nennt einen Wert oder eine Haltung | respektvoll als persönliche Haltung benannt; neues Problem möglich |
-| Spieler:in nennt eine Haltung, die eindeutig eine erfasste Wertfrage berührt (alle Parteien erfasst) | Sekundärer Knopf „Direkt diese Haltung anschauen“: im **Parteien-Duell** die **Haltungskarte** (Position aller sieben Parteien mit Kurzfassung, aufklappbarem Wortlaut, Seite, Zielkonflikten und verwandten Alltagsthemen); im **Blind-Duell** zuerst die parteineutralen „Ja“- und „Nein“-Argumente aus `zielkonflikte`, Aufdeckung aller Parteipositionen nach beiden Stimmen oder über „Direkt auflösen“ |
-| Haltung zu einer Wertfrage, für die noch nicht alle Parteien erfasst sind | keine Karte, nur der Satz zur persönlichen Haltung |
-| Spieler:in bleibt nach zwei Nachfragen bei einer Forderung | Forderung wird als verstanden benannt (mit Forderungskarte, sofern erkannt); sie wird nicht zum Problem umgedeutet |
-| Spieler:in spricht einer Gruppe die Menschenwürde oder gleiche Rechte ab, ruft zu Gewalt auf oder beleidigt Personen | „Darauf geht das Spiel nicht ein. Magst du ein Problem aus deinem Alltag nennen?“ – ohne Belehrung, ohne Wiedergabe, ohne Karte; neues Anliegen möglich. Gespeichert wird davon nichts |
+| Lage in der Datenbank | Anzeige im Spiel | Punkte |
+| --- | --- | --- |
+| Maßnahme zu den Ursachen vorhanden, geprüft (oder in Testphase/Beta als KI-Entwurf) | Kompakter Lösungsweg; Punkte; sachliche Einordnung (Wirksamkeit/Umsetzbarkeit, Begründung, Forschung, Folgen) und Programmbelege getrennt aufklappbar | nach Bewertung |
+| Maßnahmen zum Thema, aber keine zu diesen Ursachen | „Im Programm keine Maßnahme zu diesen Ursachen gefunden“ (mit Programmstand und Link) | 0 |
+| Programm enthält nichts zum Thema, geprüft (bzw. KI-Entwurf) | „Das Programm enthält keine Maßnahme zu diesem Thema“ + Begründung, was durchsucht wurde | 0 |
+| Thema für diese Partei noch nicht vollständig geprüft (und nicht als KI-Entwurf freigeschaltet), oder Programm nach einer später ergänzten Ursache noch nicht durchsucht | „noch nicht erfasst“ – transparent erklärt | Runde wird nicht gewertet |
+| Ursache auf Landesebene, Partei hat im gewählten Land kein aktuelles Programm | „kein aktuelles Landesprogramm“ – transparent erklärt | Runde wird nicht gewertet |
+| Thema gar nicht in der Datenbank | vorläufige, klar als ungeprüft gekennzeichnete Einschätzung ohne Katalogbelege – anderes Problem nennen oder „Thema vorschlagen“ | keine |
+| Spieler:in nennt eine Forderung, die eindeutig einem erfassten Lösungsweg entspricht | Rückfrage nach dem Alltagsproblem als Hauptweg; daneben ein sekundärer Knopf „Direkt diese Forderung anschauen“ zur **Forderungskarte** (welche Parteien den Lösungsweg im Programm haben, Belege, Forschungsstand und Begründung; im Blind-Duell vor der Auflösung ohne Parteibezug) | keine |
+| Spieler:in nennt einen Wert oder eine Haltung | respektvoll als persönliche Haltung benannt; neues Problem möglich | keine |
+| Spieler:in nennt eine Haltung, die eindeutig eine erfasste Wertfrage berührt (alle Parteien erfasst) | Sekundärer Knopf „Direkt diese Haltung anschauen“: im **Parteien-Duell** die **Haltungskarte** (Position aller sieben Parteien mit Kurzfassung, aufklappbarem Wortlaut, Seite, Zielkonflikten und verwandten Alltagsthemen); im **Blind-Duell** zuerst die parteineutralen „Ja“- und „Nein“-Argumente aus `zielkonflikte`, dann „Parteipositionen aufdecken“ | keine |
+| Haltung zu einer Wertfrage, für die noch nicht alle Parteien erfasst sind | keine Karte, nur der Satz zur persönlichen Haltung | keine |
+| Spieler:in bleibt nach zwei Nachfragen bei einer Forderung | Forderung wird als verstanden benannt (mit Forderungskarte, sofern erkannt); sie wird nicht zum Problem umgedeutet | keine |
+| Spieler:in spricht einer Gruppe die Menschenwürde oder gleiche Rechte ab, ruft zu Gewalt auf oder beleidigt Personen | „Darauf geht das Spiel nicht ein. Magst du ein Problem aus deinem Alltag nennen?“ – ohne Belehrung, ohne Wiedergabe, ohne Karte; neues Anliegen möglich. Gespeichert wird davon nichts | keine |
 
-„Keine Maßnahme gefunden“ heißt nur: Im Wahlprogramm mit dem angegebenen Stand steht dazu nichts – nicht, dass sich die Partei nie dazu geäußert hätte. Fehlende Daten werden keiner Partei als Lücke oder Niederlage ausgelegt.
+0 Punkte heißt nur: Im Wahlprogramm mit dem angegebenen Stand steht dazu nichts – nicht, dass sich die Partei nie dazu geäußert hätte. Fehlende Daten kosten keine Partei einen Punkt.
 
 ### Grenze
 
@@ -205,7 +229,7 @@ Darauf geht das Spiel nicht ein: keine Nachfrage, keine Forderungs- oder Haltung
 
 ### Forderungen und Haltungen
 
-Nicht jede Äußerung ist ein Alltagsproblem. Wer eine Forderung oder eine Haltung nennt, soll sich nicht abgewiesen fühlen – das Spiel ordnet beides ein, **mit Belegen aus den Programmen und direktem Abschluss**, neben der Rückfrage nach dem konkreten Alltagsproblem dahinter.
+Nicht jede Äußerung ist ein Alltagsproblem. Wer eine Forderung oder eine Haltung nennt, soll sich nicht abgewiesen fühlen – das Spiel ordnet beides ein, **mit Belegen aus den Programmen, aber ohne Punkte**, mit direktem Abschluss, neben der Rückfrage nach dem konkreten Alltagsproblem dahinter.
 
 - **Forderung oder Haltung?** Eine Forderung nennt einen *Lösungsweg* (wie man etwas erreichen will). Ob ein Mittel wirkt, lässt sich untersuchen – die Forderungskarte zeigt deshalb, wer den Lösungsweg im Programm hat, und den Forschungsstand. Eine Haltung betrifft eine *Wertfrage* (was man überhaupt will). Darüber entscheiden keine Studien – die Haltungskarte zeigt nur, wo die Parteien stehen und welche Ziele gegeneinander stehen.
 - **Haltungen im Katalog** sind neutrale Ja/Nein-Fragen, über die vernünftige Menschen verschieden urteilen (etwa „Soll es ein generelles Tempolimit auf Autobahnen geben?“). Aufgenommen wird eine Frage nur, wenn sie in mindestens drei der sieben Bundesprogramme mit erkennbarer Position vorkommt, keine Tatsachenfrage ist und nicht die Würde oder Gleichberechtigung einer Gruppe zur Abstimmung stellt (siehe „Grenze“). Frage und Beschreibung sind so formuliert, dass sich beide Seiten darin wiederfinden; das prüfen zwei Personen mit unterschiedlicher politischer Haltung.
@@ -232,7 +256,7 @@ Die KI ist Übersetzerin, nicht Schiedsrichterin. Sie macht aus einem frei formu
 | ordnet eine Haltung einer erfassten Wertfrage zu, wenn sie diese eindeutig berührt (sonst keiner) – nur Nummer und Frage, nicht die Positionen | formuliert oder behauptet Positionen von Parteien |
 | erkennt Abwertung von Gruppen, Gewaltaufrufe und Beleidigungen (Grenze) – im Zweifel fragt sie lieber nach | gibt solche Äußerungen wieder oder kommentiert sie |
 
-Technisch abgesichert: Verglichen wird nur, was die Person bestätigt hat. Die KI antwortet in einem festen Format, die Antwort wird geprüft (nur IDs aus dem Katalog, keine Links), Parteinamen in KI-Texten werden entfernt. Auswahl und Einordnung stammen ausschließlich aus der kuratierten Datenbank (`src/logic/auswahl.ts`).
+Technisch abgesichert: Verglichen wird nur, was die Person bestätigt hat. Die KI antwortet in einem festen Format, die Antwort wird geprüft (nur IDs aus dem Katalog, keine Links), Parteinamen in KI-Texten werden entfernt. Punkte, Auswahl und Einordnung stammen ausschließlich aus der kuratierten Datenbank.
 
 ## Prüfverfahren
 
@@ -256,7 +280,7 @@ flowchart TD
 
 - **Blind prüfen:** Die Prüfenden sehen keine Parteinamen, die Maßnahmen kommen in gemischter Reihenfolge, und niemand sieht die Werte der anderen. Den Entwurf mit Begründung sehen sie erst nach ihrer eigenen Einschätzung.
 - **Einmal je Lösungsweg:** Ein Instrument (derselbe Lösungsweg in mehreren Programmen) prüfen die Fachleute einmal, mit den Formulierungen aus allen Programmen vor Augen; das Ergebnis gilt für alle.
-- **Median statt Mittelwert:** Je Maßnahme bzw. Instrument zählt der Median auf der internen 0–3-Skala, getrennt für Wirksamkeit und Umsetzbarkeit. Einzelne Ausreißer verschieben das Ergebnis so kaum.
+- **Median statt Mittelwert:** Je Maßnahme bzw. Instrument zählt der Median auf der 0–3-Skala, getrennt für Wirksamkeit und Umsetzbarkeit. Einzelne Ausreißer verschieben das Ergebnis so kaum.
 - **Streit wird geklärt, nicht gemittelt:** Liegen zwei Einschätzungen zwei oder mehr Stufen auseinander, wird der Maßstab geklärt, bevor Werte übernommen werden.
 - **KI-Entwürfe:** Die Schritte 2 und 3 (Maßnahmen erfassen, Entwurf einordnen) können mit Hilfe einer KI erstellt werden. Solche Entwürfe sind im Datenkatalog als KI-Entwurf gekennzeichnet (`ki_entwurf`) und zählen im regulären Betrieb erst nach der menschlichen Prüfung. **In der Alpha-/Beta-Phase** (Entscheidung der Betreiberin vom 25. 10. 2026) erscheinen sie auch ungeprüft – zuerst nur mit persönlichem Zugangslink zur geschlossenen Testphase, mit dem Schalter `einstellungen.ki_entwuerfe_oeffentlich` (Migration `20261025000000_ki_entwuerfe_oeffentlich.sql`) auch öffentlich. Sie sind am Ergebnis, in der Zusammenfassung und im Teilen-Text deutlich gekennzeichnet; in den Details unterscheidet die App ehrlich zwischen **Quellenprüfung** (Zitat und Programmseite) und **fachlicher Bewertung** (KI-Entwurf vs. menschlich geprüft). Neue Entwürfe entstehen seit 30. 9. 2026 in festen, getrennten Schritten: Die Ursachen recherchiert eine KI ohne Zugriff auf die Programme; jedes Programm wird getrennt mit denselben Suchbegriffen durchsucht; die Entwurfseinordnung vergibt eine KI, die nur die Maßnahmen ohne Parteinamen in gemischter Reihenfolge sieht (Ablauf: [`daten/README.md` → „Mit KI-Agenten“](../daten/README.md#mit-ki-agenten)). **Schneller Aufbau in der Testphase:** Für die Testphase dürfen auch Ziel, Ursachen und Haltungsfragen per KI-Freigabe (`freigabe.art: "ki"`) festgelegt werden – weiterhin vor dem Blick in die Programme und technisch gesperrt, aber ohne menschliche Bestätigung der Quellen. Im regulären Betrieb zählt erst, was nach menschlicher Freigabe und Prüfung `geprueft` ist. Die Prüfung beginnt bei den Themen, die im Spiel am häufigsten genannt werden.
 - **Technisch gesicherte Neutralität beim Entwurf:** Während die Ursachen festgelegt werden, sind die Programme gesperrt (auch für Agenten); Partei-, Fraktions- und Stiftungsserver sind für die KI nie abrufbar. Die Liste für die Einordnung enthält keine Parteinamen, Personen oder Länder; verdächtige Restwörter werden gemeldet. Die einordnende KI entscheidet ohne Parteinamen, an welchen Ursachen eine Maßnahme ansetzt; die Regeln dafür stehen vorher fest. Ursachen oder Ziel und Maßnahmen desselben Themas dürfen sich nicht im selben Schritt ändern. Werte, die jemand mit Kenntnis der Partei vergeben oder geändert hat, sind als „nicht blind“ gekennzeichnet.
@@ -270,7 +294,7 @@ flowchart TD
 Die Methode ist so fair wie möglich, aber nicht fehlerfrei. Wir benennen ihre Grenzen offen:
 
 - **Programme sind nicht Politik.** Eingeordnet wird, was im Wahlprogramm steht, nicht was eine Partei im Parlament oder in einer Regierung tatsächlich getan hat.
-- **Einordnen bleibt Urteil.** Wirksamkeit und Umsetzbarkeit sind fachliche Einschätzungen. Blinde Prüfung, Median und offene Begründungen machen sie nachvollziehbar, aber nicht objektiv. Genau deshalb zeigt das Spiel keine Punkte oder Sieger, sondern überlässt das Urteil den Spielenden.
+- **Einordnen bleibt Urteil.** Wirksamkeit und Umsetzbarkeit sind fachliche Einschätzungen. Blinde Prüfung, Median und offene Begründungen machen sie nachvollziehbar, aber nicht objektiv. Deshalb zeigt das Spiel zu jeder Punktzahl die Begründung und den Beleg, und knappe Abstände gelten als gleichauf.
 - **Die Ursachenliste prägt den Vergleich.** Welche Ursachen ein Thema hat, entscheidet mit, welche Maßnahmen zugeordnet werden. Deshalb werden sie vorab mit unabhängigen Quellen festgelegt, auf verschiedene Perspektiven geprüft und nur in begründeten Ausnahmen ergänzt.
 - **Lange Programme haben mehr Fundstellen.** Wir rechnen die Programmlänge nicht heraus, sondern sichern gleich gründliche Suche, gleiche Zuordnung und eine faire Zufallsauswahl bei gleicher Ursachenabdeckung.
 - **Belegte Wirkung bevorzugt Erprobtes.** Instrumente, die es schon gibt, sind besser untersucht als neue Ideen. Die Regel „*hilft stark* nur mit belegter Wirkung“ kann neue Vorschläge daher vorsichtiger einstufen. Wir nehmen das in Kauf, weil die Alternative wäre, Versprechen ungeprüft zu glauben.
@@ -283,7 +307,7 @@ Die Methode ist so fair wie möglich, aber nicht fehlerfrei. Wir benennen ihre G
 
 ## Stand und Mitmachen
 
-- **Verfügbar:** Die App läuft mit **Parteien-Duell** und **Blind-Duell**, Einzelduellen ohne Rundenpflicht, punktefreier Auswahl, kompakten Lösungsweg-Karten mit aufklappbarer sprachlicher Einordnung, eigener verdeckter Einschätzung, Forderungs- und Haltungskarten, Wortwolke und Datenschutz ohne Speicherung von Spieleingaben.
+- **Verfügbar:** Die App läuft mit **Parteien-Duell** und **Blind-Duell**, Einzelduellen ohne Rundenpflicht mit Gesamtsieger, Punkten je Ursache, Tipps im Blind-Duell, kompakten Lösungsweg-Karten mit aufklappbarer Einordnung, Forderungs- und Haltungskarten, Wortwolke und Datenschutz ohne Speicherung von Spieleingaben.
 - **Aktuelle Bestandszahlen & Prüfstatus:** Konkrete Zahlen zu Themen, Ursachen, Instrumenten, Einzelmaßnahmen, Haltungen sowie die getrennte Ausweisung von *erfasst*, *fachlich geprüft*, *öffentlich spielbar* und *Testphase / Beta (KI-Entwurf)* für Bund und Länder stehen zentral in [`daten/README.md#aktueller-bestand`](../daten/README.md#aktueller-bestand) (reproduzierbar per `npm run daten:bestand`) sowie live in der App unter `#/themen`.
 - **Geplant / im Aufbau:** Schrittweise fachliche Prüfung der als KI-Entwurf erfassten Themen und Haltungen durch unabhängige Prüfende, Aufbau weiterer Landesprogramme sowie Gründung des gemeinnützigen Trägervereins „Politik-Duell e. V.“ ([`docs/verein/`](verein/README.md)).
 

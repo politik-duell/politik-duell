@@ -9,7 +9,7 @@ export function Testphasesperre() {
           <div className="start-kopf-text">
             <h1 className="titel">Politik-Duell</h1>
             <p className="slogan">Entdecken. Vergleichen. Hinterfragen.</p>
-            <p className="leitfrage">Welcher Weg überzeugt dich?</p>
+            <p className="leitfrage">Wer hat die wirksamere Lösung?</p>
           </div>
           <Logo groesse={72} />
         </div>

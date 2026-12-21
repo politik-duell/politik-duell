@@ -21,7 +21,7 @@ const alsText = (html: string) =>
     .trim()
 
 describe('Startseite und neuer dreizeiliger Einstieg (#166)', () => {
-  it('zeigt den vereinbarten dreizeiligen Einstieg auf Startseite und Sperrseite – ohne alten Slogan', () => {
+  it('zeigt den dreizeiligen Einstieg auf Startseite und Sperrseite – ohne alten Slogan', () => {
     const startHtml = renderToStaticMarkup(
       <Start
         bereit
@@ -37,7 +37,7 @@ describe('Startseite und neuer dreizeiliger Einstieg (#166)', () => {
     for (const html of [startHtml, sperreHtml]) {
       expect(html).toContain('<h1 class="titel">Politik-Duell</h1>')
       expect(html).toContain('<p class="slogan">Entdecken. Vergleichen. Hinterfragen.</p>')
-      expect(html).toContain('<p class="leitfrage">Welcher Weg überzeugt dich?</p>')
+      expect(html).toContain('<p class="leitfrage">Wer hat die wirksamere Lösung?</p>')
       expect(html).not.toMatch(/Versprechen kann jeder/i)
     }
   })
@@ -55,44 +55,40 @@ describe('Startseite und neuer dreizeiliger Einstieg (#166)', () => {
     )
     const text = alsText(html)
 
-    // Freie Dauer und Punktefreiheit klar kommuniziert
+    // Freie Dauer und Punkte klar kommuniziert
     expect(text).toContain('ein einzelnes Thema oder so viele ihr wollt')
-    expect(text).toContain('ohne Punkte und ohne Pflichtrunden')
+    expect(text).toContain('wirksameren und umsetzbaren Lösung')
 
     // Beide Modi mit je einem kurzen, verständlichen Satz erklärt
     expect(text).toContain('Parteien-Duell')
-    expect(text).toContain('Ihr wählt zwei Parteien und vergleicht ihre Lösungswege direkt mit Belegen.')
+    expect(text).toContain('Ihr wählt zwei Parteien – wessen Lösung mehr Punkte holt, gewinnt die Runde.')
     expect(text).toContain('Blind-Duell')
-    expect(text).toContain('Ihr vergleicht erst Lösungswege ohne Parteinamen und deckt nach eurer Wahl auf.')
+    expect(text).toContain('Tippt, wer dahintersteckt – dann kommen Parteien und Punkte.')
 
-    // Keine Altlasten zu fünf Pflichtrunden oder Punktesieg
-    expect(text).not.toMatch(/fünf Runden|5 Runden|Gewinnt|Sieger|Punktestand|wirksamste/i)
+    // Keine Altlasten zu fünf Pflichtrunden oder zur eigenen Einschätzung
+    expect(text).not.toMatch(/fünf Runden|5 Runden|überzeugt|ihr entscheidet/i)
   })
 })
 
 describe('Hilfetexte, Methodenseite, Datenschutz und Teilen-Text (#166)', () => {
-  it('stellt die Methodenseite vollständig auf qualitative Einordnung, faire Auswahl, zwei Modi und freie Dauer um', () => {
+  it('erklärt auf der Methodenseite Punkte, Rundensieg, zwei Modi mit Tipps und freie Dauer', () => {
     const text = alsText(renderToStaticMarkup(<Methode />))
 
     expect(text).toContain('Entdecken. Vergleichen. Hinterfragen.')
-    expect(text).toContain('Welcher Weg überzeugt dich?')
     expect(text).toContain('Parteien-Duell')
     expect(text).toContain('Blind-Duell')
     expect(text).toContain('ein einzelnes Thema oder so viele ihr wollt')
-    expect(text).toContain('bis zu zwei unterschiedliche Lösungswege')
-    expect(text).toContain('verdeckt abstimmen oder direkt auflösen')
-    expect(text).toContain('Eine einzelne Stimme bleibt auch im Rückblick verdeckt')
-    expect(text).toContain('hilft nicht')
-    expect(text).toContain('hilft stark')
-    expect(text).toContain('in einer Wahlperiode realistisch')
+    expect(text).toContain('jeder richtige Tipp bringt einen Punkt')
+    expect(text).toContain('Wirksamkeit × Umsetzbarkeit')
+    expect(text).toContain('Die höhere Summe gewinnt die Runde')
+    expect(text).toContain('10 %')
+    expect(text).toContain('den Lösungsweg mit den meisten Punkten')
 
-    // Keine widersprüchlichen Aussagen zu Punktesystem, Multiplikationsformel, 10-%-Gleichstand oder 5 Pflichtrunden
-    expect(text).not.toMatch(
-      /Versprechen kann jeder|0 bis 3 Punkte|0 bis 9 Punkte|Wirksamkeit × Umsetzbarkeit|Rundenpunkte|gewinnt die Runde|10 %|fünf genannten Probleme|wer liefert|beste Lösung, gewinnt/i,
-    )
+    // Keine Reste von fünf Pflichtrunden, eigener Einschätzung oder altem Slogan
+    expect(text).not.toMatch(/Versprechen kann jeder|fünf genannten Probleme|Welcher Weg überzeugt|eigene Einschätzung/i)
   })
 
-  it('bereinigt Datenschutz, Themenstand, MockHinweis und Teilen-Text von Punkte- und Rundenziel-Resten', () => {
+  it('nennt Punkte in Datenschutz, Themenstand und MockHinweis und hält den Teilen-Text ohne Punktestand', () => {
     const datenschutzText = alsText(renderToStaticMarkup(<Rechtliches seite="datenschutz" onZurueck={() => {}} />))
     const themenstandText = alsText(
       renderToStaticMarkup(
@@ -112,14 +108,18 @@ describe('Hilfetexte, Methodenseite, Datenschutz und Teilen-Text (#166)', () => 
       einschaetzung: null,
       auswahl: null,
       unvollstaendigeAndere: [],
-      eigeneEinschaetzung: [null, null],
+      ergebnisse: null,
+      punkte: [1, 0],
+      beste: [],
     }
     const geteilt = teilenText([beispielRunde], null)
 
-    expect(datenschutzText).not.toMatch(/Die Punkte vergibt|Die Punkte stammen|Punkte landen|Nachvollziehbarkeit der Punkte/i)
-    expect(themenstandText).not.toMatch(/bringen Punkte|Wertung mit Punkten|Nur Probleme werden mit Punkten gewertet/i)
-    expect(mockText).not.toMatch(/Punkte/i)
-    expect(geteilt).not.toMatch(/Versprechen kann jeder|fünf Runden|5 Runden|Punkte|Sieger|gewonnen/i)
+    expect(datenschutzText).toContain('Die Punkte vergibt nicht die KI')
+    expect(datenschutzText).not.toMatch(/eigene Einschätzung/i)
+    expect(themenstandText).toContain('Wertung mit Punkten')
+    expect(mockText).toContain('Punkte')
+    // Teilen-Text: ohne Parteien und Punktestand, damit er sich nicht als Parteien-Ergebnis verbreitet.
+    expect(geteilt).not.toMatch(/Versprechen kann jeder|fünf Runden|5 Runden|Punkte|Sieger|gewonnen|\d : \d/i)
   })
 })
 
@@ -128,22 +128,21 @@ describe('Metadaten und Partnerseite (#166)', () => {
     const manifest = JSON.parse(manifestRaw) as { description: string }
 
     expect(indexHtml).toContain('Entdecken. Vergleichen. Hinterfragen.')
-    expect(indexHtml).toContain('Welcher Weg überzeugt dich?')
-    expect(indexHtml).not.toMatch(/Versprechen kann jeder|wer sie wirklich löst/i)
+    expect(indexHtml).toContain('Wer hat die wirksamere Lösung?')
+    expect(indexHtml).not.toMatch(/Versprechen kann jeder|wer sie wirklich löst|Welcher Weg überzeugt/i)
 
-    expect(manifest.description).toBe('Entdecken. Vergleichen. Hinterfragen. Welcher Weg überzeugt dich?')
+    expect(manifest.description).toBe('Entdecken. Vergleichen. Hinterfragen. Wer hat die wirksamere Lösung?')
     expect(manifest.description).not.toMatch(/Versprechen kann jeder/i)
   })
 
-  it('bereinigt public/partner/index.html von altem Slogan, fünf Pflichtrunden, Punkten und Gesamtsieger', () => {
+  it('zeigt auf der Partnerseite neuen Slogan, beide Modi, freie Dauer und die Punkte', () => {
     expect(partnerHtml).toContain('Entdecken. Vergleichen. Hinterfragen.')
-    expect(partnerHtml).toContain('Welcher Weg überzeugt dich?')
     expect(partnerHtml).toContain('Parteien-Duell')
     expect(partnerHtml).toContain('Blind-Duell')
     expect(partnerHtml).toContain('freie Dauer')
+    expect(partnerHtml).toContain('Punkte für Wirkung, nicht für Versprechen')
+    expect(partnerHtml).toContain('Gesamtsieger')
 
-    expect(partnerHtml).not.toMatch(
-      /Versprechen kann jeder|fünf Runden|Runde 5 von 5|Gesamtsieger|6 Punkte|2 Punkte|0–9|Punkte je Maßnahme|Punkte für Wirkung|Keine Punkte von der KI|Gewinnt eine Partei|wirksamste und umsetzbare Lösung/i,
-    )
+    expect(partnerHtml).not.toMatch(/Versprechen kann jeder|fünf Runden|Runde 5 von 5|Welcher Weg überzeugt|Keine Punkte, keine Sieger/i)
   })
 })

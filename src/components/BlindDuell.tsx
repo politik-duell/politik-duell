@@ -1,21 +1,15 @@
+import { useState } from 'react'
 import { useDaten } from '../data/kontext'
 import type { Loesungsweg } from '../logic/auswahl'
+import { punkteWort } from '../logic/bewertung'
 import { EVIDENZ_TEXT, forderungskarte } from '../logic/forderung'
 import { haltungskarte } from '../logic/haltung'
-import {
-  blindForderungOptionen,
-  blindOptionen,
-  haltungOptionen,
-  STANDARD_SPIELER_NAMEN,
-  type EinschaetzungOptionen,
-  type RundenEinschaetzung,
-  type RundenErgebnis,
-} from '../spiel'
+import { blindWegWertung, STANDARD_SPIELER_NAMEN, tippTreffer, type BlindTipp, type RundenErgebnis } from '../spiel'
 import { KI_HINWEIS, StudienLink, VORLAEUFIG_ERKLAERUNG } from './belege'
-import { EigeneEinschaetzung } from './EigeneEinschaetzung'
 import { Folgen } from './Folgen'
 import { ForderungsKarte } from './ForderungsKarte'
 import { HaltungsKarte } from './HaltungsKarte'
+import { Kreuzfeld } from './Kreuz'
 import { LoesungswegKarte } from './LoesungswegKarte'
 import { parteiStil } from './stil'
 import { VorschlagFormular } from './ThemaVorschlag'
@@ -62,36 +56,110 @@ function BestaetigteUrsachen({ runde }: { runde: RundenErgebnis }) {
   )
 }
 
-/** Zeigt nach der Auflösung die getroffenen Entscheidungen nebeneinander (oder den Hinweis bei Direkt-Auflösung). */
-function BlindEntscheidungen({
-  wert,
-  optionen,
-  titel,
-  onChange,
+/**
+ * Tipps vor der Auflösung: Beide Personen tippen, welche Partei hinter Weg A und Weg B steckt. Je richtigem Tipp
+ * gibt es einen Punkt – bei gemeinsamen Wegen zählt jede Partei, die den Weg im Programm hat.
+ */
+function BlindTipps({
+  wege,
+  onAufloesen,
 }: {
-  wert: RundenEinschaetzung
-  optionen: EinschaetzungOptionen
-  titel: string
-  onChange: (neu: RundenEinschaetzung) => void
+  wege: Loesungsweg[]
+  onAufloesen: (tipps?: [BlindTipp, BlindTipp]) => void
 }) {
-  const [wahlA, wahlB] = wert
-  if (wahlA !== null && wahlB !== null) {
+  const { parteien } = useDaten()
+  const [tipps, setTipps] = useState<[BlindTipp, BlindTipp]>([
+    [null, null],
+    [null, null],
+  ])
+  const setze = (person: 0 | 1, weg: number, parteiId: number | null) =>
+    setTipps((alt) => {
+      const neu: [BlindTipp, BlindTipp] = [[...alt[0]], [...alt[1]]]
+      neu[person][weg] = parteiId
+      return neu
+    })
+  const irgendeinTipp = tipps.some((t) => t.some((x) => x !== null))
+
+  return (
+    <section className="blind-tipps" aria-label="Tipps vor der Auflösung">
+      <h3>Wer steckt dahinter?</h3>
+      <p className="hinweis">
+        Tippt beide, welche Partei {wege.length > 1 ? 'hinter Weg A und Weg B' : 'hinter diesem Weg'} steht. Jeder
+        richtige Tipp bringt einen Punkt – danach seht ihr Parteien und Punkte.
+      </p>
+      {STANDARD_SPIELER_NAMEN.map((name, person) => (
+        <fieldset key={name} className="blind-tipp-person">
+          <legend>{name}</legend>
+          {wege.map((weg, w) => (
+            <label key={weg.schluessel} className="blind-tipp-feld">
+              <span>{blindWegLabel(w, wege.length)}</span>
+              <select
+                value={tipps[person][w] ?? ''}
+                onChange={(e) => setze(person as 0 | 1, w, e.target.value ? Number(e.target.value) : null)}
+              >
+                <option value="">– kein Tipp –</option>
+                {parteien.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {p.kurzname}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ))}
+        </fieldset>
+      ))}
+      <div className="knopf-reihe">
+        <button type="button" className="knopf" onClick={() => onAufloesen(tipps)} disabled={!irgendeinTipp}>
+          Auflösen
+        </button>
+        <button type="button" className="knopf knopf-zweit" onClick={() => onAufloesen()}>
+          Ohne Tipps auflösen
+        </button>
+      </div>
+    </section>
+  )
+}
+
+/** Nach der Auflösung: die Tipps beider Personen mit richtig/falsch und Punkten. */
+function TippErgebnis({ runde }: { runde: RundenErgebnis }) {
+  const { parteien } = useDaten()
+  const wege = runde.blindAuswahl?.duellWege ?? []
+  if (!runde.tipps) {
     return (
-      <EigeneEinschaetzung
-        spielerNamen={STANDARD_SPIELER_NAMEN}
-        optionen={optionen}
-        wert={wert}
-        onChange={onChange}
-        titel={titel}
-        hinweis="Eure unabhängigen Entscheidungen vor der Auflösung:"
-        erlaubeReset={false}
-      />
+      <p className="hinweis blind-ohne-wahl" role="note">
+        Ohne Tipps aufgelöst – diese Runde bringt keine Punkte.
+      </p>
     )
   }
+  const parteiName = (id: number) => parteien.find((p) => p.id === id)?.kurzname ?? '?'
   return (
-    <p className="hinweis blind-ohne-wahl" role="note">
-      Direkt aufgelöst (ohne vorherige Einschätzung).
-    </p>
+    <section className="blind-tipps blind-tipps-ergebnis" aria-label="Eure Tipps">
+      <h3>Eure Tipps</h3>
+      <ul>
+        {STANDARD_SPIELER_NAMEN.map((name, person) => {
+          const tipp = runde.tipps![person]
+          const treffer = tippTreffer(runde, tipp)
+          return (
+            <li key={name}>
+              <strong>{name}:</strong>{' '}
+              {wege.map((weg, w) => {
+                const id = tipp[w]
+                const richtig = id !== null && weg.beitraege.some((b) => b.partei.id === id)
+                return (
+                  <span key={weg.schluessel} className={id === null ? 'tipp-leer' : richtig ? 'tipp-richtig' : 'tipp-falsch'}>
+                    {w > 0 && ' · '}
+                    {blindWegLabel(w, wege.length)}: {id === null ? 'kein Tipp' : parteiName(id)}{' '}
+                    {id !== null && (richtig ? '✓' : '✗')}
+                    <span className="sr-only">{id === null ? '' : richtig ? ' richtig' : ' falsch'}</span>
+                  </span>
+                )
+              })}{' '}
+              → <strong>{treffer === 1 ? '1 Punkt' : `${treffer} Punkte`}</strong>
+            </li>
+          )
+        })}
+      </ul>
+    </section>
   )
 }
 
@@ -106,15 +174,26 @@ function BlindWegAufgeloest({
   weg,
   wegLabel,
   ursachenGesamt,
+  vorne,
+  vergleich,
 }: {
   weg: Loesungsweg
   wegLabel: string
   ursachenGesamt: number
+  /** Dieser Weg hat mehr Punkte (oder liegt gleichauf). */
+  vorne: boolean
+  /** Es gibt zwei Wege zum Vergleichen. */
+  vergleich: boolean
 }) {
   return (
-    <div className="vergleich-spalte blind-aufgeloest-spalte">
+    <div className={`vergleich-spalte blind-aufgeloest-spalte${vorne ? ' gewinnt' : ''}`}>
       <div className="blind-parteien-kopf">
         <span className="duell-massnahme-partei">{wegLabel}</span>
+        <p className="blind-weg-summe">
+          <strong>{punkteWort(weg.punkteSumme)}</strong>
+          {vergleich && <Kreuzfeld />}
+          {vorne && <span className="sr-only"> – liegt vorne</span>}
+        </p>
         <div className="blind-partei-liste" aria-label={`Belegte Parteien hinter ${wegLabel}`}>
           {weg.beitraege.map((b) => (
             <span
@@ -145,17 +224,15 @@ function BlindWegAufgeloest({
   )
 }
 
-/** Blind-Duell für ein bestätigtes Alltagsproblem: erst strikt verdeckt, dann Auflösung mit allen Parteien. */
+/** Blind-Duell für ein bestätigtes Alltagsproblem: erst strikt verdeckt mit Tipps, dann Auflösung mit Parteien und Punkten. */
 function BlindProblemAnsicht({
   runde,
   land,
-  onEinschaetzung,
   onAufloesen,
 }: {
   runde: RundenErgebnis
   land: string | null
-  onEinschaetzung: (neu: RundenEinschaetzung) => void
-  onAufloesen: () => void
+  onAufloesen: (tipps?: [BlindTipp, BlindTipp]) => void
 }) {
   const auswahl = runde.blindAuswahl
   if (!auswahl) {
@@ -176,8 +253,8 @@ function BlindProblemAnsicht({
   const aufgeloest = Boolean(runde.blindAufgeloest)
   const { duellWege, weitereWege, unvollstaendigeParteien } = auswahl
   const ursachenIds = runde.ursachen_ids ?? []
-  const optionen = blindOptionen(auswahl)
   const einzeln = duellWege.length === 1
+  const wertung = blindWegWertung(runde)
 
   if (duellWege.length === 0) {
     return (
@@ -225,6 +302,7 @@ function BlindProblemAnsicht({
                   weg={weg}
                   label={blindWegLabel(i, duellWege.length)}
                   verdeckt
+                  ohnePunkte
                   ursachenGesamt={ursachenIds.length}
                 />
               </div>
@@ -232,15 +310,7 @@ function BlindProblemAnsicht({
           </div>
         </section>
 
-        <EigeneEinschaetzung
-          spielerNamen={STANDARD_SPIELER_NAMEN}
-          optionen={optionen}
-          wert={runde.eigeneEinschaetzung}
-          onChange={onEinschaetzung}
-          titel={einzeln ? 'Überzeugt euch dieser Weg?' : 'Welcher Weg überzeugt euch?'}
-          hinweis="Entscheidet unabhängig, bevor die Parteien sichtbar werden. Die erste Wahl bleibt verdeckt – nach der zweiten Wahl wird automatisch aufgelöst."
-          onDirektAufloesen={onAufloesen}
-        />
+        <BlindTipps wege={duellWege} onAufloesen={onAufloesen} />
 
         {duellWege.some((w) => w.einordnung.ki_entwurf) && (
           <details className="ki-hinweis" role="note">
@@ -257,16 +327,11 @@ function BlindProblemAnsicht({
 
   return (
     <>
-      <BlindEntscheidungen
-        wert={runde.eigeneEinschaetzung}
-        optionen={optionen}
-        titel="Eure Entscheidungen"
-        onChange={onEinschaetzung}
-      />
+      <TippErgebnis runde={runde} />
 
       <section className="duell" aria-label="Auflösung im Blind-Duell">
         <div className="blind-kopf blind-kopf-aufgeloest">
-          <span>Auflösung: Belegte Parteien hinter {einzeln ? 'diesem Weg' : 'Weg A und Weg B'}</span>
+          <span>Auflösung: Parteien und Punkte hinter {einzeln ? 'diesem Weg' : 'Weg A und Weg B'}</span>
         </div>
         <BestaetigteUrsachen runde={runde} />
         {einzeln && (
@@ -281,9 +346,24 @@ function BlindProblemAnsicht({
               weg={weg}
               wegLabel={blindWegLabel(i, duellWege.length)}
               ursachenGesamt={ursachenIds.length}
+              vorne={Boolean(wertung?.vorne[i])}
+              vergleich={!einzeln}
             />
           ))}
         </div>
+        {!einzeln && wertung && (
+          <p className="rundensieger">
+            {wertung.vorne[0] && wertung.vorne[1]
+              ? wertung.punkte[0] === wertung.punkte[1]
+                ? 'Gleichstand – beide Wege sind gleich stark.'
+                : 'Fast gleich – höchstens 10 % Abstand.'
+              : wertung.vorne[0]
+                ? 'Weg A ist der wirksamere Weg.'
+                : wertung.vorne[1]
+                  ? 'Weg B ist der wirksamere Weg.'
+                  : 'Keiner der beiden Wege bringt Punkte.'}
+          </p>
+        )}
       </section>
 
       {duellWege.some((w) => w.einordnung.ki_entwurf) && (
@@ -348,18 +428,16 @@ function BlindProblemAnsicht({
 /**
  * Blind-Duell für eine reine Haltung (#165):
  * - Vor der Auflösung: kuratierte Streitfrage + parteineutrale Argumente („Ja“ vs. „Nein“ aus `zielkonflikte`)
- *   samt Fachquellen + verdeckte Zwei-Personen-Abstimmung (Ja / Nein / Beides nachvollziehbar / Unsicher).
- * - Nach der Auflösung: beide Entscheidungen + vollständige Haltungskarte (alle Parteipositionen mit Zitaten)
+ *   samt Fachquellen und ein Knopf zum Aufdecken (Haltungen bringen keine Punkte).
+ * - Nach der Auflösung: vollständige Haltungskarte (alle Parteipositionen mit Zitaten)
  *   sowie verwandte Alltagsthemen zum Weitergehen.
  */
 function BlindHaltungAnsicht({
   runde,
-  onEinschaetzung,
   onAufloesen,
   onThema,
 }: {
   runde: RundenErgebnis
-  onEinschaetzung: (neu: RundenEinschaetzung) => void
   onAufloesen: () => void
   onThema?: (themaId: number) => void
 }) {
@@ -379,7 +457,6 @@ function BlindHaltungAnsicht({
   }
 
   const aufgeloest = Boolean(runde.blindAufgeloest)
-  const optionen = haltungOptionen()
   const jaArgumente = karte.zielkonflikte.filter((z) => z.seite === 'ja')
   const neinArgumente = karte.zielkonflikte.filter((z) => z.seite === 'nein')
 
@@ -425,33 +502,22 @@ function BlindHaltungAnsicht({
           </div>
 
           <p className="meta">
-            Parteineutrale Argumente und Fachquellen zu beiden Seiten. Nach eurer Abstimmung werden alle
-            Parteipositionen samt Programmzitaten aufgedeckt.
+            Parteineutrale Argumente und Fachquellen zu beiden Seiten. Redet kurz darüber – dann deckt die
+            Parteipositionen samt Programmzitaten auf. Haltungen bringen keine Punkte.
           </p>
         </section>
 
-        <EigeneEinschaetzung
-          spielerNamen={STANDARD_SPIELER_NAMEN}
-          optionen={optionen}
-          wert={runde.eigeneEinschaetzung}
-          onChange={onEinschaetzung}
-          titel="Wie steht ihr zu dieser Frage?"
-          hinweis="Stimmt nacheinander verdeckt ab. Sobald beide gewählt haben, werden alle Parteipositionen aufgedeckt."
-          frageText={(name) => `${name}: Wie stehst du zu dieser Frage?`}
-          onDirektAufloesen={onAufloesen}
-        />
+        <div className="knopf-reihe">
+          <button type="button" className="knopf" onClick={onAufloesen}>
+            Parteipositionen aufdecken
+          </button>
+        </div>
       </>
     )
   }
 
   return (
     <>
-      <BlindEntscheidungen
-        wert={runde.eigeneEinschaetzung}
-        optionen={optionen}
-        titel="Eure Abstimmung"
-        onChange={onEinschaetzung}
-      />
       <HaltungsKarte haltungId={karte.haltung.id} onThema={onThema} />
     </>
   )
@@ -459,18 +525,16 @@ function BlindHaltungAnsicht({
 
 /**
  * Blind-Duell für eine direkt geöffnete Forderung (`art === 'forderung'`):
- * - Vor der Auflösung: neutraler Lösungsweg + fachliche Einordnung ohne Parteien + verdeckte Einschätzung.
- * - Nach der Auflösung: Entscheidungen + vollständige Forderungskarte mit allen belegten Parteien.
+ * - Vor der Auflösung: neutraler Lösungsweg + fachliche Einordnung ohne Parteien + Knopf zum Aufdecken (ohne Punkte).
+ * - Nach der Auflösung: vollständige Forderungskarte mit allen belegten Parteien.
  */
 function BlindForderungAnsicht({
   runde,
   land,
-  onEinschaetzung,
   onAufloesen,
 }: {
   runde: RundenErgebnis
   land: string | null
-  onEinschaetzung: (neu: RundenEinschaetzung) => void
   onAufloesen: () => void
 }) {
   const daten = useDaten()
@@ -490,7 +554,6 @@ function BlindForderungAnsicht({
   }
 
   const aufgeloest = Boolean(runde.blindAufgeloest)
-  const optionen = blindForderungOptionen()
   const { instrument } = karte
 
   if (!aufgeloest) {
@@ -519,27 +582,17 @@ function BlindForderungAnsicht({
           )}
         </section>
 
-        <EigeneEinschaetzung
-          spielerNamen={STANDARD_SPIELER_NAMEN}
-          optionen={optionen}
-          wert={runde.eigeneEinschaetzung}
-          onChange={onEinschaetzung}
-          titel="Überzeugt euch diese Forderung?"
-          hinweis="Entscheidet zuerst unabhängig ohne Parteinamen. Nach der zweiten Wahl seht ihr, welche Parteien diesen Weg im Programm haben."
-          onDirektAufloesen={onAufloesen}
-        />
+        <div className="knopf-reihe">
+          <button type="button" className="knopf" onClick={onAufloesen}>
+            Parteien aufdecken
+          </button>
+        </div>
       </>
     )
   }
 
   return (
     <>
-      <BlindEntscheidungen
-        wert={runde.eigeneEinschaetzung}
-        optionen={optionen}
-        titel="Eure Entscheidungen"
-        onChange={onEinschaetzung}
-      />
       <ForderungsKarte instrumentId={runde.forderung.instrument_id} laender={laender} titel="Deine Forderung" />
       {runde.status === 'unvollstaendig' && (
         <p className="hinweis hinweis-daten" role="note">
@@ -554,14 +607,13 @@ function BlindForderungAnsicht({
 export function BlindDuell({
   runde,
   land = null,
-  onEinschaetzung,
   onAufloesen,
   onThema,
 }: {
   runde: RundenErgebnis
   land?: string | null
-  onEinschaetzung: (neu: RundenEinschaetzung) => void
-  onAufloesen: () => void
+  /** Parteien aufdecken – im Problem-Duell mit den Tipps beider Personen, sonst ohne. */
+  onAufloesen: (tipps?: [BlindTipp, BlindTipp]) => void
   onThema?: (themaId: number) => void
 }) {
   const art = runde.art ?? 'problem'
@@ -569,8 +621,7 @@ export function BlindDuell({
     return (
       <BlindHaltungAnsicht
         runde={runde}
-        onEinschaetzung={onEinschaetzung}
-        onAufloesen={onAufloesen}
+        onAufloesen={() => onAufloesen()}
         onThema={onThema}
       />
     )
@@ -580,8 +631,7 @@ export function BlindDuell({
       <BlindForderungAnsicht
         runde={runde}
         land={land}
-        onEinschaetzung={onEinschaetzung}
-        onAufloesen={onAufloesen}
+        onAufloesen={() => onAufloesen()}
       />
     )
   }
@@ -589,7 +639,6 @@ export function BlindDuell({
     <BlindProblemAnsicht
       runde={runde}
       land={land}
-      onEinschaetzung={onEinschaetzung}
       onAufloesen={onAufloesen}
     />
   )

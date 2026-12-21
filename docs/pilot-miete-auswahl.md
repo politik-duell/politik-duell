@@ -2,7 +2,9 @@
 
 Stand: 15. 12. 2026 · Umsetzung zu [Issue #164](https://github.com/politik-duell/politik-duell/issues/164) gemäß [`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md).
 
-## 1. Punktefreie Auswahlregel (`src/logic/auswahl.ts`)
+> **Hinweis (21. 12. 2026):** Abschnitt 1 beschreibt die damals punktefreie Sortierung. Seit dem Wiedereinführen der Punkte sortiert `src/logic/auswahl.ts` zuerst nach Punkten des Wegs (`punkteSumme`), dann nach `abdeckung_anzahl`, dann per fairem Zufallslos; das Blind-Duell zieht die zwei punktstärksten Wege. Filterung, Bündelung und Pilotergebnis (Abschnitte 2–3) gelten unverändert.
+
+## 1. Auswahlregel (`src/logic/auswahl.ts`, Stand vor dem Wiedereinführen der Punkte)
 
 Die Auswahl und Reihenfolge von Lösungswegen greift an keiner Stelle auf `wirksamkeit`, `umsetzbarkeit`, `rollen_modifikator` oder interne Punktzahlen aus [`supabase/functions/_shared/bewertung.ts`](../supabase/functions/_shared/bewertung.ts) zurück.
 

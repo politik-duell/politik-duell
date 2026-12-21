@@ -117,7 +117,7 @@ export function VorschlagSeite() {
     <article>
       <h1>Thema vorschlagen</h1>
       <p>
-        Das Spiel vergleicht bisher nur Themen, zu denen wir die Wahlprogramme der Parteien mit Quellen ausgewertet
+        Das Spiel wertet bisher nur Themen, zu denen wir die Wahlprogramme aller Parteien mit Quellen ausgewertet
         haben. Fehlt dir ein Alltagsproblem? Schlag es vor – wir sammeln die Vorschläge und nehmen die häufigsten
         zuerst auf.
       </p>

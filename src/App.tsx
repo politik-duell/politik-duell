@@ -29,7 +29,6 @@ import {
   aktivesLand,
   anfangsZustand,
   blindAufloesen,
-  einschaetzungAktualisieren,
   landAktualisieren,
   naechstesThema,
   rundeAbschliessen,
@@ -154,6 +153,7 @@ export default function App() {
           <Punktestand
             modus={modus}
             spieler={spieler}
+            runden={runden}
             aktuelleRunde={phase === 'aufloesung' ? runden.length : aktuelleNr}
           />
         )}
@@ -178,8 +178,7 @@ export default function App() {
             runde={runden[runden.length - 1]}
             spieler={spieler}
             land={land}
-            onEinschaetzung={(neu) => setZustand((alt) => einschaetzungAktualisieren(alt, neu))}
-            onBlindAufloesen={() => setZustand(blindAufloesen)}
+            onBlindAufloesen={(tipps) => setZustand((alt) => blindAufloesen(alt, tipps))}
             onThema={(themaId) => {
               setStartThemaId(themaId)
               setZustand(naechstesThema)

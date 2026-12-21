@@ -49,7 +49,7 @@ export function Start({
           <div className="start-kopf-text">
             <h1 className="titel">Politik-Duell</h1>
             <p className="slogan">Entdecken. Vergleichen. Hinterfragen.</p>
-            <p className="leitfrage">Welcher Weg überzeugt dich?</p>
+            <p className="leitfrage">Wer hat die wirksamere Lösung?</p>
           </div>
           <Logo groesse={72} />
         </div>
@@ -72,14 +72,14 @@ export function Start({
           <li>
             <SchrittBild art="beleg" />
             <span>
-              <strong>Wege vergleichen</strong>
-              <small>mit Beleg – ihr entscheidet</small>
+              <strong>Punkte vergleichen</strong>
+              <small>mit Beleg nach jeder Runde</small>
             </span>
           </li>
         </ol>
         <p className="erklaerung">
-          Zu zweit am selben Gerät: Spielt ein einzelnes Thema oder so viele ihr wollt – ohne Punkte und ohne
-          Pflichtrunden.
+          Zu zweit am selben Gerät: Spielt ein einzelnes Thema oder so viele ihr wollt. Jede Runde bekommt die Partei
+          mit der wirksameren und umsetzbaren Lösung – am Ende zählt, wer öfter vorne lag.
         </p>
         <p className="start-themen">
           <a href="#/themen">Welche Themen das Spiel schon kennt</a>
@@ -121,7 +121,7 @@ export function Start({
                 disabled={!bereit || !einverstanden}
               >
                 <span className="modus-titel">Parteien-Duell</span>
-                <span className="modus-kurz">Ihr wählt zwei Parteien und vergleicht ihre Lösungswege direkt mit Belegen.</span>
+                <span className="modus-kurz">Ihr wählt zwei Parteien – wessen Lösung mehr Punkte holt, gewinnt die Runde.</span>
               </button>
               <button
                 type="button"
@@ -130,7 +130,7 @@ export function Start({
                 disabled={!bereit || !einverstanden}
               >
                 <span className="modus-titel">Blind-Duell</span>
-                <span className="modus-kurz">Ihr vergleicht erst Lösungswege ohne Parteinamen und deckt nach eurer Wahl auf.</span>
+                <span className="modus-kurz">Zwei Lösungswege ohne Parteinamen: Tippt, wer dahintersteckt – dann kommen Parteien und Punkte.</span>
               </button>
             </div>
           </>
