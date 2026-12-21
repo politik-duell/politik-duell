@@ -16,10 +16,10 @@ function SchrittBild({ art }: { art: 'partei' | 'problem' | 'beleg' }) {
       {art === 'problem' && <path d="M8 10h24a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H18l-7 6v-6H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3z" />}
       {art === 'beleg' && (
         <>
-          <rect x="4" y="15" width="32" height="10" rx="2" />
-          <rect x="7" y="17" width="13" height="6" rx="1" className="voll" />
-          <rect x="20" y="17" width="7" height="6" rx="1" className="leicht" />
-          <path d="M20 10v20" />
+          <rect x="4" y="9" width="14" height="22" rx="2" />
+          <path d="M8 16h6M8 21h6M8 26h4" />
+          <rect x="22" y="9" width="14" height="22" rx="2" />
+          <path d="M26 16h6M26 21h6M26 26h4" />
         </>
       )}
     </svg>
@@ -46,9 +46,10 @@ export function Start({
     <main className="start">
       <div className="start-inhalt stimmzettel">
         <div className="start-kopf">
-          <div>
+          <div className="start-kopf-text">
             <h1 className="titel">Politik-Duell</h1>
-            <p className="slogan">Versprechen kann jeder.</p>
+            <p className="slogan">Entdecken. Vergleichen. Hinterfragen.</p>
+            <p className="leitfrage">Welcher Weg überzeugt dich?</p>
           </div>
           <Logo groesse={72} />
         </div>
@@ -57,8 +58,8 @@ export function Start({
           <li>
             <SchrittBild art="partei" />
             <span>
-              <strong>Partei wählen</strong>
-              <small>oder blind spielen</small>
+              <strong>Modus wählen</strong>
+              <small>Parteien oder blind</small>
             </span>
           </li>
           <li>
@@ -71,14 +72,14 @@ export function Start({
           <li>
             <SchrittBild art="beleg" />
             <span>
-              <strong>Lösung vergleichen</strong>
-              <small>mit Beleg</small>
+              <strong>Wege vergleichen</strong>
+              <small>mit Beleg – ihr entscheidet</small>
             </span>
           </li>
         </ol>
         <p className="erklaerung">
-          Zu zweit am selben Gerät: Wählt zwei Parteien zum direkten Vergleich – oder startet im Blind-Duell ohne
-          Parteiwahl.
+          Zu zweit am selben Gerät: Spielt ein einzelnes Thema oder so viele ihr wollt – ohne Punkte und ohne
+          Pflichtrunden.
         </p>
         <p className="start-themen">
           <a href="#/themen">Welche Themen das Spiel schon kennt</a>
@@ -120,7 +121,7 @@ export function Start({
                 disabled={!bereit || !einverstanden}
               >
                 <span className="modus-titel">Parteien-Duell</span>
-                <span className="modus-kurz">Zwei Parteien wählen und vergleichen</span>
+                <span className="modus-kurz">Ihr wählt zwei Parteien und vergleicht ihre Lösungswege direkt mit Belegen.</span>
               </button>
               <button
                 type="button"
@@ -129,7 +130,7 @@ export function Start({
                 disabled={!bereit || !einverstanden}
               >
                 <span className="modus-titel">Blind-Duell</span>
-                <span className="modus-kurz">Ohne Parteiwahl – Wege zuerst vergleichen</span>
+                <span className="modus-kurz">Ihr vergleicht erst Lösungswege ohne Parteinamen und deckt nach eurer Wahl auf.</span>
               </button>
             </div>
           </>
@@ -140,7 +141,7 @@ export function Start({
           </summary>
           Keine IP-Adressen, kein Audio. Deine Eingaben ordnet eine KI (Mistral, EU) ein; wir speichern sie nicht – weder
           im Wortlaut noch als Kurzfassung oder Ergebnis. Gespeichert wird nur, was du ausdrücklich als Thema vorschlägst.
-          Die Wortwolke im Hintergrund zeigt die Themen, die das Spiel schon werten kann – keine Eingaben.{' '}
+          Die Wortwolke im Hintergrund zeigt die Themen, die das Spiel schon kennt – keine Eingaben.{' '}
           <a href="#/datenschutz">Datenschutzerklärung</a>
         </details>
       </div>

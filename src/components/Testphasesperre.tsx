@@ -6,9 +6,10 @@ export function Testphasesperre() {
     <main className="start">
       <div className="start-inhalt stimmzettel">
         <div className="start-kopf">
-          <div>
+          <div className="start-kopf-text">
             <h1 className="titel">Politik-Duell</h1>
-            <p className="slogan">Versprechen kann jeder.</p>
+            <p className="slogan">Entdecken. Vergleichen. Hinterfragen.</p>
+            <p className="leitfrage">Welcher Weg überzeugt dich?</p>
           </div>
           <Logo groesse={72} />
         </div>
