@@ -159,3 +159,37 @@ describe('Gesamtstand bei offener Spieldauer', () => {
     expect(text).toContain('Beste Lösung aller Parteien')
   })
 })
+
+describe('Schlanke Auswertung', () => {
+  it('zeigt eine Überschrift, das Urteil im Kopf des Bogens und nur einen Hinweis zur Methode', () => {
+    const spieler = spielerPaar(MOCK_DATEN)
+    const basis = erstelleRundenErgebnis(beispielAnalyse(), 1, spieler, MOCK_DATEN, { auswahlOptionen: { seed: 'p-2' } })
+    const runde = { ...basis, eingaben: ['Meine Miete frisst mein halbes Gehalt.'] }
+    const html = aufloesung(MOCK_DATEN, runde, spieler)
+
+    // Eigene Worte als Überschrift, keine zweite Fassung der KI und keine Eingabe-Blase daneben.
+    expect(html).toContain('Meine Miete frisst mein halbes Gehalt.')
+    expect(html).not.toContain(runde.zusammenfassung)
+    expect(html).not.toContain('Deine Eingabe')
+    // Urteil steht im Kopf, vor den Ursachen-Zeilen.
+    const kopf = html.slice(html.indexOf('class="duell-kopf"'), html.indexOf('class="duell-zeilen"'))
+    expect(kopf).toMatch(/class="rundensieger/)
+    // Keine Sonderkästen mehr, Methode und Zählweise nur einmal in der Fußnote.
+    expect(html).not.toContain('Was heißt das für euch?')
+    expect(html.match(/So bewerten wir/g)).toHaveLength(1)
+    expect(html.match(/Wie wird gezählt\?/g)).toHaveLength(1)
+    expect(html).toContain('aufloesung-fuss')
+    // Beste Lösung gehört zum Bogen.
+    const bogen = html.slice(html.indexOf('class="duell"'), html.indexOf('aufloesung-fuss'))
+    expect(bogen).toContain('Beste Lösung aller Parteien')
+  })
+
+  it('zeigt nach Nachfragen die gekennzeichnete Kurzfassung der KI und die Eingaben zum Aufklappen', () => {
+    const spieler = spielerPaar(MOCK_DATEN)
+    const basis = erstelleRundenErgebnis(beispielAnalyse(), 1, spieler, MOCK_DATEN, { auswahlOptionen: { seed: 'p-2' } })
+    const runde = { ...basis, eingaben: ['Wohnen ist zu teuer.', 'Die Miete steigt jedes Jahr.'] }
+    const html = aufloesung(MOCK_DATEN, runde, spieler)
+    expect(html).toContain(runde.zusammenfassung)
+    expect(html).toMatch(/<details class="deine-eingabe"><summary>Deine Eingaben \(2\)<\/summary>/)
+  })
+})

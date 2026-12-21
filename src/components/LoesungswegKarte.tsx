@@ -49,6 +49,11 @@ export interface LoesungswegKarteProps {
    * der Auflösung kommen.
    */
   ohnePunkte?: boolean
+  /**
+   * Kein „KI-Entwurf“-Abzeichen im Kopf – wenn die Auflösung den Prüfstand schon einmal für alle Wege nennt.
+   * Der Prüfstatus in „Fachliche Einordnung“ bleibt.
+   */
+  ohneKiMarke?: boolean
 }
 
 /**
@@ -97,6 +102,7 @@ export function LoesungswegKarte({
   verdeckt = false,
   zeigeParteiBeiBelegen,
   ohnePunkte = false,
+  ohneKiMarke = false,
 }: LoesungswegKarteProps) {
   const landName = useLandName()
   const { einordnung } = weg
@@ -116,10 +122,10 @@ export function LoesungswegKarte({
 
   return (
     <article className={kartenKlasse} style={akzentStil}>
-      {(label || einordnung.ki_entwurf) && (
+      {(label || (einordnung.ki_entwurf && !ohneKiMarke)) && (
         <div className="weg-kopf">
           {label && <span className="duell-massnahme-partei">{label}</span>}
-          {einordnung.ki_entwurf && (
+          {einordnung.ki_entwurf && !ohneKiMarke && (
             <span className="badge-ungeprueft weg-status-badge" title={KI_HINWEIS}>
               {KI_ENTWURF}
             </span>
