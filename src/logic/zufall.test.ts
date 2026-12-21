@@ -53,4 +53,13 @@ describe('Zufallsbeispiel für die Eingabe', () => {
   it('gibt null zurück, wenn die Datenbank nichts Passendes hat', () => {
     expect(zufallsBeispiel({ ...MOCK_DATEN, abdeckung: [], haltungen: [] }, optionen)).toBeNull()
   })
+
+  it('funktioniert im Blind-Duell ohne vorgewählte Parteien', () => {
+    const blindOptionen = { parteiIds: null, laender: [null], mitHaltung: true }
+    const k = beispielKandidaten(MOCK_DATEN, blindOptionen)
+    expect(k.problem.length).toBeGreaterThan(0)
+    expect(k.forderung.length).toBeGreaterThan(0)
+    expect(k.wert.length).toBeGreaterThan(0)
+    expect(zufallsBeispiel(MOCK_DATEN, blindOptionen)).not.toBeNull()
+  })
 })

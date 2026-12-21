@@ -20,6 +20,7 @@ import {
   VORLAEUFIG,
   VORLAEUFIG_ERKLAERUNG,
 } from './belege'
+import { BlindDuell } from './BlindDuell'
 import { EigeneEinschaetzung } from './EigeneEinschaetzung'
 import { ForderungsKarte } from './ForderungsKarte'
 import { HaltungsKarte } from './HaltungsKarte'
@@ -349,20 +350,29 @@ function WeitereParteien({
 export function Aufloesung({
   runde,
   spieler,
+  land = null,
   onEinschaetzung,
+  onBlindAufloesen,
+  onThema,
   onNeuesThema,
   onBeenden,
 }: {
   runde: RundenErgebnis
-  spieler: [Spieler, Spieler]
+  spieler: [Spieler, Spieler] | null
+  /** Optionales Bundesland im Blind-Duell. */
+  land?: string | null
   onEinschaetzung: (neu: RundenEinschaetzung) => void
+  onBlindAufloesen?: () => void
+  /** Klick auf ein verwandtes Alltagsthema einer Haltungskarte: startet direkt das nächste Thema. */
+  onThema?: (themaId: number) => void
   onNeuesThema: () => void
   onBeenden: () => void
 }) {
   const daten = useDaten()
   const { ursachen } = daten
   const art = runde.art ?? 'problem'
-  const laender = spieler.map((s) => s.land)
+  const istBlind = runde.modus === 'blind' || !spieler
+  const laender = spieler ? spieler.map((s) => s.land) : [land]
   const forderungInfo =
     art === 'forderung' && runde.forderung ? forderungskarte(daten, runde.forderung.instrument_id, laender) : null
   const haltungInfo = art === 'haltung' && runde.haltung ? haltungskarte(daten, runde.haltung.haltung_id) : null
@@ -410,7 +420,15 @@ export function Aufloesung({
       )}
       <p className="meta">{metaText}</p>
 
-      {art === 'forderung' ? (
+      {istBlind ? (
+        <BlindDuell
+          runde={runde}
+          land={land}
+          onEinschaetzung={onEinschaetzung}
+          onAufloesen={onBlindAufloesen ?? (() => {})}
+          onThema={onThema}
+        />
+      ) : art === 'forderung' ? (
         forderungInfo && runde.forderung ? (
           <>
             <ForderungsKarte
@@ -437,7 +455,7 @@ export function Aufloesung({
         )
       ) : art === 'haltung' ? (
         haltungInfo && runde.haltung ? (
-          <HaltungsKarte haltungId={runde.haltung.haltung_id} />
+          <HaltungsKarte haltungId={runde.haltung.haltung_id} onThema={onThema} />
         ) : (
           <section className="ungeprueft">
             <span className="badge-ungeprueft">Daten unvollständig</span>
@@ -500,7 +518,7 @@ export function Aufloesung({
         </>
       )}
 
-      {(runde.auswahl || forderungInfo || haltungInfo) && (
+      {(runde.auswahl || runde.blindAuswahl || forderungInfo || haltungInfo) && (
         <p className="hinweis methode-link">
           Sachliche Übersicht nach offener Methode, kein Urteil über Parteien.{' '}
           <a href="#/methode">Zur Methode · Fehler melden</a>

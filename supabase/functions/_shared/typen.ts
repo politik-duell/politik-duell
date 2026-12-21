@@ -348,8 +348,8 @@ export interface AnalyseAnfrage {
   seiten: [Seite, Seite]
   /** Zugang zur geschlossenen Testphase (Token aus dem Einladungslink) – dann zählen auch KI-Entwürfe. */
   zugang?: string | null
-  /** IDs der beiden gewählten Parteien (A, B) – zum Speichern der Runde. */
-  parteien: [number, number]
+  /** IDs der beiden gewählten Parteien (A, B) im Parteien-Duell; im Blind-Duell optional. */
+  parteien?: [number, number] | null
   /**
    * Von der Person angetippte Ursachen eines Themas (statt einer Schilderung). Dann fragt die
    * Edge Function keine KI, sondern wertet und speichert die Runde mit diesen Ursachen.

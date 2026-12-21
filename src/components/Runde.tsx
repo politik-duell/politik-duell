@@ -1,17 +1,19 @@
 import { useEffect, useRef, useState } from 'react'
 import { useDaten } from '../data/kontext'
-import { analysiere, AnalyseFehler, type Daten } from '../data/quelle'
+import { analysiere, AnalyseFehler, waehlbareLaender, type Daten } from '../data/quelle'
 import type { AnalyseAntwort, Nachricht, Seite } from '../data/types'
 import { forderungskarte } from '../logic/forderung'
 import { haltungskarte } from '../logic/haltung'
 import { zufallsBeispiel, type BeispielArt } from '../logic/zufall'
 import {
+  erstelleBlindRundenErgebnis,
   erstelleForderungsErgebnis,
   erstelleHaltungsErgebnis,
   erstelleRundenErgebnis,
   mitKarte,
   type Karte,
   type RundenErgebnis,
+  type SpielModus,
   type Spieler,
 } from '../spiel'
 import { VorschlagFormular } from './ThemaVorschlag'
@@ -152,11 +154,21 @@ const spielerTexte = (v: Nachricht[]) => v.filter((n) => n.von === 'spieler').ma
 
 export function Runde({
   nr,
+  modus = 'parteien',
   spieler,
+  land = null,
+  onLandChange,
+  startThemaId = null,
   onErgebnis,
 }: {
   nr: number
-  spieler: [Spieler, Spieler]
+  modus?: SpielModus
+  spieler: [Spieler, Spieler] | null
+  /** Optionales Bundesland im Blind-Duell (wird beim Weiterspielen beibehalten). */
+  land?: string | null
+  onLandChange?: (land: string | null) => void
+  /** Optionales Start-Thema (z. B. nach Klick auf ein verwandtes Alltagsthema einer Haltungskarte). */
+  startThemaId?: number | null
   onErgebnis: (r: RundenErgebnis) => void
 }) {
   // Nach einem Neustart gehört selbst eine neue erste Runde nicht mehr zu dieser Anfrage.
@@ -210,7 +222,7 @@ export function Runde({
     symptom?: number
     /** Eine Ursache passt nur teilweise: was abweicht. */
     abweichung?: string
-  } | null>(null)
+  } | null>(() => (startThemaId !== null ? { thema_id: startThemaId, vorauswahl: [] } : null))
   /**
    * Neutrale Zusammenfassung der KI zu einem geschilderten Problem – für die Anzeige nach einer Auswahl.
    * Bei einer Forderung bleibt sie leer: Dann steht das Thema mit den gewählten Ursachen als Problem da.
@@ -229,11 +241,26 @@ export function Runde({
   const [beispiel, setBeispiel] = useState<BeispielArt | null>(null)
   const daten = useDaten()
 
-  const seiten = spieler.map(({ land }) => ({ land })) as [Seite, Seite]
+  const istBlind = modus === 'blind' || !spieler
+  const aktivesLand = spieler ? spieler[0].land : land
+  const seiten: [Seite, Seite] = spieler
+    ? (spieler.map(({ land: l }) => ({ land: l })) as [Seite, Seite])
+    : [{ land: aktivesLand }, { land: aktivesLand }]
   const laender = seiten.map((s) => s.land)
-  const parteiIds: [number, number] = [spieler[0].partei.id, spieler[1].partei.id]
+  const parteiIds: [number, number] | null = spieler ? [spieler[0].partei.id, spieler[1].partei.id] : null
+  const laenderOptionen = istBlind ? waehlbareLaender(daten) : []
   const [nurProbleme, setNurProbleme] = useState(liesNurProbleme)
   const beispielOptionen = { parteiIds, laender, mitHaltung: haltung === null, nurProbleme }
+
+  function baueProblemErgebnis(
+    analyse: AnalyseAntwort,
+    extra: { forderung?: RundenErgebnis['forderung']; karten?: Karte[] },
+  ): RundenErgebnis {
+    if (istBlind || !spieler) {
+      return erstelleBlindRundenErgebnis(analyse, nr, aktivesLand, daten, extra)
+    }
+    return erstelleRundenErgebnis(analyse, nr, spieler, daten, extra)
+  }
 
   function wuerfeln() {
     const b = zufallsBeispiel(daten, beispielOptionen, eingabe.trim() || null)
@@ -251,6 +278,8 @@ export function Runde({
         themaId: forderung.thema_id,
         eingaben,
         karten,
+        land: aktivesLand,
+        modus: istBlind ? 'blind' : 'parteien',
       }),
     )
   }
@@ -263,6 +292,7 @@ export function Runde({
       erstelleHaltungsErgebnis(haltung, nr, daten, {
         eingaben,
         karten,
+        modus: istBlind ? 'blind' : 'parteien',
       }),
     )
   }
@@ -294,7 +324,7 @@ export function Runde({
       analyse = await analysiere(daten, {
         verlauf: neu,
         seiten,
-        parteien: [spieler[0].partei.id, spieler[1].partei.id],
+        ...(parteiIds ? { parteien: parteiIds } : {}),
       })
     } catch (err) {
       // Eingabe zurückgeben, damit sie erneut gesendet werden kann.
@@ -324,6 +354,8 @@ export function Runde({
           zusammenfassung: analyse.zusammenfassung || undefined,
           eingaben: spielerTexte(neu),
           karten: rundenKarten,
+          land: aktivesLand,
+          modus: istBlind ? 'blind' : 'parteien',
         }),
       )
       return
@@ -336,6 +368,7 @@ export function Runde({
           zusammenfassung: analyse.zusammenfassung || undefined,
           eingaben: spielerTexte(neu),
           karten: rundenKarten,
+          modus: istBlind ? 'blind' : 'parteien',
         }),
       )
       return
@@ -401,7 +434,7 @@ export function Runde({
       setVorschlagen(true)
     } else {
       onErgebnis({
-        ...erstelleRundenErgebnis(analyse, nr, spieler, daten, {
+        ...baueProblemErgebnis(analyse, {
           ...(schritt.forderung ? { forderung: schritt.forderung } : {}),
           karten: rundenKarten,
         }),
@@ -456,7 +489,7 @@ export function Runde({
       analyse = await analysiere(daten, {
         verlauf: [],
         seiten,
-        parteien: [spieler[0].partei.id, spieler[1].partei.id],
+        ...(parteiIds ? { parteien: parteiIds } : {}),
         auswahl: { thema_id: themaId, ursachen_ids: ursachenIds, ...(symptom !== undefined ? { symptom } : {}) },
       })
     } catch (err) {
@@ -473,11 +506,8 @@ export function Runde({
     const unveraendert =
       vorschlag.length > 0 && vorschlag.length === ursachenIds.length && ursachenIds.every((id) => vorschlag.includes(id))
     onErgebnis({
-      ...erstelleRundenErgebnis(
+      ...baueProblemErgebnis(
         { ...analyse, zusammenfassung: (unveraendert && zusammenfassung) || analyse.zusammenfassung },
-        nr,
-        spieler,
-        daten,
         { ...(forderung ? { forderung } : {}), karten },
       ),
       ...(eingaben.length ? { eingaben } : {}),
@@ -499,6 +529,25 @@ export function Runde({
   return (
     <main className="seite runde">
       <h2>Welches Alltagsproblem nervt dich?</h2>
+
+      {istBlind && laenderOptionen.length > 0 && (
+        <div className="blind-land-wahl">
+          <label htmlFor="blind-land">Bundesland (optional, für Landesthemen)</label>
+          <select
+            id="blind-land"
+            value={land ?? ''}
+            onChange={(e) => onLandChange?.(e.target.value || null)}
+            disabled={denkt}
+          >
+            <option value="">Nur Bundesprogramme</option>
+            {laenderOptionen.map((l) => (
+              <option key={l.id} value={l.id}>
+                {l.name}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
 
       <div className="verlauf" aria-live="polite">
         {vorher.map((n, i) =>

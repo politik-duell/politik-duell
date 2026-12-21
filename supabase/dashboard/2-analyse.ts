@@ -501,7 +501,14 @@ function pruefeAnfrage(roh) {
     if (n.text.trim().length === 0 || n.text.length > MAX_TEXTLAENGE) throw new EingabeFehler("Text zu lang oder leer.");
   }
   if (!auswahl && a.verlauf[a.verlauf.length - 1].von !== "spieler") throw new EingabeFehler("Letzte Nachricht muss vom Spieler sein.");
-  if (!Array.isArray(a.parteien) || a.parteien.length !== 2 || !a.parteien.every((p) => Number.isInteger(p)) || a.parteien[0] === a.parteien[1]) throw new EingabeFehler("Ung\xFCltige Parteien.");
+  let parteien = null;
+  if (a.parteien !== void 0 && a.parteien !== null) {
+    if (!Array.isArray(a.parteien) || a.parteien.length !== 2 || !a.parteien.every((p) => Number.isInteger(p)) || a.parteien[0] === a.parteien[1]) throw new EingabeFehler("Ung\xFCltige Parteien.");
+    parteien = [
+      a.parteien[0],
+      a.parteien[1]
+    ];
+  }
   const seiten = pruefeSeiten(a);
   if (a.zugang !== null && a.zugang !== void 0 && (typeof a.zugang !== "string" || !/^[A-Za-z0-9_-]{43}$/.test(a.zugang))) throw new EingabeFehler("Ung\xFCltiger Zugang zur Testphase.");
   return {
@@ -509,7 +516,9 @@ function pruefeAnfrage(roh) {
     verlauf: a.verlauf,
     seiten,
     zugang: a.zugang ?? null,
-    parteien: a.parteien,
+    ...parteien ? {
+      parteien
+    } : {},
     auswahl
   };
 }
