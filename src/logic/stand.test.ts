@@ -143,3 +143,15 @@ describe('Datenstand (#/themen)', () => {
     })
   })
 })
+
+it('kennzeichnet eine noch nicht gesuchte Ursache trotz vorhandener Bundesprogramme als begonnen', () => {
+  const thema = MOCK_DATEN.themen.find((t) => t.id === 2)!
+  const daten: Daten = {
+    ...MOCK_DATEN,
+    themen: [thema],
+    abdeckung: MOCK_DATEN.parteien.map((p) => ({
+      partei_id: p.id, thema_id: thema.id, art: 'massnahmen', stand: '2026-10-01', begruendung: null, durchsucht_fuer: [201],
+    })),
+  }
+  expect(fortschritt(daten).themen).toEqual({ gesamt: 1, vollstaendig: 0, begonnen: 1 })
+})
