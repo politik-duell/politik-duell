@@ -1,12 +1,14 @@
 import { useEffect, useState } from 'react'
+import { UMSETZBARKEIT_TEXT, WIRKSAMKEIT_TEXT, type BewertungsStufe } from '../components/belege'
 import { supabase } from '../data/quelle'
 import { BETREIBER } from './betreiber'
 import { UMSETZBARKEIT, WIRKSAMKEIT } from './massstab'
 
 // „So bewerten wir“ (#/methode): offene Methode und Fehlermeldung.
-// Die Skalen hier müssen zu den Bewertungen in der Datenbank passen – wer
-// Maßnahmen bewertet, richtet sich nach dieser Seite.
+// Die Skalen hier passen zu den Bewertungen in der Datenbank – im Spiel werden sie
+// rein sprachlich angezeigt, ohne Punkte, Balken oder automatische Sieger.
 
+/** Nummerierte Skala für die interne Prüfseite (`src/pruefung/Pruefseite.tsx`). */
 export function Skala({ stufen }: { stufen: string[] }) {
   return (
     <dl className="skala">
@@ -14,6 +16,22 @@ export function Skala({ stufen }: { stufen: string[] }) {
         <div key={wert}>
           <dt>{wert}</dt>
           <dd>{text}</dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
+const STUFEN: readonly BewertungsStufe[] = [0, 1, 2, 3]
+
+/** Rein sprachliche Darstellung der Bewertungsstufen auf der Methodenseite – ohne Ziffernpunkte. */
+function SprachSkala({ titel, erklaerung }: { titel: Record<BewertungsStufe, string>; erklaerung: string[] }) {
+  return (
+    <dl className="skala-sprachlich">
+      {STUFEN.map((stufe) => (
+        <div key={stufe}>
+          <dt>{titel[stufe]}</dt>
+          <dd>{erklaerung[stufe]}</dd>
         </div>
       ))}
     </dl>
@@ -64,22 +82,24 @@ export function Methode() {
     <article>
       <h1>So bewerten wir</h1>
       <p>
-        Das Politik-Duell fragt nicht, welche Partei sympathischer ist, sondern wer liefert: welche Partei für ein
-        konkretes Alltagsproblem die wirksamste und umsetzbare Lösung anbietet. Alle Parteien werden nach denselben
-        Kriterien bewertet. Das Ergebnis steht vorher nicht fest: Liefert eine Partei nachweislich die beste Lösung, gewinnt sie – egal welche.
+        Politik-Duell – <strong>Entdecken. Vergleichen. Hinterfragen.</strong> Welcher Weg überzeugt dich? Das Spiel
+        stellt für konkrete Alltagsprobleme gegenüber, welche Lösungswege die Parteien in ihren Wahlprogrammen
+        vorschlagen – mit wörtlichen Belegen und sachlicher Einordnung. Alle Parteien werden nach denselben Kriterien
+        betrachtet. Es gibt keine Punkte, keine Ranglisten und keine automatischen Sieger: Am Ende bildet ihr euch
+        selbst ein Urteil.
       </p>
 
       <h2>1. Vom Problem zu den Ursachen</h2>
       <p>
         Jedes Thema (z. B. Miete) hat Ursachen, die wir mit einer Quelle belegen (z. B. „zu wenig Neubau“). Nennst du ein
-        Problem, schlägt eine KI ein Thema und die passenden Ursachen vor. Vor jeder Wertung siehst du die Ursachen des
-        Themas und bestätigst, was auf dich zutrifft – gewertet wird nur das. Passt nichts davon, wird die Runde nicht
-        gewertet, und wir sehen uns an, welche Ursache fehlt. Die KI vergibt keine Punkte, nennt keine Quellen und
-        bewertet keine Parteien.
+        Problem, schlägt eine KI ein Thema und die passenden Ursachen vor. Vor jedem Vergleich siehst du die Ursachen
+        des Themas und bestätigst, was auf dich zutrifft – verglichen wird nur das. Passt nichts davon, bleibt das
+        Thema ohne Vergleich, und du kannst das fehlende Problem vorschlagen. Die KI wählt keine Lösungswege aus, nennt
+        keine Quellen und bewertet keine Parteien.
       </p>
       <p>
         Die Ursachen legen wir fest, bevor wir in die Wahlprogramme schauen. Sie beschreiben, was schiefläuft, nicht wie
-        es zu beheben ist – so können Lösungen aus ganz unterschiedlichen Richtungen Punkte bekommen. Wir stützen uns auf
+        es zu beheben ist – so werden Lösungswege aus ganz unterschiedlichen Richtungen sichtbar. Wir stützen uns auf
         Quellen unterschiedlicher Ausrichtung und prüfen, ob die Problemdiagnosen aus der Fachdebatte vorkommen. Eine
         Diagnose, die sich nicht unabhängig belegen lässt, nehmen wir nicht auf – gleich, wer sie vertritt.
       </p>
@@ -109,45 +129,47 @@ export function Methode() {
 
       <p>
         <strong>Nicht jede Äußerung ist ein Problem.</strong> Nennst du eine Forderung, fragt das Spiel nach dem
-        Alltagsproblem dahinter; eine Haltung benennt es als Haltung, über die man verschieden denken kann. Beides gibt
-        keine Punkte. Berührt eine Haltung eine Wertfrage, zu der alle sieben Programme ausgewertet sind, zeigt das
-        Spiel, wo die Parteien dazu stehen – mit Wortlaut und Seite im Programm, ohne Richtig oder Falsch – und welche
-        Ziele dabei gegeneinander stehen. Auf Äußerungen, die einer Gruppe die Menschenwürde oder gleiche Rechte absprechen, zu Gewalt
+        Alltagsproblem dahinter; eine Haltung benennt es als Wertfrage, über die man verschieden denken kann. Wurde eine
+        bekannte Forderung oder Haltung erkannt, kannst du sie auf Wunsch auch direkt anschauen: als Forderungskarte
+        (welche Programme diesen Weg vorschlagen und was die Forschung dazu sagt) oder als Haltungskarte (wo die
+        Parteien dazu stehen und welche Ziele gegeneinander stehen – mit Wortlaut und Seite im Programm, ohne Richtig
+        oder Falsch). Auf Äußerungen, die einer Gruppe die Menschenwürde oder gleiche Rechte absprechen, zu Gewalt
         aufrufen oder Personen beleidigen, geht das Spiel nicht ein (Art. 1 und 3 Grundgesetz) – gleich, aus welcher
-        Richtung sie kommen. Gespeichert wird davon nichts. Ein pauschales Urteil über eine Gruppe ist noch
-        kein solcher Fall: Dann fragt das Spiel, was du selbst erlebt hast. Die Wahlprogramme der Parteien werden davon
-        nicht berührt – sie werden zitiert und nach denselben Kriterien bewertet wie alle anderen.
+        Richtung sie kommen. Gespeichert wird davon nichts. Ein pauschales Urteil über eine Gruppe ist noch kein solcher
+        Fall: Dann fragt das Spiel, was du selbst erlebt hast. Die Wahlprogramme der Parteien werden davon nicht berührt
+        – sie werden zitiert und nach denselben Kriterien eingeordnet wie alle anderen.
       </p>
 
       <h2>2. Maßnahmen aus den Wahlprogrammen</h2>
       <p>
         Für jede Partei erfassen wir die Maßnahmen aus ihrem Wahlprogramm zur Bundestagswahl 2025, die an diesen
         Ursachen ansetzen – mit wörtlichem Zitat, Seitenangabe, Stand des Programms und, wo vorhanden, einer Studie zur
-        Wirkung. Jede Bewertung hat eine kurze Begründung, die in der Auflösung angezeigt wird. Ins Spiel kommt ein
-        Thema für eine Partei erst, wenn alle Einträge dazu geprüft sind.
+        Wirkung. Jede fachliche Einordnung hat eine kurze Begründung, die du in der Ansicht aufklappen kannst. Ins
+        reguläre Spiel kommt ein Thema für eine Partei erst, wenn alle Einträge dazu geprüft sind.
       </p>
       <p>
-        <strong>In der Beta</strong> zählen auch vorläufige Bewertungen, die eine KI nach dieser Methode ohne
-        Parteinamen erstellt hat und die Menschen noch nicht geprüft haben. Sie sind an jedem Ergebnis als „vorläufig“
-        gekennzeichnet; bei jeder Maßnahme steht in der Rechnung, ob der KI-Entwurf ohne oder mit Kenntnis der Partei
-        entstanden ist. Geprüft wird zuerst, was im Spiel am häufigsten vorkommt.
+        <strong>In der Beta</strong> erscheinen auch vorläufige Einschätzungen, die eine KI nach dieser Methode ohne
+        Parteinamen erstellt hat und die Menschen noch nicht geprüft haben. Sie sind klar als „vorläufig“ bzw.
+        „KI-Entwurf“ gekennzeichnet; in den Details trennen wir dabei ehrlich zwischen der <em>Quellenprüfung</em>{' '}
+        (Zitat und Programmseite) und der <em>fachlichen Bewertung</em> (KI-Entwurf vs. von Menschen geprüft). Geprüft
+        wird zuerst, was im Spiel am häufigsten vorkommt.
       </p>
       <p>
         <strong>Was als Maßnahme zählt:</strong> eine Zusage, etwas zu tun. Ein Ziel oder Leitbild ohne Handlung
         („gute Kitas für alle“) und ein bloßer Prüfauftrag zählen nicht; dann zeigen wir, dass das Programm das Ziel
-        nennt, aber keine Maßnahme. Wie bestimmt eine Zusage ist, fließt in die Umsetzbarkeit ein. Wie lang ein Programm
-        ist, rechnen wir nicht heraus: Wir durchsuchen jedes gleich gründlich und ordnen gleiche Lösungswege überall
-        denselben Ursachen zu.
+        nennt, aber keine konkrete Maßnahme. Wie bestimmt eine Zusage ist, fließt in die Umsetzbarkeit ein. Wie lang ein
+        Programm ist, verzerrt den Vergleich nicht: Wir durchsuchen jedes gleich gründlich und ordnen gleiche
+        Lösungswege überall denselben Ursachen zu.
       </p>
       <p>
         <strong>Wer bewertet?</strong> Mindestens zwei, besser drei unabhängige Prüfende mit Fachwissen, die wir
-        persönlich einladen. Jede Person bewertet die Maßnahmen eines Themas für sich: ohne Parteinamen, in gemischter
-        Reihenfolge und ohne die Bewertungen der anderen zu sehen. Unseren Entwurf mit Begründung sehen sie erst,
-        nachdem sie selbst bewertet haben. Je Maßnahme zählt der Median der Einzelwerte, getrennt für Wirksamkeit und
-        Umsetzbarkeit; die Punkte ergeben sich erst daraus. Liegen die Einschätzungen weit auseinander, klären wir den
-        Maßstab, bevor wir die Werte übernehmen. Schlagen mehrere Programme denselben Lösungsweg vor, wird er einmal
-        bewertet – die Bewertung gilt dann für alle Parteien und Länder gleich. Zitat, Seite und Zuordnung zu den
-        Ursachen prüfen wir zusätzlich selbst.
+        persönlich einladen. Jede Person schätzt die Maßnahmen eines Themas für sich ein: ohne Parteinamen, in
+        gemischter Reihenfolge und ohne die Einschätzungen der anderen zu sehen. Unseren Entwurf mit Begründung sehen
+        sie erst, nachdem sie selbst eingeschätzt haben. Je Maßnahme zählt der Median der Einzelwerte, getrennt für
+        Wirksamkeit und Umsetzbarkeit. Liegen die Einschätzungen weit auseinander, klären wir den Maßstab, bevor wir
+        die Werte übernehmen. Schlagen mehrere Programme denselben Lösungsweg vor, wird er einmal eingeordnet – die
+        fachliche Einschätzung gilt dann für alle Parteien und Länder gleich. Zitat, Seite und Zuordnung zu den Ursachen
+        prüfen wir zusätzlich selbst.
       </p>
       <Pruefende />
       <p>
@@ -155,98 +177,105 @@ export function Methode() {
         Impressum).
       </p>
 
-      <h2>3. Zwei Kriterien, je 0 bis 3 Punkte</h2>
-      <h3>Wirksamkeit: Wie stark hilft die Maßnahme den Betroffenen?</h3>
+      <h2>3. Zwei qualitative Kriterien: Wirksamkeit und Umsetzbarkeit</h2>
+      <p>
+        Jeden Lösungsweg ordnen wir getrennt nach zwei Kriterien ein. Im Spiel zeigen wir diese Einordnung rein
+        sprachlich und auf Wunsch aufklappbar – ohne Ziffern, ohne Formel und ohne Balken. (Für den Median der
+        Prüfenden und interne Qualitätsanalysen bilden die vier Stufen im Hintergrund eine Skala; sie beeinflusst im
+        Spiel weder Auswahl noch Reihenfolge der Lösungswege.)
+      </p>
+      <h3>Wirksamkeit: Wie stark hilft der Lösungsweg den Betroffenen?</h3>
       <p>
         Jedes Thema hat ein Ziel aus Sicht der Menschen, die das Problem haben – bei Miete etwa: eine passende Wohnung
-        finden und die Miete dauerhaft bezahlen können. Wir bewerten, wie stark eine Maßnahme über die Ursache, an der
-        sie ansetzt, zu diesem Ziel beiträgt.
+        finden und die Miete dauerhaft bezahlen können. Wir schätzen ein, wie stark eine Maßnahme über die Ursache, an
+        der sie ansetzt, zu diesem Ziel beiträgt.
       </p>
-      <Skala stufen={WIRKSAMKEIT} />
+      <SprachSkala titel={WIRKSAMKEIT_TEXT} erklaerung={WIRKSAMKEIT} />
       <p>
-        Die höchste Stufe setzt voraus, dass die Wirkung belegt ist – durch übereinstimmende Studien oder Erfahrungen
-        anderswo. Kommt die Forschung zu unterschiedlichen Ergebnissen, vergeben wir höchstens 2 und nennen in der
-        Begründung beide Seiten. Gemessen wird die erwartete Verbesserung für die Betroffenen, nicht, ob eine Zielzahl
-        aus einer Studie genau erreicht wird.
+        Die höchste Stufe (<em>hilft stark</em>) setzt voraus, dass die Wirkung belegt ist – durch übereinstimmende
+        Studien oder Erfahrungen anderswo. Kommt die Forschung zu unterschiedlichen Ergebnissen, vergeben wir höchstens{' '}
+        <em>hilft spürbar</em> und nennen in der Begründung beide Seiten. Betrachtet wird die erwartete Verbesserung für
+        die Betroffenen, nicht, ob eine Zielzahl aus einer Studie genau erreicht wird.
       </p>
       <p>
         Lehnt eine Maßnahme ein Mittel nur ab oder nimmt es zurück, zählt, was sie selbst zum Ziel beiträgt. Ist das
-        abgelehnte Mittel nicht selbst Teil des Problems, ist die Wirksamkeit 0 – auch wenn es nur schwach wirkt. Was
-        eine Partei stattdessen vorschlägt, bewerten wir als eigene Maßnahme.
+        abgelehnte Mittel nicht selbst Teil des Problems, lautet die Einschätzung <em>hilft nicht</em> – auch wenn das
+        abgelehnte Mittel nur schwach wirkt. Was eine Partei stattdessen vorschlägt, ordnen wir als eigene Maßnahme ein.
       </p>
-      <h3>Umsetzbarkeit: Ist sie rechtlich, finanziell und zeitlich realistisch?</h3>
-      <Skala stufen={UMSETZBARKEIT} />
+      <h3>Umsetzbarkeit: Ist der Weg rechtlich, finanziell und zeitlich realistisch?</h3>
+      <SprachSkala titel={UMSETZBARKEIT_TEXT} erklaerung={UMSETZBARKEIT} />
       <p>
         Maßstab ist die Regierung der Ebene, aus deren Programm die Maßnahme stammt. Verspricht ein Bundesprogramm etwas,
-        wofür die Länder zuständig sind (etwa in der Schule), gibt es 2, wenn der Bund mit Geld, einem Programm oder einer
-        Vereinbarung beitragen kann, und 1, wenn nur die Länder es über ihr eigenes Recht regeln können.
+        wofür die Länder zuständig sind (etwa in der Schule), lautet die Einschätzung <em>umsetzbar mit Aufwand</em>,
+        wenn der Bund mit Geld, einem Programm oder einer Vereinbarung beitragen kann, und{' '}
+        <em>nur mit großen Hürden</em>, wenn nur die Länder es über ihr eigenes Recht regeln können.
       </p>
       <p>
-        <strong>Für alle gleich:</strong> Jede Maßnahme zählt für alle mit derselben Bewertung – eine Auf- oder Abwertung
-        je nach Lebenslage (etwa für Mieter:innen) gibt es vorerst nicht. Wen eine Maßnahme belegt be- oder entlastet,
-        zeigt die Auflösung unter „Was heißt das für euch?“, ohne Punkte.
+        <strong>Für alle gleich:</strong> Jede Maßnahme erhält eine einheitliche sachliche Einordnung – eine Auf- oder
+        Abwertung je nach Lebenslage (etwa für Mieter:innen) gibt es vorerst nicht. Wen eine Maßnahme belegt be- oder
+        entlastet, zeigt die Ansicht unter „Was heißt das für euch?“.
       </p>
 
-      <h2>4. Punkte in der Runde</h2>
+      <h2>4. Spielmodi, faire Auswahl und eigene Einschätzung</h2>
       <ul>
         <li>
-          Jede Maßnahme bekommt Wirksamkeit × Umsetzbarkeit, also 0 bis 9 Punkte. So bringt eine Maßnahme ohne Wirkung
-          keine Punkte, auch wenn sie leicht umzusetzen wäre – und eine wirksame, die sich nicht umsetzen lässt, ebenso
-          wenig.
+          <strong>Zwei Modi, freie Dauer:</strong> Im <em>Parteien-Duell</em> wählt ihr vorab zwei Parteien und
+          vergleicht ihre Lösungswege direkt mit Belegen. Im <em>Blind-Duell</em> startet ihr ohne Parteiwahl: Ihr
+          seht bis zu zwei unterschiedliche Lösungswege ohne Parteinamen. Ihr könnt verdeckt abstimmen oder direkt
+          auflösen. Ihr spielt ein einzelnes Thema oder so viele ihr wollt.
         </li>
         <li>
-          Geht eine Partei eine Ursache auf mehreren Wegen an, zählt der beste Weg voll, der zweite zur Hälfte, der
-          dritte zu einem Viertel und so weiter – zusammen höchstens 9 Punkte. Beispiel: 6 + 4 × ½ + 2 × ¼ = 8,5. Mehrere
-          Maßnahmen zum selben Lösungsweg zählen nur einmal.
+          <strong>Punktefreie, faire Auswahl:</strong> Gefiltert wird nach bestätigtem Thema, bestätigten Ursachen und
+          Zuständigkeitsebene (gewähltes Bundesland bei Landesthemen, sonst Bund). Zuerst gezeigt wird der Lösungsweg,
+          der die meisten eurer bestätigten Ursachen abdeckt. Bei Gleichstand entscheidet ein faires Zufallslos je Duell
+          – unabhängig von Wirksamkeit oder Umsetzbarkeit. Alle weiteren passenden Vorschläge bleiben unter „Weitere
+          passende Vorschläge“ erreichbar.
         </li>
         <li>
-          Warum so? Gute Politik besteht oft aus mehreren Instrumenten, die verschiedene Hebel eines Problems bewegen –
-          das soll zählen. Weitere Instrumente für dasselbe Problem überschneiden sich aber oft, und wer nur mehr
-          aufschreibt, soll nicht allein deshalb gewinnen. Deshalb zählt jeder weitere Weg weniger, und eine sehr gute
-          Einzelmaßnahme bleibt konkurrenzfähig. Die Gründe und die Forschung dazu stehen im Methodenpapier.
+          <strong>Gemeinsame Lösungswege sichtbar machen:</strong> Schlagen mehrere Parteien denselben Lösungsweg vor,
+          bündeln wir ihre Vorschläge. Im Blind-Duell zählt jede bestätigte Ursache, die mindestens einer dieser
+          Vorschläge aufgreift, genau einmal. Welche Ausgestaltung die einzelne Partei vorsieht, zeigen wir mit
+          Zitaten und Quellen nach der Auflösung.
         </li>
         <li>
-          Die Rundenpunkte sind die Summe über alle Ursachen, die du bestätigt hast (höchstens drei). Parteien setzen oft an verschiedenen Ursachen
-          an; so können sehr unterschiedliche Programme ähnlich viele Punkte erreichen.
+          <strong>Eigene Einschätzung statt automatischer Sieger:</strong> Es gibt keine Punktzahlen, keine Balken,
+          keine Rundensieger und keine Gleichstandsregeln. Beide Personen wählen am selben Gerät nacheinander verdeckt,
+          welcher Weg sie überzeugt. Erst wenn beide gewählt haben, seht ihr die beiden Stimmen. Eine einzelne Stimme
+          bleibt auch im Rückblick verdeckt. Ihr könnt jederzeit ohne Einschätzung weiterspielen oder aufhören.
         </li>
         <li>
-          Manche Folgen haben mehrere Ursachen zugleich – „Ich finde keine bezahlbare Wohnung“ etwa zu wenig Neubau, teure
-          Neuvermietung und wegfallende Sozialwohnungen. Beschreibst du so eine Folge, zählen alle diese Ursachen (nicht nur
-          drei); du kannst einzelne abwählen. Welche Ursachen zu einer Folge gehören, steht fest im Katalog.
+          <strong>Mehrere Ursachen und Symptomgruppen:</strong> Du kannst bis zu drei Ursachen bestätigen. Manche
+          Folgen haben mehrere Ursachen zugleich – „Ich finde keine bezahlbare Wohnung“ etwa zu wenig Neubau, teure
+          Neuvermietung und wegfallende Sozialwohnungen. Beschreibst du so eine Folge, sind alle zugehörigen Ursachen
+          vorausgewählt; du kannst einzelne abwählen.
         </li>
         <li>
-          Die höhere Summe gewinnt die Runde. Liegt die niedrigere höchstens 10 % darunter, sind beide gleichauf, und
-          die Runde zählt für beide: So knapp sagt der Abstand nicht, welche Lösung besser ist.
+          <strong>Bund und Länder:</strong> Wählt ihr ein Bundesland, zählt bei Ursachen in Länderzuständigkeit (etwa
+          Lehrkräfte oder Schulgebäude) das Landtagswahlprogramm, sonst das Bundesprogramm. Ist eine Partei in eurem
+          Land nicht angetreten, erklären wir das transparent – es wird niemandem als Niederlage ausgelegt. Das
+          Bundesland wird nicht gespeichert.
         </li>
         <li>
-          Wählt ihr ein Bundesland für die Partie, zählt für beide Parteien bei Ursachen, für die vor allem die Länder zuständig sind (etwa Lehrkräfte oder
-          Schulgebäude), das Wahlprogramm der Partei zur letzten Landtagswahl, sonst das Bundesprogramm. Je Partei und
-          Ursache zählt immer genau ein Programm. Ist eine Partei in eurem Land nicht angetreten, wird die Runde nicht
-          gewertet. Das Bundesland wird nicht gespeichert.
+          <strong>Lücken und fehlende Daten transparent erklären:</strong> Finden wir im Programm keine passende
+          Maßnahme zu den bestätigten Ursachen, sagen wir das offen – das heißt nur, dass im ausgewerteten Wahlprogramm
+          mit dem angegebenen Stand nichts dazu steht. Ist ein Thema für eine Partei noch nicht vollständig erfasst,
+          zeigen wir „noch nicht erfasst“. Auch weitere Parteien aus dem Katalog lassen sich in fester Reihenfolge
+          aufklappen – ohne Rangfolge.
         </li>
         <li>
-          Finden wir im Programm keine Maßnahme zu den Ursachen, gibt es 0 Punkte. Das heißt nur: Im Wahlprogramm mit
-          dem angegebenen Stand steht dazu nichts – nicht, dass die Partei sich nie dazu geäußert hätte. Steht zum
-          ganzen Thema nichts im Programm, halten wir fest, was wir durchsucht haben.
-        </li>
-        <li>
-          Haben wir das Programm einer Partei zu einem Thema noch nicht vollständig ausgewertet und geprüft – auch wenn
-          es nur nach einer später ergänzten Ursache noch nicht durchsucht ist –, zeigen wir „noch nicht erfasst“. Dann
-          wird die Runde nicht gewertet: Fehlende Daten sollen keiner Partei eine Runde
-          kosten. Bei der besten Lösung aller Parteien vergleichen wir nur Parteien, für die das Thema erfasst ist.
-        </li>
-        <li>
-          Zu Themen, die wir noch nicht bewertet haben, gibt es höchstens eine ungeprüfte Einschätzung, ohne Punkte und
-          ohne Links. Die Runde zählt dann nicht: Ihr nennt ein anderes Problem oder schlagt das Thema vor.
+          <strong>Unbekannte Themen:</strong> Zu Themen außerhalb des Katalogs gibt es höchstens eine kurz
+          gekennzeichnete, ungeprüfte Einschätzung ohne Katalogbelege. Ihr könnt direkt ein anderes Problem nennen oder
+          das Thema vorschlagen.
         </li>
       </ul>
 
       <h2>5. Folgen über das Thema hinaus</h2>
       <p>
-        Die Punkte messen nur, wie gut eine Maßnahme bei deinem Problem hilft. Viele Maßnahmen wirken aber auch
-        anderswo: Sie kosten den Staat Geld oder bringen welches ein, belasten oder entlasten andere, verändern den
-        Ausstoß von Treibhausgasen. Wie stark solche Folgen zählen sollen, ist eine politische Abwägung – die
-        überlassen wir dir. Deshalb zeigen wir sie unter „Einordnung“, rechnen sie aber nicht in die Punkte ein.
+        Wirksamkeit und Umsetzbarkeit betrachten nur, wie gut eine Maßnahme bei deinem Problem hilft. Viele Maßnahmen
+        wirken aber auch anderswo: Sie kosten den Staat Geld oder bringen welches ein, belasten oder entlasten andere,
+        verändern den Ausstoß von Treibhausgasen. Wie stark solche Folgen zählen sollen, ist eine politische Abwägung –
+        die überlassen wir dir. Deshalb zeigen wir sie aufklappbar in der sachlichen Einordnung, verrechnen sie aber
+        nicht zu einer Gesamtnote.
       </p>
       <p>
         Welche Folgen wir betrachten, haben nicht wir erfunden: Grundlage ist die Liste, nach der die
@@ -272,15 +301,16 @@ export function Methode() {
         </li>
       </ul>
 
-      <h2>6. Was die Punkte bedeuten – und was nicht</h2>
+      <h2>6. Was das Spiel leistet – und was nicht</h2>
       <p>
-        Die Punkte sind eine Einschätzung nach dieser Methode, bezogen auf einzelne Alltagsprobleme. Sie sind kein
-        Gesamturteil über eine Partei und keine Wahlempfehlung. Ein Spiel deckt nur die fünf genannten Probleme ab.
+        Die gezeigten Lösungswege und fachlichen Einschätzungen beziehen sich immer nur auf die konkret besprochenen
+        Alltagsprobleme. Sie sind kein Gesamturteil über eine Partei und keine Wahlempfehlung – welche Wege und
+        Abwägungen dich überzeugen, entscheidest du selbst.
       </p>
 
       <h2>7. Offen und korrigierbar</h2>
       <p>
-        Alle Bewertungen, Begründungen und Belege stehen im <a href={BETREIBER.quellcode}>öffentlichen Quellcode</a>.
+        Alle Einschätzungen, Begründungen und Belege stehen im <a href={BETREIBER.quellcode}>öffentlichen Quellcode</a>.
         Änderungen sind dort nachvollziehbar und brauchen immer eine Quelle.
       </p>
 

@@ -119,7 +119,7 @@ function Datenschutz() {
           Gespeichert wird nur, was du selbst über „Thema vorschlagen“ abschickst – ohne KI und ohne Bezug zu deinem
           Spiel, höchstens 180 Tage.
         </li>
-        <li>Die Wortwolke im Hintergrund zeigt nur die Themen, die das Spiel schon werten kann – keine Eingaben von Spielenden.</li>
+        <li>Die Wortwolke im Hintergrund zeigt nur die Themen, die das Spiel schon kennt – keine Eingaben von Spielenden.</li>
       </ul>
 
       <h2>1. Verantwortlich</h2>
@@ -149,10 +149,11 @@ function Datenschutz() {
 
       <h2>4. Deine Eingaben im Spiel</h2>
       <p>
-        Wenn du ein Problem eingibst oder einsprichst, schickt die App den Text zusammen mit den beiden gewählten Parteien
-        an unsere Funktion bei Supabase (Frankfurt). Diese bittet Mistral AI SAS (Paris,
+        Wenn du ein Problem eingibst oder einsprichst, schickt die App den Text (im Parteien-Duell zusammen mit den
+        beiden gewählten Parteien) an unsere Funktion bei Supabase (Frankfurt). Diese bittet Mistral AI SAS (Paris,
         Frankreich) um eine Einordnung: Ist es ein Problem, eine Forderung oder eine Haltung, und zu welchem Thema
-        gehört es? Die Punkte vergibt nicht die KI, sondern unsere feste Bewertungstabelle.
+        gehört es? Die Lösungswege, Belege und fachlichen Einschätzungen stammen nicht von der KI im Gespräch, sondern
+        aus unserem kuratierten Datenkatalog.
       </p>
       <p>
         Deine Eingaben können politische Meinungen erkennen lassen – das sind besonders geschützte Daten (Art. 9
@@ -167,21 +168,22 @@ function Datenschutz() {
       <p>
         <strong>KI-Kennzeichnung:</strong> Antworten der KI im Gespräch und die Kurzfassung deines Problems sind mit
         „KI“ gekennzeichnet; von der KI formulierte Texte tragen zusätzlich eine maschinenlesbare Markierung
-        (EU-KI-Verordnung, Art. 50). Die Punkte stammen nie von der KI.
+        (EU-KI-Verordnung, Art. 50). Lösungswege und Belege stammen nie von der KI im Gespräch.
       </p>
       <p>
         Mistral verarbeitet den Text als Auftragsverarbeiter nur für die Einordnung und nicht zum Training seiner
         Modelle; nach seinen Bedingungen kann Mistral Anfragen für begrenzte Zeit zur Missbrauchserkennung aufbewahren.
-        Die Antwort der KI und die Punkte gehen nur an deinen Browser zurück.
+        Die Antwort der KI geht nur an deinen Browser zurück.
       </p>
       <p>
         <strong>Was wir speichern:</strong> nichts aus deinen Eingaben. Weder dein Text noch eine Kurzfassung, ein
-        Stichwort, das erkannte Thema, die gewählten Parteien oder Punkte landen in unserer Datenbank; der Verlauf
-        deines Spiels steht nur im Arbeitsspeicher deines Browsers und ist mit dem Schließen des Tabs weg. Dein Name im
-        Spiel verlässt deinen Browser nicht; ein gewähltes Bundesland wird nur für die Wertung mitgeschickt.
+        Stichwort, das erkannte Thema, die gewählten Parteien oder deine eigene Einschätzung landen in unserer Datenbank;
+        der Verlauf deines Spiels steht nur im Arbeitsspeicher deines Browsers und ist mit dem Schließen des Tabs weg.
+        Dein Name im Spiel verlässt deinen Browser nicht; ein gewähltes Bundesland wird nur für die passende Auswahl der
+        Landesprogramme genutzt.
       </p>
       <p>
-        <strong>Wortwolke:</strong> Die Wortwolke auf der Startseite zeigt die Themen, die das Spiel schon werten kann. Eingaben
+        <strong>Wortwolke:</strong> Die Wortwolke auf der Startseite zeigt die Themen, die das Spiel schon kennt. Eingaben
         und Stichwörter von Spielenden erscheinen dort nicht.
       </p>
       <p>
@@ -191,7 +193,7 @@ function Datenschutz() {
 
       <h2>4a. Themen vorschlagen</h2>
       <p>
-        Über „Thema vorschlagen“ (Fußzeile, und nach Runden, die das Spiel nicht werten kann) kannst du uns ein
+        Über „Thema vorschlagen“ (Fußzeile, und nach Themen, die das Spiel noch nicht im Katalog hat) kannst du uns ein
         Problem oder Thema nennen, das im Spiel fehlt. Das ist freiwillig und funktioniert ohne KI: Die App schickt
         nur den Text, den du in dieses Feld schreibst und abschickst, an unsere Funktion bei Supabase (Frankfurt).
         Deine Eingaben aus dem Spiel werden dafür nicht verwendet. Texte mit Kontaktdaten, Links, Namen von Personen
@@ -258,7 +260,7 @@ function Datenschutz() {
       </p>
       <p>
         <strong>Speicherdauer und Löschung:</strong> Wir löschen Einladung und Bewertungen, sobald sie für die
-        Nachvollziehbarkeit der Punkte nicht mehr gebraucht werden, spätestens mit dem Ende des Projekts. Die
+        Nachvollziehbarkeit der Einschätzungen nicht mehr gebraucht werden, spätestens mit dem Ende des Projekts. Die
         Einwilligung lässt sich jederzeit auf der Prüfseite widerrufen („Einwilligung widerrufen und alles löschen“)
         oder per E-Mail. Dann löschen wir alle Bewertungen der Person sofort, auf Wunsch auch die Einladung mit dem
         Namen. Bereits übernommene Mediane enthalten keine personenbezogenen Daten und bleiben bestehen.
