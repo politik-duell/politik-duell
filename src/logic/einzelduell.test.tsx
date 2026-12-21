@@ -9,7 +9,7 @@ import { MOCK_DATEN, type Daten } from '../data/quelle'
 import type { AnalyseAntwort } from '../data/types'
 import {
   anfangsZustand,
-  einschaetzungAktualisieren,
+  gesamtpunkte,
   erstelleForderungsErgebnis,
   erstelleHaltungsErgebnis,
   erstelleRundenErgebnis,
@@ -60,9 +60,9 @@ describe('Einzelduelle und offene Spieldauer (#161)', () => {
     expect(zustand.phase).toBe('aufloesung')
     expect(zustand.runden).toHaveLength(1)
 
-    // Eigene Einschätzung aktualisieren und direkt nach Thema 1 beenden.
-    zustand = einschaetzungAktualisieren(zustand, ['a', 'b'])
-    expect(zustand.runden[0].eigeneEinschaetzung).toEqual(['a', 'b'])
+    // Die Runde ist gewertet: Punkte aus der Datenbank, eine Seite (oder beide bei Gleichauf) bekommt den Rundenpunkt.
+    expect(zustand.runden[0].ergebnisse).not.toBeNull()
+    expect(gesamtpunkte(zustand.runden)).toEqual(zustand.runden[0].punkte)
 
     // Auflösung bietet gleichwertig „Neues Thema“ und „Beenden“ – kein Rundenziel.
     const aufloesungHtml = renderMitDaten(
@@ -70,7 +70,6 @@ describe('Einzelduelle und offene Spieldauer (#161)', () => {
       <Aufloesung
         runde={zustand.runden[0]}
         spieler={spieler}
-        onEinschaetzung={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
@@ -87,6 +86,7 @@ describe('Einzelduelle und offene Spieldauer (#161)', () => {
     expect(endeHtml).toContain('Thema 1')
     expect(endeHtml).toContain('Ihr habt über Miete gesprochen.')
     expect(endeHtml).toContain('das besprochene Anliegen')
+    expect(endeHtml).toContain('gewonnene Runden')
     expect(endeHtml).not.toMatch(/von 5|Runde 1/i)
 
     const text = teilenText(zustand.runden, null)
@@ -122,25 +122,29 @@ describe('Einzelduelle und offene Spieldauer (#161)', () => {
     expect(zustand.phase).toBe('aufloesung')
     expect(zustand.runden).toHaveLength(7)
 
-    // Kopfleiste zeigt Themennummer 7 und Modus ohne „von 5“ und ohne Punktestand.
+    // Kopfleiste zeigt Themennummer 7, Modus und den laufenden Stand – ohne „von 5“.
     const kopfHtml = renderMitDaten(
       MOCK_DATEN,
-      <Punktestand modus={zustand.modus} spieler={zustand.spieler} aktuelleRunde={7} />,
+      <Punktestand modus={zustand.modus} spieler={zustand.spieler} runden={zustand.runden} aktuelleRunde={7} />,
     )
     const kopfText = sichtbarerText(kopfHtml)
     expect(kopfText).toContain('Thema 7')
     expect(kopfText).toContain('Parteien-Duell')
-    expect(kopfText).not.toMatch(/von 5|Punkte|gewonnen/i)
+    const [pa, pb] = gesamtpunkte(zustand.runden)
+    expect(kopfHtml).toContain(`aria-label="${pa} ${pa === 1 ? 'Runde' : 'Runden'} gewonnen"`)
+    expect(kopfHtml).toContain(`aria-label="${pb} ${pb === 1 ? 'Runde' : 'Runden'} gewonnen"`)
+    expect(kopfText).not.toMatch(/von 5/i)
 
     // Auch ohne Parteien (Vorbereitung Blind-Duell) zeigt die Kopfleiste Modus und Themennummer ohne Rundenziel.
     const blindKopfHtml = renderMitDaten(
       MOCK_DATEN,
-      <Punktestand modus="blind" spieler={null} aktuelleRunde={6} />,
+      <Punktestand modus="blind" spieler={null} runden={[]} aktuelleRunde={6} />,
     )
     const blindKopfText = sichtbarerText(blindKopfHtml)
     expect(blindKopfText).toContain('Thema 6')
     expect(blindKopfText).toContain('Blind-Duell')
     expect(blindKopfText).not.toMatch(/von 5/i)
+    expect(blindKopfHtml).toContain('aria-label="0 Tipps richtig"')
 
     // Zusammenfassung & Teilen funktionieren für 7 Themen.
     zustand = spielBeenden(zustand)
@@ -160,7 +164,6 @@ describe('Einzelduelle und offene Spieldauer (#161)', () => {
         auswahlOptionen: { seed: 'reset-1' },
       }),
     )
-    zustand = einschaetzungAktualisieren(zustand, ['beide', 'keiner'])
     zustand = spielBeenden(zustand)
 
     const neuSetup = spielZuruecksetzen('setup')
@@ -232,7 +235,6 @@ describe('Forderungen & Haltungen mit direktem Abschluss (#161)', () => {
       <Aufloesung
         runde={runde}
         spieler={spieler}
-        onEinschaetzung={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
@@ -288,7 +290,6 @@ describe('Forderungen & Haltungen mit direktem Abschluss (#161)', () => {
       <Aufloesung
         runde={runde}
         spieler={spieler}
-        onEinschaetzung={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
@@ -307,7 +308,7 @@ describe('Forderungen & Haltungen mit direktem Abschluss (#161)', () => {
     // Datenschutz (Art. 9 DSGVO): die konkrete Haltung erscheint niemals im Teilen-Text.
     const text = teilenText([runde], null)
     expect(text).toBe(
-      'Wir haben im Politik-Duell ein Thema verglichen. Welcher Lösungsweg überzeugt euch – mit Beleg? Spielt es selbst.',
+      'Wir haben im Politik-Duell ein Thema verglichen. Welche Partei hat dafür die wirksamste Lösung – mit Beleg? Spielt es selbst.',
     )
     expect(text).not.toMatch(/Tempolimit/i)
   })
@@ -333,7 +334,6 @@ describe('Fehlende Daten im Einzelduell (#161)', () => {
       <Aufloesung
         runde={runde}
         spieler={spieler}
-        onEinschaetzung={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
@@ -356,7 +356,6 @@ describe('Fehlende Daten im Einzelduell (#161)', () => {
       <Aufloesung
         runde={haltungUnvollstaendig}
         spieler={spieler}
-        onEinschaetzung={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
@@ -375,7 +374,6 @@ describe('Fehlende Daten im Einzelduell (#161)', () => {
       <Aufloesung
         runde={forderungUnbekannt}
         spieler={spieler}
-        onEinschaetzung={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,

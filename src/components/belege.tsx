@@ -36,7 +36,7 @@ export type BewertungsStufe = Massnahme['wirksamkeit']
 /** Anzeige, wenn keine qualitative Einschätzung in den Daten vorliegt. */
 export const KEINE_EINSCHAETZUNG = 'keine Einschätzung vorliegend'
 
-/** Rein sprachliche Wirksamkeit entlang docs/methode.md – ohne Ziffern, Formeln oder Balken. */
+/** Wirksamkeit in Worten entlang docs/methode.md (Stufe 0–3; die Ziffer steht daneben und in der Rechnung). */
 export const WIRKSAMKEIT_TEXT: Record<BewertungsStufe, string> = {
   0: 'hilft nicht',
   1: 'hilft kaum',
@@ -44,7 +44,7 @@ export const WIRKSAMKEIT_TEXT: Record<BewertungsStufe, string> = {
   3: 'hilft stark',
 }
 
-/** Rein sprachliche Umsetzbarkeit entlang docs/methode.md – ohne Ziffern, Formeln oder Balken. */
+/** Umsetzbarkeit in Worten entlang docs/methode.md (Stufe 0–3; die Ziffer steht daneben und in der Rechnung). */
 export const UMSETZBARKEIT_TEXT: Record<BewertungsStufe, string> = {
   0: 'derzeit nicht umsetzbar',
   1: 'nur mit großen Hürden',

@@ -1,8 +1,8 @@
 # Politik-Duell
 
-**Entdecken. Vergleichen. Hinterfragen.** *Welcher Weg überzeugt dich?*
+**Entdecken. Vergleichen. Hinterfragen.** *Wer hat die wirksamere Lösung?*
 
-Ein Zwei-Personen-Webspiel an einem Gerät: Ihr nennt ein konkretes Alltagsproblem, eine Forderung oder eine politische Haltung – das Spiel stellt die Lösungswege aus den Wahlprogrammen kompakt gegenüber, mit wörtlichen Programmzitaten, Seitenlinks und aufklappbarer sachlicher Einordnung. Es gibt **keine Punkte, keine Balken, keine Ranglisten und keine automatischen Sieger**: Ihr entscheidet selbst, welcher Weg euch überzeugt.
+Ein Zwei-Personen-Webspiel an einem Gerät: Ihr nennt ein konkretes Alltagsproblem, eine Forderung oder eine politische Haltung – das Spiel stellt die Lösungswege aus den Wahlprogrammen kompakt gegenüber, mit wörtlichen Programmzitaten, Seitenlinks und aufklappbarer sachlicher Einordnung. Punkte kommen deterministisch aus dem kuratierten Katalog (Wirksamkeit × Umsetzbarkeit je Ursache) – die KI vergibt keine Punkte. Wer die wirksamere Lösung hat, gewinnt die Runde.
 
 - Grundprinzipien: [CLAUDE.md](CLAUDE.md)
 - Spielablauf & Architektur: [docs/konzept.md](docs/konzept.md) · Datenmodell: [docs/datenmodell.md](docs/datenmodell.md)
@@ -13,12 +13,12 @@ Ein Zwei-Personen-Webspiel an einem Gerät: Ihr nennt ein konkretes Alltagsprobl
 ## Verfügbare Funktionen (aktueller Stand)
 
 - **Zwei Spielmodi direkt auf der Startseite:**
-  - **Parteien-Duell:** Zwei unterschiedliche Parteien und optional ein Bundesland wählen, Anliegen nennen und Lösungswege mit Belegen direkt vergleichen.
-  - **Blind-Duell** – Ihr seht bis zu zwei Lösungswege oder die Argumente zu einer Wertfrage ohne Parteinamen. Ihr könnt nacheinander verdeckt abstimmen oder die Parteien direkt aufdecken.
-- **Einzelduelle & freie Dauer:** Jedes einzelne Anliegen ergibt bereits ein vollständiges Duell mit direktem Abschluss („Neues Thema“ oder „Beenden“) – ohne Pflicht zu fünf Runden.
+  - **Parteien-Duell:** Zwei unterschiedliche Parteien und optional ein Bundesland wählen, Anliegen nennen und Lösungswege mit Punkten und Belegen vergleichen; die höhere Summe gewinnt die Runde.
+  - **Blind-Duell:** Ihr seht die zwei punktstärksten Lösungswege ohne Parteinamen (Reihenfolge zufällig), tippt je Weg, welche Partei dahintersteckt, und erst dann kommen Parteien und Punkte. Jeder richtige Tipp bringt einen Punkt. Bei Wertfragen und Forderungen gibt es keinen Tipp, nur „aufdecken“.
+- **Einzelduelle & freie Dauer:** Jedes einzelne Anliegen ergibt bereits ein vollständiges Duell mit direktem Abschluss („Neues Thema“ oder „Beenden“) – ohne Pflicht zu fünf Runden. Der Punktestand zählt mit (gewonnene Runden bzw. richtige Tipps), der Endbildschirm nennt den Gesamtsieger.
 - **Probleme, Forderungen und Haltungen:** Die KI ordnet Eingaben als `problem`, `forderung`, `wert` oder `grenze` ein. Bei Problemen bestätigt die Person vorab die passenden Ursachen (inkl. Symptomgruppen). Bei erkannten Forderungen oder Haltungen bleibt die Rückfrage nach dem Alltagsproblem der Hauptweg; daneben führt ein direkter Knopf unmittelbar zur Forderungs- bzw. Haltungskarte.
-- **Kompakte Karten & qualitative Fachdetails:** Jeder Lösungsweg erscheint mobil-first kompakt; sachliche Einordnung (rein sprachliche Wirksamkeit und Umsetzbarkeit ohne Ziffern/Balken, Begründung, Forschungsstand, Studie, Folgen über das Thema hinaus) und parteibezogene Programmbelege (wörtliches Zitat, Link mit Seitenanker, „Fehler melden“) lassen sich getrennt aufklappen. Der Prüfstatus unterscheidet offen zwischen *Quellenprüfung* und *fachlicher Bewertung* (KI-Entwurf vs. menschlich geprüft).
-- **Faire, punktefreie Auswahl & eigene Einschätzung:** Lösungswege werden ausschließlich nach bestätigtem Thema, bestätigten Ursachen, Zuständigkeitsebene (Bund vs. gewähltes Bundesland) und Anzahl abgedeckter Ursachen gefiltert und sortiert – bei Gleichstand entscheidet ein faires Zufallslos je Duell (`src/logic/auswahl.ts`). Beide Personen geben am selben Gerät nacheinander verdeckt ihre eigene Einschätzung ab (freiwillig, nicht blockierend). Weitere Parteien lassen sich in fester Katalogreihenfolge ohne Rangfolge aufklappen.
+- **Kompakte Karten & qualitative Fachdetails:** Jeder Lösungsweg erscheint mobil-first kompakt; Punkte des Wegs mit Rechenweg (wirkt w/3 × umsetzbar u/3), sachliche Einordnung (Wirksamkeit und Umsetzbarkeit in Worten und Stufen, Begründung, Forschungsstand, Studie, Folgen über das Thema hinaus) und parteibezogene Programmbelege (wörtliches Zitat, Link mit Seitenanker, „Fehler melden“) lassen sich getrennt aufklappen. Der Prüfstatus unterscheidet offen zwischen *Quellenprüfung* und *fachlicher Bewertung* (KI-Entwurf vs. menschlich geprüft).
+- **Punkte & faire Auswahl:** Lösungswege werden nach bestätigtem Thema, bestätigten Ursachen und Zuständigkeitsebene (Bund vs. gewähltes Bundesland) gefiltert; als Hauptweg erscheint der Weg mit den meisten Punkten, bei Gleichstand entscheidet die Zahl abgedeckter Ursachen und danach ein faires Zufallslos je Duell (`src/logic/auswahl.ts`). Je Ursache zeigt ein Balken die Punkte beider Parteien; „Beste Lösung aller Parteien“ nennt, welche Partei insgesamt am meisten Punkte hätte.
 - **Datenschutz, Rechtliches & Betrieb:** Keine Konten, keine IPs, kein Audio (Texteingabe; Diktat über die Gerätetastatur; der frühere Push-to-talk-Knopf wurde im Oktober 2026 entfernt). Aus dem Spiel wird nichts gespeichert – nur freiwillige Themenvorschläge über „Thema vorschlagen“ (`themen_vorschlaege`, ohne KI, max. 180 Tage). Ausdrückliche Einwilligung (Art. 9 DSGVO, ab 16), zweistufiges Rate-Limit, Impressum (`#/impressum`), Datenschutzerklärung (`#/datenschutz`), Methodenseite (`#/methode`), Themenübersicht (`#/themen`), Admin- & Prüfseiten (`#/admin`, `#/pruefen/…`), PWA und Sicherheits-Header (`vercel.json`).
 - **Offline-/Demo-Betrieb:** Ohne Supabase-Verbindung läuft die App mit den fiktiven Beispieldaten in `daten/beispiel/` („Mit Beispieldaten spielen“ bzw. `VITE_DATENQUELLE=mock`).
 
@@ -30,11 +30,11 @@ Ein Zwei-Personen-Webspiel an einem Gerät: Ihr nennt ein konkretes Alltagsprobl
 
 **Einrichten (Supabase & Deployment):** siehe [supabase/EINRICHTEN.md](supabase/EINRICHTEN.md).
 
-## Datenkatalog & interne Bewertungslogik
+## Datenkatalog & Bewertungslogik
 
 - Alle Parteien, Themen, Ursachen, Instrumente, Maßnahmen und Haltungen liegen offen als JSON in [`daten/`](daten/README.md) – Änderungen per Pull Request mit Quellenpflicht und automatischer Prüfung (`npm run daten:pruefen`).
 - **Bestandszahlen (Single Source of Truth):** Konkrete Zahlen zu Themen, Ursachen, Instrumenten, Einzelmaßnahmen, Haltungen, Bundes-/Landesabdeckung und Prüfstatus stehen zentral in [`daten/README.md#aktueller-bestand`](daten/README.md#aktueller-bestand) und lassen sich jederzeit reproduzierbar mit `npm run daten:bestand` ermitteln (sowie live unter `#/themen`).
-- **Interne Bewertungslogik (`supabase/functions/_shared/bewertung.ts`):** Im Katalog werden Wirksamkeit und Umsetzbarkeit auf einer internen 0–3-Skala erfasst, damit unabhängige Prüfende Mediane bilden können und interne Qualitäts- sowie Konsistenzanalysen (`npm run punkte`, `scripts/gleichauf-auswertung.ts`) möglich bleiben. **Im Spiel selbst gibt es keine Punkte, Balken oder automatischen Sieger** – die interne Punktelogik beeinflusst weder Auswahl noch Reihenfolge der gezeigten Lösungswege (`src/logic/auswahl.ts`).
+- **Bewertungslogik (`supabase/functions/_shared/bewertung.ts`):** Im Katalog werden Wirksamkeit und Umsetzbarkeit auf einer 0–3-Skala erfasst (unabhängige Prüfende bilden Mediane). Punkte je Maßnahme = Wirksamkeit × Umsetzbarkeit (0–9); je Ursache zählen die verschiedenen Lösungswege absteigend gewichtet (1, ½, ¼ …, höchstens 9), Rundenpunkte = Summe über die Ursachen; liegen beide Summen höchstens 10 % auseinander, gilt die Runde als gleichauf. Auswertungen: `npm run punkte`, `scripts/gleichauf-auswertung.ts`. Dieselbe Logik berechnet die Punkte im Spiel (App und Edge Function), bestimmt den Hauptweg (`src/logic/auswahl.ts`) und den Rundensieger.
 
 ## Entwicklung
 
@@ -62,9 +62,9 @@ npm run dashboard      # Dateien zum Einfügen im Supabase-Dashboard neu erzeuge
 | `supabase/seed.sql` | Erzeugte Seed-Daten aus `daten/` (`supabase/seed-teile/` je Thema als Rückfall) |
 | `supabase/dashboard/` | Erzeugte Dateien für das Supabase-Dashboard |
 | `supabase/functions/` | Edge Functions `analyse` (KI-Einordnung), `pruefung` (Prüfende) und `vorschlag` (Themenvorschläge) |
-| `supabase/functions/_shared/` | Gemeinsamer Code: Typen, KI-Prompt & -Prüfung, Moderationsfilter, interne Bewertungslogik (`bewertung.ts`, nur QA/Analyse) |
-| `src/logic/` | Punktefreie Auswahl (`auswahl.ts`), Zufall (`zufall.ts`), Forderungen, Haltungen, Datenstand (`stand.ts`), Offline-Mock (`analyse.ts`) |
-| `src/components/` | Bildschirme & Karten: Start, Setup, Runde, Auflösung, BlindDuell, LoesungswegKarte, EigeneEinschaetzung, Ende, Themenstand |
+| `supabase/functions/_shared/` | Gemeinsamer Code: Typen, KI-Prompt & -Prüfung, Moderationsfilter, Bewertungslogik (`bewertung.ts`) |
+| `src/logic/` | Auswahl der Lösungswege (`auswahl.ts`), Zufall (`zufall.ts`), Forderungen, Haltungen, Datenstand (`stand.ts`), Offline-Mock (`analyse.ts`) |
+| `src/components/` | Bildschirme & Karten: Start, Setup, Runde, Auflösung, BlindDuell, LoesungswegKarte, Punktestand, Ende, Themenstand |
 | `src/data/` | Datenquelle (`quelle.ts`), Katalogprüfung (`katalog.ts`), eingebaute Beispieldaten (`mock.ts`), Wortwolke |
 | `src/admin/` | Admin-Ansicht (`#/admin`, eigenes Bundle) |
 | `src/pruefung/` | Blindbewertung für eingeladene Prüfende (`#/pruefen/…`) |

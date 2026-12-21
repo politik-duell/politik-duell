@@ -1,7 +1,5 @@
 # Plan: Duell-Regeln – gleichauf, Bundesland je Partie, Teilen ohne Parteistand
 
-> **Historisch / teilweise überholt (Stand 16. 12. 2026):** Durch die Neuausrichtung in [`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md) (#161–#167) sind Punkte, Rundensieger, Gesamtsieger, die 10-%-Gleichstandsregel in der Oberfläche und der frühere Verzicht auf den Blindmodus abgelöst. Die Rechenfunktion `gleichauf` bleibt nur noch intern in `supabase/functions/_shared/bewertung.ts` für Analysen erhalten. Weiterhin gültig aus diesem Dokument sind das gemeinsame Bundesland je Partie, das Teilen ohne Parteistand sowie die Gesprächshaltung auf Augenhöhe. **Aktuelle Regeln:** [`docs/konzept.md`](konzept.md) und [`docs/methode.md`](methode.md).
-
 Stand: 25. 10. 2026 · Umgesetzt: alle drei Regeln. Entscheidungen der Betreiberin vom 25. 10. 2026.
 
 ## Anlass

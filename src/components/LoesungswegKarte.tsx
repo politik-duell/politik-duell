@@ -1,6 +1,7 @@
 import { useLandName } from '../data/kontext'
 import type { Massnahme } from '../data/types'
 import type { Loesungsweg } from '../logic/auswahl'
+import { punkteWort } from '../logic/bewertung'
 import { EVIDENZ_TEXT } from '../logic/forderung'
 import { BETREIBER } from '../rechtliches/betreiber'
 import { gleicherSatz } from '../spiel'
@@ -43,15 +44,46 @@ export interface LoesungswegKarteProps {
    * Standard: automatisch true, sobald mehr als eine Partei hinter dem Weg steht.
    */
   zeigeParteiBeiBelegen?: boolean
+  /**
+   * Punkte und Bewertungsstufen ausblenden – im Blind-Duell, bis beide getippt haben, damit die Punkte erst mit
+   * der Auflösung kommen.
+   */
+  ohnePunkte?: boolean
+}
+
+/**
+ * Punkte eines Lösungswegs mit aufklappbarer Rechnung: Wirksamkeit × Umsetzbarkeit je Ursache, bei mehreren
+ * bestätigten Ursachen zusätzlich die Summe.
+ */
+export function WegPunkte({ weg, ursachenGesamt = 0 }: { weg: Loesungsweg; ursachenGesamt?: number }) {
+  const mehrere = weg.abdeckung_anzahl > 1
+  return (
+    <details className="weg-punkte">
+      <summary>
+        <strong className="weg-punkte-zahl">{punkteWort(mehrere ? weg.punkteSumme : weg.punkte)}</strong>
+        {mehrere && <span className="weg-punkte-zusatz"> aus {weg.abdeckung_anzahl} Ursachen</span>}
+        <span className="sr-only"> – Rechnung zeigen</span>
+      </summary>
+      <p className="duell-rechnung">
+        wirkt {weg.wirksamkeitGezaehlt}/3 × umsetzbar {weg.einordnung.umsetzbarkeit ?? 0}/3 ={' '}
+        <strong>{weg.punkte}</strong>
+        {mehrere
+          ? ` je Ursache · ${Object.values(weg.punkteJeUrsache).join(' + ')} = ${weg.punkteSumme}`
+          : ursachenGesamt > 1
+            ? ` · greift 1 von ${ursachenGesamt} Ursachen auf`
+            : ''}
+      </p>
+    </details>
+  )
 }
 
 /**
  * Mobile-First-Kompaktkarte für einen Lösungsweg (#163):
- * - Zeigt zunächst nur die gut lesbare Kurzbeschreibung (`instrument.name` bzw. `massnahme.beschreibung`),
- *   sodass zwei Vorschläge auf dem Smartphone unmittelbar vergleichbar sind.
+ * - Zeigt zunächst nur die gut lesbare Kurzbeschreibung (`instrument.name` bzw. `massnahme.beschreibung`) und die
+ *   Punkte (Rechnung auf Tippen), sodass zwei Vorschläge auf dem Smartphone unmittelbar vergleichbar sind.
  * - Öffnet auf Wunsch getrennt:
  *   1. „Fachliche Einordnung“ (parteineutral, jederzeit – im Blind-Duell bereits vor der Entscheidung):
- *      rein sprachliche Wirksamkeit & Umsetzbarkeit ohne Ziffern/Balken, Begründung, Forschungsstand,
+ *      Wirksamkeit & Umsetzbarkeit in Worten (die Ziffern stehen in der Rechnung), Begründung, Forschungsstand,
  *      unabhängige Studie, Folgen/Grenzen über das Thema hinaus und ehrlicher Prüfstatus der fachlichen Bewertung.
  *   2. „Belege & Programm“ / „Programmzitat & Belege“ (im Parteien-Duell sofort, im Blind-Duell strikt erst nach
  *      der Auflösung): parteispezifische Ausgestaltung, wörtliches Zitat (sofern im Datensatz), Programmlink,
@@ -64,6 +96,7 @@ export function LoesungswegKarte({
   ursachenGesamt = 0,
   verdeckt = false,
   zeigeParteiBeiBelegen,
+  ohnePunkte = false,
 }: LoesungswegKarteProps) {
   const landName = useLandName()
   const { einordnung } = weg
@@ -95,25 +128,30 @@ export function LoesungswegKarte({
       )}
 
       <p className="weg-kurzbeschreibung">{weg.titel}</p>
+      {!ohnePunkte && <WegPunkte weg={weg} ursachenGesamt={ursachenGesamt} />}
 
       <div className="weg-details-gruppe">
         <details className="weg-details weg-einordnung">
           <summary>Fachliche Einordnung</summary>
           <div className="weg-details-inhalt">
+            {!ohnePunkte && (
             <dl className="weg-einschaetzungen">
               <div className="weg-einschaetzung-zeile">
                 <dt>Wirksamkeit</dt>
                 <dd className={hatWirksamkeit ? 'weg-wert' : 'weg-wert weg-wert-fehlt'}>
                   {wirksamkeitText(einordnung.wirksamkeit)}
+                  {hatWirksamkeit && <span className="weg-stufe"> ({einordnung.wirksamkeit}/3)</span>}
                 </dd>
               </div>
               <div className="weg-einschaetzung-zeile">
                 <dt>Umsetzbarkeit</dt>
                 <dd className={hatUmsetzbarkeit ? 'weg-wert' : 'weg-wert weg-wert-fehlt'}>
                   {umsetzbarkeitText(einordnung.umsetzbarkeit)}
+                  {hatUmsetzbarkeit && <span className="weg-stufe"> ({einordnung.umsetzbarkeit}/3)</span>}
                 </dd>
               </div>
             </dl>
+            )}
 
             {einordnung.begruendung ? (
               <p className="massnahme-begruendung weg-begruendung">{einordnung.begruendung}</p>

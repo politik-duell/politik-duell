@@ -2,16 +2,19 @@ import { useState } from 'react'
 import { useDaten, useLandName } from '../data/kontext'
 import { forderungskarte } from '../logic/forderung'
 import { haltungskarte } from '../logic/haltung'
+import { punkteText, punkteWort } from '../logic/bewertung'
 import { abdeckungHinweis } from '../logic/ohneTreffer'
 import {
   besprocheneThemen,
-  einschaetzungText,
+  blindWegWertung,
+  gesamtpunkte,
   gespraechsKarten,
+  gewerteteRunden,
   kurzfassungIstEingabe,
   MODUS_LABEL,
-  rundeOptionen,
   STANDARD_SPIELER_NAMEN,
   teilenText,
+  tippTreffer,
   type Karte,
   type RundenErgebnis,
   type SpielModus,
@@ -23,6 +26,7 @@ import { ForderungsKarte } from './ForderungsKarte'
 import { HaltungsKarte } from './HaltungsKarte'
 import { KiMarke } from './KiText'
 import { KI_ERZEUGT } from './kiKennzeichnung'
+import { Kreuz } from './Kreuz'
 import { Logo } from './Logo'
 import { parteiStil } from './stil'
 
@@ -48,7 +52,9 @@ export function Ende({
   const laenderJeForderung = (id: number) => runden
     .filter((r) => r.karten?.some((k) => k.art === 'forderung' && k.instrument_id === id))
     .flatMap(laenderFuer)
-  const spielerNamen = spieler ? ([spieler[0].name, spieler[1].name] as const) : STANDARD_SPIELER_NAMEN
+  const blind = modus === 'blind' || !spieler
+  const [pa, pb] = gesamtpunkte(runden)
+  const gewertet = gewerteteRunden(runden).length
   const hatKiEntwurf = (r: RundenErgebnis) =>
     Boolean(
       r.auswahl?.seiten.some((s) => s.ki_entwurf) ||
@@ -84,19 +90,41 @@ export function Ende({
         <Logo groesse={72} />
         <h2 className="sr-only">Zusammenfassung</h2>
         {themen.length > 0 && <p className="ende-themen">Ihr habt über {themen.join(', ')} gesprochen.</p>}
-        {spieler ? (
-          <p className="endstand endstand-vergleich">
-            <span style={parteiStil(spieler[0].partei.farbe)}>{spieler[0].partei.kurzname}</span>
-            {' & '}
-            <span style={parteiStil(spieler[1].partei.farbe)}>{spieler[1].partei.kurzname}</span>
-          </p>
+        {spieler && !blind ? (
+          <>
+            <p className="endstand">
+              <span style={parteiStil(spieler[0].partei.farbe)}>{spieler[0].partei.kurzname}</span> {pa} : {pb}{' '}
+              <span style={parteiStil(spieler[1].partei.farbe)}>{spieler[1].partei.kurzname}</span>
+            </p>
+            <p className="endstand-einheit">gewonnene Runden</p>
+            <p className="sieger">
+              {gewertet === 0
+                ? 'Keine Runde wurde gewertet.'
+                : pa === pb
+                  ? `Gleichstand – bei ${gewertet === 1 ? 'eurem Problem' : 'euren Problemen'} lagen beide Parteien gleichauf.`
+                  : `Bei ${gewertet === 1 ? 'eurem Problem' : 'euren Problemen'} hatte ${(pa > pb ? spieler[0] : spieler[1]).partei.kurzname} öfter die wirksamere Lösung.`}
+            </p>
+          </>
         ) : (
-          <p className="endstand endstand-vergleich">
-            {MODUS_LABEL[modus]}
-            {land && !verschiedeneLaender ? ` · ${landName(land)}` : ''}
-          </p>
+          <>
+            <p className="endstand-einheit">
+              {MODUS_LABEL[modus]}
+              {land && !verschiedeneLaender ? ` · ${landName(land)}` : ''}
+            </p>
+            <p className="endstand">
+              A {pa} : {pb} B
+            </p>
+            <p className="endstand-einheit">richtige Tipps</p>
+            <p className="sieger">
+              {gewertet === 0
+                ? 'Ihr habt diesmal nicht getippt.'
+                : pa === pb
+                  ? 'Gleichstand – ihr habt gleich oft richtig getippt.'
+                  : `${STANDARD_SPIELER_NAMEN[pa > pb ? 0 : 1]} hat öfter richtig erkannt, wer hinter einem Weg steckt.`}
+            </p>
+          </>
         )}
-        <p className="ende-frage">Was hat euch überrascht? Wo wart ihr euch einig – und wo nicht?</p>
+        <p className="ende-frage">Was hat euch überrascht? Und welches Problem seht ihr beide gleich?</p>
         {mitKi && (
           <p className="ki-hinweis" role="note">
             <strong>Vorläufig:</strong> Ein Teil der Daten ist ein KI-Entwurf, den Menschen noch prüfen. Einzelheiten
@@ -110,9 +138,7 @@ export function Ende({
         <ol className="zusammenfassung">
           {runden.map((r) => {
             const art = r.art ?? 'problem'
-            const optionen = rundeOptionen(r)
-            const [wahlA, wahlB] = r.eigeneEinschaetzung
-            const beideGewaehlt = wahlA !== null && wahlB !== null
+            const wegWertung = blindWegWertung(r)
             const forderungInfo =
               art === 'forderung' && r.forderung ? forderungskarte(daten, r.forderung.instrument_id, laenderFuer(r)) : null
             const haltungInfo = art === 'haltung' && r.haltung ? haltungskarte(daten, r.haltung.haltung_id) : null
@@ -142,7 +168,7 @@ export function Ende({
                   {r.status === 'unvollstaendig' && (
                     <>
                       {' '}
-                      <span className="badge-ungeprueft">Daten unvollständig</span>
+                      <span className="badge-ungeprueft">keine Wertung – Daten unvollständig</span>
                     </>
                   )}
                 </p>
@@ -159,11 +185,20 @@ export function Ende({
                 )}
                 {r.auswahl && (
                   <div className="zf-parteien">
-                    {r.auswahl.seiten.map((s) => {
+                    {r.auswahl.seiten.map((s, i) => {
                       const hinweis = abdeckungHinweis(s, landName)
+                      const e = r.ergebnisse?.[i]
                       return (
                         <div key={s.partei.id} className="zf-partei" style={parteiStil(s.partei.farbe)}>
-                          <strong>{s.partei.kurzname}</strong>
+                          <span>
+                            <strong>{s.partei.kurzname}</strong>: {e?.abdeckung ? `${punkteText(e.punkte)} P.` : '–'}{' '}
+                            {r.punkte[i] === 1 && (
+                              <>
+                                <Kreuz className="kreuz-klein" />
+                                <span className="sr-only">Runde gewonnen</span>
+                              </>
+                            )}
+                          </span>
                           {s.hauptweg ? (
                             <>
                               <p className="zf-weg">{s.hauptweg.titel}</p>
@@ -193,7 +228,14 @@ export function Ende({
                       return (
                         <div key={weg.schluessel} className="zf-blind-weg">
                           <span className="duell-massnahme-partei">
-                            {blindWegLabel(i, r.blindAuswahl!.duellWege.length)}
+                            {blindWegLabel(i, r.blindAuswahl!.duellWege.length)} · {punkteWort(weg.punkteSumme)}
+                            {wegWertung?.vorne[i] && r.blindAuswahl!.duellWege.length > 1 && (
+                              <>
+                                {' '}
+                                <Kreuz className="kreuz-klein" />
+                                <span className="sr-only">wirksamerer Weg</span>
+                              </>
+                            )}
                           </span>
                           <div className="blind-partei-liste">
                             {weg.beitraege.map((b) => (
@@ -227,19 +269,17 @@ export function Ende({
                     Gemeinsamer Ansatz: {r.auswahl.gemeinsameWege.map((w) => w.titel).join(', ')}
                   </p>
                 )}
-                {beideGewaehlt && (
-                  <div className="zf-einschaetzung">
-                    <span className="zf-einschaetzung-titel">Eure Einschätzung:</span>{' '}
-                    <span>
-                      {spielerNamen[0]}:{' '}
-                      <strong>{einschaetzungText(wahlA, optionen)}</strong>
-                    </span>
-                    {' · '}
-                    <span>
-                      {spielerNamen[1]}:{' '}
-                      <strong>{einschaetzungText(wahlB, optionen)}</strong>
-                    </span>
-                  </div>
+                {r.beste.length > 0 && (
+                  <p className="zf-beste">
+                    Beste Lösung aller Parteien: {r.beste.map((b) => b.partei.kurzname).join(', ')} ·{' '}
+                    {punkteText(r.beste[0].punkte)} Punkte
+                  </p>
+                )}
+                {r.tipps && (
+                  <p className="zf-beste">
+                    Eure Tipps: {STANDARD_SPIELER_NAMEN[0]} {tippTreffer(r, r.tipps[0])} richtig ·{' '}
+                    {STANDARD_SPIELER_NAMEN[1]} {tippTreffer(r, r.tipps[1])} richtig
+                  </p>
                 )}
               </li>
             )
@@ -259,9 +299,9 @@ export function Ende({
       </div>
       {geteilt && <p className="hinweis">{geteilt}</p>}
       <p className="hinweis methode-link">
-        Diese Übersicht gilt nur für{' '}
+        Der Stand gilt nur für{' '}
         {runden.length === 1 ? 'das besprochene Anliegen' : `die ${runden.length} besprochenen Anliegen`} und ist keine
-        Wahlempfehlung. <a href="#/methode">Zur Methode · Fehler melden</a>
+        Wahlempfehlung. <a href="#/methode">So bewerten wir · Fehler melden</a>
       </p>
     </main>
   )
