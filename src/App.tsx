@@ -26,12 +26,17 @@ import {
 import { themenWoerter } from './data/wortwolke'
 import { useHash, zurueck } from './navigation'
 import {
+  aktivesLand,
   anfangsZustand,
+  blindAufloesen,
   einschaetzungAktualisieren,
+  landAktualisieren,
   naechstesThema,
   rundeAbschliessen,
   spielBeenden,
+  spielStarten,
   spielZuruecksetzen,
+  type SpielModus,
   type SpielPhase,
   type SpielZustand,
 } from './spiel'
@@ -39,6 +44,7 @@ import {
 export default function App() {
   const [zustand, setZustand] = useState<SpielZustand>(() => anfangsZustand())
   const { phase, modus, spieler, runden } = zustand
+  const [startThemaId, setStartThemaId] = useState<number | null>(null)
   const [daten, setDaten] = useState<Daten | null>(null)
   const [ladeFehler, setLadeFehler] = useState<string | null>(null)
   const [zugangsHinweis, setZugangsHinweis] = useState<string | null>(null)
@@ -68,9 +74,12 @@ export default function App() {
   }, [])
 
   const aktuelleNr = runden.length + 1
+  const spielBereit = spieler !== null || modus === 'blind'
+  const land = aktivesLand(zustand)
 
-  function neuesSpiel(ziel: SpielPhase = 'setup') {
-    setZustand(spielZuruecksetzen(ziel))
+  function neuesSpiel(ziel: SpielPhase = 'setup', zielModus: SpielModus = 'parteien') {
+    setStartThemaId(null)
+    setZustand(spielZuruecksetzen(ziel, zielModus))
     scrollTo({ top: 0 })
   }
 
@@ -113,7 +122,7 @@ export default function App() {
           <Kopfzeile
             spielLaeuft={phase === 'runde' || phase === 'aufloesung'}
             onStartseite={() => neuesSpiel('start')}
-            onNeuesSpiel={() => neuesSpiel('setup')}
+            onNeuesSpiel={() => neuesSpiel(modus === 'blind' ? 'start' : 'setup')}
           />
         )}
         {phase === 'start' && (
@@ -126,51 +135,77 @@ export default function App() {
               setLadeFehler(null)
               setDaten(MOCK_DATEN)
             }}
-            onStart={() => setZustand((alt) => ({ ...alt, phase: 'setup' }))}
+            onStart={(gewaehlterModus) => {
+              setStartThemaId(null)
+              setZustand(spielStarten(gewaehlterModus))
+              scrollTo({ top: 0 })
+            }}
           />
         )}
         {phase === 'setup' && (
           <Setup
             onFertig={(s) => {
-              setZustand((alt) => ({ ...alt, spieler: s, phase: 'runde' }))
+              setZustand((alt) => ({ ...alt, modus: 'parteien', spieler: s, phase: 'runde' }))
               scrollTo({ top: 0 })
             }}
           />
         )}
-        {spieler && (phase === 'runde' || phase === 'aufloesung') && (
+        {spielBereit && (phase === 'runde' || phase === 'aufloesung') && (
           <Punktestand
             modus={modus}
             spieler={spieler}
             aktuelleRunde={phase === 'aufloesung' ? runden.length : aktuelleNr}
           />
         )}
-        {phase === 'runde' && spieler && (
+        {phase === 'runde' && spielBereit && (
           <Runde
-            key={aktuelleNr}
+            key={`${aktuelleNr}-${startThemaId ?? 'frei'}`}
             nr={aktuelleNr}
+            modus={modus}
             spieler={spieler}
+            land={land}
+            onLandChange={(l) => setZustand((alt) => landAktualisieren(alt, l))}
+            startThemaId={startThemaId}
             onErgebnis={(r) => {
+              setStartThemaId(null)
               setZustand((alt) => rundeAbschliessen(alt, r))
               scrollTo({ top: 0 })
             }}
           />
         )}
-        {phase === 'aufloesung' && spieler && runden.length > 0 && (
+        {phase === 'aufloesung' && spielBereit && runden.length > 0 && (
           <Aufloesung
             runde={runden[runden.length - 1]}
             spieler={spieler}
+            land={land}
             onEinschaetzung={(neu) => setZustand((alt) => einschaetzungAktualisieren(alt, neu))}
+            onBlindAufloesen={() => setZustand(blindAufloesen)}
+            onThema={(themaId) => {
+              setStartThemaId(themaId)
+              setZustand(naechstesThema)
+              scrollTo({ top: 0 })
+            }}
             onNeuesThema={() => {
+              setStartThemaId(null)
               setZustand(naechstesThema)
               scrollTo({ top: 0 })
             }}
             onBeenden={() => {
+              setStartThemaId(null)
               setZustand(spielBeenden)
               scrollTo({ top: 0 })
             }}
           />
         )}
-        {phase === 'ende' && spieler && <Ende spieler={spieler} runden={runden} onNeu={() => neuesSpiel('setup')} />}
+        {phase === 'ende' && spielBereit && (
+          <Ende
+            modus={modus}
+            spieler={spieler}
+            land={land}
+            runden={runden}
+            onNeu={() => neuesSpiel(modus === 'blind' ? 'start' : 'setup')}
+          />
+        )}
         <Fusszeile />
       </div>
     </DatenKontext.Provider>

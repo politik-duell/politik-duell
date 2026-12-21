@@ -16,7 +16,8 @@ export interface Beispiel {
 }
 
 export interface BeispielOptionen {
-  parteiIds: [number, number]
+  /** Gewählte Parteien im Parteien-Duell; im Blind-Duell null/fehlend (alle erfassten Themen). */
+  parteiIds?: [number, number] | null
   /** Bundesländer der beiden Seiten (je eins oder keins). */
   laender: (string | null)[]
   /** Haltungen nur, solange in dieser Runde noch keine Haltungskarte kam (höchstens eine je Runde). */
@@ -33,7 +34,9 @@ export const BEISPIEL_GEWICHT: Record<BeispielArt, number> = { problem: 3, forde
 
 /** Alle Kandidaten je Art – leer, wenn die Datenbank für diese Art noch nichts Passendes hat. */
 export function beispielKandidaten(daten: Daten, o: BeispielOptionen): Record<BeispielArt, string[]> {
-  const erfasst = daten.themen.filter((t) => fuerBeideErfasst(daten, t.id, o.parteiIds))
+  const erfasst = o.parteiIds
+    ? daten.themen.filter((t) => fuerBeideErfasst(daten, t.id, o.parteiIds!))
+    : daten.themen.filter((t) => daten.abdeckung.some((a) => a.thema_id === t.id && (a.land ?? null) === null))
   const erfassteIds = new Set(erfasst.map((t) => t.id))
 
   // Problem: Ursache eines Themas, das für beide Parteien ausgewertet ist, in der Sprache der Betroffenen.
