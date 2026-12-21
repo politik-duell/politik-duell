@@ -171,10 +171,13 @@ erDiagram
 ```
 
 `massnahmen.ursachen_ids` ist ein Array und daher keine echte Fremdschlüsselbeziehung.
-`instrumente` enthält bewusst keine Wirksamkeit und Umsetzbarkeit: Die Forderungskarte zeigt Forschungsstand und Begründung, aber keine Punkte; gewertet wird weiter über die Maßnahmen. Ein Instrument gilt für eine Ebene; `entspricht` verbindet das Bundes- mit dem Landes-Instrument desselben Lösungswegs.
+`massnahmen.wirksamkeit` und `massnahmen.umsetzbarkeit` speichern die vier Stufen intern als `0–3` (für Prüfenden-Mediane und interne Qualitätsanalysen); in der Spieloberfläche erscheinen sie ausschließlich rein sprachlich (`hilft nicht` … `hilft stark` bzw. `derzeit nicht umsetzbar` … `in einer Wahlperiode realistisch`), ohne Punkte oder Balken.
+`instrumente` enthält bewusst keine Wirksamkeit und Umsetzbarkeit: Die Forderungskarte zeigt Forschungsstand und Begründung; im Vergleich bündelt `instrument_id` gleiche Lösungswege mehrerer Parteien (`src/logic/auswahl.ts`). Ein Instrument gilt für eine Ebene; `entspricht` verbindet das Bundes- mit dem Landes-Instrument desselben Lösungswegs.
 `pruef_bewertungen.massnahme_id` verweist auf IDs aus `daten/`, nicht zwingend auf `massnahmen`.
 `haltungen.verwandte_themen` ist ein Array und daher keine echte Fremdschlüsselbeziehung. Haltungen haben keine Punkte; anders als bei Maßnahmen steht das Zitat in der Datenbank, weil bei Haltungen der Wortlaut der eigentliche Beleg ist. Die View `haltungen_vollstaendig (haltung_id, geprueft)` nennt die Haltungen, zu denen jede Partei eine Position im Bundesprogramm hat („Alle sieben oder keine“); sie läuft mit den Rechten der Abfragenden, öffentlich zählen also nur geprüfte Positionen. Die Edge Function sieht mit der Service-Rolle auch Entwürfe und nimmt nur Zeilen mit `geprueft`, solange Entwürfe nicht zählen (ohne Zugang zur Testphase und ohne `einstellungen.ki_entwuerfe_oeffentlich`). Die App nutzt dieselbe Regel (`supabase/functions/_shared/haltung.ts`).
 Eingaben aus dem Spiel werden nicht gespeichert (Migration `20261103000000_keine_eingaben_speichern.sql`): Die früheren Tabellen `runden`, `review_warteschlange`, `review_eingaben` und die Views `luecken`, `kennzahlen_woche` sind samt Inhalt entfernt. Gespeichert wird nur, was jemand ausdrücklich über „Thema vorschlagen“ abschickt: `themen_vorschlaege` – nur der Text und der Zeitpunkt, ohne Sitzung, Parteien oder Verbindung zu einem Spiel; geschrieben ohne KI von der Edge Function `vorschlag` (Wortfilter: Kontaktdaten, Namen, Beleidigungen und Hetze werden abgelehnt), gelesen nur von Admins (Reiter „Vorschläge“, `npm run vorschlaege`), Admins ändern nur `erledigt`; gelöscht nach 180 Tagen (Trigger bei jedem neuen Vorschlag, mit pg_cron zusätzlich täglich).
+
+Aktuelle Bestandszahlen zu allen Tabellen (getrennt nach Abdeckung und Prüfstatus) stehen zentral in [`daten/README.md`](../daten/README.md#aktueller-bestand) (`npm run daten:bestand`) sowie live in der App unter `#/themen`.
 
 ## Gruppen
 
@@ -201,9 +204,11 @@ from massnahmen
 order by land nulls first, partei_id;
 ```
 
-## Ablauf einer Wertung
+## Ablauf eines Vergleichs im Spiel
 
-1. Die KI ordnet das Problem Thema und Ursachen zu.
-2. `abdeckung` prüfen. Fehlt ein Eintrag für eine der Parteien, ist der Status `unvollstaendig` und es gibt keine Punkte.
-3. Je Ursache zählen die verschiedenen Lösungswege (je `instrument_id` die beste Maßnahme, ohne Instrument jede Maßnahme für sich; Punkte `wirksamkeit × umsetzbarkeit`; `rollen_modifikator` zählt vorerst nicht), absteigend gewichtet mit 1, ½, ¼ …, höchstens 9, auf eine Nachkommastelle. Bei gewähltem Land zählen die Landesprogramme, sonst der Bund.
-4. Die Summe über die Ursachen ergibt die Rundenpunkte. Wer mehr hat, bekommt 1 Punkt, bei Gleichstand beide 1 Punkt. Das Ergebnis wird nicht gespeichert.
+1. Die KI ordnet das Anliegen einem Thema und Ursachen (oder einer bekannten Forderung bzw. Haltung) zu; bei Problemen bestätigt die Person die Ursachen vor jedem Vergleich.
+2. `abdeckung` (und `durchsucht_fuer`) prüfen: Fehlt ein Eintrag für eine Partei auf der zuständigen Ebene (gewähltes Bundesland bei `ursachen.ebene = 'land'`, sonst Bund) oder ein aktuelles Landesprogramm, weist die App das transparent als „noch nicht erfasst“ bzw. „kein aktuelles Landesprogramm“ aus.
+3. Passende Maßnahmen werden über `instrument_id` zu gemeinsamen Lösungswegen gebündelt (Einzelmaßnahmen bleiben eigenständig) und **punktefrei** nach Anzahl der abgedeckten bestätigten Ursachen sortiert; bei Gleichstand entscheidet ein faires Zufallslos je Duell (`src/logic/auswahl.ts`). Im Parteien-Duell werden die Wege der beiden gewählten Parteien gegenübergestellt, im Blind-Duell zwei unterschiedliche Lösungswege aus dem gesamten Katalog zunächst ohne Parteibezug.
+4. Die Oberfläche zeigt keine Punkte, Balken oder automatischen Sieger; beide Personen geben verdeckt ihre eigene Einschätzung ab. Das Ergebnis wird nicht gespeichert.
+
+> **Interne Bewertungslogik:** Die numerischen Berechnungen in `supabase/functions/_shared/bewertung.ts` (`wirksamkeit × umsetzbarkeit`, abnehmendes Gewicht `1, ½, ¼ …`, `gleichauf`) bleiben ausschließlich intern für Qualitätssicherung, Prüfenden-Auswertung und Datenanalysen erhalten und greifen nicht in Auswahl oder Anzeige im Spiel ein.

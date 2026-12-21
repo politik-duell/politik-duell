@@ -68,7 +68,7 @@ Ziel: Das Repo gehört nicht mehr deinem persönlichen Konto `abaron-lab`, sonde
    - **This organization belongs to:** *My personal account* (solange es den Verein noch nicht gibt)
 4. Häkchen bei den Nutzungsbedingungen → **Next**. Den Schritt „Add organization members“ mit **Skip this step** überspringen.
 5. In der neuen Organisation **Settings**:
-   - **Profile:** Display name `Politik-Duell`, URL `https://politik-duell.de`, E-Mail `politik-duell@posteo.de`, Beschreibung „Lernspiel zur politischen Bildung – Versprechen kann jeder.“
+   - **Profile:** Display name `Politik-Duell`, URL `https://politik-duell.de`, E-Mail `politik-duell@posteo.de`, Beschreibung „Lernspiel zur politischen Bildung – Entdecken. Vergleichen. Hinterfragen.“
    - **Authentication security:** **Require two-factor authentication** anhaken → **Save**.
    - **Member privileges:** „Base permissions“ auf **Read** lassen; „Repository creation“ nur für Owner.
 

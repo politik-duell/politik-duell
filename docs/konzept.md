@@ -1,93 +1,69 @@
-# Konzept: Spielablauf, Bewertung, Technik
+# Konzept: Spielablauf, Auswahl, Technik
 
-Ausführliche Fassung des Konzepts (bis Oktober 2026 in `CLAUDE.md`). Die Grundprinzipien stehen weiter in [`CLAUDE.md`](../CLAUDE.md) und gehen allem hier vor; das genaue Schema steht in [`datenmodell.md`](datenmodell.md), Methode und Begründungen in [`methode.md`](methode.md).
+Stand: 16. 12. 2026 (nach Umsetzung der Neuausrichtung [#161–#167](plan-neuausrichtung.md)). Die Grundprinzipien stehen in [`CLAUDE.md`](../CLAUDE.md) und gehen allem hier vor; das Datenbankschema steht in [`datenmodell.md`](datenmodell.md), Methode und Begründungen in [`methode.md`](methode.md), aktuelle Bestandszahlen zentral in [`daten/README.md`](../daten/README.md#aktueller-bestand) sowie live unter `#/themen`.
 
 ## Spielablauf
 
-1. Startbildschirm mit Titel, kurzer Erklärung, Datenschutzhinweis. Im Hintergrund: langsam bewegte Wortwolke der Themen, die das Spiel kennt (angelegt, mit belegten Ursachen; keine Eingaben von Spielenden).
-2. Spieler A und B wählen je eine Partei (nicht dieselbe); optional wählen beide gemeinsam ein Bundesland für die Partie („Wo spielt ihr?“). Jede Partei wird in jeder Runde mit dem Land der Partie gewertet. (Die Rollenwahl ist seit 25. 10. 2026 ausgesetzt, `docs/methode.md` → „Rollen“.)
-3. Pro Runde (insgesamt 5; meist einigen sich beide auf ein Problem, eine Anzeige „wer ist dran“ gibt es nicht): Ein Spieler **hält einen Knopf gedrückt** und spricht sein Problem ein (Text-Eingabe als Alternative).
-4. KI klassifiziert: `problem` | `forderung` | `wert` | `grenze`.
-   - `forderung` → max. 2 Nachfragen („Was läuft in deinem Alltag konkret schief?"), die Forderung wird dabei neutral wiedergegeben. Ist das Thema erkennbar, kann die Person stattdessen bis zu drei Ursachen des Themas antippen (gewertet wie eine Zuordnung der KI; nicht bei Pauschalurteilen über Gruppen). Bleibt es bei der Forderung: Runde ohne Wertung, neues Problem möglich – keine Umdeutung zum Problem. Entspricht die Forderung eindeutig einem erfassten Lösungsweg (Instrument des Themas, zweiter KI-Aufruf), zeigt ein Knopf „Zeig mir, wer das fordert“ die **Forderungskarte**: welche Parteien den Lösungsweg im Programm haben (mit Beleg-Link), Forschungsstand und Begründung – ohne Punkte; nach einem gewerteten Problem erscheint sie zusätzlich in der Auflösung. Weitere Schritte (Forderungs- und Haltungskarte): `docs/plan-haltungen.md`.
-   - `wert` → respektvoll als persönliche Haltung benennen, Runde ohne Wertung, neues Problem möglich. Berührt die Haltung eindeutig eine erfasste Wertfrage (`haltung_id`, nur Haltungen mit Position aller sieben Parteien), zeigt die Runde die **Haltungskarte** (höchstens eine je Runde): die Frage, die Position jeder Partei aus dem Bundesprogramm (`ja`/`nein`/`teils`/`keine_aussage`, Kurzfassung, Zitat aufklappbar, Beleg-Link) und die Zielkonflikte beider Seiten – ohne Punkte, ohne Hervorhebung der gewählten Parteien; verwandte Themen zum Antippen führen zu deren Ursachen.
-   - `grenze` → Abwertung einer Gruppe (Menschenwürde, gleiche Rechte), Gewaltaufruf oder Beleidigung: „Darauf geht das Spiel nicht ein. Magst du ein Problem aus deinem Alltag nennen?“ – ohne Belehrung, ohne Wiedergabe, ohne Karte; in `runden` ohne Inhalt (Wortlaut nur in `review_eingaben`, s. Datenschutz); neues Problem möglich. Ein Pauschalurteil über eine Gruppe ist **kein** `grenze`-Fall (dort Nachfrage nach dem Erlebten), im Zweifel Nachfrage (`docs/methode.md` → „Grenze“).
-   - Die eigene Eingabe bleibt sichtbar: nach einer Runde ohne Wertung (auch `grenze`) oben im Verlauf bis zur nächsten Eingabe, nach einer Wertung in der Auflösung über der Kurzfassung (nicht im Teilen-Text).
-   - `problem` → Zuordnung in zwei Schritten (erst Thema, dann nur dessen Ursachen), dann **Bestätigung** vor jeder Wertung (`docs/plan-zuordnung.md`): Die Ursachen des Themas stehen zum Antippen, höchstens drei – außer bei einer **Symptomgruppe** (eine Folge mehrerer Ursachen, `docs/plan-symptome.md`): Dann sind alle ihre Ursachen vorausgewählt und zählen nicht mit. Passt die nächstliegende Ursache nur teilweise (anderer Geltungsbereich), ist nichts vorausgewählt, und über der Auswahl steht, was abweicht. Ist die KI sicher, sind ihre Ursachen vorausgewählt („So habe ich dich verstanden“ · „Stimmt so“), sonst nichts („Was davon trifft bei dir zu?“; die Nachfrage der KI und das Eingabefeld erscheinen erst über „Lieber mit eigenen Worten antworten“, damit nur ein Weg offen ist). Immer dabei: „Nichts davon passt“ (kein Wechsel zu einem anderen Thema) (Runde ohne Wertung, „noch nicht erfasst“, Eingabe zur Durchsicht, in der Admin-Ansicht als Lücke „Thema erkannt, keine passende Ursache“). Gewertet wird nur die bestätigte Auswahl; die Auflösung zeigt je Ursache den bestätigten Alltagssatz. Passt kein Thema: vorläufige Einschätzung ohne Wertung; die Runde zählt nicht und läuft weiter (anderes Problem oder „Thema vorschlagen“). Ist keine Ursache erkennbar, fragt die KI zusätzlich nach (Nachfragen insgesamt max. 2), sonst Runde ohne Wertung.
-5. Auflösung: Beide gewählten Parteien werden gezeigt mit Maßnahme, Punktzahl, Kurzbegründung und **Beleg-Links** (Wahlprogramm mit Seitenanker + ggf. Studie). Zusätzlich: welche Partei insgesamt die beste Lösung hätte.
-6. Nach 5 Runden: zuerst die Themen, über die ihr gesprochen habt, dann Endstand und Gesamtsieger in ruhigem Ton („hatte öfter die wirksamere Lösung“) und eine Gesprächsfrage; Zusammenfassung aller Runden mit Links, „Worüber ihr gesprochen habt“ (alle Haltungs- und Forderungskarten der Partie, aufklappbar, nicht im Teilen-Text; eine Forderung erscheint dort nur, wenn sie einem erfassten Lösungsweg entsprach und deshalb eine Forderungskarte hatte – Forderungen ohne Karte und angetippte Ursachen nicht), Teilen-Button. Der Teilen-Text nennt nur die Themen der gewerteten Runden und lädt zum Mitspielen ein – ohne Parteien, Punkte und Eingaben, damit er sich nicht als Parteien-Punktestand verbreiten lässt (`docs/plan-duell-regeln.md`).
+1. **Startbildschirm (`src/components/Start.tsx`):** Dreizeiliger Einstieg (*Politik-Duell · Entdecken. Vergleichen. Hinterfragen. · Welcher Weg überzeugt dich?*), knappe Erklärung beider Spielmodi und der freien Dauer („ein einzelnes Thema oder so viele ihr wollt“), Datenschutzhinweis mit ausdrücklicher Einwilligung (Art. 9 DSGVO, ab 16) sowie langsam bewegte Wortwolke der vollständig erfassten Themen (keine Eingaben von Spielenden). Direkte Wahl des Spielmodus:
+   - **Parteien-Duell:** Weiter über [`src/components/Setup.tsx`](../src/components/Setup.tsx) – Spieler:in A und B wählen je eine Partei (nicht dieselbe) und optional gemeinsam ein Bundesland („Wo spielt ihr?“). Die Rollenwahl ist seit 25. 10. 2026 ausgesetzt (`docs/methode.md` → „Rollen“).
+   - **Blind-Duell:** Sprung **ohne Parteiwahl direkt in das Statement-Feld** (`src/components/Runde.tsx`), mit dezentem optionalem Bundesland-Wähler für Landesthemen.
+2. **Eingabe (freie Dauer, keine 5-Runden-Pflicht):** Jedes einzelne Anliegen ergibt bereits ein vollständiges Duell mit direktem Abschluss. Die Kopfleiste zeigt Modus, ggf. Parteien und die laufende Themennummer – ohne Rundenziel („von 5“) und ohne Punktestand. Eingabe ausschließlich per Textfeld (Diktieren über die Gerätetastatur; der frühere Push-to-talk-Knopf wurde im Oktober 2026 entfernt).
+3. **Einordnung durch die KI (`problem` | `forderung` | `wert` | `grenze`):**
+   - `forderung` → Hauptweg bleibt die Nachfrage nach dem konkreten Alltagsproblem dahinter (max. 2 Nachfragen), mit neutraler Wiedergabe der Forderung und – sofern das Thema erkennbar ist – bis zu drei Ursachen zum Antippen (nicht bei Pauschalurteilen über Gruppen). Sobald eine bekannte Forderung (`instrument_id`) erkannt wurde, erscheint direkt daneben ein sekundärer Knopf **„Direkt diese Forderung anschauen“**, der unmittelbar zur **Forderungskarte** (im Blind-Duell zunächst leak-frei) bzw. zum direkten Abschluss führt; ebenso wenn nach Rückfrage kein Alltagsproblem genannt wird.
+   - `wert` → respektvoll als persönliche Haltung benennen. Wurde eine bekannte Wertfrage (`haltung_id`, vollständig erfasst für alle sieben Parteien) erkannt, führt ein direkter Knopf unmittelbar zur Haltungsansicht: im **Parteien-Duell** die **Haltungskarte** (Positionen aller sieben Parteien mit aufklappbarem wörtlichem Zitat, Beleg-Link, Zielkonflikten und verwandten Alltagsthemen – ohne Punkte oder Hervorhebung der gewählten Parteien), im **Blind-Duell** zunächst nur die kuratierte Streitfrage mit den **parteineutralen „Ja“- und „Nein“-Argumenten** (`zielkonflikte`) samt Fachquellen, danach verdeckte Abstimmung beider Personen (*Ja / Nein / Beides nachvollziehbar / Unsicher*) und anschließende Aufdeckung aller Parteipositionen.
+   - `grenze` → Abwertung einer Gruppe (Menschenwürde, gleiche Rechte), Gewaltaufruf oder Beleidigung: „Darauf geht das Spiel nicht ein. Magst du ein Problem aus deinem Alltag nennen?“ – ohne Belehrung, ohne Wiedergabe, ohne Karte; neues Anliegen möglich. Ein Pauschalurteil über eine Gruppe ist **kein** `grenze`-Fall (dort Nachfrage nach dem Erlebten), im Zweifel Nachfrage (`docs/methode.md` → „Grenze“).
+   - Die eigene Eingabe bleibt im laufenden Tab sichtbar, wird aber nicht gespeichert und erscheint nicht im Teilen-Text.
+   - `problem` → Zuordnung in zwei Schritten (erst Thema, dann nur dessen Ursachen), dann **Bestätigung** vor jedem Vergleich: Die Ursachen des Themas stehen in der Sprache der Betroffenen zum Antippen, höchstens drei – außer bei einer kuratierten **Symptomgruppe** (`docs/plan-symptome.md`), bei der alle zugehörigen Ursachen vorausgewählt sind und einzeln abgewählt werden können. Passt die nächstliegende Ursache nur teilweise (anderer Geltungsbereich `gilt_fuer`), ist nichts vorausgewählt, und über der Auswahl steht, was abweicht. Ist die KI sicher, sind ihre Ursachen vorausgewählt („So habe ich dich verstanden“ · „Stimmt so“), sonst nichts („Was davon trifft bei dir zu?“; Nachfrage und Eingabefeld erscheinen erst über „Lieber mit eigenen Worten antworten“). Immer dabei: „Nichts davon passt“ (kein Wechsel zu einem anderen Thema). Passt kein Thema: kurze, klar als ungeprüft gekennzeichnete Einschätzung ohne Katalogbelege; man nennt ein anderes Problem oder nutzt „Thema vorschlagen“.
+4. **Auflösung & Vergleich (`src/components/Aufloesung.tsx`, `src/components/BlindDuell.tsx`, `src/components/LoesungswegKarte.tsx`):**
+   - **Kompakte Karten & gestufte Fachdetails:** Pro Seite steht zunächst nur die gut lesbare Kurzbeschreibung (`instrument.name` bzw. `massnahme.beschreibung`). Auf Wunsch lassen sich zwei Detailbereiche getrennt aufklappen:
+     1. *Sachliche Einordnung zum Weg* (rein sprachliche Wirksamkeit und Umsetzbarkeit ohne Ziffern/Balken, Begründung, Forschungsstand/Evidenz, unabhängige Studie, Folgen über das Thema hinaus).
+     2. *Parteibezogene Belege* (wörtliches Programmzitat, Link auf Programmseite mit Seitenanker, parteispezifische Abweichung, „Fehler melden“ mit Maßnahmenbezug) sowie eine ehrliche Trennung des Prüfstatus (*Quellenprüfung* vs. *fachliche Bewertung*: KI-Entwurf vs. menschlich geprüft).
+   - **Im Parteien-Duell:** Beide gewählten Parteien erscheinen sofort offen mit ihrem gewählten Hauptweg; weitere passende Vorschläge derselben Partei lassen sich aufklappen, gemeinsame Lösungswege (`instrument`) werden sichtbar gemacht. Direkt darunter geben **Person A und Person B nacheinander verdeckt ihre eigene Einschätzung ab** (*Weg 1 / Weg 2 / Beide überzeugen / Keiner überzeugt / Unsicher*, `src/components/EigeneEinschaetzung.tsx`), ohne das Weitergehen zu blockieren. Darunter liegt das wertungsfreie Aufklapp-Feld **„Weitere Lösungswege / Andere Parteien“** in fester Katalogreihenfolge (ohne Punkte oder Rangfolge).
+   - **Im Blind-Duell:** Aus dem gesamten Parteienkatalog werden nach derselben fairen Regel bis zu zwei unterschiedliche Lösungswege als **Weg A** und **Weg B** gezogen (bei insgesamt nur einem passenden Weg wird dieser transparent einzeln gezeigt). Vor der Aufdeckung gilt strikte Leak-Freiheit: keine Parteinamen, keine Parteifarben, keine Logos, keine Programmlinks/Zitate und keine verräterischen Attribute – aufklappbar sind vorab nur die neutralen Fachdetails. Nach der verdeckten Einschätzung beider Personen deckt die Auflösung beide Entscheidungen nebeneinander sowie **alle belegten Parteien** hinter Weg A und Weg B samt Programmzitaten und weiteren Katalogwegen auf. Mit „Direkt auflösen“ könnt ihr die Abstimmung überspringen. Eine einzelne Stimme wird dabei verworfen. Bei einem Wechsel des Bundeslands gelten im Rückblick die Programme des jeweiligen Themas.
+   - **Transparente Lücken:** Fehlende Erfassung („noch nicht erfasst“) oder fehlendes Landesprogramm wird offen erklärt und keiner Partei als Niederlage ausgelegt.
+5. **Direkter Abschluss oder Weiterspielen (`src/components/Ende.tsx`):** Nach jedem einzelnen Thema sind **„Neues Thema“** (behält Modus, ggf. Parteien und Bundesland bei) und **„Beenden“** gleichwertig erreichbar – nach einem Thema ebenso wie nach mehr als fünf Themen. Der Abschluss zeigt alle besprochenen Themen, Belege, ggf. abgegebene eigene Einschätzungen, Haltungs-/Forderungskarten und eine Gesprächsfrage – ohne Punktestand oder Gesamtsieger. Der **Teilen-Text** (`teilenText` in `src/spiel.ts`) nennt nur die besprochenen Themen, verzichtet auf Parteien, Punkte, Sieger und Eingaben und schließt mit der Leitfrage *„Entdecken. Vergleichen. Hinterfragen. Welcher Weg überzeugt dich?“*. Ein Neustart bzw. Rückweg zur Startseite setzt alle Eingaben und Entscheidungen vollständig zurück.
 
-## Bewertungslogik
+## Auswahl im Spiel & interne Bewertungslogik
 
-Pro Maßnahme in der Datenbank:
-- `wirksamkeit` 0–3: Setzt die Maßnahme an den tatsächlichen Ursachen an?
-- `umsetzbarkeit` 0–3: rechtlich, finanziell, zeitlich realistisch?
-- optional `rollen_modifikator`: Auf- oder Abwertung je Rolle (z. B. Mietrecht für Mieter vs. Eigentümer), begründet – vorerst ausgesetzt, zählt nicht.
+### Punktefreie, faire Auswahl im Spiel (`src/logic/auswahl.ts`)
 
-Punkte je Maßnahme = `wirksamkeit × umsetzbarkeit` (0–9), für alle gleich. Pro Ursache zählen die verschiedenen Lösungswege (je Instrument die beste Maßnahme, ohne Instrument je Maßnahme) mit abnehmendem Gewicht: bester voll, zweiter ½, dritter ¼ …, zusammen höchstens 9, auf eine Nachkommastelle (Begründung und Forschung: `docs/methode.md` → „Mehrere Lösungswege je Ursache“). Rundenpunkte = Summe über die zugeordneten Ursachen. Höhere Summe gewinnt die Runde (1 Punkt). Gleichstand oder gleichauf (niedrigere Summe höchstens 10 % unter der höheren): beide je 1 Punkt; „Beste Lösung insgesamt“ nennt ebenso alle, die gleichauf mit der besten liegen. Hat eine Partei keine Maßnahme zum Thema: 0.
+Auswahl und Reihenfolge der gezeigten Lösungswege sind im Spiel **vollständig unabhängig** von `wirksamkeit`, `umsetzbarkeit`, `rollen_modifikator` oder internen Punktzahlen (dokumentiert und am Thema Miete pilotiert in [`docs/pilot-miete-auswahl.md`](pilot-miete-auswahl.md)):
 
-Ist ein Thema für eine der beiden Parteien noch **nicht erfasst** (Programm nicht vollständig ausgewertet und geprüft, Tabelle `abdeckung`), wird die Runde nicht gewertet – fehlende Daten dürfen keiner Partei einen Punkt kosten. Die Anzeige unterscheidet „keine Maßnahme zu diesen Ursachen“, „nichts zum Thema im Programm“ und „noch nicht erfasst“.
+1. Filterung nach bestätigtem Thema, bestätigten Ursachen und Zuständigkeitsebene (gewähltes Bundesland bei `ebene: "land"`, sonst Bund; berücksichtigt `abdeckung` und `durchsucht_fuer`).
+2. Bündelung gleicher Lösungswege über `instrument` bei vollständigem Erhalt parteispezifischer Beschreibungen, Zitate und Quellenlinks; Maßnahmen mit abweichender Ausgestaltung oder anderer Ebene bleiben eigenständige Einzelmaßnahmen.
+3. Primäre Sortierung ausschließlich nach **Anzahl der abgedeckten bestätigten Ursachen** (fachliche Passung zum geschilderten Anliegen).
+4. **Tie-Breaker bei Gleichstand:** Kanonische Vorsortierung nach ID, dann gleichverteilte Zufallsauswahl je Duell über einen injizierbaren Zufallsgenerator/Seed (`src/logic/zufall.ts`, deterministisch in Unit-Tests).
+5. Alle übrigen passenden Wege bleiben unter „Weitere passende Vorschläge“ erreichbar.
 
-Ist ein Thema nicht in der DB: KI gibt eine vorläufige Einschätzung, deutlich als **„ungeprüft“** gekennzeichnet, ohne Punkte und ohne Links. Die Runde zählt nicht: Man nennt ein anderes Problem oder schlägt das Thema vor. Eintrag landet in einer Review-Warteschlange.
+### Qualitative Einordnung in der Oberfläche
+
+Jeder Lösungsweg hat im Katalog zwei getrennte Einschätzungen:
+- **Wirksamkeit:** `hilft nicht` · `hilft kaum` · `hilft spürbar` · `hilft stark` (bzw. *keine Einschätzung vorliegend*).
+- **Umsetzbarkeit:** `derzeit nicht umsetzbar` · `nur mit großen Hürden` · `umsetzbar mit Aufwand` · `in einer Wahlperiode realistisch` (bzw. *keine Einschätzung vorliegend*).
+
+Im Spiel erscheinen ausschließlich diese sprachlichen Stufen (aufklappbar in der sachlichen Einordnung), ergänzt um Begründung, Forschungsstand (`belegt` / `gemischt` / `offen`), unabhängige Studie und belegte Folgen über das Thema hinaus (6 Bereiche nach § 44 GGO + Verteilung & Grundrechte).
+
+### Interne Bewertungslogik für Qualitätssicherung und Analyse (`supabase/functions/_shared/bewertung.ts`)
+
+Im Datenkatalog und in der Prüfseite (`#/pruefen/…`) werden die vier Stufen weiterhin als ganze Zahlen `0–3` gespeichert, damit unabhängige Prüfende je Kriterium den Median bilden und Spannweiten erkennen können. Die bestehenden Rechenfunktionen in `supabase/functions/_shared/bewertung.ts` (Produkt `wirksamkeit × umsetzbarkeit`, abnehmendes Gewicht `1, ½, ¼ …` bis maximal 9 je Ursache, `gleichauf` bei ≤ 10 % Abstand) bleiben **ausschließlich intern für Qualitätssicherung, Konsistenzprüfungen und Methodenanalysen** (`npm run punkte`, `scripts/gleichauf-auswertung.ts`) erhalten. Sie werden in der Spieloberfläche nicht angezeigt und beeinflussen weder Auswahl noch Reihenfolge der Lösungswege.
 
 ## Tech-Stack
 
-- **Frontend:** React + Vite + TypeScript, mobil-first, als PWA. Hosting: Vercel oder Netlify.
-- **Backend:** Supabase, Region Frankfurt (Postgres, Edge Functions, Realtime).
-- **KI:** API-Aufruf ausschließlich aus einer Edge Function (API-Key nie im Frontend). Günstiges Modell (z. B. Claude Haiku oder Mistral). Antworten als striktes JSON. Rate-Limit pro Sitzung.
-- **Sprache:** nur Texteingabe; diktieren geht über die Tastatur des Geräts. (Der eigene Push-to-talk-Knopf mit Web Speech API wurde im Oktober 2026 entfernt – er funktionierte oft nicht.)
-- **Wortwolke:** d3-cloud, sanfte Bewegung. Die Wörter sind die angelegten Themen mit belegten Ursachen, die für alle sieben Parteien erfasst sind (Bundesprogramm, Tabelle `abdeckung`), Größe nach Zahl der Ursachen (`src/data/wortwolke.ts`). Auf dem Startbildschirm über die ganze Fläche, im Spiel nur links und rechts neben der Spielspalte (bei schmalen Fenstern gar nicht). Noch nicht erfasste Themen zeigt die Wolke nicht.
+- **Frontend:** React + Vite + TypeScript, mobil-first, als PWA. Hosting: Vercel.
+- **Backend:** Supabase, Region Frankfurt (Postgres mit RLS, Edge Functions).
+- **KI:** API-Aufruf ausschließlich aus der Edge Function `analyse` (API-Key nie im Frontend), Mistral (`mistral-medium-latest`), striktes JSON, Temperatur 0,1, zweistufiges Rate-Limit.
+- **Eingabe:** nur Texteingabe; Diktieren über die Tastatur des Geräts. (Der frühere Push-to-talk-Knopf mit Web Speech API wurde im Oktober 2026 entfernt.)
+- **Wortwolke:** d3-cloud, sanfte Bewegung. Zeigt angelegte Themen mit belegten Ursachen, die für alle sieben Parteien im Bundesprogramm erfasst sind (`src/data/wortwolke.ts`), Größe nach Zahl der Ursachen – keine Eingaben von Spielenden.
 
-## Datenmodell (Entwurf)
+## Datenmodell
 
-```sql
-parteien (id, name, kurzname, farbe, programm_url, programm_stand date)
-
-themen (id, name, beschreibung)
-
-ursachen (id, thema_id, beschreibung, quelle_url, ebene)   -- ebene: bund | land
-
-laender (id, name, letzte_wahl)                    -- nur Länder mit erfassten Landesprogrammen
-landesprogramme (partei_id, land, url, stand, kein_programm)   -- nur laufende Wahlperiode
-
-massnahmen (
-  id, thema_id, partei_id,
-  land text null,                     -- null = Bundesprogramm
-  beschreibung,
-  ursachen_ids int[],
-  instrument_id int null,             -- gleicher Lösungsweg wie in anderen Programmen (Forderungskarte)
-  wirksamkeit smallint check (0..3),
-  umsetzbarkeit smallint check (0..3),
-  rollen_modifikator jsonb,
-  begruendung text,
-  beleg_programm_url text not null,   -- mit #page=N wo möglich
-  beleg_studie_url text,
-  evidenz text,                       -- belegt | gemischt | offen
-  stand date,
-  geprueft boolean default false,
-  ki_entwurf boolean default false    -- sichtbar mit Zugang zur Testphase oder bei einstellungen.ki_entwuerfe_oeffentlich
-)
-
-instrumente (id, thema_id, name, begruendung, evidenz, beleg_studie_url, ebene, entspricht, ki_entwurf)
-  -- Lösungswege für die Forderungskarte, ohne Punkte; entspricht = gleicher Weg auf der anderen Ebene (Bund ↔ Land)
-
-haltungen (id, frage, beschreibung, verwandte_themen)   -- Wertfragen für die Haltungskarte, eigener Nummernkreis
-haltung_positionen (haltung_id, partei_id, land, position, kurzfassung, zitat, beleg_programm_url, begruendung, stand, ki_entwurf)
-haltung_zielkonflikte (haltung_id, seite, text, quelle_url)
-
-  -- View haltungen_vollstaendig: Haltungen mit Position aller Parteien („Alle sieben oder keine“)
-
-themen_vorschlaege (id, created_at, text, erledigt)
-  -- ausdrücklich abgeschickte Themenvorschläge (ohne KI, Edge Function `vorschlag`), nur Admins, höchstens 180 Tage
-  -- Aus den Eingaben im Spiel wird nichts gespeichert (Migration 20261103000000; früher: runden, review_*)
-```
-
-Row Level Security: Frontend darf nur lesen (Themen, Maßnahmen) und schreibt nur Themenvorschläge über die Edge Function `vorschlag`.
+Das aktuelle Schema mit ER-Diagramm, Tabellen, Views und Zugriffsrechten (Stand Migration `20261103000000_keine_eingaben_speichern.sql`) steht in [`docs/datenmodell.md`](datenmodell.md). Aus den Eingaben im Spiel wird nichts gespeichert; lediglich freiwillige Themenvorschläge landen ohne KI und ohne Spielbezug in `themen_vorschlaege` (nur Admins, max. 180 Tage).
 
 ## KI-Schnittstelle
 
-Edge Function `analyse` erhält: Gesprächsverlauf der Runde, Bundesland je Seite (`seiten`; ältere App-Fassungen schicken ein `land` für beide und eine `rolle`, die verworfen wird), Parteien – oder eine bestätigte Auswahl (`auswahl: { thema_id, ursachen_ids }`, bzw. `passt_nicht: true` mit leerer Liste), dann ohne KI-Aufruf.
-Die KI wird in zwei Schritten gefragt (`ordneEin` in `_shared/ki.ts`): **Schritt 1** mit allen Themen (ID, Name, Beschreibung) und den vollständig erfassten Haltungen (Kennung „H&lt;id&gt;“ + Frage) – Typ, Thema, `thema_sicher`, `thema_kandidaten`, `mehrere_probleme`; **Schritt 2** nur bei einem Problem mit Thema, nur mit dessen Ursachen (ID, Kurztext, Alltagssatz) – `ursachen_ids`, `ursachen_belege`, `sicher`. Ist etwas unsicher, enthält die Antwort keine Ursachen, sondern eine Nachfrage mit Thema. Gespeichert wird keine Runde – weder nach der Einordnung noch nach der bestätigten Auswahl.
-Antwort (JSON):
+Die Edge Function `analyse` erhält: Gesprächsverlauf der Runde, optional `parteien` (im Blind-Duell optional; bis zum nächsten Edge-Function-Deploy sendet das Frontend einen neutralen Fallback mit) und optional das Bundesland (`seiten`) – oder eine bestätigte Auswahl (`auswahl: { thema_id, ursachen_ids }`, bzw. `passt_nicht: true` mit leerer Liste), dann ohne KI-Aufruf.
+
+Die KI wird in zwei Schritten gefragt (`ordneEin` in `supabase/functions/_shared/ki.ts`): **Schritt 1** mit allen Themen (ID, Name, Beschreibung) und den vollständig erfassten Haltungen (Kennung „H&lt;id&gt;“ + Frage) – Typ, Thema, `thema_sicher`, `thema_kandidaten`, `mehrere_probleme`; **Schritt 2** nur bei einem Problem mit Thema, nur mit dessen Ursachen (ID, Kurztext, Alltagssatz) – `ursachen_ids`, `ursachen_belege`, `sicher`. Bei einer `forderung` mit Thema prüft ein kurzer Aufruf nur mit den Instrumenten des Themas, ob sie eindeutig einem Lösungsweg (`instrument_id`) entspricht. Gespeichert wird keine Runde.
 
 ```json
 {
@@ -95,44 +71,50 @@ Antwort (JSON):
   "nachfrage": "string[] | null (drei Fassungen; die Edge Function zeigt eine zufällig)",
   "thema_id": "number | null",
   "ursachen_ids": [1, 2],
-  "thema_kandidaten": "number[] (nur bei einer Nachfrage zu einem Problem: weitere in Frage kommende Themen; die Bestätigung bietet keinen Themenwechsel an)",
+  "thema_kandidaten": "number[] (nur bei einer Nachfrage zu einem Problem: weitere in Frage kommende Themen)",
   "passt_nicht": "true (nur als Antwort auf „Nichts davon passt“)",
-  "instrument_id": "number | null (nur bei forderung mit Thema; zweiter, kurzer Aufruf nur mit den Instrumenten des Themas)",
+  "instrument_id": "number | null (nur bei forderung mit Thema)",
   "haltung_id": "number | null (nur bei wert; im Prompt als „H<id>“, nur vollständig erfasste Haltungen)",
   "pauschal": "boolean (Pauschalurteil über eine Gruppe: keine Ursachenauswahl)",
-  "rueckmeldung": "string[] | null (drei Fassungen; bei wert und abschließender forderung: greift die Äußerung neutral auf; sonst fester Satz)",
+  "rueckmeldung": "string[] | null (drei Fassungen; bei wert und abschließender forderung neutraler Aufgriff)",
   "zusammenfassung": "kurzer neutraler Satz zum Problem"
 }
 ```
 
-Systemprompt-Regeln: neutral, respektvoll, keine Belehrung, keine eigenen Bewertungen von Parteien, keine Links, Deutsch, kurze Sätze. Temperatur niedrig (0,1), damit die Zuordnung zu Thema und Ursachen stabil bleibt; Abwechslung im Text kommt aus den drei Fassungen, nicht aus einer höheren Temperatur.
+Systemprompt-Regeln: neutral, respektvoll, keine Belehrung, keine eigenen Bewertungen von Parteien, keine Links, Deutsch, kurze Sätze. Temperatur 0,1 für stabile Zuordnung; sprachliche Abwechslung entsteht über drei Fassungen.
 
-**Zuordnung messen:** `MISTRAL_API_KEY=… npm run ki:testset` schickt die festen Fälle aus `scripts/ki-testset/faelle.json` mit dem Ablauf (`ordneEin`, Schritt 1 und 2) und Katalog des Arbeitsverzeichnisses an Mistral und zählt, wie oft Typ, Thema und Ursachen stimmen (zu viele, zu wenige, unnötige Nachfragen). So lässt sich eine Änderung am Prompt oder an Beschreibungen vor dem Deploy mit dem Stand von `main` vergleichen; die Antworten schwanken etwas, daher bei knappen Unterschieden `--runden 3`. Schreibt nichts in die Datenbank, kostet aber echte KI-Aufrufe – nicht Teil der CI.
+**Zuordnung messen:** `MISTRAL_API_KEY=… npm run ki:testset` prüft die festen Fälle aus `scripts/ki-testset/faelle.json` gegen das aktuelle Arbeitsverzeichnis (nicht Teil der CI, verursacht echte KI-Aufrufe).
 
 ## Moderation
 
-Vor jeder öffentlichen Anzeige von Spielereingaben (derzeit zeigt die Wortwolke nur Themen): automatischer Filter (Beleidigungen, Namen von Privatpersonen, Hetze) + Admin-Freigabe in einfacher Admin-Ansicht (Supabase Auth, nur Admins).
+Die Wortwolke zeigt ausschließlich kuratierte Themen aus dem Katalog, keine Nutzereingaben. Freiwillige Themenvorschläge durchlaufen vor dem Speichern einen Wortfilter (Beleidigungen, Hetze, Namen von Privatpersonen, Kontaktdaten, Links) und sind nur in der Admin-Ansicht (`#/admin`, Supabase Auth, Tabelle `admins`) sichtbar.
 
 ## Branding
 
-- Name: **„Politik-Duell"**, Slogan: **„Versprechen kann jeder."**
-- „Wer liefert?" ist nicht mehr der Name (zu nah an der Marke „wer liefert was“/wlw), darf aber als Frage im Spiel vorkommen. Repository (`politik-duell/politik-duell`, in der GitHub-Organisation `politik-duell`) und Vercel-Projekt (`politik-duell.vercel.app`) heißen `politik-duell`; nur das Supabase-Projekt heißt technisch weiterhin `wer-liefert`. Domain: **politik-duell.de** (Hauptadresse), politikduell.de leitet dorthin weiter.
-- Eigenes, originales Logo und Design mit Quizshow-Anmutung (Spannung, Auflösung, Punktestand), aber **nicht** Logo, Farbschema oder Studiodesign von „Wer wird Millionär" nachbilden (markenrechtlich geschützt).
-- Tonalität: neutral, freundlich, leicht spielerisch; keine Seitenhiebe auf einzelne Parteien in Texten, Grafiken oder Animationen.
+- **Name:** „Politik-Duell“ („Wer liefert?“ wird wegen Markennähe nicht mehr als Projektname verwendet).
+- **Leitfrage / Claim:** *„Entdecken. Vergleichen. Hinterfragen. Welcher Weg überzeugt dich?“* (löste im Dezember 2026 den früheren Slogan *„Versprechen kann jeder.“* ab).
+- **Infrastruktur:** GitHub-Organisation & Repo `politik-duell/politik-duell`, Vercel-Projekt `politik-duell`, Domain `politik-duell.de` (Weiterleitung von `politikduell.de`), Kontakt `politik-duell@posteo.de`. Nur das Supabase-Projekt heißt technisch weiterhin `wer-liefert`.
+- **Anmutung & Tonalität:** eigenständiges Logo und Design (ohne „Wer wird Millionär“-Nachbildung), sachlich, freundlich, einladend zum Gespräch, keine Seitenhiebe auf Parteien, keine Sieger-/Ranglisten-Optik.
 
-## Meilensteine
+## Stand: Verfügbar vs. geplant
 
-1. **Klickbarer Prototyp:** Parteiwahl, Texteingabe, Mock-Daten für 3 Themen (Arzttermine, Miete, Energiepreise), Punktevergabe + Beleg-Links, Endbildschirm.
-2. Push-to-talk-Knopf (im Oktober 2026 wieder entfernt).
-3. Supabase-Anbindung: Schema, Seed-Daten, Edge Function mit KI.
-4. Wortwolke mit Realtime + Moderation/Admin-Ansicht.
-5. Datenschutzseite, Impressum, Rate-Limit, Deployment.
+### Umgesetzt und verfügbar
 
-## Offene Punkte
+- **Grundsystem (Meilensteine 1–5):** React/Vite/TS-PWA, Supabase-Anbindung (RLS, Edge Functions `analyse`, `pruefung`, `vorschlag`), Wortwolke, Datenschutz/Impressum/Methodenseite/Themenübersicht (`#/themen`), Rate-Limit, Verzicht auf Speicherung von Spieleingaben (`20261103000000_keine_eingaben_speichern.sql`).
+- **Neuausrichtung (#161–#167, Dezember 2026, [`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md)):**
+  - Punktefreie, faire Auswahl der Lösungswege (`src/logic/auswahl.ts`) & Pilotprüfung Miete (`docs/pilot-miete-auswahl.md`).
+  - Entfernung aller Punkte, Balken, automatischen Sieger und 10-%-Gleichstände aus Oberfläche und Teilen-Text; verdeckte Zwei-Personen-Einschätzung am selben Gerät (`src/components/EigeneEinschaetzung.tsx`).
+  - Einzelduelle & offene Dauer ohne 5-Runden-Pflicht; direkter Zugang zu erkannten Forderungen und Haltungen.
+  - Kompakte Mobile-First-Karten mit getrennt aufklappbarer rein sprachlicher Einordnung und Programmbelegen (`src/components/LoesungswegKarte.tsx`).
+  - **Blind-Duell** als zweiter Modus neben dem **Parteien-Duell** (`src/components/BlindDuell.tsx`).
+  - Umstellung von Startseite, Spieltexten, Metadaten, Methodenseite und Partnerpräsentation auf *„Entdecken. Vergleichen. Hinterfragen. Welcher Weg überzeugt dich?“*.
+  - Reproduzierbare Bestandsauswertung (`npm run daten:bestand`) und zentrale Führung der Zahlen in [`daten/README.md`](../daten/README.md#aktueller-bestand).
 
-- ~~Welche Parteien sind dabei?~~ Entschieden: CDU/CSU, SPD, Grüne, FDP, AfD, Linke, BSW. Grundlage sind die Wahlprogramme zur Bundestagswahl 2025, wo vorhanden ergänzt um neuere Grundsatzprogramme. Für Ursachen in Länderzuständigkeit zählen Landtagswahlprogramme der laufenden Wahlperiode, wenn Spielende ein Bundesland wählen (Datenformat und Wertung umgesetzt, Landesprogramme werden erfasst – zuerst ST, MV, BE; siehe `docs/methode.md` → „Bund und Länder“).
-- Wer pflegt und prüft die Bewertungen? Format und Ablauf stehen (`daten/` als JSON, Pull Requests mit Quellenpflicht, automatische Prüfung; Bewertung durch eingeladene Prüfende in der App mit Median je Kriterium, Belegprüfung durch die Betreiberin, siehe `daten/README.md` → „Prüfung“ und `docs/plan-pruefung.md`) – offen ist, welche Personen das übernehmen.
-- ~~Domain sichern~~ Erledigt (September 2026): politik-duell.de ist die Hauptadresse (bei INWX, in Vercel verbunden, HTTPS, in `ERLAUBTE_URSPRUENGE` und als Supabase *Site URL* eingetragen), politikduell.de leitet dorthin weiter. Kontakt: politik-duell@posteo.de.
-- Trägerschaft: Geplant ist ein gemeinnütziger Verein „Politik-Duell e. V.“ (politische Bildung, Methodenbeirat, Neutralität in der Satzung). Unterlagen und Fahrplan in `docs/verein/`. Lizenz festgelegt: Code AGPL-3.0-or-later (`LICENSE`), Daten CC BY 4.0 (`daten/LICENSE`). Offen: sieben Gründungsmitglieder finden; bis dahin betreibt die Gründerin das Projekt als Einzelperson.
-- ~~Duell-Regeln~~ Umgesetzt (Oktober 2026): Bundesland je Partie, Teilen-Text mit Themen statt Parteistand, „gleichauf“ bei höchstens 10 % Abstand (`docs/plan-duell-regeln.md`). Verworfen: Blindtipp und Spiel auf zwei Geräten. Gespräch auf Augenhöhe (Leitfaden, „Was heißt das für euch?“, sichtbare Gründe bei 0 Punkten, „Fehler melden“ an jeder Maßnahme, Endbildschirm). Plan: `docs/plan-duell-regeln.md`.
-- Markenlage vor einer Markenanmeldung oder Veröffentlichung in App Stores prüfen (DPMAregister, TMview). „Politik-Duell“ ist beschreibend und daher kaum als Marke schützbar.
+### Geplant / offen
+
+- **Fachliche Prüfung durch unabhängige Prüfende:** Ablauf und Prüf-App (`#/pruefen/…`, Median je Kriterium, Belegprüfung) sind umgesetzt; offen ist die schrittweise Prüfung der als KI-Entwurf erfassten Themen und Haltungen durch Fachleute (aktueller Prüfstatus: [`daten/README.md#aktueller-bestand`](../daten/README.md#aktueller-bestand) und `#/themen`).
+- **Trägerschaft:** Gründung des gemeinnützigen Vereins „Politik-Duell e. V.“ (politische Bildung, Methodenbeirat, Neutralität in der Satzung; Unterlagen in `docs/verein/`). Lizenz steht fest: Code AGPL-3.0-or-later (`LICENSE`), Daten CC BY 4.0 (`daten/LICENSE`). Offen: sieben Gründungsmitglieder finden; bis dahin betreibt Arne Baron das Projekt als Einzelperson.
+- **Weitere Landesprogramme:** Nach Sachsen-Anhalt, Mecklenburg-Vorpommern und Berlin schrittweise Erweiterung um weitere Bundesländer.
+- **Markenlage & rechtliche Aufgaben vor dem regulären Start:** Offene Aufgaben in [`docs/rechtsrahmen.md`](rechtsrahmen.md) und [`docs/datenschutz-folgenabschaetzung.md`](datenschutz-folgenabschaetzung.md) (u. a. Markenrecherche, AVVs, DSB, ggf. Modus für unter 16-Jährige in Schulen).
+
+> **Hinweis zu früheren Regeln:** Die im Oktober 2026 umgesetzten Duell-Regeln in [`docs/plan-duell-regeln.md`](plan-duell-regeln.md) (u. a. 10-%-Gleichstand, Punktestand im Spiel und Verwerfung des Blindmodus) sind durch die Neuausrichtung in [`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md) überholt; erhalten geblieben sind daraus insbesondere das gemeinsame Bundesland je Partie, das punktefreie Teilen nur mit Themen sowie die Gesprächshaltung auf Augenhöhe.
