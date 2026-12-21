@@ -1,39 +1,54 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useDaten, useLandName } from '../data/kontext'
+import type { Massnahme } from '../data/types'
+import type { Loesungsweg, ParteiAuswahl } from '../logic/auswahl'
+import { EVIDENZ_TEXT } from '../logic/forderung'
+import { fuerEuchAusAuswahl } from '../logic/fuerEuch'
+import { abdeckungHinweis } from '../logic/ohneTreffer'
+import { BETREIBER } from '../rechtliches/betreiber'
+import {
+  gleicherSatz,
+  kurzfassungIstEingabe,
+  parteiOptionen,
+  type RundenEinschaetzung,
+  type RundenErgebnis,
+  type Spieler,
+} from '../spiel'
+import {
+  ENTWURF_BLIND,
+  ENTWURF_NICHT_BLIND,
+  KI_ENTWURF,
+  KI_HINWEIS,
+  MassnahmeBelege,
+  NICHT_BLIND,
+  VORLAEUFIG,
+  VORLAEUFIG_ERKLAERUNG,
+} from './belege'
+import { EigeneEinschaetzung } from './EigeneEinschaetzung'
+import { Folgen } from './Folgen'
+import { ForderungsKarte } from './ForderungsKarte'
 import { KiMarke } from './KiText'
 import { KI_ERZEUGT } from './kiKennzeichnung'
-import { useDaten, useLandName } from '../data/kontext'
-import { MAX_JE_URSACHE, punkteText, type ParteiErgebnis, type Treffer } from '../logic/bewertung'
-import { EVIDENZ_TEXT } from '../logic/forderung'
-import { fuerEuch } from '../logic/fuerEuch'
-import { BETREIBER } from '../rechtliches/betreiber'
-import type { Massnahme } from '../data/types'
-import { Folgen } from './Folgen'
-import { ohneTreffer } from '../logic/ohneTreffer'
-import { gleicherSatz, kurzfassungIstEingabe, type RundenErgebnis, type Spieler } from '../spiel'
-import { ENTWURF_BLIND, ENTWURF_NICHT_BLIND, KI_ENTWURF, KI_HINWEIS, MassnahmeBelege, NICHT_BLIND, VORLAEUFIG, VORLAEUFIG_ERKLAERUNG } from './belege'
-import { ForderungsKarte } from './ForderungsKarte'
-import { Kreuzfeld } from './Kreuz'
 import { parteiStil } from './stil'
 import { VorschlagFormular } from './ThemaVorschlag'
 
 // Gemeinsame Bausteine liegen in belege.tsx (auch die Forderungskarte nutzt sie); hier weiter exportiert.
 export { KI_ENTWURF, KI_HINWEIS, MassnahmeBelege, NICHT_BLIND, VORLAEUFIG }
 
-export function Belege({ ergebnis }: { ergebnis: ParteiErgebnis }) {
-  // Mehrere Maßnahmen von derselben Programmseite: ein Link genügt.
-  const einmal = ergebnis.treffer.filter(
-    (t, i, alle) =>
+/** Belege aller gefundenen Maßnahmen einer Seite, dedupliziert nach Programm- und Studienlink. */
+export function AuswahlBelege({ seite }: { seite: ParteiAuswahl }) {
+  const massnahmen = seite.wege.flatMap((w) => w.beitraege.flatMap((b) => b.massnahmen))
+  const einmal = massnahmen.filter(
+    (m, i, alle) =>
       alle.findIndex(
-        (x) =>
-          x.massnahme.beleg_programm_url === t.massnahme.beleg_programm_url &&
-          (x.massnahme.beleg_studie_url ?? null) === (t.massnahme.beleg_studie_url ?? null),
+        (x) => x.beleg_programm_url === m.beleg_programm_url && (x.beleg_studie_url ?? null) === (m.beleg_studie_url ?? null),
       ) === i,
   )
+  if (!einmal.length) return null
   return (
     <ul className="belege-liste">
-      {einmal.map((t) => (
-        <li key={t.massnahme.id}>
-          <MassnahmeBelege massnahme={t.massnahme} />
+      {einmal.map((m) => (
+        <li key={m.id}>
+          <MassnahmeBelege massnahme={m} />
         </li>
       ))}
     </ul>
@@ -41,11 +56,11 @@ export function Belege({ ergebnis }: { ergebnis: ParteiErgebnis }) {
 }
 
 /** Links zu den Programmen der Partei (Bund, ggf. Länder) – zum schnellen Selbstprüfen, wo nichts gefunden wurde. */
-function ProgrammLinks({ ergebnis, mitStand = false }: { ergebnis: ParteiErgebnis; mitStand?: boolean }) {
+function ProgrammLinks({ seite, mitStand = false }: { seite: ParteiAuswahl; mitStand?: boolean }) {
   const landName = useLandName()
-  const programme = ergebnis.programme.length
-    ? ergebnis.programme
-    : [{ land: null, url: ergebnis.partei.programm_url, stand: ergebnis.partei.programm_stand }]
+  const programme = seite.programme.length
+    ? seite.programme
+    : [{ land: null, url: seite.partei.programm_url, stand: seite.partei.programm_stand }]
   return (
     <span className="belege">
       {programme.map((p, i) => (
@@ -61,64 +76,35 @@ function ProgrammLinks({ ergebnis, mitStand = false }: { ergebnis: ParteiErgebni
   )
 }
 
-const standText = (iso: string) => new Date(iso).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })
+const standText = (iso: string) =>
+  new Date(iso).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })
 
-/** E-Mail mit Maßnahme im Betreff – „Fehler melden“ direkt an der Wertung, ohne Angaben zur Person. */
+/** E-Mail mit Maßnahme im Betreff – „Fehler melden“ direkt am Lösungsweg, ohne Angaben zur Person. */
 const fehlerLink = (m: Massnahme) =>
   `mailto:${BETREIBER.email}?subject=${encodeURIComponent(`Politik-Duell – Fehler bei Maßnahme ${m.id}`)}&body=${encodeURIComponent(
     `Maßnahme ${m.id}: ${m.beschreibung}\n\nWas stimmt nicht? (Bitte mit Link auf die Stelle im Programm oder die Quelle.)\n`,
   )}`
 
-const wertungFuer = (e: ParteiErgebnis, ursacheId: number) => e.ursachen.find((u) => u.ursache_id === ursacheId)
-
-/** Gewicht eines Lösungswegs in Worten: voll, zur Hälfte, zu einem Viertel … */
-const BRUCH: Record<number, string> = { 2: '½', 4: '¼', 8: '⅛' }
-const gewichtText = (g: number) => {
-  const n = Math.round(1 / g)
-  return n === 1 ? 'zählt voll' : n === 2 ? 'zählt zur Hälfte' : n === 4 ? 'zählt zu einem Viertel' : `zählt zu 1/${n}`
-}
-const gewichtFaktor = (g: number) => BRUCH[Math.round(1 / g)] ?? `1/${Math.round(1 / g)}`
-
-/** Kopf des Duells: beide Parteien mit Gesamtpunkten, Kreuz bei der Rundensiegerin. */
-function DuellKopf({
-  ergebnis,
-  spielerName,
-  gewinnt,
+/** Kopf einer Seite im Vergleich: Partei, Spieler:in und ggf. transparente Status-Hinweise (ohne Punkte oder Sieger). */
+function VergleichKopf({
   seite,
+  spielerName,
+  seiteKey,
 }: {
-  ergebnis: ParteiErgebnis
+  seite: ParteiAuswahl
   spielerName: string
-  gewinnt: boolean
-  seite: 'a' | 'b'
+  seiteKey: 'a' | 'b'
 }) {
   const landName = useLandName()
-  const leer = ohneTreffer(ergebnis, landName)
+  const hinweis = abdeckungHinweis(seite, landName)
   return (
-    <div
-      className={`duell-partei duell-${seite}${gewinnt ? ' gewinnt' : ''}`}
-      style={{
-        ...parteiStil(ergebnis.partei.farbe),
-        // Das Kreuz wird gezogen, nachdem die Balken stehen.
-        ['--kreuz-verzoegerung' as string]: '1.1s',
-      }}
-    >
+    <div className={`duell-partei duell-partei-offen duell-${seiteKey}`} style={parteiStil(seite.partei.farbe)}>
       <span className="duell-spieler">{spielerName}</span>
-      <h3 title={ergebnis.partei.name}>{ergebnis.partei.kurzname}</h3>
-      <span className="duell-summe">
-        {ergebnis.abdeckung ? (
-          <>
-            {punkteText(ergebnis.punkte)}
-            <span className="sr-only"> Punkte</span>
-          </>
-        ) : (
-          <span aria-label="keine Wertung">–</span>
-        )}
-      </span>
-      <Kreuzfeld />
-      {(leer?.badge || ergebnis.ki_entwurf) && (
+      <h3 title={seite.partei.name}>{seite.partei.kurzname}</h3>
+      {(hinweis?.badge || seite.ki_entwurf) && (
         <span className="duell-marke">
-          {leer?.badge && <span className="badge-ungeprueft">{leer.badge}</span>}
-          {ergebnis.ki_entwurf && (
+          {hinweis?.badge && <span className="badge-ungeprueft">{hinweis.badge}</span>}
+          {seite.ki_entwurf && (
             <span className="badge-ungeprueft" title={KI_HINWEIS}>
               {VORLAEUFIG}
             </span>
@@ -129,136 +115,99 @@ function DuellKopf({
   )
 }
 
-/** Eine Hälfte des Balkens: wächst von der Mittellinie nach außen. */
-function Halbbalken({ ergebnis, punkte, vorne }: { ergebnis: ParteiErgebnis; punkte: number | null; vorne: boolean }) {
-  return (
-    <span className={`duell-halb${vorne ? ' vorne' : ''}${punkte === null ? ' offen' : ''}`} style={parteiStil(ergebnis.partei.farbe)}>
-      <span className="duell-fuellung" style={{ ['--anteil' as string]: (punkte ?? 0) / MAX_JE_URSACHE }} />
-      <span className="duell-wert">{punkte === null ? '–' : punkteText(punkte)}</span>
-    </span>
-  )
-}
-
-/**
- * Hinweis, wenn eine Maßnahme an mehreren Ursachen der Runde ansetzt: Sie zählt dann bei jeder davon
- * (docs/methode.md → „Wer über die Zuordnung entscheidet“) – für alle Parteien gleich.
- */
-const mehrfachText = (n: number) =>
-  `Wirkt auf ${n} der genannten Ursachen und zählt deshalb bei jeder davon.`
-
-/**
- * Ergebnis mit kleinem ⓘ daneben; die Rechnung dahinter erscheint erst auf Tippen,
- * damit die Auflösung nicht mit Formeln überfrachtet wirkt.
- */
-function MitRechnung({ ergebnis, rechnung }: { ergebnis: ReactNode; rechnung: ReactNode }) {
-  const [offen, setOffen] = useState(false)
-  return (
-    <>
-      <p className="duell-ergebnis">
-        {ergebnis}
-        <button
-          type="button"
-          className="info-knopf"
-          aria-expanded={offen}
-          aria-label={offen ? 'Rechnung ausblenden' : 'Rechnung zeigen'}
-          title="So wird gerechnet"
-          onClick={() => setOffen((o) => !o)}
-        >
-          i
-        </button>
-      </p>
-      {offen && <p className="duell-rechnung">{rechnung}</p>}
-    </>
-  )
-}
-
-/** Eine gezählte Maßnahme mit Punkten, Belegen und aufklappbarer Einordnung (Begründung, Forschungsstand). */
-function MassnahmeInhalt({ t, gewicht, mehrere }: { t: Treffer; gewicht: number; mehrere: boolean }) {
+/** Darstellung eines einzelnen Lösungswegs einer Partei – komplett ohne Punkte, Formeln oder Rangfolge. */
+function LoesungswegAnsicht({ weg, ursachenGesamt }: { weg: Loesungsweg; ursachenGesamt: number }) {
   const landName = useLandName()
+  const beitrag = weg.beitraege[0]
+  if (!beitrag) return null
+  const [erste] = beitrag.massnahmen
+  const titelAnders = weg.art === 'instrument' && !gleicherSatz(weg.titel, erste.beschreibung)
+
   return (
-    <div className={mehrere ? 'duell-weg' : undefined}>
-      <p className="massnahme-titel">{t.massnahme.beschreibung}</p>
-      <MitRechnung
-        ergebnis={
-          <>
-            <strong>{punkteText(t.punkteJeUrsache)}</strong> {t.punkteJeUrsache === 1 ? 'Punkt' : 'Punkte'}
-            {mehrere && ` · ${gewichtText(gewicht)}`}
-          </>
-        }
-        rechnung={
-          <>
-            wirkt {t.wirksamkeit}/3 × umsetzbar {t.massnahme.umsetzbarkeit}/3 = <strong>{t.punkteJeUrsache}</strong>
-            {t.massnahme.ki_entwurf && (
-              <>
-                <br />
-                <small>{t.massnahme.entwurf_herkunft === 'blind' ? ENTWURF_BLIND : ENTWURF_NICHT_BLIND}</small>
-              </>
-            )}
-          </>
-        }
-      />
-      {t.massnahme.land && <p className="massnahme-rolle">Aus dem Landeswahlprogramm {landName(t.massnahme.land)}</p>}
-      <MassnahmeBelege massnahme={t.massnahme} />{' '}
-      <a className="fehler-link" href={fehlerLink(t.massnahme)}>
-        Fehler melden
-      </a>
+    <div className="duell-weg">
+      {titelAnders && <p className="massnahme-titel">{weg.titel}</p>}
+      {beitrag.massnahmen.map((m) => (
+        <div key={m.id} className="weg-massnahme">
+          <p className={titelAnders ? 'weg-beschreibung' : 'massnahme-titel'}>{m.beschreibung}</p>
+          {m.land && <p className="massnahme-rolle">Aus dem Landeswahlprogramm {landName(m.land)}</p>}
+          <MassnahmeBelege massnahme={m} />{' '}
+          <a className="fehler-link" href={fehlerLink(m)}>
+            Fehler melden
+          </a>
+        </div>
+      ))}
+      {ursachenGesamt > 1 && (
+        <p className="massnahme-rolle">
+          Greift {weg.abdeckung_anzahl} von {ursachenGesamt} bestätigten Ursachen auf.
+        </p>
+      )}
       <details className="massnahme-einordnung">
         <summary>Einordnung</summary>
-        <p className="massnahme-begruendung">{t.massnahme.begruendung}</p>
-        {t.ursachen_ids.length > 1 && (
-          <p className="massnahme-rolle duell-mehrfach">{mehrfachText(t.ursachen_ids.length)}</p>
+        <p className="massnahme-begruendung">{weg.einordnung.begruendung}</p>
+        {(weg.einordnung.evidenz === 'gemischt' || weg.einordnung.evidenz === 'offen') && (
+          <p className="massnahme-rolle">{EVIDENZ_TEXT[weg.einordnung.evidenz]}</p>
         )}
-        {(t.massnahme.evidenz === 'gemischt' || t.massnahme.evidenz === 'offen') && <p className="massnahme-rolle">{EVIDENZ_TEXT[t.massnahme.evidenz]}</p>}
-        <Folgen hinweise={t.massnahme.nebenwirkungen} />
+        <Folgen hinweise={weg.einordnung.nebenwirkungen} />
+        {weg.einordnung.ki_entwurf && (
+          <p className="massnahme-rolle">
+            <small>{weg.einordnung.nicht_blind ? ENTWURF_NICHT_BLIND : ENTWURF_BLIND}</small>
+          </p>
+        )}
       </details>
     </div>
   )
 }
 
-/**
- * Maßnahmen einer Partei zu einer Ursache, aufgeklappt. Bei mehreren Lösungswegen zuerst
- * die Rechnung (bester voll, weitere mit abnehmendem Gewicht, gedeckelt), dann jeder Weg.
- */
-function MassnahmeDetail({ ergebnis, ursacheId }: { ergebnis: ParteiErgebnis; ursacheId: number }) {
+/** Spalte einer Partei im direkten Vergleich: Hauptweg, optionale weitere Vorschläge und transparente Hinweise. */
+function ParteiSpalte({
+  seite,
+  wegLabel,
+  ursachenGesamt,
+}: {
+  seite: ParteiAuswahl
+  wegLabel: string
+  ursachenGesamt: number
+}) {
   const landName = useLandName()
-  const w = wertungFuer(ergebnis, ursacheId)
-  const leer = ohneTreffer(ergebnis, landName)
-  const wege = (w?.beitraege ?? [])
-    .map((b) => ({ b, t: ergebnis.treffer.find((t) => t.massnahme.id === b.massnahme_id) }))
-    .filter((x): x is { b: (typeof x)['b']; t: Treffer } => !!x.t)
-  const mehrere = wege.length > 1
+  const hinweis = abdeckungHinweis(seite, landName)
+  const durchsuchtBegruendung = seite.programme
+    .map((p) => p.abdeckung.begruendung)
+    .filter((b): b is string => Boolean(b))
+
   return (
-    <div className="duell-massnahme" style={parteiStil(ergebnis.partei.farbe)}>
-      <span className="duell-massnahme-partei">{ergebnis.partei.kurzname}</span>
-      {!w || !wege.length ? (
+    <div className="duell-massnahme vergleich-spalte" style={parteiStil(seite.partei.farbe)}>
+      <span className="duell-massnahme-partei">{wegLabel}</span>
+      {seite.hauptweg ? (
         <>
-          <p className="duell-keine">
-            {!ergebnis.abdeckung ? leer?.kurz : leer ? `${leer.kurz}.` : 'Keine Maßnahme zu dieser Ursache.'}
-          </p>
-          <ProgrammLinks ergebnis={ergebnis} />
+          <LoesungswegAnsicht weg={seite.hauptweg} ursachenGesamt={ursachenGesamt} />
+          {seite.weitereWege.length > 0 && (
+            <details className="weitere-wege">
+              <summary>
+                Weitere passende Vorschläge ({seite.weitereWege.length})
+              </summary>
+              <div className="weitere-wege-liste">
+                {seite.weitereWege.map((w) => (
+                  <LoesungswegAnsicht key={w.schluessel} weg={w} ursachenGesamt={ursachenGesamt} />
+                ))}
+              </div>
+            </details>
+          )}
+          {hinweis && (
+            <p className="vergleich-teilhinweis">
+              <strong>{hinweis.kurz}:</strong> {hinweis.lang}
+            </p>
+          )}
         </>
       ) : (
         <>
-          {mehrere && (
-            <MitRechnung
-              ergebnis={
-                <>
-                  <strong>{punkteText(w.punkte)}</strong> Punkte aus {wege.length} Lösungswegen
-                </>
-              }
-              rechnung={
-                <>
-                  Bester Weg voll, jeder weitere halb so stark:{' '}
-                  {wege.map(({ b }, i) => (i === 0 ? `${b.punkte}` : ` + ${b.punkte} × ${gewichtFaktor(b.gewicht)}`)).join('')} ={' '}
-                  <strong>{punkteText(w.punkte)}</strong>
-                  {w.gedeckelt && ` (gedeckelt bei ${MAX_JE_URSACHE})`}
-                </>
-              }
-            />
-          )}
-          {wege.map(({ b, t }) => (
-            <MassnahmeInhalt key={b.massnahme_id} t={t} gewicht={b.gewicht} mehrere={mehrere} />
+          <p className="duell-keine">{hinweis?.kurz ?? 'Keine passende Maßnahme im Programm.'}</p>
+          {hinweis && <p className="vergleich-teilhinweis">{hinweis.lang}</p>}
+          {durchsuchtBegruendung.map((b, i) => (
+            <p key={i} className="keine-begruendung">
+              Durchsucht: {b}
+            </p>
           ))}
+          <ProgrammLinks seite={seite} mitStand={seite.abdeckungStatus === 'vollstaendig'} />
         </>
       )}
     </div>
@@ -266,141 +215,105 @@ function MassnahmeDetail({ ergebnis, ursacheId }: { ergebnis: ParteiErgebnis; ur
 }
 
 /**
- * Gegenüberstellung je Ursache: Balken von der Mitte nach links (A) und rechts (B),
- * Länge = Punkte zu dieser Ursache (bester Lösungsweg voll, weitere abnehmend, höchstens 9). Tippen klappt die Maßnahmen auf.
+ * Offener, punktefreier Vergleich beider Parteien nach der Ursachenbestätigung (#162).
+ * Keine Punktzahlen, keine Balken, keine Siegerkreuze, keine 10-%-Gleichstände.
  */
-function Duell({ runde, spieler }: { runde: RundenErgebnis; spieler: [Spieler, Spieler] }) {
+function ParteienVergleich({ runde, spieler }: { runde: RundenErgebnis; spieler: [Spieler, Spieler] }) {
   const { ursachen } = useDaten()
-  const gruppe = runde.symptom !== undefined ? runde.thema?.symptome?.find((g) => g.nr === runde.symptom) : undefined
   const landName = useLandName()
-  const [a, b] = runde.ergebnisse!
-  // Ältere Runden ohne gespeicherte Ursachen: aus den Treffern ableiten.
-  const ursachenIds =
-    runde.ursachen_ids ?? [...new Set([...a.treffer, ...b.treffer].flatMap((t) => t.ursachen_ids))]
+  const auswahl = runde.auswahl!
+  const [seiteA, seiteB] = auswahl.seiten
+  const gruppe = runde.symptom !== undefined ? runde.thema?.symptome?.find((g) => g.nr === runde.symptom) : undefined
+  const ursachenIds = runde.ursachen_ids ?? []
   const ursache = (id: number) => ursachen.find((u) => u.id === id)
-  const punkteVon = (e: ParteiErgebnis, id: number) => (e.abdeckung ? (wertungFuer(e, id)?.punkte ?? 0) : null)
-  const leere = runde.ergebnisse!.map((e) => ({ e, leer: ohneTreffer(e, landName) })).filter((x) => x.leer)
-  const nichtsBeide =
-    leere.length === 2 &&
-    leere.every(({ e }) => !e.abdeckung?.begruendung && !e.fehlt?.land) &&
-    leere[0].leer!.kurz === leere[1].leer!.kurz
-  // Das Bundesland nur, wenn es zählt: bei Ursachen in Länderzuständigkeit (docs/methode.md).
   const landZaehlt = ursachenIds.some((id) => ursache(id)?.ebene === 'land')
   const seitenText = (s: Spieler) => [s.name, landZaehlt && s.land ? landName(s.land) : null].filter(Boolean).join(' · ')
+  const beideMitWeg = Boolean(seiteA.hauptweg && seiteB.hauptweg)
 
   return (
-    <section className="duell enthuellen" aria-label="Gegenüberstellung je Ursache">
+    <section className="duell" aria-label="Vergleich der Lösungswege">
       <div className="duell-kopf">
-        {runde.ergebnisse!.map((e, i) => (
-          <DuellKopf
-            key={e.partei.id}
-            ergebnis={e}
-            spielerName={seitenText(spieler[i])}
-            gewinnt={runde.punkte[i] === 1}
-            seite={i === 0 ? 'a' : 'b'}
-          />
-        ))}
+        <VergleichKopf seite={seiteA} spielerName={seitenText(spieler[0])} seiteKey="a" />
+        <VergleichKopf seite={seiteB} spielerName={seitenText(spieler[1])} seiteKey="b" />
       </div>
+
       {ursachenIds.length > 0 && (
-        <ul className="duell-zeilen">
-          {ursachenIds.map((id, i) => {
-            const pa = punkteVon(a, id)
-            const pb = punkteVon(b, id)
-            return (
-              <li key={id} style={{ ['--zeile' as string]: i }}>
-                {/* Eine einzige Ursache steht gleich offen – sonst sieht man Maßnahmen und Belege erst nach einem Tipp. */}
-                <details className="duell-zeile" open={ursachenIds.length === 1 || undefined}>
-                  <summary>
-                    <span className="duell-ursache">
-                      <span>
-                        {/* Überschrift ist, was die Person bestätigt hat (Alltagssatz); der Befund mit Quelle steht im
-                            Detail. Ältere Runden: woran die KI die Ursache erkannte. */}
-                        {ursache(id)?.alltag ?? ursache(id)?.beschreibung ?? 'Ursache'}
-                        {runde.ursachen_belege?.[id] ? (
-                          <small className="duell-beleg">Deine Worte: „{runde.ursachen_belege[id]}“</small>
-                        ) : gruppe?.ursachen_ids.includes(id) ? (
-                          <small className="duell-beleg">Trägt bei zu: „{gruppe.alltag}“</small>
-                        ) : (
-                          ursache(id)?.alltag && <small className="duell-beleg">Von dir bestätigt</small>
-                        )}
-                      </span>
-                    </span>
-                    <span className="duell-balken" aria-hidden="true">
-                      <Halbbalken ergebnis={a} punkte={pa} vorne={(pa ?? 0) > 0 && (pa ?? 0) >= (pb ?? 0)} />
-                      <Halbbalken ergebnis={b} punkte={pb} vorne={(pb ?? 0) > 0 && (pb ?? 0) >= (pa ?? 0)} />
-                    </span>
-                    <span className="duell-tipp" aria-hidden="true">
-                      Antippen für Maßnahmen und Belege
-                    </span>
-                    <span className="sr-only">
-                      {a.partei.kurzname}: {pa === null ? 'keine Wertung' : punkteText(pa)}, {b.partei.kurzname}:{' '}
-                      {pb === null ? 'keine Wertung' : punkteText(pb)} von{' '}
-                      {MAX_JE_URSACHE} Punkten
-                    </span>
-                  </summary>
-                  <div className="duell-details">
-                    {ursache(id)?.alltag && (
-                      <p className="duell-befund">
-                        {ursache(id)!.beschreibung}{' '}
-                        <a href={ursache(id)!.quelle_url} target="_blank" rel="noopener noreferrer">
-                          Quelle
-                        </a>
-                      </p>
-                    )}
-                    <MassnahmeDetail ergebnis={a} ursacheId={id} />
-                    <MassnahmeDetail ergebnis={b} ursacheId={id} />
-                  </div>
-                </details>
-              </li>
-            )
-          })}
-        </ul>
-      )}
-      <details className="duell-legende">
-        <summary>Wie wird gezählt?</summary>
-        Je Ursache zählt der beste Lösungsweg voll, jeder weitere halb so stark – höchstens {MAX_JE_URSACHE} Punkte. Die
-        Runde ist die Summe über alle Ursachen. Tippe auf eine Zeile für Maßnahmen und Belege.
-      </details>
-      {/* Warum eine Partei hier nichts hat – sichtbar, nicht aufklappbar: 0 Punkte ohne Grund wirken wie Schiebung.
-          Gilt für beide dasselbe (nichts im Programm, noch nicht erfasst), steht es in einem Kasten statt zweimal; die
-          Erklärung zu „noch nicht erfasst“ steht dann im Rundenergebnis darunter. */}
-      {nichtsBeide ? (
-        <div className="duell-fehlt duell-fehlt-beide">
-          <p className="duell-fehlt-kopf">
-            {leere.map(({ e }) => e.partei.kurzname).join(' und ')}: {leere[0].leer!.kurz}
+        <div className="vergleich-ursachen">
+          <p className="vergleich-ursachen-titel">
+            {ursachenIds.length === 1 ? 'Bestätigte Ursache' : 'Bestätigte Ursachen'}
           </p>
-          {leere.map(({ e }) => (
-            <p key={e.partei.id} className="duell-fehlt-zeile" style={parteiStil(e.partei.farbe)}>
-              <span className="duell-fehlt-partei">{e.partei.kurzname}</span> <ProgrammLinks ergebnis={e} mitStand />
-            </p>
-          ))}
+          <ul className="vergleich-ursachen-liste">
+            {ursachenIds.map((id) => {
+              const u = ursache(id)
+              return (
+                <li key={id}>
+                  <span className="vergleich-ursache-text">{u?.alltag ?? u?.beschreibung ?? 'Ursache'}</span>
+                  {runde.ursachen_belege?.[id] ? (
+                    <small className="duell-beleg">Deine Worte: „{runde.ursachen_belege[id]}“</small>
+                  ) : gruppe?.ursachen_ids.includes(id) ? (
+                    <small className="duell-beleg">Trägt bei zu: „{gruppe.alltag}“</small>
+                  ) : (
+                    u?.alltag && <small className="duell-beleg">Von dir bestätigt</small>
+                  )}
+                  {u?.alltag && (
+                    <p className="duell-befund">
+                      {u.beschreibung}{' '}
+                      <a href={u.quelle_url} target="_blank" rel="noopener noreferrer">
+                        Quelle
+                      </a>
+                    </p>
+                  )}
+                </li>
+              )
+            })}
+          </ul>
         </div>
-      ) : (
-        leere.map(({ e, leer }) => (
-          <div key={e.partei.id} className="duell-fehlt" style={parteiStil(e.partei.farbe)}>
-            <p className="duell-fehlt-kopf">
-              {e.partei.kurzname}: {leer!.kurz}
-            </p>
-            {/* „Nichts im Programm“ sagt die Kopfzeile schon; der Stand steht am Link. Sonst die Erklärung. */}
-            {!e.abdeckung && <p>{leer!.lang}</p>}
-            {e.abdeckung?.begruendung && <p className="keine-begruendung">Durchsucht: {e.abdeckung.begruendung}</p>}
-            <ProgrammLinks ergebnis={e} mitStand={!!e.abdeckung} />
-          </div>
-        ))
+      )}
+
+      <div className="vergleich-spalten">
+        <ParteiSpalte
+          seite={seiteA}
+          wegLabel={beideMitWeg ? `Weg 1 · ${seiteA.partei.kurzname}` : seiteA.partei.kurzname}
+          ursachenGesamt={ursachenIds.length}
+        />
+        <ParteiSpalte
+          seite={seiteB}
+          wegLabel={beideMitWeg ? `Weg 2 · ${seiteB.partei.kurzname}` : seiteB.partei.kurzname}
+          ursachenGesamt={ursachenIds.length}
+        />
+      </div>
+
+      {auswahl.gemeinsameWege.length > 0 && (
+        <div className="gemeinsame-wege">
+          <p className="gemeinsame-wege-titel">
+            {auswahl.gemeinsameWege.length === 1
+              ? 'Gemeinsamer Lösungsweg beider Parteien'
+              : 'Gemeinsame Lösungswege beider Parteien'}
+          </p>
+          <ul>
+            {auswahl.gemeinsameWege.map((w) => (
+              <li key={w.schluessel}>{w.titel}</li>
+            ))}
+          </ul>
+          <p className="gemeinsame-wege-hinweis">
+            Beide Parteien setzen hier am selben Ansatz an – die jeweiligen Ausgestaltungen und Belege stehen oben bei
+            jeder Partei.
+          </p>
+        </div>
       )}
     </section>
   )
 }
 
 /**
- * „Was heißt das für euch?“: wen die Lösungswege beider Parteien belegt be- oder entlasten. Für alle Parteien gleich,
- * ohne Punkte (docs/plan-duell-regeln.md, Abschnitt 4).
+ * „Was heißt das für euch?“: wen die Lösungswege beider Parteien belegt be- oder entlasten.
+ * Für alle Parteien gleich, als Hintergrund für die eigene Einschätzung.
  */
-function FuerEuch({ ergebnisse }: { ergebnisse: ParteiErgebnis[] }) {
-  const { verteilung } = fuerEuch(ergebnisse)
+function FuerEuch({ seiten }: { seiten: readonly ParteiAuswahl[] }) {
+  const { verteilung } = fuerEuchAusAuswahl(seiten)
   if (!verteilung.length) return null
   return (
-    <section className="fuer-euch enthuellen" style={{ animationDelay: '1450ms' }}>
+    <section className="fuer-euch">
       <h3>Was heißt das für euch?</h3>
       <div className="fuer-euch-seite">
         <p className="fuer-euch-wer">Wen es trifft</p>
@@ -415,8 +328,77 @@ function FuerEuch({ ergebnisse }: { ergebnisse: ParteiErgebnis[] }) {
           ))}
         </ul>
       </div>
-      <p className="fuer-euch-leer">Gilt für beide Parteien gleich und zählt nicht zu den Punkten.</p>
+      <p className="fuer-euch-leer">Belegte Verteilungsfolgen aus den Programmen – als Hintergrund für eure Einschätzung.</p>
     </section>
+  )
+}
+
+/**
+ * Wertungsfreies Aufklapp-Feld „Weitere Lösungswege / Andere Parteien“ in fester Katalog-Reihenfolge,
+ * nach Instrument gebündelt, ohne Punkte oder Rangfolge (ersetzt „Beste Lösung aller Parteien“).
+ */
+function WeitereParteien({
+  runde,
+  spieler,
+}: {
+  runde: RundenErgebnis
+  spieler: [Spieler, Spieler]
+}) {
+  const wege = runde.auswahl?.weitereParteienWege ?? []
+  const abweichend = spieler[0].land !== spieler[1].land
+
+  return (
+    <details className="beste weitere-parteien">
+      <summary>
+        <span className="beste-titel">Weitere Lösungswege / Andere Parteien</span>
+        <span className="beste-kurz">
+          {wege.length === 0
+            ? 'keine weiteren im Katalog'
+            : wege.length === 1
+              ? '1 weiterer Vorschlag'
+              : `${wege.length} weitere Vorschläge`}
+        </span>
+      </summary>
+      {wege.length === 0 ? (
+        <p>
+          {runde.unvollstaendigeAndere.length === 0
+            ? 'Die übrigen Parteien haben zu diesen Ursachen keine Maßnahme im Programm.'
+            : 'Unter den bisher erfassten übrigen Parteien hat keine eine Maßnahme dazu.'}
+        </p>
+      ) : (
+        <div className="weitere-parteien-liste">
+          {wege.map((weg) => (
+            <div key={weg.schluessel} className="weitere-weg-gruppe">
+              {weg.art === 'instrument' && <p className="weitere-weg-titel">{weg.titel}</p>}
+              {weg.beitraege.map((b) => (
+                <div key={`${weg.schluessel}-${b.partei.id}`} className="beste-zeile" style={parteiStil(b.partei.farbe)}>
+                  <strong title={b.partei.name}>{b.partei.kurzname}</strong>
+                  {weg.einordnung.ki_entwurf && ` (${VORLAEUFIG})`}
+                  {b.massnahmen.map((m) => (
+                    <p key={m.id} className="beste-massnahme">
+                      {m.beschreibung} <MassnahmeBelege massnahme={m} />
+                    </p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
+      )}
+      {runde.unvollstaendigeAndere.length > 0 && (
+        <p className="beste-hinweis">
+          Noch nicht vollständig erfasst
+          {spieler.some((s) => s.land) ? ' (oder ohne aktuelles Landeswahlprogramm)' : ''}:{' '}
+          {runde.unvollstaendigeAndere.map((u) => u.partei.kurzname).join(', ')}.
+        </p>
+      )}
+      {abweichend && (
+        <p className="beste-hinweis">
+          Ihr habt verschiedene Bundesländer gewählt. Damit keine Seite den Überblick bestimmt, zeigt dieser Abschnitt
+          nur die Bundeswahlprogramme.
+        </p>
+      )}
+    </details>
   )
 }
 
@@ -424,20 +406,15 @@ export function Aufloesung({
   runde,
   spieler,
   letzte,
+  onEinschaetzung,
   onWeiter,
 }: {
   runde: RundenErgebnis
   spieler: [Spieler, Spieler]
   letzte: boolean
+  onEinschaetzung: (neu: RundenEinschaetzung) => void
   onWeiter: () => void
 }) {
-  const [enthuellt, setEnthuellt] = useState(false)
-  useEffect(() => {
-    const t = setTimeout(() => setEnthuellt(true), 1200)
-    return () => clearTimeout(t)
-  }, [])
-
-  const landName = useLandName()
   const { ursachen } = useDaten()
   // Kurzfassung der KI gleich dem Ursachensatz darunter? Dann nicht zweimal zeigen (Überschrift entfällt).
   const zusammenfassungDoppelt =
@@ -448,12 +425,7 @@ export function Aufloesung({
     })
   // Keine Kurzfassung der KI, nur die eigenen Worte: dann als „Deine Eingabe“, nicht als KI-Zitat.
   const eigeneWorte = kurzfassungIstEingabe(runde)
-  // Der Vergleich aller Parteien nutzt nur, was beide Seiten gleich gewählt haben (vergleichsSeite).
-  const abweichend = [
-    ...(spieler[0].land !== spieler[1].land ? [['Bundesländer', 'nur mit den Bundeswahlprogrammen']] : []),
-  ]
-  const ohneWertung = runde.ergebnisse?.filter((e) => !e.abdeckung) ?? []
-  const keinLandesprogramm = ohneWertung.filter((e) => e.fehlt?.grund === 'kein_landesprogramm')
+  const optionen = parteiOptionen(runde.auswahl)
 
   return (
     <main className="seite aufloesung">
@@ -475,20 +447,12 @@ export function Aufloesung({
           <span className="problem-zitat-text">{runde.zusammenfassung}</span>
         </blockquote>
       )}
-      <p className="meta">
-        {runde.thema ? `Thema: ${runde.thema.name}` : 'Thema nicht in der Datenbank'}
-      </p>
+      <p className="meta">{runde.thema ? `Thema: ${runde.thema.name}` : 'Thema nicht in der Datenbank'}</p>
 
-      {!enthuellt ? (
-        <div className="trommelwirbel" aria-live="polite">
-          <span>Wird ausgezählt …</span>
-        </div>
-      ) : runde.status === 'ungeprueft' || !runde.ergebnisse ? (
-        <section className="ungeprueft enthuellen">
-          <span className="badge-ungeprueft">ungeprüft – keine Wertung</span>
-          <p>
-            Zu diesem Problem liegen noch keine geprüften Daten vor. Deshalb gibt es keine Punkte und keine Links.
-          </p>
+      {runde.status === 'ungeprueft' || !runde.auswahl ? (
+        <section className="ungeprueft">
+          <span className="badge-ungeprueft">ungeprüft – Thema noch nicht im Katalog</span>
+          <p>Zu diesem Problem liegen noch keine geprüften Daten vor. Deshalb zeigen wir dazu keine Lösungswege und keine Links.</p>
           {runde.einschaetzung && (
             <p className="einschaetzung">
               <strong>Vorläufige Einschätzung (ungeprüft):</strong> {runde.einschaetzung}
@@ -498,96 +462,53 @@ export function Aufloesung({
         </section>
       ) : (
         <>
-          <Duell runde={runde} spieler={spieler} />
-          <p className="rundensieger enthuellen" style={{ animationDelay: '1300ms' }}>
-            {runde.status === 'unvollstaendig'
-              ? keinLandesprogramm.length
-                ? `Keine Wertung: kein aktuelles Landeswahlprogramm von ${keinLandesprogramm
-                    .map((e) => `${e.partei.kurzname} in ${landName(e.fehlt?.land ?? '')}`)
-                    .join(' und ')}.`
-                : `Keine Wertung: Für ${ohneWertung.map((e) => e.partei.kurzname).join(' und ')} noch nicht erfasst.`
-              : runde.punkte[0] === 1 && runde.punkte[1] === 1
-                ? runde.ergebnisse[0].punkte === runde.ergebnisse[1].punkte
-                  ? 'Gleichstand – die Runde zählt für beide.'
-                  : 'Fast gleich (höchstens 10 % Abstand) – die Runde zählt für beide.'
-                : runde.punkte[0] === 1
-                  ? `Runde für ${spieler[0].partei.kurzname}!`
-                  : runde.punkte[1] === 1
-                    ? `Runde für ${spieler[1].partei.kurzname}!`
-                    : 'Niemand gewinnt die Runde – beide haben dazu nichts im Programm.'}
-            {runde.status === 'unvollstaendig' && (
-              <span className="rundensieger-zusatz">Fehlende Daten kosten keine Partei eine Runde.</span>
-            )}
-          </p>
-          {runde.ergebnisse.some((e) => e.ki_entwurf) && (
-            <details className="ki-hinweis enthuellen" style={{ animationDelay: '1400ms' }} role="note">
+          <ParteienVergleich runde={runde} spieler={spieler} />
+
+          {runde.status === 'unvollstaendig' && (
+            <p className="hinweis hinweis-daten" role="note">
+              Für mindestens eine Seite liegen zu diesem Thema noch nicht alle Programmdaten vor. Fehlende Daten werden
+              keiner Partei als Nachteil ausgelegt.
+            </p>
+          )}
+
+          <EigeneEinschaetzung
+            spielerNamen={[spieler[0].name, spieler[1].name]}
+            optionen={optionen}
+            wert={runde.eigeneEinschaetzung}
+            onChange={onEinschaetzung}
+          />
+
+          {runde.auswahl.seiten.some((s) => s.ki_entwurf) && (
+            <details className="ki-hinweis" role="note">
               <summary>
                 <strong>{KI_HINWEIS}</strong>
               </summary>
-              {VORLAEUFIG_ERKLAERUNG} Wie der Entwurf entstanden ist, steht bei jeder Maßnahme unter ⓘ.
+              {VORLAEUFIG_ERKLAERUNG} Wie der Entwurf entstanden ist, steht bei jedem Lösungsweg unter „Einordnung“.
             </details>
           )}
-          <FuerEuch ergebnisse={runde.ergebnisse} />
-          <details className="beste enthuellen" style={{ animationDelay: '1500ms' }}>
-            <summary>
-              <span className="beste-titel">Beste Lösung aller Parteien</span>
-              <span className="beste-kurz">
-                {runde.beste.length === 0
-                  ? 'keine'
-                  : `${runde.beste.map((b) => b.partei.kurzname).join(', ')} · ${punkteText(runde.beste[0].punkte)} Punkte`}
-              </span>
-            </summary>
-            {runde.beste.length === 0 ? (
-              <p>
-                {runde.nichtErfasst.length === 0
-                  ? 'Keine Partei hat dazu eine Maßnahme im Programm.'
-                  : 'Unter den bisher erfassten Parteien hat keine eine Maßnahme dazu.'}
-              </p>
-            ) : (
-              runde.beste.map((b) => (
-                <div key={b.partei.id} className="beste-zeile" style={parteiStil(b.partei.farbe)}>
-                  <strong title={b.partei.name}>{b.partei.kurzname}</strong> mit {punkteText(b.punkte)} Punkten
-                  {b.ki_entwurf && ` (${VORLAEUFIG})`}
-                  {b.treffer.map((t) => (
-                    <p key={t.massnahme.id} className="beste-massnahme">
-                      {t.massnahme.beschreibung} <MassnahmeBelege massnahme={t.massnahme} />
-                    </p>
-                  ))}
-                </div>
-              ))
-            )}
-            {runde.nichtErfasst.length > 0 && (
-              <p className="beste-hinweis">
-                Ohne Wertung und daher nicht verglichen (noch nicht erfasst
-                {spieler.some((s) => s.land) ? ' oder ohne aktuelles Landeswahlprogramm' : ''}):{' '}
-                {runde.nichtErfasst.map((p) => p.kurzname).join(', ')}.
-              </p>
-            )}
-            {abweichend.length > 0 && (
-              <p className="beste-hinweis">
-                Ihr habt verschiedene {abweichend.map((x) => x[0]).join(' und ')} gewählt. Damit keine Seite den
-                Vergleich bestimmt, ist er {abweichend.map((x) => x[1]).join(' und ')} gerechnet.
-              </p>
-            )}
-          </details>
+
+          <FuerEuch seiten={runde.auswahl.seiten} />
+          <WeitereParteien runde={runde} spieler={spieler} />
         </>
       )}
 
-      {enthuellt && runde.forderung && (
-        <ForderungsKarte instrumentId={runde.forderung.instrument_id} laender={spieler.map((s) => s.land)} titel="Deine Forderung" />
+      {runde.forderung && (
+        <ForderungsKarte
+          instrumentId={runde.forderung.instrument_id}
+          laender={spieler.map((s) => s.land)}
+          titel="Deine Forderung"
+        />
       )}
 
-      {enthuellt && runde.ergebnisse && (
+      {runde.auswahl && (
         <p className="hinweis methode-link">
-          Einschätzung nach offener Methode, kein Urteil über Parteien.{' '}
-          <a href="#/methode">So bewerten wir · Fehler melden</a>
+          Sachliche Übersicht nach offener Methode, kein Urteil über Parteien.{' '}
+          <a href="#/methode">Zur Methode · Fehler melden</a>
         </p>
       )}
-      {enthuellt && (
-        <button className="knopf knopf-gross" onClick={onWeiter}>
-          {letzte ? 'Zum Endergebnis' : 'Nächste Runde'}
-        </button>
-      )}
+      <button className="knopf knopf-gross" onClick={onWeiter}>
+        {letzte ? 'Zur Zusammenfassung' : 'Nächste Runde'}
+      </button>
     </main>
   )
 }
