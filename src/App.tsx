@@ -137,7 +137,6 @@ export default function App() {
         {spieler && (phase === 'runde' || phase === 'aufloesung') && (
           <Punktestand
             spieler={spieler}
-            runden={runden}
             aktuelleRunde={phase === 'aufloesung' ? runden.length : aktuelleNr}
           />
         )}
@@ -157,6 +156,11 @@ export default function App() {
             runde={runden[runden.length - 1]}
             spieler={spieler}
             letzte={runden.length >= RUNDEN_GESAMT}
+            onEinschaetzung={(neu) =>
+              setRunden((alt) =>
+                alt.map((r, i) => (i === alt.length - 1 ? { ...r, eigeneEinschaetzung: neu } : r)),
+              )
+            }
             onWeiter={() => setPhase(runden.length >= RUNDEN_GESAMT ? 'ende' : 'runde')}
           />
         )}
