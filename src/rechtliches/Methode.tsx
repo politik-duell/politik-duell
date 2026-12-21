@@ -186,7 +186,7 @@ export function Methode() {
       <p>
         <strong>Für alle gleich:</strong> Jede Maßnahme zählt für alle mit derselben Bewertung – eine Auf- oder Abwertung
         je nach Lebenslage (etwa für Mieter:innen) gibt es vorerst nicht. Wen eine Maßnahme belegt be- oder entlastet,
-        zeigt die Auflösung unter „Was heißt das für euch?“, ohne Punkte.
+        steht bei jedem Lösungsweg unter „Fachliche Einordnung“ bei den Folgen, ohne Punkte.
       </p>
 
       <h2>4. Punkte in der Runde</h2>

@@ -997,35 +997,6 @@ textarea {
   font-size: 0.8rem;
   color: var(--text-leise);
 }
-.fuer-euch {
-  margin-top: 1.25rem;
-  padding: 12px 16px;
-  border-radius: var(--papier-radius);
-  border: 1.5px solid var(--linie);
-}
-.fuer-euch h3 {
-  margin: 0 0 6px;
-}
-.fuer-euch-wer {
-  margin: 8px 0 2px;
-  font-weight: 700;
-}
-.fuer-euch ul {
-  margin: 0;
-  padding-left: 0;
-  list-style: none;
-}
-.fuer-euch li {
-  margin: 4px 0;
-  padding-left: 10px;
-  border-left: 4px solid var(--partei);
-  font-size: 0.9rem;
-}
-.fuer-euch-leer {
-  margin: 4px 0 0;
-  font-size: 0.85rem;
-  color: var(--text-leise);
-}
 .duell-fehlt p {
   margin: 6px 0 4px;
 }
@@ -1415,7 +1386,7 @@ textarea {
   border-radius: var(--papier-radius);
   border: 1.5px dashed var(--text-leise);
 }
-.beste summary {
+.beste > summary {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -3903,4 +3874,116 @@ textarea {
 }
 .blind-aufgeloest-spalte:not(.gewinnt) .kreuzfeld {
   opacity: 0.35;
+}
+
+/* ---------- Auswertung, schlank (Dezember 2026) ----------
+   Ein Bogen, eine Aussage: das Urteil steht als Band direkt unter den Summen,
+   alles andere (Ursachen, Wege, beste Lösung) ordnet sich darunter. */
+p.problem-zitat {
+  margin: 0 0 4px;
+}
+.problem-zitat-lang {
+  font-size: clamp(1.15rem, 4.2vw, 1.4rem);
+}
+details.deine-eingabe {
+  margin: 0 0 6px;
+  font-size: 0.85rem;
+  color: var(--text-leise);
+}
+details.deine-eingabe > summary {
+  cursor: pointer;
+  width: fit-content;
+}
+details.deine-eingabe[open] > summary {
+  margin-bottom: 6px;
+}
+.duell-kopf .rundensieger {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 10px 14px;
+  border-top: 1.5px solid var(--tinte);
+  font-size: clamp(1.2rem, 4.5vw, 1.45rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  background: var(--flaeche);
+}
+.duell-kopf .rundensieger-partei {
+  background: color-mix(in srgb, var(--partei) 16%, var(--flaeche));
+}
+.duell-gruppe {
+  margin: 0;
+  padding: 10px 14px 0;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-leise);
+}
+.duell-beste {
+  margin: 0;
+  padding: 12px 14px;
+  border: 0;
+  border-top: 1.5px solid var(--tinte);
+  border-radius: 0;
+}
+.duell-beste[open] > summary {
+  margin-bottom: 4px;
+}
+.aufloesung-fuss {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: var(--text-leise);
+}
+.aufloesung-fuss p {
+  margin: 0;
+}
+.fuss-marke {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--warnung);
+  vertical-align: 0.05em;
+}
+.aufloesung-fuss .duell-legende {
+  padding: 4px 0 0;
+  border: 0;
+}
+.aufloesung-fuss .duell-legende summary {
+  text-align: left;
+  width: fit-content;
+}
+/* Im Bogen: Lösungsweg-Details als ruhige Zeilen statt Kästen – die Karte trägt Titel und Punkte. */
+.duell .vergleich-spalten {
+  border-top: 1px solid var(--linie);
+}
+.duell .weg-details-gruppe {
+  gap: 0;
+}
+.duell .weg-details {
+  border: 0;
+  border-top: 1px solid var(--linie);
+  border-radius: 0;
+  background: none;
+}
+.duell .weg-details > summary {
+  min-height: 2.6rem;
+  padding: 4px 0;
+}
+.duell .weg-details > summary:hover {
+  background: none;
+  text-decoration: underline;
+}
+.duell .weg-details[open] > summary {
+  border-bottom: 0;
+}
+.duell .weg-details-inhalt {
+  padding: 0 0 12px;
+  background: none;
+}
+.duell .weitere-wege {
+  margin-top: 0;
+  padding-top: 0;
+}
+.duell .weitere-wege > summary {
+  min-height: 2.6rem;
 }
