@@ -1,3 +1,4 @@
+import type { Daten } from './data/quelle'
 import type { AnalyseAntwort, Partei, Seite, Thema } from './data/types'
 import {
   waehleBlindDuell,
@@ -7,8 +8,22 @@ import {
   type FehlendeAbdeckung,
   type ParteienDuellAuswahl,
 } from './logic/auswahl'
+import { forderungskarte } from './logic/forderung'
+import { haltungskarte } from './logic/haltung'
 
-export const RUNDEN_GESAMT = 5
+/** Spielmodus – aktuell Parteien-Duell; Blind-Duell folgt in #165. */
+export type SpielModus = 'parteien' | 'blind'
+
+export const MODUS_LABEL: Record<SpielModus, string> = {
+  parteien: 'Parteien-Duell',
+  blind: 'Blind-Duell',
+}
+
+/** Phasen eines Spiels ohne festes Rundenziel (#161). */
+export type SpielPhase = 'start' | 'setup' | 'runde' | 'aufloesung' | 'ende'
+
+/** Art des abgeschlossenen Einzelduells: Alltagsproblem, bekannte Forderung oder bekannte Haltung. */
+export type AnliegenArt = 'problem' | 'forderung' | 'haltung'
 
 export interface Spieler {
   name: string
@@ -18,6 +33,49 @@ export interface Spieler {
    * gewählt und ist für beide Seiten gleich.
    */
   land: string | null
+}
+
+/** Gesamter Sitzungszustand einer Partie (nur im Speicher, Art. 9 DSGVO). */
+export interface SpielZustand {
+  phase: SpielPhase
+  modus: SpielModus
+  spieler: [Spieler, Spieler] | null
+  runden: RundenErgebnis[]
+}
+
+/** Frischer Anfangszustand ohne Eingaben, Parteien oder Entscheidungen. */
+export function anfangsZustand(phase: SpielPhase = 'start', modus: SpielModus = 'parteien'): SpielZustand {
+  return { phase, modus, spieler: null, runden: [] }
+}
+
+/** Schließt ein einzelnes Anliegen (Problem, Forderung oder Haltung) mit direktem Übergang in die Auflösung ab. */
+export function rundeAbschliessen(zustand: SpielZustand, ergebnis: RundenErgebnis): SpielZustand {
+  if (zustand.phase !== 'runde') return zustand
+  return { ...zustand, runden: [...zustand.runden, ergebnis], phase: 'aufloesung' }
+}
+
+/** Speichert die freiwillige Zwei-Personen-Einschätzung für das zuletzt aufgelöste Thema. */
+export function einschaetzungAktualisieren(zustand: SpielZustand, neu: RundenEinschaetzung): SpielZustand {
+  if (!zustand.runden.length) return zustand
+  return {
+    ...zustand,
+    runden: zustand.runden.map((r, i) => (i === zustand.runden.length - 1 ? { ...r, eigeneEinschaetzung: neu } : r)),
+  }
+}
+
+/** Nach einer Auflösung freiwillig ein weiteres Thema starten: Modus, gewählte Parteien und Bundesland bleiben erhalten. */
+export function naechstesThema(zustand: SpielZustand): SpielZustand {
+  return { ...zustand, phase: 'runde' }
+}
+
+/** Nach einer Auflösung in die Zusammenfassung aller bisherigen Themen wechseln (ab dem ersten Thema möglich). */
+export function spielBeenden(zustand: SpielZustand): SpielZustand {
+  return { ...zustand, phase: 'ende' }
+}
+
+/** Neustart oder Rückweg zur Startseite: setzt Parteien, Bundesland, Eingaben und Entscheidungen vollständig zurück. */
+export function spielZuruecksetzen(ziel: SpielPhase = 'setup'): SpielZustand {
+  return anfangsZustand(ziel)
 }
 
 /** Eigene Einschätzung einer Person zu den gegenübergestellten Lösungswegen (ohne Punkte oder Automatik). */
@@ -38,6 +96,8 @@ export interface EinschaetzungOption {
 
 export interface RundenErgebnis {
   nr: number
+  /** Art des abgeschlossenen Anliegens; fehlt sie bei älteren Testdaten, gilt `problem`. */
+  art?: AnliegenArt
   zusammenfassung: string
   /** Was die Person in dieser Runde eingegeben hat (Wortlaut, nur zur Anzeige – nicht im Teilen-Text). */
   eingaben?: string[]
@@ -51,17 +111,19 @@ export interface RundenErgebnis {
   /** Bestätigte Symptomgruppe: Ihre Ursachen zählen alle, weil die Person nur die Folge nannte. */
   symptom?: number
   /**
-   * vollstaendig: beide Parteien haben vollständige Programmdaten zu den bestätigten Ursachen ·
-   * unvollstaendig: Thema bekannt, aber für mindestens eine der beiden fehlen Programmdaten (keine Niederlage) ·
-   * ungeprueft: Thema unbekannt.
+   * vollstaendig: alle gezeigten Programmdaten vollständig erfasst ·
+   * unvollstaendig: Anliegen bekannt, aber für mindestens eine Partei fehlen Programmdaten (keine Niederlage) ·
+   * ungeprueft: Thema oder Anliegen nicht im Katalog.
    */
   status: 'vollstaendig' | 'unvollstaendig' | 'ungeprueft'
   /**
-   * Die Runde begann mit einer Forderung, die einem Lösungsweg entspricht: Die Auflösung zeigt dazu die
-   * Forderungskarte („Deine Forderung: …“) zusätzlich zum Vergleich der Lösungswege.
+   * Forderung, die einem bekannten Lösungsweg entspricht: bei `art === 'forderung'` der Hauptinhalt der Auflösung,
+   * bei `art === 'problem'` zusätzliche Forderungskarte („Deine Forderung: …“) unter dem Vergleich.
    */
   forderung?: { instrument_id: number; thema_id: number }
-  /** Haltungs- und Forderungskarten, die in dieser Runde erschienen sind (Endbildschirm „Worüber ihr gesprochen habt“). */
+  /** Erkannte Wertfrage bei direktem Haltungs-Abschluss (`art === 'haltung'`). */
+  haltung?: { haltung_id: number }
+  /** Haltungs- und Forderungskarten, die in diesem Thema erschienen sind (Endbildschirm „Worüber ihr gesprochen habt“). */
   karten?: Karte[]
   /** Punktefreie, faire Auswahl der Lösungswege für beide Parteien, Gemeinsamkeiten und andere Parteien (#164). */
   auswahl: ParteienDuellAuswahl | null
@@ -107,6 +169,7 @@ export function erstelleRundenErgebnis(
   if (!thema) {
     return {
       nr,
+      art: 'problem',
       thema: null,
       status: 'ungeprueft',
       ...(forderung ? { forderung } : {}),
@@ -145,6 +208,7 @@ export function erstelleRundenErgebnis(
 
   return {
     nr,
+    art: 'problem',
     thema,
     status,
     ...(forderung ? { forderung } : {}),
@@ -156,6 +220,86 @@ export function erstelleRundenErgebnis(
     einschaetzung: null,
     auswahl,
     unvollstaendigeAndere,
+    eigeneEinschaetzung: [null, null],
+  }
+}
+
+/**
+ * Erstellt ein eigenständiges Einzelduell-Ergebnis für eine erkannte Forderung (`instrument_id`),
+ * das direkt in der Auflösung mit Forderungskarte, „Neues Thema“ und „Beenden“ abgeschlossen werden kann (#161).
+ */
+export function erstelleForderungsErgebnis(
+  instrumentId: number,
+  nr: number,
+  spieler: [Spieler, Spieler],
+  daten: Daten,
+  optionen?: {
+    themaId?: number | null
+    zusammenfassung?: string
+    eingaben?: string[]
+    karten?: Karte[]
+  },
+): RundenErgebnis {
+  const laender = spieler.map((s) => s.land)
+  const karte = forderungskarte(daten, instrumentId, laender)
+  const themaId = optionen?.themaId ?? karte?.instrument.thema_id ?? null
+  const thema = themaId !== null ? (daten.themen.find((t) => t.id === themaId) ?? null) : null
+  const unvollstaendig = karte
+    ? karte.bloecke.some((b) => b.parteien.some((p) => p.fund === 'offen' || p.fund === 'kein_programm'))
+    : false
+  const status: RundenErgebnis['status'] = !karte ? 'ungeprueft' : unvollstaendig ? 'unvollstaendig' : 'vollstaendig'
+  const karten = karte
+    ? mitKarte(optionen?.karten ?? [], { art: 'forderung', instrument_id: instrumentId })
+    : (optionen?.karten ?? [])
+
+  return {
+    nr,
+    art: 'forderung',
+    thema,
+    status,
+    ...(karte ? { forderung: { instrument_id: instrumentId, thema_id: thema?.id ?? karte.instrument.thema_id } } : {}),
+    ...(karten.length ? { karten } : {}),
+    ...(optionen?.eingaben?.length ? { eingaben: optionen.eingaben } : {}),
+    zusammenfassung: optionen?.zusammenfassung || karte?.instrument.name || 'Forderung',
+    einschaetzung: null,
+    auswahl: null,
+    unvollstaendigeAndere: [],
+    eigeneEinschaetzung: [null, null],
+  }
+}
+
+/**
+ * Erstellt ein eigenständiges Einzelduell-Ergebnis für eine erkannte Haltung (`haltung_id`),
+ * das direkt in der Auflösung mit Haltungskarte, „Neues Thema“ und „Beenden“ abgeschlossen werden kann (#161).
+ */
+export function erstelleHaltungsErgebnis(
+  haltungId: number,
+  nr: number,
+  daten: Daten,
+  optionen?: {
+    zusammenfassung?: string
+    eingaben?: string[]
+    karten?: Karte[]
+  },
+): RundenErgebnis {
+  const karte = haltungskarte(daten, haltungId)
+  const status: RundenErgebnis['status'] = karte ? 'vollstaendig' : 'unvollstaendig'
+  const karten = karte
+    ? mitKarte(optionen?.karten ?? [], { art: 'haltung', haltung_id: haltungId })
+    : (optionen?.karten ?? [])
+
+  return {
+    nr,
+    art: 'haltung',
+    thema: null,
+    status,
+    haltung: { haltung_id: haltungId },
+    ...(karten.length ? { karten } : {}),
+    ...(optionen?.eingaben?.length ? { eingaben: optionen.eingaben } : {}),
+    zusammenfassung: optionen?.zusammenfassung || karte?.haltung.frage || 'Haltung',
+    einschaetzung: null,
+    auswahl: null,
+    unvollstaendigeAndere: [],
     eigeneEinschaetzung: [null, null],
   }
 }
@@ -253,11 +397,21 @@ export const besprocheneThemen = (runden: RundenErgebnis[]): string[] => [
 
 /**
  * Text zum Teilen: die besprochenen Themen und eine Einladung – ohne Parteien, Punkte, Sieger,
- * eigene Einschätzungen (Art. 9 DSGVO) oder Eingaben.
+ * eigene Einschätzungen, Haltungen (Art. 9 DSGVO) oder Eingaben. Funktioniert für 1 Thema ebenso wie für > 5.
  */
 export function teilenText(runden: RundenErgebnis[], kiHinweis: string | null): string {
   const themen = besprocheneThemen(runden)
-  const anzahl = runden.length === 1 ? 'ein Alltagsproblem' : `${runden.length} Alltagsprobleme`
+  const mitForderungOderHaltung = runden.some((r) => r.art === 'forderung' || r.art === 'haltung')
+  const anzahl =
+    runden.length === 0
+      ? 'Themen'
+      : mitForderungOderHaltung
+        ? runden.length === 1
+          ? 'ein Thema'
+          : `${runden.length} Themen`
+        : runden.length === 1
+          ? 'ein Alltagsproblem'
+          : `${runden.length} Alltagsprobleme`
   return (
     `Wir haben im Politik-Duell ${anzahl} verglichen${themen.length ? `: ${themen.join(', ')}` : ''}. ` +
     'Welcher Lösungsweg überzeugt euch – mit Beleg? Spielt es selbst.' +
