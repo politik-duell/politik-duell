@@ -31,9 +31,17 @@ export function Ende({
   runden: RundenErgebnis[]
   onNeu: () => void
 }) {
+  const daten = useDaten()
   const landName = useLandName()
   const [geteilt, setGeteilt] = useState<string | null>(null)
-  const mitKi = runden.some((r) => r.auswahl?.seiten.some((s) => s.ki_entwurf))
+  const laender = spieler.map((s) => s.land)
+  const hatKiEntwurf = (r: RundenErgebnis) =>
+    Boolean(
+      r.auswahl?.seiten.some((s) => s.ki_entwurf) ||
+        (r.art === 'forderung' && r.forderung && forderungskarte(daten, r.forderung.instrument_id, laender)?.ki_entwurf) ||
+        (r.art === 'haltung' && r.haltung && haltungskarte(daten, r.haltung.haltung_id)?.ki_entwurf),
+    )
+  const mitKi = runden.some(hatKiEntwurf)
   const themen = besprocheneThemen(runden)
 
   async function teilen() {
@@ -76,18 +84,31 @@ export function Ende({
       </div>
 
       <section>
-        <h3>Alle Runden</h3>
+        <h3>{runden.length === 1 ? 'Euer Thema' : `Alle Themen (${runden.length})`}</h3>
         <ol className="zusammenfassung">
           {runden.map((r) => {
+            const art = r.art ?? 'problem'
             const optionen = parteiOptionen(r.auswahl)
             const [wahlA, wahlB] = r.eigeneEinschaetzung
             const beideGewaehlt = wahlA !== null && wahlB !== null
+            const forderungInfo =
+              art === 'forderung' && r.forderung ? forderungskarte(daten, r.forderung.instrument_id, laender) : null
+            const haltungInfo = art === 'haltung' && r.haltung ? haltungskarte(daten, r.haltung.haltung_id) : null
+            const ki = hatKiEntwurf(r)
             return (
               <li key={r.nr}>
                 <p className="zf-kopf">
-                  <strong>Runde {r.nr}</strong>:{' '}
-                  {r.thema ? r.thema.name : <span className="badge-ungeprueft">ungeprüft – Thema noch nicht im Katalog</span>}
-                  {r.auswahl?.seiten.some((s) => s.ki_entwurf) && (
+                  <strong>Thema {r.nr}</strong>:{' '}
+                  {art === 'forderung' ? (
+                    <>Forderung{r.thema ? ` · ${r.thema.name}` : ''}</>
+                  ) : art === 'haltung' ? (
+                    'Haltung'
+                  ) : r.thema ? (
+                    r.thema.name
+                  ) : (
+                    <span className="badge-ungeprueft">ungeprüft – Thema noch nicht im Katalog</span>
+                  )}
+                  {ki && (
                     <>
                       {' '}
                       <span className="badge-ungeprueft" title={KI_HINWEIS}>
@@ -102,7 +123,11 @@ export function Ende({
                     </>
                   )}
                 </p>
-                {kurzfassungIstEingabe(r) ? (
+                {art === 'forderung' ? (
+                  <p className="zf-problem">{forderungInfo?.instrument.name ?? r.zusammenfassung}</p>
+                ) : art === 'haltung' ? (
+                  <p className="zf-problem">{haltungInfo?.haltung.frage ?? r.zusammenfassung}</p>
+                ) : kurzfassungIstEingabe(r) ? (
                   <p className="zf-problem">Deine Eingabe: „{r.zusammenfassung}“</p>
                 ) : (
                   <p className="zf-problem" {...KI_ERZEUGT}>
@@ -155,7 +180,7 @@ export function Ende({
         </ol>
       </section>
 
-      <Gespraechskarten karten={gespraechsKarten(runden)} laender={spieler.map((s) => s.land)} />
+      <Gespraechskarten karten={gespraechsKarten(runden)} laender={laender} />
 
       <div className="knopf-reihe">
         <button className="knopf" onClick={teilen}>
@@ -167,8 +192,9 @@ export function Ende({
       </div>
       {geteilt && <p className="hinweis">{geteilt}</p>}
       <p className="hinweis methode-link">
-        Diese Übersicht gilt nur für die {runden.length === 1 ? 'besprochene Frage' : `${runden.length} besprochenen Probleme`} und
-        ist keine Wahlempfehlung. <a href="#/methode">Zur Methode · Fehler melden</a>
+        Diese Übersicht gilt nur für{' '}
+        {runden.length === 1 ? 'das besprochene Anliegen' : `die ${runden.length} besprochenen Anliegen`} und ist keine
+        Wahlempfehlung. <a href="#/methode">Zur Methode · Fehler melden</a>
       </p>
     </main>
   )
