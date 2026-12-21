@@ -78,12 +78,14 @@ export interface ParteiBeitrag {
 
 /** Parteineutrale fachliche Einordnung eines Lösungswegs (ohne Punkte; für aufklappbare Details & Blind-Duell). */
 export interface WegEinordnung {
-  wirksamkeit: Massnahme['wirksamkeit']
-  umsetzbarkeit: Massnahme['umsetzbarkeit']
-  begruendung: string
+  wirksamkeit: Massnahme['wirksamkeit'] | null
+  umsetzbarkeit: Massnahme['umsetzbarkeit'] | null
+  begruendung: string | null
   evidenz: Evidenz | null
   beleg_studie_url: string | null
   nebenwirkungen: Nebenwirkung[] | null
+  /** true, wenn alle enthaltenen Maßnahmen menschlich geprüft sind (und kein KI-Entwurf vorliegt). */
+  geprueft: boolean
   ki_entwurf: boolean
   nicht_blind: boolean
 }
@@ -405,6 +407,9 @@ function sammleLoesungswege(
     const nicht_blind =
       (Boolean(instrument?.ki_entwurf) && instrument?.entwurf_herkunft !== 'blind') ||
       alleMassnahmen.some((m) => Boolean(m.ki_entwurf) && m.entwurf_herkunft !== 'blind')
+    const geprueft = !ki_entwurf && alleMassnahmen.length > 0 && alleMassnahmen.every((m) => Boolean(m.geprueft))
+    const istStufe = (v: unknown): v is Massnahme['wirksamkeit'] => v === 0 || v === 1 || v === 2 || v === 3
+    const rohBegruendung = instrument?.begruendung ?? erste.begruendung
 
     ergebnis.push({
       schluessel: weg.schluessel,
@@ -419,12 +424,13 @@ function sammleLoesungswege(
       beitraege,
       ...(instrument ? { instrument } : {}),
       einordnung: {
-        wirksamkeit: erste.wirksamkeit,
-        umsetzbarkeit: erste.umsetzbarkeit,
-        begruendung: instrument?.begruendung ?? erste.begruendung,
+        wirksamkeit: istStufe(erste.wirksamkeit) ? erste.wirksamkeit : null,
+        umsetzbarkeit: istStufe(erste.umsetzbarkeit) ? erste.umsetzbarkeit : null,
+        begruendung: rohBegruendung?.trim() ? rohBegruendung.trim() : null,
         evidenz: instrument?.evidenz ?? erste.evidenz ?? null,
         beleg_studie_url: instrument?.beleg_studie_url ?? erste.beleg_studie_url ?? null,
         nebenwirkungen: instrument?.nebenwirkungen ?? erste.nebenwirkungen ?? null,
+        geprueft,
         ki_entwurf,
         nicht_blind,
       },

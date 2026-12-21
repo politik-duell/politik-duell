@@ -175,9 +175,12 @@ input:checked ~ .kreuzfeld .kreuz path + path {
 .knopf:focus-visible,
 .partei-zeile:focus-visible,
 select:focus-visible,
-textarea:focus-visible {
+textarea:focus-visible,
+summary:focus-visible,
+a:focus-visible {
   outline: 3px solid var(--fokus);
   outline-offset: 2px;
+  border-radius: 4px;
 }
 .knopf-gross {
   display: block;
@@ -843,7 +846,7 @@ textarea {
 }
 .duell-kopf {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   border-bottom: 1.5px solid var(--tinte);
 }
 .duell-partei {
@@ -1067,6 +1070,8 @@ textarea {
   padding: 10px 14px;
   border-bottom: 1px solid var(--linie);
   background: var(--papier);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .vergleich-ursachen-titel {
   margin: 0 0 6px;
@@ -1089,16 +1094,240 @@ textarea {
 }
 .vergleich-spalten {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
-  padding: 14px;
+  padding: 12px 14px 14px;
 }
 @media (min-width: 560px) {
   .vergleich-spalten {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
   }
 }
 .vergleich-spalte {
   min-width: 0;
+}
+/* ---------- Kompakte Lösungsweg-Karte (#163) ---------- */
+.loesungsweg-karte {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.loesungsweg-karte-partei {
+  padding-left: 12px;
+  border-left: 4px solid var(--partei);
+}
+.loesungsweg-karte-verdeckt {
+  padding: 12px 14px;
+  border: 1.5px solid var(--tinte);
+  border-radius: var(--papier-radius);
+  background: var(--flaeche);
+}
+.weg-kopf {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 8px;
+  min-width: 0;
+}
+.weg-kopf .duell-massnahme-partei {
+  margin-bottom: 0;
+}
+.weg-status-badge {
+  font-size: 0.74rem;
+  padding: 1px 8px;
+}
+.weg-kurzbeschreibung {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: auto;
+}
+.weg-details-gruppe {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.weg-details {
+  min-width: 0;
+  border: 1px solid var(--linie);
+  border-radius: var(--papier-radius);
+  background: var(--papier);
+  font-size: 0.88rem;
+}
+.weg-details > summary {
+  display: flex;
+  align-items: center;
+  min-height: 2.35rem;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--akzent-text);
+  list-style: none;
+}
+.weg-details > summary::-webkit-details-marker {
+  display: none;
+}
+.weg-details > summary::before {
+  content: '▸';
+  display: inline-block;
+  width: 1.1em;
+  flex: none;
+  font-size: 0.85em;
+  transition: transform 0.14s ease;
+}
+.weg-details[open] > summary::before {
+  transform: rotate(90deg);
+}
+.weg-details > summary:hover {
+  background: var(--stimmblau-hell);
+}
+.weg-details[open] > summary {
+  border-bottom: 1px solid var(--linie);
+}
+.weg-details-inhalt {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  background: var(--flaeche);
+  border-radius: 0 0 calc(var(--papier-radius) - 1px) calc(var(--papier-radius) - 1px);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: auto;
+}
+.weg-einschaetzungen {
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+.weg-einschaetzung-zeile {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2px 10px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: var(--papier);
+  border: 1px solid var(--linie);
+}
+.weg-einschaetzungen dt {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-leise);
+}
+.weg-einschaetzungen dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text);
+}
+.weg-wert-fehlt {
+  font-weight: 400;
+  font-style: italic;
+  color: var(--text-leise);
+}
+.weg-begruendung {
+  margin: 0;
+  line-height: 1.45;
+}
+.weg-leer {
+  margin: 0;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text-leise);
+}
+.weg-evidenz {
+  margin: 0;
+  font-size: 0.86rem;
+}
+.weg-evidenz .belege {
+  margin-top: 0;
+}
+.weg-beitrag {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.weg-beitrag + .weg-beitrag {
+  padding-top: 8px;
+  border-top: 1px solid var(--linie);
+}
+.weg-beitrag-partei {
+  padding-left: 10px;
+  border-left: 4px solid var(--partei);
+}
+.weg-beitrag-partei-name {
+  margin: 0;
+  font-size: 0.9rem;
+}
+.weg-beleg-eintrag {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.weg-beleg-eintrag + .weg-beleg-eintrag {
+  padding-top: 8px;
+  border-top: 1px dotted var(--linie);
+}
+.weg-ausgestaltung {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+.weg-ausgestaltung-label {
+  font-weight: 700;
+  color: var(--text-leise);
+}
+.beleg-zitat {
+  margin: 0;
+  padding: 6px 10px;
+  border-left: 3px solid var(--linie);
+  background: var(--papier);
+  font-style: italic;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.weg-beleg-aktionen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+.weg-beleg-aktionen .belege {
+  margin-top: 0;
+}
+.weg-pruefstatus {
+  padding-top: 6px;
+  border-top: 1px dashed var(--linie);
+  font-size: 0.82rem;
+  color: var(--text-leise);
+}
+.weg-pruefstatus-kopf {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+}
+.weg-pruefstatus-art {
+  font-weight: 700;
+  color: var(--text);
+}
+.weg-pruefstatus-text {
+  margin: 4px 0 0;
+  line-height: 1.38;
 }
 .weg-massnahme + .weg-massnahme {
   margin-top: 6px;
@@ -1117,13 +1346,20 @@ textarea {
 }
 .weitere-wege > summary {
   cursor: pointer;
+  min-height: 2.25rem;
+  display: flex;
+  align-items: center;
   font-weight: 600;
   color: var(--akzent-text);
 }
 .weitere-wege-liste {
   margin-top: 8px;
   display: grid;
-  gap: 10px;
+  gap: 12px;
+}
+.weitere-wege-liste .loesungsweg-karte + .loesungsweg-karte {
+  padding-top: 10px;
+  border-top: 1px dashed var(--linie);
 }
 .vergleich-teilhinweis {
   margin: 8px 0 0;
@@ -1285,9 +1521,13 @@ textarea {
   margin-top: 8px;
 }
 .weitere-parteien-liste {
-  margin-top: 8px;
+  margin-top: 10px;
   display: grid;
-  gap: 10px;
+  gap: 14px;
+}
+.weitere-parteien-liste .loesungsweg-karte + .loesungsweg-karte {
+  padding-top: 12px;
+  border-top: 1px solid var(--linie);
 }
 .weitere-weg-gruppe + .weitere-weg-gruppe {
   padding-top: 8px;
@@ -1311,6 +1551,17 @@ textarea {
   border-radius: 999px;
   background: var(--warnung);
   color: #221a00;
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-style: normal;
+}
+.badge-geprueft {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--gut) 16%, #fff);
+  color: #165943;
+  border: 1px solid color-mix(in oklab, var(--gut) 45%, #fff);
   font-size: 0.8rem;
   font-weight: 700;
   font-style: normal;
