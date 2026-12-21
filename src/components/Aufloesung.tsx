@@ -1,11 +1,9 @@
 import { useDaten, useLandName } from '../data/kontext'
-import type { Massnahme } from '../data/types'
-import type { Loesungsweg, ParteiAuswahl } from '../logic/auswahl'
-import { EVIDENZ_TEXT, forderungskarte } from '../logic/forderung'
+import type { ParteiAuswahl } from '../logic/auswahl'
+import { forderungskarte } from '../logic/forderung'
 import { fuerEuchAusAuswahl } from '../logic/fuerEuch'
 import { haltungskarte } from '../logic/haltung'
 import { abdeckungHinweis } from '../logic/ohneTreffer'
-import { BETREIBER } from '../rechtliches/betreiber'
 import {
   gleicherSatz,
   kurzfassungIstEingabe,
@@ -15,8 +13,6 @@ import {
   type Spieler,
 } from '../spiel'
 import {
-  ENTWURF_BLIND,
-  ENTWURF_NICHT_BLIND,
   KI_ENTWURF,
   KI_HINWEIS,
   MassnahmeBelege,
@@ -25,11 +21,11 @@ import {
   VORLAEUFIG_ERKLAERUNG,
 } from './belege'
 import { EigeneEinschaetzung } from './EigeneEinschaetzung'
-import { Folgen } from './Folgen'
 import { ForderungsKarte } from './ForderungsKarte'
 import { HaltungsKarte } from './HaltungsKarte'
 import { KiMarke } from './KiText'
 import { KI_ERZEUGT } from './kiKennzeichnung'
+import { LoesungswegKarte } from './LoesungswegKarte'
 import { parteiStil } from './stil'
 import { VorschlagFormular } from './ThemaVorschlag'
 
@@ -81,12 +77,6 @@ function ProgrammLinks({ seite, mitStand = false }: { seite: ParteiAuswahl; mitS
 const standText = (iso: string) =>
   new Date(iso).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })
 
-/** E-Mail mit Maßnahme im Betreff – „Fehler melden“ direkt am Lösungsweg, ohne Angaben zur Person. */
-const fehlerLink = (m: Massnahme) =>
-  `mailto:${BETREIBER.email}?subject=${encodeURIComponent(`Politik-Duell – Fehler bei Maßnahme ${m.id}`)}&body=${encodeURIComponent(
-    `Maßnahme ${m.id}: ${m.beschreibung}\n\nWas stimmt nicht? (Bitte mit Link auf die Stelle im Programm oder die Quelle.)\n`,
-  )}`
-
 /** Kopf einer Seite im Vergleich: Partei, Spieler:in und ggf. transparente Status-Hinweise (ohne Punkte oder Sieger). */
 function VergleichKopf({
   seite,
@@ -117,50 +107,7 @@ function VergleichKopf({
   )
 }
 
-/** Darstellung eines einzelnen Lösungswegs einer Partei – komplett ohne Punkte, Formeln oder Rangfolge. */
-function LoesungswegAnsicht({ weg, ursachenGesamt }: { weg: Loesungsweg; ursachenGesamt: number }) {
-  const landName = useLandName()
-  const beitrag = weg.beitraege[0]
-  if (!beitrag) return null
-  const [erste] = beitrag.massnahmen
-  const titelAnders = weg.art === 'instrument' && !gleicherSatz(weg.titel, erste.beschreibung)
-
-  return (
-    <div className="duell-weg">
-      {titelAnders && <p className="massnahme-titel">{weg.titel}</p>}
-      {beitrag.massnahmen.map((m) => (
-        <div key={m.id} className="weg-massnahme">
-          <p className={titelAnders ? 'weg-beschreibung' : 'massnahme-titel'}>{m.beschreibung}</p>
-          {m.land && <p className="massnahme-rolle">Aus dem Landeswahlprogramm {landName(m.land)}</p>}
-          <MassnahmeBelege massnahme={m} />{' '}
-          <a className="fehler-link" href={fehlerLink(m)}>
-            Fehler melden
-          </a>
-        </div>
-      ))}
-      {ursachenGesamt > 1 && (
-        <p className="massnahme-rolle">
-          Greift {weg.abdeckung_anzahl} von {ursachenGesamt} bestätigten Ursachen auf.
-        </p>
-      )}
-      <details className="massnahme-einordnung">
-        <summary>Einordnung</summary>
-        <p className="massnahme-begruendung">{weg.einordnung.begruendung}</p>
-        {(weg.einordnung.evidenz === 'gemischt' || weg.einordnung.evidenz === 'offen') && (
-          <p className="massnahme-rolle">{EVIDENZ_TEXT[weg.einordnung.evidenz]}</p>
-        )}
-        <Folgen hinweise={weg.einordnung.nebenwirkungen} />
-        {weg.einordnung.ki_entwurf && (
-          <p className="massnahme-rolle">
-            <small>{weg.einordnung.nicht_blind ? ENTWURF_NICHT_BLIND : ENTWURF_BLIND}</small>
-          </p>
-        )}
-      </details>
-    </div>
-  )
-}
-
-/** Spalte einer Partei im direkten Vergleich: Hauptweg, optionale weitere Vorschläge und transparente Hinweise. */
+/** Spalte einer Partei im direkten Vergleich: kompakter Hauptweg, optionale weitere Vorschläge und transparente Hinweise. */
 function ParteiSpalte({
   seite,
   wegLabel,
@@ -178,10 +125,9 @@ function ParteiSpalte({
 
   return (
     <div className="duell-massnahme vergleich-spalte" style={parteiStil(seite.partei.farbe)}>
-      <span className="duell-massnahme-partei">{wegLabel}</span>
       {seite.hauptweg ? (
         <>
-          <LoesungswegAnsicht weg={seite.hauptweg} ursachenGesamt={ursachenGesamt} />
+          <LoesungswegKarte weg={seite.hauptweg} label={wegLabel} ursachenGesamt={ursachenGesamt} />
           {seite.weitereWege.length > 0 && (
             <details className="weitere-wege">
               <summary>
@@ -189,7 +135,7 @@ function ParteiSpalte({
               </summary>
               <div className="weitere-wege-liste">
                 {seite.weitereWege.map((w) => (
-                  <LoesungswegAnsicht key={w.schluessel} weg={w} ursachenGesamt={ursachenGesamt} />
+                  <LoesungswegKarte key={w.schluessel} weg={w} ursachenGesamt={ursachenGesamt} />
                 ))}
               </div>
             </details>
@@ -202,6 +148,7 @@ function ParteiSpalte({
         </>
       ) : (
         <>
+          <span className="duell-massnahme-partei">{wegLabel}</span>
           <p className="duell-keine">{hinweis?.kurz ?? 'Keine passende Maßnahme im Programm.'}</p>
           {hinweis && <p className="vergleich-teilhinweis">{hinweis.lang}</p>}
           {durchsuchtBegruendung.map((b, i) => (
@@ -347,6 +294,7 @@ function WeitereParteien({
   spieler: [Spieler, Spieler]
 }) {
   const wege = runde.auswahl?.weitereParteienWege ?? []
+  const ursachenGesamt = runde.ursachen_ids?.length ?? 0
   const abweichend = spieler[0].land !== spieler[1].land
 
   return (
@@ -370,20 +318,14 @@ function WeitereParteien({
       ) : (
         <div className="weitere-parteien-liste">
           {wege.map((weg) => (
-            <div key={weg.schluessel} className="weitere-weg-gruppe">
-              {weg.art === 'instrument' && <p className="weitere-weg-titel">{weg.titel}</p>}
-              {weg.beitraege.map((b) => (
-                <div key={`${weg.schluessel}-${b.partei.id}`} className="beste-zeile" style={parteiStil(b.partei.farbe)}>
-                  <strong title={b.partei.name}>{b.partei.kurzname}</strong>
-                  {weg.einordnung.ki_entwurf && ` (${VORLAEUFIG})`}
-                  {b.massnahmen.map((m) => (
-                    <p key={m.id} className="beste-massnahme">
-                      {m.beschreibung} <MassnahmeBelege massnahme={m} />
-                    </p>
-                  ))}
-                </div>
-              ))}
-            </div>
+            <LoesungswegKarte
+              key={weg.schluessel}
+              weg={weg}
+              label={weg.beitraege.map((b) => b.partei.kurzname).join(' · ')}
+              farbe={weg.beitraege.length === 1 ? weg.beitraege[0].partei.farbe : undefined}
+              ursachenGesamt={ursachenGesamt}
+              zeigeParteiBeiBelegen
+            />
           ))}
         </div>
       )}
@@ -540,7 +482,8 @@ export function Aufloesung({
               <summary>
                 <strong>{KI_HINWEIS}</strong>
               </summary>
-              {VORLAEUFIG_ERKLAERUNG} Wie der Entwurf entstanden ist, steht bei jedem Lösungsweg unter „Einordnung“.
+              {VORLAEUFIG_ERKLAERUNG} Wie der Entwurf entstanden ist, steht bei jedem Lösungsweg unter „Fachliche
+              Einordnung“.
             </details>
           )}
 
