@@ -78,6 +78,10 @@ const beispielWeg = (ueber: Partial<Loesungsweg> = {}): Loesungsweg => {
     titel: 'Mietpreisbremse verlängern und Ausnahmen streichen',
     ursachen_ids: [202],
     abdeckung_anzahl: 1,
+    punkte: 6,
+    wirksamkeitGezaehlt: 2,
+    punkteJeUrsache: { 202: 6 },
+    punkteSumme: 6,
     beitraege: [{ partei: PARTEI_A, massnahmen: [m], ursachen_ids: [202] }],
     einordnung: {
       wirksamkeit: 2,
@@ -157,8 +161,9 @@ describe('Qualitative Wirksamkeit & Umsetzbarkeit (#163)', () => {
     expect(html).toContain(KEINE_EINSCHAETZUNG)
     expect(html).toContain('weg-wert-fehlt')
     expect(html).toContain('Keine fachliche Begründung hinterlegt.')
-    // Keine Ziffern-Skala, Multiplikationsformel oder Balken.
-    expect(html).not.toMatch(/\/3|×|Punkte|duell-balken/i)
+    // Ohne Bewertungsstufe keine Ziffer daneben; Balken gibt es nur im Duell.
+    expect(html).not.toContain('weg-stufe')
+    expect(html).not.toContain('duell-balken')
   })
 })
 
@@ -241,7 +246,6 @@ describe('Kompakte Karte & gestufte Fachdetails (#163)', () => {
       <Aufloesung
         runde={runde}
         spieler={spieler}
-        onEinschaetzung={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
@@ -250,7 +254,7 @@ describe('Kompakte Karte & gestufte Fachdetails (#163)', () => {
 
     expect(html).toContain('Weitere passende Vorschläge (1)')
     expect(html).toContain('Fachliche Einordnung')
-    expect(html).toContain('Weitere Lösungswege / Andere Parteien')
+    expect(html).toContain('Beste Lösung aller Parteien')
   })
 })
 
@@ -401,7 +405,8 @@ describe('Lange Texte, Tastaturbedienung und schmaler Bildschirm (#163)', () => 
   it('verwendet tastaturbedienbare native <details>/<summary> ohne verschachtelte interaktive Elemente', () => {
     const html = renderMitDaten(<LoesungswegKarte weg={beispielWeg()} label="Weg 1 · Alpha" farbe={PARTEI_A.farbe} />)
     const summaries = [...html.matchAll(/<summary>([\s\S]*?)<\/summary>/g)]
-    expect(summaries).toHaveLength(2)
+    // Punkte (Rechnung auf Tippen), Fachliche Einordnung, Belege.
+    expect(summaries).toHaveLength(3)
     for (const [, inhalt] of summaries) {
       expect(inhalt).not.toMatch(/<(a|button|input|select|textarea)\b/i)
     }
@@ -420,7 +425,7 @@ describe('Lange Texte, Tastaturbedienung und schmaler Bildschirm (#163)', () => 
     expect(html).toContain('Programm, S. 14')
   })
 
-  it('rendert echte Katalogdaten (daten/themen/02-miete.json) kompakt, qualitativ und ohne Ziffern-Punkte', () => {
+  it('rendert echte Katalogdaten (daten/themen/02-miete.json) kompakt mit Punkten und Rechnung', () => {
     const [parteienDatei] = alsDateien(import.meta.glob('../../daten/parteien.json', { eager: true, import: 'default' }))
     const mieteDateien = alsDateien(import.meta.glob('../../daten/themen/02-miete.json', { eager: true, import: 'default' }))
     const katalog = ladeKatalog(parteienDatei, mieteDateien)
@@ -467,7 +472,6 @@ describe('Lange Texte, Tastaturbedienung und schmaler Bildschirm (#163)', () => 
       <Aufloesung
         runde={runde}
         spieler={spieler}
-        onEinschaetzung={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
@@ -485,8 +489,10 @@ describe('Lange Texte, Tastaturbedienung und schmaler Bildschirm (#163)', () => 
     expect(html).toContain(KI_ENTWURF)
     expect(html).not.toContain('Menschlich geprüft')
     expect(html).not.toContain('Quelle geprüft')
-    // Keine Punkte, Balken oder Ziffern-Skalen.
-    expect(html).not.toMatch(/\/3|Punkte|duell-balken|Gleichstand/i)
+    // Punkte im Kopf, Balken je Ursache und Rechnung an den Wegen.
+    expect(html).toContain('duell-summe')
+    expect(html).toContain('duell-balken')
+    expect(html).toMatch(/wirkt \d\/3 × umsetzbar \d\/3/)
   })
 })
 

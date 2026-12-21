@@ -1,8 +1,8 @@
 # Datenkatalog
 
-Hier liegen alle kuratierten Daten des Politik-Duells: Parteien, Themen, Ursachen, Lösungswege (Instrumente) und Maßnahmen mit wörtlichen Programmzitaten – dazu die Haltungen (Wertfragen in `haltungen/`). Die KI liest diese Daten nur, um ein Anliegen einem Thema, seinen Ursachen, einer Forderung oder einer Haltung zuzuordnen. **Alle Lösungswege, fachlichen Einordnungen und Quellenlinks im Spiel kommen ausschließlich von hier.**
+Hier liegen alle Daten, aus denen das Politik-Duell Punkte vergibt: Parteien, Themen, Ursachen, Lösungswege (Instrumente) und Maßnahmen mit wörtlichen Programmzitaten – dazu die Haltungen (Wertfragen ohne Punkte, `haltungen/`). Die KI liest diese Daten nur, um ein Anliegen einem Thema, seinen Ursachen, einer Forderung oder einer Haltung zuzuordnen. **Punkte, Lösungswege und Links kommen ausschließlich von hier.**
 
-Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Einordnungen und Begründungen. Die wörtlichen Zitate aus Wahlprogrammen und die verlinkten Quellen sind davon nicht erfasst. Mit einem Pull Request stellst du deinen Beitrag unter dieselbe Lizenz.
+Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und Begründungen. Die wörtlichen Zitate aus Wahlprogrammen und die verlinkten Quellen sind davon nicht erfasst. Mit einem Pull Request stellst du deinen Beitrag unter dieselbe Lizenz.
 
 Änderungen laufen per Pull Request mit Quellenpflicht. Jeder Pull Request wird automatisch geprüft (`npm run daten:pruefen`).
 
@@ -66,14 +66,14 @@ Die Reihenfolge ist wichtig für die Neutralität.
 3. **Entwurf bewerten** nach dem Maßstab unten, möglichst **ohne Parteinamen** (Maßnahmentext allein beurteilen). Schlägt ein anderes Programm denselben Lösungsweg vor, auf dessen **Instrument** verweisen statt neu zu bewerten; kommt ein Lösungsweg in mehreren Programmen vor, ein Instrument anlegen (siehe „Instrumente“). Die Entwurfswerte sind die „Empfehlung“, die Prüfende erst nach ihrer eigenen Bewertung sehen.
 4. **Prüfen:** Eingeladene Prüfende bewerten in der App, die Betreiberin prüft die Belege und setzt `"geprueft": true` (siehe „Prüfung“).
 
-Im regulären Spiel zählt ein Thema für eine Partei erst, wenn der **ganze Eintrag** geprüft ist: alle Maßnahmen der Partei zum Thema bzw. `keine_massnahme`. Bis dahin gilt es öffentlich als **„noch nicht erfasst“** – die App erklärt das transparent und legt fehlende Daten keiner Partei als Lücke aus. In der geschlossenen Testphase und der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) erscheinen zusätzlich Einträge mit `ki_entwurf: true` – deutlich als vorläufiger KI-Entwurf gekennzeichnet. Bei fiktiven Daten zählt alles.
+Im regulären Spiel zählt ein Thema für eine Partei erst, wenn der **ganze Eintrag** geprüft ist: alle Maßnahmen der Partei zum Thema bzw. `keine_massnahme`. Bis dahin gilt es öffentlich als **„noch nicht erfasst“** – die App zeigt das so an und wertet Runden mit dieser Partei zu diesem Thema nicht (fehlende Daten sollen keiner Partei einen Punkt kosten). In der geschlossenen Testphase und der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) erscheinen zusätzlich Einträge mit `ki_entwurf: true` – deutlich als vorläufiger KI-Entwurf gekennzeichnet. Bei fiktiven Daten zählt alles.
 
-| In `daten/` | Anzeige im Spiel (ohne Punkte) |
-| --- | --- |
-| Maßnahmen zum Thema, alle geprüft (oder in Testphase/Beta als `ki_entwurf`); mindestens eine passt zu den Ursachen | Kompakter Lösungsweg; sachliche Einordnung (sprachliche Wirksamkeit/Umsetzbarkeit, Begründung, Forschung, Folgen) und Programmbelege aufklappbar |
-| Maßnahmen zum Thema, alle geprüft (bzw. `ki_entwurf`); keine passt zu den Ursachen | „Im Programm keine Maßnahme zu diesen Ursachen gefunden“ (mit Programmstand und Link) |
-| `keine_massnahme`, geprüft (bzw. `ki_entwurf`) | „Das Programm enthält keine Maßnahme zu diesem Thema“ + Begründung, was durchsucht wurde |
-| Eintrag (teilweise) ungeprüft (und nicht als KI-Entwurf freigeschaltet) oder Partei fehlt in `abdeckung` | „noch nicht erfasst“ – transparent erklärt, ohne Nachteil für die Partei |
+| In `daten/` | Anzeige im Spiel | Punkte |
+| --- | --- | --- |
+| Maßnahmen zum Thema, alle geprüft (oder in Testphase/Beta als `ki_entwurf`); mindestens eine passt zu den Ursachen | Kompakter Lösungsweg mit Punkten; sachliche Einordnung (Wirksamkeit/Umsetzbarkeit, Begründung, Forschung, Folgen) und Programmbelege aufklappbar | nach Bewertung |
+| Maßnahmen zum Thema, alle geprüft (bzw. `ki_entwurf`); keine passt zu den Ursachen | „Im Programm keine Maßnahme zu diesen Ursachen gefunden“ (mit Programmstand und Link) | 0 |
+| `keine_massnahme`, geprüft (bzw. `ki_entwurf`) | „Das Programm enthält keine Maßnahme zu diesem Thema“ + Begründung, was durchsucht wurde | 0 |
+| Eintrag (teilweise) ungeprüft (und nicht als KI-Entwurf freigeschaltet) oder Partei fehlt in `abdeckung` | „noch nicht erfasst“ | Runde wird nicht gewertet |
 
 ## Prüfung
 
@@ -83,13 +83,13 @@ Ein Pull Request pro Thema. Die Prüfung hat zwei Teile: Die **Bewertung** über
 
 1. **Einladen:** In der Admin-Ansicht (`#/admin` → „Prüfung“) je Person eine Einladung mit Name und Themen anlegen. Der Link wird nur einmal angezeigt – kopieren und persönlich schicken.
 2. **Bewerten:** Die Person willigt ein und bewertet in der App (`#/pruefen/…`) jede **Prüfeinheit** des Themas – ein Instrument einmal für alle Programme, die es vorschlagen (die Formulierungen aus den Programmen stehen dabei), sonst die einzelne Maßnahme: ohne Parteinamen, in gemischter Reihenfolge, ohne die Bewertungen der anderen zu sehen. Die Empfehlung (Entwurfswerte und Begründung) wird erst nach der eigenen Bewertung sichtbar; Änderungen danach werden vermerkt. Am Ende „Absenden“.
-3. **Auswerten:** Admin → „Prüfung“ → „Auswertung“ zeigt je Prüfeinheit alle Einzelwerte, Median Wirksamkeit, Median Umsetzbarkeit, internen Kennwert (`Median W × Median U`, nur für Qualitätssicherung/Analyse) und Spannweite. Es zählen nur abgesendete Bewertungen nicht gesperrter Einladungen.
+3. **Auswerten:** Admin → „Prüfung“ → „Auswertung“ zeigt je Prüfeinheit alle Einzelwerte, Median Wirksamkeit, Median Umsetzbarkeit, Punkte (= Median W × Median U) und Spannweite. Es zählen nur abgesendete Bewertungen nicht gesperrter Einladungen.
 4. **Übernehmen:** „Export (ohne Namen)“ herunterladen, dann `npm run pruefung:uebernehmen -- <export.json>`. Das Skript schreibt die Mediane als `wirksamkeit`/`umsetzbarkeit` an das Instrument bzw. die Maßnahme ohne Instrument und hält in `bewertung` Anzahl, Mediane, Spannweite, Datum und die ursprünglichen Entwurfswerte fest. Den Export legt es unter `pruefungen/thema-NN-<datum>.json` ab – er kommt mit ins Repository: Er enthält nur Zahlen (je Prüfeinheit Anzahl, Mediane, Spannweite und die sortierten Einzelwerte, ohne Zuordnung zu Personen), und `npm run daten:pruefen` gleicht jede `bewertung` im Katalog damit ab. Ein von Hand eingetragenes Prüfergebnis fällt so auf.
 
 Regeln:
 
 - **Mindestens 2, besser 3** unabhängige Bewertungen je Thema. Bei echten Daten darf eine Maßnahme erst mit `bewertung.anzahl` ≥ 2 `geprueft: true` sein – bei Maßnahmen mit Instrument zählt die `bewertung` des Instruments (prüft `npm run daten:pruefen`).
-- **Median je Kriterium** (getrennt für Wirksamkeit und Umsetzbarkeit). Bei gerader Anzahl mit zwei verschiedenen mittleren Werten (z. B. 2,5) entscheidet die Betreiberin zwischen diesen beiden, trägt den Wert in der Exportdatei ein und begründet es im Pull Request – das Skript nimmt vorher nichts an.
+- **Median je Kriterium**, Punkte erst daraus. Bei gerader Anzahl mit zwei verschiedenen mittleren Werten (z. B. 2,5) entscheidet die Betreiberin zwischen diesen beiden, trägt den Wert in der Exportdatei ein und begründet es im Pull Request – das Skript nimmt vorher nichts an.
 - **Spannweite ≥ 2:** vor der Übernahme klären – Maßstab hier präzisieren oder bei den Prüfenden nachfragen. Danach übernehmen mit `--geklaert`.
 - **Namen nie ins Repo.** Im Datenkatalog stehen nur Anzahl, Median, Spannweite und Datum; die Zuordnung Person ↔ Bewertung bleibt in Supabase. Die Methodenseite nennt Namen nur von Personen, die der öffentlichen Nennung zugestimmt haben, sonst „von n unabhängigen Prüfenden“.
 - **Löschen:** Auf Wunsch die Einladung in der Admin-Ansicht löschen (löscht alle Bewertungen der Person) – oder die Person widerruft selbst auf der Prüfseite.
@@ -207,7 +207,7 @@ Noch nicht aufgenommen. Jedes Thema wird einzeln mit `/thema-anlegen` geprüft (
 
 ## Bewertungsmaßstab
 
-Maßgeblich ist die Methodenseite der App (`src/rechtliches/Methode.tsx`, in der App unter „So bewerten wir“). Im Spiel erscheinen Wirksamkeit und Umsetzbarkeit **rein sprachlich** und auf Wunsch aufklappbar – ohne Ziffern, Formel, Balken oder automatische Sieger. Die Ziffern `0–3` im Datenkatalog dienen der einheitlichen Erfassung, der Median-Bildung durch Prüfende sowie internen Qualitätsanalysen (`supabase/functions/_shared/bewertung.ts`) und beeinflussen im Spiel weder Auswahl noch Reihenfolge der Lösungswege.
+Maßgeblich ist die Methodenseite der App (`src/rechtliches/Methode.tsx`, in der App unter „So bewerten wir“). Die Tabellen hier geben sie wieder und ergänzen Beispiele – bei Änderungen beide anpassen. Im Spiel erscheinen beide Kriterien in Worten mit Stufe (Spalte „Anzeige im Spiel“) und ergeben zusammen die Punkte (`wirksamkeit × umsetzbarkeit`, `supabase/functions/_shared/bewertung.ts`).
 
 ### Wirksamkeit (0–3): Wie stark bringt die Maßnahme das Ziel des Themas voran?
 
@@ -239,7 +239,7 @@ Hängt eine Maßnahme ganz oder teilweise von EU-Entscheidungen ab, die Deutschl
 
 ### Rollen-Modifikator (−2 bis +2, optional – vorerst ausgesetzt)
 
-**Zählt vorerst nicht** (seit 25. 10. 2026, `docs/methode.md` → „Rollen“): Das Spiel bietet keine Rollenwahl, und alle Lösungswege erhalten eine einheitliche sachliche Einordnung. Vorhandene Modifikatoren bleiben und werden weiter geprüft; neue nicht nachtragen, `/rollen-erfassen` ruht.
+**Zählt vorerst nicht** (seit 25. 10. 2026, `docs/methode.md` → „Rollen“): Das Spiel bietet keine Rollenwahl, die Wertung nutzt nur den Grundwert. Vorhandene Modifikatoren bleiben und werden weiter geprüft; neue nicht nachtragen, `/rollen-erfassen` ruht.
 
 Nur wenn eine Maßnahme für eine Rolle nachweislich deutlich besser oder schlechter wirkt (z. B. Mietrecht für Mieter:innen vs. Eigentümer:innen). Immer mit Begründung und Beleg: `{ "wert": 1, "begruendung": "…", "quelle_url": "https://…" }` (ohne `quelle_url` warnt die Prüfung). Nachgetragen werden Modifikatoren mit `/rollen-erfassen` – ohne Parteinamen, jeder mit wörtlichem Beleg im Protokoll (`daten/protokolle/rollen-<ID>/`), als KI-Entwurf (`"ki_entwurf": true` am Modifikator). Auf Wirksamkeit 3 hebt der Modifikator nur bei `evidenz: belegt`; sonst zählt er höchstens bis 2 (die Prüfung warnt). Rollen: `mieter`, `eigentuemer`, `angestellt`, `selbststaendig`, `rentner`, `arbeitslos`, `studierend`, `vermoegend`.
 
@@ -259,7 +259,7 @@ Viele Programme schlagen denselben Lösungsweg vor – etwa ein Handyverbot an S
 - **Eine Ebene je Instrument.** Die Umsetzbarkeit wird aus Sicht von Bund oder Land bewertet; dasselbe Vorhaben im Bundes- und im Landesprogramm braucht deshalb zwei Instrumente.
 - Instrumente und Maßnahmen teilen sich einen Nummernkreis (siehe „IDs“).
 - **Bund ↔ Land: `entspricht`.** Weil ein Instrument nur für eine Ebene gilt, bekommt der gleiche Lösungsweg im Bundes- und im Landesprogramm zwei Instrumente. Mit dem optionalen Feld `entspricht` (ID des Gegenstücks im selben Thema) verweist jedes auf das andere; die Forderungskarte zeigt dann bei gewähltem Bundesland beide Blöcke. Die Prüfung verlangt, dass das Gegenstück existiert, zur anderen Ebene gehört und zurückverweist. `entspricht` ändert keine Bewertung.
-- **Forderungskarte:** Die Karte zeigt zu einem erkannten Instrument Name, Forschungsstand (`evidenz`), Begründung, Studie und welche Parteien es vorschlagen – ohne Ziffern oder Rangfolge. Je Partei steht dort „steht im Programm“ (mit den Maßnahmen und Belegen), „zu diesem Thema nicht gefunden“ oder „noch nicht erfasst“ (aus `abdeckung`). Deshalb: Name so wählen, dass Spielende ihre Forderung darin erkennen („Asylsuchende an den Binnengrenzen zurückweisen“), und `begruendung` neutral halten.
+- **Forderungskarte:** Die Karte zeigt zu einem erkannten Instrument Name, Forschungsstand (`evidenz`), Begründung, Studie und welche Parteien es vorschlagen – ohne Wirksamkeit, Umsetzbarkeit und Punkte. Je Partei steht dort „steht im Programm“ (mit den Maßnahmen und Belegen), „zu diesem Thema nicht gefunden“ oder „noch nicht erfasst“ (aus `abdeckung`). Deshalb: Name so wählen, dass Spielende ihre Forderung darin erkennen („Asylsuchende an den Binnengrenzen zurückweisen“), und `begruendung` neutral halten.
 - `schlagwoerter` (optional, nur für den Mock ohne KI): Wörter, an denen die Mock-Analyse eine Forderung diesem Instrument zuordnet.
 - **Instrument ist nicht Bündel.** Ein *Instrument* ist die Einheit der Einordnung (gleicher Lösungsweg, gleiche Werte) und wird bei der Bewertung festgelegt. Ein *Bündel* (Erfassungsleitfaden, siehe „Mit KI-Agenten“) begrenzt nur die Erfassung: je Programm und Bündel höchstens eine Maßnahme, und nur für gleichartige Einzelzusagen. Zwei verschiedene Zusagen werden nie zusammengefasst, nur um die Bündelregel einzuhalten.
 

@@ -1,6 +1,6 @@
 # Plan: Forderungen und Haltungen einordnen
 
-> **Historischer Plan (Hinweis Stand 16. 12. 2026):** Forderungs- und Haltungskarten sind umgesetzt und durch die Neuausrichtung ([`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md)) erweitert worden (direkter Abschluss ohne 5-Runden-Pflicht, Blind-Duell-Ablauf für Haltungen, keine Punkte im gesamten Spiel, keine Speicherung von Eingaben). **Aktuelle Regeln:** [`docs/konzept.md`](konzept.md) und [`docs/methode.md`](methode.md).
+> **Historischer Plan (Hinweis Stand 16. 12. 2026):** Forderungs- und Haltungskarten sind umgesetzt und durch die Neuausrichtung ([`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md)) erweitert worden (direkter Abschluss ohne 5-Runden-Pflicht, Blind-Duell-Ablauf für Haltungen mit „aufdecken“, weiterhin keine Punkte für Haltungen und Forderungen, keine Speicherung von Eingaben). **Aktuelle Regeln:** [`docs/konzept.md`](konzept.md) und [`docs/methode.md`](methode.md).
 
 Stand: 4. 10. 2026. Entscheidungen getroffen (siehe „Entscheidungen“). Schritt 1 bis 3 und der technische Teil von Schritt 4 (4a) umgesetzt, die weiteren folgen in eigenen Pull Requests (siehe „Reihenfolge“).
 

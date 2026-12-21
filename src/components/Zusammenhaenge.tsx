@@ -60,21 +60,21 @@ const STRAENGE: { strang: Strang; label: string; titel: string; erklaerung: stri
     label: 'Probleme',
     titel: 'Themen, Ursachen und Maßnahmen',
     erklaerung:
-      'Ein Alltagsproblem wird einem Thema und seinen Ursachen zugeordnet; verglichen werden die Maßnahmen, die an diesen Ursachen ansetzen. Tippe auf ein Thema für seine Ursachen und auf eine Ursache für die Maßnahmen. Kreisgröße: Zahl der Maßnahmen (alle Parteien zusammen).',
+      'Ein Alltagsproblem wird einem Thema und seinen Ursachen zugeordnet; gewertet werden die Maßnahmen, die an diesen Ursachen ansetzen. Tippe auf ein Thema für seine Ursachen und auf eine Ursache für die Maßnahmen. Kreisgröße: Zahl der Maßnahmen (alle Parteien zusammen).',
   },
   {
     strang: 'forderung',
     label: 'Forderungen',
     titel: 'Themen, Lösungswege und Maßnahmen',
     erklaerung:
-      'Eine Forderung wird einem Lösungsweg zugeordnet; die Forderungskarte zeigt mit Beleg und Forschungsstand, in welchen Programmen er steht. Tippe auf ein Thema für seine Lösungswege und auf einen Lösungsweg für die Maßnahmen, die ihn enthalten. Kreisgröße: Zahl der Maßnahmen.',
+      'Eine Forderung wird einem Lösungsweg zugeordnet; die Forderungskarte zeigt, in welchen Programmen er steht – ohne Punkte. Tippe auf ein Thema für seine Lösungswege und auf einen Lösungsweg für die Maßnahmen, die ihn enthalten. Kreisgröße: Zahl der Maßnahmen.',
   },
   {
     strang: 'haltung',
     label: 'Haltungen',
     titel: 'Haltungen, Positionen und Zielkonflikte',
     erklaerung:
-      'Eine Wertfrage, über die man verschieden denken kann. Die Haltungskarte zeigt die Position jeder Partei und die Zielkonflikte beider Seiten – nur, wenn alle Positionen erfasst sind. Tippe auf eine Haltung; der Graph zeigt nur, ob eine Position erfasst ist, nicht welche.',
+      'Eine Wertfrage, über die man verschieden denken kann. Die Haltungskarte zeigt die Position jeder Partei und die Zielkonflikte beider Seiten – ohne Punkte, und nur, wenn alle Positionen erfasst sind. Tippe auf eine Haltung; der Graph zeigt nur, ob eine Position erfasst ist, nicht welche.',
   },
 ]
 

@@ -1,6 +1,6 @@
 # Plan: Verlässliche Zuordnung – die Person bestätigt jede Wertung
 
-> **Historischer Plan (aktualisiert 16. 12. 2026):** Die zweistufige Zuordnung mit Bestätigung gilt weiterhin; zwei Teile dieses Plans sind jedoch überholt: (1) Runden und Eingaben werden seit 3. November 2026 nicht mehr gespeichert (Migration `20261103000000_keine_eingaben_speichern.sql`; stattdessen „Thema vorschlagen“, [`docs/datenmodell.md`](datenmodell.md)). (2) Seit der Neuausrichtung ([`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md)) gibt es in der Spieloberfläche keine Punkte oder Sieger mehr; aktuelle Regeln stehen in [`docs/konzept.md`](konzept.md) und [`docs/methode.md`](methode.md).
+> **Historischer Plan (aktualisiert 16. 12. 2026):** Die zweistufige Zuordnung mit Bestätigung gilt weiterhin; ein Teil dieses Plans ist jedoch überholt: Runden und Eingaben werden seit 3. November 2026 nicht mehr gespeichert (Migration `20261103000000_keine_eingaben_speichern.sql`; stattdessen „Thema vorschlagen“, [`docs/datenmodell.md`](datenmodell.md)). Aktuelle Regeln stehen in [`docs/konzept.md`](konzept.md) und [`docs/methode.md`](methode.md).
 
 Stand: 13. 10. 2026 · Historischer Umsetzungsplan. Grundsatzentscheidungen getroffen (siehe „Entscheidungen“).
 

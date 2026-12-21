@@ -9,14 +9,15 @@ import type {
   Partei,
   Ursache,
 } from '../data/types'
-import { findeAbdeckung, programmFuer, type Ebenen, type GenutztesProgramm } from './bewertung'
+import { findeAbdeckung, massnahmenPunkte, programmFuer, type Ebenen, type GenutztesProgramm } from './bewertung'
 
 // ---------------------------------------------------------------------------
-// Punktefreie, faire Auswahl der Lösungswege (#164).
+// Auswahl der Lösungswege (#164).
 //
-// Nutzt die vorhandene Bündelung über `instrument_id` im Katalog, erhält
-// Einzelmaßnahmen mit eigener Bewertung und greift an keiner Stelle auf
-// `wirksamkeit`, `umsetzbarkeit` oder interne Punktzahlen zurück.
+// Nutzt die vorhandene Bündelung über `instrument_id` im Katalog und erhält
+// Einzelmaßnahmen mit eigener Bewertung. Die Reihenfolge folgt den Punkten
+// (Wirksamkeit × Umsetzbarkeit je bestätigter Ursache, wie in bewertung.ts);
+// erst bei gleichen Punkten und gleicher Ursachenzahl entscheidet ein fairer Zufall.
 // ---------------------------------------------------------------------------
 
 /** Ausschnitt aus `Daten`, der für die Auswahl benötigt wird (passt direkt zu `Daten`). */
@@ -76,7 +77,7 @@ export interface ParteiBeitrag {
   ursachen_ids: number[]
 }
 
-/** Parteineutrale fachliche Einordnung eines Lösungswegs (ohne Punkte; für aufklappbare Details & Blind-Duell). */
+/** Parteineutrale fachliche Einordnung eines Lösungswegs (für aufklappbare Details & Blind-Duell). */
 export interface WegEinordnung {
   wirksamkeit: Massnahme['wirksamkeit'] | null
   umsetzbarkeit: Massnahme['umsetzbarkeit'] | null
@@ -108,13 +109,21 @@ export interface Loesungsweg {
   titel: string
   /** Bestätigte Ursachen, die dieser Weg abdeckt (Vereinigung über alle enthaltenen Beiträge). */
   ursachen_ids: number[]
-  /** Anzahl der abgedeckten bestätigten Ursachen – einziges fachliches Sortierkriterium. */
+  /** Anzahl der abgedeckten bestätigten Ursachen (zweites Sortierkriterium nach den Punkten). */
   abdeckung_anzahl: number
+  /** Punkte der besten Maßnahme dieses Wegs: Wirksamkeit × Umsetzbarkeit, 0–9 (wie `massnahmenPunkte`). */
+  punkte: number
+  /** Gezählte Wirksamkeit der besten Maßnahme (0–3; bei gemischter oder offener Evidenz höchstens 2). */
+  wirksamkeitGezaehlt: number
+  /** Punkte je abgedeckter Ursache (beste Maßnahme des Wegs zu dieser Ursache). */
+  punkteJeUrsache: Record<number, number>
+  /** Summe über die abgedeckten Ursachen – erstes Sortierkriterium und Wertung im Blind-Duell. */
+  punkteSumme: number
   /** Parteispezifische Beiträge in fester Partei-ID-Reihenfolge (im Blind-Duell erst nach Auflösung zeigen). */
   beitraege: ParteiBeitrag[]
   /** Zugehöriges Instrument aus dem Katalog, falls `art === 'instrument'`. */
   instrument?: InstrumentEintrag
-  /** Parteineutrale Einordnung zum Weg (beeinflusst Auswahl und Reihenfolge nicht). */
+  /** Parteineutrale Einordnung zum Weg (Werte der besten Maßnahme des Wegs). */
   einordnung: WegEinordnung
 }
 
@@ -158,7 +167,7 @@ export interface ParteienDuellAuswahl {
    */
   gemeinsameWege: Loesungsweg[]
   /**
-   * Passende Lösungswege aller übrigen Parteien in fester Katalogreihenfolge (ohne Punkte/Rangfolge),
+   * Passende Lösungswege aller übrigen Parteien, nach Punkten sortiert (bei Gleichstand feste Katalogreihenfolge),
    * für das Aufklapp-Feld „Weitere Lösungswege / Andere Parteien“.
    */
   weitereParteienWege: Loesungsweg[]
@@ -399,9 +408,20 @@ function sammleLoesungswege(
       }))
 
     const alleMassnahmen = beitraege.flatMap((b) => b.massnahmen)
-    const erste = alleMassnahmen[0]
+    // Einordnung und Punkte kommen von der besten Maßnahme des Wegs (bei Gleichstand die kleinste ID).
+    const erste = [...alleMassnahmen].sort(
+      (a, b) => massnahmenPunkte(b, null).punkte - massnahmenPunkte(a, null).punkte || a.id - b.id,
+    )[0]
     const instrument = weg.art === 'instrument' ? instrumentNachId.get(weg.id) : undefined
     const gesamtUrsachen = sortiereUrsachen(new Set(beitraege.flatMap((b) => b.ursachen_ids)))
+    const punkteJeUrsache: Record<number, number> = {}
+    for (const uId of gesamtUrsachen) {
+      punkteJeUrsache[uId] = Math.max(
+        0,
+        ...alleMassnahmen.filter((m) => m.ursachen_ids.includes(uId)).map((m) => massnahmenPunkte(m, null).punkte),
+      )
+    }
+    const punkteSumme = gesamtUrsachen.reduce((summe, uId) => summe + punkteJeUrsache[uId], 0)
 
     const ki_entwurf = Boolean(instrument?.ki_entwurf) || alleMassnahmen.some((m) => Boolean(m.ki_entwurf))
     const nicht_blind =
@@ -421,6 +441,10 @@ function sammleLoesungswege(
       titel: instrument?.name ?? erste.beschreibung,
       ursachen_ids: gesamtUrsachen,
       abdeckung_anzahl: gesamtUrsachen.length,
+      punkte: massnahmenPunkte(erste, null).punkte,
+      wirksamkeitGezaehlt: massnahmenPunkte(erste, null).wirksamkeit,
+      punkteJeUrsache,
+      punkteSumme,
       beitraege,
       ...(instrument ? { instrument } : {}),
       einordnung: {
@@ -441,21 +465,27 @@ function sammleLoesungswege(
 }
 
 /**
- * Sortiert Lösungswege punktefrei:
- * 1. Absteigend nach Anzahl abgedeckter bestätigter Ursachen (`abdeckung_anzahl`).
- * 2. Bei Gleichstand: faire Zufallsmischung per Fisher-Yates (oder feste ID-Reihenfolge bei `festeReihenfolge`).
+ * Sortiert Lösungswege nach Punkten:
+ * 1. Absteigend nach Punktesumme über die bestätigten Ursachen (`punkteSumme`).
+ * 2. Dann nach Anzahl abgedeckter bestätigter Ursachen (`abdeckung_anzahl`).
+ * 3. Bei Gleichstand in beidem: faire Zufallsmischung per Fisher-Yates (oder feste ID-Reihenfolge bei `festeReihenfolge`).
  * Vor dem Mischen wird kanonisch nach ID sortiert, damit die Eingangsreihenfolge aus DB/JSON keinen Einfluss hat.
  */
 function sortiereLoesungswege(wege: readonly Loesungsweg[], optionen?: AuswahlOptionen): Loesungsweg[] {
   const kanonisch = [...wege].sort((a, b) => a.id - b.id || a.schluessel.localeCompare(b.schluessel))
-  const gruppen = new Map<number, Loesungsweg[]>()
+  const stufe = (w: Loesungsweg) => `${w.punkteSumme}|${w.abdeckung_anzahl}`
+  const gruppen = new Map<string, Loesungsweg[]>()
   for (const w of kanonisch) {
-    const liste = gruppen.get(w.abdeckung_anzahl)
+    const liste = gruppen.get(stufe(w))
     if (liste) liste.push(w)
-    else gruppen.set(w.abdeckung_anzahl, [w])
+    else gruppen.set(stufe(w), [w])
   }
 
-  const stufen = [...gruppen.keys()].sort((a, b) => b - a)
+  const stufen = [...gruppen.keys()].sort((a, b) => {
+    const [pa, ua] = a.split('|').map(Number)
+    const [pb, ub] = b.split('|').map(Number)
+    return pb - pa || ub - ua
+  })
   if (optionen?.festeReihenfolge) {
     return stufen.flatMap((k) => gruppen.get(k)!)
   }
@@ -468,8 +498,9 @@ function sortiereLoesungswege(wege: readonly Loesungsweg[], optionen?: AuswahlOp
 }
 
 /**
- * Kernfunktion der punktefreien Auswahlregel: filtert nach Thema, bestätigten Ursachen, Zuständigkeitsebene
- * und erfasster Abdeckung, bündelt gleiche Wege über `instrument` und sortiert nach Ursachen-Abdeckung + fairem Tie-Breaker.
+ * Kernfunktion der Auswahlregel: filtert nach Thema, bestätigten Ursachen, Zuständigkeitsebene
+ * und erfasster Abdeckung, bündelt gleiche Wege über `instrument` und sortiert nach Punkten, Ursachen-Abdeckung
+ * und fairem Tie-Breaker.
  */
 export function passendeLoesungswege(
   daten: AuswahlDaten,
@@ -537,9 +568,9 @@ export function waehleFuerPartei(
 
 /**
  * Faire Auswahl für ein Parteien-Duell zwischen zwei gewählten Parteien:
- * - Jede Seite erhält ihren Hauptweg + „Weitere passende Vorschläge“ ohne Punktbevorzugung.
+ * - Jede Seite erhält ihren Hauptweg (der Weg mit den meisten Punkten) + „Weitere passende Vorschläge“.
  * - Gemeinsame Wege (`instrument`) beider Parteien werden gebündelt sichtbar gemacht (inkl. beider Belege).
- * - Passende Wege der übrigen Parteien stehen in fester Katalogreihenfolge unter `weitereParteienWege` bereit.
+ * - Passende Wege der übrigen Parteien stehen nach Punkten sortiert unter `weitereParteienWege` bereit.
  */
 export function waehleParteienDuell(
   daten: AuswahlDaten,
@@ -604,7 +635,8 @@ export function waehleParteienDuell(
 
 /**
  * Faire Auswahl für ein Blind-Duell über den gesamten Parteienkatalog:
- * zieht bis zu zwei unterschiedliche Lösungswege (`duellWege`) ohne Punktbevorzugung und stellt alle
+ * nimmt die zwei Lösungswege mit den meisten Punkten (`duellWege`) in zufälliger Reihenfolge als Weg A und Weg B – damit
+ * die Position nicht verrät, welcher Weg vorne liegt – und stellt alle
  * übrigen passenden Wege unter `weitereWege` bereit. Gemeinsame Wege (`instrument`) bündeln alle Parteien dahinter.
  */
 export function waehleBlindDuell(
@@ -629,15 +661,20 @@ export function waehleBlindDuell(
     }
   }
 
-  const alleWege = sortiereLoesungswege(
+  const zufall = optionen?.festeReihenfolge ? null : loeseZufall(optionen)
+  const sortiert = sortiereLoesungswege(
     sammleLoesungswege(daten, anfrage.themaId, ursachenIds, parteien, pruefungen),
-    optionen,
+    zufall ? { zufall } : { festeReihenfolge: true },
   )
+  // Die beiden besten Wege; welcher „Weg A“ heißt, entscheidet der Zufall – nicht die Punkte.
+  const besteZwei = sortiert.slice(0, 2)
+  const duellWege = zufall && besteZwei.length === 2 ? mische(besteZwei, zufall) : besteZwei
+  const weitereWege = sortiert.slice(2)
 
   return {
-    duellWege: alleWege.slice(0, 2),
-    weitereWege: alleWege.slice(2),
-    alleWege,
+    duellWege,
+    weitereWege,
+    alleWege: [...duellWege, ...weitereWege],
     unvollstaendigeParteien,
   }
 }

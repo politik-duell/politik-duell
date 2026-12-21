@@ -26,15 +26,13 @@ Hochrisiko-KI-System nach Anhang III ist. Datenschutz: `docs/datenschutz-folgena
 ## 2. Verbotene Praktiken (Art. 5)
 
 Keine. Insbesondere keine unterschwellige oder manipulative Beeinflussung (Art. 5 Abs. 1 lit. a/b): Die
-Methode ist offen, alle Parteien werden nach denselben Kriterien eingeordnet, und die KI trifft keine
-politischen Wertungen und wählt keine Lösungswege aus.
+Methode ist offen, alle Parteien werden nach denselben Kriterien bewertet, und die KI vergibt keine Punkte.
 
 ## 3. Hochrisiko? Anhang III Nr. 8 lit. b
 
 Anhang III Nr. 8 lit. b erfasst KI-Systeme, die *bestimmungsgemäß verwendet werden sollen, um das Ergebnis
 einer Wahl oder das Wahlverhalten natürlicher Personen zu beeinflussen*. Das Spiel vergleicht
-Lösungsvorschläge von Parteien (seit Dezember 2026 ohne Punkte oder automatische Sieger,
-`docs/plan-neuausrichtung.md`); die Frage muss dennoch geprüft werden.
+Lösungsvorschläge von Parteien und zeigt einen Gesamtsieger; die Frage muss daher geprüft werden.
 
 **Einschätzung: kein Hochrisiko-KI-System.**
 
@@ -44,20 +42,20 @@ Lösungsvorschläge von Parteien (seit Dezember 2026 ohne Punkte oder automatisc
 2. **Ausnahme nach Art. 6 Abs. 3** – selbst wenn man das Gesamtangebot Nr. 8 lit. b zuordnete:
    - **lit. a – eng gefasste Verfahrensaufgabe:** Die KI klassifiziert Eingaben in feste Kategorien und
      wählt aus einem festen Katalog; sie erzeugt keine eigenen Bewertungen von Parteien.
-   - **lit. d – vorbereitende Aufgabe:** Das Ergebnis der KI ist nur ein Vorschlag. Verglichen wird erst,
+   - **lit. d – vorbereitende Aufgabe:** Das Ergebnis der KI ist nur ein Vorschlag. Gewertet wird erst,
      was die Person bestätigt (Vorauswahl nur bei Sicherheit, immer „Nichts davon passt“,
-     `docs/konzept.md`). Die Auswahl der Lösungswege übernimmt deterministischer, punktefreier Code aus
-     der kuratierten Datenbank (`src/logic/auswahl.ts`, bei Gleichstand faires Zufallslos) – ohne KI.
+     `docs/plan-zuordnung.md`). Die Punkte berechnet deterministischer Code aus der kuratierten Datenbank
+     (`src/logic/bewertung.ts`) – ohne KI.
    - Kein Profiling natürlicher Personen (Art. 6 Abs. 3 Unterabs. 3): keine Konten, keine Kennungen, keine
      Speicherung von Runden oder Eingaben; die Einordnung betrifft eine Äußerung, nicht die Person.
      Themenvorschläge laufen ganz ohne KI.
 3. **Kein erhebliches Risiko** für Grundrechte oder Wahlen: Gleiche Kriterien für alle Parteien, Belege
-   aus der Datenbank (die KI erfindet keine Quellen), offene Methode und Daten (CC BY 4.0), keine Punkte
-   oder automatischen Sieger – die Spielenden bilden sich selbst ein Urteil.
+   aus der Datenbank (die KI erfindet keine Quellen), offene Methode und Daten (CC BY 4.0), Punkte
+   nachvollziehbar.
 
 **Bedingungen, unter denen die Einschätzung neu zu prüfen ist:**
 
-- Die KI wählt Lösungswege oder Belege aus, vergibt Punkte oder bewertet Parteien direkt.
+- Die KI vergibt oder verändert Punkte, wählt Belege oder bewertet Parteien direkt.
 - Bestätigung durch die Person entfällt.
 - Ergebnisse werden personalisiert (Profil, Empfehlung „wähle X“) oder gezielt vor Wahlen an bestimmte
   Gruppen ausgespielt.

@@ -1,6 +1,6 @@
 # Plan: Nebenwirkungen – Folgen einer Maßnahme über das Thema hinaus
 
-> **Historischer Plan (Hinweis Stand 16. 12. 2026):** Nebenwirkungen sind umgesetzt; seit [`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md) erscheinen sie in der aufklappbaren sachlichen Einordnung ohne Punkte im gesamten Spiel. **Aktuelle Regeln:** [`docs/methode.md`](methode.md) und [`daten/README.md#aktueller-bestand`](../daten/README.md#aktueller-bestand).
+> **Historischer Plan (Hinweis Stand 16. 12. 2026):** Nebenwirkungen sind umgesetzt; seit [`docs/plan-neuausrichtung.md`](plan-neuausrichtung.md) erscheinen sie in der aufklappbaren sachlichen Einordnung; sie ändern weiterhin keine Punkte. **Aktuelle Regeln:** [`docs/methode.md`](methode.md) und [`daten/README.md#aktueller-bestand`](../daten/README.md#aktueller-bestand).
 
 Stand: 22. 10. 2026 · Umgesetzt: Datenformat und Prüfung, Migration, Seed, Anzeige in Auflösung und Forderungskarte, Skill `/nebenwirkungen-erfassen`. Pilot Energiepreise: 7 von 22 Lösungswegen (siehe unten).
 

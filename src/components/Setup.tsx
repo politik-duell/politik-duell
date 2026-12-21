@@ -145,7 +145,7 @@ function Leitfaden() {
         <li>Lass die andere Person ihr Problem in eigenen Worten nennen und frag nach, was sie selbst erlebt hat.</li>
         <li>Nimm das Problem ernst, auch wenn du die Lösung ihrer Partei nicht teilst.</li>
         <li>Schaut euch die Belege gemeinsam an: Zitat, Seite im Programm, Studie. Fehler gern melden.</li>
-        <li>Kein Triumph, kein Punktestand: Die Einordnung hilft beim Vergleichen, ist aber kein Urteil über Menschen.</li>
+        <li>Kein Triumph bei einem Punkt: Die Wertung ist eine Einschätzung, kein Urteil über Menschen.</li>
         <li>Am Ende zählt das Gespräch: Was hat euch überrascht, wo seht ihr dasselbe Problem?</li>
       </ul>
     </details>

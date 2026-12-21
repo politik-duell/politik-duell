@@ -9,6 +9,7 @@ import {
   type FehlendeAbdeckung,
   type ParteienDuellAuswahl,
 } from './logic/auswahl'
+import { besteParteien, bewertePartei, rundenpunkte, werteRunde, type Ebenen, type ParteiErgebnis } from './logic/bewertung'
 import { forderungskarte } from './logic/forderung'
 import { haltungskarte } from './logic/haltung'
 
@@ -77,34 +78,54 @@ export function rundeAbschliessen(zustand: SpielZustand, ergebnis: RundenErgebni
 }
 
 /**
- * Speichert die Zwei-Personen-Einschätzung für das zuletzt aufgelöste Thema.
- * Im Blind-Duell wird automatisch aufgelöst, sobald beide Personen gewählt haben.
+ * Tipp einer Person im Blind-Duell: welche Partei hinter Weg A und Weg B steckt (Partei-ID oder null = kein Tipp).
+ * Bei nur einem gezogenen Weg zählt nur der erste Eintrag.
  */
-export function einschaetzungAktualisieren(zustand: SpielZustand, neu: RundenEinschaetzung): SpielZustand {
-  if (!zustand.runden.length) return zustand
-  return {
-    ...zustand,
-    runden: zustand.runden.map((r, i) => {
-      if (i !== zustand.runden.length - 1) return r
-      const beideGewaehlt = neu[0] !== null && neu[1] !== null
-      return {
-        ...r,
-        eigeneEinschaetzung: neu,
-        ...(r.modus === 'blind' && beideGewaehlt ? { blindAufgeloest: true } : {}),
-      }
-    }),
-  }
+export type BlindTipp = [number | null, number | null]
+
+/** Richtige Tipps einer Person: Ein Tipp stimmt, wenn die Partei den Weg im Programm hat (auch bei gemeinsamen Wegen). */
+export function tippTreffer(runde: Pick<RundenErgebnis, 'blindAuswahl'>, tipp: BlindTipp | null | undefined): number {
+  const wege = runde.blindAuswahl?.duellWege ?? []
+  if (!tipp) return 0
+  return wege.reduce(
+    (summe, weg, i) => summe + (tipp[i] !== null && weg.beitraege.some((b) => b.partei.id === tipp[i]) ? 1 : 0),
+    0,
+  )
 }
 
-/** Deckt im Blind-Duell die Parteien hinter den Wegen/Positionen auf (z. B. auch ohne eigene Einschätzung). */
-export function blindAufloesen(zustand: SpielZustand): SpielZustand {
+/**
+ * Punkte der beiden Wege im Blind-Duell (Summe über die bestätigten Ursachen) und welcher Weg vorne liegt –
+ * nach derselben Regel wie im Parteien-Duell (höchstens 10 % Abstand = gleichauf). Bei nur einem Weg: kein Vergleich.
+ */
+export function blindWegWertung(runde: Pick<RundenErgebnis, 'blindAuswahl'>): {
+  punkte: number[]
+  vorne: [boolean, boolean]
+} | null {
+  const wege = runde.blindAuswahl?.duellWege ?? []
+  if (wege.length === 0) return null
+  const punkte = wege.map((w) => w.punkteSumme)
+  if (wege.length < 2) return { punkte, vorne: [false, false] }
+  const [a, b] = rundenpunkte(punkte[0], punkte[1])
+  return { punkte, vorne: [a === 1, b === 1] }
+}
+
+/**
+ * Deckt im Blind-Duell die Parteien hinter den Wegen auf und wertet die Tipps beider Personen aus:
+ * je richtigem Tipp ein Punkt. Ohne Tipps (Haltung, Forderung oder „Ohne Tipps auflösen“) gibt es keine Punkte.
+ */
+export function blindAufloesen(zustand: SpielZustand, tipps?: [BlindTipp, BlindTipp]): SpielZustand {
   if (!zustand.runden.length) return zustand
   return {
     ...zustand,
     runden: zustand.runden.map((r, i) => {
       if (i !== zustand.runden.length - 1 || r.modus !== 'blind' || r.blindAufgeloest) return r
-      // Eine einzelne Stimme bleibt auch beim Überspringen geheim.
-      return { ...r, blindAufgeloest: true, eigeneEinschaetzung: [null, null] }
+      if (!tipps || (r.art ?? 'problem') !== 'problem') return { ...r, blindAufgeloest: true }
+      return {
+        ...r,
+        blindAufgeloest: true,
+        tipps,
+        punkte: [tippTreffer(r, tipps[0]), tippTreffer(r, tipps[1])],
+      }
     }),
   }
 }
@@ -122,28 +143,6 @@ export function spielBeenden(zustand: SpielZustand): SpielZustand {
 /** Neustart oder Rückweg zur Startseite: setzt Parteien, Bundesland, Eingaben und Entscheidungen vollständig zurück. */
 export function spielZuruecksetzen(ziel: SpielPhase = 'setup', modus: SpielModus = 'parteien'): SpielZustand {
   return anfangsZustand(ziel, modus)
-}
-
-/** Eigene Einschätzung einer Person zu den gegenübergestellten Lösungswegen oder Streitfragen (ohne Punkte oder Automatik). */
-export type EinschaetzungWahl = 'a' | 'b' | 'beide' | 'keiner' | 'unsicher'
-
-/** Unabhängige Einschätzungen von Spieler:in A und Spieler:in B zu einer Runde (jeweils optional). */
-export type RundenEinschaetzung = [EinschaetzungWahl | null, EinschaetzungWahl | null]
-
-export interface EinschaetzungOptionen {
-  a?: string
-  b?: string
-  /** Eigene Beschriftung für `beide` (Standard: „Beide überzeugen“). */
-  beide?: string
-  /** Eigene Beschriftung für `keiner`; `null` blendet die Option aus (z. B. bei Haltungen). */
-  keiner?: string | null
-  /** Eigene Beschriftung für `unsicher` (Standard: „Unsicher“). */
-  unsicher?: string
-}
-
-export interface EinschaetzungOption {
-  wert: EinschaetzungWahl
-  label: string
 }
 
 export interface RundenErgebnis {
@@ -181,22 +180,41 @@ export interface RundenErgebnis {
   haltung?: { haltung_id: number }
   /** Haltungs- und Forderungskarten, die in diesem Thema erschienen sind (Endbildschirm „Worüber ihr gesprochen habt“). */
   karten?: Karte[]
-  /** Punktefreie, faire Auswahl der Lösungswege für beide Parteien, Gemeinsamkeiten und andere Parteien (#164). */
+  /** Auswahl der Lösungswege für beide Parteien (nach Punkten), Gemeinsamkeiten und andere Parteien (#164). */
   auswahl: ParteienDuellAuswahl | null
-  /** Punktefreie, faire Auswahl der Lösungswege aus dem gesamten Parteienkatalog im Blind-Duell (#165). */
+  /** Auswahl der Lösungswege aus dem gesamten Parteienkatalog im Blind-Duell (#165). */
   blindAuswahl?: BlindDuellAuswahl | null
-  /** Im Blind-Duell: false vor der Auflösung (strikt ohne Parteien), true sobald beide gewählt oder aufgelöst haben. */
+  /** Im Blind-Duell: false vor der Auflösung (strikt ohne Parteien), true nach den Tipps oder „Ohne Tipps auflösen“. */
   blindAufgeloest?: boolean
   /** Andere Parteien mit unvollständigen Programmdaten zu den bestätigten Ursachen (transparente Anzeige). */
   unvollstaendigeAndere: { partei: Partei; fehlend: FehlendeAbdeckung[] }[]
-  /** Unabhängige eigene Einschätzung von Spieler:in A und Spieler:in B (optional, nicht blockierend). */
-  eigeneEinschaetzung: RundenEinschaetzung
+  /** Wertung beider Parteien im Parteien-Duell (Punkte je Ursache, Treffer, Abdeckung); sonst null. */
+  ergebnisse: [ParteiErgebnis, ParteiErgebnis] | null
+  /**
+   * Spielpunkte dieser Runde für A und B: im Parteien-Duell 1 für die Partei mit der wirksameren Lösung
+   * (gleichauf: beide), im Blind-Duell je richtigem Tipp ein Punkt. Ohne Wertung [0, 0].
+   */
+  punkte: [number, number]
+  /** Parteien mit der insgesamt besten Lösung (alle Parteien, für die das Thema erfasst ist) – nur Parteien-Duell. */
+  beste: ParteiErgebnis[]
+  /** Tipps von Spieler:in A und B im Blind-Duell (nach der Auflösung). */
+  tipps?: [BlindTipp, BlindTipp]
 }
 
 /** Ausschnitt aus `Daten`, den `erstelleRundenErgebnis` benötigt (passt direkt zu `Daten`). */
 export interface RundenDaten extends AuswahlDaten {
   themen: Thema[]
 }
+
+/** Zuständigkeiten für die Wertung (wie `ebenenFuer` in data/quelle.ts, hier ohne vollständige `Daten`). */
+const ebenenFuer = (d: RundenDaten, land: string | null): Ebenen => ({
+  land,
+  ursachen: d.ursachen,
+  landesprogramme: d.landesprogramme,
+})
+
+/** Felder ohne Wertung (ungeprüft, Forderung, Haltung, Blind-Duell vor den Tipps). */
+const OHNE_WERTUNG = { ergebnisse: null, punkte: [0, 0] as [number, number], beste: [] as ParteiErgebnis[] }
 
 /**
  * Bundesland für den Überblick über andere Parteien („Weitere Lösungswege / Andere Parteien“): nur, wenn beide Seiten
@@ -207,8 +225,9 @@ export function vergleichsSeite([a, b]: [Spieler, Spieler]): Seite {
 }
 
 /**
- * Erstellt das Runden-Ergebnis vollständig punkte- und siegerfrei auf Basis der fairen Auswahlregel (#164).
- * Interne `wirksamkeit`-/`umsetzbarkeit`-Werte beeinflussen weder Vorauswahl noch Reihenfolge oder Empfehlungen.
+ * Erstellt das Runden-Ergebnis im Parteien-Duell: Punkte beider Parteien aus der kuratierten Datenbank
+ * (bewertung.ts – dieselbe Rechnung wie in der Edge Function), Rundensieger, beste Lösung aller Parteien und die
+ * Lösungswege für die Anzeige (#164). Jede Partei wird mit dem Bundesland ihrer Seite gewertet.
  */
 export function erstelleRundenErgebnis(
   analyse: AnalyseAntwort,
@@ -238,9 +257,14 @@ export function erstelleRundenErgebnis(
       einschaetzung: analyse.einschaetzung ?? null,
       auswahl: null,
       unvollstaendigeAndere: [],
-      eigeneEinschaetzung: [null, null],
+      ...OHNE_WERTUNG,
     }
   }
+
+  const ergebnisse = spieler.map((s) =>
+    bewertePartei(s.partei, thema.id, analyse.ursachen_ids, null, daten.massnahmen, daten.abdeckung, ebenenFuer(daten, s.land)),
+  ) as [ParteiErgebnis, ParteiErgebnis]
+  const wertung = werteRunde(ergebnisse[0], ergebnisse[1])
 
   const auswahl = waehleParteienDuell(
     daten,
@@ -253,11 +277,21 @@ export function erstelleRundenErgebnis(
     optionen?.auswahlOptionen,
   )
 
-  const status = auswahl.seiten.every((s) => s.abdeckungStatus === 'vollstaendig') ? 'vollstaendig' : 'unvollstaendig'
+  // Gewertet wird nur, wenn beide Programme erfasst sind – fehlende Daten kosten keine Partei einen Punkt.
+  const status = wertung.status === 'gewertet' ? 'vollstaendig' : 'unvollstaendig'
   const andereParteiIds = daten.parteien
     .map((p) => p.id)
     .filter((id) => id !== spieler[0].partei.id && id !== spieler[1].partei.id)
   const { land } = vergleichsSeite(spieler)
+  const beste = besteParteien(
+    daten.parteien,
+    thema.id,
+    analyse.ursachen_ids,
+    null,
+    daten.massnahmen,
+    daten.abdeckung,
+    ebenenFuer(daten, land),
+  )
   const unvollstaendigeAndere = andereParteiIds.length
     ? waehleBlindDuell(
         daten,
@@ -280,14 +314,16 @@ export function erstelleRundenErgebnis(
     einschaetzung: null,
     auswahl,
     unvollstaendigeAndere,
-    eigeneEinschaetzung: [null, null],
+    ergebnisse,
+    punkte: wertung.punkte,
+    beste,
   }
 }
 
 /**
- * Erstellt das Runden-Ergebnis im Blind-Duell (#165): zieht bis zu zwei unterschiedliche Lösungswege aus dem
- * gesamten Parteienkatalog nach der fairen Auswahlregel (#164) und startet strikt verdeckt (`blindAufgeloest: false`),
- * sobald mindestens ein passender Weg vorliegt.
+ * Erstellt das Runden-Ergebnis im Blind-Duell (#165): zieht die zwei Lösungswege mit den meisten Punkten aus dem
+ * gesamten Parteienkatalog (in zufälliger Reihenfolge als Weg A und B) und startet strikt verdeckt
+ * (`blindAufgeloest: false`), sobald mindestens ein passender Weg vorliegt. Punkte gibt es erst für die Tipps.
  */
 export function erstelleBlindRundenErgebnis(
   analyse: AnalyseAntwort,
@@ -319,7 +355,7 @@ export function erstelleBlindRundenErgebnis(
       blindAuswahl: null,
       blindAufgeloest: true,
       unvollstaendigeAndere: [],
-      eigeneEinschaetzung: [null, null],
+      ...OHNE_WERTUNG,
     }
   }
 
@@ -353,13 +389,13 @@ export function erstelleBlindRundenErgebnis(
     blindAuswahl,
     blindAufgeloest: blindAuswahl.duellWege.length === 0,
     unvollstaendigeAndere: blindAuswahl.unvollstaendigeParteien,
-    eigeneEinschaetzung: [null, null],
+    ...OHNE_WERTUNG,
   }
 }
 
 /**
  * Erstellt ein eigenständiges Einzelduell-Ergebnis für eine erkannte Forderung (`instrument_id`),
- * das direkt in der Auflösung mit Forderungskarte (im Blind-Duell erst nach verdeckter Einschätzung),
+ * das direkt in der Auflösung mit Forderungskarte (im Blind-Duell erst nach „Parteien aufdecken“), ohne Punkte,
  * „Neues Thema“ und „Beenden“ abgeschlossen werden kann (#161, #165).
  */
 export function erstelleForderungsErgebnis(
@@ -402,14 +438,14 @@ export function erstelleForderungsErgebnis(
     einschaetzung: null,
     auswahl: null,
     unvollstaendigeAndere: [],
-    eigeneEinschaetzung: [null, null],
+    ...OHNE_WERTUNG,
   }
 }
 
 /**
  * Erstellt ein eigenständiges Einzelduell-Ergebnis für eine erkannte Haltung (`haltung_id`),
  * das direkt in der Auflösung mit Haltungskarte (im Blind-Duell zunächst mit parteineutralen Argumenten
- * aus `zielkonflikte` und verdeckter Abstimmung), „Neues Thema“ und „Beenden“ abgeschlossen werden kann (#161, #165).
+ * aus `zielkonflikte`), ohne Punkte, „Neues Thema“ und „Beenden“ abgeschlossen werden kann (#161, #165).
  */
 export function erstelleHaltungsErgebnis(
   haltungId: number,
@@ -442,114 +478,8 @@ export function erstelleHaltungsErgebnis(
     einschaetzung: null,
     auswahl: null,
     unvollstaendigeAndere: [],
-    eigeneEinschaetzung: [null, null],
+    ...OHNE_WERTUNG,
   }
-}
-
-/**
- * Baut die wählbaren Optionen für die eigene Einschätzung – ohne Vorauswahl und ohne Empfehlung.
- * Wenn beide Seiten einen Lösungsweg haben: Weg 1 / Weg 2 / Beide überzeugen / Keiner überzeugt / Unsicher.
- * Wenn nur eine Seite einen Lösungsweg hat: dieser Weg / Überzeugt mich nicht / Unsicher.
- * Bei Haltungen im Blind-Duell (`keiner: null`): Ja / Nein / Beides nachvollziehbar / Unsicher.
- */
-export function einschaetzungOptionen(optionen: EinschaetzungOptionen): EinschaetzungOption[] {
-  const { a, b } = optionen
-  const beideLabel = optionen.beide ?? 'Beide überzeugen'
-  const unsicherLabel = optionen.unsicher ?? 'Unsicher'
-  if (a && b) {
-    return [
-      { wert: 'a', label: a },
-      { wert: 'b', label: b },
-      { wert: 'beide', label: beideLabel },
-      ...(optionen.keiner === null ? [] : [{ wert: 'keiner' as const, label: optionen.keiner ?? 'Keiner überzeugt' }]),
-      { wert: 'unsicher', label: unsicherLabel },
-    ]
-  }
-  if (a) {
-    return [
-      { wert: 'a', label: a },
-      ...(optionen.keiner === null ? [] : [{ wert: 'keiner' as const, label: optionen.keiner ?? 'Überzeugt mich nicht' }]),
-      { wert: 'unsicher', label: unsicherLabel },
-    ]
-  }
-  if (b) {
-    return [
-      { wert: 'b', label: b },
-      ...(optionen.keiner === null ? [] : [{ wert: 'keiner' as const, label: optionen.keiner ?? 'Überzeugt mich nicht' }]),
-      { wert: 'unsicher', label: unsicherLabel },
-    ]
-  }
-  return []
-}
-
-/** Lesbare Bezeichnung einer getroffenen Einschätzung (für Auflösung und Zusammenfassung). */
-export function einschaetzungText(wahl: EinschaetzungWahl, optionen: EinschaetzungOptionen): string {
-  const gefunden = einschaetzungOptionen(optionen).find((o) => o.wert === wahl)
-  if (gefunden) return gefunden.label
-  switch (wahl) {
-    case 'a':
-      return optionen.a ?? 'Weg 1'
-    case 'b':
-      return optionen.b ?? 'Weg 2'
-    case 'beide':
-      return optionen.beide ?? 'Beide überzeugen'
-    case 'keiner':
-      return optionen.keiner ?? 'Keiner überzeugt'
-    case 'unsicher':
-      return optionen.unsicher ?? 'Unsicher'
-  }
-}
-
-/** Beschriftungen der beiden Seiten für die eigene Einschätzung im Parteien-Duell. */
-export function parteiOptionen(auswahl: ParteienDuellAuswahl | null): EinschaetzungOptionen {
-  if (!auswahl) return {}
-  const [a, b] = auswahl.seiten
-  if (a.hauptweg && b.hauptweg) {
-    return {
-      a: `Weg 1 (${a.partei.kurzname})`,
-      b: `Weg 2 (${b.partei.kurzname})`,
-    }
-  }
-  return {
-    ...(a.hauptweg ? { a: `Weg von ${a.partei.kurzname}` } : {}),
-    ...(b.hauptweg ? { b: `Weg von ${b.partei.kurzname}` } : {}),
-  }
-}
-
-/** Neutrale Beschriftungen für die eigene Einschätzung im Blind-Duell (strikt ohne Parteinamen). */
-export function blindOptionen(auswahl: BlindDuellAuswahl | null | undefined): EinschaetzungOptionen {
-  if (!auswahl || auswahl.duellWege.length === 0) return {}
-  if (auswahl.duellWege.length >= 2) {
-    return { a: 'Weg A', b: 'Weg B' }
-  }
-  return { a: 'Dieser Weg überzeugt mich' }
-}
-
-/** Neutrale Beschriftungen für eine einzelne Forderung im Blind-Duell. */
-export function blindForderungOptionen(): EinschaetzungOptionen {
-  return { a: 'Überzeugt mich', keiner: 'Überzeugt mich nicht' }
-}
-
-/** Neutrale Abstimmungsoptionen für reine Haltungen im Blind-Duell (Ja / Nein / Beides nachvollziehbar / Unsicher). */
-export function haltungOptionen(): EinschaetzungOptionen {
-  return {
-    a: 'Ja',
-    b: 'Nein',
-    beide: 'Beides nachvollziehbar',
-    keiner: null,
-    unsicher: 'Unsicher',
-  }
-}
-
-/** Ermittelt die passenden Einschätzungs-Optionen für beliebige Runden (Parteien-Duell oder Blind-Duell). */
-export function rundeOptionen(runde: RundenErgebnis): EinschaetzungOptionen {
-  if (runde.modus === 'blind') {
-    const art = runde.art ?? 'problem'
-    if (art === 'haltung') return haltungOptionen()
-    if (art === 'forderung') return runde.forderung ? blindForderungOptionen() : {}
-    return blindOptionen(runde.blindAuswahl)
-  }
-  return parteiOptionen(runde.auswahl)
 }
 
 /**
@@ -577,8 +507,9 @@ export const besprocheneThemen = (runden: RundenErgebnis[]): string[] => [
 ]
 
 /**
- * Text zum Teilen: die besprochenen Themen und eine Einladung – ohne Parteien, Punkte, Sieger,
- * eigene Einschätzungen, Haltungen (Art. 9 DSGVO) oder Eingaben. Funktioniert für 1 Thema ebenso wie für > 5.
+ * Text zum Teilen: die besprochenen Themen und eine Einladung – ohne Parteien, Punkte, Tipps,
+ * Haltungen (Art. 9 DSGVO) oder Eingaben, damit er sich nicht als Parteien-Punktestand verbreiten lässt.
+ * Funktioniert für 1 Thema ebenso wie für > 5.
  */
 export function teilenText(runden: RundenErgebnis[], kiHinweis: string | null): string {
   const themen = besprocheneThemen(runden)
@@ -595,10 +526,19 @@ export function teilenText(runden: RundenErgebnis[], kiHinweis: string | null): 
           : `${runden.length} Alltagsprobleme`
   return (
     `Wir haben im Politik-Duell ${anzahl} verglichen${themen.length ? `: ${themen.join(', ')}` : ''}. ` +
-    'Welcher Lösungsweg überzeugt euch – mit Beleg? Spielt es selbst.' +
+    'Welche Partei hat dafür die wirksamste Lösung – mit Beleg? Spielt es selbst.' +
     (kiHinweis ? ` (Testphase – ${kiHinweis}.)` : '')
   )
 }
+
+/** Gesamtstand: Summe der Spielpunkte aller Runden für A und B (offene Spieldauer, #161). */
+export function gesamtpunkte(runden: RundenErgebnis[]): [number, number] {
+  return runden.reduce<[number, number]>((s, r) => [s[0] + (r.punkte?.[0] ?? 0), s[1] + (r.punkte?.[1] ?? 0)], [0, 0])
+}
+
+/** Runden, die in den Gesamtstand eingehen (Parteien-Duell: gewertet; Blind-Duell: mit Tipps aufgelöst). */
+export const gewerteteRunden = (runden: RundenErgebnis[]): RundenErgebnis[] =>
+  runden.filter((r) => (r.modus === 'blind' ? Boolean(r.tipps) : r.ergebnisse !== null && r.status === 'vollstaendig'))
 
 /** Für Textvergleiche: Leerraum zusammenfassen, Satzzeichen am Ende weglassen. */
 const vergleichsText = (s: string) => s.trim().replace(/\s+/g, ' ').replace(/[.!?…]+$/, '')

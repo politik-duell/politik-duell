@@ -11,18 +11,16 @@ import {
 } from '../data/katalog'
 import { DatenKontext } from '../data/kontext'
 import { analyseAnfrageBody, BLIND_PARTEIEN_FALLBACK, MOCK_DATEN, type Daten } from '../data/quelle'
-import type { AnalyseAntwort, Massnahme, Partei } from '../data/types'
+import type { AnalyseAntwort, Partei } from '../data/types'
 import {
   aktivesLand,
   blindAufloesen,
-  blindOptionen,
-  einschaetzungAktualisieren,
-  einschaetzungOptionen,
+  blindWegWertung,
   erstelleBlindRundenErgebnis,
   erstelleForderungsErgebnis,
   erstelleHaltungsErgebnis,
   erstelleRundenErgebnis,
-  haltungOptionen,
+  gesamtpunkte,
   landAktualisieren,
   naechstesThema,
   rundeAbschliessen,
@@ -30,7 +28,9 @@ import {
   spielStarten,
   spielZuruecksetzen,
   teilenText,
-  type RundenEinschaetzung,
+  tippTreffer,
+  type BlindTipp,
+  type RundenErgebnis,
   type SpielZustand,
   type Spieler,
 } from '../spiel'
@@ -56,8 +56,19 @@ const beispielAnalyse = (ueber: Partial<AnalyseAntwort> = {}): AnalyseAntwort =>
   ...ueber,
 })
 
+/**
+ * Tipp-Auswahl entfernen: Sie listet alle Parteien in fester Reihenfolge – gleich für jeden Weg, verrät also nichts.
+ * (Geprüft in „listet in der Tipp-Auswahl alle Parteien gleich“.)
+ */
+const ohneTippAuswahl = (html: string) => html.replace(/<section class="blind-tipps"[\s\S]*?<\/section>/g, '')
+
+/** Richtige Tipps für eine Runde: je Weg die erste Partei dahinter. */
+const richtigeTipps = (runde: RundenErgebnis): BlindTipp =>
+  [0, 1].map((i) => runde.blindAuswahl?.duellWege[i]?.beitraege[0].partei.id ?? null) as BlindTipp
+
 /** Prüft streng, dass im gesamten gerenderten HTML (Text + Attribute) keinerlei Partei-Hinweis vorkommt. */
-function erwarteOhneParteiLeaks(html: string, parteien: readonly Partei[], programUrls: readonly string[] = []) {
+function erwarteOhneParteiLeaks(roh: string, parteien: readonly Partei[], programUrls: readonly string[] = []) {
+  const html = ohneTippAuswahl(roh)
   expect(html).not.toContain('--partei')
   expect(html).not.toContain('weg-belege')
   expect(html).not.toContain('beleg-zitat')
@@ -154,7 +165,7 @@ describe('Moduswahl und Spielablauf für beide Modi (#165)', () => {
     expect(aktivesLand(zustand)).toBe('ST')
 
     // Kopfleiste zeigt Blind-Duell ohne Parteien.
-    const kopfHtml = renderMitDaten(<Punktestand modus={zustand.modus} spieler={zustand.spieler} aktuelleRunde={1} />)
+    const kopfHtml = renderMitDaten(<Punktestand modus={zustand.modus} spieler={zustand.spieler} runden={zustand.runden} aktuelleRunde={1} />)
     expect(kopfHtml).toContain('Blind-Duell')
     expect(kopfHtml).toContain('Thema 1')
     erwarteOhneParteiLeaks(kopfHtml, MOCK_DATEN.parteien)
@@ -179,7 +190,7 @@ describe('Moduswahl und Spielablauf für beide Modi (#165)', () => {
     expect(rundeHtml).toContain('Zufallsbeispiel')
     erwarteOhneParteiLeaks(rundeHtml, datenMitLand.parteien)
 
-    // Thema 1 abschließen, abstimmen, nächstes Thema starten -> Modus & Bundesland bleiben erhalten.
+    // Thema 1 abschließen, tippen, nächstes Thema starten -> Modus & Bundesland bleiben erhalten.
     const r1 = erstelleBlindRundenErgebnis(beispielAnalyse(), 1, aktivesLand(zustand), datenMitLand, {
       auswahlOptionen: { seed: 'flow-blind-1' },
     })
@@ -187,11 +198,11 @@ describe('Moduswahl und Spielablauf für beide Modi (#165)', () => {
     expect(zustand.phase).toBe('aufloesung')
     expect(zustand.runden[0].blindAufgeloest).toBe(false)
 
-    zustand = einschaetzungAktualisieren(zustand, ['a', null])
-    expect(zustand.runden[0].blindAufgeloest).toBe(false)
-
-    zustand = einschaetzungAktualisieren(zustand, ['a', 'b'])
+    // A tippt richtig, B tippt nicht.
+    zustand = blindAufloesen(zustand, [richtigeTipps(r1), [null, null]])
     expect(zustand.runden[0].blindAufgeloest).toBe(true)
+    expect(zustand.runden[0].punkte[0]).toBe(r1.blindAuswahl!.duellWege.length)
+    expect(zustand.runden[0].punkte[1]).toBe(0)
 
     zustand = naechstesThema(zustand)
     expect(zustand.phase).toBe('runde')
@@ -204,7 +215,7 @@ describe('Moduswahl und Spielablauf für beide Modi (#165)', () => {
       auswahlOptionen: { seed: 'flow-blind-2' },
     })
     zustand = rundeAbschliessen(zustand, r2)
-    zustand = einschaetzungAktualisieren(zustand, ['beide', 'beide'])
+    zustand = blindAufloesen(zustand, [richtigeTipps(r2), richtigeTipps(r2)])
     zustand = spielBeenden(zustand)
     expect(zustand.phase).toBe('ende')
     expect(zustand.runden).toHaveLength(2)
@@ -218,13 +229,15 @@ describe('Moduswahl und Spielablauf für beide Modi (#165)', () => {
     expect(endeHtml).toContain('Alle Themen (2)')
     expect(endeHtml).toContain('Weg A')
     expect(endeHtml).toContain('Weg B')
-    expect(endeHtml).toContain('Beide überzeugen')
+    expect(endeHtml).toContain('richtige Tipps')
+    const [pa, pb] = gesamtpunkte(zustand.runden)
+    expect(endeHtml).toContain(`A ${pa} : ${pb} B`)
 
-    // Teilen-Text ohne Parteien, ohne Punkte und ohne persönliche Einschätzungen.
+    // Teilen-Text ohne Parteien, ohne Punkte und ohne Tipps.
     const teilen = teilenText(zustand.runden, null)
     expect(teilen).toContain('2 Alltagsprobleme verglichen')
     for (const p of MOCK_DATEN.parteien) expect(teilen).not.toContain(p.kurzname)
-    expect(teilen).not.toMatch(/Weg A|Weg B|Beide überzeugen|Punkte/i)
+    expect(teilen).not.toMatch(/Weg A|Weg B|Tipp|Punkte/i)
 
     // Neustart setzt Modus, Bundesland und Runden vollständig zurück.
     const reset = spielZuruecksetzen('start')
@@ -241,9 +254,12 @@ describe('Moduswahl und Spielablauf für beide Modi (#165)', () => {
     const r1 = erstelleRundenErgebnis(beispielAnalyse(), 1, spieler, MOCK_DATEN, { auswahlOptionen: { seed: 'partei-1' } })
     zustand = rundeAbschliessen(zustand, r1)
     const html = renderMitDaten(
-      <Aufloesung runde={zustand.runden[0]} spieler={spieler} onEinschaetzung={() => {}} onNeuesThema={() => {}} onBeenden={() => {}} />,
+      <Aufloesung runde={zustand.runden[0]} spieler={spieler} onNeuesThema={() => {}} onBeenden={() => {}} />,
     )
     expect(html).toContain(spieler[0].partei.kurzname)
+    // Punkte und Rundensieger sind zurück.
+    expect(html).toContain('duell-summe')
+    expect(html).toMatch(/Runde für|Gleichstand|Fast gleich|Niemand gewinnt|Keine Wertung/)
     expect(html).toContain(spieler[1].partei.kurzname)
     expect(html).toContain('Neues Thema')
 
@@ -273,7 +289,7 @@ describe('Moduswahl und Spielablauf für beide Modi (#165)', () => {
 // 2. Strikte Leak-Freiheit, verdeckte Abstimmung & vollständige Auflösung
 // ---------------------------------------------------------------------------
 
-describe('Blind-Duell bei Problemen: Leak-Freiheit, verdeckte Wahl & Auflösung (#165)', () => {
+describe('Blind-Duell bei Problemen: Leak-Freiheit, Tipps & Auflösung mit Punkten (#165)', () => {
   it('verrät vor der Auflösung keinerlei Partei-Merkmale und erlaubt nur neutrale Fachdetails (Mock & 02-miete.json)', () => {
     const mieteDaten = ladeMieteDaten()
     const analyse = beispielAnalyse({ thema_id: 2, ursachen_ids: [201, 202] })
@@ -291,7 +307,6 @@ describe('Blind-Duell bei Problemen: Leak-Freiheit, verdeckte Wahl & Auflösung 
       <Aufloesung
         runde={runde}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
@@ -303,57 +318,29 @@ describe('Blind-Duell bei Problemen: Leak-Freiheit, verdeckte Wahl & Auflösung 
     expect(htmlVorher).toContain('Weg A')
     expect(htmlVorher).toContain('Weg B')
     expect(htmlVorher).toContain('Fachliche Einordnung')
-    expect(htmlVorher).toContain('Wirksamkeit')
-    expect(htmlVorher).toContain('Umsetzbarkeit')
-    expect(htmlVorher).toContain('Beide überzeugen')
-    expect(htmlVorher).toContain('Keiner überzeugt')
-    expect(htmlVorher).toContain('Unsicher')
+    expect(htmlVorher).toContain('Wer steckt dahinter?')
+    expect(htmlVorher).toContain('Ohne Tipps auflösen')
+    // Punkte und Bewertungsstufen kommen erst mit der Auflösung.
+    expect(htmlVorher).not.toContain('weg-punkte')
+    expect(htmlVorher).not.toContain('weg-einschaetzungen')
 
     // Null Leak: kein Parteiname, keine Farbe, kein Programmlink, kein Zitat, keine Forderungskarte, keine weiteren Parteien!
     const alleProgrammUrls = mieteDaten.massnahmen.map((m) => m.beleg_programm_url)
     erwarteOhneParteiLeaks(htmlVorher, mieteDaten.parteien, alleProgrammUrls)
 
-    // Erste Wahl bleibt strikt verdeckt: HTML für Person B ist byte-identisch, egal was Person A gewählt hat!
-    const wahlenA: RundenEinschaetzung[] = [
-      ['a', null],
-      ['b', null],
-      ['beide', null],
-      ['keiner', null],
-      ['unsicher', null],
-    ]
-    const htmlsNachA = wahlenA.map((eigeneEinschaetzung) =>
-      renderMitDaten(
-        <Aufloesung
-          runde={{ ...runde, eigeneEinschaetzung }}
-          spieler={null}
-          onEinschaetzung={() => {}}
-          onBlindAufloesen={() => {}}
-          onNeuesThema={() => {}}
-          onBeenden={() => {}}
-        />,
-        mieteDaten,
-      ),
-    )
-    for (const h of htmlsNachA) {
-      expect(h).toBe(htmlsNachA[0])
-      expect(h).toContain('Verdeckt gespeichert')
-      expect(h).toContain('Spieler:in B: Was überzeugt dich?')
-      erwarteOhneParteiLeaks(h, mieteDaten.parteien, alleProgrammUrls)
-    }
-
-    // Nach der zweiten Wahl: Auflösung zeigt beide Entscheidungen + ALLE belegten Parteien, Zitate, Quellen und weitere Wege!
-    const zustandAufgeloest = einschaetzungAktualisieren(
-      rundeAbschliessen(spielStarten('blind'), runde),
-      ['a', 'beide'],
-    )
+    // Nach den Tipps: Auflösung zeigt Tipps, Punkte beider Wege und ALLE belegten Parteien, Zitate, Quellen und weitere Wege!
+    const zustandAufgeloest = blindAufloesen(rundeAbschliessen(spielStarten('blind'), runde), [
+      richtigeTipps(runde),
+      [null, null],
+    ])
     const aufgeloesteRunde = zustandAufgeloest.runden[0]
     expect(aufgeloesteRunde.blindAufgeloest).toBe(true)
+    expect(aufgeloesteRunde.punkte).toEqual([2, 0])
 
     const htmlNachher = renderMitDaten(
       <Aufloesung
         runde={aufgeloesteRunde}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
@@ -361,10 +348,11 @@ describe('Blind-Duell bei Problemen: Leak-Freiheit, verdeckte Wahl & Auflösung 
       mieteDaten,
     )
 
-    expect(htmlNachher).toContain('Eure Entscheidungen')
+    expect(htmlNachher).toContain('Eure Tipps')
     expect(htmlNachher).toContain('Weg A')
-    expect(htmlNachher).toContain('Beide überzeugen')
-    expect(htmlNachher).not.toContain('Einschätzung neu abgeben')
+    expect(htmlNachher).toContain('weg-punkte')
+    expect(htmlNachher).toContain('blind-weg-summe')
+    expect(htmlNachher).toMatch(/Weg [AB] ist der wirksamere Weg|Gleichstand|Fast gleich/)
     // Alle Parteien hinter Weg A und Weg B erscheinen mit Namen, Farbe, Ausgestaltung, Beleg-Link und Fehler-melden.
     for (const weg of aufgeloesteRunde.blindAuswahl!.duellWege) {
       for (const b of weg.beitraege) {
@@ -381,32 +369,21 @@ describe('Blind-Duell bei Problemen: Leak-Freiheit, verdeckte Wahl & Auflösung 
     expect(htmlNachher).toContain('Deine Forderung')
   })
 
-  it('bleibt bei der Ziehung von Weg A und Weg B vollständig unabhängig von wirksamkeit und umsetzbarkeit', () => {
+  it('zieht als Weg A und Weg B die zwei Wege mit den meisten Punkten und wertet sie wie im Parteien-Duell', () => {
     const mieteDaten = ladeMieteDaten()
     const analyse = beispielAnalyse({ thema_id: 2, ursachen_ids: [201, 202] })
-    const original = erstelleBlindRundenErgebnis(analyse, 1, null, mieteDaten, {
-      auswahlOptionen: { seed: 'invarianz-blind' },
+    const runde = erstelleBlindRundenErgebnis(analyse, 1, null, mieteDaten, {
+      auswahlOptionen: { seed: 'punkte-blind' },
     })
-    const invertiert = erstelleBlindRundenErgebnis(
-      analyse,
-      1,
-      null,
-      {
-        ...mieteDaten,
-        massnahmen: mieteDaten.massnahmen.map((m) => ({
-          ...m,
-          wirksamkeit: (3 - m.wirksamkeit) as Massnahme['wirksamkeit'],
-          umsetzbarkeit: (3 - m.umsetzbarkeit) as Massnahme['umsetzbarkeit'],
-        })),
-      },
-      { auswahlOptionen: { seed: 'invarianz-blind' } },
-    )
-    expect(invertiert.blindAuswahl?.duellWege.map((w) => w.schluessel)).toEqual(
-      original.blindAuswahl?.duellWege.map((w) => w.schluessel),
-    )
+    const { duellWege, weitereWege } = runde.blindAuswahl!
+    const schwaecher = Math.min(...duellWege.map((w) => w.punkteSumme))
+    expect(weitereWege.every((w) => w.punkteSumme <= schwaecher)).toBe(true)
+    const wertung = blindWegWertung(runde)!
+    expect(wertung.punkte).toEqual(duellWege.map((w) => w.punkteSumme))
+    expect(wertung.vorne.some(Boolean)).toBe(duellWege.some((w) => w.punkteSumme > 0))
   })
 
-  it('unterstützt die direkte Auflösung ohne vorherige Einschätzung', () => {
+  it('unterstützt die direkte Auflösung ohne Tipps – dann ohne Punkte', () => {
     const runde = erstelleBlindRundenErgebnis(beispielAnalyse(), 1, null, MOCK_DATEN, {
       auswahlOptionen: { seed: 'direkt-aufloesen' },
     })
@@ -420,13 +397,13 @@ describe('Blind-Duell bei Problemen: Leak-Freiheit, verdeckte Wahl & Auflösung 
       <Aufloesung
         runde={zustand.runden[0]}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
     )
-    expect(html).toContain('Direkt aufgelöst (ohne vorherige Einschätzung).')
+    expect(zustand.runden[0].punkte).toEqual([0, 0])
+    expect(html).toContain('Ohne Tipps aufgelöst – diese Runde bringt keine Punkte.')
     expect(html).toContain(zustand.runden[0].blindAuswahl!.duellWege[0].beitraege[0].partei.kurzname)
   })
 })
@@ -448,17 +425,11 @@ describe('Blind-Duell bei genau einem oder keinem passenden Lösungsweg (#165)',
 
     expect(runde.blindAuswahl?.duellWege).toHaveLength(1)
     expect(runde.blindAufgeloest).toBe(false)
-    expect(einschaetzungOptionen(blindOptionen(runde.blindAuswahl)).map((o) => o.label)).toEqual([
-      'Dieser Weg überzeugt mich',
-      'Überzeugt mich nicht',
-      'Unsicher',
-    ])
 
     const htmlVorher = renderMitDaten(
       <Aufloesung
         runde={runde}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
@@ -466,25 +437,29 @@ describe('Blind-Duell bei genau einem oder keinem passenden Lösungsweg (#165)',
       nurEinWegDaten,
     )
     expect(htmlVorher).toContain('ohne künstlichen Gegensatz')
-    expect(htmlVorher).toContain('Dieser Weg überzeugt mich')
+    expect(htmlVorher).toContain('hinter diesem Weg')
     expect(htmlVorher).not.toContain('Weg B')
     erwarteOhneParteiLeaks(htmlVorher, nurEinWegDaten.parteien)
 
-    // Nach beiden Wahlen: beide Parteien hinter dem gemeinsamen Instrument werden aufgedeckt.
-    const aufgeloest = einschaetzungAktualisieren(rundeAbschliessen(spielStarten('blind'), runde), ['a', 'keiner']).runden[0]
+    // Nach den Tipps: beide Parteien hinter dem gemeinsamen Instrument werden aufgedeckt; jede zählt als richtiger Tipp.
+    const [p1, p2] = runde.blindAuswahl!.duellWege[0].beitraege.map((b) => b.partei.id)
+    const aufgeloest = blindAufloesen(rundeAbschliessen(spielStarten('blind'), runde), [
+      [p1, null],
+      [p2 ?? p1, null],
+    ]).runden[0]
+    expect(aufgeloest.punkte).toEqual([1, 1])
     const htmlNachher = renderMitDaten(
       <Aufloesung
         runde={aufgeloest}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
       nurEinWegDaten,
     )
-    expect(htmlNachher).toContain('Dieser Weg überzeugt mich')
-    expect(htmlNachher).toContain('Überzeugt mich nicht')
+    expect(htmlNachher).toContain('Eure Tipps')
+    expect(htmlNachher).not.toContain('ist der wirksamere Weg')
     for (const b of aufgeloest.blindAuswahl!.duellWege[0].beitraege) {
       expect(htmlNachher).toContain(b.partei.kurzname)
     }
@@ -503,7 +478,6 @@ describe('Blind-Duell bei genau einem oder keinem passenden Lösungsweg (#165)',
       <Aufloesung
         runde={runde}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
@@ -522,13 +496,6 @@ describe('Blind-Duell bei genau einem oder keinem passenden Lösungsweg (#165)',
 
 describe('Blind-Duell bei reinen Haltungen und direkten Forderungen (#165)', () => {
   it('zeigt bei reinen Haltungen erst Streitfrage & parteineutrale Ja/Nein-Argumente, danach alle Parteipositionen & verwandte Themen', () => {
-    expect(einschaetzungOptionen(haltungOptionen()).map((o) => o.label)).toEqual([
-      'Ja',
-      'Nein',
-      'Beides nachvollziehbar',
-      'Unsicher',
-    ])
-
     const runde = erstelleHaltungsErgebnis(1, 1, MOCK_DATEN, {
       eingaben: ['Ich bin für ein Tempolimit auf Autobahnen.'],
       modus: 'blind',
@@ -541,7 +508,6 @@ describe('Blind-Duell bei reinen Haltungen und direkten Forderungen (#165)', () 
       <Aufloesung
         runde={runde}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onThema={() => {}}
         onNeuesThema={() => {}}
@@ -549,78 +515,47 @@ describe('Blind-Duell bei reinen Haltungen und direkten Forderungen (#165)', () 
       />,
     )
 
-    // Streitfrage, beide parteineutralen Argumentseiten mit Quellen und alle 4 Abstimmungsoptionen sind vorhanden.
+    // Streitfrage, beide parteineutralen Argumentseiten mit Quellen und ein Knopf zum Aufdecken – keine Abstimmung.
     expect(htmlVorher).toContain('Soll es ein generelles Tempolimit auf Autobahnen geben?')
     expect(htmlVorher).toContain('Argumente für „Ja“')
     expect(htmlVorher).toContain('Argumente für „Nein“')
     expect(htmlVorher).toContain('Quelle')
-    expect(htmlVorher).toContain('>Ja<')
-    expect(htmlVorher).toContain('>Nein<')
-    expect(htmlVorher).toContain('Beides nachvollziehbar')
-    expect(htmlVorher).toContain('Unsicher')
-    expect(htmlVorher).not.toContain('Keiner überzeugt')
+    expect(htmlVorher).toContain('Parteipositionen aufdecken')
+    expect(htmlVorher).not.toContain('Beides nachvollziehbar')
 
     // Null Leak: keine Parteinamen, keine Parteifarben, keine Programmzitate, keine position-liste!
     expect(htmlVorher).not.toContain('position-liste')
     expect(htmlVorher).not.toContain('Wortlaut im Programm')
     erwarteOhneParteiLeaks(htmlVorher, MOCK_DATEN.parteien)
 
-    // Erste Stimme bleibt verdeckt (byte-identisch für Person B über alle 4 Optionen).
-    const haltungWahlen: RundenEinschaetzung[] = [
-      ['a', null],
-      ['b', null],
-      ['beide', null],
-      ['unsicher', null],
-    ]
-    const htmlsNachA = haltungWahlen.map((eigeneEinschaetzung) =>
-      renderMitDaten(
-        <Aufloesung
-          runde={{ ...runde, eigeneEinschaetzung }}
-          spieler={null}
-          onEinschaetzung={() => {}}
-          onBlindAufloesen={() => {}}
-          onThema={() => {}}
-          onNeuesThema={() => {}}
-          onBeenden={() => {}}
-        />,
-      ),
-    )
-    for (const h of htmlsNachA) {
-      expect(h).toBe(htmlsNachA[0])
-      expect(h).toContain('Verdeckt gespeichert')
-      erwarteOhneParteiLeaks(h, MOCK_DATEN.parteien)
-    }
-
-    // Nach zweiter Stimme: alle Parteipositionen (Ja/Teils/Nein/Keine Aussage) samt Zitaten + verwandte Themen!
-    const aufgeloest = einschaetzungAktualisieren(rundeAbschliessen(spielStarten('blind'), runde), ['a', 'beide']).runden[0]
+    // Aufdecken: alle Parteipositionen (Ja/Teils/Nein/Keine Aussage) samt Zitaten + verwandte Themen – ohne Punkte.
+    const aufgeloest = blindAufloesen(rundeAbschliessen(spielStarten('blind'), runde)).runden[0]
     expect(aufgeloest.blindAufgeloest).toBe(true)
+    expect(aufgeloest.punkte).toEqual([0, 0])
 
     const htmlNachher = renderMitDaten(
       <Aufloesung
         runde={aufgeloest}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onThema={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
     )
-    expect(htmlNachher).toContain('Eure Abstimmung')
-    expect(htmlNachher).toContain('Beides nachvollziehbar')
     expect(htmlNachher).toContain('position-liste')
     expect(htmlNachher).toContain('Wortlaut im Programm')
     for (const p of MOCK_DATEN.parteien) expect(htmlNachher).toContain(p.kurzname)
     // Verwandte Alltagsthemen als Buttons zum Weitergehen.
     expect(htmlNachher).toContain('Welches Alltagsproblem hängt für dich damit zusammen?')
 
-    // Endbildschirm zeigt Abstimmung korrekt und Teilen-Text enthält keine Haltung (Art. 9 DSGVO).
+    // Endbildschirm nennt die Haltung, der Teilen-Text nicht (Art. 9 DSGVO).
     const endeHtml = renderMitDaten(<Ende modus="blind" spieler={null} runden={[aufgeloest]} onNeu={() => {}} />)
-    expect(endeHtml).toContain('Beides nachvollziehbar')
-    expect(teilenText([aufgeloest], null)).not.toMatch(/Tempolimit|Beides nachvollziehbar/i)
+    expect(endeHtml).toContain('Soll es ein generelles Tempolimit auf Autobahnen geben?')
+    expect(teilenText([aufgeloest], null)).not.toMatch(/Tempolimit/i)
   })
 
-  it('zeigt eine direkt geöffnete Forderung im Blind-Duell erst neutral ohne Parteien und deckt sie nach Abstimmung auf', () => {
+  it('zeigt eine direkt geöffnete Forderung im Blind-Duell erst neutral ohne Parteien und deckt sie auf Knopfdruck auf', () => {
     const runde = erstelleForderungsErgebnis(90, 1, null, MOCK_DATEN, {
       themaId: 2,
       eingaben: ['Mietpreisbremse verschärfen'],
@@ -634,26 +569,24 @@ describe('Blind-Duell bei reinen Haltungen und direkten Forderungen (#165)', () 
       <Aufloesung
         runde={runde}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
       />,
     )
     expect(htmlVorher).toContain('Forderung · noch ohne Parteien')
-    expect(htmlVorher).toContain('Überzeugt mich')
-    expect(htmlVorher).toContain('Überzeugt mich nicht')
+    expect(htmlVorher).toContain('Parteien aufdecken')
     expect(htmlVorher).not.toContain('fund-liste')
     erwarteOhneParteiLeaks(htmlVorher, MOCK_DATEN.parteien)
 
-    const aufgeloest = einschaetzungAktualisieren(rundeAbschliessen(spielStarten('blind'), runde), ['a', 'keiner']).runden[0]
+    const aufgeloest = blindAufloesen(rundeAbschliessen(spielStarten('blind'), runde)).runden[0]
     expect(aufgeloest.blindAufgeloest).toBe(true)
+    expect(aufgeloest.punkte).toEqual([0, 0])
 
     const htmlNachher = renderMitDaten(
       <Aufloesung
         runde={aufgeloest}
         spieler={null}
-        onEinschaetzung={() => {}}
         onBlindAufloesen={() => {}}
         onNeuesThema={() => {}}
         onBeenden={() => {}}
@@ -665,16 +598,36 @@ describe('Blind-Duell bei reinen Haltungen und direkten Forderungen (#165)', () 
   })
 })
 
-it('verwirft eine einzelne verdeckte Stimme bei direkter Auflösung, egal wer beginnt', () => {
-  const runde = erstelleBlindRundenErgebnis(beispielAnalyse(), 1, null, MOCK_DATEN)
+it('wertet Tipps: ein Punkt je richtiger Partei, falsche oder fehlende Tipps zählen nicht', () => {
+  const runde = erstelleBlindRundenErgebnis(beispielAnalyse(), 1, null, MOCK_DATEN, { auswahlOptionen: { seed: 'tipps' } })
+  const wege = runde.blindAuswahl!.duellWege
+  expect(wege).toHaveLength(2)
+  const falsch = (i: number) => MOCK_DATEN.parteien.find((p) => !wege[i].beitraege.some((b) => b.partei.id === p.id))?.id ?? null
+  const richtig = richtigeTipps(runde)
+  expect(tippTreffer(runde, richtig)).toBe(2)
+  expect(tippTreffer(runde, [richtig[0], falsch(1)])).toBe(1)
+  expect(tippTreffer(runde, [null, null])).toBe(0)
+
   const start = rundeAbschliessen(spielStarten('blind'), runde)
-  for (const wahl of [['a', null], [null, 'b']] as RundenEinschaetzung[]) {
-    const direkt = blindAufloesen(einschaetzungAktualisieren(start, wahl))
-    expect(direkt.runden[0].blindAufgeloest).toBe(true)
-    expect(direkt.runden[0].eigeneEinschaetzung).toEqual([null, null])
+  const aufgeloest = blindAufloesen(start, [richtig, [falsch(0), richtig[1]]])
+  expect(aufgeloest.runden[0].punkte).toEqual([2, 1])
+  expect(aufgeloest.runden[0].tipps).toEqual([richtig, [falsch(0), richtig[1]]])
+  // Ein zweites Aufdecken ändert nichts mehr.
+  expect(blindAufloesen(aufgeloest, [[null, null], [null, null]])).toEqual(aufgeloest)
+})
+
+it('listet in der Tipp-Auswahl alle Parteien gleich – unabhängig vom gezogenen Weg', () => {
+  const tippAuswahl = (seed: string) => {
+    const runde = erstelleBlindRundenErgebnis(beispielAnalyse(), 1, null, MOCK_DATEN, { auswahlOptionen: { seed } })
+    const html = renderMitDaten(
+      <Aufloesung runde={runde} spieler={null} onBlindAufloesen={() => {}} onNeuesThema={() => {}} onBeenden={() => {}} />,
+    )
+    return html.match(/<section class="blind-tipps"[\s\S]*?<\/section>/)![0]
   }
-  const beide = einschaetzungAktualisieren(start, ['a', 'b'])
-  expect(blindAufloesen(beide).runden[0].eigeneEinschaetzung).toEqual(['a', 'b'])
+  const a = tippAuswahl('liste-1')
+  expect(tippAuswahl('liste-2')).toBe(a)
+  for (const p of MOCK_DATEN.parteien) expect(a).toContain(`>${p.kurzname}</option>`)
+  expect(a).not.toContain('--partei')
 })
 
 it('erhält bei einem Landeswechsel die ursprünglichen Programme der Forderung im Rückblick', () => {
