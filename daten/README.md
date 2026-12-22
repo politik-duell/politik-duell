@@ -25,10 +25,10 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 | Themen (alle Bundesprogramme) | 45 (44 vollst.) | 0 | 0 | 44 |
 | Ursachen (Bund / Land) | 191 (117 / 74) | – | – | – |
 | Instrumente (Bund / Land) | 829 (414 / 415) | 0 | 0 | 829 |
-| Einzelmaßnahmen (Bund / Land) | 773 (530 / 243) | 0 | 0 | 773 |
-| Maßnahmen gesamt (Bund / Land) | 4.014 (1.595 / 2.419) | 0 | 0 | 4.014 |
+| Einzelmaßnahmen (Bund / Land) | 774 (531 / 243) | 0 | 0 | 774 |
+| Maßnahmen gesamt (Bund / Land) | 4.015 (1.596 / 2.419) | 0 | 0 | 4.015 |
 | – davon über Instrument gebündelt | 3.241 | – | – | – |
-| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.602 | – | – | – |
+| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.603 | – | – | – |
 | Haltungen (alle Parteien / ohne Positionen) | 37 (25 vollst., 12 ohne Pos.) | 2 | 2 | 23 |
 | Haltungspositionen (Bund) | 175 / 259 | 14 | 14 | 161 |
 
@@ -48,7 +48,7 @@ Ein Thema zählt als vollständig, wenn alle aktuellen Programme der jeweiligen 
 - **Themen-Freigabe (Phase A):** 3 durch Betreiberin, 28 KI-Freigabe, 14 Altbestand ohne Freigabe-Feld (vor 2. 10. 2026).
 - **Haltungen-Freigabe (Phase A):** 3 durch Betreiberin, 34 KI-Freigabe; insgesamt 92 Zielkonflikte. Öffentlich vollständig geprüft und spielbar sind bisher 2 Haltungen (`01-tempolimit`, `02-zuwanderung`; 14 Positionen).
 - **Symptomgruppen:** 23 gesamt (22 gegengelesen, 1 KI-Entwurf).
-- **Nebenwirkungen an Prüfeinheiten:** 322 erfasst (147 Instrumente, 175 Einzelmaßnahmen; alle 322 als KI-Entwurf).
+- **Nebenwirkungen an Prüfeinheiten:** 323 erfasst (147 Instrumente, 176 Einzelmaßnahmen; alle 323 als KI-Entwurf).
 
 Die fiktiven Beispieldaten für „Mit Beispieldaten spielen“ und einen Teil der Tests liegen getrennt in [`beispiel/`](beispiel/) und werden nicht weiter gepflegt.
 
@@ -221,6 +221,8 @@ Jedes Thema hat ein **Ziel aus Sicht der Betroffenen** (`ziel`, z. B. Miete: „
 | 3 | `hilft stark` | setzt direkt an einer Hauptursache an; die Wirkung ist gut belegt (Studie oder Erfahrungen anderswo) |
 
 **Ablehnungen:** Lehnt eine Maßnahme ein Mittel ab oder nimmt es zurück, zählt nur, was sie selbst zum Ziel beiträgt. Ist das abgelehnte Mittel nicht selbst Teil des Problems (anders als etwa ein CO₂-Preis bei Energiekosten), ist die Wirksamkeit 0 – auch wenn das Mittel nur schwach wirkt. Was das Programm stattdessen vorschlägt, wird als eigene Maßnahme bewertet (Entscheidung der Betreiberin, 2. 10. 2026).
+
+**Bereits Geltendes:** Maßgeblich ist der Stand bei Veröffentlichung des Programms. Fordert eine Maßnahme nur, was damals schon vollständig galt oder abgeschafft war (Beispiel: die seit 2023 abgeschaffte EEG-Umlage abschaffen), ist die Wirksamkeit höchstens 1: Für die Betroffenen verbessert sich nichts zusätzlich. Die Begründung nennt, seit wann es gilt. Die Grenze gilt nicht, wenn die Maßnahme das Bestehende erweitert, verschärft oder besser durchsetzt oder wenn sie etwas fortführt, das sonst ausläuft, laufend neu finanziert werden muss oder dessen Abschaffung konkret zur Wahl steht. Was erst nach Veröffentlichung des Programms beschlossen wurde, zählt voll (ergänzt 22. 12. 2026).
 
 ### Umsetzbarkeit (0–3): Ist die Maßnahme realistisch?
 
