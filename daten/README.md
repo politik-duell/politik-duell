@@ -24,11 +24,11 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 | --- | ---: | ---: | ---: | ---: |
 | Themen (alle Bundesprogramme) | 45 (44 vollst.) | 0 | 0 | 44 |
 | Ursachen (Bund / Land) | 191 (117 / 74) | – | – | – |
-| Instrumente (Bund / Land) | 828 (413 / 415) | 0 | 0 | 828 |
-| Einzelmaßnahmen (Bund / Land) | 775 (532 / 243) | 0 | 0 | 775 |
+| Instrumente (Bund / Land) | 829 (414 / 415) | 0 | 0 | 829 |
+| Einzelmaßnahmen (Bund / Land) | 773 (530 / 243) | 0 | 0 | 773 |
 | Maßnahmen gesamt (Bund / Land) | 4.014 (1.595 / 2.419) | 0 | 0 | 4.014 |
-| – davon über Instrument gebündelt | 3.239 | – | – | – |
-| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.603 | – | – | – |
+| – davon über Instrument gebündelt | 3.241 | – | – | – |
+| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.602 | – | – | – |
 | Haltungen (alle Parteien / ohne Positionen) | 37 (25 vollst., 12 ohne Pos.) | 2 | 2 | 23 |
 | Haltungspositionen (Bund) | 175 / 259 | 14 | 14 | 161 |
 
@@ -48,7 +48,7 @@ Ein Thema zählt als vollständig, wenn alle aktuellen Programme der jeweiligen 
 - **Themen-Freigabe (Phase A):** 3 durch Betreiberin, 28 KI-Freigabe, 14 Altbestand ohne Freigabe-Feld (vor 2. 10. 2026).
 - **Haltungen-Freigabe (Phase A):** 3 durch Betreiberin, 34 KI-Freigabe; insgesamt 92 Zielkonflikte. Öffentlich vollständig geprüft und spielbar sind bisher 2 Haltungen (`01-tempolimit`, `02-zuwanderung`; 14 Positionen).
 - **Symptomgruppen:** 23 gesamt (22 gegengelesen, 1 KI-Entwurf).
-- **Nebenwirkungen an Prüfeinheiten:** 323 erfasst (146 Instrumente, 177 Einzelmaßnahmen; alle 323 als KI-Entwurf).
+- **Nebenwirkungen an Prüfeinheiten:** 322 erfasst (147 Instrumente, 175 Einzelmaßnahmen; alle 322 als KI-Entwurf).
 
 Die fiktiven Beispieldaten für „Mit Beispieldaten spielen“ und einen Teil der Tests liegen getrennt in [`beispiel/`](beispiel/) und werden nicht weiter gepflegt.
 
