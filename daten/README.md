@@ -24,11 +24,11 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 | --- | ---: | ---: | ---: | ---: |
 | Themen (alle Bundesprogramme) | 45 (44 vollst.) | 0 | 0 | 44 |
 | Ursachen (Bund / Land) | 191 (117 / 74) | – | – | – |
-| Instrumente (Bund / Land) | 829 (414 / 415) | 0 | 0 | 829 |
-| Einzelmaßnahmen (Bund / Land) | 774 (531 / 243) | 0 | 0 | 774 |
+| Instrumente (Bund / Land) | 830 (414 / 416) | 0 | 0 | 830 |
+| Einzelmaßnahmen (Bund / Land) | 780 (532 / 248) | 0 | 0 | 780 |
 | Maßnahmen gesamt (Bund / Land) | 4.015 (1.596 / 2.419) | 0 | 0 | 4.015 |
-| – davon über Instrument gebündelt | 3.241 | – | – | – |
-| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.603 | – | – | – |
+| – davon über Instrument gebündelt | 3.235 | – | – | – |
+| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.610 | – | – | – |
 | Haltungen (alle Parteien / ohne Positionen) | 37 (27 vollst., 10 ohne Pos.) | 2 | 2 | 25 |
 | Haltungspositionen (Bund) | 189 / 259 | 14 | 14 | 175 |
 
@@ -222,7 +222,7 @@ Jedes Thema hat ein **Ziel aus Sicht der Betroffenen** (`ziel`, z. B. Miete: „
 
 **Ablehnungen:** Lehnt eine Maßnahme ein Mittel ab oder nimmt es zurück, zählt nur, was sie selbst zum Ziel beiträgt. Ist das abgelehnte Mittel nicht selbst Teil des Problems (anders als etwa ein CO₂-Preis bei Energiekosten), ist die Wirksamkeit 0 – auch wenn das Mittel nur schwach wirkt. Was das Programm stattdessen vorschlägt, wird als eigene Maßnahme bewertet (Entscheidung der Betreiberin, 2. 10. 2026).
 
-**Bereits Geltendes:** Maßgeblich ist der Stand bei Veröffentlichung des Programms. Fordert eine Maßnahme nur, was damals schon vollständig galt oder abgeschafft war (Beispiel: die seit 2023 abgeschaffte EEG-Umlage abschaffen), ist die Wirksamkeit höchstens 1: Für die Betroffenen verbessert sich nichts zusätzlich. Die Begründung nennt, seit wann es gilt. Die Grenze gilt nicht, wenn die Maßnahme das Bestehende erweitert, verschärft oder besser durchsetzt oder wenn sie etwas fortführt, das sonst ausläuft, laufend neu finanziert werden muss oder dessen Abschaffung konkret zur Wahl steht. Was erst nach Veröffentlichung des Programms beschlossen wurde, zählt voll (ergänzt 22. 12. 2026).
+**Bereits Geltendes:** Maßgeblich ist der Stand bei Veröffentlichung des Programms. Fordert eine Maßnahme nur, was damals schon vollständig galt oder abgeschafft war (Beispiel: die seit 2023 abgeschaffte EEG-Umlage abschaffen), ist die Wirksamkeit höchstens 1: Für die Betroffenen verbessert sich nichts zusätzlich. Die Begründung nennt, seit wann es gilt. Die Grenze gilt nicht, wenn die Maßnahme das Bestehende erweitert, verschärft oder besser durchsetzt oder wenn sie etwas fortführt, das sonst ausläuft, laufend neu finanziert werden muss oder dessen Abschaffung konkret zur Wahl steht. Was erst nach Veröffentlichung des Programms beschlossen wurde, zählt voll (ergänzt 22. 12. 2026). Der Bestand ist am selben Tag daraufhin durchgesehen worden (`daten/protokolle/geltendes/2026-12-22/`).
 
 ### Umsetzbarkeit (0–3): Ist die Maßnahme realistisch?
 

@@ -150,7 +150,7 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (9476, 37, 17, null, 'Investitionsprogramm für kinder- und jugendfreundliche Infrastruktur, u. a. Sportstätten wohnortnah zugänglich; Mittel gegen Sanierungsstau in Bildungs- und Betreuungseinrichtungen', '{3701}', null, 1, 2, null, 'Investitionen in kommunale Infrastruktur können auch Sportstätten zugutekommen; die Mittel verteilen sich aber auf viele Einrichtungsarten, Umfang offen.', 'https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=32', null, 'offen', '2026-10-11', false, true, 'blind', null),
   (9477, 37, 17, 'BE', 'Mittel für die Sanierung von Sportstätten verdoppeln und Kürzungen stoppen', '{3701}', 9348, 2, 2, null, 'Setzt direkt am Sanierungsstau an; Studien zeigen, dass Sportplätze und Bäder die Vereinsteilnahme stützen. Landesmittel sind aber klein gegenüber dem Rückstand in Milliardenhöhe und hängen vom Haushalt ab.', 'https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=27', 'https://www.bisp-surf.de/Record/PU201407006674', 'belegt', '2026-10-11', false, true, 'blind', null),
   (9478, 37, 17, 'BE', 'Bei Sportstätten Instandhaltung, Umbau und barrierefreie Modernisierung vorrangig behandeln', '{3701}', 9351, 1, 3, null, 'Kann knappe Mittel auf den Bestand lenken und ist einfach umsetzbar; ändert aber nichts an der Höhe der verfügbaren Mittel.', 'https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=27', null, 'offen', '2026-10-11', false, true, 'blind', null),
-  (9479, 37, 17, 'BE', 'Kommunale Sportanlagen für Vereine kostenlos oder stark vergünstigt nutzbar machen', '{3702}', 9353, 2, 2, null, 'Sportstättenkosten bestimmen laut Panelstudie die Höhe der Vereinsbeiträge, daher entlastet freie Nutzung spürbar. Die Kosten tragen aber Kommunen, deren Sportbetriebe oft schon Verluste haben; Ausgleich durch das Land nötig.', 'https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=27', 'https://www.bisp-surf.de/Record/PU202008006689', 'belegt', '2026-10-11', false, true, 'blind', null),
+  (9479, 37, 17, 'BE', 'Kommunale Sportanlagen für Vereine kostenlos oder stark vergünstigt nutzbar machen', '{3702}', null, 1, 3, null, 'Sportstättenkosten beeinflussen laut Studie die Vereinsbeiträge; die Wirkung kostenloser Nutzung selbst ist kaum untersucht, und Verluste der Kommunen sinken dadurch nicht. In Berlin galt sie schon vor 2026 (Fassung vom 11. November 2025 führt sie fort).', 'https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=27', 'https://www.bisp-surf.de/Record/PU202008006689', 'offen', '2026-12-22', false, true, 'blind', null),
   (9480, 37, 17, 'BE', 'Gezielte Unterstützung für Trainer, Ehrenamtliche und Inklusionsprojekte im Breitensport', '{3703}', 9358, 2, 2, null, 'Kosten für Trainer und Übungsleiter treiben laut Panelstudie die Beiträge; Zuschüsse entlasten Vereine direkt. Umfang meist unbestimmt, Finanzierung aus dem Landeshaushalt nötig.', 'https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=27', 'https://www.bisp-surf.de/Record/PU202008006689', 'belegt', '2026-10-11', false, true, 'blind', null),
   (9481, 37, 17, 'MV', 'Regelmäßige Sanierung und Modernisierung bestehender Infrastruktur, darunter Sporthallen und Schwimmbäder', '{3701}', 9348, 2, 2, null, 'Setzt direkt am Sanierungsstau an; Studien zeigen, dass Sportplätze und Bäder die Vereinsteilnahme stützen. Landesmittel sind aber klein gegenüber dem Rückstand in Milliardenhöhe und hängen vom Haushalt ab.', 'https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=76', 'https://www.bisp-surf.de/Record/PU201407006674', 'belegt', '2026-10-11', false, true, 'blind', null),
   (9482, 37, 17, 'MV', 'Förderung kleiner Vereine durch einen unbürokratischen Soforthilfefonds von etwa 1.000 Euro pro Verein', '{3703}', null, 1, 3, null, 'Unbürokratische Einmalhilfe erreicht kleine Vereine schnell; 1.000 Euro lindern nur kurzfristig und ändern an laufenden Kosten wenig.', 'https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=78', null, 'offen', '2026-10-11', false, true, 'blind', null),
@@ -208,6 +208,7 @@ insert into public.pruef_einheiten (id, thema_id) values
   (9472, 37),
   (9475, 37),
   (9476, 37),
+  (9479, 37),
   (9482, 37),
   (9489, 37);
 
@@ -237,7 +238,7 @@ insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand
   (37, 16, 'MV', 'massnahmen', null, '2026-10-11', true, '{3701,3702,3703}'),
   (37, 16, 'ST', 'massnahmen', null, '2026-10-11', true, '{3701,3702,3703}'),
   (37, 17, null, 'massnahmen', null, '2026-10-11', true, '{3701,3702,3703}'),
-  (37, 17, 'BE', 'massnahmen', null, '2026-10-11', true, '{3701,3702,3703}'),
+  (37, 17, 'BE', 'massnahmen', null, '2026-12-22', true, '{3701,3702,3703}'),
   (37, 17, 'MV', 'massnahmen', null, '2026-10-11', true, '{3701,3702,3703}'),
   (37, 17, 'ST', 'massnahmen', null, '2026-10-11', true, '{3701,3702,3703}');
 
