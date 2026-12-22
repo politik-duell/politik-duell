@@ -1,0 +1,20 @@
+{
+  "thema_id": 3,
+  "stand": "2026-12-22",
+  "herkunft": "Nachtrag zweier Lösungswege 2026-12-22 (KI-Entwurf, aus den Diagnosen zu 302 und 306 in docs/perspektiven-ursachen.md, Thema 3), vor dem Blick in die Programme geschrieben. Noch nicht von der Betreiberin bestätigt. Regeln und Suchbegriffe nur für 302 und 306; für 301, 303, 304 und 305 fehlen sie noch.",
+  "regeln": [
+    { "nr": 1, "ursachen": [302], "text": "Zu 302 gehören Steuern, Abgaben und Umlagen, die im Strompreis stecken: Stromsteuer, Umsatzsteuer auf Strom, Umlagen (etwa für Kraft-Wärme-Kopplung und Offshore-Netzanbindung), Konzessionsabgabe – Senkung wie Erhöhung. Nicht dazu: Netzentgelte (301), Preisbildung an der Börse (304), Steuern auf Kraftstoffe (Thema 15), Umsatzsteuer auf andere Waren. Grenzfall: Entlastung nur für Unternehmen nur als ursachen_offen." },
+    { "nr": 2, "ursachen": [306], "text": "Zu 306 gehören Steuern, Abgaben, Umlagen und der CO₂-Preis auf Gas und Heizöl zum Heizen: Energiesteuer, Umsatzsteuer auf Gas, Gasumlagen, Konzessionsabgabe – Senkung wie Erhöhung. Nicht dazu: Lieferländer und Förderung (303), Heizungstausch (305), Kraftstoffe (Thema 15). Grenzfälle: Fernwärme und Entlastung nur für Unternehmen nur als ursachen_offen." },
+    { "nr": 3, "ursachen": [302, 306], "text": "Nennt eine Zusage Steuern, Abgaben oder Umlagen auf Energie allgemein, ohne Strom, Gas oder Heizöl zu unterscheiden, gehört sie zu 302 und 306. Nennt sie nur einen Energieträger, gehört sie nur zu dessen Ursache." }
+  ],
+  "suchbegriffe": {
+    "302": {
+      "Umsatzsteuer, Abgaben und Umlagen auf Strom senken": ["umsatzsteuer", "mehrwertsteuer", "umlagen", "strompreisbestandteil", "konzessionsabgabe", "stromkosten", "strompreise"],
+      "Steuern, Abgaben oder Umlagen auf Strom erhöhen oder beibehalten": ["stromsteuer", "eeg-umlage", "energieabgabe"]
+    },
+    "306": {
+      "Energiesteuer, Umsatzsteuer und Umlagen auf Gas und Heizöl senken": ["energiesteuer", "energiebesteuerung", "gasumlage", "gasspeicherumlage", "gaspreis", "heizöl", "heizkosten"],
+      "Steuern oder Abgaben auf Gas und Heizöl erhöhen, Vergünstigungen abbauen": ["energiesteuervergünstigung", "fossile subventionen", "klimaschädliche subventionen"]
+    }
+  }
+}
