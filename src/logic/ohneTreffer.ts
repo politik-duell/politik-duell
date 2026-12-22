@@ -10,6 +10,18 @@ function programmText(land: string | null, stand: string, landName: (id: string)
 }
 
 /**
+ * Vorschläge zum Thema, aber keine zu den gewerteten Ursachen: Ohne Erklärung klingt das, als hätte die Partei zum
+ * geschilderten Problem nichts vorgeschlagen (#178). `erklaerung` zeigt die App auch, wo `lang` entfällt.
+ */
+function andereUrsachen(wer: string, verb: string) {
+  return {
+    kurz: 'Vorschläge zum Thema, aber keiner zu diesen Ursachen',
+    lang: `${wer} ${verb} keine Maßnahme zu diesen Ursachen.`,
+    erklaerung: 'Das Programm hat Vorschläge zu diesem Thema, sie setzen aber an anderen Ursachen an. Punkte gibt es nur für die Ursachen dieser Runde.',
+  }
+}
+
+/**
  * Warum eine Partei in dieser Runde keine Maßnahme hat – Fälle, die sich für
  * Spieler:innen und für die Fairness deutlich unterscheiden. Immer als
  * überprüfbare Aussage über Programm und Stand, nie als „Partei hat nichts“.
@@ -18,7 +30,7 @@ function programmText(land: string | null, stand: string, landName: (id: string)
 export function ohneTreffer(
   e: ParteiErgebnis,
   landName: (id: string) => string = (id) => id,
-): { kurz: string; lang: string; badge?: string } | null {
+): { kurz: string; lang: string; badge?: string; erklaerung?: string } | null {
   if (e.treffer.length > 0) return null
   if (!e.abdeckung) {
     const land = e.fehlt?.land ?? null
@@ -49,8 +61,7 @@ export function ohneTreffer(
     return { kurz: 'nichts zum Thema im Programm', lang: `${wer} ${verb} keine Maßnahme zu diesem Thema.` }
   }
   return {
-    kurz: 'nichts zu diesen Ursachen im Programm',
-    lang: `${wer} ${verb} keine Maßnahme zu diesen Ursachen.`,
+    ...andereUrsachen(wer, verb),
   }
 }
 
@@ -62,7 +73,7 @@ export function ohneTreffer(
 export function abdeckungHinweis(
   seite: ParteiAuswahl,
   landName: (id: string) => string = (id) => id,
-): { kurz: string; lang: string; badge?: string } | null {
+): { kurz: string; lang: string; badge?: string; erklaerung?: string } | null {
   if (seite.abdeckungStatus === 'kein_landesprogramm') {
     const fehlt = seite.fehlend.find((f) => f.grund === 'kein_landesprogramm') ?? seite.fehlend[0]
     const land = fehlt?.land ?? null
@@ -119,7 +130,6 @@ export function abdeckungHinweis(
     return { kurz: 'nichts zum Thema im Programm', lang: `${wer} ${verb} keine Maßnahme zu diesem Thema.` }
   }
   return {
-    kurz: 'nichts zu diesen Ursachen im Programm',
-    lang: `${wer} ${verb} keine Maßnahme zu diesen Ursachen.`,
+    ...andereUrsachen(wer, verb),
   }
 }
