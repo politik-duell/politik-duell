@@ -150,6 +150,8 @@ describe('Bewertung', () => {
     const e = bewertePartei(partei(2), 1, [101], null, MASSNAHMEN, ABDECKUNG)
     expect(e.punkte).toBe(0)
     expect(e.abdeckung?.art).toBe('massnahmen')
+    expect(ohneTreffer(e)?.kurz).toBe('Vorschläge zum Thema, aber keiner zu diesen Ursachen')
+    expect(ohneTreffer(e)?.erklaerung).toMatch(/anderen Ursachen/)
   })
 
   it('wertet nicht, wenn das Thema für eine Partei noch nicht erfasst ist', () => {
