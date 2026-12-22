@@ -15,7 +15,7 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 > npm run daten:bestand -- --json  # strukturierte JSON-Ausgabe
 > ```
 
-**Stand:** 20. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-10-23`, geprüft mit `npm run daten:bestand`).
+**Stand:** 22. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-10-23`, geprüft mit `npm run daten:bestand`).
 **Grundlage:** 7 Parteien (7 Bundesprogramme zur BTW 2025) und 3 Bundesländer (21 aktuelle Landesprogramme: BE, MV, ST zu den Landtagswahlen 2026).
 
 **Abdeckung und Prüfstatus sind getrennt:** *Erfasst* bedeutet, dass die Einträge im Repository vorliegen. *Fachlich geprüft* bzw. *öffentlich spielbar* sind Einträge erst nach unabhängiger Prüfung (`geprueft: true` bzw. `bewertung.anzahl >= 2` + Belegprüfung). In der geschlossenen Testphase und in der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) sind zusätzlich gekennzeichnete **KI-Entwürfe** spielbar (mit deutlichem Hinweis am Ergebnis).
@@ -24,11 +24,11 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 | --- | ---: | ---: | ---: | ---: |
 | Themen (alle Bundesprogramme) | 45 (44 vollst.) | 0 | 0 | 44 |
 | Ursachen (Bund / Land) | 190 (116 / 74) | – | – | – |
-| Instrumente (Bund / Land) | 815 (400 / 415) | 0 | 0 | 815 |
-| Einzelmaßnahmen (Bund / Land) | 794 (551 / 243) | 0 | 0 | 794 |
+| Instrumente (Bund / Land) | 828 (413 / 415) | 0 | 0 | 828 |
+| Einzelmaßnahmen (Bund / Land) | 765 (522 / 243) | 0 | 0 | 765 |
 | Maßnahmen gesamt (Bund / Land) | 4.003 (1.584 / 2.419) | 0 | 0 | 4.003 |
-| – davon über Instrument gebündelt | 3.209 | – | – | – |
-| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.609 | – | – | – |
+| – davon über Instrument gebündelt | 3.238 | – | – | – |
+| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.593 | – | – | – |
 | Haltungen (alle Parteien / ohne Positionen) | 37 (25 vollst., 12 ohne Pos.) | 2 | 2 | 23 |
 | Haltungspositionen (Bund) | 175 / 259 | 14 | 14 | 161 |
 
@@ -48,7 +48,7 @@ Ein Thema zählt als vollständig, wenn alle aktuellen Programme der jeweiligen 
 - **Themen-Freigabe (Phase A):** 3 durch Betreiberin, 27 KI-Freigabe, 15 Altbestand ohne Freigabe-Feld (vor 2. 10. 2026).
 - **Haltungen-Freigabe (Phase A):** 3 durch Betreiberin, 34 KI-Freigabe; insgesamt 92 Zielkonflikte. Öffentlich vollständig geprüft und spielbar sind bisher 2 Haltungen (`01-tempolimit`, `02-zuwanderung`; 14 Positionen).
 - **Symptomgruppen:** 23 gesamt (22 gegengelesen, 1 KI-Entwurf).
-- **Nebenwirkungen an Prüfeinheiten:** 315 erfasst (143 Instrumente, 172 Einzelmaßnahmen; alle 315 als KI-Entwurf).
+- **Nebenwirkungen an Prüfeinheiten:** 313 erfasst (146 Instrumente, 167 Einzelmaßnahmen; alle 313 als KI-Entwurf).
 
 Die fiktiven Beispieldaten für „Mit Beispieldaten spielen“ und einen Teil der Tests liegen getrennt in [`beispiel/`](beispiel/) und werden nicht weiter gepflegt.
 

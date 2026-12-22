@@ -317,6 +317,41 @@
         ],
         "ki_entwurf": true
       }
+    },
+    {
+      "id": 10972,
+      "name": "Pflegevollversicherung einführen",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 1,
+      "begruendung": "Eine Vollversicherung beseitigt die pflegebedingten Eigenanteile vollständig; Unterkunft und Verpflegung bleiben. Die Mehrkosten liegen bei deutlich über 10 Milliarden Euro im Jahr; ob Beiträge oder Steuern sie decken, ist offen.",
+      "evidenz": "belegt",
+      "nebenwirkungen": {
+        "geprueft": "2026-10-25",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Eine von der gewerkschaftsnahen Hans-Böckler-Stiftung geförderte Studie veranschlagt für eine Pflegebürger-Vollversicherung Mehrausgaben von rund 8,5 Mrd. Euro.",
+            "quelle_url": "https://www.boeckler.de/pdf/p_fofoe_WP_150_2019.pdf",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "wirtschaft",
+            "richtung": "nachteil",
+            "text": "Bei Finanzierung über eine Pflegebürgerversicherung beliefen sich die jährlichen Mehrausgaben der Arbeitgeber laut dieser Studie auf 3 Milliarden Euro.",
+            "quelle_url": "https://www.boeckler.de/pdf/p_fofoe_WP_150_2019.pdf",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "gemischt",
+            "text": "Bei dieser Finanzierung steigt die Mehrbelastung laut Studie mit dem Einkommen: für die Hälfte der Versicherten unter vier Euro im Monat, nur im obersten Zehntel über 100 Euro.",
+            "quelle_url": "https://www.boeckler.de/pdf/p_fofoe_WP_150_2019.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     }
   ],
   "abdeckung": [
@@ -798,44 +833,14 @@
       "massnahmen": [
         {
           "id": 6270,
+          "instrument": 10972,
           "beschreibung": "Solidarische Pflegevollversicherung, die alle pflegerischen Leistungen abdeckt",
           "ursachen_ids": [1002],
-          "wirksamkeit": 3,
-          "umsetzbarkeit": 1,
-          "begruendung": "Eine Vollversicherung beseitigt die pflegebedingten Eigenanteile vollständig; Unterkunft und Verpflegung bleiben. Die Mehrkosten liegen bei deutlich über 10 Milliarden Euro im Jahr, die Finanzierung über eine Bürgerversicherung ist politisch und rechtlich offen.",
           "zitat": "Unsere solidarische Pflegevollversicherung soll alle pflegerischen Leistungen abdecken",
           "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=18",
-          "evidenz": "belegt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true,
-          "nebenwirkungen": {
-            "geprueft": "2026-10-25",
-            "hinweise": [
-              {
-                "bereich": "haushalt",
-                "richtung": "nachteil",
-                "text": "Eine von der gewerkschaftsnahen Hans-Böckler-Stiftung geförderte Studie veranschlagt für eine Pflegebürger-Vollversicherung Mehrausgaben von rund 8,5 Mrd. Euro.",
-                "quelle_url": "https://www.boeckler.de/pdf/p_fofoe_WP_150_2019.pdf",
-                "belegstufe": "B"
-              },
-              {
-                "bereich": "wirtschaft",
-                "richtung": "nachteil",
-                "text": "Laut dieser Studie beliefen sich die jährlichen Mehrausgaben einer Pflegebürger-Vollversicherung für die Arbeitgeber auf 3 Milliarden Euro.",
-                "quelle_url": "https://www.boeckler.de/pdf/p_fofoe_WP_150_2019.pdf",
-                "belegstufe": "B"
-              },
-              {
-                "bereich": "verteilung",
-                "richtung": "gemischt",
-                "text": "Laut dieser Studie steigt die Mehrbelastung mit dem Einkommen: für die Hälfte der Versicherten unter vier Euro im Monat, nur im obersten Einkommensdezil über 100 Euro im Monat.",
-                "quelle_url": "https://www.boeckler.de/pdf/p_fofoe_WP_150_2019.pdf",
-                "belegstufe": "B"
-              }
-            ],
-            "ki_entwurf": true
-          }
+          "ki_entwurf": true
         },
         {
           "id": 6271,
@@ -948,30 +953,14 @@
       "massnahmen": [
         {
           "id": 6440,
+          "instrument": 10972,
           "beschreibung": "Pflegevollversicherung, überwiegend aus Steuermitteln finanziert",
           "ursachen_ids": [1002],
-          "wirksamkeit": 3,
-          "umsetzbarkeit": 1,
-          "begruendung": "Eine Vollversicherung beseitigt die pflegebedingten Eigenanteile vollständig; Unterkunft und Verpflegung bleiben. Die Mehrkosten liegen bei deutlich über 10 Milliarden Euro im Jahr, eine Finanzierung überwiegend aus Steuern ist offen.",
           "zitat": "Deshalb fordern wir eine Pflegevollversicherung, die überwiegend aus Steuermitteln finanziert wird.",
           "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=27",
-          "evidenz": "belegt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true,
-          "nebenwirkungen": {
-            "geprueft": "2026-10-25",
-            "hinweise": [
-              {
-                "bereich": "haushalt",
-                "richtung": "nachteil",
-                "text": "Eine von der gewerkschaftsnahen Hans-Böckler-Stiftung geförderte Studie veranschlagt für eine Pflegebürger-Vollversicherung Mehrausgaben von rund 8,5 Mrd. Euro.",
-                "quelle_url": "https://www.boeckler.de/pdf/p_fofoe_WP_150_2019.pdf",
-                "belegstufe": "B"
-              }
-            ],
-            "ki_entwurf": true
-          }
+          "ki_entwurf": true
         },
         {
           "id": 6441,
