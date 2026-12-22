@@ -4,6 +4,10 @@
   "beschreibung": "Hohe Kosten für Strom und Heizung.",
   "ziel": "Haushalte können Strom und Heizung dauerhaft bezahlen.",
   "schlagwoerter": ["strom", "energie", "heiz", "gasrechnung", "gaspreis", "abschlag", "fernwaerme", "stromrechnung", "heizkosten"],
+  "freigabe": {
+    "datum": "2026-12-22",
+    "art": "ki"
+  },
   "ursachen": [
     {
       "id": 301,
@@ -15,11 +19,11 @@
     },
     {
       "id": 302,
-      "beschreibung": "Steuern, Abgaben und Umlagen machen einen großen Teil der Strom- und Gaspreise aus, beim Gas auch der CO₂-Preis",
-      "alltag": "Auf meiner Strom- und Gasrechnung stecken viele Steuern, Abgaben und der CO₂-Preis",
+      "beschreibung": "Steuern, Abgaben und Umlagen machen einen großen Teil des Strompreises aus",
+      "alltag": "Auf meiner Stromrechnung stecken viele Steuern, Abgaben und Umlagen",
       "quelle_url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Tarife-table.html",
       "ebene": "bund",
-      "schlagwoerter": ["steuer", "abgabe", "umlage", "co2", "co2-preis", "stromsteuer", "mehrwertsteuer"]
+      "schlagwoerter": ["steuer", "abgabe", "umlage", "stromsteuer", "mehrwertsteuer"]
     },
     {
       "id": 303,
@@ -44,6 +48,15 @@
       "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_45.html",
       "ebene": "bund",
       "schlagwoerter": ["heizung", "gasheizung", "oelheizung", "waermepumpe", "heizen", "nebenkosten", "heizkostenabrechnung", "daemmung"]
+    },
+    {
+      "id": 306,
+      "beschreibung": "Zum Gaspreis gehören neben Beschaffung und Netz auch Steuern, Abgaben, Umlagen und der CO₂-Preis",
+      "alltag": "Auf meiner Gas- oder Heizkostenrechnung stecken Steuern, Abgaben und der CO₂-Preis",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Tarife-table.html",
+      "ebene": "bund",
+      "schlagwoerter": ["co2", "co2-preis", "co2-abgabe", "energiesteuer", "gassteuer", "gasumlage", "steuer", "abgabe", "umlage", "mehrwertsteuer"],
+      "nachtraeglich": "2026-12-22: aus 302 herausgelöst, weil bei reinen Stromproblemen sonst auch CO₂-Preis und Klimageld zählten, die vor allem Gas und Heizen betreffen (#177). Die Programme waren am 30. 9. 2026 schon nach beiden Teilen von 302 durchsucht (Stromsteuer, Gaspreis, CO₂-Preis, Klimageld, Umlagen)."
     }
   ],
   "symptome": [
@@ -55,7 +68,7 @@
     {
       "nr": 2,
       "alltag": "Meine Heizkosten sind zu hoch",
-      "ursachen_ids": [302, 303, 305]
+      "ursachen_ids": [303, 305, 306]
     }
   ],
   "instrumente": [
@@ -228,6 +241,7 @@
   "abdeckung": [
     {
       "partei_id": 11,
+      "durchsucht_fuer": [301, 302, 303, 304, 305, 306],
       "massnahmen": [
         {
           "id": 6710,
@@ -255,7 +269,7 @@
           "id": 6712,
           "instrument": 6705,
           "beschreibung": "Klimabonus als sozialer Ausgleich für den CO₂-Preis",
-          "ursachen_ids": [302],
+          "ursachen_ids": [306],
           "zitat": "Um Verbraucher und Unternehmen schnell und effizient mit einem sozialen Ausgleich zu entlasten, schaffen wir einen Klimabonus.",
           "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=24",
           "stand": "2026-09-30",
@@ -321,11 +335,156 @@
             "hinweise": [],
             "ki_entwurf": true
           }
+        },
+        {
+          "id": 10976,
+          "beschreibung": "Bei Krisenlage in Europa Energie- und Umsatzsteuer auf Güter des täglichen Bedarf schnell und ohne langwierige Genehmigung reduzierbar machen",
+          "ursachen_ids": [302, 306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann Preisspitzen in Krisen rasch dämpfen; Steuersenkungen wurden teils weitgehend, teils nur begrenzt weitergegeben. Die Entlastung ist nur vorübergehend, und die Regel hängt von einer Einigung auf EU-Ebene ab.",
+          "zitat": "Wir setzen uns in Europa dafür ein, dass in angespannter Lage die Energie- und Umsatzsteuer für Güter des täglichen Bedarfs schnell und ohne langwierige Genehmigung reduziert werden dürfen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=14",
+          "beleg_studie_url": "https://ideas.repec.org/b/zbw/zewexp/248652.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Die befristete Steuersenkung auf Diesel und Benzin bringt dem Bund rund 2,5 Mrd. Euro weniger Energiesteuer; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/081/2108162.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Verbilligen Steuersenkungen fossile Energie, sinkt laut Umweltbundesamt-Studie der Sparanreiz; das führt zu mehr Emissionen oder später zu stark steigenden CO2-Preisen.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Senkungen von Steuern oder Umlagen auf Energie können laut Umweltbundesamt-Studie ärmere Haushalte relativ stärker entlasten; absolut gewinnen höhere Einkommen mehr.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
+        },
+        {
+          "id": 10977,
+          "beschreibung": "Bei Steuern und Abgaben auf Energie vorhandene Entlastungsspielräume nutzen",
+          "ursachen_ids": [302, 306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Niedrigere Steuern können Energiekosten spürbar senken, wie Berechnungen für Österreich zeigen. Welche Abgabe um wie viel sinkt, bleibt hier offen, ebenso die Finanzierung.",
+          "zitat": "Bei den Steuern und anderen Abgaben auf Energie nutzen wir Entlastungsspielräume.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=22",
+          "beleg_studie_url": "https://www.parlament.gv.at/fachinfos/budgetdienst/Senkung-der-Elektrizitaetsabgabe-2026",
+          "evidenz": "gemischt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Die Stromsteuersenkung für 2027 bringt dem Bund Steuermindereinnahmen von ca. 5,06 Mrd. Euro; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/094/2109408.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Billigere Energie senkt laut Umweltbundesamt-Studie Anreize, (fossile) Energie zu sparen; beim Strom nimmt sie die EEG-Umlage aus: Deren Senkung fördere die Elektrifizierung.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Senkungen von Steuern oder Umlagen auf Energie können laut Umweltbundesamt-Studie ärmere Haushalte relativ stärker entlasten; absolut gewinnen höhere Einkommen mehr.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
+        },
+        {
+          "id": 10978,
+          "beschreibung": "CO2-Bepreisung als Leitinstrument ausbauen und die Einnahmen an Verbraucher und Wirtschaft zurückgeben",
+          "ursachen_ids": [306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eine Rückgabe pro Kopf kann Haushalte mit geringem Einkommen im Schnitt mehr als entschädigen, Härtefälle bleiben. Heizen mit Gas und Öl wird zugleich teurer, und ein Teil der Einnahmen geht an die Wirtschaft.",
+          "zitat": "Die CO2-Bepreisung bauen wir im Instrumentenmix zum Leitinstrument aus und geben deren Einnahmen an Verbraucher und Wirtschaft zurück.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=24",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.917856.de/publikationen/wochenberichte/2024_42_1/co2-bepreisung__klimapraemie_zuegig_einfuehren__bei_hoeheren_einkommen_abschmelzen.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "vorteil",
+                "text": "Ein CO₂-Preis auf Heizen und Verkehr senkt nach Simulationen des DIW den Verbrauch von Heiz- und Kraftstoffen und mindert die klimaschädlichen Emissionen.",
+                "quelle_url": "https://www.diw.de/de/diw_01.c.635240.de/themen_nachrichten/diw_berlin_analysiert_klima_und_verteilungswirkungen_eines_co2_preises_im_waerme_und_verkehrssektor.html",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
+        },
+        {
+          "id": 10979,
+          "beschreibung": "Emissionshandel in der EU schrittweise auf alle Sektoren mit energiebedingten Emissionen ausweiten",
+          "ursachen_ids": [306],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt Anreize zum Energiesparen, verteuert Gas und Heizöl aber zunächst und belastet ohne Ausgleich Haushalte mit geringem Einkommen relativ stärker. Die Ausweitung braucht eine Entscheidung auf EU-Ebene.",
+          "zitat": "Wir wollen ihn in der EU durch schrittweise Einbeziehung aller Sektoren mit ihren energiebedingten Emissionen als zentrales Klimainstrument stärken.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=24",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.917856.de/publikationen/wochenberichte/2024_42_1/co2-bepreisung__klimapraemie_zuegig_einfuehren__bei_hoeheren_einkommen_abschmelzen.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "vorteil",
+                "text": "Ein CO₂-Preis auf Heizen und Verkehr senkt nach Simulationen des DIW den Verbrauch von Heiz- und Kraftstoffen und mindert die klimaschädlichen Emissionen.",
+                "quelle_url": "https://www.diw.de/de/diw_01.c.635240.de/themen_nachrichten/diw_berlin_analysiert_klima_und_verteilungswirkungen_eines_co2_preises_im_waerme_und_verkehrssektor.html",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         }
       ]
     },
     {
       "partei_id": 12,
+      "durchsucht_fuer": [301, 302, 303, 304, 305, 306],
       "massnahmen": [
         {
           "id": 6716,
@@ -342,7 +501,7 @@
           "id": 6717,
           "instrument": 6705,
           "beschreibung": "Klimageld, wenn ab 2027 der europäische CO₂-Preis gilt",
-          "ursachen_ids": [302],
+          "ursachen_ids": [306],
           "zitat": "Wenn ab 2027 die europäische Regelung in Kraft tritt, werden wir durch geeignete Maßnahmen auf europäischer und nationaler Ebene (zum Beispiel Klimageld) dafür Sorge tragen, dass niemand überfordert wird.",
           "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=34",
           "stand": "2026-09-30",
@@ -378,11 +537,23 @@
             "hinweise": [],
             "ki_entwurf": true
           }
+        },
+        {
+          "id": 10980,
+          "instrument": 6704,
+          "beschreibung": "Absenkung der Stromsteuer auf das europäische Mindestmaß dauerhaft beibehalten",
+          "ursachen_ids": [302],
+          "zitat": "Wir werden außerdem die Absenkung der Stromsteuer auf das europäische Mindestmaß entfristen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=7",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true
         }
       ]
     },
     {
       "partei_id": 13,
+      "durchsucht_fuer": [301, 302, 303, 304, 305, 306],
       "massnahmen": [
         {
           "id": 6720,
@@ -410,7 +581,7 @@
           "id": 6722,
           "instrument": 6705,
           "beschreibung": "Sozial gestaffeltes Klimageld",
-          "ursachen_ids": [302],
+          "ursachen_ids": [306],
           "zitat": "Einen Großteil dieser Einnahmen werden wir als sozial gestaffeltes Klimageld an Menschen mit niedrigen und mittleren Einkommen auszahlen.",
           "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=40",
           "stand": "2026-09-30",
@@ -499,11 +670,55 @@
             ],
             "ki_entwurf": true
           }
+        },
+        {
+          "id": 10981,
+          "beschreibung": "Umlagen auf Strom nicht mehr über den Strompreis, sondern aus dem Haushalt finanzieren, damit Strom günstiger wird.",
+          "ursachen_ids": [302],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Senkt den Strompreis für alle Haushalte um mehrere Cent je Kilowattstunde, wenn alle Umlagen übernommen werden. Die Kosten von fast 9 Milliarden Euro im Jahr verschwinden nicht, sondern gehen auf den Bundeshaushalt über.",
+          "zitat": "Wir setzen zugleich den Weg fort, die Kosten nicht umzulegen, sondern anders zu finanzieren und Strom damit für Verbraucher*innen und Unternehmen billiger zu machen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=42",
+          "beleg_studie_url": "https://www.iwkoeln.de/studien/andreas-fischer-thilo-schaefer-kurzfristige-entlastung-fuer-haushalte-und-kmu.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Für die EEG-Zahlungen, früher per Umlage finanziert, waren 2026 im Bundeshaushalt 17,2 Mrd. Euro eingeplant; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/006/2100601.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Günstigerer Strom (am Beispiel Stromsteuer) kann laut Umweltbundesamt-Studie die Elektrifizierung vorantreiben, mittelfristig aber auch den Anreiz zum Stromsparen senken.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Senkungen von Steuern oder Umlagen auf Energie können laut Umweltbundesamt-Studie ärmere Haushalte relativ stärker entlasten; absolut gewinnen höhere Einkommen mehr.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         }
       ]
     },
     {
       "partei_id": 14,
+      "durchsucht_fuer": [301, 302, 303, 304, 305, 306],
       "massnahmen": [
         {
           "id": 6726,
@@ -547,7 +762,7 @@
           "id": 6728,
           "instrument": 6705,
           "beschreibung": "Klimadividende: Einnahmen aus dem Emissionshandel pro Kopf zurückzahlen",
-          "ursachen_ids": [302],
+          "ursachen_ids": [306],
           "zitat": "Wir Freie Demokraten wollen eine Klimadividende einführen, um Einnahmen aus dem Emissionshandel direkt und pauschal pro Kopf an die Bürgerinnen und Bürger zurückzuzahlen.",
           "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=40",
           "stand": "2026-09-30",
@@ -591,17 +806,53 @@
             ],
             "ki_entwurf": true
           }
+        },
+        {
+          "id": 10982,
+          "beschreibung": "Energiesteuer auf Heizstoffe schrittweise auf null senken (EU-Mindestsätze abschmelzen)",
+          "ursachen_ids": [306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann Gas und Heizöl billiger machen, aber erst, wenn auch die deutschen Steuersätze sinken; die Steuer ist nur ein kleiner Teil des Gaspreises. Niedrigere EU-Mindestsätze brauchen die Zustimmung aller Mitgliedstaaten.",
+          "zitat": "Die EU-Mindestsätze für die Energiesteuer auf Heiz- und Kraftstoffe wollen wir angesichts des tendenziell steigenden CO2-Preises sukzessive bis auf null abschmelzen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=17",
+          "evidenz": "offen",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "2024 brachte die Energiesteuer auf Erdgas 2,1 Mrd. Euro und auf andere Heizstoffe 0,9 Mrd. Euro ein; bei null fiele dieses Aufkommen weg – keine berechneten Kosten dieses Wegs.",
+                "quelle_url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Laut Bundesregierung dämpft die Energiesteuer in gewissem Maß den CO₂-Ausstoß, weil sie fossile Brennstoffe verteuert; beim Heizen entfiele dieser Anreiz.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/035/2103516.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         }
       ]
     },
     {
       "partei_id": 15,
+      "durchsucht_fuer": [301, 302, 303, 304, 305, 306],
       "massnahmen": [
         {
           "id": 6729,
           "instrument": 6706,
           "beschreibung": "CO₂-Abgabe abschaffen",
-          "ursachen_ids": [302, 305],
+          "ursachen_ids": [305, 306],
           "zitat": "Abschaffung der CO₂ -Abgabe",
           "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=14",
           "stand": "2026-09-30",
@@ -611,7 +862,7 @@
         {
           "id": 6730,
           "instrument": 6704,
-          "beschreibung": "Energiesteuer reduzieren, Stromsteuer auf das Minimum senken",
+          "beschreibung": "Stromsteuer auf das Minimum senken",
           "ursachen_ids": [302],
           "zitat": "Reduzierung der Energiesteuer und Senkung der Stromsteuer auf das Minimum",
           "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=14",
@@ -667,17 +918,133 @@
             ],
             "ki_entwurf": true
           }
+        },
+        {
+          "id": 10983,
+          "beschreibung": "EEG-Umlage auf Strom abschaffen",
+          "ursachen_ids": [302],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Der Wegfall der Umlage hat Stromkunden 2022 um 3,72 Cent je Kilowattstunde entlastet. Sie liegt seit Juli 2022 bei null und ist seit 2023 abgeschafft; eine weitere Entlastung entsteht nicht, nur die Rückkehr wäre ausgeschlossen.",
+          "zitat": "Ideologiegetriebene Kosten wie EEG-Umlage, CO₂-Steuer und das Gebäudeenergiegesetz (GEG) werden wir abschaffen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=37",
+          "beleg_studie_url": "https://www.bundesregierung.de/breg-de/aktuelles/abschaffung-eeg-umlage-2011728",
+          "evidenz": "belegt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Ohne Umlage zahlt der Bundeshaushalt die EEG-Ausgaben; dafür waren 2026 17,2 Mrd. Euro eingeplant.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/006/2100601.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Günstigerer Strom (am Beispiel Stromsteuer) kann laut Umweltbundesamt-Studie die Elektrifizierung vorantreiben, mittelfristig aber auch den Anreiz zum Stromsparen senken.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Senkungen von Steuern oder Umlagen auf Energie können laut Umweltbundesamt-Studie ärmere Haushalte relativ stärker entlasten; absolut gewinnen höhere Einkommen mehr.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
+        },
+        {
+          "id": 10984,
+          "beschreibung": "Energieerzeugung für den Eigenverbrauch steuer- und abgabenfrei halten",
+          "ursachen_ids": [302, 306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Haushalte mit eigener Anlage sparen Steuern und Umlagen; für kleine Anlagen gilt das weitgehend schon. Haushalte ohne Anlage haben nichts davon und tragen gemeinsame Kosten stärker mit.",
+          "zitat": "Die Technologieoffenheit wird gewährleistet, und für die Industrie sowie die Bürger wird die Energieerzeugung zum Eigenverbrauch steuer- und abgabenfrei gehalten.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=42",
+          "beleg_studie_url": "https://www.pv-magazine.de/2025/05/28/eigenverbrauch-ein-steuersparmodell/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Mehr umlagefreie Eigenversorgung lässt Umlagen für die übrigen Verbraucher steigen; so beschrieb es ein Regierungsentwurf für die damalige EEG-Umlage.",
+                "quelle_url": "https://dserver.bundestag.de/btd/18/013/1801304.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
+        },
+        {
+          "id": 10997,
+          "beschreibung": "Energiesteuer reduzieren",
+          "ursachen_ids": [306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Macht Heizen mit Gas und Öl etwas billiger; bei Gas beträgt die Steuer aber nur 0,55 Cent je Kilowattstunde. Die Entlastung wirkt breit statt gezielt und schwächt Sparanreize; Umfang und Finanzierung bleiben offen.",
+          "zitat": "Reduzierung der Energiesteuer",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=14",
+          "beleg_studie_url": "https://www.imf.org/en/publications/fandd/issues/2022/12/helping-europe-households-celasun-iakova/index.md",
+          "evidenz": "gemischt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: 2024 brachte die Energiesteuer auf Erdgas 2,1 Mrd. Euro und auf andere Heizstoffe 0,9 Mrd. Euro ein; eine Senkung mindert diese Einnahmen – das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Laut Bundesregierung dämpft die Energiesteuer in gewissem Maß den CO₂-Ausstoß, weil sie fossile Brennstoffe verteuert; eine Senkung beim Heizen schwächt diesen Anreiz.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/035/2103516.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Energiesteuersenkungen können je nach Ausgestaltung kleine Einkommen im Verhältnis stärker entlasten; in Euro werden Haushalte mit hohem Einkommen wegen höheren Konsums stärker entlastet.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         }
       ]
     },
     {
       "partei_id": 16,
+      "durchsucht_fuer": [301, 302, 303, 304, 305, 306],
       "massnahmen": [
         {
           "id": 6734,
           "instrument": 6705,
           "beschreibung": "Soziales Klimageld von 320 Euro pro Person und Jahr",
-          "ursachen_ids": [302],
+          "ursachen_ids": [306],
           "zitat": "ein soziales Klimageld von 320 Euro jährlich pro Person als Direktzahlung einführen",
           "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=7",
           "stand": "2026-09-30",
@@ -737,7 +1104,7 @@
           "id": 6738,
           "instrument": 6706,
           "beschreibung": "Keine CO₂-Preise im Wärmebereich",
-          "ursachen_ids": [302, 305],
+          "ursachen_ids": [305, 306],
           "zitat": "Mieter*innen können ihre Heizungen nicht wechseln, deshalb lehnen wir CO2-Preise im Wärmebereich ab",
           "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=34",
           "stand": "2026-09-30",
@@ -777,11 +1144,40 @@
             ],
             "ki_entwurf": true
           }
+        },
+        {
+          "id": 10985,
+          "beschreibung": "Umlagefinanzierte Förderung neuer Gaskraftwerke ablehnen (keine neue Umlage auf Strom)",
+          "ursachen_ids": [302],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Vermeidet einen künftigen Aufschlag, den eine frühe Schätzung bei rund einem halben Cent je Kilowattstunde sah. Heutige Strompreise sinken dadurch nicht, und neue Kraftwerke müssten anders finanziert werden.",
+          "zitat": "Eine umlagefinanzierte Förderung neuer Gaskraftwerke lehnen wir ab.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=34",
+          "evidenz": "offen",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Ohne Umlage entfiele auch für Unternehmen ein Aufschlag; die so zu deckenden Förderkosten schätzt der Regierungsentwurf für 2032 bis 2045 auf 0,9 bis 2,3 Mrd. Euro im Jahr.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/062/2106279.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         }
       ]
     },
     {
       "partei_id": 17,
+      "durchsucht_fuer": [301, 302, 303, 304, 305, 306],
       "massnahmen": [
         {
           "id": 6829,
@@ -825,7 +1221,7 @@
           "id": 6831,
           "instrument": 6706,
           "beschreibung": "CO₂-Preis abschaffen",
-          "ursachen_ids": [302, 305],
+          "ursachen_ids": [305, 306],
           "zitat": "Den CO2-Preis, der alles teurer macht, ohne dass es für die meisten Menschen Alternativen gibt, wollen wir abschaffen.",
           "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=10",
           "stand": "2026-09-30",
@@ -928,6 +1324,42 @@
                 "richtung": "vorteil",
                 "text": "Wärmepumpen ersetzen fossile Heizungen; laut Umweltbundesamt ist ihre Klimabilanz schon heute gut und wird mit mehr Strom aus erneuerbaren Energien besser, Ölheizungen emittieren am meisten CO₂.",
                 "quelle_url": "https://www.umweltbundesamt.de/themen/mehr-klimaschutz-einer-neuen-heizung",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
+        },
+        {
+          "id": 10986,
+          "beschreibung": "Den europäischen Emissionshandel globalisieren oder auf EU-Ebene für dessen Abschaffung werben",
+          "ursachen_ids": [306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eine Abschaffung würde den CO₂-Preis auf Gas und Heizöl vermeiden, eine weltweite Ausweitung senkt die Heizkosten dagegen nicht. Beide Wege hängen von der EU oder anderen Staaten ab.",
+          "zitat": "Der europäische Emissionshandel muss entweder globalisiert werden, oder Deutschland sollte auf EU-Ebene für seine Abschaffung werben.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=11",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.917856.de/publikationen/wochenberichte/2024_42_1/co2-bepreisung__klimapraemie_zuegig_einfuehren__bei_hoeheren_einkommen_abschmelzen.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Bei einer Abschaffung fielen die Auktionserlöse aus dem EU-Emissionshandel weg; 2025 waren es für Deutschland rund 5,4 Mrd. Euro.",
+                "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/emissionshandel-21-milliarden-euro-fliessen-in-den",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Deutsche Anlagen im EU-Emissionshandel haben ihre Emissionen seit dessen Start um etwa 47 Prozent reduziert; bei einer Abschaffung entfiele dieses Instrument.",
+                "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/20-jahre-europaeischer-emissionshandel-deutsche",
                 "belegstufe": "A"
               }
             ],

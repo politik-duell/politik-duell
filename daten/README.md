@@ -15,7 +15,7 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 > npm run daten:bestand -- --json  # strukturierte JSON-Ausgabe
 > ```
 
-**Stand:** 22. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-10-23`, geprüft mit `npm run daten:bestand`).
+**Stand:** 22. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-12-22`, geprüft mit `npm run daten:bestand`).
 **Grundlage:** 7 Parteien (7 Bundesprogramme zur BTW 2025) und 3 Bundesländer (21 aktuelle Landesprogramme: BE, MV, ST zu den Landtagswahlen 2026).
 
 **Abdeckung und Prüfstatus sind getrennt:** *Erfasst* bedeutet, dass die Einträge im Repository vorliegen. *Fachlich geprüft* bzw. *öffentlich spielbar* sind Einträge erst nach unabhängiger Prüfung (`geprueft: true` bzw. `bewertung.anzahl >= 2` + Belegprüfung). In der geschlossenen Testphase und in der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) sind zusätzlich gekennzeichnete **KI-Entwürfe** spielbar (mit deutlichem Hinweis am Ergebnis).
@@ -23,12 +23,12 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 | Bereich | Erfasst | Fachlich geprüft | Öffentlich spielbar | Testphase / Beta (KI-Entwurf) |
 | --- | ---: | ---: | ---: | ---: |
 | Themen (alle Bundesprogramme) | 45 (44 vollst.) | 0 | 0 | 44 |
-| Ursachen (Bund / Land) | 190 (116 / 74) | – | – | – |
+| Ursachen (Bund / Land) | 191 (117 / 74) | – | – | – |
 | Instrumente (Bund / Land) | 829 (414 / 415) | 0 | 0 | 829 |
-| Einzelmaßnahmen (Bund / Land) | 763 (520 / 243) | 0 | 0 | 763 |
-| Maßnahmen gesamt (Bund / Land) | 4.003 (1.584 / 2.419) | 0 | 0 | 4.003 |
-| – davon über Instrument gebündelt | 3.240 | – | – | – |
-| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.592 | – | – | – |
+| Einzelmaßnahmen (Bund / Land) | 774 (531 / 243) | 0 | 0 | 774 |
+| Maßnahmen gesamt (Bund / Land) | 4.015 (1.596 / 2.419) | 0 | 0 | 4.015 |
+| – davon über Instrument gebündelt | 3.241 | – | – | – |
+| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.603 | – | – | – |
 | Haltungen (alle Parteien / ohne Positionen) | 37 (27 vollst., 10 ohne Pos.) | 2 | 2 | 25 |
 | Haltungspositionen (Bund) | 189 / 259 | 14 | 14 | 175 |
 
@@ -45,10 +45,10 @@ Ein Thema zählt als vollständig, wenn alle aktuellen Programme der jeweiligen 
 | – Sachsen-Anhalt (ST, Wahl 2026-09-06, 7 Programme) | 196 / 196 (28/28 Themen vollst.) | 175 / 21 | 0 | 0 | 196 |
 
 **Freigaben, Symptomgruppen und Nebenwirkungen:**
-- **Themen-Freigabe (Phase A):** 3 durch Betreiberin, 27 KI-Freigabe, 15 Altbestand ohne Freigabe-Feld (vor 2. 10. 2026).
+- **Themen-Freigabe (Phase A):** 3 durch Betreiberin, 28 KI-Freigabe, 14 Altbestand ohne Freigabe-Feld (vor 2. 10. 2026).
 - **Haltungen-Freigabe (Phase A):** 3 durch Betreiberin, 34 KI-Freigabe; insgesamt 92 Zielkonflikte. Öffentlich vollständig geprüft und spielbar sind bisher 2 Haltungen (`01-tempolimit`, `02-zuwanderung`; 14 Positionen).
 - **Symptomgruppen:** 23 gesamt (22 gegengelesen, 1 KI-Entwurf).
-- **Nebenwirkungen an Prüfeinheiten:** 312 erfasst (147 Instrumente, 165 Einzelmaßnahmen; alle 312 als KI-Entwurf).
+- **Nebenwirkungen an Prüfeinheiten:** 323 erfasst (147 Instrumente, 176 Einzelmaßnahmen; alle 323 als KI-Entwurf).
 
 Die fiktiven Beispieldaten für „Mit Beispieldaten spielen“ und einen Teil der Tests liegen getrennt in [`beispiel/`](beispiel/) und werden nicht weiter gepflegt.
 
@@ -62,7 +62,7 @@ Die Reihenfolge ist wichtig für die Neutralität.
    Eigener Pull Request, damit die Ursachen feststehen, bevor Maßnahmen dazukommen (die Prüfung lehnt Ursachen oder Ziel und Maßnahmen desselben Themas im selben Pull Request ab). Die Themendatei enthält dann noch keine `abdeckung` – das Thema gilt für alle Parteien als „noch nicht erfasst“. Die Perspektivenprüfung nennt je Ursache die **Lösungsrichtungen** aus der Debatte; jede bekommt beim Erfassen eigene Suchbegriffe. Freigegeben sind Ziel und Ursachen, wenn die Betreiberin `freigabe` (Datum, bestätigte Quellen) einträgt.
    **Testphase:** Für den schnellen Aufbau genügt eine **KI-Freigabe** (`"freigabe": { "datum": "…", "art": "ki" }`, gesetzt von `/thema-anlegen`). Dann dürfen Ursachen und Maßnahmen im selben Pull Request stehen, wenn die Ursachen vorher in einem **eigenen Commit** mit der KI-Freigabe feststanden und sich danach nicht mehr ändern – das prüft `npm run daten:id -- --gegen` am Commit-Verlauf. Geprüft (`geprueft: true`) darf in einem solchen Thema nichts sein, bis die Betreiberin die KI-Freigabe durch ihre eigene ersetzt.
 2. **Maßnahmen aus den Programmen erfassen.**
-   Für **jede** Partei entweder Maßnahmen mit **wörtlichem Zitat** (`zitat`) und Seitenanker eintragen oder ausdrücklich `keine_massnahme` mit kurzer Begründung („Programm Stand … durchsucht, Kapitel … enthält nichts zu …“). Neue Einträge haben `"geprueft": false`. Nur Maßnahmen aufnehmen, die an einer der erfassten Ursachen ansetzen. Ursachen werden dafür grundsätzlich nicht nachträglich ergänzt; Ausnahmen (bisher: Miete 204–206, Pflege 1005, Bus und Bahn 804; Sicherheit 904–910 bis zur Neuanlage am 2. 10. 2026) sind mit `nachtraeglich` gekennzeichnet. Werkzeuge dafür: siehe „Erfassen“.
+   Für **jede** Partei entweder Maßnahmen mit **wörtlichem Zitat** (`zitat`) und Seitenanker eintragen oder ausdrücklich `keine_massnahme` mit kurzer Begründung („Programm Stand … durchsucht, Kapitel … enthält nichts zu …“). Neue Einträge haben `"geprueft": false`. Nur Maßnahmen aufnehmen, die an einer der erfassten Ursachen ansetzen. Ursachen werden dafür grundsätzlich nicht nachträglich ergänzt; Ausnahmen (bisher: Miete 204–206, Pflege 1005, Energiepreise 306, Bus und Bahn 804; Sicherheit 904–910 bis zur Neuanlage am 2. 10. 2026) sind mit `nachtraeglich` gekennzeichnet. Werkzeuge dafür: siehe „Erfassen“.
 3. **Entwurf bewerten** nach dem Maßstab unten, möglichst **ohne Parteinamen** (Maßnahmentext allein beurteilen). Schlägt ein anderes Programm denselben Lösungsweg vor, auf dessen **Instrument** verweisen statt neu zu bewerten; kommt ein Lösungsweg in mehreren Programmen vor, ein Instrument anlegen (siehe „Instrumente“). Die Entwurfswerte sind die „Empfehlung“, die Prüfende erst nach ihrer eigenen Bewertung sehen.
 4. **Prüfen:** Eingeladene Prüfende bewerten in der App, die Betreiberin prüft die Belege und setzt `"geprueft": true` (siehe „Prüfung“).
 
@@ -221,6 +221,8 @@ Jedes Thema hat ein **Ziel aus Sicht der Betroffenen** (`ziel`, z. B. Miete: „
 | 3 | `hilft stark` | setzt direkt an einer Hauptursache an; die Wirkung ist gut belegt (Studie oder Erfahrungen anderswo) |
 
 **Ablehnungen:** Lehnt eine Maßnahme ein Mittel ab oder nimmt es zurück, zählt nur, was sie selbst zum Ziel beiträgt. Ist das abgelehnte Mittel nicht selbst Teil des Problems (anders als etwa ein CO₂-Preis bei Energiekosten), ist die Wirksamkeit 0 – auch wenn das Mittel nur schwach wirkt. Was das Programm stattdessen vorschlägt, wird als eigene Maßnahme bewertet (Entscheidung der Betreiberin, 2. 10. 2026).
+
+**Bereits Geltendes:** Maßgeblich ist der Stand bei Veröffentlichung des Programms. Fordert eine Maßnahme nur, was damals schon vollständig galt oder abgeschafft war (Beispiel: die seit 2023 abgeschaffte EEG-Umlage abschaffen), ist die Wirksamkeit höchstens 1: Für die Betroffenen verbessert sich nichts zusätzlich. Die Begründung nennt, seit wann es gilt. Die Grenze gilt nicht, wenn die Maßnahme das Bestehende erweitert, verschärft oder besser durchsetzt oder wenn sie etwas fortführt, das sonst ausläuft, laufend neu finanziert werden muss oder dessen Abschaffung konkret zur Wahl steht. Was erst nach Veröffentlichung des Programms beschlossen wurde, zählt voll (ergänzt 22. 12. 2026).
 
 ### Umsetzbarkeit (0–3): Ist die Maßnahme realistisch?
 
