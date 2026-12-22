@@ -2,10 +2,7 @@
   "id": 27,
   "frage": "Soll der Staat eine höhere Geburtenrate gezielt fördern?",
   "beschreibung": "Ob der Staat mit seiner Politik ausdrücklich das Ziel verfolgen soll, dass mehr Kinder geboren werden, oder ob er Familien nur unterstützt, ohne die Geburtenrate als Ziel zu setzen.",
-  "verwandte_themen": [
-    7,
-    17
-  ],
+  "verwandte_themen": [7, 17],
   "zielkonflikte": [
     {
       "seite": "ja",
@@ -23,25 +20,80 @@
     "teils": "Will Familien und Kinderwünsche unterstützen, ohne eine Geburtenrate als Ziel zu setzen, oder nennt Geburten als ein Ziel unter mehreren oder nur unter Bedingungen.",
     "nein": "Lehnt eine staatliche Politik mit dem Ziel höherer Geburtenzahlen ab oder setzt allein auf andere Wege wie Zuwanderung."
   },
-  "suchbegriffe": [
-    "geburtenrate",
-    "geburtenziffer",
-    "geburtenzahl",
-    "geburtenrückgang",
-    "demografi",
-    "bevölkerungsentwicklung",
-    "kinderwunsch",
-    "kinderzahl",
-    "mehr kinder"
-  ],
-  "schlagwoerter": [
-    "geburtenrate",
-    "kinder",
-    "demografie",
-    "familienpolitik"
-  ],
+  "suchbegriffe": ["geburtenrate", "geburtenziffer", "geburtenzahl", "geburtenrückgang", "demografi", "bevölkerungsentwicklung", "kinderwunsch", "kinderzahl", "mehr kinder"],
+  "schlagwoerter": ["geburtenrate", "kinder", "demografie", "familienpolitik"],
   "freigabe": {
     "datum": "2026-10-05",
     "art": "ki"
-  }
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "keine_aussage",
+      "begruendung": "Nächstliegende Stelle (S. 62) ohne eindeutige Position: Das Zitat spricht nur allgemein vom Spielraum für ein eigenverantwortliches Familienleben. Zu Geburten, Kinderwünschen oder konkreter Unterstützung sagt es nichts.",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "teils",
+      "kurzfassung": "Will Familien mit Geldleistungen sowie Betreuung, Bildung und Pflege stärken, ohne eine höhere Geburtenrate als Ziel zu nennen.",
+      "zitat": "Wir machen Familien stark. Wir setzen auf ein Maßnahmenpaket, um Kinderarmut weiter zu bekämpfen: mit der Unterstützung der Erwerbseinkommen durch Wohngeld, Kindergeld und Kinderzuschlag, mit Angeboten von Betreuung, Bildung und Pflege, auf die man sich verlassen kann.",
+      "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=26",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "teils",
+      "kurzfassung": "Will Familien finanziell und durch gute Rahmenbedingungen unterstützen, ohne eine höhere Geburtenrate als Ziel zu nennen.",
+      "zitat": "Alle Familien sollen sich daher auf gute und unterstützende Rahmenbedingungen verlassen können. Dafür braucht es finanzielle Unterstützung, die Familien fördert und in schwierigen Lebensphasen Sicherheit gibt.",
+      "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=81",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "teils",
+      "kurzfassung": "Will nicht-kommerzielle Leihmutterschaft ermöglichen und Kinderwunschbehandlungen finanziell besser fördern, ohne eine höhere Geburtenrate als Ziel zu nennen.",
+      "zitat": "Wir wollen außerdem die nicht-kommerzielle Leihmutterschaft ermöglichen mit einem klaren Rechtsrahmen und eine bessere finanzielle Förderung von Kinderwunschbehandlungen, unabhängig von Familienstand oder sexueller Orientierung.",
+      "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=31",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "ja",
+      "kurzfassung": "Will mit einer aktivierenden Familienpolitik die Zahl der Geburten steigern und eine demografische Wende erreichen.",
+      "zitat": "Durch eine aktivierende Familienpolitik strebt die AfD eine Geburtensteigerung und damit die demografische Wende in Deutschland an, die nicht nur das individuelle Glück der Eltern, sondern auch unsere Kulturweitergabe sicherstellt und die Sozialsysteme stabilisiert.",
+      "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=146",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "teils",
+      "kurzfassung": "Will künstliche Befruchtung allen zugänglich machen und zumindest teilweise über die Krankenkassen finanzieren, ohne eine höhere Geburtenrate als Ziel zu nennen.",
+      "zitat": "Eine künstliche Befruchtung (Kinderwunschbehandlung) muss allen zur Verfügung stehen, unabhängig von sexueller Orientierung, geschlechtlicher Identität, Ehe oder Beziehungsstatus, auch Ledigen. Sie muss von den gesetzlichen Krankenkassen (teil-)finanziert werden.",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=47",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "teils",
+      "kurzfassung": "Will finanzielle Bedingungen und eine Kultur fördern, in der sich Menschen gerne für Kinder entscheiden.",
+      "zitat": "Wir wollen finanzielle Rahmenbedingungen schaffen und zu einer Kultur beitragen, in der Menschen sich gerne für Kinder entscheiden.",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=31",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
 }
