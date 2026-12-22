@@ -176,6 +176,11 @@ export function Methode() {
         abgelehnte Mittel nicht selbst Teil des Problems, ist die Wirksamkeit 0 – auch wenn es nur schwach wirkt. Was
         eine Partei stattdessen vorschlägt, bewerten wir als eigene Maßnahme.
       </p>
+      <p>
+        Fordert ein Programm nur, was bei seiner Veröffentlichung schon vollständig galt, vergeben wir höchstens 1: Für
+        die Betroffenen verbessert sich nichts zusätzlich. Das gilt nicht, wenn die Maßnahme das Bestehende erweitert,
+        verschärft oder sichert – etwa weil es sonst ausläuft. Was erst danach beschlossen wurde, zählt voll.
+      </p>
       <h3>Umsetzbarkeit: Ist sie rechtlich, finanziell und zeitlich realistisch?</h3>
       <Skala stufen={UMSETZBARKEIT} />
       <p>

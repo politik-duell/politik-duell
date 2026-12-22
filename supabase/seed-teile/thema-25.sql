@@ -10,7 +10,6 @@ delete from public.pruef_einheiten where thema_id = 25;
 
 -- Lösungswege für die Forderungskarte (ohne Punkte). Upsert, damit gespeicherte Forderungen ihren Verweis behalten.
 insert into public.instrumente (id, thema_id, name, begruendung, evidenz, beleg_studie_url, ebene, entspricht, ki_entwurf, entwurf_herkunft, nebenwirkungen) values
-  (10227, 25, 'Plattformen zum Entfernen rechtswidriger Hassinhalte verpflichten (Bund)', 'Löschpflichten mit Bußgeld senkten nach NetzDG-Studie Hass online und Hasskriminalität offline; die Pflicht besteht über den DSA aber schon, und eigene nationale Regeln sind durch die EU-Harmonisierung begrenzt.', 'belegt', 'https://econpapers.repec.org/RePEc:cge:wacage:701', 'bund', null, true, 'blind', null),
   (10228, 25, 'Digitales Gewaltschutzgesetz mit gerichtlichen Accountsperren und Betroffenenrechten (Bund)', 'Sperren von Täterkonten senkten in Fallstudien Aktivität und Toxizität, Betroffene erhalten einen Rechtsweg; Ausweichen auf neue Konten oder andere Plattformen schwächt die Wirkung, die Belege sind begrenzt.', 'gemischt', 'https://cscw2021.cc.gatech.edu/?p=43', 'bund', null, true, 'blind', null),
   (10229, 25, 'Login-Falle zur Identifizierung anonymer Täter (Bund)', 'Schließt eine Ermittlungslücke bei anonymen Konten und macht Anzeigen aussichtsreicher; zur tatsächlichen Wirkung auf Aufklärung und Abschreckung gibt es kaum Untersuchungen.', 'offen', null, 'bund', null, true, 'blind', null),
   (10230, 25, 'Verfolgung von Hasskriminalität durch Polizei und Schwerpunktstaatsanwaltschaften stärken (Bund)', 'Spezialisierte Stellen erhöhen Fallzahlen und Verfahren, eine Wirkung auf Melde- und Anzeigeverhalten ist nicht untersucht; Polizei und Staatsanwaltschaften sind überwiegend Ländersache.', 'offen', null, 'bund', null, true, 'blind', null),
@@ -26,13 +25,14 @@ insert into public.instrumente (id, thema_id, name, begruendung, evidenz, beleg_
   (10240, 25, 'Zivilgesellschaftliche und Demokratie-Projekte gegen Hass fördern (Land)', 'Kann Prävention und Gegenrede stärken; der Bezug zu Anfeindungen im Netz ist unbestimmt und die Wirkung solcher Förderung kaum untersucht.', 'offen', null, 'land', null, true, 'blind', null),
   (10356, 25, 'Öffentliche Förderung von Meldestellen beenden (Bund)', 'Weniger Meldewege erschweren Betroffenen das Melden; Befürworter verweisen auf Meinungsfreiheit, ein Beitrag zum Schutz vor Anfeindungen ist nicht erkennbar. Der Bund kann eigene Förderung einstellen.', 'offen', null, 'bund', null, true, 'blind', null),
   (10357, 25, 'Strafrechtsschutz bei Ehrdelikten gegen Personen des politischen Lebens zurücknehmen (Bund)', 'Weniger Strafschutz gibt Betroffenen weniger Handhabe gegen Anfeindungen; Kritiker der Norm sehen darin Schutz der Meinungsfreiheit, zum Ziel trägt es nicht bei. Der Bund kann das StGB ändern.', 'offen', null, 'bund', null, true, 'blind', null),
-  (10358, 25, 'Unbestimmte Zusage, Hasskriminalität konsequent zu verfolgen (Land)', 'Strafverfolgung kann Betroffenen Rückhalt geben und abschrecken; ohne konkretes Mittel (Personal, Stellen, Meldeweg) bleibt offen, was sich ändert, die Wirkung ist kaum untersucht.', 'offen', null, 'land', null, true, 'blind', null)
+  (10358, 25, 'Unbestimmte Zusage, Hasskriminalität konsequent zu verfolgen (Land)', 'Strafverfolgung kann Betroffenen Rückhalt geben und abschrecken; ohne konkretes Mittel (Personal, Stellen, Meldeweg) bleibt offen, was sich ändert, die Wirkung ist kaum untersucht.', 'offen', null, 'land', null, true, 'blind', null),
+  (10998, 25, 'Plattformen zum Entfernen rechtswidriger Hassinhalte verpflichten (Bund)', 'Löschpflicht ab Kenntnis gilt bereits: NetzDG seit 2017, EU-weit DSA seit Februar 2024; Verschärfung nicht genannt. Zwei Datenanalysen fanden nach dem NetzDG weniger Hass in Beiträgen, eine Interviewstudie sieht kaum Wirkung.', 'gemischt', 'https://econpapers.repec.org/RePEc:cge:wacage:701', 'bund', null, true, 'blind', null)
 on conflict (id) do update set thema_id = excluded.thema_id, name = excluded.name, begruendung = excluded.begruendung,
   evidenz = excluded.evidenz, beleg_studie_url = excluded.beleg_studie_url, ebene = excluded.ebene,
   entspricht = excluded.entspricht, ki_entwurf = excluded.ki_entwurf, entwurf_herkunft = excluded.entwurf_herkunft,
   nebenwirkungen = excluded.nebenwirkungen;
 
-delete from public.instrumente where thema_id = 25 and id not in (10227, 10228, 10229, 10230, 10231, 10232, 10233, 10234, 10235, 10236, 10237, 10238, 10239, 10240, 10356, 10357, 10358);
+delete from public.instrumente where thema_id = 25 and id not in (10228, 10229, 10230, 10231, 10232, 10233, 10234, 10235, 10236, 10237, 10238, 10239, 10240, 10356, 10357, 10358, 10998);
 
 insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursachen_ids, instrument_id, wirksamkeit, umsetzbarkeit,
   rollen_modifikator, begruendung, beleg_programm_url, beleg_studie_url, evidenz, stand, geprueft, ki_entwurf, entwurf_herkunft, nebenwirkungen) values
@@ -53,7 +53,7 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (10255, 25, 12, null, 'Datenschutz bei Hassdelikten: Wohnanschrift im Strafverfahren nicht mehr durch Akteneinsicht offenlegen', '{2501}', null, 1, 3, null, 'Nimmt Betroffenen die Sorge, dass Täter über die Akte ihre Anschrift erfahren, und senkt so eine Hürde für Anzeigen; die Reichweite ist eng, die Wirkung nicht untersucht.', 'https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=48', null, 'offen', '2026-10-20', false, true, 'blind', null),
   (10256, 25, 12, null, 'Volksverhetzungsparagrafen überarbeiten, um Schutzlücken bei menschenverachtender Hetze zu schließen', '{2501}', 10232, 1, 3, null, 'Neue oder klarere Straftatbestände geben Betroffenen eine Handhabe; ob sie Hass im Netz verringern, hängt von der Durchsetzung ab und ist kaum untersucht.', 'https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=48', null, 'offen', '2026-10-20', false, true, 'blind', null),
   (10257, 25, 12, null, 'Ansprechstelle für Kommunalpolitik im Deutschen Forum Kriminalprävention stärken', '{2501}', 10231, 2, 2, null, 'Beratung senkt den Aufwand für Betroffene, gegen Hass vorzugehen, Evaluationen zeigen hohe Zufriedenheit; Wirkung auf Meldungen und Anzeigen ist kaum gemessen, der Bund kann nur über Programme fördern.', 'https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=48', null, 'offen', '2026-10-20', false, true, 'blind', null),
-  (10258, 25, 12, null, 'Plattformbetreiber verpflichten, illegale Inhalte zu entfernen', '{2502}', 10227, 2, 2, null, 'Löschpflichten mit Bußgeld senkten nach NetzDG-Studie Hass online und Hasskriminalität offline; die Pflicht besteht über den DSA aber schon, und eigene nationale Regeln sind durch die EU-Harmonisierung begrenzt.', 'https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=45', 'https://econpapers.repec.org/RePEc:cge:wacage:701', 'belegt', '2026-10-20', false, true, 'blind', null),
+  (10258, 25, 12, null, 'Plattformbetreiber verpflichten, illegale Inhalte zu entfernen', '{2502}', 10998, 1, 3, null, 'Löschpflicht ab Kenntnis gilt bereits: NetzDG seit 2017, EU-weit DSA seit Februar 2024; Verschärfung nicht genannt. Zwei Datenanalysen fanden nach dem NetzDG weniger Hass in Beiträgen, eine Interviewstudie sieht kaum Wirkung.', 'https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=45', 'https://econpapers.repec.org/RePEc:cge:wacage:701', 'gemischt', '2026-10-20', false, true, 'blind', null),
   (10259, 25, 12, null, 'Plattformen verpflichten, Algorithmen und Entscheidungsprozesse der Inhaltsdarstellung offenzulegen', '{2502}', null, 1, 1, null, 'Offenlegung von Algorithmen erleichtert Aufsicht über Plattformen, wirkt auf Hassinhalte aber nur mittelbar; Transparenzpflichten regelt weitgehend der EU-weite DSA.', 'https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=50', null, 'offen', '2026-10-20', false, true, 'blind', null),
   (10260, 25, 12, 'BE', 'Digitale Präventionsansätze gegen Hassrede und Radikalisierung, Teil einer Strategie für Zusammenhalt im Netz.', '{2503}', 10239, 2, 3, null, 'Schulische Programme gegen Cybermobbing senkten Täterschaft in einer Meta-Analyse um 10–15 %; andere Auswertungen sind weniger eindeutig, reine Aufklärungskampagnen sind kaum untersucht.', 'https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=29', 'https://www.vrc.crim.cam.ac.uk/node/1282', 'gemischt', '2026-10-20', false, true, 'blind', null),
   (10261, 25, 12, 'BE', 'Hasskriminalität online wie offline stärker bekämpfen, Beratungsstellen stärken und Aufklärungsquoten erhöhen.', '{2501}', 10233, 2, 3, null, 'Beratung und geschulte Fachkräfte senken die Hürden, gegen Anfeindungen vorzugehen, Evaluationen zeigen hohe Zufriedenheit; belastbare Wirkungsbelege zu Meldungen fehlen.', 'https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=30', null, 'offen', '2026-10-20', false, true, 'blind', null),
@@ -119,7 +119,6 @@ select setval(pg_get_serial_sequence('public.massnahmen', 'id'), (select max(id)
 
 -- Was Prüfende je Thema bewerten (auch ungeprüfte Einträge): Instrumente und Maßnahmen ohne Instrument.
 insert into public.pruef_einheiten (id, thema_id) values
-  (10227, 25),
   (10228, 25),
   (10229, 25),
   (10230, 25),
@@ -155,7 +154,8 @@ insert into public.pruef_einheiten (id, thema_id) values
   (10358, 25),
   (10368, 25),
   (10374, 25),
-  (10375, 25);
+  (10375, 25),
+  (10998, 25);
 
 insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand, ki_entwurf, durchsucht_fuer) values
   (25, 11, null, 'massnahmen', null, '2026-10-20', true, '{2501,2502,2503}'),
