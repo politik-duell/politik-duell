@@ -15,7 +15,7 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 > npm run daten:bestand -- --json  # strukturierte JSON-Ausgabe
 > ```
 
-**Stand:** 20. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-10-23`, geprüft mit `npm run daten:bestand`).
+**Stand:** 22. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-12-22`, geprüft mit `npm run daten:bestand`).
 **Grundlage:** 7 Parteien (7 Bundesprogramme zur BTW 2025) und 3 Bundesländer (21 aktuelle Landesprogramme: BE, MV, ST zu den Landtagswahlen 2026).
 
 **Abdeckung und Prüfstatus sind getrennt:** *Erfasst* bedeutet, dass die Einträge im Repository vorliegen. *Fachlich geprüft* bzw. *öffentlich spielbar* sind Einträge erst nach unabhängiger Prüfung (`geprueft: true` bzw. `bewertung.anzahl >= 2` + Belegprüfung). In der geschlossenen Testphase und in der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) sind zusätzlich gekennzeichnete **KI-Entwürfe** spielbar (mit deutlichem Hinweis am Ergebnis).
@@ -23,7 +23,7 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 | Bereich | Erfasst | Fachlich geprüft | Öffentlich spielbar | Testphase / Beta (KI-Entwurf) |
 | --- | ---: | ---: | ---: | ---: |
 | Themen (alle Bundesprogramme) | 45 (44 vollst.) | 0 | 0 | 44 |
-| Ursachen (Bund / Land) | 190 (116 / 74) | – | – | – |
+| Ursachen (Bund / Land) | 191 (117 / 74) | – | – | – |
 | Instrumente (Bund / Land) | 815 (400 / 415) | 0 | 0 | 815 |
 | Einzelmaßnahmen (Bund / Land) | 794 (551 / 243) | 0 | 0 | 794 |
 | Maßnahmen gesamt (Bund / Land) | 4.003 (1.584 / 2.419) | 0 | 0 | 4.003 |
@@ -62,7 +62,7 @@ Die Reihenfolge ist wichtig für die Neutralität.
    Eigener Pull Request, damit die Ursachen feststehen, bevor Maßnahmen dazukommen (die Prüfung lehnt Ursachen oder Ziel und Maßnahmen desselben Themas im selben Pull Request ab). Die Themendatei enthält dann noch keine `abdeckung` – das Thema gilt für alle Parteien als „noch nicht erfasst“. Die Perspektivenprüfung nennt je Ursache die **Lösungsrichtungen** aus der Debatte; jede bekommt beim Erfassen eigene Suchbegriffe. Freigegeben sind Ziel und Ursachen, wenn die Betreiberin `freigabe` (Datum, bestätigte Quellen) einträgt.
    **Testphase:** Für den schnellen Aufbau genügt eine **KI-Freigabe** (`"freigabe": { "datum": "…", "art": "ki" }`, gesetzt von `/thema-anlegen`). Dann dürfen Ursachen und Maßnahmen im selben Pull Request stehen, wenn die Ursachen vorher in einem **eigenen Commit** mit der KI-Freigabe feststanden und sich danach nicht mehr ändern – das prüft `npm run daten:id -- --gegen` am Commit-Verlauf. Geprüft (`geprueft: true`) darf in einem solchen Thema nichts sein, bis die Betreiberin die KI-Freigabe durch ihre eigene ersetzt.
 2. **Maßnahmen aus den Programmen erfassen.**
-   Für **jede** Partei entweder Maßnahmen mit **wörtlichem Zitat** (`zitat`) und Seitenanker eintragen oder ausdrücklich `keine_massnahme` mit kurzer Begründung („Programm Stand … durchsucht, Kapitel … enthält nichts zu …“). Neue Einträge haben `"geprueft": false`. Nur Maßnahmen aufnehmen, die an einer der erfassten Ursachen ansetzen. Ursachen werden dafür grundsätzlich nicht nachträglich ergänzt; Ausnahmen (bisher: Miete 204–206, Pflege 1005, Bus und Bahn 804; Sicherheit 904–910 bis zur Neuanlage am 2. 10. 2026) sind mit `nachtraeglich` gekennzeichnet. Werkzeuge dafür: siehe „Erfassen“.
+   Für **jede** Partei entweder Maßnahmen mit **wörtlichem Zitat** (`zitat`) und Seitenanker eintragen oder ausdrücklich `keine_massnahme` mit kurzer Begründung („Programm Stand … durchsucht, Kapitel … enthält nichts zu …“). Neue Einträge haben `"geprueft": false`. Nur Maßnahmen aufnehmen, die an einer der erfassten Ursachen ansetzen. Ursachen werden dafür grundsätzlich nicht nachträglich ergänzt; Ausnahmen (bisher: Miete 204–206, Pflege 1005, Energiepreise 306, Bus und Bahn 804; Sicherheit 904–910 bis zur Neuanlage am 2. 10. 2026) sind mit `nachtraeglich` gekennzeichnet. Werkzeuge dafür: siehe „Erfassen“.
 3. **Entwurf bewerten** nach dem Maßstab unten, möglichst **ohne Parteinamen** (Maßnahmentext allein beurteilen). Schlägt ein anderes Programm denselben Lösungsweg vor, auf dessen **Instrument** verweisen statt neu zu bewerten; kommt ein Lösungsweg in mehreren Programmen vor, ein Instrument anlegen (siehe „Instrumente“). Die Entwurfswerte sind die „Empfehlung“, die Prüfende erst nach ihrer eigenen Bewertung sehen.
 4. **Prüfen:** Eingeladene Prüfende bewerten in der App, die Betreiberin prüft die Belege und setzt `"geprueft": true` (siehe „Prüfung“).
 
