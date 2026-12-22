@@ -30,6 +30,8 @@ Der Auftrag nennt genau zwei Pfade: die **Liste** (`…/blind.json`, lesen mit `
 - 2 – hilft spürbar: setzt an einer Ursache an, deutliche Verbesserung zu erwarten
 - 3 – hilft stark: setzt direkt an einer Hauptursache an; Wirkung gut belegt (Studie oder Erfahrungen anderswo)
 
+Sonderregel Wirksamkeit (bereits Geltendes): Fordert eine Maßnahme nur, was bei Veröffentlichung des Programms schon vollständig galt oder abgeschafft war, höchstens 1; die Begründung nennt, seit wann. Normaler Maßstab, wenn sie das Bestehende erweitert, verschärft oder besser durchsetzt oder etwas fortführt, das sonst ausläuft, laufend neu finanziert werden muss oder dessen Abschaffung konkret zur Wahl steht. Erst nach Veröffentlichung Beschlossenes zählt voll (`daten/README.md` → „Bereits Geltendes“).
+
 **Umsetzbarkeit (0–3): Könnte die Regierung der Ebene (Bund oder Land, siehe `ebene`) sie in einer Wahlperiode rechtlich und finanziell umsetzen?**
 - 0 – rechtlich oder finanziell derzeit nicht umsetzbar (verfassungs- oder EU-rechtswidrig)
 - 1 – nur mit großen Hürden (Verfassungsänderung, ungeklärte Finanzierung)

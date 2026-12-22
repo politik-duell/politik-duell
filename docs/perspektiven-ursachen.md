@@ -446,6 +446,19 @@ Verworfen:
 
 **Erfassung** (30. 9. 2026, KI-Entwurf): sechs Bundesprogramme, Stichwörter Netzentgelt, Stromsteuer, Strompreis, Energiepreis, Gaspreis, CO₂-Preis, Klimageld, Klimadividende, Heizkosten, Umlage, Wärmepumpe, Heizungstausch, Kraftwerk, Kernenergie, Erneuerbare, Speicher, Erdgasförderung. Ergebnis: 34 Maßnahmen (IDs 6710–6739 und 6820–6823), 7 Instrumente (6703–6709). Nicht erfasst wurden Sockeltarife, Preisaufsicht und Härtefallfonds für Heizkosten (Linke) sowie die Fernwärme-Preisaufsicht (SPD): Sie lindern Folgen, setzen aber an keiner der Ursachen an. Nicht erfasst wurden auch Forderungen, die an einer Ursache ansetzen, aber keine Entlastung versprechen (Heizungsgesetz abschaffen, Union und AfD). Das BSW-Bundesprogramm war zunächst nicht abrufbar; die Betreiberin hat es bereitgestellt (Prüfsumme stimmt), danach wurde es mit denselben Stichwörtern durchsucht. Ergebnis BSW: 8 Maßnahmen (IDs 6829–6836); die AfD-Maßnahme zu Nord Stream ist dafür in ein Instrument überführt (6828).
 
+### Ursache 302 geteilt, nachträgliche Ursache 306 (22. 12. 2026)
+
+302 umfasste Steuern, Abgaben und Umlagen bei Strom und Gas samt CO₂-Preis. Bei „Mein Strom ist zu teuer“ zählten deshalb auch CO₂-Preis und Klimageld mit, die vor allem Gas und Heizen betreffen (#177). Symptomgruppen lösen das nicht, weil sie auf ganze Ursachen verweisen.
+
+| ID | Ursache (kurz) | Ebene | Quelle | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 302 *geändert* | Steuern, Abgaben und Umlagen beim Strompreis | Bund | Bundesnetzagentur | Stromsteuer, Umsatzsteuer oder Umlagen senken |
+| **306** *neu, nachträglich* | Steuern, Abgaben, Umlagen und CO₂-Preis beim Gaspreis | Bund | Bundesnetzagentur | CO₂-Preis abschaffen; Einnahmen als Klimageld zurückgeben; Energiesteuer oder Umsatzsteuer auf Gas senken |
+
+Quelle (Bundesnetzagentur, abgerufen 22. 12. 2026): Strom – Umsatzsteuer und Stromsteuer, Konzessionsabgabe und energiewirtschaftliche Umlagen; Gas – Umsatzsteuer und Energiesteuer, Konzessionsabgaben, CO₂-Abgabe und energiewirtschaftliche Umlagen.
+
+Die Betreiberin hat die Teilung, die Ausnahme und die Alltagssätze am 22. 12. 2026 freigegeben. Entstanden ist 306 mit Kenntnis der erfassten Maßnahmen, nicht unter Phase-A-Sperre. Symptomgruppe „Mein Strom ist zu teuer“: 301, 302, 304; „Meine Heizkosten sind zu hoch“: 303, 305, 306.
+
 ## Bus und Bahn (8)
 
 Stand: 30. 9. 2026 · KI-Entwurf, von der Betreiberin freigegeben (Quellen im Original geprüft)

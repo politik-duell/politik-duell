@@ -1,0 +1,46 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Absenkung der Stromsteuer auf das europäische Mindestmaß dauerhaft beibehalten",
+      "ursachen_ids": [302],
+      "zitat": "Wir werden außerdem die Absenkung der Stromsteuer auf das europäische Mindestmaß entfristen.",
+      "seite": 7
+    },
+    {
+      "beschreibung": "Mehr energieintensive Branchen sollen von der Strompreiskompensation profitieren (Einsatz bei der EU-Kommission)",
+      "ursachen_ids": [],
+      "ursachen_offen": [302],
+      "zitat": "Die Bundesregierung wird sich darüber hinaus gegenüber der Europäischen Kommission dafür einsetzen, dass mehr energieintensive Branchen von den Entlastungen der sogenannten Strompreiskompensation profitieren können, zum Beispiel die Glasverarbeitung, weite Teile der Chemie und die Batteriezellenproduktion.",
+      "seite": 7
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 306,
+      "seiten": [33, 34],
+      "grund": "Kapitel Klimaschutz (S. 33–34) gelesen: keine Steuer-, Abgaben- oder Umlagenzusage auf Gas oder Heizöl; der CO₂-Preis mit Klimageld (S. 34) ist schon erfasst; S. 33 nennt den CO₂-Preis nur als Haltung."
+    }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 3); Einleitung und Kapitel 1 Wirtschaft mit Energiepreisen (S. 4–9); Kapitel 12 Klimaschutz (S. 33–34); Fundstellen S. 5, 6, 7, 8, 13, 18, 24, 66. Seiten 1, 2, 67, 68 ohne Text (Titel und Schluss), für das Thema ohne Bedeutung.
+
+Maßnahmen:
+- S. 7 Stromsteuer: Entfristung der abgesenkten Stromsteuer, also Beibehaltung. Zugeordnet zu „Steuern, Abgaben oder Umlagen auf Strom erhöhen oder beibehalten“ (ursachen_ids 302). Keine Bündel im Auftrag.
+- S. 7 Strompreiskompensation nur für Unternehmen: nach R1 Grenzfall, daher ursachen_offen 302.
+
+Nicht erfasst:
+- S. 6: „Wir geben Planungs- und Investitionssicherheit bei den Energiekosten durch stabile Preise […] bis zum CO 2 -Preis.“ Ziel ohne konkrete Steuer- oder Umlagenzusage.
+- S. 6: „Wir wollen Energiepreise senken …“ Ziel.
+- S. 7: Netzentgelte und Deckelung des Übertragungsnetzentgelts. Gehört zu 301, nicht zu 302; schon erfasst.
+- S. 8: Investitionsprämie, Deutschlandfonds und Kfz-Steuer-Befreiung für E-Autos. Kein Steuer- oder Umlagenbezug zu Strom, Gas oder Heizöl (Kfz-Steuer gehört zu Thema 15).
+- S. 33: „Ein Preis auf den Ausstoß von CO 2 für private Haushalte und kleine Unternehmen kann für uns immer nur ein ergänzendes Instrument sein.“ Haltung, keine Handlung.
+- S. 34: Preisaufsicht für Fernwärme. Preisaufsicht, keine Steuer, Abgabe oder Umlage (Fernwärme bleibt bei R2 ein Grenzfall nur für Steuern).
+- S. 24: Ermäßigter Mehrwertsteuersatz auf Lebensmittel. Nicht Energie.
+- Bereits erfasst und nicht erneut aufgenommen: S. 34 CO₂-Preis mit Klimageld ab 2027 (Ursache 306 ist nicht gesondert zugeordnet).
+
+Richtungen ohne Maßnahme: 302 „Umsatzsteuer, Abgaben und Umlagen auf Strom senken“ (keine Zusage im Text, nur Mehrwertsteuer auf Lebensmittel und Umlagen für Ausbildung); 306 „Energiesteuer, Umsatzsteuer und Umlagen auf Gas und Heizöl senken“ und „Steuern oder Abgaben auf Gas und Heizöl erhöhen, Vergünstigungen abbauen“ (kein Fund im Text).
