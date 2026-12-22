@@ -1,0 +1,49 @@
+{
+  "partei_id": 14,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Energiesteuer auf Heizstoffe schrittweise auf null senken (EU-Mindestsätze abschmelzen)",
+      "ursachen_ids": [306],
+      "zitat": "Die EU-Mindestsätze für die Energiesteuer auf Heiz- und Kraftstoffe wollen wir angesichts des tendenziell steigenden CO2-Preises sukzessive bis auf null abschmelzen.",
+      "seite": 17
+    },
+    {
+      "beschreibung": "Heizen über CO₂-Zertifikatehandel statt Einzelvorschriften; Zuordnung zur Richtung offen",
+      "ursachen_ids": [],
+      "ursachen_offen": [306],
+      "zitat": "Statt unzähliger Einzelvorschriften setzen wir auf eine marktwirtschaftliche Lösung",
+      "seite": 45
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 302,
+      "seiten": [14, 15, 17, 18, 46],
+      "grund": "Umsatzsteuer nur auf Gastronomie-Speisen, Unternehmensbesteuerung und Biogas-Finanzierung; kein Abbau oder Erhöhung von Steuern, Abgaben oder Umlagen auf Strom. Stromsteuer und CO2-Preis-Ersatz nur Stromsteuer (bereits erfasst)."
+    }
+  ]
+}
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 2–4), Kapitel „c. Bezahlbare Energie für Bürger und Betriebe“ (S. 16–18), Kapitel „Freiheit im Heizungskeller“ (S. 45), Kapitel „Weniger Subventionen und mehr Markt“ (S. 35), Emissionshandel (S. 40), Fundstellen S. 14, 15, 17, 18, 20, 45, 46. Textfehler auf S. 1–2 (Bild/Titel) ohne Bedeutung.
+
+Maßnahmen:
+- S. 17: Energiesteuer Heizstoffe auf null (306). Weitere gleichartige Stelle: S. 45 „die Energiebesteuerung drastisch absenken“ (Heizen) – nicht gesondert erfasst, da derselbe Hebel; konkretere Zusage (bis auf null) zitiert.
+- S. 45: CO₂-Zertifikatehandel für Heizungen als Grenzfall, ursachen_offen 306 (Richtung „erhöhen“ nicht ausdrücklich genannt).
+
+Bereits erfasst, nicht erneut aufgenommen: Stromsteuer auf EU-Mindestmaß (S. 17); „CO2-Preis soll Strom- und Energiesteuer ersetzen“ (S. 17, gleicher Hebel wie Stromsteuer-Absenkung); Klimadividende (S. 40, S. 45); Kernkraft; Erdgasförderung.
+
+Nicht erfasst:
+- S. 17: „Netzentgelte umfassend reformieren“, Netzausbau – Ursache 301, nicht im Nachtrag.
+- S. 17/18: „EEG-Subventionen für neue Anlagen nicht mehr zu rechtfertigen“, Vergütung am Markt – Förderung, keine Steuer, Abgabe oder Umlage.
+- S. 15: reduzierter Umsatzsteuersatz für Gastronomie-Speisen – keine Energie (R1).
+- S. 20: Heizkosten im Bürgergeld – Sozialleistung, keine Abgabe.
+- S. 35: „Subventionen zurückfahren“ allgemein – kein Abbau der Vergünstigungen auf Gas oder Heizöl genannt.
+- S. 45: Kfz-Steuer abschaffen und Kraftstoffe – Thema 15.
+- S. 46: Finanzierung Biogasanlagen zur Senkung von Stromkosten – Finanzierungsanpassung, kein Steuer- oder Umlagenabbau.
+- S. 45: Heizungsgesetz auslaufen lassen – Ursache 305.
+
+Richtungen ohne Maßnahme: 302 „Steuern, Abgaben oder Umlagen auf Strom erhöhen oder beibehalten“ – nichts gefunden. 302 „Umsatzsteuer, Abgaben und Umlagen auf Strom senken“ – nur Stromsteuer (bereits erfasst). 306 „Steuern oder Abgaben auf Gas und Heizöl erhöhen, Vergünstigungen abbauen“ – nichts gefunden; CO₂-Zertifikatehandel nur als Grenzfall (ursachen_offen).
+
+Seiten ohne Text: S. 1, 2 (Titel), keine Rolle für den Nachtrag.
