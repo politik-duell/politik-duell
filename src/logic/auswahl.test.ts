@@ -500,7 +500,7 @@ describe('Pilot Miete (echte Daten aus daten/themen/02-miete.json)', () => {
     instrumente: spielbareInstrumente(katalog, true),
   }
 
-  it('bündelt gemeinsame Miete-Wege (z. B. I6638 Mietendeckel, I6642 Wohnungsbau) und erhält Einzelmaßnahmen (M2011 vs. M2021)', () => {
+  it('bündelt gemeinsame Miete-Wege (z. B. I6638 Mietendeckel, I6642 Wohnungsbau) und erhält Einzelmaßnahmen (M2012)', () => {
     const wege202 = passendeLoesungswege(mieteDaten, { themaId: 2, ursachenIds: [202], land: null }, { festeReihenfolge: true })
     // Bundesweiter Mietendeckel (I6638): Linke (16) und BSW (17) gemeinsam gebündelt
     const mietendeckel = wege202.find((w) => w.id === 6638)!
@@ -509,9 +509,15 @@ describe('Pilot Miete (echte Daten aus daten/themen/02-miete.json)', () => {
     expect(mietendeckel.beitraege.map((b) => b.partei.id)).toEqual([16, 17])
     expect(mietendeckel.beitraege[0].massnahmen[0].beschreibung).not.toBe(mietendeckel.beitraege[1].massnahmen[0].beschreibung)
 
-    // Mietpreisbremse SPD (M2011, unbefristet) und Grüne (M2021, 5-Jahres-Frist) bleiben getrennte Einzelmaßnahmen
-    expect(wege202.find((w) => w.id === 2011)?.art).toBe('einzelmassnahme')
-    expect(wege202.find((w) => w.id === 2021)?.art).toBe('einzelmassnahme')
+    // Mietpreisbremse verlängern und ausweiten (I10987): SPD (M2011) und Grüne (M2021) gemeinsam (#186)
+    const mietpreisbremse = wege202.find((w) => w.id === 10987)!
+    expect(mietpreisbremse.art).toBe('instrument')
+    expect(mietpreisbremse.beitraege.map((b) => b.partei.id)).toEqual([12, 13])
+    expect(wege202.some((w) => w.id === 2011 || w.id === 2021)).toBe(false)
+
+    // Kappungsgrenze 6 % in drei Jahren (M2012, SPD) bleibt eine Einzelmaßnahme
+    const wege204 = passendeLoesungswege(mieteDaten, { themaId: 2, ursachenIds: [204], land: null }, { festeReihenfolge: true })
+    expect(wege204.find((w) => w.id === 2012)?.art).toBe('einzelmassnahme')
   })
 
   it('trennt Bund und Länder bei Ursache 206 (Sozialwohnungen) sauber für Bund, BE, ST und MV', () => {
