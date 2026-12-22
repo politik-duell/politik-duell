@@ -44,7 +44,7 @@ flowchart TD
 
 | Sicherung | Wie |
 |---|---|
-| Ursachen und Fragen vor den Programmen | Phase A mit Programmsperre (`npm run phase-a`, Hook `.claude/hooks/sperre.mjs`); eigener Commit mit KI-Freigabe, bevor erfasst wird – `daten:id --gegen` prüft das am Commit-Verlauf |
+| Ursachen und Fragen vor den Programmen | Phase A mit Programmsperre (`npm run phase-a`, Hook `.claude/hooks/sperre.mjs`; startet nur, wenn der Hook nachweislich läuft; sperrt auch Themen-, Haltungsdateien und Dokumente mit Programmstellen sowie Parteiserver in Shell-Befehlen); eigener Commit mit KI-Freigabe, bevor erfasst wird – `daten:id --gegen` prüft das am Commit-Verlauf |
 | Gleiche Suche für alle | Suchbegriffe und Leitfaden je Thema bzw. Haltung, für alle Programme gleich, von Skripten gezählt; vor dem Erfassen je Ursache eine Regel und Suchbegriffe (`daten:pruefen`, `entwurf:auftrag`) |
 | Belegte Zitate | Jeder Erfassungs-Agent prüft sein Zitat gegen die PDF-Seite (`entwurf:programm-pruefen`, `haltung:programm-pruefen`); `zitate:pruefen` in der CI |
 | Urteil ohne Parteinamen | `blind-bewertung`, `haltung-einordnung`, `nebenwirkungen-recherche` und `rollen-recherche` sehen nur neutralisierte Listen; der Hook sperrt ihnen alles andere |

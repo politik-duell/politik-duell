@@ -21,7 +21,7 @@ Fortschritt in `.cache/entwurf/<erste ID>/fortschritt.md` (eine Zeile je Schritt
 
 ## 1. Freigabe, Suchbegriffe, Aufträge
 
-Arbeitsdatei je neues Thema: `.cache/entwurf/<ID>/erfassung.json` = `{ "thema_id": <ID>, "programme": [] }`. Die Suchbegriffe stehen im Leitfaden `daten/leitfaeden/<ID>.json` (aus `/thema-anlegen`). Fehlen sie, eine Regel je Ursache oder eine Hebel-Checkliste (`hebel`) für eine Ursache mit Bündeln nach Bereichen (etwa „Verkehr und Antriebe“): **vor** dem Erfassen unter Phase-A-Sperre (`npm run phase-a -- start`) ergänzen – aus der Spalte „Diagnose aus der Debatte“ in `docs/perspektiven-ursachen.md`, ohne Blick in Programme **und ohne frühere Erfassungen** (`daten/protokolle/` enthält Programmstellen); eigener Commit „<Thema>: Leitfaden (Phase A)“.
+Arbeitsdatei je neues Thema: `.cache/entwurf/<ID>/erfassung.json` = `{ "thema_id": <ID>, "programme": [] }`. Die Suchbegriffe stehen im Leitfaden `daten/leitfaeden/<ID>.json` (aus `/thema-anlegen`). Fehlen sie, eine Regel je Ursache oder eine Hebel-Checkliste (`hebel`) für eine Ursache mit Bündeln nach Bereichen (etwa „Verkehr und Antriebe“): **vor** dem Erfassen unter Phase-A-Sperre (`npm run phase-a -- start`) ergänzen – aus den Diagnosen (`npm run -s themen:ueberblick -- --diagnosen <ID>`; das Dokument selbst ist gesperrt), ohne Blick in Programme **und ohne frühere Erfassungen** (`daten/protokolle/` enthält Programmstellen); eigener Commit „<Thema>: Leitfaden (Phase A)“.
 
 ```bash
 npm run -s entwurf:lauf '--' vorab $E
@@ -81,7 +81,7 @@ Wandelt die Antworten um und prüft **alle** Bewertungen, bevor das erste Thema 
 
 ## 5. Folgen über das Thema hinaus
 
-Fester Schritt, damit Bewertung und Folgen nicht auseinanderlaufen: erst jetzt, weil die Bewertung festlegt, welche Vorschläge ein gemeinsamer Lösungsweg (Instrument) sind. Für **alle Themen des Laufs** nach [`../nebenwirkungen-erfassen/SKILL.md`](../nebenwirkungen-erfassen/SKILL.md), Schritte 1–4 (Blindlisten, je Teil ein Agent `nebenwirkungen-recherche`, alle Teile aller Themen gleichzeitig, bis zu sieben auf einmal; Urteil; Eintragen). Ohne `--alle`: Lösungswege, die schon Hinweise haben (etwa bei einem Nachtrag), bleiben stehen; neu recherchiert werden nur die neuen.
+Fester Schritt, damit Bewertung und Folgen nicht auseinanderlaufen: erst jetzt, weil die Bewertung festlegt, welche Vorschläge ein gemeinsamer Lösungsweg (Instrument) sind. Für **alle Themen des Laufs** nach [`../nebenwirkungen-erfassen/SKILL.md`](../nebenwirkungen-erfassen/SKILL.md), Schritte 1–4 (Blindlisten, je Teil ein Agent `nebenwirkungen-recherche`, alle Themen gemeinsam, in Wellen zu höchstens vier Agenten wie dort beschrieben; Urteil; Eintragen). Ohne `--alle`: Lösungswege, die schon Hinweise haben (etwa bei einem Nachtrag), bleiben stehen; neu recherchiert werden nur die neuen.
 
 Danach einmal für den ganzen Lauf:
 
