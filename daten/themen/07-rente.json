@@ -257,6 +257,27 @@
         ],
         "ki_entwurf": true
       }
+    },
+    {
+      "id": 10971,
+      "name": "Rentenniveau deutlich anheben (über 48 Prozent hinaus)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "begruendung": "Ein deutlich höheres Rentenniveau erhöht die Renten aller, gleicht aber nur die Folgen des steigenden Verhältnisses von Rentnern zu Beitragszahlenden aus; die Mehrkosten wären sehr hoch und sind nicht geklärt.",
+      "evidenz": "gemischt",
+      "nebenwirkungen": {
+        "geprueft": "2026-10-22",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Die Haltelinie von 48 % kostet den Bund laut Gesetzentwurf 2029 rund 3,6 und 2031 rund 11,0 Mrd. Euro; ein höheres Rentenniveau würde mehr kosten.",
+            "quelle_url": "https://www.ihre-vorsorge.de/rente/nachrichten/stabiles-rentenniveau-kostet-alle-steuerzahler-milliarden-euro",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     }
   ],
   "abdeckung": [
@@ -759,30 +780,14 @@
         },
         {
           "id": 6217,
+          "instrument": 10971,
           "beschreibung": "Rentenniveau auf 53 Prozent anheben",
           "ursachen_ids": [701],
-          "wirksamkeit": 1,
-          "umsetzbarkeit": 1,
-          "begruendung": "Ein höheres Rentenniveau erhöht die Renten aller, gleicht aber nur die Folgen des steigenden Verhältnisses von Rentnern zu Beitragszahlenden aus; die Mehrkosten von jährlich deutlich über 30 Milliarden Euro sind nicht geklärt.",
           "zitat": "Wir wollen das Rentenniveau wieder auf 53 Prozent anheben",
           "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=15",
-          "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true,
-          "nebenwirkungen": {
-            "geprueft": "2026-10-22",
-            "hinweise": [
-              {
-                "bereich": "haushalt",
-                "richtung": "nachteil",
-                "text": "Zum Vergleich: Die Haltelinie von 48 % kostet den Bund laut Gesetzentwurf 2029 rund 3,6 und 2031 rund 11,0 Mrd. Euro; ein höheres Rentenniveau würde mehr kosten.",
-                "quelle_url": "https://www.ihre-vorsorge.de/rente/nachrichten/stabiles-rentenniveau-kostet-alle-steuerzahler-milliarden-euro",
-                "belegstufe": "A"
-              }
-            ],
-            "ki_entwurf": true
-          }
+          "ki_entwurf": true
         },
         {
           "id": 6218,
@@ -898,30 +903,14 @@
         },
         {
           "id": 6439,
+          "instrument": 10971,
           "beschreibung": "Leistungsniveau von mindestens 75 Prozent des früheren Nettoeinkommens",
           "ursachen_ids": [701],
-          "wirksamkeit": 1,
-          "umsetzbarkeit": 1,
-          "begruendung": "Ein deutlich höheres Leistungsniveau erhöht die Renten aller, gleicht aber nur die Folgen des steigenden Verhältnisses von Rentnern zu Beitragszahlenden aus; die Mehrkosten wären sehr hoch und sind nicht geklärt.",
           "zitat": "Das durchschnittliche Leistungsniveau sollte bei mindestens 75 Prozent des im Arbeitsleben erzielten Nettoeinkommens liegen.",
           "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=23",
-          "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true,
-          "nebenwirkungen": {
-            "geprueft": "2026-10-22",
-            "hinweise": [
-              {
-                "bereich": "haushalt",
-                "richtung": "nachteil",
-                "text": "Zum Vergleich: Die Haltelinie von 48 % kostet den Bund laut Gesetzentwurf 2029 rund 3,6 und 2031 rund 11,0 Mrd. Euro; ein Niveau von 75 % würde deutlich mehr kosten.",
-                "quelle_url": "https://www.ihre-vorsorge.de/rente/nachrichten/stabiles-rentenniveau-kostet-alle-steuerzahler-milliarden-euro",
-                "belegstufe": "A"
-              }
-            ],
-            "ki_entwurf": true
-          }
+          "ki_entwurf": true
         }
       ]
     }
