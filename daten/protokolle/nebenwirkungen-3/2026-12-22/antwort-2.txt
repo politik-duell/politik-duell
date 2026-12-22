@@ -46,7 +46,17 @@
     {
       "id": 10982,
       "bereiche": [
-        { "bereich": "haushalt", "gesucht": ["Energiesteuer Heizöl Erdgas Senkung Mindereinnahmen Bundeshaushalt Energiesteueraufkommen Heizstoffe Milliarden", "Energiesteuer Aufkommen 2024 leichtes Heizöl Erdgas Verheizen Milliarden Euro Zoll Statistik", "Subventionsbericht Umweltbundesamt Energiesteuer Erdgas Heizöl Verheizen Steueraufkommen Milliarden Euro pro Jahr Heizstoffe Bundesfinanzministerium Mindereinnahmen", "Wissenschaftliche Dienste Bundestag Energiesteuer Erdgas Heizöl Aufkommen Mrd. Euro Senkung auf EU-Mindeststeuersatz Heizen Mindereinnahmen", "Datensammlung zur Steuerpolitik 2026 Energiesteuer davon Erdgas Heizstoffe Mrd. € Kassenaufkommen Aufgliederung"], "hinweis": null, "ohne": "Aufkommen auf Heizstoffe nur als Tabellenwerte in Tsd. Euro belegt (Drs. 21/3516), keine Angabe in Mrd. Euro gefunden." },
+        {
+          "bereich": "haushalt",
+          "gesucht": ["Energiesteuer Heizöl Erdgas Senkung Mindereinnahmen Bundeshaushalt Energiesteueraufkommen Heizstoffe Milliarden", "Energiesteuer Aufkommen 2024 leichtes Heizöl Erdgas Verheizen Milliarden Euro Zoll Statistik", "Subventionsbericht Umweltbundesamt Energiesteuer Erdgas Heizöl Verheizen Steueraufkommen Milliarden Euro pro Jahr Heizstoffe Bundesfinanzministerium Mindereinnahmen", "Wissenschaftliche Dienste Bundestag Energiesteuer Erdgas Heizöl Aufkommen Mrd. Euro Senkung auf EU-Mindeststeuersatz Heizen Mindereinnahmen", "Datensammlung zur Steuerpolitik 2026 Energiesteuer davon Erdgas Heizstoffe Mrd. € Kassenaufkommen Aufgliederung"],
+          "hinweis": {
+            "richtung": "nachteil",
+            "text": "2024 brachte die Energiesteuer auf Erdgas 2,1 Mrd. Euro und auf andere Heizstoffe 0,9 Mrd. Euro ein; bei null fiele dieses Aufkommen weg – keine berechneten Kosten dieses Wegs.",
+            "quelle_url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile",
+            "belegstufe": "A",
+            "beleg": "Energie- und Stromsteuer kassenmäßige Einnahmen 2023 2024 2025* 2026* 2027* 2028* Mrd. € Energiesteuer 36,7 35,1 38,0 36,5 36,3 35,5 darunter: andere Heizstoffe als Erdgas 1,0 0,9 0,9 0,8 0,8 0,8 Erdgas 2,6 2,1 2,8 2,6 2,6 2,6 (S. 86)"
+          }
+        },
         { "bereich": "wirtschaft", "gesucht": ["Energiesteuer Senkung Heizstoffe Unternehmen Entlastung Gewerbe Kosten Erdgas Steuer produzierendes Gewerbe"], "hinweis": null },
         { "bereich": "aufwand", "gesucht": ["Energiesteuer Senkung Heizstoffe Unternehmen Entlastung Gewerbe Kosten Erdgas Steuer produzierendes Gewerbe"], "hinweis": null },
         {

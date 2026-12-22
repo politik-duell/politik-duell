@@ -825,6 +825,13 @@
             "geprueft": "2026-12-22",
             "hinweise": [
               {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "2024 brachte die Energiesteuer auf Erdgas 2,1 Mrd. Euro und auf andere Heizstoffe 0,9 Mrd. Euro ein; bei null fiele dieses Aufkommen weg – keine berechneten Kosten dieses Wegs.",
+                "quelle_url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile",
+                "belegstufe": "A"
+              },
+              {
                 "bereich": "umwelt",
                 "richtung": "nachteil",
                 "text": "Laut Bundesregierung dämpft die Energiesteuer in gewissem Maß den CO₂-Ausstoß, weil sie fossile Brennstoffe verteuert; beim Heizen entfiele dieser Anreiz.",
@@ -855,7 +862,7 @@
         {
           "id": 6730,
           "instrument": 6704,
-          "beschreibung": "Energiesteuer reduzieren, Stromsteuer auf das Minimum senken",
+          "beschreibung": "Stromsteuer auf das Minimum senken",
           "ursachen_ids": [302],
           "zitat": "Reduzierung der Energiesteuer und Senkung der Stromsteuer auf das Minimum",
           "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=14",
@@ -979,6 +986,49 @@
                 "text": "Mehr umlagefreie Eigenversorgung lässt Umlagen für die übrigen Verbraucher steigen; so beschrieb es ein Regierungsentwurf für die damalige EEG-Umlage.",
                 "quelle_url": "https://dserver.bundestag.de/btd/18/013/1801304.pdf",
                 "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
+        },
+        {
+          "id": 10997,
+          "beschreibung": "Energiesteuer reduzieren",
+          "ursachen_ids": [306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Macht Heizen mit Gas und Öl etwas billiger; bei Gas beträgt die Steuer aber nur 0,55 Cent je Kilowattstunde. Die Entlastung wirkt breit statt gezielt und schwächt Sparanreize; Umfang und Finanzierung bleiben offen.",
+          "zitat": "Reduzierung der Energiesteuer",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=14",
+          "beleg_studie_url": "https://www.imf.org/en/publications/fandd/issues/2022/12/helping-europe-households-celasun-iakova/index.md",
+          "evidenz": "gemischt",
+          "stand": "2026-12-22",
+          "geprueft": false,
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-22",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: 2024 brachte die Energiesteuer auf Erdgas 2,1 Mrd. Euro und auf andere Heizstoffe 0,9 Mrd. Euro ein; eine Senkung mindert diese Einnahmen – das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/datensammlung-zur-steuerpolitik-2026.pdf?__blob=publicationFile",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Laut Bundesregierung dämpft die Energiesteuer in gewissem Maß den CO₂-Ausstoß, weil sie fossile Brennstoffe verteuert; eine Senkung beim Heizen schwächt diesen Anreiz.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/035/2103516.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Energiesteuersenkungen können je nach Ausgestaltung kleine Einkommen im Verhältnis stärker entlasten; in Euro werden Haushalte mit hohem Einkommen wegen höheren Konsums stärker entlastet.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2023-03-10_climate-change_47-2022_co2-bepreisung_verkehrs-gebaeudebereich_sozialvertraeglich_bf.pdf",
+                "belegstufe": "B"
               }
             ],
             "ki_entwurf": true
