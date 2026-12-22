@@ -190,6 +190,7 @@ function ParteiSpalte({
           <p className="duell-keine">{hinweis?.kurz ?? 'Keine passende Maßnahme im Programm.'}</p>
           {/* Bei vollständig durchsuchtem Programm sagt der Link mit Stand dasselbe wie der lange Satz. */}
           {hinweis && seite.abdeckungStatus !== 'vollstaendig' && <p className="vergleich-teilhinweis">{hinweis.lang}</p>}
+          {hinweis?.erklaerung && <p className="vergleich-teilhinweis">{hinweis.erklaerung}</p>}
           {durchsuchtBegruendung.map((b, i) => (
             <p key={i} className="keine-begruendung">
               Durchsucht: {b}

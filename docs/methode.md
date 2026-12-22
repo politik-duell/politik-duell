@@ -198,7 +198,7 @@ Es zählt immer genau ein Programm je Partei und Ursache. So hat keine Partei me
 | Lage in der Datenbank | Anzeige im Spiel | Punkte |
 | --- | --- | --- |
 | Maßnahme zu den Ursachen vorhanden, geprüft (oder in Testphase/Beta als KI-Entwurf) | Kompakter Lösungsweg; Punkte; sachliche Einordnung (Wirksamkeit/Umsetzbarkeit, Begründung, Forschung, Folgen) und Programmbelege getrennt aufklappbar | nach Bewertung |
-| Maßnahmen zum Thema, aber keine zu diesen Ursachen | „Im Programm keine Maßnahme zu diesen Ursachen gefunden“ (mit Programmstand und Link) | 0 |
+| Maßnahmen zum Thema, aber keine zu diesen Ursachen | „Vorschläge zum Thema, aber keiner zu diesen Ursachen“ mit kurzer Erklärung (mit Programmstand und Link) | 0 |
 | Programm enthält nichts zum Thema, geprüft (bzw. KI-Entwurf) | „Das Programm enthält keine Maßnahme zu diesem Thema“ + Begründung, was durchsucht wurde | 0 |
 | Thema für diese Partei noch nicht vollständig geprüft (und nicht als KI-Entwurf freigeschaltet), oder Programm nach einer später ergänzten Ursache noch nicht durchsucht | „noch nicht erfasst“ – transparent erklärt | Runde wird nicht gewertet |
 | Ursache auf Landesebene, Partei hat im gewählten Land kein aktuelles Programm | „kein aktuelles Landesprogramm“ – transparent erklärt | Runde wird nicht gewertet |
