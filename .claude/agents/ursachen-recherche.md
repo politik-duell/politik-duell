@@ -34,12 +34,19 @@ Du legst für ein Thema des Politik-Duells fest, **warum** ein Alltagsproblem be
   "ziel": "Ein Satz aus Sicht der Betroffenen.",
   "schlagwoerter": ["kita", "kitaplatz", "betreuung"],
   "ursachen": [
-    { "beschreibung": "…", "quelle_url": "https://…", "ebene": "land", "schlagwoerter": ["…"] }
+    { "beschreibung": "…", "alltag": "Ich finde für mein Kind keinen Kitaplatz", "gilt_fuer": "Kinder unter drei Jahren", "quelle_url": "https://…", "ebene": "land", "schlagwoerter": ["…"] }
+  ],
+  "symptome": [
+    { "alltag": "Ich kann nicht so arbeiten, wie ich möchte, weil die Betreuung fehlt", "ursachen": [2, 3], "grund": "Warum jede dieser Ursachen die Folge selbst nach sich zieht." }
   ]
 }
 ```
 
 `schlagwoerter` kleingeschrieben, Umlaute als ae/oe/ue, so wie Menschen das Problem im Alltag nennen würden. IDs vergibt der Skill.
+
+   - **`alltag`** (Pflicht je Ursache): dieselbe Ursache, wie Betroffene sie erleben – Ich-Form, ohne Zahlen, ohne Lösungsweg, höchstens 160 Zeichen. Nur dieser Satz steht im Spiel zur Auswahl. Er muss tragen, was `beschreibung` sagt: Nennt sie einen Treiber oder eine Gruppe, steht das auch im Alltagssatz, sonst bestätigt jemand eine Deutung, die er nie gesehen hat. Die Sätze eines Themas müssen sich klar unterscheiden.
+   - **`gilt_fuer`** (nur wenn nötig, höchstens 120 Zeichen): die Lage, die die Ursache voraussetzt, wenn man dasselbe auch in einer anderen Lage erleben kann („Hausarztpraxen, nicht Facharztpraxen“). Nennt der Alltagssatz die Lage schon eindeutig, weglassen.
+   - **`symptome`** (leer, wenn nichts passt – das ist häufig richtig): eine Folge, die mindestens zwei deiner Ursachen gemeinsam haben, als Satz wie `alltag`. Erkennt das Spiel eine Ursache der Gruppe, zählen alle. Darum muss **jede** Ursache die Folge selbst nach sich ziehen, laut Quelle und in jeder Lage; Ursachen mit engerem `gilt_fuer` gehören nicht hinein. Gegenbeispiel: Lärm vom Club gehört nicht zu „Unser Club kann die Miete nicht zahlen“, weil Anwohnende ihn erleben.
 
 2. **Perspektivenprüfung** als Markdown-Tabelle: Ursache (kurz) | Ebene | Quelle (mit Belegstufe A/B/C) | Diagnose aus der Debatte (je Lösungsrichtung einzeln, durch „;“ getrennt, mit „eher vertreten von“ – nur zur Kontrolle der Einseitigkeit). Aus jeder Richtung werden beim Erfassen eigene Suchbegriffe; nenne deshalb auch gegenläufige Wege (etwa „mehr Angebot“ und „weniger Nachfrage“). Danach „Entschieden:“ für strittige Ebenen und „Verworfen:“ mit Gründen.
 

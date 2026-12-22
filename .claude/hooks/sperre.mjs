@@ -4,8 +4,11 @@
 // 1. WebFetch auf Partei-, Fraktions- und Stiftungsserver, die Server aller Programme aus
 //    daten/parteien.json und das Repository auf GitHub ist immer gesperrt (Liste: daten/gesperrte-adressen.json).
 // 2. Phase A (Ursachen festlegen, /thema-anlegen): Solange .cache/phase-a besteht, sind Lesezugriffe auf
-//    .cache/ (Programmtexte, Erfassungen), daten/protokolle/ (Programmstellen früherer Erfassungen) und die
-//    Programm-Werkzeuge gesperrt. Start und Ende:
+//    .cache/ (Programmtexte, Erfassungen), daten/protokolle/ (Programmstellen früherer Erfassungen), Themen- und
+//    Haltungsdateien mit Programmfunden, Dokumente mit Programmstellen (PHASE_A_DOKUMENTE), den Seed und die
+//    Programm-Werkzeuge gesperrt, dazu Parteiserver auch in Shell-Befehlen (curl …). Neu angelegte Themen- und
+//    Haltungsdateien ohne Funde bleiben lesbar. Die Prüfung der Befehle verhindert Versehen, sie ist keine Sandbox.
+//    `phase-a start` verlangt den Nachweis, dass dieser Hook läuft (NACHWEIS). Start und Ende:
 //    npm run phase-a -- start "<Thema>" bzw. npm run phase-a -- ende
 // 3. Agent blind-bewertung (erkannt an agent_type in der Hook-Eingabe, die Claude Code bei jedem
 //    Werkzeugaufruf eines Subagenten mitschickt): Read nur genau .cache/entwurf/<ID>/blind.json und die
@@ -34,6 +37,84 @@ import { pathToFileURL } from 'node:url'
 
 const wurzel = process.env.CLAUDE_PROJECT_DIR || process.cwd()
 const MARKER = join(wurzel, '.cache', 'phase-a')
+/** Legt der Hook an, wenn er `npm run phase-a -- start` sieht; scripts/phase-a.ts startet nur damit. */
+const NACHWEIS = join(wurzel, '.cache', 'sperre-nachweis')
+export const PHASE_A_START = /\bphase-a\b(\.ts)?\s+(['"]?--['"]?\s+)?['"]?start\b/
+
+/** Dokumente mit Programmstellen, Positionen oder Punkten je Partei. */
+const PHASE_A_DOKUMENTE = /(^|\/)(docs\/(haltungen|perspektiven-ursachen|befunde-testlauf-2026-10|pilot-miete-auswahl)\.md|supabase\/seed(\.sql|-teile(\/.*)?))$/
+const KATALOG_ORDNER = /(^|\/)daten\/(themen|haltungen)(\/|$)/
+const GRUND_KATALOG =
+  'Phase A (Ursachen festlegen): Diese Datei enthält Maßnahmen oder Positionen aus Programmen. Überblick: npm run -s themen:ueberblick (--kurz, --nur <IDs>, --haltungen); Format: SKILL.md.'
+const GRUND_DOKUMENT =
+  'Phase A (Ursachen festlegen): Dieses Dokument enthält Programmstellen. Diagnosen: npm run -s themen:ueberblick -- --diagnosen <ID>; dokumentiert wird nach dem Commit und npm run phase-a -- ende.'
+const GRUND_SUCHE =
+  'Phase A (Ursachen festlegen): Diese Suche träfe Dateien mit Programmstellen. Einen Ordner ohne sie angeben (src, scripts, daten/leitfaeden …).'
+
+/** Enthält die Katalogdatei schon Programmfunde? Neue Dateien aus Phase A nicht – sie müssen lesbar bleiben. */
+export function hatFunde(datei) {
+  if (!existsSync(datei)) return false
+  try {
+    return /"(positionen|abdeckung|instrumente|massnahmen)"\s*:/.test(readFileSync(datei, 'utf8'))
+  } catch {
+    return true
+  }
+}
+
+const ohneAnfuehrung = (t) => t.replace(/^['"]+|['",)]+$/g, '')
+
+/** Phase A: Grund, warum dieser Pfad gesperrt ist, sonst null. */
+function phaseAPfad(pfad, cwd, funde) {
+  const p = pfad.replace(/\\/g, '/')
+  if (PHASE_A_DOKUMENTE.test(p)) return GRUND_DOKUMENT
+  if (!KATALOG_ORDNER.test(p)) return null
+  if (!/\.json$/.test(p) || /[*?{[]/.test(p)) return GRUND_KATALOG
+  return funde(isAbsolute(p) ? p : resolve(cwd, p)) ? GRUND_KATALOG : null
+}
+
+const LESER =
+  /^(cat|bat|head|tail|less|more|nl|sed|awk|grep|egrep|rg|jq|diff|cp|mv|cd|find|xargs|strings|open|python3?|node|deno|perl|ruby|type|gc|Get-Content|Select-String|git\s+(-\S+\s+)*(show|diff|log|grep|blame|cat-file))\b/i
+const LADER = /^(curl|wget|http|https|xh|iwr|irm|Invoke-WebRequest|Invoke-RestMethod)\b/i
+const WEITE_SUCHE = /^(rg|git\s+grep|e?grep\b.*\s(-[a-z]*r[a-z]*|--recursive))\b/i
+
+/** Phase A: Shell-Befehl, der Programmstellen läse oder einen Parteiserver abriefe? */
+function phaseABefehl(befehl, cwd, { liste, programmHosts, funde }) {
+  // Commit-Nachrichten und PR-Texte dürfen Adressen nennen, alles andere nicht.
+  if (liste && !/^\s*(git|gh)\s/.test(befehl))
+    for (const [url] of befehl.matchAll(/https?:\/\/[^\s'"`)<>]+/gi)) {
+      const grund = gesperrteAdresse(url, liste, programmHosts)
+      if (grund) return grund
+    }
+  for (const roh of befehl.split(/&&|\|\||[;|\n`(]/)) {
+    const teil = roh.trim().replace(/^((\w+=\S*|sudo|time|command)\s+)+/, '')
+    const woerter = teil.split(/\s+/).slice(1).map(ohneAnfuehrung).filter(Boolean)
+    if (liste && LADER.test(teil))
+      for (const w of woerter.filter((x) => !x.startsWith('-') && x.includes('.'))) {
+        const grund = gesperrteAdresse(w, liste, programmHosts)
+        if (grund) return grund
+      }
+    if (!LESER.test(teil)) continue
+    for (const w of woerter) {
+      // „HEAD:daten/…“ (git show) und „<daten/…“ (Umleitung) meinen dieselbe Datei.
+      const grund = phaseAPfad(w.replace(/^[<>]+|^[\w./~^-]+:(?=daten\/|docs\/|supabase\/)/, ''), cwd, funde)
+      if (grund) return grund
+    }
+    if (WEITE_SUCHE.test(teil)) {
+      const ziele = woerter.filter((w) => !w.startsWith('-') && !/^e?grep$/.test(w)).slice(1)
+      if (!ziele.length || ziele.some((z) => /^(\.|\*|(\.\/)?(daten|docs|supabase))\/?$/.test(z))) return GRUND_SUCHE
+    }
+  }
+  return null
+}
+
+/** Phase A: Grep über einen Ordner, der Dateien mit Programmstellen enthält (ohne Einschränkung auf Code)? */
+function phaseASuche(e, basis, cwd) {
+  if (e.type && !/^(json|md|markdown|sql)$/.test(e.type)) return null
+  if (typeof e.glob === 'string' && /\.(\{?(ts|tsx|js|mjs|css|html),?)+\}?$/.test(e.glob)) return null
+  const ziel = resolve(cwd, e.path || '.').replace(/\\/g, '/')
+  const rest = ziel === basis.replace(/\\/g, '/').replace(/\/$/, '') ? '' : ziel.slice(basis.length).replace(/^\/|\/$/g, '')
+  return ziel.startsWith(basis.replace(/\\/g, '/')) && /^(daten|docs|supabase)?$/.test(rest) ? GRUND_SUCHE : null
+}
 
 /** Name des Bewertungs-Agenten (.claude/agents/blind-bewertung.md); bei Plugins mit Präfix „plugin:“. */
 export const BLIND_AGENT = /(^|:)blind-bewertung$/
@@ -129,7 +210,7 @@ export function rollenPfadErlaubt(werkzeug, pfad, wurzel, cwd = wurzel) {
 export const BLIND_PRUEFBEFEHL = /^npm run (-s |--silent )?entwurf:antwort-pruefen '?--'? \d+$/
 
 /** Gründe für eine Sperre; null = erlaubt. Reine Funktion für Tests (scripts/sperre.test.ts). */
-export function pruefe(eingabe, { liste, programmHosts, phaseA, wurzel: basis = wurzel }) {
+export function pruefe(eingabe, { liste, programmHosts, phaseA, wurzel: basis = wurzel, funde = hatFunde }) {
   const { tool_name: werkzeug, tool_input: e = {} } = eingabe
   if (werkzeug === 'WebFetch' && typeof e.url === 'string') {
     const grund = gesperrteAdresse(e.url, liste, programmHosts)
@@ -187,6 +268,14 @@ export function pruefe(eingabe, { liste, programmHosts, phaseA, wurzel: basis = 
   const protokolle = /(^|[\s/\\'"=])daten[/\\]protokolle([\s/\\'"]|$)/
   if (['Read', 'Grep', 'Glob', 'NotebookRead'].includes(werkzeug) && texte.some((t) => protokolle.test(t) || t.startsWith('daten/protokolle')))
     return 'Phase A (Ursachen festlegen): kein Zugriff auf daten/protokolle/ – dort stehen Programmstellen früherer Erfassungen.'
+  const cwd = eingabe.cwd || basis
+  if (['Read', 'Grep', 'NotebookRead'].includes(werkzeug))
+    for (const p of [e.file_path, e.path])
+      if (typeof p === 'string') {
+        const grund = phaseAPfad(p, cwd, funde)
+        if (grund) return grund
+      }
+  if (werkzeug === 'Grep') return phaseASuche(e, basis, cwd)
   if ((werkzeug === 'Bash' || werkzeug === 'PowerShell') && typeof e.command === 'string') {
     const c = e.command
     if (/\bnpm run phase-a\b/.test(c) && !/[;&|]/.test(c.replace(/\b2>&1\b/g, ''))) return null
@@ -196,6 +285,7 @@ export function pruefe(eingabe, { liste, programmHosts, phaseA, wurzel: basis = 
       return 'Phase A (Ursachen festlegen): Werkzeuge, die Wahlprogramme lesen, sind gesperrt. Erlaubt: npm run quelle:text, npm run themen:ueberblick.'
     if (/(^|[\s/])scripts\/(entwurf\/(programm|programme|treffer|reste)|pruefe-zitate|erzeuge-pruefliste)/.test(c))
       return 'Phase A (Ursachen festlegen): Werkzeuge, die Wahlprogramme lesen, sind gesperrt.'
+    return phaseABefehl(c, cwd, { liste, programmHosts, funde })
   }
   return null
 }
@@ -252,7 +342,7 @@ const PHASE_A_BEFEHLE =
  * Prüfung für GitHub Copilot: unabhängig vom Werkzeugnamen. `agenten` = Typen der laufenden Agenten
  * blind-bewertung/haltung-einordnung (Markierungen aus SubagentStart). Reine Funktion für Tests.
  */
-export function pruefeCopilot(eingabe, { liste, programmHosts, phaseA, agenten = [], wurzel: basis = wurzel }) {
+export function pruefeCopilot(eingabe, { liste, programmHosts, phaseA, agenten = [], wurzel: basis = wurzel, funde = hatFunde }) {
   const werkzeug = String(eingabe.tool_name ?? '')
   const texte = texteDerEingabe(eingabe.tool_input ?? {})
   const adressen = texte.map(([, t]) => t.trim()).filter((t) => /^https?:\/\//i.test(t))
@@ -300,6 +390,19 @@ export function pruefeCopilot(eingabe, { liste, programmHosts, phaseA, agenten =
     return 'Phase A (Ursachen festlegen): kein Zugriff auf daten/protokolle/ – dort stehen Programmstellen früherer Erfassungen.'
   if (befehle.some((b) => PHASE_A_BEFEHLE.test(b)))
     return 'Phase A (Ursachen festlegen): Werkzeuge, die Wahlprogramme lesen, sind gesperrt. Erlaubt: npm run quelle:text, npm run themen:ueberblick.'
+  const cwd = eingabe.cwd || basis
+  for (const p of pfade) {
+    const grund = phaseAPfad(p, cwd, funde)
+    if (grund) return grund
+  }
+  for (const b of befehle) {
+    const grund = phaseABefehl(b, cwd, { liste, programmHosts, funde })
+    if (grund) return grund
+  }
+  if (/grep|codebase|semantic_search|text_?search/i.test(werkzeug)) {
+    const muster = texte.filter(([k]) => /include|glob/i.test(k)).map(([, t]) => t.replace(/^\*\*\//, ''))
+    if (!muster.length || muster.some((m) => /^(\*|(daten|docs|supabase)(\/\*|\/?$)|daten\/(themen|haltungen))/.test(m) && !/\.(ts|tsx|js|mjs|css|html)$/.test(m))) return GRUND_SUCHE
+  }
   return null
 }
 
@@ -351,7 +454,11 @@ export async function hauptprogramm(modus) {
   }
   const phaseA = existsSync(MARKER)
   const texte = texteDerEingabe(eingabe.tool_input ?? {})
-  const braucheListe = eingabe.tool_name === 'WebFetch' || (copilot && texte.some(([, t]) => /^\s*https?:\/\//i.test(t)))
+  if (texte.some(([k, t]) => /command|cmd/i.test(k) && PHASE_A_START.test(t))) {
+    mkdirSync(join(wurzel, '.cache'), { recursive: true })
+    writeFileSync(NACHWEIS, new Date().toISOString())
+  }
+  const braucheListe = phaseA || eingabe.tool_name === 'WebFetch' || (copilot && texte.some(([, t]) => /^\s*https?:\/\//i.test(t)))
   const { liste, programmHosts } = braucheListe ? ladeListe() : { liste: null, programmHosts: [] }
   const grund = copilot
     ? pruefeCopilot(eingabe, { liste, programmHosts, phaseA, agenten: laufendeAgenten(), wurzel })

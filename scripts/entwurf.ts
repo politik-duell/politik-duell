@@ -1079,6 +1079,12 @@ export function pruefeLeitfaden(k: Katalog, l: Leitfaden): string[] {
   return f
 }
 
+/** Phase A: Ursachen ohne Alltagssatz in Themen, die noch für kein Programm erfasst sind (Auswahl im Spiel, src/data/types.ts). */
+export const alltagLuecken = (k: Katalog): string[] =>
+  k.ursachen
+    .filter((u) => !u.alltag && !k.abdeckung.some((a) => a.thema_id === u.thema_id))
+    .map((u) => `Ursache ${u.id} ohne „alltag“ – im Spiel stünde die Fachbeschreibung zur Auswahl (Regeln: daten/README.md)`)
+
 /**
  * Lücken im Leitfaden, die sonst erst nach der Erfassung als Rückfrage an alle Programme auffallen (Thema 18:
  * eine Runde an sieben Programme kostete mehr Tokens als die Erfassung selbst). Fehler: eine Ursache ohne
