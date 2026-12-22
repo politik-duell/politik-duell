@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error – Hook in reinem JavaScript (schneller Start), ohne Typdeklaration
-import { pruefe, pruefeCopilot } from '../.claude/hooks/sperre.mjs'
+import { hatFunde, PHASE_A_START, pruefe, pruefeCopilot } from '../.claude/hooks/sperre.mjs'
 
 const liste = JSON.parse(readFileSync(new URL('../daten/gesperrte-adressen.json', import.meta.url), 'utf8'))
 const kontext = (phaseA = false) => ({ liste, programmHosts: ['cms.gruene.de', 'berlin-wird.de'], phaseA, wurzel: '/repo' })
@@ -43,6 +43,70 @@ describe('Programmsperre (PreToolUse-Hook)', () => {
     expect(p('Read', { file_path: '/repo/daten/leitfaeden/18.json' })).toBeNull()
     expect(p('Read', { file_path: '/repo/daten/protokolle/18/x.json' }, false)).toBeNull()
     expect(p('Read', { file_path: '/repo/.cache/entwurf/17/texte/SPD-Bund.txt' }, false)).toBeNull()
+  })
+
+  describe('Phase A: Dateien mit Programmstellen', () => {
+    // 09 und 01 sind erfasst, 46 ist in Phase A neu angelegt.
+    const funde = (datei: string) => !/\/(46|38)-/.test(datei)
+    const p = (tool_name: string, tool_input: Record<string, string>, phaseA = true) => pruefe({ tool_name, tool_input, cwd: '/repo' }, { ...kontext(phaseA), funde })
+    const sh = (command: string, phaseA = true) => p('Bash', { command }, phaseA)
+
+    it('sperrt erfasste Themen und Haltungen sowie Dokumente, neue Dateien bleiben lesbar', () => {
+      for (const datei of ['/repo/daten/themen/09-sicherheit.json', 'daten/haltungen/01-tempolimit.json', '/repo/docs/haltungen.md', '/repo/docs/perspektiven-ursachen.md']) {
+        expect(p('Read', { file_path: datei })).toMatch(/Phase A/)
+        expect(p('Read', { file_path: datei }, false)).toBeNull()
+      }
+      for (const datei of ['/repo/daten/themen/46-neu.json', 'daten/haltungen/38-neu.json', '/repo/docs/methode.md', '/repo/daten/README.md']) expect(p('Read', { file_path: datei })).toBeNull()
+    })
+
+    it('sperrt dieselben Dateien in Shell-Befehlen, nicht aber Git und die Prüfskripte', () => {
+      for (const c of [
+        'cat daten/themen/09-sicherheit.json', 'cat daten/themen/*.json', 'jq . < daten/themen/09-sicherheit.json', 'git show HEAD:daten/themen/09-sicherheit.json',
+        'ls && head -5 docs/haltungen.md', 'echo $(cat daten/haltungen/01-tempolimit.json)', 'cd daten/themen && ls', "grep -rn 'Tempolimit' daten", 'rg Tempolimit', 'grep -n x supabase/seed.sql',
+      ])
+        expect(sh(c), c).toMatch(/Phase A/)
+      for (const c of [
+        'git add daten/themen/46-neu.json daten/leitfaeden/46.json', 'git status --short daten/haltungen/', 'git commit -m "Thema: Ursachen (docs/haltungen.md folgt)"', 'ls daten/themen',
+        'cat daten/themen/46-neu.json', 'npm run daten:pruefen', 'npm run -s themen:ueberblick -- --diagnosen 9', "grep -rn 'alltag' scripts src", 'npm test -- --reporter=dot',
+      ])
+        expect(sh(c), c).toBeNull()
+      expect(sh('cat daten/themen/09-sicherheit.json', false)).toBeNull()
+    })
+
+    it('sperrt Parteiserver in Shell-Befehlen, unabhängige Quellen nicht', () => {
+      expect(sh('curl -s https://www.spd.de/programm.pdf')).toMatch(/spd\.de ist gesperrt/)
+      expect(sh('curl -sL www.fdp.de/x.pdf -o /tmp/x')).toMatch(/fdp\.de/)
+      expect(sh('npm run -s quelle:text -- https://cms.gruene.de/x.pdf')).toMatch(/gesperrt/)
+      expect(sh('curl -s https://www.destatis.de/a')).toBeNull()
+      expect(sh('curl -s https://www.spd.de/programm.pdf', false)).toBeNull()
+    })
+
+    it('Grep: nur mit Ordner oder Dateityp ohne Programmstellen', () => {
+      expect(p('Grep', { pattern: 'x' })).toMatch(/Phase A/)
+      expect(p('Grep', { pattern: 'x', path: '/repo/daten' })).toMatch(/Phase A/)
+      expect(p('Grep', { pattern: 'x', path: 'daten/themen' })).toMatch(/Phase A/)
+      expect(p('Grep', { pattern: 'x', glob: '*.ts' })).toBeNull()
+      expect(p('Grep', { pattern: 'x', path: 'daten/leitfaeden' })).toBeNull()
+      expect(p('Grep', { pattern: 'x' }, false)).toBeNull()
+    })
+
+    it('gilt auch unter GitHub Copilot', () => {
+      const c = (tool_name: string, tool_input: Record<string, unknown>) => pruefeCopilot({ tool_name, tool_input, cwd: '/repo' }, { ...kontext(true), funde })
+      expect(c('read_file', { filePath: '/repo/daten/themen/09-sicherheit.json' })).toMatch(/Phase A/)
+      expect(c('run_in_terminal', { command: 'curl https://www.spd.de/p.pdf' })).toMatch(/spd\.de/)
+      expect(c('grep_search', { query: 'Tempolimit' })).toMatch(/Phase A/)
+      expect(c('grep_search', { query: 'Tempolimit', includePattern: 'src/**' })).toBeNull()
+      expect(c('create_file', { filePath: '/repo/daten/themen/46-neu.json', content: '{}' })).toBeNull()
+    })
+
+    it('erkennt Funde am Inhalt und den Start von Phase A am Befehl', () => {
+      const pfad = (x: string) => new URL(`../${x}`, import.meta.url).pathname
+      expect(hatFunde(pfad('daten/themen/09-sicherheit.json'))).toBe(true)
+      expect(hatFunde(pfad('daten/haltungen/01-tempolimit.json'))).toBe(true)
+      expect(hatFunde(pfad('daten/themen/999-gibt-es-nicht.json'))).toBe(false)
+      for (const c of ['npm run phase-a -- start "Kita"', "npm run -s phase-a '--' start x", 'node scripts/phase-a.ts start x']) expect(PHASE_A_START.test(c), c).toBe(true)
+      expect(PHASE_A_START.test('npm run phase-a -- ende')).toBe(false)
+    })
   })
 
   describe('Agent haltung-einordnung', () => {

@@ -42,7 +42,7 @@ Sonderregeln Umsetzbarkeit: Bundesprogramm, aber Länderzuständigkeit: 3 – Bu
 
 **Begründung:** ein bis zwei neutrale Sätze – was dafür, was dagegen spricht. Nur die Maßnahme, keine Partei.
 
-**Rollen-Modifikator** (optional, −2 bis +2): nur wenn eine Maßnahme für eine Rolle nachweislich deutlich besser oder schlechter wirkt, mit Begründung. Rollen: `mieter`, `eigentuemer`, `angestellt`, `selbststaendig`, `rentner`, `arbeitslos`, `studierend`, `vermoegend`. Im Zweifel weglassen.
+**Keine Rollen-Modifikatoren:** Rollen sind ausgesetzt (`docs/methode.md`), jede Maßnahme bekommt einen Grundwert für alle. `rollen_modifikator` nicht vergeben.
 
 ## Instrumente
 
