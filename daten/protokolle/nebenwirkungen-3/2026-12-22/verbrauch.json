@@ -1,0 +1,72 @@
+{
+  "thema": 3,
+  "teile": 2,
+  "loesungswege": 10,
+  "rueckfragen": 2,
+  "fortsetzungen": 0,
+  "websuchen": 57,
+  "abrufe": 28,
+  "limitabbrueche": 0,
+  "tokens": {
+    "eingabe": 180,
+    "cache_schreiben": 367958,
+    "cache_lesen": 9151563,
+    "ausgabe": 122104
+  },
+  "nacharbeit": {
+    "eingabe": 56,
+    "cache_schreiben": 90378,
+    "cache_lesen": 3893853,
+    "ausgabe": 33727
+  },
+  "teile_einzeln": [
+    {
+      "teil": 1,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 28,
+      "abrufe": 13,
+      "werkzeuge": 111,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 98,
+        "cache_schreiben": 213054,
+        "cache_lesen": 5171031,
+        "ausgabe": 72850
+      },
+      "nacharbeit": {
+        "eingabe": 16,
+        "cache_schreiben": 37238,
+        "cache_lesen": 1306898,
+        "ausgabe": 18837
+      },
+      "start": "2026-12-22T13:44:26.595Z",
+      "ende": "2026-12-22T13:55:13.981Z"
+    },
+    {
+      "teil": 2,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 29,
+      "abrufe": 15,
+      "werkzeuge": 86,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 82,
+        "cache_schreiben": 154904,
+        "cache_lesen": 3980532,
+        "ausgabe": 49254
+      },
+      "nacharbeit": {
+        "eingabe": 40,
+        "cache_schreiben": 53140,
+        "cache_lesen": 2586955,
+        "ausgabe": 14890
+      },
+      "start": "2026-12-22T13:44:27.837Z",
+      "ende": "2026-12-22T13:53:10.146Z"
+    }
+  ]
+}
