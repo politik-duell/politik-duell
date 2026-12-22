@@ -29,8 +29,8 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 | Maßnahmen gesamt (Bund / Land) | 4.015 (1.596 / 2.419) | 0 | 0 | 4.015 |
 | – davon über Instrument gebündelt | 3.235 | – | – | – |
 | Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.610 | – | – | – |
-| Haltungen (alle Parteien / ohne Positionen) | 37 (25 vollst., 12 ohne Pos.) | 2 | 2 | 23 |
-| Haltungspositionen (Bund) | 175 / 259 | 14 | 14 | 161 |
+| Haltungen (alle Parteien / ohne Positionen) | 37 (27 vollst., 10 ohne Pos.) | 2 | 2 | 25 |
+| Haltungspositionen (Bund) | 189 / 259 | 14 | 14 | 175 |
 
 Ein Thema zählt als vollständig, wenn alle aktuellen Programme der jeweiligen Ebene nach allen relevanten Ursachen durchsucht wurden. Die Abdeckung unten zählt auch teilweise durchsuchte Programme. Für „Steuern und Abgaben“ sind alle sieben Bundesprogramme erfasst. Die nachträglich ergänzte Ursache 4204 zur Besteuerung von Zinsen ist in allen sieben noch offen.
 
