@@ -1,0 +1,200 @@
+{
+  "pruefsumme": "adf3c08d657c032d9bfd9b5810334868c6a0c96974c615c133537b360b78dcca",
+  "thema": {
+    "id": 25,
+    "name": "Hass und Anfeindungen im Internet",
+    "ziel": "Menschen können sich online austauschen und beteiligen, ohne angefeindet, bedroht oder durch digitale Gewalt eingeschüchtert zu werden."
+  },
+  "ursachen": [
+    {
+      "id": 2501,
+      "beschreibung": "Hasskommentare werden selten bei Plattformen gemeldet: 2023 meldeten laut forsa-Befragung 30 % (2019: 25 %) Hasskommentare oder deren Verfasser",
+      "ebene": "land"
+    },
+    {
+      "id": 2502,
+      "beschreibung": "Als rechtswidrig gemeldete Hassrede bleibt teils online: Im EU-Kontrolltest 2022 entfernten Plattformen 63,6 % der gemeldeten Inhalte (3.634 Meldungen)",
+      "ebene": "bund"
+    },
+    {
+      "id": 2503,
+      "beschreibung": "Frust und bereits sichtbare Anfeindungen erhöhen die Wahrscheinlichkeit weiterer beleidigender Beiträge (Experiment 2017 mit 667 Teilnehmenden in den USA)",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        2501,
+        2502,
+        2503
+      ],
+      "text": "Zu 2501 gehören Meldewege, Beratung und Hilfe für Betroffene, zu 2502 Pflichten und Aufsicht für Plattformen (Löschen, Moderation, Durchsetzung), zu 2503 Prävention, Gesprächs- und Moderationsdesign. Strafverfolgung von Hass und Bedrohung im Netz zählt zu 2501 oder 2502, je nachdem, ob das Zitat Betroffene oder Plattformen nennt."
+    },
+    {
+      "nr": 2,
+      "text": "Betrug und Datenmissbrauch im Netz gehören zu Sicherheit, extremistische Inhalte zu Radikalisierung und Extremismus, Cybermobbing unter Schülern zu Mobbing in der Schule. Maßnahmen ohne Bezug zu Hass, Bedrohung oder Anfeindung (allgemeine Netzpolitik) sind keine Maßnahme dieses Themas."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 10228,
+      "name": "Digitales Gewaltschutzgesetz mit gerichtlichen Accountsperren und Betroffenenrechten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Sperren von Täterkonten senkten in Fallstudien Aktivität und Toxizität, Betroffene erhalten einen Rechtsweg; Ausweichen auf neue Konten oder andere Plattformen schwächt die Wirkung, die Belege sind begrenzt.",
+      "beleg_studie_url": "https://cscw2021.cc.gatech.edu/?p=43"
+    },
+    {
+      "id": 10229,
+      "name": "Login-Falle zur Identifizierung anonymer Täter (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Schließt eine Ermittlungslücke bei anonymen Konten und macht Anzeigen aussichtsreicher; zur tatsächlichen Wirkung auf Aufklärung und Abschreckung gibt es kaum Untersuchungen."
+    },
+    {
+      "id": 10230,
+      "name": "Verfolgung von Hasskriminalität durch Polizei und Schwerpunktstaatsanwaltschaften stärken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Spezialisierte Stellen erhöhen Fallzahlen und Verfahren, eine Wirkung auf Melde- und Anzeigeverhalten ist nicht untersucht; Polizei und Staatsanwaltschaften sind überwiegend Ländersache."
+    },
+    {
+      "id": 10231,
+      "name": "Beratung und Ansprechstellen für Betroffene von Hass dauerhaft fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Beratung senkt den Aufwand für Betroffene, gegen Hass vorzugehen, Evaluationen zeigen hohe Zufriedenheit; Wirkung auf Meldungen und Anzeigen ist kaum gemessen, der Bund kann nur über Programme fördern."
+    },
+    {
+      "id": 10232,
+      "name": "Strafrechtliche Lücken bei Hetze und bildbasierter digitaler Gewalt schließen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Neue oder klarere Straftatbestände geben Betroffenen eine Handhabe; ob sie Hass im Netz verringern, hängt von der Durchsetzung ab und ist kaum untersucht."
+    },
+    {
+      "id": 10233,
+      "name": "Beratung und Hilfe für Betroffene digitaler Gewalt ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Beratung und geschulte Fachkräfte senken die Hürden, gegen Anfeindungen vorzugehen, Evaluationen zeigen hohe Zufriedenheit; belastbare Wirkungsbelege zu Meldungen fehlen."
+    },
+    {
+      "id": 10234,
+      "name": "Meldestellen für Hass und digitale Gewalt einrichten und fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Ein zentraler Meldeweg mit Weiterleitung an Strafverfolgung setzt direkt an der geringen Meldequote an; zur Wirkung auf Meldeverhalten und Hassaufkommen gibt es kaum Studien."
+    },
+    {
+      "id": 10235,
+      "name": "Öffentliche Förderung von Meldestellen beenden (Land)",
+      "ebene": "land",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Weniger Meldewege erschweren Betroffenen das Melden; ein Beitrag zum Schutz vor Anfeindungen ist nicht erkennbar."
+    },
+    {
+      "id": 10236,
+      "name": "Spezialisierte Verfolgung von Online-Hass bei Polizei und Staatsanwaltschaft stärken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Mehr Personal, Technik und Schulung erhöhen die Chance, dass Anzeigen Folgen haben; eine Wirkung auf Meldeverhalten oder Hassaufkommen ist nicht evaluiert."
+    },
+    {
+      "id": 10237,
+      "name": "Strafrecht gegen digitale Gewalt und Deepfakes weiterentwickeln (Land, über Bundesrat)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Klarere Tatbestände geben Betroffenen eine Handhabe, die Wirkung ist kaum untersucht; das Strafrecht regelt der Bund, das Land kann nur über den Bundesrat anstoßen."
+    },
+    {
+      "id": 10238,
+      "name": "Strafrechtsschutz bei Ehr- und Hassdelikten zurücknehmen (Land, über Bundesrat)",
+      "ebene": "land",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Weniger Strafschutz gibt Betroffenen weniger Handhabe gegen Anfeindungen; Kritiker sehen darin Schutz der Meinungsfreiheit, zum Ziel trägt es nicht bei. Zuständig ist der Bund."
+    },
+    {
+      "id": 10239,
+      "name": "Prävention von Hass und digitaler Gewalt in Schule, Bildung und Kampagnen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Schulische Programme gegen Cybermobbing senkten Täterschaft in einer Meta-Analyse um 10–15 %; andere Auswertungen sind weniger eindeutig, reine Aufklärungskampagnen sind kaum untersucht.",
+      "beleg_studie_url": "https://www.vrc.crim.cam.ac.uk/node/1282"
+    },
+    {
+      "id": 10240,
+      "name": "Zivilgesellschaftliche und Demokratie-Projekte gegen Hass fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann Prävention und Gegenrede stärken; der Bezug zu Anfeindungen im Netz ist unbestimmt und die Wirkung solcher Förderung kaum untersucht."
+    },
+    {
+      "id": 10356,
+      "name": "Öffentliche Förderung von Meldestellen beenden (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Weniger Meldewege erschweren Betroffenen das Melden; Befürworter verweisen auf Meinungsfreiheit, ein Beitrag zum Schutz vor Anfeindungen ist nicht erkennbar. Der Bund kann eigene Förderung einstellen."
+    },
+    {
+      "id": 10357,
+      "name": "Strafrechtsschutz bei Ehrdelikten gegen Personen des politischen Lebens zurücknehmen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Weniger Strafschutz gibt Betroffenen weniger Handhabe gegen Anfeindungen; Kritiker der Norm sehen darin Schutz der Meinungsfreiheit, zum Ziel trägt es nicht bei. Der Bund kann das StGB ändern."
+    },
+    {
+      "id": 10358,
+      "name": "Unbestimmte Zusage, Hasskriminalität konsequent zu verfolgen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Strafverfolgung kann Betroffenen Rückhalt geben und abschrecken; ohne konkretes Mittel (Personal, Stellen, Meldeweg) bleibt offen, was sich ändert, die Wirkung ist kaum untersucht."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Plattformbetreiber verpflichten, illegale Inhalte zu entfernen",
+      "zitat": "Wir setzen klare Regeln zur Bekämpfung von Hasskriminalität und Netzstraftaten um. Plattformbetreiber werden verpflichtet, illegale Inhalte zu entfernen […]",
+      "ursachen_ids": [
+        2502
+      ],
+      "pruefsumme": "e50448e85a6c23d5"
+    }
+  ]
+}
