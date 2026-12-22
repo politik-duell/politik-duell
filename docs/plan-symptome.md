@@ -63,6 +63,16 @@ Dazu: Die Person bestätigte den Alltagssatz (`alltag`), angezeigt und gewertet 
 
 Regel aus dem Entwurf (steht in `daten/README.md`): Weil eine erkannte Ursache die ganze Gruppe auslöst, muss **jede** Ursache die Folge selbst nach sich ziehen. Danach verworfen: Behördengänge („dauert ewig“ – unverständliche Formulare sind keine Wartezeit), Pflege „finde keinen Platz“ (Personalmangel zeigt sich auch als Zeitmangel), Abwanderung (keine Ausbildungsstelle heißt nicht wegziehen), Sexismus (Hausarbeit heißt nicht beruflich festhängen), Sucht (Tabak und Alkohol gemischt), Mediennutzung (Unsicherheit der Eltern ist kein Festhängen am Handy), Innenstadt (ungepflegte Innenstadt heißt nicht Schließungen); bei Kultur ohne Lärm (den erleben Anwohnende). Ohne Gruppe bleiben auch Themen, deren Ursachen verschiedene Erlebnisse beschreiben oder enge Lagen voraussetzen (Schule, Rente, Bus und Bahn, Sicherheit, Hitze, Diskriminierung, Jugend, Armut, Einsamkeit, Studium, Führerschein, Internet).
 
+## Ausnahme Kita-Platz (22. 12. 2026, #178)
+
+Gruppe 2 im Thema 17 („Ich bekomme für mein Kind unter drei Jahren keinen Betreuungsplatz“) enthält 1701 und 1702. Ohne sie zählte bei „kein Kita-Platz“ nur 1701, und Maßnahmen zum Personal fielen heraus.
+
+- **Beleg:** Der Mangel an pädagogischem Personal ist „ein Hindernis für den weiteren Ausbau“ ([Bildung in Deutschland 2026, Kapitel C](https://www.bildungsbericht.de/de/bildungsberichte-seit-2006/bildungsbericht-2026/pdf-dateien-2026/bildung_in_deutschland_2026_kapitel-c.pdf), S. 93).
+- **Einschränkung:** Der Mangel wirkt nach demselben Kapitel regional ungleich; der Geburtenrückgang läuft gegenläufig.
+- **Ausnahme von der Regel:** 1702 zieht die Folge nicht selbst nach sich – wer zu wenig Personal erlebt, hat schon einen Platz. Die Gruppe steht deshalb an zweiter Stelle: Wird 1702 erkannt und keine Folge genannt, gilt weiter Gruppe 1.
+- **Verbleibende Lücke:** Erkennt die KI 1701 und 1702, nennt aber keine Folge, gilt ebenfalls Gruppe 1; 1701 zählt dann nur, wenn die KI sicher ist.
+- **Verworfen:** Maßnahmen zum Personal zusätzlich 1701 zuordnen (regelkonform, aber neue Bewertung ohne Parteinamen in allen Programmen).
+
 ## Offen
 
 1. **Live schalten:** Migration `20261018000000_symptome.sql`, Seed einspielen, Edge Function `analyse` neu ausrollen.
