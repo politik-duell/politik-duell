@@ -2,9 +2,7 @@
   "id": 29,
   "frage": "Sollen Anwohner und Gemeinden über den Bau von Windrädern vor Ort verbindlich mitentscheiden?",
   "beschreibung": "Ob Anwohner und Gemeinden bei einzelnen Windrad-Projekten ein verbindliches Mitentscheidungsrecht bekommen, etwa über Bürgerentscheide oder ein Vetorecht, oder ob Land und Bund die Flächen weiter vorgeben und Betroffene nur angehört und beteiligt werden.",
-  "verwandte_themen": [
-    3
-  ],
+  "verwandte_themen": [3],
   "zielkonflikte": [
     {
       "seite": "ja",
@@ -22,27 +20,76 @@
     "teils": "Will die Mitsprache stärken, aber nicht als Veto: etwa Gemeinden bei der Flächenplanung oder durch Beteiligung an den Erträgen und Anhörungsrechte stärken, oder Mitentscheidung nur unter Bedingungen wie Einhaltung der Flächenziele.",
     "nein": "Will kein verbindliches Mitentscheidungsrecht vor Ort: Standorte werden weiter durch Planung und Genehmigung entschieden, Anwohner werden höchstens informiert oder angehört."
   },
-  "suchbegriffe": [
-    "bürgerentscheid",
-    "volksentscheid",
-    "mitentscheid",
-    "mitbestimmung",
-    "vetorecht",
-    "abstandsregel",
-    "bürgerbeteiligung",
-    "windrad",
-    "windkraftanlagen"
-  ],
-  "schlagwoerter": [
-    "windraeder",
-    "buergerentscheid",
-    "mitsprache",
-    "windkraft",
-    "anwohner",
-    "gemeinden"
-  ],
+  "suchbegriffe": ["bürgerentscheid", "volksentscheid", "mitentscheid", "mitbestimmung", "vetorecht", "abstandsregel", "bürgerbeteiligung", "windrad", "windkraftanlagen"],
+  "schlagwoerter": ["windraeder", "buergerentscheid", "mitsprache", "windkraft", "anwohner", "gemeinden"],
   "freigabe": {
     "datum": "2026-10-05",
     "art": "ki"
-  }
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel Energie (S. 21–23), Klima (S. 23–26), Planen/Bauen (S. 73) und Staat (S. 80) geprüft; Suche nach Windenergie, Bürgerentscheid, Beteiligung, Akzeptanz, Klagerecht: nichts zur Mitentscheidung von Anwohnern oder Gemeinden über Windräder.",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "teils",
+      "kurzfassung": "Will die Teilhabe vor Ort an Wind- und Solaranlagen erleichtern, etwa durch Bürgerwindparks; ein Mitentscheidungsrecht wird nicht genannt.",
+      "zitat": "An Solarpaneelen oder Windrädern können viele teilhaben, nicht nur Hausbesitzer, sondern auch ganze Dorfgemeinschaften. Das fördert die Akzeptanz. Wir wollen darum die dezentrale Versorgung mit Energie weiter vereinfachen, vom Balkonkraftwerk bis zum Bürgerwindpark (Energy Sharing).",
+      "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=34",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "teils",
+      "kurzfassung": "Will Kommunen an den Einnahmen aus Wind- und Solarenergie vor Ort beteiligen; ein Mitentscheidungsrecht wird nicht genannt.",
+      "zitat": "Die Kommunen verdienen an der Energieerzeugung vor Ort aus Wind und Sonne mit und gewinnen damit eigene finanzielle Spielräume.",
+      "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=50",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel Energie (S. 18), Umwelt und Infrastruktur (S. 39–41) gelesen, Suche nach Windkraft, Bürgerentscheid, Mitentscheidung, Beteiligung, Planung: nichts zur Mitentscheidung von Anwohnern oder Gemeinden über Windräder.",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "keine_aussage",
+      "begruendung": "Energie/Umwelt (S. 42–43, 81), Demokratie (S. 131) geprüft; Suche nach Bürgerentscheid, Mitentscheidung, Vetorecht, Anwohner, Windrad, Windenergie: S. 81 lehnt nur den weiteren Ausbau ab, nichts zur Mitentscheidung vor Ort.",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "teils",
+      "kurzfassung": "Will Kommunen je Megawatt gebauter Wind- oder großer Solaranlagen 25 000 Euro zahlen; ein Mitentscheidungsrecht wird nicht genannt.",
+      "zitat": "Energiewende für die Menschen vor Ort: Kommunen bekommen einen Bonus von 25 000 Euro pro 1 Megawatt-Leistung eines gebauten Windrades oder gebauter PV-Großflächenanlage. Dieser fließt direkt in die Gemeindekasse und kann für Neuanlagen als auch für Repowering genutzt werden. So profitiert die lokale Bevölkerung direkt vom Ausbau der erneuerbaren Energien.",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=33",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "teils",
+      "kurzfassung": "Will die Beteiligung von Kommunen und Bürgern an erneuerbaren Anlagen über Energiegenossenschaften unterstützen; ein Mitentscheidungsrecht wird nicht genannt.",
+      "zitat": "Die Beteiligung von Kommunen und Bürgern an erneuerbaren Erzeugungskapazitäten wollen wir durch Energiegenossenschaften unterstützen.",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=12",
+      "stand": "2026-12-22",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
 }

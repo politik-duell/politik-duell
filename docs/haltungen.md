@@ -253,3 +253,25 @@ Lauf für die Haltungen 36 und 37 (Ersatzfragen für 6 und 28, Liste aus `/liste
 **Zurückgestellt** (nur zwei Programme mit erkennbarer Position; Phase A bleibt liegen):
 
 - 36: Sollen Behörden und Schulen geschlechtergerechte Sprache verwenden? (zwei Fundstellen, eingeordnet als teils und nein; die übrigen fünf Programme ohne Aussage). Auch die positive Fassung der Frage erreicht das Aufnahmekriterium nicht – wie Haltung 6.
+
+### Ergebnisse Phase B (22. 12. 2026)
+
+Zweiter Lauf für die bisher zurückgestellten Haltungen 6, 17, 22, 23, 27–30 und 34–36, alle sieben Bundesprogramme; **KI-Entwurf, Einordnung ohne Parteinamen, 22. 12. 2026**. „–“ heißt „keine Aussage“. Fünf Haltungen erreichen jetzt drei erkennbare Positionen.
+
+| ID | Frage | Union | SPD | Grüne | FDP | AfD | Linke | BSW |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 27 | Soll der Staat eine höhere Geburtenrate gezielt fördern? | – | teils (S. 26) | teils (S. 81) | teils (S. 31) | ja (S. 146) | teils (S. 47) | teils (S. 31) |
+| 29 | Sollen Anwohner und Gemeinden über den Bau von Windrädern vor Ort verbindlich mitentscheiden? | – | teils (S. 34) | teils (S. 50) | – | – | teils (S. 33) | teils (S. 12) |
+| 30 | Soll es Studiengebühren an staatlichen Hochschulen geben? | – | nein (S. 26) | – | – | teils (S. 164) | nein (S. 40) | – |
+| 34 | Sollen trockengelegte Moore wieder vernässt werden? | ja (S. 25) | – | ja (S. 57) | – | – | ja (S. 43) | – |
+| 35 | Soll in Deutschland die kommerzielle Erdgasförderung durch unkonventionelles Fracking erlaubt werden? | – | – | nein (S. 43) | ja (S. 18) | – | nein (S. 34) | – |
+
+**Abweichungen vom ersten Lauf, von der Betreiberin zu entscheiden:**
+
+- 27 (vorher 1 Programm): Die „teils“ stützen sich überwiegend auf allgemeine Familienförderung oder Kinderwunschbehandlung, nicht auf Aussagen zur Geburtenrate.
+- 29 (vorher 2): Alle vier Positionen sind „teils“; die Zitate betreffen finanzielle Teilhabe, kein Mitentscheidungsrecht. Die Karte zeigt keinen Unterschied zwischen den Parteien.
+- 30 (vorher 2): Das SPD-Zitat („kostenfreie Bildung von der Kita an“) nennt Studiengebühren nicht ausdrücklich.
+- 34 (vorher 2): Das Linke-Zitat spricht von „Revitalisierung von Mooren“; der erste Lauf wertete das nicht als Wiedervernässung.
+- 35 (vorher 2): Das FDP-Zitat nennt „Fracking-Verfahren“ ohne Angabe unkonventioneller Lagerstätten; der erste Lauf wertete das als keine Aussage.
+
+**Weiter zurückgestellt** (weniger als drei Programme mit erkennbarer Position): 6 (2), 17 (2), 22 (2), 23 (2), 28 (0), 36 (2).
