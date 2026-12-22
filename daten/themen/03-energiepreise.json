@@ -4,6 +4,10 @@
   "beschreibung": "Hohe Kosten für Strom und Heizung.",
   "ziel": "Haushalte können Strom und Heizung dauerhaft bezahlen.",
   "schlagwoerter": ["strom", "energie", "heiz", "gasrechnung", "gaspreis", "abschlag", "fernwaerme", "stromrechnung", "heizkosten"],
+  "freigabe": {
+    "datum": "2026-12-22",
+    "art": "ki"
+  },
   "ursachen": [
     {
       "id": 301,
@@ -15,11 +19,11 @@
     },
     {
       "id": 302,
-      "beschreibung": "Steuern, Abgaben und Umlagen machen einen großen Teil der Strom- und Gaspreise aus, beim Gas auch der CO₂-Preis",
-      "alltag": "Auf meiner Strom- und Gasrechnung stecken viele Steuern, Abgaben und der CO₂-Preis",
+      "beschreibung": "Steuern, Abgaben und Umlagen machen einen großen Teil des Strompreises aus",
+      "alltag": "Auf meiner Stromrechnung stecken viele Steuern, Abgaben und Umlagen",
       "quelle_url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Tarife-table.html",
       "ebene": "bund",
-      "schlagwoerter": ["steuer", "abgabe", "umlage", "co2", "co2-preis", "stromsteuer", "mehrwertsteuer"]
+      "schlagwoerter": ["steuer", "abgabe", "umlage", "stromsteuer", "mehrwertsteuer"]
     },
     {
       "id": 303,
@@ -44,6 +48,15 @@
       "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_45.html",
       "ebene": "bund",
       "schlagwoerter": ["heizung", "gasheizung", "oelheizung", "waermepumpe", "heizen", "nebenkosten", "heizkostenabrechnung", "daemmung"]
+    },
+    {
+      "id": 306,
+      "beschreibung": "Zum Gaspreis gehören neben Beschaffung und Netz auch Steuern, Abgaben, Umlagen und der CO₂-Preis",
+      "alltag": "Auf meiner Gas- oder Heizkostenrechnung stecken Steuern, Abgaben und der CO₂-Preis",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Tarife-table.html",
+      "ebene": "bund",
+      "schlagwoerter": ["co2", "co2-preis", "co2-abgabe", "energiesteuer", "gassteuer", "gasumlage", "steuer", "abgabe", "umlage", "mehrwertsteuer"],
+      "nachtraeglich": "2026-12-22: aus 302 herausgelöst, weil bei reinen Stromproblemen sonst auch CO₂-Preis und Klimageld zählten, die vor allem Gas und Heizen betreffen (#177). Die Programme waren am 30. 9. 2026 schon nach beiden Teilen von 302 durchsucht (Stromsteuer, Gaspreis, CO₂-Preis, Klimageld, Umlagen)."
     }
   ],
   "symptome": [
@@ -55,7 +68,7 @@
     {
       "nr": 2,
       "alltag": "Meine Heizkosten sind zu hoch",
-      "ursachen_ids": [302, 303, 305]
+      "ursachen_ids": [303, 305, 306]
     }
   ],
   "instrumente": [
