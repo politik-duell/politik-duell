@@ -16,7 +16,7 @@ export type Zeile = {
   message?: { id?: string; model?: string; content?: unknown; usage?: Record<string, number> }
 }
 
-export const AUFTRAG = /Recherchiere \.cache\/nebenwirkungen\/(\d+)\/teil-(\d+)\.json/
+export const AUFTRAG = /Recherchiere `?\.cache\/nebenwirkungen\/(\d+)\/teil-(\d+)\.json/
 const wurzel = fileURLToPath(new URL('../../', import.meta.url))
 export const TRANSKRIPTE = join(homedir(), '.claude', 'projects', wurzel.replace(/\/$/, '').replace(/[/.]/g, '-'))
 
