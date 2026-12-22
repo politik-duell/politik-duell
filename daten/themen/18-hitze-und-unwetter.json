@@ -371,6 +371,15 @@
       "evidenz": "belegt",
       "beleg_studie_url": "https://www.lfu.bayern.de/wasser/hw_handlungsfelder/vermeidung/index.htm",
       "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 10973,
+      "name": "Kernkraft wieder ermöglichen oder nutzen (Bund)",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 1,
+      "begruendung": "Kernkraft ist emissionsarm, eine Wirkung auf Emissionen ist in einer Wahlperiode aber nicht zu erwarten: Der Rückbau ist fortgeschritten, Betreiber lehnen eine Reaktivierung ab, und Neubauten dauern lange.",
+      "evidenz": "gemischt",
+      "entwurf_herkunft": "blind"
     }
   ],
   "abdeckung": [
@@ -783,15 +792,11 @@
         },
         {
           "id": 7973,
+          "instrument": 10973,
           "beschreibung": "Bau neuer Kernkraftwerke und Wiederinbetriebnahme vorhandener rechtlich ermöglichen, ohne Subventionen",
           "ursachen_ids": [1801, 1802],
-          "wirksamkeit": 0,
-          "umsetzbarkeit": 1,
-          "entwurf_herkunft": "blind",
-          "begruendung": "Kernkraft ist emissionsarm, ohne Subventionen ist ein Neubau aber nicht absehbar; ob vorhandene Anlagen reaktiviert werden können, ist umstritten. In einer Wahlperiode ist keine Wirkung auf Emissionen zu erwarten.",
           "zitat": "Wir Freie Demokraten wollen die Nutzung klimafreundlicher Zukunftstechnologien wie Kernfusion und sicherer Kernkraftwerke ohne Subventionen ermöglichen.",
           "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=18",
-          "evidenz": "gemischt",
           "stand": "2026-10-04",
           "geprueft": false,
           "ki_entwurf": true
@@ -815,15 +820,11 @@
         },
         {
           "id": 7975,
+          "instrument": 10973,
           "beschreibung": "Wiedereinstieg in die Kernenergie, bestehende Kraftwerke so schnell wie möglich wieder in Betrieb nehmen.",
           "ursachen_ids": [1801, 1802],
-          "wirksamkeit": 0,
-          "umsetzbarkeit": 1,
-          "entwurf_herkunft": "blind",
-          "begruendung": "Der zugleich geplante Ausbau von Kohlekraftwerken erhöht Emissionen. Eine Rückkehr zur Kernenergie wäre in einer Wahlperiode kaum wirksam, weil der Rückbau fortgeschritten ist und Betreiber eine Reaktivierung ablehnen.",
           "zitat": "Neben dem kurzfristig notwendigen Ausbau von Kohlekraftwerken planen wir den Wiedereinstieg in die Kernenergie.",
           "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=42",
-          "evidenz": "gemischt",
           "stand": "2026-10-04",
           "geprueft": false,
           "ki_entwurf": true
