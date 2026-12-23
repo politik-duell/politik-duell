@@ -36,6 +36,10 @@ flowchart TD
         H4["haltung:eintragen (mind. 3 erkennbare Positionen)"]
         H1 --> H2 --> H3 --> H4
     end
+    subgraph W["Landtagswahl"]
+        W1["/wahl-aktualisieren<br/>ein Schritt je Aufruf · Stand aus den Daten (wahl:stand)<br/>Programme aller Parteien nach gleichen Regeln, dann Themenblöcke"]
+        W1 --> T3
+    end
     T5 --> P["Später: menschliche Prüfung ersetzt KI-Freigabe und KI-Entwurf"]
     H4 --> P
 ```
@@ -46,6 +50,7 @@ flowchart TD
 |---|---|
 | Ursachen und Fragen vor den Programmen | Phase A mit Programmsperre (`npm run phase-a`, Hook `.claude/hooks/sperre.mjs`; startet nur, wenn der Hook nachweislich läuft; sperrt auch Themen-, Haltungsdateien und Dokumente mit Programmstellen sowie Parteiserver in Shell-Befehlen); eigener Commit mit KI-Freigabe, bevor erfasst wird – `daten:id --gegen` prüft das am Commit-Verlauf |
 | Gleiche Suche für alle | Suchbegriffe und Leitfaden je Thema bzw. Haltung, für alle Programme gleich, von Skripten gezählt; vor dem Erfassen je Ursache eine Regel und Suchbegriffe (`daten:pruefen`, `entwurf:auftrag`) |
+| Kein Land halb erfasst | Erfasst wird erst, wenn für alle Parteien das Programm oder `kein_programm` feststeht (`wahl:stand`); im Spiel zählt das Land erst vollständig |
 | Belegte Zitate | Jeder Erfassungs-Agent prüft sein Zitat gegen die PDF-Seite (`entwurf:programm-pruefen`, `haltung:programm-pruefen`); `zitate:pruefen` in der CI |
 | Urteil ohne Parteinamen | `blind-bewertung`, `haltung-einordnung`, `nebenwirkungen-recherche` und `rollen-recherche` sehen nur neutralisierte Listen; der Hook sperrt ihnen alles andere |
 | Rollen nur belegt | `rollen:antwort-pruefen` verlangt je Modifikator Quelle und wörtlichen Beleg (im Original gefunden), gleicht Suchen mit dem Transkript ab und meldet ungleiche Maßstäbe |
@@ -93,7 +98,7 @@ Woher neue Themen kommen: Spielende schlagen fehlende Themen über „Thema vors
 
 ## Grundlage
 
-- Skills: [liste-einordnen](liste-einordnen/SKILL.md), [liste-ausfuehren](liste-ausfuehren/SKILL.md), [thema-anlegen](thema-anlegen/SKILL.md), [thema-erfassen](thema-erfassen/SKILL.md), [forderung-erfassen](forderung-erfassen/SKILL.md), [haltung-anlegen](haltung-anlegen/SKILL.md), [haltung-erfassen](haltung-erfassen/SKILL.md), [nebenwirkungen-erfassen](nebenwirkungen-erfassen/SKILL.md), [rollen-erfassen](rollen-erfassen/SKILL.md)
+- Skills: [liste-einordnen](liste-einordnen/SKILL.md), [liste-ausfuehren](liste-ausfuehren/SKILL.md), [thema-anlegen](thema-anlegen/SKILL.md), [thema-erfassen](thema-erfassen/SKILL.md), [forderung-erfassen](forderung-erfassen/SKILL.md), [wahl-aktualisieren](wahl-aktualisieren/SKILL.md), [haltung-anlegen](haltung-anlegen/SKILL.md), [haltung-erfassen](haltung-erfassen/SKILL.md), [nebenwirkungen-erfassen](nebenwirkungen-erfassen/SKILL.md), [rollen-erfassen](rollen-erfassen/SKILL.md)
 - Agenten: [ursachen-recherche](../agents/ursachen-recherche.md), [programm-erfassung](../agents/programm-erfassung.md), [blind-bewertung](../agents/blind-bewertung.md), [haltung-recherche](../agents/haltung-recherche.md), [haltung-erfassung](../agents/haltung-erfassung.md), [haltung-einordnung](../agents/haltung-einordnung.md), [nebenwirkungen-recherche](../agents/nebenwirkungen-recherche.md), [rollen-recherche](../agents/rollen-recherche.md), [programm-katalog](../agents/programm-katalog.md) (Vergleichslauf zum Programmkatalog, `docs/plan-programmkatalog.md`)
 - Evaluationen der Erfassung: [thema-erfassen/evals/](thema-erfassen/evals/)
 - End-to-End-Eval (ganzer Skill-Lauf gegen Goldfälle, Varianten vergleichen): [evals/ende-zu-ende/](../../evals/ende-zu-ende/README.md)

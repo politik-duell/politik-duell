@@ -309,8 +309,8 @@ Viele Programme schlagen denselben Lösungsweg vor – etwa ein Handyverbot an S
 }
 ```
 
-- `laender` nennt nur Länder, für die Landesprogramme erfasst werden, mit dem Datum der letzten Landtagswahl. In der App stehen sie zur Wahl, sobald für das Land mindestens ein Eintrag geprüft ist.
-- Je Partei, Land und Landtagswahl ein Eintrag: das Programm (`url`, Beschlussdatum `stand`, Prüfsumme `sha256`) oder `kein_programm` mit Begründung (nicht angetreten, kein Programm veröffentlicht). Fehlt der Eintrag zur letzten Wahl, gilt das Land für die Partei als „noch nicht erfasst“.
+- `laender` nennt nur Länder, für die Landesprogramme erfasst werden, mit dem Datum der letzten Landtagswahl (bei einem neuen Land vor der Wahl: dem anstehenden Wahltag). Ein Land zählt erst **vollständig erfasst**: wenn für jede Partei das Programm zur letzten Wahl oder `kein_programm` eingetragen ist, und je Thema erst, wenn alle Parteien mit Programm dort erfasst sind. Bis dahin steht es in der App nicht zur Wahl; `npm run daten:pruefen` nennt, was fehlt.
+- Je Partei, Land und Landtagswahl ein Eintrag: das Programm (`url`, Beschlussdatum `stand`, Prüfsumme `sha256`) oder `kein_programm` mit Begründung (nicht angetreten, kein Programm veröffentlicht). Fehlt der Eintrag zur letzten Wahl für eine Partei, zählt das Land für keine.
 - **Laufende Wahlperiode:** Es zählt nur das Programm zur `letzte_wahl` des Landes. Programme früherer Wahlen **bleiben stehen**, ebenso ihre Maßnahmen – sie belegen gespielte Runden, zählen aber nicht mehr und werden nicht mehr geprüft. Ablauf siehe „Neue Wahlperiode“.
 
 ### `themen/NN-name.json` – eine Datei pro Thema
@@ -478,6 +478,7 @@ npm run programme:suche -- "Wort" --land BE               # nur Landesprogramme 
 npm run programm:text -- <url|datei.pdf> --seiten 2-4     # nur diese Seiten (Inhaltsverzeichnis, ein Kapitel)
 npm run programm:text -- <url|datei.pdf> auszug.txt       # Text mit Seitenmarken „===== Seite N =====“ (N = #page=N)
 npm run programm:text -- <url|datei.pdf> --suche "Wort"   # Fundstellen mit Seite
+npm run wahl:stand -- SH                                  # Stand einer Landtagswahl: Programme, Themen, nächster Schritt
 npm run programm:sichern -- <url> [--datei kopie.pdf]     # Prüfsumme in parteien.json, Kopie im Internet Archive
 npm run quelle:text -- <url> --suche "Wort"              # unabhängige Quelle (Studie, Statistik) als PDF lesen; Programmserver gesperrt
 npm run daten:id                                          # nächste freie ID
@@ -566,11 +567,17 @@ Was technisch abgesichert ist, damit Eingriffe des Koordinators (der die Parteie
 
 ## Neue Wahlperiode
 
-**Landtagswahl:** Programme werden erfasst, sobald sie beschlossen sind; bis zur Wahl zählt weiter das Programm der laufenden Wahlperiode.
+Ablauf für Landtagswahlen: Skill `/wahl-aktualisieren <Land>`; den Stand zeigt `npm run wahl:stand -- <Land>`.
 
-1. Neue Einträge unter `landesprogramme` mit der neuen `landtagswahl` anlegen und sichern (`npm run programm:sichern`). Die alten bleiben stehen.
+**Landtagswahl in einem Land, das schon im Katalog ist:** Bis zur Wahl zählt weiter das Programm der laufenden Wahlperiode. Die neuen Programme deshalb in einem eigenen Zweig erfassen, der erst nach der Wahl und vollständig gemergt wird.
+
+1. Im Zweig `letzte_wahl` des Landes auf den neuen Wahltag setzen und neue Einträge unter `landesprogramme` mit dieser `landtagswahl` anlegen und sichern (`npm run programm:sichern`). Die alten bleiben stehen.
 2. Maßnahmen als **neue Abdeckungseinträge** mit neuer `landtagswahl` und **neuen IDs** erfassen. Unveränderte Lösungswege verweisen auf dasselbe Instrument – die Bewertung ist damit schon da, zu prüfen sind nur neue Instrumente und die Belege.
-3. Nach der Wahl `letzte_wahl` des Landes ändern. Ab dann zählen die neuen Einträge, die alten nicht mehr. Fehlt für eine Partei das neue Programm, warnt die Prüfung, und das Land gilt für sie als „noch nicht erfasst“.
+3. Nach der Wahl mergen, wenn alles erfasst ist. Ab dann zählen die neuen Einträge, die alten nicht mehr. Fehlt für eine Partei das neue Programm (oder `kein_programm`), warnt die Prüfung, und das Land zählt für keine Partei, bis es ergänzt ist.
+
+**Neues Land:** `letzte_wahl` ist der anstehende Wahltag. Programme und Maßnahmen lassen sich schon vor der Wahl Stück für Stück eintragen. Im Spiel zählt das Land erst, wenn es vollständig erfasst ist (siehe `laender` unter „`parteien.json`“) – sonst entschiede die Reihenfolge der Erfassung mit.
+
+**Zurückgestellt bis zur nächsten Landtagswahl** (Entscheidung der Betreiberin, 23. 12. 2026): Nacherfassung der Themen 2, 4, 6, 8, 10, 12, 14, 16 und 17 in allen schon erfassten Programmen mit den Suchbegriffen ihrer neuen Leitfäden (`npm run wahl:nacherfassung`).
 
 **Bundestagswahl:** Bis jetzt gibt es nur ein Bundesprogramm je Partei (`programm_url`). Vor der nächsten Bundestagswahl (spätestens 2029) wird das Format nach dem Muster der Länder erweitert (Programm je Wahl, alte Einträge bleiben stehen); bis dahin gilt „Kommt ein neues Programm hinzu“ unter „Programme“.
 
