@@ -1,0 +1,44 @@
+{
+  "thema_id": 16,
+  "stand": "2026-12-23",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [1601, 1602], "text": "Der Begriff „wärmepumpe“ steht bei 1601 und 1602. Kosten, Förderung, Kredit und Stromtarif für Wärmepumpen gehören zu 1601. Vorgaben, Pflichten und Verbote für Wärmepumpen gehören zu 1602. Ein Text, der nur das Wort nennt, wird beiden Ursachen zugeordnet und dann nach Thema geprüft." },
+    { "nr": 2, "ursachen": [1601], "text": "Gehört dazu: Kosten und Wirtschaftlichkeit des Umstiegs für Eigentümer: Förderung, Kredit, Eigenanteil, Stromtarif für Wärmepumpen, Zweifel an der Wirtschaftlichkeit, Weiterbetrieb alter Heizungen. Nicht dazu: Regeln und Pflichten für Heizungen (1602), Wärmeplanung und Wärmenetze (1603), Heizkostenverteilung zwischen Mietern und Vermietern (1604). Allgemeine Strom- und Gaspreise: Energiepreise (3). Finanzierung von Wohneigentum allgemein: Wohneigentum (39)." },
+    { "nr": 3, "ursachen": [1602], "text": "Gehört dazu: Gesetze und Regeln für Heizungen (Gebäudeenergiegesetz, Heizungsgesetz, Gebäudemodernisierungsgesetz), Verlässlichkeit und Übergangsfristen, Vorgaben wie der 65-Prozent-Anteil, Einbau- und Pflichtregeln, Technologieoffenheit, sowie der CO2-Preis auf Heizöl und Gas. Nicht dazu: Förderhöhe und Kosten (1601), Wärmeplanung (1603), CO2-Kostenaufteilung im Mietverhältnis (1604). Allgemeine Klimaziele: Klimaschutz (45)." },
+    { "nr": 4, "ursachen": [1603], "text": "Gehört dazu: Stand, Fristen und Verbindlichkeit der kommunalen Wärmeplanung sowie Ausbau von Fernwärme und Wärmenetzen und die Frage, welche Gebiete Netz oder Einzellösung bekommen. Nicht dazu: Pflichten der Eigentümer beim Heizungstausch (1602), Kosten der Heizung (1601). Ob nach der Planung tatsächlich ein Anschluss folgt (Netzausbau, Anschlusspflicht): nur als ursachen_offen." },
+    { "nr": 5, "ursachen": [1604], "text": "Gehört dazu: Verteilung der Heizkosten zwischen Vermietern und Mietern (Heizkostenumlage, CO2-Kostenaufteilung, Modernisierungsumlage, Warmmietenneutralität), Anreize für Vermieter und Mitentscheidung der Mieter über die Heizung. Nicht dazu: Miethöhe allgemein: Miete (2). Die Modernisierungsumlage gehört hierher nur, soweit sie die Heizung betrifft. Kosten der Technik für Eigentümer: 1601. Heizungsarten und Vorgaben: 1602." }
+  ],
+  "suchbegriffe": {
+    "1601": {
+      "Förderung ausweiten": ["heizungsförderung", "wärmepumpenförderung", "heizungszuschuss", "wärmepumpe"],
+      "Förderung kürzen oder streichen": ["förderkürzung", "förderstopp", "förderabbau", "heizungsförderung", "wärmepumpe"],
+      "Kredite und Eigenanteil erleichtern": ["förderkredit", "zinsverbilligt", "eigenanteil", "wärmepumpe"],
+      "Eigenanteil stärker fordern": ["eigenanteil", "eigenkapital", "wärmepumpe"],
+      "Betriebskosten senken": ["wärmepumpenstrom", "wärmepumpentarif", "heizstrom", "wärmepumpe"],
+      "Fossile Heizung günstig halten": ["gasheizung", "ölheizung"]
+    },
+    "1602": {
+      "Regeln beibehalten, Verlässlichkeit schaffen": ["planungssicherheit", "bestandsschutz", "übergangsfrist", "heizungsgesetz", "gebäudeenergiegesetz", "gebäudemodernisierungsgesetz"],
+      "Vorgaben abschaffen oder lockern": ["technologieoffen", "wahlfreiheit", "65-prozent", "65prozent", "heizungsgesetz", "gebäudeenergiegesetz", "wärmepumpe"],
+      "Vorgaben verschärfen": ["wärmepumpenpflicht", "einbauverbot", "heizungsverbot", "heizungsgesetz", "wärmepumpe"],
+      "CO2-Preis abschaffen oder ausgleichen": ["co2-preis", "co2preis", "klimageld"],
+      "CO2-Preis beibehalten oder erhöhen": ["co2-bepreisung", "co2bepreisung", "brennstoffemissionshandel"]
+    },
+    "1603": {
+      "Wärmeplanung beschleunigen und unterstützen": ["wärmeplan", "kommunale wärmeplanung"],
+      "Pflicht zur Wärmeplanung lockern": ["wärmeplanung abschaff", "wärmeplanung verschieb", "wärmeplanungspflicht"],
+      "Wärmeplanung verbindlich machen": ["wärmeplanung verbindlich", "wärmeplanungsgesetz", "wärmeplanungspflicht"],
+      "Wärmenetze und Fernwärme ausbauen": ["fernwärme", "wärmenetz"],
+      "Dezentrale Lösungen statt Netz": ["dezentrale wärme", "einzelheizung"]
+    },
+    "1604": {
+      "Heizkostenumlage begrenzen": ["heizkostenumlage", "warmmiete", "heizkosten"],
+      "Kostenteilung zwischen Vermieter und Mieter anpassen": ["co2-kostenaufteil", "co2kostenaufteil", "vermieter und mieter"],
+      "Modernisierungsumlage begrenzen": ["modernisierungsumlage"],
+      "Anreize für Vermieter ausbauen": ["vermieteranreiz", "vermieterbonus", "modernisierungsumlage"],
+      "Mitentscheidung der Mieter stärken": ["mieterrecht", "mitentscheidungsrecht"],
+      "Entscheidung beim Eigentümer lassen": ["eigentümerentscheid", "eigentümerrecht"]
+    }
+  }
+}

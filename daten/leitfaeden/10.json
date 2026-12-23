@@ -1,0 +1,43 @@
+{
+  "thema_id": 10,
+  "stand": "2026-12-23",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [1001], "text": "Zu 1001 gehört: Pflegefachkräfte und Pflegehilfskräfte fehlen, in Heimen wie in ambulanten Diensten. Nicht dazu: Arbeitsbelastung im Gesundheitswesen außerhalb der Pflege (Thema 27), pflegende Angehörige (1004), Kosten (1002, 1005). Grenzfall: fehlende Heim- oder Dienstangebote in einer Region ohne Personalbezug: nur als ursachen_offen." },
+    { "nr": 2, "ursachen": [1002], "text": "Zu 1002 gehören die Eigenanteile insgesamt, die Heimbewohnende im Monat selbst zahlen (Pflege, Ausbildungsumlage, Unterkunft, Verpflegung, Investitionskosten als Teil davon). Nicht dazu: die Förderung der Investitionskosten durch die Länder (1005), Pflegeleistungen der Versicherung (1003, 1004) und Krankenkassenleistungen (Thema 38). Gilt für stationäre Pflege; ambulante Eigenanteile nur als ursachen_offen." },
+    { "nr": 3, "ursachen": [1003], "text": "Zu 1003 gehört: Die Zahl der Pflegebedürftigen wächst stärker, als die Alterung erklärt, auch durch den Pflegebedürftigkeitsbegriff 2017. Nicht dazu: die Alterung allein (Demografie, Rente, Thema 7) und Personalmangel (1001). Vorsorgefonds und Umlage gehören hierher, weil sie auf den Anstieg reagieren. Grenzfall: Leistungshöhe im Einzelfall nur als ursachen_offen." },
+    { "nr": 4, "ursachen": [1004], "text": "Zu 1004 gehört: Angehörige versorgen einen großen Teil der Pflegebedürftigen zu Hause und sind körperlich und seelisch belastet, teils mit Verzicht auf den Beruf. Nicht dazu: fehlende Pflegekräfte im Heim oder Dienst (1001) und Heimkosten (1002, 1005). Entlastungsangebote und Lohnersatz bei Pflegezeit gehören hierher; allgemeine Arbeitszeitregeln gehören zum Thema 40. Grenzfall: fehlende Angebote vor Ort gehören zu 1001, wenn Personal fehlt, sonst nur als ursachen_offen." },
+    { "nr": 5, "ursachen": [1005], "text": "Zu 1005 gehört: Länder fördern die Investitionskosten der Heime kaum, so dass Bewohnende selbst rund 500 Euro im Monat zahlen (Stand 2022). Nicht dazu: Eigenanteile insgesamt und Deckel (1002) sowie Bundesregeln zur Pflegeversicherung (1003). Die Länderseite gehört hierher, die Gesamtsumme zu 1002. Grenzfall: Sozialhilfe bei Heimkosten nur als ursachen_offen." }
+  ],
+  "suchbegriffe": {
+    "1001": {
+      "Mehr Pflegekräfte ausbilden und anwerben": ["pflegekräft", "pflegefachkräft", "pflegeausbild", "ausbildung in der pflege", "ausländische pflegekräft", "anerkennung ausländisch"],
+      "Arbeitsbedingungen verbessern, Personalvorgaben verbindlich machen": ["pflegemindestlohn", "pflegetarif", "pflegelöhn", "arbeitsbedingungen in der pflege", "personalschlüssel"],
+      "Bürokratie abbauen und digitalisieren": ["pflegedokumentation", "bürokratie in der pflege", "digitalisierung in der pflege"],
+      "Gegenrichtung: Personalvorgaben lockern, Aufgaben an Hilfskräfte verteilen": ["fachkraftquote", "pflegehilfskräft", "personalvorgab", "personalschlüssel"]
+    },
+    "1002": {
+      "Eigenanteile deckeln oder vollständig übernehmen": ["eigenanteil", "vollversicher", "voll-versicher", "pflegekosten übernehm"],
+      "Private Zusatzvorsorge stärken": ["eigenanteil", "pflegezusatz", "pflegetagegeld", "private pflegevorsorg"],
+      "Leistungsbeträge der Pflegeversicherung anheben": ["leistungsbetrag", "pflegedynamis", "leistungen der pflegeversicherung"],
+      "Gegenrichtung: Kosten senken, Pflegesätze regulieren": ["eigenanteil", "pflegesatz", "pflegevergütung", "pflegepreis"]
+    },
+    "1003": {
+      "Vorbeugen und Reha stärken": ["prävention in der pflege", "vermeidung von pflegebedürftigkeit", "pflegebedürftigkeit vermeid", "reha vor pflege"],
+      "Einstufung und Pflegebedürftigkeitsbegriff überprüfen": ["pflegegrad", "pflegebedürftigkeitsbegriff", "pflegebegutacht"],
+      "Kapitalrücklage aufbauen": ["kapitalrücklag", "pflegevorsorgefond", "pflege-vorsorgefond"],
+      "Gegenrichtung: Umlagefinanzierung beibehalten": ["umlagefinanz", "umlageverfahren"],
+      "Gegenrichtung: Leistungen ausweiten, Begriff großzügiger fassen": ["leistungen ausweit", "leistungsausweit", "pflegebedürftigkeitsbegriff"]
+    },
+    "1004": {
+      "Entlastungsangebote ausbauen und bekannter machen": ["pflegende angehörig", "entlastungsangebot", "kurzzeitpfleg", "verhinderungspfleg", "tagespfleg", "entlastungsbetrag"],
+      "Lohnersatz bei Pflegezeit": ["pflegende angehörig", "pflegezeit", "pflegeunterstütz", "familienpflegezeit", "lohnersatz pflege"],
+      "Pflegegeld erhöhen": ["pflegende angehörig", "pflegegeld", "pflegegeld erhöh"],
+      "Gegenrichtung: Pflegegeld kürzen, Sachleistungen stärken": ["pflegende angehörig", "pflegegeld", "pflegegeld kürz", "sachleistung"]
+    },
+    "1005": {
+      "Länder fördern Investitionskosten stärker, monistisch finanzieren": ["investitionskost", "investitionsförder", "pflegewohngeld", "monistisch"],
+      "Gegenrichtung: Investoren und Eigenverantwortung statt Landesförderung": ["investitionskost", "investitionskost selbst", "private investor"]
+    }
+  }
+}
