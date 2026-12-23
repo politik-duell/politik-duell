@@ -483,8 +483,11 @@ describe('Datenkatalog im Repo (daten/)', () => {
   })
 
   it('seed.sql enthält alle Prüfeinheiten für die Edge Function `pruefung`', () => {
-    const sql = seedSql(katalog)
-    for (const e of pruefEinheiten(katalog)) expect(sql).toContain(`(${e.id}, ${e.thema_id})`)
+    // Einmal einlesen statt je ID den ganzen Seed durchsuchen (lief sonst in die Zeitüberschreitung).
+    const paare = new Set(seedSql(katalog).match(/\(\d+, \d+\)/g))
+    const einheiten = pruefEinheiten(katalog)
+    expect(einheiten.length).toBeGreaterThan(0)
+    expect(einheiten.map((e) => `(${e.id}, ${e.thema_id})`).filter((x) => !paare.has(x))).toEqual([])
   })
 })
 
