@@ -48,12 +48,12 @@ Stand: 28. 9. 2026 · KI-Entwurf, von der Betreiberin freigegeben (Quellen im Or
 
 | ID | Ursache (kurz) | Ebene | Quelle | Diagnose aus der Debatte |
 | --- | --- | --- | --- | --- |
-| 601 *geändert* | Zahl der Neuankommenden und Kapazitäten vor Ort passen nicht zusammen; Unterbringung, Ausländerbehörden | Land | Mediendienst Integration (Kommunenexpertise 2025) | Zugang begrenzen (eher konservativ/rechts) oder Kapazitäten ausbauen (eher links) |
+| 601 *geändert* | Aufnahme bleibt vor Ort schwierig, trotz Entspannung: Unterbringung, Ausländerbehörden | Land | Mediendienst Integration (Kommunenexpertise 2025) | Zugang begrenzen (eher konservativ/rechts) oder Kapazitäten ausbauen (eher links) |
 | 602 | Lange Asyl- und Gerichtsverfahren | Bund | Bundestag (hib) | schnellere Verfahren – breit geteilt |
-| 603 | Sprachkurse, Anerkennung, Arbeitsmarktzugang dauern | Bund | IAB | schnellere Integration in Arbeit – breit geteilt |
+| 603 | Weg in Arbeit dauert lange: später Sprachkurs, schwere Anerkennung, anfängliche Beschäftigungsverbote | Bund | IAB | schnellere Integration in Arbeit – breit geteilt |
 | 604 | Ausreisepflichtige werden oft nicht zurückgeführt | Bund | Mediendienst Integration | Rückführungen durchsetzen (eher konservativ/rechts) |
 | **605** *neu* | EU-Zuständigkeitsregeln (Dublin) greifen kaum, 2025 nur rund jede siebte Überstellung vollzogen | Bund | Bundestag (hib), Antwort der Bundesregierung | Grenzkontrollen, Zurückweisungen (eher konservativ/rechts); europäische Verteilung, GEAS (eher Mitte/links) |
-| **606** *neu* | Viele Menschen leben jahrelang nur geduldet (rund 41 % seit mehr als fünf Jahren) | Bund | Mediendienst Integration | Bleiberecht, Arbeitserlaubnis (eher links); Ausreise durchsetzen (eher rechts) |
+| **606** *neu* | Viele Menschen leben jahrelang nur geduldet (rund 36 % seit mindestens fünf Jahren) | Bund | Bundestag, Drucksache 21/7815, S. 33 | Bleiberecht, Arbeitserlaubnis (eher links); Ausreise durchsetzen (eher rechts) |
 
 Bei 601 ist neu, dass beide Seiten des Missverhältnisses genannt sind. Vorher stand dort nur „Unterbringung herausfordernd“. Das hätte nahegelegt, dass nur mehr Kapazität hilft. Die Schlagwörter „duldung“ und „geduldet“ sind von 604 zu 606 gewandert.
 
@@ -468,9 +468,9 @@ Die Ursachen wurden geprüft, bevor Maßnahmen erfasst wurden. Neue Ursachen kom
 | ID | Ursache (kurz) | Ebene | Quelle | Diagnose aus der Debatte |
 | --- | --- | --- | --- | --- |
 | 801 | Rund 21 Millionen Menschen fehlt ein gutes Grundangebot, besonders auf dem Land | Land | Agora Verkehrswende, ÖV-Atlas 2026 | Mindestangebot, mehr Geld (eher grün/links); Rufbusse, On-Demand, autonomes Fahren (eher wirtschaftsliberal/konservativ) |
-| 802 *geändert* | Marodes, überaltertes Schienennetz; laut Bundesrechnungshof steuert der Bund seine Mittel für den Erhalt kaum wirksam | Bund | Bundesrechnungshof, Bericht zur LuFV III (2025) | mehr Geld und Fonds (breit geteilt); Trennung von Netz und Betrieb (eher wirtschaftsliberal/konservativ); stärkere Steuerung durch den Bund (Mitte/links, auch rechts) |
+| 802 *geändert* | Marodes Schienennetz; laut Bundesrechnungshof ist die bisherige Vereinbarung zur Steuerung des Erhalts gescheitert | Bund | Bundesrechnungshof, Bericht zur LuFV III (2025) | mehr Geld und Fonds (breit geteilt); Trennung von Netz und Betrieb (eher wirtschaftsliberal/konservativ); stärkere Steuerung durch den Bund (Mitte/links, auch rechts) |
 | 803 *geändert* | Zu wenige Bus- und Straßenbahnfahrerinnen und -fahrer; in zehn Jahren gehen rund vier von zehn Beschäftigten in Verkehrsberufen in den Ruhestand | Land | KOFA (IW), Fachkräftereport Juni 2025 | bessere Bezahlung, Tariftreue (eher links/gewerkschaftsnah); schnellere Qualifizierung, Anerkennung, günstigerer Busführerschein (eher wirtschaftsliberal) |
-| **804** *neu* | Tickets werden teurer: Deutschlandticket seit Januar 2026 63 Euro im Monat | Land | Bundesregierung, Fragen und Antworten zum Deutschlandticket | Preis senken, Sozialtickets (eher links/Mitte); Preis an Kosten koppeln, Geld ins Angebot (eher wirtschaftsliberal/rechts) |
+| **804** *neu* | Tickets werden teurer: Deutschlandticket ab Januar 2027 66,80 Euro im Monat (2026: 63 Euro) | Land | Bundesregierung, Fragen und Antworten zum Deutschlandticket | Preis senken, Sozialtickets (eher links/Mitte); Preis an Kosten koppeln, Geld ins Angebot (eher wirtschaftsliberal/rechts) |
 
 **802:** Der Bericht des Bundesrechnungshofs, auf den die Ursache schon verwies, handelt vor allem von der Steuerung: Er sieht „die Gefahr, dass auch künftige Bundesmittel nicht zu einer substanziellen Verbesserung der Schieneninfrastruktur führen werden“. Vorher nannte die Ursache nur den Zustand des Netzes. Damit hätten Maßnahmen zur Steuerung und Struktur der Deutschen Bahn nur indirekt gepasst.
 
@@ -577,7 +577,7 @@ Ziel: „Menschen erledigen Behördenangelegenheiten schnell, einfach und ohne u
 
 | ID | Ursache (kurz) | Ebene | Quelle | Diagnose aus der Debatte |
 | --- | --- | --- | --- | --- |
-| 1401 | Online-Angebote schwer zu finden, oft nicht durchgängig digital; nur 15 % sehen Erwartungen erfüllt | Land | Initiative D21/TU München, eGovernment MONITOR 2025 | Digitalisierung, zentrale Portale und Apps (breit geteilt) |
+| 1401 | Online-Angebote oft nicht durchgängig digital, Anträge teils auf Papier weiterbearbeitet; nur 15 % sehen Erwartungen erfüllt | Land | Initiative D21/TU München, eGovernment MONITOR 2025 | Digitalisierung, zentrale Portale und Apps (breit geteilt) |
 | 1402 | Personalmangel: bis 2030 geht fast ein Drittel der Beschäftigten in den Ruhestand | Land | Nationaler Normenkontrollrat, Jahresbericht 2025, S. 35 | mehr Personal, bessere Bezahlung (eher links/gewerkschaftsnah); Automatisierung, Effizienz, Personal abbauen (eher wirtschaftsliberal/konservativ) |
 | 1403 | Register nicht vernetzt, Nachweise müssen immer wieder eingereicht werden | Bund | Nationaler Normenkontrollrat, Jahresbericht 2025, S. 55 | Once-Only, Registermodernisierung (breit geteilt); Datenschutzbedenken (eher links/liberal) |
 | 1404 | Verwaltung mit Aufgaben und Detailvorschriften überladen | Bund | Nationaler Normenkontrollrat, Jahresbericht 2025, S. 49 | Bürokratieabbau, Aufgabenkritik (eher wirtschaftsliberal/konservativ, inzwischen breit geteilt); Aufgaben bündeln, Staatsreform (breit geteilt) |
@@ -646,7 +646,7 @@ Ziel: „Eigentümer und Mieter wissen, welche Heizung künftig erlaubt und sinn
 | ID | Ursache (kurz) | Ebene | Quelle | Diagnose aus der Debatte |
 | --- | --- | --- | --- | --- |
 | 1601 | Viele halten den Umstieg für nicht lohnend (43 %) oder können ihn nicht bezahlen (32 %) | Bund | KfW-Energiewendebarometer 2026, S. 19 | Förderung, günstiger Strom für Wärmepumpen (eher grün/links/Mitte); Technologieoffenheit, keine Vorgaben (eher konservativ/wirtschaftsliberal) |
-| 1602 | Regeln für neue Heizungen mehrfach grundlegend geändert (zuletzt Juli 2026), ab 2028 europäischer CO₂-Preis | Bund | Bundesregierung, Gebäudemodernisierungsgesetz (Juli 2026) | verlässliche Regeln statt Wechsel (breit geteilt; Inhalt strittig: Vorgaben behalten eher grün, abschaffen eher konservativ/rechts) |
+| 1602 | Regeln für neue Heizungen zweimal grundlegend geändert (65-Prozent-Vorgabe ab 2024, gestrichen Juli 2026), dazu CO₂-Preis | Bund | Bundestag, Beschluss vom 10. Juli 2026 | verlässliche Regeln statt Wechsel (breit geteilt; Inhalt strittig: Vorgaben behalten eher grün, abschaffen eher konservativ/rechts) |
 | 1603 | Erst 26 % der Gemeinden haben ihre Wärmeplanung abgeschlossen | Land | BBSR, Analysen kompakt 09/2026 | Wärmeplanung beschleunigen und fördern (breit geteilt); Pflicht lockern (eher wirtschaftsliberal) |
 | 1604 | Mieterinnen und Mieter entscheiden nicht über die Heizung, tragen aber die Heizkosten | Bund | KfW-Energiewendebarometer 2026, S. 5 | Umlage begrenzen, Warmmietenneutralität (eher links/grün); Anreize für Vermieter (eher wirtschaftsliberal/konservativ) |
 
@@ -1381,3 +1381,17 @@ Hitze und Unwetter (2. 10. 2026), von der KI im Original abgerufen (Webseiten ü
 - 1806: SVR für Verbraucherfragen, Studie zur Elementarschadenversicherung in Deutschland (Nickel-Waninger/Groß/Schellenberger, 2026), Tabelle 1, PDF-Seite 11 (gedruckte Seite 7): Deutschland 2024 57 % (vorläufig), MV 37 %, ST 52 %, BE 52 %; Quelle dort: GDV, Datenservice zum Naturgefahrenreport 2025, Schätzung Mai 2025. UBA, BAU-R-4: „Dennoch war bundesweit Ende 2021 nur für 49 % der Wohngebäude eine eEV abgeschlossen.“ UFZ-Stellungnahme (Prof. Schwarze, Bundestag, 11. 3. 2024), Seite 1: „Nur ca. die Hälfte aller Wohngebäude in Deutschland ist heute umfassend gegen Elementarschäden wie Hochwasser und Starkregen versichert.“
 - Aufnahmegrund: UBA, Umweltbewusstsein in Deutschland 2024, Kurzbericht (Veröffentlichungsseite): „Zwei Drittel fühlen sich durch Hitzeperioden gesundheitlich belastet. Über 80 Prozent sehen deutlichen Bedarf, den Schutz vor Hitze zu verbessern.“, Herbst 2024, rund 2.500 Personen, repräsentativ. Der Kurzbericht (PDF) war nicht lesbar.
 - Nicht im Original gelesen: UBA-Indikator BAU-I-5 (kein signifikanter Trend beim Schadenaufwand), RKI-Zahl für 2024 in der Tabelle, Difu-Studie zu Hitzeaktionsplänen 2025, Bundesrechnungshof und Untersuchungsausschuss Rheinland-Pfalz zur Flutkatastrophe, UBA-Kurzbericht und Chartbook zur Umfrage 2024 (PDF nicht lesbar), BKG-Hinweiskarte Starkregengefahren (nur von der Recherche geprüft).
+
+## Quellenprüfung der Themen mit Landesursachen (23. 12. 2026)
+
+Vor der KI-Freigabe der Themen 2, 4, 6, 8, 10, 12, 14 und 16 wurden die Quellen erneut gelesen. Neun Ursachen trugen nicht mehr ganz und wurden nach Entscheidung der Betreiberin an die Quelle angepasst; Zuschnitt, Ebene, Ziele und zugeordnete Maßnahmen blieben unverändert.
+
+- **401:** „deutlich“ gestrichen; neuer Link auf die KMK-Mitteilung, weil die alte Seite keine Aussage enthielt.
+- **405:** „fallen seit 2018 weiter zurück“ gestrichen: Laut IQB treffen die Rückgänge alle sozialen Gruppen etwa gleich.
+- **601:** Die Studie meldet Entspannung und belegt kein Missverhältnis von Zahl und Kapazität; jetzt mit ihren Zahlen.
+- **603:** Lange Dauer ist nur für Sprachkurse belegt, die Anerkennung gilt als erschwert.
+- **606:** Alte Quelle nicht mehr erreichbar; neue Zahl aus Drucksache 21/7815 (70.974 von 199.271, Stand 30. 6. 2026, Anteil selbst berechnet).
+- **802:** Link tot, daher Archivfassung; „überaltert“ und „kaum wirksam“ stehen nicht im Bericht.
+- **804:** Preis ab 1. 1. 2027.
+- **1401:** „werden nicht schneller bearbeitet“ und „schwer zu finden“ sind in der Quelle nur Erwartungen.
+- **1602:** Neue Quelle belegt beide Änderungen und den CO₂-Preis; der europäische CO₂-Preis ab 2028 steht dort nicht.
