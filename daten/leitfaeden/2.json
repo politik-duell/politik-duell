@@ -1,0 +1,49 @@
+{
+  "thema_id": 2,
+  "stand": "2026-12-23",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [201], "text": "Gehört: Maßnahmen, die die Zahl neu gebauter oder nutzbar gemachter Wohnungen erhöhen (Baurecht und Genehmigungen, Bauland, Nachverdichtung, Aufstockung, Leerstand aktivieren, allgemeine Neubauförderung). Der Begriff Wohnungsneubau trifft auch Sozialbau: mit Sozialbindung gehört es zu 206. Nicht dazu: Baukosten je Wohnung (203), Mieten (202, 204). Grenzfall Grunderwerbsteuer und Bodenpreise (nicht im Baukostenindex): nur als ursachen_offen." },
+    { "nr": 2, "ursachen": [202], "text": "Gehört: Miete bei Neuvermietung, also Begrenzung oder Freigabe der Miete beim Wechsel in eine neue Wohnung (Mietpreisbremse, Mietendeckel, Mietobergrenzen, Marktmiete, ortsübliche Vergleichsmiete bei Neuvermietung). Nicht dazu: Erhöhungen in laufenden Verträgen (204), fehlende Wohnungen (201). Die Kappungsgrenze gehört zu 204. Grenzfall Kündigungsrecht, das das Mietangebot betrifft: nur als ursachen_offen." },
+    { "nr": 3, "ursachen": [203], "text": "Gehört: Kosten je neu gebauter Wohnung (Baupreisindex für das Bauwerk): Bauvorschriften und Baustandards, Gebäudetyp E, serielles Bauen. Energie- und Qualitätsstandards im Neubau gehören hierher, unabhängig von der Richtung. Nicht dazu: Genehmigungen und Bauland (201). Heizungstausch und Sanierung im Bestand gehören zu Thema 16. Bodenpreise und Grunderwerbsteuer: nur als ursachen_offen." },
+    { "nr": 4, "ursachen": [204], "text": "Gehört: Steigerungen in laufenden Mietverträgen (Kappungsgrenze, Mietenstopp, Index- und Staffelmieten, Modernisierungsumlage) und das Mietrecht für Bestandsverträge (Mietrechtsreform). Index- und Staffelmieten stehen hier in beiden Richtungen: begrenzen oder lockern. Nicht dazu: Neuvermietung (202). Energetische Sanierung als Klimaziel gehört zu Thema 16." },
+    { "nr": 5, "ursachen": [205], "text": "Gehört: Wohnungsnachfrage durch Zuwanderung und Zuzug aus dem Inland in wirtschaftlich starke Großstädte. Zuwanderungspolitik allgemein (Asyl, Aufnahme, Integration) gehört zu Thema 6 und nur hierher, soweit sie die Wohnungsnachfrage betrifft. Nicht dazu: fehlender Neubau (201), Mietsteigerungen (202, 204). Einkommen als Nachfrage-Treiber: nur als ursachen_offen." },
+    { "nr": 6, "ursachen": [206], "text": "Gehört: Wohnungsbau und Mietwohnungen mit Sozialbindung: geförderter Neubau, Dauer der Bindung, Herausfallen aus der Bindung, Fehlbelegungsabgabe, Wohngeld als Alternative zur Objektförderung. Der Begriff Wohnungsneubau gehört ohne Sozialbindung zu 201, mit Sozialbindung hierher. Nicht dazu: Neubau ohne Bindung (201), Mietrecht für alle Verträge (202, 204). Allgemeines Wohngeld ohne Bindung: nur als ursachen_offen." }
+  ],
+  "suchbegriffe": {
+    "201": {
+      "Baurecht und Genehmigungen beschleunigen": ["baurecht", "baugenehmigung", "bauturbo", "bau-turbo", "bau turbo"],
+      "Bauland mobilisieren, Leerstand aktivieren, Nachverdichtung": ["bauland", "leerstand", "nachverdicht", "aufstockung"],
+      "Wohnungsneubau fördern": ["wohnungsneubau", "wohnungen bauen"],
+      "Flächen schützen, Neubau begrenzen": ["flächenverbrauch", "flächensparen"],
+      "Innenentwicklung und Bestand vor Neubau": ["innenentwicklung", "bestandserhalt"]
+    },
+    "202": {
+      "Mietpreisbremse bei Neuvermietung": ["mietpreisbremse", "neuvermiet", "ortsübliche vergleichsmiete"],
+      "Mietobergrenzen und Mietendeckel": ["mietendeckel", "mietobergrenz", "wiedervermietungsmiet"],
+      "Neuvermietung dem Markt überlassen": ["neuvermiet", "marktmiet", "freie mietpreisbildung", "regulierung abbau"]
+    },
+    "203": {
+      "Baukosten und Bauvorschriften senken": ["baukosten", "bauvorschrift", "baustandard", "gebäudetyp"],
+      "Serielles und typisiertes Bauen": ["serielles bauen", "serielle bauweise", "typengenehmigung"],
+      "Bauqualität und Energiestandards erhalten": ["bauqualität", "gebäudeenergi", "energiestandard"]
+    },
+    "204": {
+      "Mieterhöhungen im Bestand begrenzen": ["mieterhöhung begrenz", "kappungsgrenz", "mietenstopp", "indexmiet", "staffelmiet"],
+      "Mietrecht für Bestandsverträge lockern": ["mietrechtsreform", "mieterhöhung", "modernisierungsumlage", "indexmiet", "staffelmiet"]
+    },
+    "205": {
+      "Zuwanderung begrenzen oder steuern": ["zuwanderungsbegrenz", "zuwanderung begrenz", "zuwanderung steuer", "zuwanderungssteuer"],
+      "Zuzug in Großstädte dämpfen": ["zuzugsbegrenz", "zuzug begrenz", "zuzug in großstädte"],
+      "Angebot in wachsenden Städten ausbauen": ["wachstumsregion", "wachstumsstadt", "wachsende städte"],
+      "Regionen stärken, Zuzug verteilen": ["ländliche räume", "ländlicher raum", "strukturschwach"]
+    },
+    "206": {
+      "Sozialen und geförderten Wohnungsbau ausweiten": ["sozialwohnung", "sozialer wohnungsbau", "geförderter wohnungsbau"],
+      "Bindungen verlängern": ["bindungsfrist", "belegungsbindung", "sozialbindung", "bindungen verlänger"],
+      "Fehlbelegungsabgabe": ["fehlbelegung"],
+      "Wohngeld statt Objektförderung": ["wohngeld", "subjektförder"],
+      "Objektförderung zurückfahren, Bindungen auslaufen lassen": ["objektförder", "bindungsende", "bindung auslaufen"]
+    }
+  }
+}

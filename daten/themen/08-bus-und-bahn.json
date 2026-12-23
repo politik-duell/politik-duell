@@ -4,6 +4,10 @@
   "beschreibung": "Seltene Verbindungen, Ausfälle, Verspätungen und teure Tickets.",
   "ziel": "Menschen kommen mit Bus und Bahn zuverlässig, in vertretbarer Zeit und zu bezahlbaren Preisen ans Ziel, auch auf dem Land.",
   "schlagwoerter": ["bus", "bahn", "im zug", "mit dem zug", "regionalzug", "zuege", "oepnv", "nahverkehr", "haltestelle", "verspaetung", "ausfall", "anschluss", "tram", "s-bahn", "deutschlandticket", "pendeln", "ticket", "fahrkarte", "teuer", "preis"],
+  "freigabe": {
+    "datum": "2026-12-23",
+    "art": "ki"
+  },
   "ursachen": [
     {
       "id": 801,
@@ -15,10 +19,10 @@
     },
     {
       "id": 802,
-      "beschreibung": "Marodes, überaltertes Schienennetz; laut Bundesrechnungshof steuert der Bund seine Mittel für den Erhalt kaum wirksam",
+      "beschreibung": "Marodes Schienennetz; laut Bundesrechnungshof ist die bisherige Vereinbarung, mit der der Bund den Erhalt steuert, gescheitert",
       "alltag": "Meine Bahn ist unpünktlich oder fällt aus, weil Gleise und Technik marode sind",
       "gilt_fuer": "Züge und Bahnen auf der Schiene, nicht Busse",
-      "quelle_url": "https://www.bundesrechnungshof.de/fileadmin/import/SharedDocs/Downloads/DE/Berichte/2025/evaluation-luf-3_volltext-evaluation-luf-3_volltext.pdf",
+      "quelle_url": "https://web.archive.org/web/20251209205348/https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/evaluation-luf-3_volltext.pdf?__blob=publicationFile&v=3#page=14",
       "ebene": "bund",
       "schlagwoerter": ["verspaetung", "baustelle", "stellwerk", "gleis", "marode", "ersatzverkehr", "schienenersatz", "streckensperrung", "deutsche bahn", "db", "unpuenktlich"]
     },
@@ -33,7 +37,7 @@
     },
     {
       "id": 804,
-      "beschreibung": "Tickets werden teurer: Das Deutschlandticket kostet seit Januar 2026 63 Euro im Monat; den Preis legen die Länder fest, Bund und Länder zahlen je 1,5 Milliarden Euro im Jahr zu",
+      "beschreibung": "Tickets werden teurer: Das Deutschlandticket kostet ab Januar 2027 66,80 Euro im Monat (2026: 63 Euro); den Preis legen die Länder fest, Bund und Länder zahlen je 1,5 Milliarden Euro im Jahr zu",
       "alltag": "Die Fahrkarten für Bus und Bahn werden immer teurer",
       "quelle_url": "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074",
       "ebene": "land",
