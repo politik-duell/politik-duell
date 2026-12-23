@@ -193,7 +193,7 @@ Jede Ursache ist der Ebene zugeordnet, die vor allem dafür zuständig ist: **Bu
 | Ebene Bund | Bundesprogramm | Bundesprogramm |
 | Ebene Land | Landesprogramm der Partei in diesem Land | Bundesprogramm |
 
-Es zählt immer genau ein Programm je Partei und Ursache. So hat keine Partei mehr Chancen, nur weil sie in mehr Ländern aktuelle Programme hat. Als aktuell gilt ein Landesprogramm, solange die Wahlperiode läuft, für die es beschlossen wurde. Ist eine Partei in dem gewählten Land nicht angetreten oder hat sie dort kein Programm der laufenden Wahlperiode, erklärt das Spiel das transparent („kein aktuelles Landesprogramm“), ohne es als Nachteil auszulegen. Das gewählte Bundesland wird nicht gespeichert.
+Es zählt immer genau ein Programm je Partei und Ursache. So hat keine Partei mehr Chancen, nur weil sie in mehr Ländern aktuelle Programme hat. Als aktuell gilt ein Landesprogramm, solange die Wahlperiode läuft, für die es beschlossen wurde. Ein Land steht erst zur Wahl, wenn für alle Parteien das Landesprogramm eingetragen oder begründet ist, dass es keines gibt; ein Thema zählt dort erst, wenn es für alle Parteien mit Programm erfasst ist. Ist eine Partei in dem gewählten Land nicht angetreten oder hat sie dort kein Programm der laufenden Wahlperiode, erklärt das Spiel das transparent („kein aktuelles Landesprogramm“), ohne es als Nachteil auszulegen. Das gewählte Bundesland wird nicht gespeichert.
 
 ### Sonderfälle
 

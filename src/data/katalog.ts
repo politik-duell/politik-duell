@@ -211,10 +211,33 @@ export interface Pruefergebnis {
  * könnte eine Partei sonst schlechter dastehen lassen, als sie ist.
  * Bei fiktiven Daten zählt alles, weil es dort nichts zu prüfen gibt.
  */
-/** Landesprogramme der laufenden Wahlperiode – nur sie zählen im Spiel. */
+/**
+ * Ein Land zählt erst, wenn für jede Partei das Programm zur letzten Wahl oder „kein_programm“ eingetragen ist –
+ * sonst hinge das Ergebnis davon ab, welche Partei zuerst erfasst wurde. Gibt je Land die fehlenden Parteien zurück.
+ */
+export const fehlendeLandesprogramme = (k: Katalog, land: string): KatalogPartei[] =>
+  k.parteien.filter((p) => !k.landesprogramme.some((l) => l.aktuell && l.land === land && l.partei_id === p.id))
+
+/**
+ * Dasselbe je Thema: Landeseinträge zählen erst, wenn das Thema für alle Parteien mit Programm in diesem Land
+ * erfasst ist. Ob ein Eintrag schon geprüft ist, spielt hier keine Rolle (das entscheidet zaehlendeAbdeckung).
+ */
+export const fehlendeLandesabdeckung = (k: Katalog, land: string, themaId: number): KatalogPartei[] =>
+  k.parteien.filter(
+    (p) =>
+      k.landesprogramme.some((l) => l.aktuell && l.url && l.land === land && l.partei_id === p.id) &&
+      !k.abdeckung.some((a) => a.aktuell && a.land === land && a.thema_id === themaId && a.partei_id === p.id),
+  )
+
+/** Länder, die im Spiel zählen. Bei fiktiven Daten alle, weil es dort nichts zu erfassen gibt. */
+const zaehlendeLaender = (k: Katalog): Set<string> =>
+  new Set(k.laender.map((l) => l.id).filter((id) => k.fiktiv || !fehlendeLandesprogramme(k, id).length))
+
+/** Landesprogramme der laufenden Wahlperiode in vollständig erfassten Ländern – nur sie zählen im Spiel. */
 export function spielbareLandesprogramme(k: Katalog): Landesprogramm[] {
+  const laender = zaehlendeLaender(k)
   return k.landesprogramme
-    .filter((p) => p.aktuell)
+    .filter((p) => p.aktuell && laender.has(p.land))
     .map(({ partei_id, land, url, stand, kein_programm }) => ({ partei_id, land, url, stand, kein_programm }))
 }
 
@@ -230,9 +253,20 @@ export function spielbareAbdeckung(k: Katalog, mitKiEntwurf = false): AbdeckungE
   }))
 }
 
-// Landesprogramme zählen nur in der laufenden Wahlperiode; ältere Einträge bleiben im Katalog.
-const zaehlendeAbdeckung = (k: Katalog, mitKiEntwurf: boolean) =>
-  k.abdeckung.filter((a) => a.aktuell && (k.fiktiv || a.geprueft || (mitKiEntwurf && a.ki_entwurf)))
+// Landesprogramme zählen nur in der laufenden Wahlperiode und nur vollständig erfasst; ältere Einträge bleiben im Katalog.
+function zaehlendeAbdeckung(k: Katalog, mitKiEntwurf: boolean) {
+  const laender = zaehlendeLaender(k)
+  const themen = new Map<string, boolean>()
+  const landZaehlt = (land: string, themaId: number) => {
+    if (!laender.has(land)) return false
+    const schluessel = `${themaId}/${land}`
+    if (!themen.has(schluessel)) themen.set(schluessel, k.fiktiv || !fehlendeLandesabdeckung(k, land, themaId).length)
+    return themen.get(schluessel)!
+  }
+  return k.abdeckung.filter(
+    (a) => a.aktuell && (k.fiktiv || a.geprueft || (mitKiEntwurf && a.ki_entwurf)) && (!a.land || landZaehlt(a.land, a.thema_id)),
+  )
+}
 
 const programmSchluessel = (x: { thema_id: number; partei_id: number; land?: string | null; landtagswahl?: string }) =>
   `${x.thema_id}/${x.partei_id}/${x.land ?? ''}/${x.landtagswahl ?? ''}`
@@ -1412,6 +1446,22 @@ export function pruefeKatalog(
   katalog.instrumente.sort(nachId)
   katalog.massnahmen.sort(nachId)
   katalog.haltungen.sort(nachId)
+
+  // Unvollständig erfasste Länder und Landesthemen zählen noch nicht – sagen, was fehlt.
+  const namen = (p: KatalogPartei[]) => p.map((x) => x.kurzname).join(', ')
+  for (const land of katalog.fiktiv ? [] : katalog.laender) {
+    if (!katalog.landesprogramme.some((l) => l.aktuell && l.land === land.id)) continue
+    const ohneProgramm = fehlendeLandesprogramme(katalog, land.id)
+    if (ohneProgramm.length) {
+      warnungen.push(`${land.name} zählt noch nicht im Spiel – Landesprogramm oder „kein_programm“ fehlt für: ${namen(ohneProgramm)}`)
+      continue
+    }
+    for (const t of katalog.themen) {
+      if (!katalog.abdeckung.some((a) => a.aktuell && a.land === land.id && a.thema_id === t.id)) continue
+      const offen = fehlendeLandesabdeckung(katalog, land.id, t.id)
+      if (offen.length) warnungen.push(`${land.name}, Thema ${t.id}: zählt noch nicht im Spiel – nicht erfasst für: ${namen(offen)}`)
+    }
+  }
   return { katalog, fehler, warnungen }
 }
 
