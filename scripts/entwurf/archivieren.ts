@@ -7,7 +7,7 @@
 import { existsSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { archiviereDatei } from '../protokoll-ablage.ts'
+import { bereiteArchivVor, type Ablage } from '../protokoll-ablage.ts'
 import { leseErfassung } from './erfassung-datei.ts'
 
 const args = process.argv.slice(2)
@@ -35,17 +35,19 @@ if (existsSync(ziel)) {
 // Nur diese Dateien und Ordner; alles andere im Arbeitsordner bleibt draußen.
 const dateien = ['erfassung.json', 'kennungen.json', 'blind.json', 'bewertung.json', 'pr-daten.md', 'ohne-buendel.txt', 'treffer.txt']
 const ordnerListe = ['protokoll', 'staende']
-let groesse = 0
-let anzahl = 0
-const kopiere = (von: string, nach: string) => {
-  archiviereDatei(von, nach)
-  groesse += statSync(von).size
-  anzahl++
-}
+const ablage: Ablage[] = []
+const kopiere = (von: string, nach: string) => ablage.push({ von, nach })
 for (const d of dateien) if (existsSync(join(ordner, d))) kopiere(join(ordner, d), join(ziel, d))
 for (const o of ordnerListe)
   if (existsSync(join(ordner, o)))
     for (const d of readdirSync(join(ordner, o)))
       // Archivierte Zwischenlisten (blind-<Prüfsumme>.json) sind aus Erfassung und Kennungen nachvollziehbar; die bewertete Liste liegt als blind.json bei.
       if (!/^blind-[0-9a-f]+\.json$/.test(d)) kopiere(join(ordner, o, d), join(ziel, o, d))
-console.log(`${anzahl} Dateien (${Math.round(groesse / 1024)} KB) nach ${ziel} kopiert – mit dem Pull Request committen.`)
+try {
+  bereiteArchivVor(ablage)()
+} catch (e) {
+  console.error(e instanceof Error ? e.message : e)
+  process.exit(1)
+}
+const groesse = ablage.reduce((s, a) => s + statSync(a.von).size, 0)
+console.log(`${ablage.length} Dateien (${Math.round(groesse / 1024)} KB) nach ${ziel} kopiert – mit dem Pull Request committen.`)

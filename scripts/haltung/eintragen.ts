@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url'
 import { erkennbar, positionenEintragen, pruefeHaltungAntwort, type HaltungAntwort, type HaltungBlindliste } from '../haltung-erfassung.ts'
 import { erstesJsonObjekt } from '../entwurf/json-text.ts'
 import { pruefeDatenordner } from '../katalog-laden.ts'
-import { archiviereDatei, fuerArchiv } from '../protokoll-ablage.ts'
+import { bereiteArchivVor } from '../protokoll-ablage.ts'
 import { formatiere } from '../pruefung-export.ts'
 import { ids, katalogUndHaltungen, leseFunde, oderAbbruch, ordnerAnlegen, WURZEL } from './gemeinsam.ts'
 
@@ -49,6 +49,19 @@ for (const { haltung, datei, arbeit } of haltungen) {
     melde(`nur ${n} Programme mit erkennbarer Position – Aufnahmekriterium sind drei. Nicht eingetragen (zurückstellen oder mit --trotzdem und Begründung).`)
     continue
   }
+  const archiv = fileURLToPath(new URL(`daten/protokolle/haltung-${haltung.id}/${heute}/`, WURZEL))
+  // Vor dem Eintragen: Findet die Sperre einen Benutzernamen, bleibt der Katalog unverändert.
+  let ablegen: () => void
+  try {
+    ablegen = bereiteArchivVor([
+      ...['blind.json', 'kennungen.json'].map((f) => ({ von: join(arbeit, f), nach: join(archiv, f) })),
+      { von: join(arbeit, 'protokoll', 'einordnung-antwort.txt'), nach: join(archiv, 'einordnung-antwort.txt') },
+      ...funde.map((f) => ({ von: join(arbeit, 'funde', `${f.partei_id}.json`), nach: join(archiv, 'funde', `${f.partei_id}.json`), text: JSON.stringify(f, null, 2) + '\n' })),
+    ])
+  } catch (e) {
+    melde(e instanceof Error ? e.message : String(e))
+    continue
+  }
   writeFileSync(datei, formatiere(neu) + '\n')
   const nachher = pruefeDatenordner()
   if (nachher.fehler.length) {
@@ -56,11 +69,8 @@ for (const { haltung, datei, arbeit } of haltungen) {
     melde(`Eintragen verworfen, Katalog wäre fehlerhaft:\n  ${nachher.fehler.join('\n  ')}`)
     continue
   }
-  const archiv = fileURLToPath(new URL(`daten/protokolle/haltung-${haltung.id}/${heute}/`, WURZEL))
   ordnerAnlegen(join(archiv, 'funde'))
-  for (const f of ['blind.json', 'kennungen.json']) archiviereDatei(join(arbeit, f), join(archiv, f))
-  archiviereDatei(join(arbeit, 'protokoll', 'einordnung-antwort.txt'), join(archiv, 'einordnung-antwort.txt'))
-  for (const f of funde) writeFileSync(join(archiv, 'funde', `${f.partei_id}.json`), fuerArchiv(JSON.stringify(f, null, 2) + '\n', arbeit))
+  ablegen()
   console.log(`Haltung ${haltung.id}: ${(neu.positionen as unknown[]).length} Positionen eingetragen, ${n} erkennbar. Protokoll: ${archiv}`)
 }
 if (probleme) process.exitCode = 1
