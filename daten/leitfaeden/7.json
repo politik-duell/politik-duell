@@ -1,0 +1,47 @@
+{
+  "thema_id": 7,
+  "stand": "2026-12-27",
+  "herkunft": "KI-Entwurf vom 27. 12. 2026: Regeln und Suchbegriffe aus Ursachen und Perspektivenprüfung, von der Koordination unter der Phase-A-Sperre ohne Zugriff auf Wahlprogramme und frühere Erfassungen geschrieben. Die Koordination hatte vorher an anderen Themen mit Programmstellen gearbeitet. Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [701], "text": "Zu 701 gehört das Verhältnis von Einzahlenden und Beziehenden in der gesetzlichen Rente und wie die Folgen verteilt werden: Rentenalter, Rentenniveau, Beitragssatz, Kreis der Einzahlenden, Kapitalstock der gesetzlichen Rente, Steuerzuschuss, Arbeiten im Rentenalter. Nicht dazu: einzelne niedrige Ansprüche (702), betriebliche und private Vorsorge (703), Schuldenstand des Bundes (4202)." },
+    { "nr": 2, "ursachen": [702], "text": "Zu 702 gehören niedrige Ansprüche wegen niedriger Löhne oder Lücken: Grundrente, Mindestrente, Freibeträge in der Grundsicherung im Alter, Anrechnung von Erziehungs- und Pflegezeiten, Erwerbsminderung, Selbstständige ohne Absicherung, Rente im Osten. Mindestlohn und Lohnhöhe gehören zu 1103 und 1105 und zählen hier nur, wenn das Zitat die Rente nennt." },
+    { "nr": 3, "ursachen": [703], "text": "Zu 703 gehören betriebliche und private Vorsorge: Riester-Nachfolge, gefördertes Depot, öffentlicher Fonds, Betriebsrente, automatische Einbeziehung, Zuschuss der Arbeitgeber, Verzicht auf private Vorsorge zugunsten der gesetzlichen Rente. Nicht dazu: Steuer auf Kapitalerträge allgemein (4204), Wohneigentum (T39)." },
+    { "nr": 4, "ursachen": [701, 703], "text": "Kapitaldeckung: Wird das Kapital innerhalb der gesetzlichen Rentenversicherung angelegt, gilt 701. Gehört es zu einem eigenen Konto oder Vertrag neben der gesetzlichen Rente, gilt 703. Lässt das Zitat beides offen, gelten 701 und 703." },
+    { "nr": 5, "ursachen": [701, 702], "text": "Selbstständige, Beamtinnen und Beamte sowie Abgeordnete in der gesetzlichen Rente: Mehr Einzahlende sind 701. 702 gilt zusätzlich, wenn das Zitat Selbstständige ohne ausreichende Absicherung nennt." }
+  ],
+  "suchbegriffe": {
+    "701": {
+      "Später in Rente gehen": ["renteneintritt", "rentenalter", "regelaltersgrenze", "rente mit 67", "rente mit 70", "lebenserwartung"],
+      "Früher in Rente gehen": ["renteneintritt", "rentenalter", "rente mit 63", "45 beitragsjahre", "45 versicherungsjahre", "abschlagsfrei"],
+      "Rentenniveau sichern oder anheben": ["rentenniveau", "haltelinie", "48 prozent", "53 prozent", "70 prozent"],
+      "Rentenanstieg bremsen": ["nachhaltigkeitsfaktor", "rentenanpassung", "rentendämpf"],
+      "Beitragssatz begrenzen": ["rentenbeitrag", "beitragssatz"],
+      "Mehr Einzahlende einbeziehen": ["erwerbstätigenversicherung", "rentenkasse", "beamte", "beitragsbemessungsgrenze"],
+      "Kapital in der gesetzlichen Rente anlegen": ["aktienrente", "generationenkapital", "kapitalgedeckt", "kapitaldeckung", "staatsfonds"],
+      "Steuerzuschuss erhöhen oder begrenzen": ["bundeszuschuss", "versicherungsfremd"],
+      "Arbeiten im Rentenalter": ["aktivrente", "aktiv-rente", "weiterarbeit", "flexirente", "vorbeschäftigungsverbot"],
+      "Mehr Beschäftigte gewinnen": ["erwerbsbeteilig", "erwerbsquote", "fachkräfteeinwanderung"]
+    },
+    "702": {
+      "Niedrige Renten aufwerten": ["grundrente", "mindestrente", "solidarische mindest", "altersarmut", "basisrente"],
+      "Freibetrag in der Grundsicherung im Alter": ["grundsicherung im alter"],
+      "Erziehung und Pflege stärker anrechnen": ["mütterrente", "kindererziehungszeit", "erziehungszeiten", "pflegezeiten"],
+      "Selbstständige absichern": ["vorsorgepflicht", "altersvorsorgepflicht", "selbstständige"],
+      "Wahlfreiheit für Selbstständige": ["wahlfreiheit", "selbstständige"],
+      "Erwerbsminderung besser absichern": ["erwerbsminder"],
+      "Rente und Lebensleistung im Osten": ["rentenüberleitung", "härtefallfonds", "rentenangleich", "rentengerechtigkeit"],
+      "Leistung nach Beiträgen beibehalten": ["äquivalenzprinzip", "beitragsäquivalen", "lebensleistung"],
+      "Renten weniger besteuern": ["rentenbesteuerung", "doppelbesteuerung", "besteuerung von renten"]
+    },
+    "703": {
+      "Gefördertes Depot": ["altersvorsorgedepot", "vorsorgedepot", "frühstart-rente", "frühstartrente", "kinderdepot", "juniordepot"],
+      "Private Vorsorge reformieren": ["riester", "private altersvorsorge", "privaten altersvorsorge", "private vorsorge"],
+      "Öffentlicher Fonds": ["bürgerfonds", "vorsorgefonds", "deutschlandrente", "öffentlich verwaltet"],
+      "Betriebsrente ausbauen": ["betriebsrente", "betriebliche altersvorsorge", "betrieblichen altersvorsorge", "betriebliche altersversorg", "betrieblichen altersversorg", "sozialpartnermodell"],
+      "Automatische Einbeziehung": ["opt-out", "opting-out", "widerspruchslösung"],
+      "Betriebsrenten von Beiträgen entlasten": ["doppelverbeitragung"],
+      "Gesetzliche Rente statt privater Vorsorge": ["riester", "in die gesetzliche rentenversicherung überführ"],
+      "Sparen steuerlich begünstigen": ["sparerpauschbetrag", "sparer-pauschbetrag", "sparerfreibetrag", "spekulationsfrist"]
+    }
+  }
+}

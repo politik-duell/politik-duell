@@ -1,0 +1,77 @@
+{
+  "thema_id": 5,
+  "stand": "2026-12-27",
+  "herkunft": "KI-Entwurf vom 27. 12. 2026: Regeln und Suchbegriffe aus Ursachen und Perspektivenprüfung, von der Koordination unter der Phase-A-Sperre ohne Zugriff auf Wahlprogramme und frühere Erfassungen geschrieben. Die Koordination hatte vorher an anderen Themen mit Programmstellen gearbeitet. Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [501], "text": "Zu 501 gehört, was die Industrie am Standort im internationalen Vergleich belastet oder stärkt: Strompreis und Energiekosten der Betriebe, Unternehmenssteuern, Lohnnebenkosten der Betriebe, Förderung von Industrie und Schlüsseltechnologien, Handel, Verlässlichkeit der Politik. Nicht dazu: Strompreis der Haushalte (T3), Folgen von Zöllen (T44), Berichtspflichten (505), öffentliche Infrastruktur (504), Abgaben der Beschäftigten (1104)." },
+    { "nr": 2, "ursachen": [502], "text": "Zu 502 gehört der Übergang von Beschäftigten in andere Tätigkeiten und Branchen: Weiterbildung, Umschulung, Kurzarbeit, Transfergesellschaften, Vermittlung, Mitbestimmung beim Umbau, Gründungen. Nicht dazu: Erhalt der Industrie durch bessere Bedingungen (501), Folgen von KI für Berufe (T43), Entwicklung einzelner Regionen (T24)." },
+    { "nr": 3, "ursachen": [503], "text": "Zu 503 gehört der Lohnabstand zwischen Ost und West. Das Zitat muss Ostdeutschland oder die Angleichung nennen. Tarifbindung allgemein gehört zu 507, Mindestlohn zu 1103 und 1105, Rentenangleichung zu T7." },
+    { "nr": 4, "ursachen": [504], "text": "Zu 504 gehören Umfang und Finanzierung öffentlicher Investitionen insgesamt: Investitionsfonds, Schuldenregel, Umschichtung im Haushalt, Finanzen der Kommunen, private Beteiligung, schnelleres Planen und Bauen. Nicht dazu: Zusagen nur für Schiene (T8), Straße (T12), Schule (T4) oder Netz (T13). Die Schuldenbremse als Grundsatz gehört zur Haltung; hier zählt sie nur, wenn das Zitat Investitionen nennt." },
+    { "nr": 5, "ursachen": [505], "text": "Zu 505 gehören Pflichten von Unternehmen zu Bericht, Nachweis und Dokumentation: Abbau, Moratorien, Ausnahmen für kleine Betriebe, Lieferkettengesetz, EU-Berichtspflichten, auch das Beibehalten oder Ausweiten von Pflichten. Nicht dazu: Behördengänge von Bürgerinnen und Bürgern (T14), Planungsverfahren (504)." },
+    { "nr": 6, "ursachen": [506], "text": "Zu 506 gehört, wie viel vom Hinzuverdienst bei Bürgergeld, Wohngeld und Kinderzuschlag bleibt: Freibeträge, Anrechnung, Zusammenlegen von Leistungen, Lohnabstand. Höhe und Berechnung der Grundsicherung gehören zu 2101; Sanktionen und Kürzungen gehören zur Haltung." },
+    { "nr": 7, "ursachen": [507], "text": "Zu 507 gehört, wie viele Beschäftigte unter einen Tarifvertrag fallen: Tariftreue, Allgemeinverbindlichkeit, OT-Mitgliedschaft, Mitbestimmung, Gewerkschaftsrechte, auch Zurückhaltung des Staates bei Tariffragen. Mindestlohn gehört zu 1103 und 1105." }
+  ],
+  "suchbegriffe": {
+    "501": {
+      "Industriestrompreis und Energiekosten der Betriebe": ["industriestrom", "brückenstrom", "energieintensiv", "strompreiskompensation"],
+      "Unternehmenssteuern senken": ["unternehmenssteuer", "unternehmensteuer", "körperschaftsteuer", "körperschaftssteuer", "unternehmensbesteuerung"],
+      "Unternehmen stärker besteuern": ["übergewinnsteuer", "mindeststeuer", "konzernsteuer"],
+      "Investitionen der Unternehmen fördern": ["investitionsprämie", "superabschreib", "sofortabschreib", "degressive abschreib", "turboabschreib"],
+      "Lohnnebenkosten begrenzen": ["lohnnebenkosten", "lohnzusatzkosten"],
+      "Industrie und Umbau gezielt fördern": ["industriepolitik", "klimaschutzvertr", "transformationsfonds", "grüner stahl", "grünen stahl", "leitmärkt", "deutschlandfonds"],
+      "Subventionen abbauen": ["subventionsabbau", "subventionen abbau", "subventionen streich", "subventionswettlauf"],
+      "Verbrennerverbot und Klimavorgaben ändern": ["verbrennerverbot", "verbrenner-verbot", "verbrennungsmotor", "emissionshandel"],
+      "Schlüsseltechnologien und Forschung": ["schlüsseltechnolog", "halbleiter", "forschungszulage", "chipfabrik"],
+      "Freihandel": ["freihandel", "mercosur", "handelsabkommen"],
+      "Heimische Wirtschaft bevorzugen": ["buy european", "made in europe", "local content", "local-content", "investitionskontroll"]
+    },
+    "502": {
+      "Weiterbildung und Umschulung": ["weiterbildung", "umschulung", "qualifizierungsgeld", "bildungszeit"],
+      "Kurzarbeit und Transfergesellschaften": ["kurzarbeit", "transfergesellschaft", "transferkurzarbeit"],
+      "Arbeitsplätze sichern und mitbestimmen": ["beschäftigungsgarantie", "standortgarantie", "arbeitsplatzgarantie", "beschäftigungssicherung", "massenentlass"],
+      "Kündigungsschutz lockern": ["kündigungsschutz"],
+      "Vermittlung in neue Arbeit": ["arbeitsvermittlung", "jobcenter", "job-to-job", "arbeitsmarktdrehscheibe"],
+      "Gründungen und neue Branchen": ["start-up", "startup", "unternehmensgründ", "wagniskapital"],
+      "Längerer Bezug von Arbeitslosengeld": ["arbeitslosengeld"]
+    },
+    "503": {
+      "Löhne im Osten angleichen": ["ostdeutsch", "lohnangleich", "lohnlücke", "lohnmauer", "angleichung der löhne", "gleichwertige lebensverhältnisse"],
+      "Mehr Tarifverträge im Osten": ["ost-west", "ost und west", "tarifbindung im osten"],
+      "Ansiedlung und Wachstum im Osten": ["neuen ländern", "neuen bundesländern", "neue bundesländer", "sonderwirtschaftszone", "ansiedlung"]
+    },
+    "504": {
+      "Schuldenregel für Investitionen öffnen": ["schuldenbremse", "schuldenregel", "goldene regel", "kreditaufnahme"],
+      "Schuldenregel beibehalten und umschichten": ["schuldenbremse", "schuldenregel", "umschicht", "haushaltsdisziplin", "priorisier"],
+      "Investitionsfonds": ["investitionsfonds", "deutschlandfonds", "sondervermögen", "investitionsoffensive"],
+      "Kommunen finanziell stärken": ["altschulden", "kommunalfinanz", "finanzausstattung der kommunen", "konnexität"],
+      "Privates Kapital beteiligen": ["öffentlich-private", "privates kapital", "private investi", "öpp"],
+      "Private Beteiligung ausschließen": ["öffentlich-private", "privatisierung"],
+      "Schneller planen und bauen": ["planungsbeschleunig", "genehmigungsverfahren", "verbandsklage", "genehmigungsfiktion"]
+    },
+    "505": {
+      "Pflichten abbauen und begrenzen": ["bürokratieabbau", "bürokratieentlast", "one in", "one-in", "berichtspflicht", "dokumentationspflicht", "nachweispflicht", "bürokratiekosten"],
+      "Neue Pflichten aussetzen": ["bürokratiemoratorium", "belastungsmoratorium", "moratorium"],
+      "Lieferkettengesetz abschaffen oder lockern": ["lieferkette"],
+      "Lieferkettengesetz beibehalten oder stärken": ["lieferkette", "sorgfaltspflicht"],
+      "EU-Vorgaben nicht übererfüllen": ["gold-plating", "goldplating", "übererfüll", "eins zu eins", "eins-zu-eins", "taxonomie"],
+      "Kleine Betriebe ausnehmen": ["kleine und mittlere", "schwellenwert", "bagatellgrenze"],
+      "Verfahren digitalisieren": ["once-only", "once only", "praxischeck", "unternehmenskonto"]
+    },
+    "506": {
+      "Mehr vom Hinzuverdienst behalten": ["hinzuverdien", "zuverdien", "transferentzug", "erwerbsfreibetrag", "anrechnung von einkommen"],
+      "Leistungen zusammenlegen": ["negative einkommensteuer", "sozialleistungen zusammen", "leistungen zusammenf", "kinderzuschlag"],
+      "Abstand über niedrigere Leistungen": ["lohnabstand", "bürgergeld", "grundsicherung"],
+      "Abstand über höhere Löhne": ["lohnabstand", "aufstocker", "aufstocken"],
+      "Minijobs ändern": ["minijob", "mini-job", "midijob"]
+    },
+    "507": {
+      "Aufträge an Tariflohn binden": ["tariftreue", "bundestariftreue"],
+      "Aufträge ohne Tarifvorgabe": ["tariftreue", "vergabefremd", "vergaberecht"],
+      "Tarifverträge für ganze Branchen": ["allgemeinverbindlich", "flächentarif"],
+      "Tarifflucht begrenzen": ["tarifflucht", "ohne tarifbindung", "ot-mitglied"],
+      "Tarifbindung stärken": ["tarifbindung", "tarifvertr", "tarifgebunden"],
+      "Betriebsräte und Gewerkschaften stärken": ["betriebsrat", "betriebsrät", "verbandsklagerecht", "union busting", "mitbestimmung"],
+      "Tarifautonomie ohne staatliche Vorgaben": ["tarifautonomie", "sozialpartner", "tariföffnungsklausel", "betriebliche bündnisse"]
+    }
+  }
+}

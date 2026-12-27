@@ -1,0 +1,43 @@
+{
+  "thema_id": 1,
+  "stand": "2026-12-27",
+  "herkunft": "KI-Entwurf vom 27. 12. 2026: Regeln und Suchbegriffe aus Ursachen und Perspektivenprüfung, von der Koordination unter der Phase-A-Sperre ohne Zugriff auf Wahlprogramme und frühere Erfassungen geschrieben. Die Koordination hatte vorher an anderen Themen mit Programmstellen gearbeitet. Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [101], "text": "Zu 101 gehört, wie viele Hausärztinnen und Hausärzte es gibt und wo sie arbeiten: Studienplätze, Weiterbildung, Niederlassung, Anstellung, Versorgungszentren, Bedarfsplanung, Vergütung der Hausarztpraxen, Bürokratie in Praxen. Nicht dazu: Steuerung der Wege (102), Unterschiede zwischen gesetzlich und privat Versicherten (103), Krankenhäuser (T46), Arbeitsbedingungen der Beschäftigten (T27)." },
+    { "nr": 2, "ursachen": [102], "text": "Zu 102 gehört, wie Patientinnen und Patienten zur passenden Stelle kommen und wer welche Aufgabe übernimmt: Primärarztsystem, Überweisung, Terminvermittlung, Ersteinschätzung, Notfallsteuerung, Telemedizin, Aufgaben für Pflege und Apotheken, Selbstbeteiligung als Steuerung. Nicht dazu: Zahl der Praxen (101), Zuzahlungen als Kostenfrage (T38)." },
+    { "nr": 3, "ursachen": [103], "text": "Zu 103 gehört, dass Praxen für gesetzlich und privat Versicherte unterschiedlich vergütet werden: gemeinsame Versicherung, einheitliche Honorarordnung, Terminvorgaben, Beibehalten beider Systeme. Nicht dazu: Beiträge und Finanzen der Kassen (T38) – eine gemeinsame Versicherung zählt hier nur wegen der Vergütung oder des gleichen Zugangs, sonst als ursachen_offen." },
+    { "nr": 4, "ursachen": [101, 103], "text": "Entbudgetierung: Betrifft sie Hausarztpraxen, gilt 101. Betrifft sie Facharztpraxen oder alle Praxen, gilt 103; bei allen Praxen zusätzlich 101." }
+  ],
+  "suchbegriffe": {
+    "101": {
+      "Niederlassung auf dem Land fördern": ["niederlassung", "landarzt", "landärzt", "unterversorg"],
+      "Mehr Studienplätze und andere Zulassung": ["medizinstudi", "medizinstudienpl", "landarztquote", "numerus clausus"],
+      "Weiterbildung in der Allgemeinmedizin": ["allgemeinmedizin", "weiterbildungsplätze"],
+      "Versorgungszentren und Anstellung": ["versorgungszentr", "gesundheitszentr", "gesundheitskiosk", "poliklini", "angestellte ärzt"],
+      "Investoren in Versorgungszentren begrenzen": ["investorengetragen", "investorengeführt", "investorenbetrieb"],
+      "Freiberuflichkeit und Einzelpraxis stärken": ["freiberuflich", "freie berufe", "freien berufe"],
+      "Hausärztliche Leistungen ohne Budgetgrenze vergüten": ["entbudgetier", "budgetier", "hausärzt", "hausarzt"],
+      "Bedarfsplanung ändern": ["bedarfsplanung", "kassensitz", "arztsitz"],
+      "Ausländische Ärztinnen und Ärzte anerkennen": ["ausländische ärzt", "approbation"],
+      "Praxen von Bürokratie entlasten": ["arztprax", "praxisbürokratie", "regressforderung"]
+    },
+    "102": {
+      "Primärarztsystem": ["primärarzt", "primärärzt", "primärversorg", "hausarztzentriert", "lotsenfunktion"],
+      "Freie Arztwahl beibehalten": ["freie arztwahl", "freien arztwahl"],
+      "Terminvermittlung und Termingarantie": ["terminservice", "terminvermittl", "termingarantie", "facharzttermin", "arzttermin"],
+      "Notfälle steuern": ["notfallreform", "notfallversorg", "notaufnahme", "116117", "leitstelle"],
+      "Aufgaben an andere Gesundheitsberufe": ["community health", "gemeindeschwester", "heilkunde", "gesundheitsberuf", "physician assistant"],
+      "Apotheken stärker einbeziehen": ["apotheke"],
+      "Telemedizin und digitale Ersteinschätzung": ["telemedizin", "videosprechstunde", "ersteinschätzung", "patientenakte"],
+      "Selbstbeteiligung und Ausfallgebühr": ["selbstbeteilig", "selbstbehalt", "praxisgebühr", "ausfallgebühr"]
+    },
+    "103": {
+      "Gemeinsame Versicherung für alle": ["bürgerversicherung", "einheitsversicherung", "gesundheitsversicherung", "zwei-klassen", "zweiklassen", "zwei klassen"],
+      "Einheitliche Vergütung": ["honorarordnung", "gebührenordnung", "einheitliche vergütung"],
+      "Private und gesetzliche Versicherung beibehalten": ["duales system", "private krankenvers", "privaten krankenvers", "privatversicher"],
+      "Wechsel zwischen den Systemen erleichtern": ["versicherungspflichtgrenze", "wahlfreiheit zwischen"],
+      "Ärztliche Leistungen ohne Budgetgrenze vergüten": ["entbudgetier", "budgetier"],
+      "Mindestzahl an Terminen für gesetzlich Versicherte": ["gesetzlich versicherte", "kassenpatient", "sprechstunden"]
+    }
+  }
+}
