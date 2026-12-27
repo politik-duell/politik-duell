@@ -65,7 +65,7 @@ flowchart TD
 - Keine inhaltlichen Rückfragen, keine Nachrecherche der Koordination, eine Runde für die Suchbegriffe.
 - Bund und Länder in einem Durchgang, mehrere Themen oder Haltungen je Aufruf.
 - Modelle: Koordination mit dem Modell der Sitzung, am besten Opus (plant, startet Skripte und Agenten, prüft kurz nach dem Prüfmuster unten). Die Skills legen es nicht fest: GitHub Copilot kennt `model: opus` nicht und lässt den Slash-Befehl dann nicht absenden. Fleißarbeit in den Agenten, Modell fest in der Agentenbeschreibung: 
-  - Recherche (`ursachen-recherche`, `haltung-recherche`): `haiku`
+  - Recherche (`ursachen-recherche`, `haltung-recherche`): `sonnet` (kein Skript prüft, ob die Quelle die Aussage trägt; Vorteil gegenüber `haiku` noch nicht gemessen)
   - Erfassung aus Programmen: `haiku` für Themen (nimmt im Zweifel auf, die Bewertung ohne Parteinamen sortiert aus), `sonnet` für Haltungen (nicht verglichen)
   - Nebenwirkungen: `sonnet` (urteilt, was wesentlich ist)
   - Bewertung und Einordnung: `opus` (jeder einzelne Wert muss stimmen)
