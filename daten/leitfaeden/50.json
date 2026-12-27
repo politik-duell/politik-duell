@@ -1,0 +1,179 @@
+{
+  "thema_id": 50,
+  "stand": "2026-12-27",
+  "herkunft": "Perspektivenprüfung 27. 12. 2026",
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5001
+      ],
+      "text": "Zu 1: Personal, Arbeitsbedingungen, Subunternehmer, Kontrollen und Organisation der Brief- und Paketzustellung, auch Zustellstationen zur Entlastung. Nicht dazu: Laufzeitvorgaben (2), Filialpflicht (3). Allgemeiner Mindestlohn oder allgemeine Fachkräftezuwanderung ohne Bezug zu Post oder Paketen: nicht zuordnen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5002
+      ],
+      "text": "Zu 2: Laufzeitvorgaben, Zustelltage, Umfang und Finanzierung des Universaldienstes für Briefe, Porto, Umgang mit sinkenden Briefmengen. Nicht dazu: regionale Ausfälle durch Personal (1). Allgemeine Verwaltungsdigitalisierung: nicht zuordnen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5003
+      ],
+      "text": "Zu 3: Filialpflicht, Filialnetz der Post, Automaten statt Filialen, Aufsicht darüber. Nicht dazu: Bankfilialen (4)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5002,
+        5003
+      ],
+      "text": "Ein pauschales Bekenntnis zum Universaldienst oder zur Postversorgung in der Fläche ohne Angabe zu Laufzeit oder Filiale: nur als ursachen_offen. Eigentum des Staates an der Post ohne Versorgungsziel: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5004
+      ],
+      "text": "Zu 4: Bankfilialen, Sparkassen und Genossenschaftsbanken in der Fläche, Versorgungsauftrag, Belastung kleiner Institute, Bargeldversorgung durch Filialen, Automaten oder Ladenkassen. Nicht dazu: allgemeine Bankenaufsicht ohne Bezug zur Fläche, Schutz vor Sprengungen (5)."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5005
+      ],
+      "text": "Zu 5: Strafrecht, Sprengstoffrecht, Ermittlungen und Sicherungspflichten gegen Automatensprengungen. Nicht dazu: allgemeine Kriminalitätsbekämpfung ohne Bezug zu Geldautomaten."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5006
+      ],
+      "text": "Zu 6: Annahmepflicht für Bargeld, Erhalt oder Zurückdrängen der Barzahlung, Barzahlung bei Behörden, bargeldlose Vorgaben. Nicht dazu: Obergrenzen gegen Geldwäsche ohne Aussage zur Annahme. Digitaler Euro ohne Aussage zum Bargeld: nur als ursachen_offen."
+    },
+    {
+      "nr": 8,
+      "ursachen": [
+        5004,
+        5006
+      ],
+      "text": "Ein allgemeines 'Bargeld erhalten' ohne Angabe, ob Annahme oder Zugang gemeint ist: zu 6; zu 4 nur, wenn Automaten, Filialen oder Versorgung genannt sind."
+    }
+  ],
+  "suchbegriffe": {
+    "5001": {
+      "Arbeitsbedingungen und Subunternehmer regeln": [
+        "subunternehm",
+        "paketzusteller",
+        "paketbote",
+        "paketbranche",
+        "paketdienst",
+        "kurier-, express"
+      ],
+      "Kontrollen und Haftung": [
+        "nachunternehmerhaftung",
+        "generalunternehmerhaftung",
+        "direktanstellungsgebot"
+      ],
+      "Betriebe entlasten": [
+        "dokumentationspflichten für paket",
+        "nachweispflichten für paket"
+      ],
+      "Zustellung bündeln oder verlagern": [
+        "paketstation",
+        "paketbox",
+        "anbieteroffen",
+        "letzte meile"
+      ]
+    },
+    "5002": {
+      "Vorgaben verschärfen": [
+        "brieflaufzeit",
+        "laufzeitvorgab",
+        "briefzustellung"
+      ],
+      "Universaldienst verschlanken": [
+        "zustelltage",
+        "universaldienst",
+        "postgesetz"
+      ],
+      "Preise und Finanzierung": [
+        "porto",
+        "briefpreis"
+      ],
+      "Auf digitale Zustellung umstellen": [
+        "digitaler briefkasten",
+        "digitale zustellung"
+      ]
+    },
+    "5003": {
+      "Filialpflicht sichern oder ausweiten": [
+        "postfilial",
+        "postversorgung",
+        "poststelle"
+      ],
+      "Flexibler versorgen": [
+        "automatisierte station",
+        "postautomat"
+      ],
+      "Eigentum und Aufsicht": [
+        "deutsche post",
+        "postmarkt",
+        "postregulierung"
+      ]
+    },
+    "5004": {
+      "Versorgungsauftrag stärken": [
+        "bankfilial",
+        "sparkasse",
+        "bargeldversorgung",
+        "genossenschaftsbank"
+      ],
+      "Alternative Zugänge": [
+        "mobile filial",
+        "geldautomat",
+        "bargeldabheb"
+      ],
+      "Institute entlasten": [
+        "regionalbank",
+        "kleine banken",
+        "verhältnismäßige regulierung",
+        "drei-säulen"
+      ]
+    },
+    "5005": {
+      "Strafverfolgung verschärfen": [
+        "geldautomatenspreng",
+        "automatenspreng",
+        "sprengstoffgesetz"
+      ],
+      "Automaten sichern": [
+        "sicherung von geldautomaten",
+        "schutz von geldautomaten"
+      ]
+    },
+    "5006": {
+      "Bargeld absichern": [
+        "annahmepflicht",
+        "bargeldannahme",
+        "barzahlung",
+        "bargeld als",
+        "bargeld erhalten",
+        "bargeld abschaff"
+      ],
+      "Unbares Bezahlen fördern oder vorschreiben": [
+        "bargeldlos",
+        "kartenzahlung",
+        "elektronische zahlung",
+        "digitale zahlungs",
+        "digitalen euro"
+      ],
+      "Barzahlung begrenzen": [
+        "bargeldobergrenze",
+        "bargeldverbot"
+      ]
+    }
+  }
+}

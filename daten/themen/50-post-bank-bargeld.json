@@ -1,0 +1,106 @@
+{
+  "id": 50,
+  "name": "Post, Bankfiliale und Bargeld",
+  "beschreibung": "Briefe und Pakete kommen spät oder gar nicht an, Filialen und Geldautomaten verschwinden, und nicht überall kann man bar bezahlen.",
+  "ziel": "Menschen bekommen Briefe und Pakete zuverlässig und zügig, erreichen Post, Bank und Bargeld mit vertretbarem Aufwand und können bar bezahlen, wenn sie das möchten.",
+  "schlagwoerter": [
+    "post",
+    "paket",
+    "brief",
+    "zustellung",
+    "postfiliale",
+    "bank",
+    "bankfiliale",
+    "sparkasse",
+    "geldautomat",
+    "bargeld",
+    "nur kartenzahlung"
+  ],
+  "ursachen": [
+    {
+      "id": 5001,
+      "beschreibung": "In der Zustellung passen Personal und Menge oft nicht zusammen: Leute fehlen oder wechseln häufig, wachsende Paketmengen und Wettbewerb erhöhen den Druck auf die Beschäftigten.",
+      "alltag": "Briefe oder Pakete kommen spät oder gar nicht, weil in der Zustellung Leute fehlen, oft wechseln und unter hohem Druck arbeiten",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Vportal/Post/AufgabenMassnahmen/start.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "paket kommt nicht an",
+        "zustellung faellt aus",
+        "keine post",
+        "zusteller",
+        "personalmangel",
+        "paketbote"
+      ]
+    },
+    {
+      "id": 5002,
+      "beschreibung": "Weil immer weniger Briefe verschickt werden und jeder einzelne mehr kostet, erlaubt das Gesetz seit 2025 längere Laufzeiten: Die meisten dürfen bis zum dritten Werktag unterwegs sein.",
+      "alltag": "Weil immer weniger Briefe verschickt werden, darf die Post sich laut Gesetz mehr Zeit lassen, und mein Brief ist tagelang unterwegs",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Post/Qualitaetsmonitoring/artikel.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "brief dauert lange",
+        "post langsam",
+        "brief eine woche",
+        "brieflaufzeit",
+        "porto"
+      ]
+    },
+    {
+      "id": 5003,
+      "beschreibung": "Die gesetzliche Mindestversorgung mit Postfilialen wird nicht überall eingehalten: 2026 gibt es vorgeschriebene Standorte ohne Filiale oder zugelassene Station, viele nur vorübergehend.",
+      "alltag": "Bei uns fehlt die Postfiliale, obwohl es nach dem Gesetz eine geben müsste",
+      "gilt_fuer": "Postfilialen an gesetzlich vorgeschriebenen Standorten, nicht Bankfilialen",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Post/Qualitaetsmonitoring/artikel.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "postfiliale geschlossen",
+        "keine post im ort",
+        "postamt",
+        "poststelle"
+      ]
+    },
+    {
+      "id": 5004,
+      "beschreibung": "Banken und Sparkassen schließen Filialen, weil mehr online erledigt wird, Kunden sich anders verhalten und der Kostendruck hoch ist. 2025 sank die Zahl der Zweigstellen um 6 Prozent.",
+      "alltag": "Meine Bankfiliale hat geschlossen, weil viele online erledigen und sich der Standort für die Bank nicht mehr rechnet",
+      "quelle_url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bankstellenentwicklung-im-jahr-2025-951792",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "bankfiliale geschlossen",
+        "sparkasse macht zu",
+        "kein bankschalter",
+        "nur noch online banking"
+      ]
+    },
+    {
+      "id": 5005,
+      "beschreibung": "Geldautomaten werden gesprengt. Nach Einschätzung der Bundesbank (2025) dürfte das dazu beigetragen haben, dass es weniger Automaten gibt.",
+      "alltag": "Bei uns verschwinden Geldautomaten auch deshalb, weil sie immer wieder gesprengt werden",
+      "quelle_url": "https://www.bundesbank.de/de/aufgaben/themen/zugang-zu-bargeld-in-deutschland-weiterhin-gewaehrleistet-953912",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "geldautomat gesprengt",
+        "automat weg",
+        "sprengung"
+      ]
+    },
+    {
+      "id": 5006,
+      "beschreibung": "Bargeld wird nicht überall angenommen: Händler dürfen die Zahlung mit Scheinen und Münzen vorab ausschließen, und 2025 war manche Behördenleistung in Testkäufen nicht bar zu bezahlen.",
+      "alltag": "Ich will bar bezahlen, aber im Laden oder Amt heißt es nur Karte, weil Bargeld nicht überall angenommen werden muss oder wird",
+      "quelle_url": "https://www.bundesbank.de/dynamic/action/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zum-bargeld/859222/haeufig-gestellte-fragen-zum-bargeld",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "nur kartenzahlung",
+        "bar bezahlen nicht moeglich",
+        "bargeld abgelehnt",
+        "kein bargeld"
+      ]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-27",
+    "art": "ki"
+  }
+}
