@@ -1,0 +1,99 @@
+{
+  "thema_id": 23,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "2304": [
+        "Belastung reduzieren",
+        "Befähigung und Stressbewältigung"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Bundesweit vergleichbares Abitur mit gleichbleibend hohen Anforderungen",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            2304
+          ],
+          "zitat": "Wir wollen ein bundesweit vergleichbares Abitur auf hohem Niveau. Bei den Anforderungen darf es keine Abstriche geben.",
+          "seite": 9
+        }
+      ],
+      "neue_buendel": [
+        {
+          "ursache": 2304,
+          "name": "Vergleichbares Abitur auf hohem Niveau",
+          "seite": 9
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 2304,
+          "seiten": [
+            9,
+            65,
+            66
+          ],
+          "grund": "Entlastung und Stressbewältigung: Ganztag, Förderbedarfe, Schulreife und Social-Media-Nutzung sind keine Entlastung; Leistung in den Mittelpunkt (S. 9) ist ein Leitbild ohne Instrument."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "2304": {
+      "Belastung reduzieren": [
+        "leistungsdruck",
+        "prüfungsdruck",
+        "notendruck",
+        "entlastung",
+        "weniger prüfungen",
+        "stress in der schule",
+        "schulstress"
+      ],
+      "Befähigung und Stressbewältigung": [
+        "resilienz",
+        "stressbewältigung",
+        "lernstrategien",
+        "psychische gesundheit",
+        "schulpsychologische beratung"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "cf12217ffccaf8bf69bfd5c253525e917415bbafdaee35929e7ac1ee66318ad1",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "2301": {},
+          "2302": {},
+          "2303": {},
+          "2304": {
+            "Belastung reduzieren": {
+              "leistungsdruck": 0,
+              "prüfungsdruck": 0,
+              "notendruck": 0,
+              "entlastung": 9,
+              "weniger prüfungen": 0,
+              "stress in der schule": 0,
+              "schulstress": 0
+            },
+            "Befähigung und Stressbewältigung": {
+              "resilienz": 7,
+              "stressbewältigung": 0,
+              "lernstrategien": 0,
+              "psychische gesundheit": 0,
+              "schulpsychologische beratung": 0
+            }
+          }
+        }
+      }
+    ]
+  }
+}

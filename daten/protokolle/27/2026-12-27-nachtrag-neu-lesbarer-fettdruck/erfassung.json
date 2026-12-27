@@ -1,0 +1,104 @@
+{
+  "thema_id": 27,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "2704": [
+        "Löhne und Tarifbindung stärken"
+      ],
+      "2705": [
+        "Mitsprache und Mitbestimmung stärken"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Allgemeinverbindlichkeit von Tarifverträgen stärken, Sozialpartner in den Tarifausschuss",
+          "ursachen_ids": [
+            2704
+          ],
+          "zitat": "Allgemeinverbindlichkeit von Tarifverträgen stärken. Die zentrale Rolle im Tarifausschuss müssen weiter die Sozialpartner spielen.",
+          "seite": 33
+        },
+        {
+          "beschreibung": "Mehr Tariföffnungsklauseln, damit Regelungen vor Ort passen",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            2704
+          ],
+          "zitat": "Mehr Tariföffnungsklauseln. So ermöglichen wir Regelungen, die sowohl für Mitarbeiterinnen und Mitarbeiter als auch für Betriebe vor Ort passender sein können als unflexible Pauschalregelungen in der Fläche.",
+          "seite": 33
+        },
+        {
+          "beschreibung": "Betriebsratsgründungen sicherstellen und weiteren Handlungsbedarf prüfen",
+          "ursachen_ids": [
+            2705
+          ],
+          "zitat": "Betriebsräte schützen. […] Wir prüfen weiteren Handlungsbedarf und stellen sicher, dass Betriebsratsgründungen nicht verhindert werden.",
+          "seite": 33
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "2704": {
+      "Löhne und Tarifbindung stärken": [
+        "tarifbindung",
+        "tariflohn",
+        "pflegemindestlohn",
+        "mehr gehalt pflege",
+        "bezahlung pflegekräfte",
+        "allgemeinverbindlich",
+        "pflegezulage"
+      ]
+    },
+    "2705": {
+      "Mitsprache und Mitbestimmung stärken": [
+        "mitbestimmung",
+        "betriebsrat",
+        "mitsprache",
+        "selbstverwaltung der pflege",
+        "pflegekammer"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "6175c177159fae045bcb914ca8c385d66b197de4cda463c49957f08ae1805d00",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "2701": {},
+          "2702": {},
+          "2703": {},
+          "2704": {
+            "Löhne und Tarifbindung stärken": {
+              "tarifbindung": 1,
+              "tariflohn": 0,
+              "pflegemindestlohn": 0,
+              "mehr gehalt pflege": 0,
+              "bezahlung pflegekräfte": 0,
+              "allgemeinverbindlich": 1,
+              "pflegezulage": 0
+            }
+          },
+          "2705": {
+            "Mitsprache und Mitbestimmung stärken": {
+              "mitbestimmung": 5,
+              "betriebsrat": 3,
+              "mitsprache": 0,
+              "selbstverwaltung der pflege": 0,
+              "pflegekammer": 0
+            }
+          },
+          "2706": {}
+        }
+      }
+    ]
+  }
+}

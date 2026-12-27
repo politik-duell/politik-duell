@@ -69,7 +69,8 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (8660, 21, 16, null, 'Öffentliche Stellen sollen vor Ort beim Ausfüllen von Onlineanträgen helfen', '{2103}', 8614, 2, 3, null, 'Experimente zeigen: Information erhöht die Inanspruchnahme, mit Antragshilfe noch stärker. Dagegen: Effekte bleiben begrenzt und erreichen die Bedürftigsten schlechter.', 'https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=57', 'https://www.nber.org/papers/w24652', 'belegt', '2026-10-10', false, true, 'blind', '[]'::jsonb),
   (8661, 21, 17, null, 'Bürokratische Hürden bei Leistungen abbauen, damit Hilfe ankommt.', '{2103}', null, 1, 3, null, 'Weniger Verwaltungshürden können die Inanspruchnahme erhöhen. Dagegen: ohne konkrete Schritte bleibt die Wirkung unbestimmt.', 'https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=22', null, 'offen', '2026-10-10', false, true, 'blind', '[]'::jsonb),
   (8662, 21, 17, null, 'Steuerlichen Kinderfreibetrag an die Höhe des Kindergeldes angleichen.', '{2102}', 8618, 1, 2, null, 'Höheres Kindergeld erreicht alle Familien. Dagegen: Es wird auf die Grundsicherung angerechnet und senkt Armutsrisiken laut Evaluationen daher nur wenig; teuer bei geringer Zielgenauigkeit.', 'https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=32', null, 'gemischt', '2026-10-10', false, true, 'blind', '[{"bereich":"haushalt","richtung":"nachteil","text":"Zum Vergleich: Die Kindergelderhöhung um 5 Euro 2025 senkt laut Gesetzentwurf die Steuereinnahmen 2025 insgesamt um 1.090 Mio. Euro, also über 1 Mrd. Euro; das sind nicht die Kosten dieses Wegs.","quelle_url":"https://dserver.bundestag.de/btd/20/127/2012778.pdf","belegstufe":"A"}]'::jsonb),
-  (8663, 21, 17, null, 'Der Bund soll Kindern das erste Jahr im Sportverein mit einem Zuschuss bezahlen.', '{2102}', null, 1, 3, null, 'Senkt Kosten der Teilhabe am Vereinssport für Kinder. Dagegen: kleiner, befristeter Betrag ohne Bezug zum Einkommen.', 'https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=24', null, 'offen', '2026-10-10', false, true, 'blind', '[]'::jsonb);
+  (8663, 21, 17, null, 'Der Bund soll Kindern das erste Jahr im Sportverein mit einem Zuschuss bezahlen.', '{2102}', null, 1, 3, null, 'Senkt Kosten der Teilhabe am Vereinssport für Kinder. Dagegen: kleiner, befristeter Betrag ohne Bezug zum Einkommen.', 'https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=24', null, 'offen', '2026-10-10', false, true, 'blind', '[]'::jsonb),
+  (11158, 21, 11, null, 'Jährliche Anpassung der Grundsicherung modernisieren, damit Erhöhungen für Beschäftigte mit niedrigen Löhnen nachvollziehbar bleiben', '{2101}', null, 0, 2, null, 'Dafür: Laut IW stieg der Regelsatz 2024 stärker als die Preise. Dagegen: Eine andere Expertise zeigt für 2021–2023 Kaufkraftverluste; geringere Erhöhungen schließen keine Versorgungslücke. Das Verfassungsgericht verlangt, vor allem die Preise zu berücksichtigen.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=32', 'https://www.iwkoeln.de/studien/holger-schaefer-christoph-schroeder-stefanie-seele-buergergeld-und-preisentwicklung.html', 'gemischt', '2026-12-27', false, true, 'blind', null);
 
 select setval(pg_get_serial_sequence('public.massnahmen', 'id'), (select max(id) from public.massnahmen));
 
@@ -104,10 +105,11 @@ insert into public.pruef_einheiten (id, thema_id) values
   (8658, 21),
   (8659, 21),
   (8661, 21),
-  (8663, 21);
+  (8663, 21),
+  (11158, 21);
 
 insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand, ki_entwurf, durchsucht_fuer) values
-  (21, 11, null, 'massnahmen', null, '2026-10-10', true, '{2101,2102,2103}'),
+  (21, 11, null, 'massnahmen', null, '2026-12-27', true, '{2101,2102,2103}'),
   (21, 12, null, 'massnahmen', null, '2026-10-10', true, '{2101,2102,2103}'),
   (21, 13, null, 'massnahmen', null, '2026-10-10', true, '{2101,2102,2103}'),
   (21, 14, null, 'massnahmen', null, '2026-10-10', true, '{2101,2102,2103}'),

@@ -1,0 +1,103 @@
+{
+  "thema_id": 37,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "3702": [
+        "Eigenverantwortung und Auslastung"
+      ],
+      "3703": [
+        "Vereinsförderung und Entlastung des Ehrenamts"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Datenschutzauflagen für gemeinnützige Vereine ändern, sodass sie keinen Datenschutzbeauftragten mehr bestellen müssen",
+          "ursachen_ids": [
+            3703
+          ],
+          "buendel": "Vereinsförderung und Entlastung des Ehrenamts",
+          "zitat": "Datenschutz an die Praxis anpassen. Wir ändern die Datenschutzauflagen für gemeinnützige Vereine. Sie sollen keinen Datenschutzbeauftragten mehr bestellen müssen.",
+          "seite": 57
+        },
+        {
+          "beschreibung": "Anerkennung der Gemeinnützigkeit für E-Sport",
+          "ursachen_ids": [
+            3703
+          ],
+          "neue_buendel": [],
+          "zitat": "Breite E-Sport-Landschaft fördern. E-Sport ist in Deutschland so etabliert, dass wir nun die Gemeinnützigkeit anerkennen.",
+          "seite": 61
+        }
+      ],
+      "neue_buendel": [
+        {
+          "ursache": 3703,
+          "name": "Gemeinnützigkeit anerkennen",
+          "seite": 61
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "3702": {
+      "Eigenverantwortung und Auslastung": [
+        "auslastung",
+        "nutzungsgebühr",
+        "eigenverantwortung",
+        "kostensenkung",
+        "wirtschaftlicher betrieb"
+      ]
+    },
+    "3703": {
+      "Vereinsförderung und Entlastung des Ehrenamts": [
+        "vereinsförderung",
+        "sportvereine",
+        "ehrenamt im sport",
+        "übungsleiterpauschale",
+        "ehrenamtspauschale",
+        "gemeinnützigkeit",
+        "vereine entlasten",
+        "sportförderung"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "0b33e927d4db562717c3cbcca83905143400950c7f8cf23e4d94cdd1254fea01",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "3701": {},
+          "3702": {
+            "Eigenverantwortung und Auslastung": {
+              "auslastung": 0,
+              "nutzungsgebühr": 0,
+              "eigenverantwortung": 8,
+              "kostensenkung": 0,
+              "wirtschaftlicher betrieb": 0
+            }
+          },
+          "3703": {
+            "Vereinsförderung und Entlastung des Ehrenamts": {
+              "vereinsförderung": 0,
+              "sportvereine": 2,
+              "ehrenamt im sport": 0,
+              "übungsleiterpauschale": 2,
+              "ehrenamtspauschale": 0,
+              "gemeinnützigkeit": 1,
+              "vereine entlasten": 0,
+              "sportförderung": 1
+            }
+          }
+        }
+      }
+    ]
+  }
+}
