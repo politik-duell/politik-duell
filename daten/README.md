@@ -309,8 +309,8 @@ Viele Programme schlagen denselben Lösungsweg vor – etwa ein Handyverbot an S
 }
 ```
 
-- `laender` nennt nur Länder, für die Landesprogramme erfasst werden, mit dem Datum der letzten Landtagswahl. In der App stehen sie zur Wahl, sobald für das Land mindestens ein Eintrag geprüft ist.
-- Je Partei, Land und Landtagswahl ein Eintrag: das Programm (`url`, Beschlussdatum `stand`, Prüfsumme `sha256`) oder `kein_programm` mit Begründung (nicht angetreten, kein Programm veröffentlicht). Fehlt der Eintrag zur letzten Wahl, gilt das Land für die Partei als „noch nicht erfasst“.
+- `laender` nennt nur Länder, für die Landesprogramme erfasst werden, mit dem Datum der letzten Landtagswahl. Ein Land zählt erst **vollständig erfasst**: wenn für jede Partei das Programm zur letzten Wahl oder `kein_programm` eingetragen ist, und je Thema erst, wenn alle Parteien mit Programm dort erfasst sind. Bis dahin steht es in der App nicht zur Wahl; `npm run daten:pruefen` nennt, was fehlt.
+- Je Partei, Land und Landtagswahl ein Eintrag: das Programm (`url`, Beschlussdatum `stand`, Prüfsumme `sha256`) oder `kein_programm` mit Begründung (nicht angetreten, kein Programm veröffentlicht). Fehlt der Eintrag zur letzten Wahl für eine Partei, zählt das Land für keine.
 - **Laufende Wahlperiode:** Es zählt nur das Programm zur `letzte_wahl` des Landes. Programme früherer Wahlen **bleiben stehen**, ebenso ihre Maßnahmen – sie belegen gespielte Runden, zählen aber nicht mehr und werden nicht mehr geprüft. Ablauf siehe „Neue Wahlperiode“.
 
 ### `themen/NN-name.json` – eine Datei pro Thema
@@ -570,7 +570,9 @@ Was technisch abgesichert ist, damit Eingriffe des Koordinators (der die Parteie
 
 1. Neue Einträge unter `landesprogramme` mit der neuen `landtagswahl` anlegen und sichern (`npm run programm:sichern`). Die alten bleiben stehen.
 2. Maßnahmen als **neue Abdeckungseinträge** mit neuer `landtagswahl` und **neuen IDs** erfassen. Unveränderte Lösungswege verweisen auf dasselbe Instrument – die Bewertung ist damit schon da, zu prüfen sind nur neue Instrumente und die Belege.
-3. Nach der Wahl `letzte_wahl` des Landes ändern. Ab dann zählen die neuen Einträge, die alten nicht mehr. Fehlt für eine Partei das neue Programm, warnt die Prüfung, und das Land gilt für sie als „noch nicht erfasst“.
+3. Nach der Wahl `letzte_wahl` des Landes ändern. Ab dann zählen die neuen Einträge, die alten nicht mehr. Fehlt für eine Partei das neue Programm (oder `kein_programm`), warnt die Prüfung, und das Land zählt für keine Partei, bis es ergänzt ist.
+
+**Neues Land:** Programme und Maßnahmen lassen sich Stück für Stück eintragen. Im Spiel zählt das Land erst, wenn es vollständig erfasst ist (siehe `laender` unter „`parteien.json`“) – sonst entschiede die Reihenfolge der Erfassung mit.
 
 **Bundestagswahl:** Bis jetzt gibt es nur ein Bundesprogramm je Partei (`programm_url`). Vor der nächsten Bundestagswahl (spätestens 2029) wird das Format nach dem Muster der Länder erweitert (Programm je Wahl, alte Einträge bleiben stehen); bis dahin gilt „Kommt ein neues Programm hinzu“ unter „Programme“.
 
