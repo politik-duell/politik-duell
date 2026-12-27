@@ -193,7 +193,7 @@
           {
             "bereich": "haushalt",
             "richtung": "nachteil",
-            "text": "Zum Vergleich: Die Anhebung des Grundfreibetrags 2024 um 180 Euro kostet 2025 rund 3,3 Mrd. Euro Steuern. Das sind nicht die Kosten dieses Wegs.",
+            "text": "Zum Vergleich: Die Anhebung von Grund- und Kinderfreibetrag 2024 kostet 2025 laut Bundesregierung rund 3,3 Mrd. Euro Steuern. Das sind nicht die Kosten dieses Wegs.",
             "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1017072",
             "belegstufe": "A"
           },
@@ -221,7 +221,7 @@
           {
             "bereich": "haushalt",
             "richtung": "nachteil",
-            "text": "Zum Vergleich: Die Anhebung des Grundfreibetrags 2024 um 180 Euro kostet 2025 rund 3,3 Mrd. Euro Steuern. Das sind nicht die Kosten dieses Wegs.",
+            "text": "Zum Vergleich: Die Anhebung von Grund- und Kinderfreibetrag 2024 kostet 2025 laut Bundesregierung rund 3,3 Mrd. Euro Steuern. Das sind nicht die Kosten dieses Wegs.",
             "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1017072",
             "belegstufe": "A"
           }
@@ -360,7 +360,28 @@
       "evidenz": "gemischt",
       "begruendung": "Gibt Beschäftigten mehr Sicherheit und Verhandlungsmacht. Laut IAB senkt der Wechsel in befristete Verträge die Löhne aber nicht; ein Weg aus dem Niedriglohn ist damit nicht belegt. Gesetzlich ohne große Hürden machbar.",
       "beleg_studie_url": "https://ideas.repec.org/p/iab/iabkbe/202513(de).html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "nachteil",
+            "text": "Laut IAB (2014) bestünde bei einer Abschaffung das Risiko, dass Arbeitgeber weniger einstellen und Flexibilität verlieren; sie könnten auf Sachgrundbefristungen oder Leiharbeit ausweichen.",
+            "quelle_url": "https://doku.iab.de/stellungnahme/2014/sn0114.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://dserver.bundestag.de/btd/21/076/2107697.pdf"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "vorteil",
+            "text": "Befristungen bringen Unsicherheit, die sich laut Bundesregierung auf die Familienplanung auswirken kann; Studien weisen vor allem auf später geborene erste Kinder hin.",
+            "quelle_url": "https://dserver.bundestag.de/btd/21/076/2107697.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11359,
@@ -370,7 +391,27 @@
       "evidenz": "gemischt",
       "begruendung": "Kontrollen schützen vor Lohnbetrug, und die Durchsetzung des Mindestlohns gilt als Schwachstelle. Ohne konkreten Umfang bleibt die Wirkung auf niedrige Löhne unsicher. Der Zoll ist als Bundesbehörde zuständig.",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.816772.de/publikationen/diw_aktuell/2021_0061/mindestlohn__nicht_nur_die_hoehe_ist_entscheidend.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "vorteil",
+            "text": "Gezieltere Prüfungen sollen laut Bundesregierung vor allem unredliche statt redliche Unternehmen treffen und einen fairen Wettbewerb sichern.",
+            "quelle_url": "https://dserver.bundestag.de/btd/21/019/2101930.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "aufwand",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Ein Gesetzentwurf für stärkere Kontrollen rechnet mit rund 78,9 Mio. Euro jährlichem Aufwand der Bundesverwaltung; das sind nicht die Werte dieses Wegs.",
+            "quelle_url": "https://dserver.bundestag.de/btd/21/019/2101930.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11360,
@@ -380,7 +421,21 @@
       "evidenz": "gemischt",
       "begruendung": "Erhöht das monatliche Netto von Zweitverdienenden mit oft kleinen Löhnen. Die Jahressteuer des Paares bleibt aber gleich, das Netto der Hauptverdienenden sinkt; die Wirkung auf die Erwerbstätigkeit ist unsicher.",
       "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2024/heft/8/beitrag/verteilungswirkungen-und-fallstricke-des-faktorverfahrens-bei-der-lohnsteuer.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "grundrechte",
+            "richtung": "gemischt",
+            "text": "Lohnersatzleistungen verschieben sich: Laut DIW stiegen sie für Zweitverdienende, Erstverdienende aus der bisherigen Steuerklasse III bekämen weniger.",
+            "quelle_url": "https://www.diw.de/documents/publikationen/73/diw_01.c.836913.de/22-10-1.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://www.bmbfsfj.bund.de/resource/blob/119794/b69d114cfbe2b6c1d4e510da2d74fd8d/zweiter-gleichstellungsbericht-der-bundesregierung-bt-drucksache-data.pdf"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11361,
@@ -390,7 +445,21 @@
       "evidenz": "belegt",
       "begruendung": "Entlastet Familien, laut DIW aber vor allem solche mit hohen Einkommen; kleine und mittlere Einkommen haben wenig davon. Rechtlich möglich, ein volles Familiensplitting kostet mehr als zehn Milliarden Euro im Jahr.",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.60474.de/familiensplitting_beguenstigt_einkommensstarke_familien_und_ist_kein_arbeitsanreiz_fuer_ehefrauen.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Höherer Kinderfreibetrag und höheres Kindergeld kosten laut DIW (2013) mehr als sieben Milliarden Euro pro Jahr; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.diw.de/documents/publikationen/73/diw_01.c.426847.de/13-36.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://dserver.bundestag.de/btd/18/072/1807212.pdf"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11362,
@@ -400,7 +469,21 @@
       "evidenz": "gemischt",
       "begruendung": "Bringt Mehreinnahmen, die andere entlasten könnten. Laut DIW steigen aber die Steuern vieler Paare, und bei übertragbarem Grundfreibetrag bleiben die Arbeitsanreize für Zweitverdienende klein.",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.800291.de/publikationen/wochenberichte/2020_41_1/reform_des_ehegattensplittings__realsplitting_mit_niedrigem_uebertragungsbetrag_ist_ein_guter_kompromiss.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "vorteil",
+            "text": "Laut DIW (2017) brächte der Wechsel 15 Milliarden Euro Mehreinnahmen, wenn er ohne Übergangsregelung sofort für alle gälte; mit Übergang entsprechend weniger.",
+            "quelle_url": "https://www.diw.de/documents/publikationen/73/diw_01.c.555132.de/17-13-1.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://dserver.bundestag.de/btd/18/072/1807212.pdf"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11363,
@@ -409,7 +492,34 @@
       "umsetzbarkeit": 3,
       "evidenz": "offen",
       "begruendung": "Erleichtert die erneute Anstellung beim früheren Arbeitgeber. An niedrigen Löhnen ändert das nichts, und zusätzliche Befristungen können die Sicherheit der Beschäftigten verringern. Per Gesetz einfach möglich.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "vorteil",
+            "text": "Befristungen können laut Bundesregierung die Gewinnung von Fachkräften erleichtern, weil Betriebe Personal in der Praxis kennenlernen und vorübergehenden Bedarf flexibel decken können.",
+            "quelle_url": "https://dserver.bundestag.de/btd/21/076/2107697.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "aufwand",
+            "richtung": "vorteil",
+            "text": "Ein Entwurf, der die erneute Befristung bis 2030 erleichtert, erspart Betrieben Prüfungen der Vorbeschäftigung: rund 1,5 Mio. Euro im Jahr bei geschätzt 700.000 Verträgen.",
+            "quelle_url": "https://dserver.bundestag.de/btd/21/100/2110013.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "nachteil",
+            "text": "Befristungen bringen Unsicherheit, die sich laut Bundesregierung auf die Familienplanung auswirken kann; Studien weisen vor allem auf später geborene erste Kinder hin.",
+            "quelle_url": "https://dserver.bundestag.de/btd/21/076/2107697.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11364,
@@ -418,7 +528,12 @@
       "umsetzbarkeit": 3,
       "evidenz": "offen",
       "begruendung": "Macht versteckte Preiserhöhungen sichtbar und erleichtert den Vergleich. Frankreich verlangt seit 2024 Hinweise im Handel; ob dadurch die Preise sinken, ist nicht untersucht.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11365,
@@ -428,7 +543,20 @@
       "evidenz": "belegt",
       "begruendung": "Erhöht das Netto bei bezahlter Mehrarbeit. Laut WSI profitieren nur etwa 1,4 % der Beschäftigten, und 95 % der Entlastung gehen an die obere Hälfte der Löhne. Geringe Kosten, per Gesetz machbar.",
       "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2025/heft/12/beitrag/steuerfreie-ueberstundenzuschlaege-geringe-entlastung-problematische-verteilungswirkungen.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "grundrechte",
+            "richtung": "nachteil",
+            "text": "Vor allem Männer würden profitieren: Laut IAB derzeit 16 Prozent der sozialversicherungspflichtig beschäftigten Männer, aber nur 4 Prozent der Frauen.",
+            "quelle_url": "https://iab-forum.de/mehr-arbeit-weniger-gleichheit-bei-den-geplanten-steuerverguenstigungen-stellen-sich-gleichstellungspolitische-fragen/",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11366,
@@ -437,7 +565,34 @@
       "umsetzbarkeit": 3,
       "evidenz": "gemischt",
       "begruendung": "Senkt die Steuer von Beschäftigten etwas und vereinfacht die Erklärung. Der Vorteil wächst mit dem Steuersatz; wer kaum Einkommensteuer zahlt, hat wenig davon. Per Gesetz mit begrenzten Kosten machbar.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Die jüngste Anhebung der Entfernungspauschale kostet laut Bundesregierung knapp zwei Milliarden Euro an Steuereinnahmen; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1104874",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "aufwand",
+            "richtung": "vorteil",
+            "text": "Bei der geplanten Anhebung des Arbeitnehmer-Pauschbetrags müssten laut Regierungsentwurf schätzungsweise 1,3 Mio. Arbeitnehmer keine Anlage N mehr ausfüllen.",
+            "quelle_url": "https://dserver.bundestag.de/brd/2026/0507-26.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "umwelt",
+            "richtung": "nachteil",
+            "text": "Laut Umweltbundesamt (2021) unterstützt die Entfernungspauschale den Trend zu langen, oft mit dem Auto gefahrenen Arbeitswegen und wirkt so dem Klimaschutz entgegen.",
+            "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/366/dokumente/uba-kurzpapier_entfernungspauschale_kliv.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11367,
@@ -446,7 +601,27 @@
       "umsetzbarkeit": 2,
       "evidenz": "gemischt",
       "begruendung": "Senkt Transportkosten, die in Lebensmittelpreise eingehen. Der Transport macht aber nur einen kleinen Teil des Preises aus, die Weitergabe ist unsicher, und dem Bund fehlen Einnahmen für Verkehrswege.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Der CO₂-Anteil der Lkw-Maut sollte 2024 bis 2027 26,611 Mrd. Euro Mehreinnahmen bringen (Gesetzentwurf); das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://dserver.bundestag.de/btd/20/080/2008092.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "umwelt",
+            "richtung": "nachteil",
+            "text": "Der CO₂-Anteil der Lkw-Maut ist laut Gesetzentwurf wichtig für weniger Treibhausgase im Verkehr, weil er Lkw mit alternativen Antrieben kostenseitig deutlich attraktiver macht.",
+            "quelle_url": "https://dserver.bundestag.de/btd/20/080/2008092.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11368,
@@ -456,7 +631,28 @@
       "evidenz": "belegt",
       "begruendung": "Senkt die Steuer für die verbliebenen Zahlenden. Laut DIW tragen die reichsten 5 % rund 91 % des Aufkommens, kleine und mittlere Einkommen zahlen ihn nicht mehr. Es fehlen rund 12,5 Milliarden Euro im Jahr.",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.925254.de/publikationen/diw_aktuell/2024_0098/solidaritaetszuschlag_abschaffen__spitzensteuersaetze_erhoehen.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Dem Bund entgehen Einnahmen: Laut DIW dürfte der Solidaritätszuschlag 2025 rund 12,5 Mrd. Euro bringen.",
+            "quelle_url": "https://www.diw.de/de/diw_01.c.925254.de/publikationen/diw_aktuell/2024_0098/solidaritaetszuschlag_abschaffen__spitzensteuersaetze_erhoehen.html",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2025/03/rs20250326_2bvr150520.html"
+          },
+          {
+            "bereich": "wirtschaft",
+            "richtung": "vorteil",
+            "text": "Auch Unternehmen würden entlastet: Kapitalgesellschaften zahlten laut Bundesregierung 2019 und 2020 Solidaritätszuschlag von 1.782 und 1.324 Mio. Euro zur Körperschaftsteuer.",
+            "quelle_url": "https://dserver.bundestag.de/btd/19/265/1926552.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11369,
@@ -465,7 +661,20 @@
       "umsetzbarkeit": 2,
       "evidenz": "offen",
       "begruendung": "Kann Aufwand senken und Erträge sichern; eine Wirkung auf Lebensmittelpreise ist kaum untersucht. Die EU-Nitratrichtlinie setzt enge Grenzen, und Folgekosten beim Trinkwasser sprechen dagegen.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "umwelt",
+            "richtung": "nachteil",
+            "text": "Die Düngeverordnung 2021, die der Weg lockern will, senkt laut einer Studie für das Umweltbundesamt den Stickstoffüberschuss bis 2030 direkt um 7,8 kg je Hektar.",
+            "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-08/131_2026_TEXTE.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11370,
@@ -475,7 +684,20 @@
       "evidenz": "offen",
       "begruendung": "Spart den Betrieben Zeit und Kosten; Untersuchungen belegen hohen Aufwand durch Nachweise. Ob das bei den Lebensmittelpreisen ankommt, ist kaum untersucht und dürfte wenig ausmachen.",
       "beleg_studie_url": "https://www.destatis.de/DE/Methoden/WISTA-Wirtschaft-und-Statistik/2022/02/hofarbeit-statt-schreibtischzeit-022022.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "aufwand",
+            "richtung": "vorteil",
+            "text": "Zum Vergleich: Ein Regierungsentwurf zum Bürokratierückbau (Landwirtschaft u. a.) rechnet mit rund 12 Mio. Euro weniger Aufwand der Wirtschaft im Jahr; das sind nicht die Werte dieses Wegs.",
+            "quelle_url": "https://dserver.bundestag.de/brd/2026/0437-26.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11371,
@@ -485,7 +707,27 @@
       "evidenz": "gemischt",
       "begruendung": "Fördert den Umstieg auf günstigere Energie auf lange Sicht. Ohne Rückgabe der Einnahmen steigen aber zunächst Energie- und Transportkosten, relativ am stärksten für kleine Einkommen. Hängt teils von der EU ab.",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.917856.de/publikationen/wochenberichte/2024_42_1/.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "vorteil",
+            "text": "Zum Vergleich: Der nationale Emissionshandel brachte 2025 rund 16 Mrd. Euro ein; das sind nicht die Mehreinnahmen dieses Wegs.",
+            "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/emissionshandel-21-milliarden-euro-fliessen-in-den",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "umwelt",
+            "richtung": "vorteil",
+            "text": "Laut einer Studie für das Umweltbundesamt würde ein höherer CO₂-Preis die Minderung in Verkehr und Gebäuden 2030 um 4,9 Mio. t CO₂-Äquivalente erhöhen.",
+            "quelle_url": "https://www.uba.de/system/files/medien/11850/publikationen/59_2024_cc.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11372,
@@ -494,7 +736,34 @@
       "umsetzbarkeit": 1,
       "evidenz": "gemischt",
       "begruendung": "Senkt Energie- und Transportkosten; der Anteil am Lebensmittelpreis ist klein. Dem stehen Milliardenausfälle und höhere Klimafolgekosten gegenüber. Den europäischen Emissionshandel kann Deutschland nicht allein beenden.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Der nationale Emissionshandel brachte 2025 rund 16 Mrd. Euro ein; das sind nicht die berechneten Kosten dieses Wegs.",
+            "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/emissionshandel-21-milliarden-euro-fliessen-in-den",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "aufwand",
+            "richtung": "vorteil",
+            "text": "Wegfallen würde Aufwand: Beim Start schätzte der Gesetzentwurf den laufenden Erfüllungsaufwand der Wirtschaft für den nationalen Emissionshandel auf ca. 31 Mio. Euro pro Jahr.",
+            "quelle_url": "https://dserver.bundestag.de/brd/2019/0533-19.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "umwelt",
+            "richtung": "nachteil",
+            "text": "Laut einer Studie für das Umweltbundesamt spart der nationale CO₂-Preis 2030 rund 9,2 Mio. t CO₂-Äquivalente gegenüber einer Entwicklung ohne ihn.",
+            "quelle_url": "https://www.uba.de/system/files/medien/11850/publikationen/59_2024_cc.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11373,
@@ -504,7 +773,20 @@
       "evidenz": "belegt",
       "begruendung": "Gleicht laut DIW die CO₂-Kosten im Schnitt aus und hilft kleinen Einkommen am meisten. Es mildert nur Folgen, die Preise bleiben hoch, und die Einnahmen sind bisher anders verplant.",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.917856.de/publikationen/wochenberichte/2024_42_1/.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Der nationale Emissionshandel brachte 2025 rund 16 Mrd. Euro ein; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/emissionshandel-21-milliarden-euro-fliessen-in-den",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11374,
@@ -513,7 +795,27 @@
       "umsetzbarkeit": 2,
       "evidenz": "offen",
       "begruendung": "Kürzere Wege und mehr Verarbeiter können Kosten und Abhängigkeiten senken. Kleine Betriebe produzieren aber oft teurer; niedrigere Preise sind nicht belegt. Der Bund kann fördern, vieles liegt bei den Ländern.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "gemischt",
+            "text": "Mehr regionale Verarbeitung kann laut Studie im UBA-Auftrag Arbeitsplätze auf dem Land schaffen; in stark exportorientierten Branchen könnten dafür Stellen wegfallen.",
+            "quelle_url": "https://www.ecologic.eu/sites/default/files/publication/2023/50029-uba-texte-regionalisierung-von-ernaehrungssystemen.pdf",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "umwelt",
+            "richtung": "gemischt",
+            "text": "Kürzere Wege können CO2 sparen, doch laut Studie im UBA-Auftrag ist nicht jedes regionale Produkt klimafreundlicher; der Transport kleiner Mengen ist weniger effizient.",
+            "quelle_url": "https://www.ecologic.eu/sites/default/files/publication/2023/50029-uba-texte-regionalisierung-von-ernaehrungssystemen.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11375,
@@ -523,7 +825,27 @@
       "evidenz": "offen",
       "begruendung": "Stärkt Höfe gegenüber dem Handel. Für Haushalte dürften Lebensmittel eher teurer werden. In Spanien, Italien und Frankreich gibt es solche Regeln, belastbare Daten zur Preiswirkung fehlen.",
       "beleg_studie_url": "https://ideas.repec.org/p/zbw/jhtiwp/317768.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "nachteil",
+            "text": "Laut einer Thünen-Untersuchung schaden staatliche Eingriffe in die Preisbildung vor allem der Wettbewerbsfähigkeit der Branche und der effizienten Verteilung der Mittel in der Wirtschaft.",
+            "quelle_url": "https://ageconsearch.umn.edu/record/355633/files/ThuenenWorkingPaper_255.pdf",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "gemischt",
+            "text": "Höhere Erzeugerpreise brächten laut Thünen-Untersuchung allen Höfen mehr Einkommen, größere Betriebe würden aber wegen höherer Verkaufsmengen überproportional profitieren.",
+            "quelle_url": "https://ageconsearch.umn.edu/record/355633/files/ThuenenWorkingPaper_255.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11376,
@@ -533,7 +855,20 @@
       "evidenz": "gemischt",
       "begruendung": "Begrenzt die Marktmacht des Handels; der Chef der Monopolkommission rät zu strengerer Durchsetzung. Das nützt zunächst den Höfen, niedrigere Preise für Haushalte sind nicht belegt.",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.988437.de/die_wachsende_konzentration_in_der_lebensmittelbranche_geht_oft_zulasten_der_verbraucher_innen.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "gemischt",
+            "text": "Laut Evaluierung des Agrarministeriums sind verbotene Handelspraktiken seltener geworden; einzelne Pauschalverbote können aber auch als fair empfundene Geschäfte behindern.",
+            "quelle_url": "https://dserver.bundestag.de/btd/20/095/2009570.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11377,
@@ -542,7 +877,20 @@
       "umsetzbarkeit": 2,
       "evidenz": "gemischt",
       "begruendung": "Entlastet alle, die Einkommensteuer zahlen, bei 1.000 Euro mehr Freibetrag um wenige Hundert Euro im Jahr. Wer sehr wenig verdient, hat kaum etwas davon; die Ausfälle gehen in die Milliarden.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Eine frühere Anhebung der steuerfreien Einkommen kostet laut Bundesregierung 2025 rund 3,3 Mrd. Euro Steuern; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1017072",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11378,
@@ -552,7 +900,20 @@
       "evidenz": "belegt",
       "begruendung": "Senkt die Steuer ab mittleren bis höheren Einkommen. Breite Tarifsenkungen entlasten laut DIW vor allem Besserverdienende, kleine Einkommen kaum; die Steuerausfälle müssten finanziert werden.",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.558513.de/beseitigung_des____mittelstandsbauchs____beim_einkommensteuertarif_wuerde_vor_allem_besserverdienende_entlasten.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Ein breiterer Tarifvorschlag mit später greifendem Spitzensteuersatz kostete laut DIW-Rechnung gut 33 Mrd. Euro im Jahr; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.diw.de/documents/publikationen/73/diw_01.c.558504.de/17-20-1.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11379,
@@ -562,7 +923,34 @@
       "evidenz": "gemischt",
       "begruendung": "Kann Preiserhöhungen in Restaurants bremsen. Senkungen werden laut Forschung seltener weitergegeben als Erhöhungen, und der Einkauf im Laden wird nicht billiger. Per Gesetz machbar, kostet Milliarden.",
       "beleg_studie_url": "https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/7-statt-19-warum-die-steuersenkung-in-der-gastro-nicht-zu-g%C3%BCnstigeren-restaurantpreisen-f%C3%BChrt/",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Dem Staat entgehen Einnahmen: Laut Bundesregierung wird die Gastronomiebranche mit der Senkung um 3,6 Mrd. Euro jährlich entlastet.",
+            "quelle_url": "https://www.bundesregierung.de/breg-de/aktuelles/entlastungen-fuer-deutschland-2386028",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "wirtschaft",
+            "richtung": "vorteil",
+            "text": "Die Gastronomie wird unterstützt: Je nach Weitergabe an die Gäste können laut Gesetzentwurf Margen und Investitionsspielräume der Betriebe steigen oder die Preise sinken.",
+            "quelle_url": "https://dserver.bundestag.de/btd/21/019/2101974.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "nachteil",
+            "text": "Anders als bei Lebensmitteln bringt der ermäßigte Satz in Gastronomie und Hotels laut ZEW-Gutachten für das BMF keine Verteilungsvorteile für Haushalte mit wenig Einkommen.",
+            "quelle_url": "https://www.zew.de/fileadmin/FTP/gutachten/BMF_Umsatzsteuersaetze_2026.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11380,
@@ -572,7 +960,27 @@
       "evidenz": "gemischt",
       "begruendung": "Agrarförderung stützt Betriebe und dämpft die Preise leicht; eine andere Verteilung zwischen den Höfen ändert daran wenig. Den Rahmen setzt die EU, bei der Ausgestaltung hat der Bund Spielraum.",
       "beleg_studie_url": "https://www.irishexaminer.com/farming/arid-41737110.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "umwelt",
+            "richtung": "gemischt",
+            "text": "Kürzungen bei großen Betrieben können laut UBA-Papier Geld für Agrarumweltmaßnahmen freisetzen, bremsen aber die ökologische Förderung großer, umweltschonender Höfe.",
+            "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-12/Umweltvertr%C3%A4gliche%20GAP%20ab%202028.pdf",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "gemischt",
+            "text": "Mehr Geld für die ersten Hektare gleicht laut Thünen-Forschern die Einkommen der Höfe nur leicht an, weil Fläche und Einkommen nur begrenzt zusammenhängen.",
+            "quelle_url": "https://tib-op.org/ojs/index.php/gjae/article/download/2023/1918/31837",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11381,
@@ -582,7 +990,20 @@
       "evidenz": "belegt",
       "begruendung": "Hilft Alleinerziehenden mit kleinen Einkommen gezielter als ein Freibetrag. Die Entlastung erreicht nur diese Gruppe und ändert wenig an der Abgabenlast insgesamt. Mit Kosten von rund einer Milliarde Euro machbar.",
       "beleg_studie_url": "https://www.iwkoeln.de/studien/martin-beznoska-tobias-hentze-freibetrag-oder-steuergutschrift.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "verteilung",
+            "richtung": "gemischt",
+            "text": "Beim Umbau des Freibetrags in einen Abzug von der Steuerschuld gewinnen laut Studie Alleinerziehende mit niedrigen Einkommen, zulasten höherer; es gibt mehr Gewinner als Verlierer.",
+            "quelle_url": "https://econpapers.repec.org/RePEc:lus:zwipol:v:73:y:2024:i:3:p:240-259:n:1003",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11382,
@@ -592,7 +1013,12 @@
       "evidenz": "belegt",
       "begruendung": "Der Mindestlohn hat Löhne erhöht, ohne Beschäftigung zu senken. Mindestlohn und Kommission gelten aber schon seit 2015, das Festhalten daran bringt keine zusätzliche Verbesserung.",
       "beleg_studie_url": "https://ideas.repec.org/a/oup/qjecon/v137y2022i1p267-328..html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11383,
@@ -601,7 +1027,12 @@
       "umsetzbarkeit": 3,
       "evidenz": "offen",
       "begruendung": "Erleichtert Fortbildungen, die zu besser bezahlten Stellen führen. Es erreicht vor allem bereits Qualifizierte und kaum Beschäftigte im Niedriglohn; Studien zur Wirkung der Förderung fehlen weitgehend.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11384,
@@ -610,7 +1041,34 @@
       "umsetzbarkeit": 3,
       "evidenz": "gemischt",
       "begruendung": "Verhindert zusätzliche Preisaufschläge auf einzelne Lebensmittel. Solche Steuern gibt es bisher nicht, daher sinken die Preise dadurch nicht. Umsetzbar ohne Kosten.",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Ein Verzicht auf die beschlossene Zuckergetränkesteuer nähme dem Bund Einnahmen: Er rechnet mit ihr laut Vorlage mit rund 1,1 Mrd. Euro im Jahr.",
+            "quelle_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-haushalt-1231890",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "aufwand",
+            "richtung": "vorteil",
+            "text": "Ohne die beschlossene Zuckergetränkesteuer entfielen für die Wirtschaft Bürokratiekosten von rund 2.500.000 Euro im Jahr und einmalig rund 941.000 Euro.",
+            "quelle_url": "https://dserver.bundestag.de/btd/21/092/2109241.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "nachteil",
+            "text": "Laut Modellstudie (TUM) senken Softdrinksteuern Adipositas, Typ-2-Diabetes und Herz-Kreislauf-Leiden deutlich; ohne die beschlossene Steuer entfiele ein solcher Gewinn.",
+            "quelle_url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/sugar-tax-could-save-as-much-as-16-billion-euros",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11385,
@@ -620,7 +1078,27 @@
       "evidenz": "gemischt",
       "begruendung": "Erhöht sehr niedrige Entgelte der ausgenommenen Gruppen deutlich. Offen sind Folgen für Werkstätten, Ausbildungsanreize und Einstellung Langzeitarbeitsloser; für Werkstätten wären höhere Zuschüsse nötig.",
       "beleg_studie_url": "https://www.bmas.de/DE/Service/Publikationen/Forschungsberichte/fb626-entgeltsystem-wfbm.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Ein Mindestlohn in Werkstätten für behinderte Menschen brächte laut ISG-Studie fürs Arbeitsministerium bei 37,2 Wochenstunden rund 1,6 Mrd. Euro Mehrkosten im Jahr (Stand 2023).",
+            "quelle_url": "https://www.bmas.de/SharedDocs/Downloads/DE/Publikationen/Forschungsberichte/f626-entgeltsystem-wfbm.pdf?__blob=publicationFile",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "vorteil",
+            "text": "Ein Mindestlohn als Regelfall in Werkstätten entspricht laut ISG-Studie fürs Arbeitsministerium am stärksten den Gleichheitsvorgaben von Grundgesetz, EU-Recht und UN-Behindertenkonvention.",
+            "quelle_url": "https://www.bmas.de/SharedDocs/Downloads/DE/Publikationen/Forschungsberichte/f626-entgeltsystem-wfbm.pdf?__blob=publicationFile",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     }
   ],
   "abdeckung": [
@@ -707,7 +1185,34 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "gemischt",
+                "text": "Zum Vergleich: Ab der Förderperiode 2014 standen Deutschland laut UBA jährlich über 6,2 Mrd. Euro EU-Agrarförderung zur Verfügung; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://stories.umweltbundesamt.de/system/files/document/143-2021_umweltschaedliche_subventionen_0.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Die Förderung stützt Höfe: Laut EU-Modellstudie sänke ohne die Agrarpolitik deren Einkommen um rund 11 %, bei kleinen Betrieben um etwa 20 bis 23 %.",
+                "quelle_url": "https://data.consilium.europa.eu/doc/document/ST-17531-2026-INIT/en/pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Laut EU-Rechnungshof hatten die 100 Mrd. Euro Agrargeld, die 2014–2020 für den Klimaschutz vorgesehen waren, kaum Wirkung auf die Emissionen der Landwirtschaft.",
+                "quelle_url": "https://www.eca.europa.eu/Lists/ECADocuments/SR21_16/SR_CAP-and-Climate_DE.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11389,
@@ -723,7 +1228,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "gemischt",
+                "text": "Zum Vergleich: Der nationale Emissionshandel brachte 2025 rund 16 Mrd. Euro ein; das sind nicht die Mehreinnahmen dieses Wegs.",
+                "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/emissionshandel-21-milliarden-euro-fliessen-in-den",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "vorteil",
+                "text": "Laut einer Studie für das Umweltbundesamt würde ein höherer CO2-Preis die Minderung in Verkehr und Gebäuden 2030 um 4,9 Mio. t CO2-Äquivalente erhöhen.",
+                "quelle_url": "https://www.uba.de/system/files/medien/11850/publikationen/59_2024_cc.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11390,
@@ -860,7 +1385,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         }
       ]
     },
@@ -946,7 +1476,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Soweit die Entlastung Agrardiesel verbilligt, schwächt das laut Umweltbundesamt den Anreiz, Kraftstoff sparsam einzusetzen, mit Folgen für Klimaschutz und Luftqualität.",
+                "quelle_url": "https://stories.umweltbundesamt.de/system/files/document/143-2021_umweltschaedliche_subventionen_0.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11404,
@@ -973,7 +1516,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11406,
@@ -988,7 +1536,34 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "vorteil",
+                "text": "Der Bund nimmt mehr ein: Für die beschlossene Zuckergetränkesteuer rechnet die Bundestagsdrucksache 2029 mit mehr als 1 Mrd. Euro Steuern (1.120 Mio. Euro).",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/092/2109241.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "aufwand",
+                "richtung": "nachteil",
+                "text": "Die Wirtschaft hat durch die beschlossene Zuckergetränkesteuer laut Bundestagsdrucksache jährlich rund 2.500.000 Euro Bürokratiekosten.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/092/2109241.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Gesundheit: Laut einer Modellstudie könnte eine Steuer auf gesüßte Getränke in Deutschland Fälle von Typ-2-Diabetes verhindern oder hinauszögern.",
+                "quelle_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004311",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11407,
@@ -1026,7 +1601,12 @@
           "evidenz": "belegt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11410,
@@ -1052,7 +1632,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11412,
@@ -1068,7 +1653,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11413,
@@ -1084,7 +1674,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Laut Bundesregierung sichert eine wirksame Bekämpfung von Schwarzarbeit und illegaler Beschäftigung auch einen fairen Wettbewerb zwischen den redlichen Arbeitgebern.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/019/2101930.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "aufwand",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Ein Gesetzentwurf für stärkere Kontrollen rechnet mit rund 78,9 Mio. Euro jährlichem Aufwand der Bundesverwaltung; das sind nicht die Werte dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/019/2101930.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11414,
@@ -1226,7 +1836,34 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Ein Nullsatz auf alle bisher ermäßigt besteuerten Lebensmittel brächte rund 18 Mrd. Euro Mindereinnahmen (2027); das sind nicht die Kosten dieses Wegs, die nicht beziffert sind.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/058/2105839.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Gemessen am Einkommen werden niedrige Einkommen stärker entlastet; in Euro profitieren Haushalte mit höherem Einkommen pro Person stärker (ZEW-Gutachten für das BMF).",
+                "quelle_url": "https://www.zew.de/fileadmin/FTP/gutachten/BMF_Umsatzsteuersaetze_2026.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Gesundheit: Eine Modellstudie zu Europa findet Vorteile durch eine Mehrwertsteuerreform bei Lebensmitteln; die gesundheitlichen kamen vor allem aus niedrigeren Sätzen auf Obst und Gemüse.",
+                "quelle_url": "https://ora.ox.ac.uk/objects/uuid:c67ad0a7-49e6-40de-b681-c13b847b7239/files/rfx719n718",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11419,
@@ -1253,7 +1890,21 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Prämien für Klimaschutz statt Basiszahlungen könnten laut Modellstudie Emissionen der EU-Landwirtschaft bis 2030 um 21 % senken; ein Teil würde wohl durch Verlagerung ins Ausland ausgeglichen.",
+                "quelle_url": "https://ageconsearch.umn.edu/record/271966/files/Himics_Fellmann_Barreiro-Hurle.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://literatur.thuenen.de/digbib_extern/dn062739.pdf"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11421,
@@ -1335,7 +1986,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "gemischt",
+                "text": "Der Bund verlöre: Laut Studie (2015, Daten 2012) bekämen Länder 3,74 und Gemeinden 0,94 Mrd. Euro aus der bisherigen Bundesabgabe; insgesamt entstünden 5,2 Mrd. Euro Mindereinnahmen.",
+                "quelle_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2015/heft/4/beitrag/die-integration-des-solidaritaetszuschlags-in-die-einkommen-und-koerperschaftsteuer.html",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11428,
@@ -1350,7 +2014,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11429,
@@ -1399,7 +2068,34 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Laut Bundesregierung sichert eine wirksame Bekämpfung von Schwarzarbeit und illegaler Beschäftigung auch einen fairen Wettbewerb zwischen den redlichen Arbeitgebern.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/019/2101930.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "aufwand",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Für elektronische Zeiterfassung in der Fleischindustrie rechnete ein Gesetzentwurf mit rund 295 000 Euro einmaligem Aufwand der Wirtschaft; das sind nicht die Werte dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/19/219/1921978.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Gesundheit: Laut Bundesanstalt für Arbeitsschutz ist die Zeiterfassung Grundlage, um Höchstarbeitszeiten, Ruhezeiten und Pausen einzuhalten.",
+                "quelle_url": "https://www.bundestag.de/resource/blob/970072/Stellungnahme-BAuA.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11433,
@@ -1497,7 +2193,35 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Für die EU-Agrarförderung standen Deutschland in der Förderperiode ab 2014 jährlich über 6,2 Mrd. Euro zur Verfügung; das ist nicht die Ersparnis dieses Wegs.",
+                "quelle_url": "https://stories.umweltbundesamt.de/system/files/document/143-2021_umweltschaedliche_subventionen_0.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Ohne gekoppelte Tierprämien sänken laut Modellstudie die Treibhausgase in der EU, doch etwa 3/4 davon würden durch Mehremissionen im Rest der Welt ausgeglichen.",
+                "quelle_url": "https://literatur.thuenen.de/digbib_extern/dn062739.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Ohne EU-Agrarförderung sänken die Hofeinkommen laut einer EU-Modellrechnung um rund 11 %, bei kleineren Betrieben um etwa 20 bis 23 %.",
+                "quelle_url": "https://data.consilium.europa.eu/doc/document/ST-17531-2026-INIT/en/pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://www.bundestag.de/resource/blob/581412/052f9bbfd3f74710f7a8c68168bff4bb/WD-5-149-18-pdf.pdf"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11439,
@@ -1589,7 +2313,27 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Eine frühere Senkung des Beitragssatzes brachte laut Regierungsentwurf rund 5,1 Mrd. Euro weniger Beiträge im Jahr; das sind nicht die Werte dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/19/049/1904948.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Eine frühere Senkung entlastete Beschäftigte und Arbeitgeber laut Regierungsentwurf um rund 5,1 Mrd. Euro im Jahr; das sind nicht die Werte dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/19/049/1904948.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11447,
@@ -1605,7 +2349,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "aufwand",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Laut IAW-Studie verursacht die Mindestlohn-Aufzeichnung Betrieben 11,2 Mio. Stunden Mehraufwand im Jahr; das ist nicht die Ersparnis dieses Wegs.",
+                "quelle_url": "https://epflicht.ulb.uni-bonn.de/download/pdf/686780",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11448,
@@ -1747,7 +2504,35 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Das Investitionssofortprogramm (u. a. Senkung der Körperschaftsteuer) mindert laut Entwurf die Steuereinnahmen 2027 um 11,8 Mrd. Euro; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1084334",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Die beschlossene Senkung der Körperschaftsteuer von 15 auf 10 % senkt laut Bundesregierung die Gesamtsteuerbelastung der Unternehmen ab 2032 von knapp 30 auf knapp 25 %.",
+                "quelle_url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-beschliesst-wachstumsbooster-2351752",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Laut DIW-Schätzung zum Investitionssofortprogramm gehen rund 86 % der Entlastung an die einkommensstärksten 10 %, weil der Unternehmensbesitz stark bei ihnen konzentriert ist.",
+                "quelle_url": "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.960813.de/bachdiw_stellungnahme_2025_06_23ba.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://www.bundesbank.de/resource/blob/754130/92fca4dbf7ecfe47350e717afc852420/472B63F073F071307366337C94F8C870/2024-04-10-phf-pressegespraech-data.pdf"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11458,
@@ -1763,7 +2548,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "nachteil",
+                "text": "Firmen hätten im Handel mit dem Euroraum wieder Wechselkursrisiken; laut Bundesregierung spart deren Wegfall deutschen Unternehmen jährlich Transaktionskosten in erheblichem Umfang.",
+                "quelle_url": "https://www.bundesregierung.de/breg-de/aktuelles/wissen-zum-euro-615800",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11459,
@@ -1823,7 +2621,28 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Die Kosten für den Bund hängen von der Abgrenzung ab: In der Rente lagen solche Leistungen 2023 weit gefasst fast 40 Mrd. Euro über den Bundeszuschüssen, eng gefasst etwa 16 Mrd. Euro darunter.",
+                "quelle_url": "https://www.bundestag.de/resource/blob/1201998/WD-6-0012-0003-26_keine_leistung_rv.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Auch Unternehmen wären betroffen: Laut Sachverständigenrat erhöhen höhere Beitragssätze die Arbeitskosten und dämpfen das Wachstum; niedrigere Sätze wirken dem entgegen.",
+                "quelle_url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/fg2026/FG2026_Kapitel_2.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://dserver.bundestag.de/btd/19/049/1904948.pdf"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11464,
@@ -1839,7 +2658,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Ein pauschaler Deckel für die Verwaltungsausgaben kann laut Bundesamt für Soziale Sicherung dringend nötige Investitionen der Kassen, etwa in die IT, verhindern.",
+                "quelle_url": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Gesetze_und_Verordnungen/Stellungnahmen_WP21/GKV-BStabG/Bundesamt_fuer_Soziale_Sicherung.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11465,
@@ -2011,7 +2843,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "vorteil",
+                "text": "Ökologischer Landbau schont laut Thünen-Auswertung das Wasser: Die Stickstoffausträge sind gegenüber konventioneller Bewirtschaftung im Mittel um 28 % niedriger (Median).",
+                "quelle_url": "https://literatur.thuenen.de/digbib_extern/dn060722.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11470,
@@ -2026,7 +2871,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "aufwand",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Ein EU-Paket zur Vereinfachung der Agrarpolitik kann laut Kommission Höfen bis zu 1,58 Mrd. und Verwaltungen 210 Mio. Euro im Jahr sparen; das sind nicht die Werte dieses Wegs.",
+                "quelle_url": "https://www.bundeskanzleramt.gv.at/themen/europa-aktuell/2025/05/europaeische-kommission-vereinfacht-gemeinsame-agrarpolitik-und-staerkt-die-wettbewerbsfaehigkeit.html",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11471,
@@ -2064,7 +2922,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11474,
@@ -2080,7 +2943,35 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Die Energiepreispauschale für Erwerbstätige brachte laut Gesetzgebungsverfahren im Saldo rund 10,4 Mrd. Euro Steuermindereinnahmen; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/20/017/2001765.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "aufwand",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Für die 200-Euro-Einmalzahlung an Studierende und Fachschüler schätzte der Gesetzentwurf rund 40 Mio. Euro Verwaltungsaufwand der Länder; das sind nicht die Werte dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/20/045/2004536.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Versteuert wie die Energiepreispauschale fällt die Zahlung bei höherem Einkommen geringer aus; laut DIW könnte sie dennoch stärker auf untere und mittlere Einkommen ausgerichtet werden.",
+                "quelle_url": "https://www.bundestag.de/resource/blob/891184/bd579081f9a66c5332da1a15562e590a/06-DIW-data.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://www.oeko.de/fileadmin/oekodoc/Energiepreiskrise-Wie-sozial-und-nachhaltig-sind-die-Entlastungspakete-der-Bundesregierung.pdf"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11475,
@@ -2118,7 +3009,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11478,
@@ -2167,7 +3063,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11482,
@@ -2183,7 +3084,28 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "nachteil",
+                "text": "Laut IAB (2014) bestünde bei Abschaffung sachgrundloser Befristungen das Risiko, dass Arbeitgeber weniger einstellen und an Flexibilität verlieren.",
+                "quelle_url": "https://doku.iab.de/stellungnahme/2014/sn0114.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://dserver.bundestag.de/btd/21/076/2107697.pdf"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Befristungen bringen Unsicherheit, die sich laut Bundesregierung auf die Familienplanung auswirken kann; Studien weisen vor allem auf später geborene erste Kinder hin.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/076/2107697.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11483,
@@ -2199,7 +3121,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Laut Bundesregierung sichert eine wirksame Bekämpfung von Schwarzarbeit und illegaler Beschäftigung auch einen fairen Wettbewerb zwischen den redlichen Arbeitgebern.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/019/2101930.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "aufwand",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Ein Gesetzentwurf für stärkere Kontrollen rechnet mit rund 78,9 Mio. Euro jährlichem Aufwand der Bundesverwaltung; das sind nicht die Werte dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/019/2101930.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11484,
@@ -2392,7 +3334,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11491,
@@ -2430,7 +3377,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         }
       ]
     }
