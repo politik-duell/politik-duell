@@ -1,0 +1,53 @@
+{
+  "id": 46,
+  "name": "Krankenhaus und Medikamente",
+  "beschreibung": "Krankenhäuser in der Nähe verlieren Abteilungen oder sind weit weg, und verordnete Medikamente sind manchmal nicht lieferbar.",
+  "ziel": "Menschen erreichen die medizinische Versorgung, die sie brauchen, und bekommen verordnete Medikamente, wenn sie sie brauchen.",
+  "schlagwoerter": ["klinik", "krankenhaus", "station", "abteilung", "geschlossen", "anfahrt", "medikament", "arznei", "lieferbar", "lieferengpass"],
+  "ursachen": [
+    {
+      "id": 4601,
+      "beschreibung": "Die Fördermittel der Länder für Krankenhäuser sind 1991 bis 2017 real um rund 36 % gesunken (SVR-Gutachten 2018/19).",
+      "alltag": "Meine Klinik hat veraltete Gebäude und Geräte, weil das Land seit Jahrzehnten weniger Geld dafür gibt.",
+      "quelle_url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/jg201819/jg2018_08_gesundheit.pdf#page=33",
+      "ebene": "land",
+      "schlagwoerter": ["veraltet", "gebaeude", "geraete", "sanierung", "investitionen"]
+    },
+    {
+      "id": 4602,
+      "beschreibung": "Krankenhäuser erlösen überwiegend je Behandlungsfall: Der DRG-Anteil liegt bei 74 bis 90 % der Krankenhausvergütung (SVR-Gutachten 2018/19).",
+      "alltag": "Meine Klinik wird vor allem für einzelne Behandlungen bezahlt, nicht für Bereitschaft, die sie vorhält.",
+      "quelle_url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/jg201819/jg2018_08_gesundheit.pdf#page=32",
+      "ebene": "bund",
+      "schlagwoerter": ["fallzahl", "verguetung", "bereitschaft", "bezahlt", "vorhaltung"]
+    },
+    {
+      "id": 4603,
+      "beschreibung": "Das Nebeneinander von Überkapazitäten insgesamt und zu geringen Investitionen je Einrichtung deutet auf eine nicht bedarfsgerechte Krankenhausplanung der Länder hin (SVR-Gutachten 2018/19).",
+      "alltag": "Die Krankenhausplanung in meinem Land passt nicht zum Bedarf, und meine Klinik ist oft schlecht ausgestattet.",
+      "quelle_url": "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/jg201819/jg2018_08_gesundheit.pdf#page=29",
+      "ebene": "land",
+      "schlagwoerter": ["planung", "doppelt", "angebot", "ausstattung", "region"]
+    },
+    {
+      "id": 4604,
+      "beschreibung": "Fertigungsprobleme machten laut EU-Rechnungshof 2025 die Hälfte der Ursachen gemeldeter Engpässe aus (24 EWR-Länder, 2022/2023).",
+      "alltag": "Mein Medikament fehlt, weil bei der Herstellung Probleme auftreten, etwa Qualitätsmängel, und die Lieferung stockt.",
+      "quelle_url": "https://www.eca.europa.eu/ECAPublications/SR-2025-19/SR-2025-19_EN.pdf#page=30",
+      "ebene": "bund",
+      "schlagwoerter": ["herstellung", "qualitaetsmaengel", "charge", "fabrik", "pannen"]
+    },
+    {
+      "id": 4605,
+      "beschreibung": "Der Einkauf von Arzneimitteln ist überwiegend auf den Preis ausgerichtet; das fördert Auslagerung und Konzentration der Hersteller (EU-Rechnungshof 2025, S. 8).",
+      "alltag": "Mein Medikament fehlt, weil beim Einkauf nur der Preis zählt und immer weniger Hersteller übrig bleiben.",
+      "quelle_url": "https://www.eca.europa.eu/ECAPublications/SR-2025-19/SR-2025-19_EN.pdf#page=8",
+      "ebene": "bund",
+      "schlagwoerter": ["preis", "einkauf", "hersteller", "billig", "ausland"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-27",
+    "art": "ki"
+  }
+}
