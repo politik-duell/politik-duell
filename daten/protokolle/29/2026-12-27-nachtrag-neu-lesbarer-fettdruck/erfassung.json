@@ -1,0 +1,146 @@
+{
+  "thema_id": 29,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "2901": [
+        "Begegnung und Gemeinschaft vor Ort stärken"
+      ],
+      "2902": [
+        "Soziale Einbindung unabhängig vom Einkommen"
+      ],
+      "2903": [
+        "Aufklärung und Prävention psychischer Gesundheit"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Verpflichtendes Gesellschaftsjahr für junge Menschen, perspektivisch",
+          "ursachen_ids": [
+            2902
+          ],
+          "zitat": "Wir setzen perspektivisch auf ein verpflichtendes Gesellschaftsjahr. Das eröffnet jungen Menschen Chancen und schafft ein neues Wir-Gefühl.",
+          "seite": 8
+        },
+        {
+          "beschreibung": "Erhöhung der Ehrenamts- und Übungsleiterpauschale",
+          "ursachen_ids": [
+            2902
+          ],
+          "zitat": "Wir entlasten Sportvereine und Menschen, die sich für andere engagieren. Die Ehrenamts- und die Übungsleiterpauschale erhöhen wir spürbar.",
+          "seite": 8
+        },
+        {
+          "beschreibung": "Vereinspaket für das Ehrenamt, das Bürokratie, Datenschutz und Haftungsfragen angeht",
+          "ursachen_ids": [
+            2902
+          ],
+          "zitat": "Freiwilliges Engagement stärken. Wir setzen ein Vereinspaket für unser Ehrenamt um, mit dem wir Bürokratie, Datenschutz und Haftungsfragen angehen.",
+          "seite": 57
+        },
+        {
+          "beschreibung": "Präventionsangebote in allen Lebensbereichen verbessern, Gesundheitskompetenz stärken",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            2903
+          ],
+          "zitat": "Prävention in den Mittelpunkt stellen. Große Chancen sehen wir in der Verhinderung gängiger Volkskrankheiten. Wir wollen Präventionsangebote in allen Lebensbereichen verbessern und die Menschen in ihrer Eigenverantwortung und Gesundheitskompetenz stärken.",
+          "seite": 70
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 2901,
+          "seiten": [
+            63
+          ],
+          "grund": "Einsamkeit bekämpfen (S. 63): Unterstützung bestehender Netzwerke ist bereits erfasst; sonst keine Maßnahme zu Begegnung und Gemeinschaft vor Ort."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "2901": {
+      "Begegnung und Gemeinschaft vor Ort stärken": [
+        "einsamkeit",
+        "begegnungsstätten",
+        "mehrgenerationenhaus",
+        "nachbarschaftshilfe",
+        "besuchsdienst",
+        "seniorentreff",
+        "strategie gegen einsamkeit",
+        "gemeinschaftsangebote"
+      ]
+    },
+    "2902": {
+      "Soziale Einbindung unabhängig vom Einkommen": [
+        "ehrenamt",
+        "freiwilligendienst",
+        "bürgerschaftliches engagement",
+        "soziale einbindung",
+        "generationenübergreifend"
+      ]
+    },
+    "2903": {
+      "Aufklärung und Prävention psychischer Gesundheit": [
+        "psychische gesundheit",
+        "mental health",
+        "gesundheitskompetenz",
+        "aufklärung psychische erkrankungen",
+        "schulpsychologen",
+        "prävention psychischer erkrankungen",
+        "resilienz"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "15c07a109f7b4faa4d957d08866c121377e8364b6478ee5a335db9a86e4b4d6b",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "2901": {
+            "Begegnung und Gemeinschaft vor Ort stärken": {
+              "einsamkeit": 1,
+              "begegnungsstätten": 0,
+              "mehrgenerationenhaus": 0,
+              "nachbarschaftshilfe": 1,
+              "besuchsdienst": 0,
+              "seniorentreff": 0,
+              "strategie gegen einsamkeit": 0,
+              "gemeinschaftsangebote": 0
+            }
+          },
+          "2902": {
+            "Soziale Einbindung unabhängig vom Einkommen": {
+              "ehrenamt": 7,
+              "freiwilligendienst": 2,
+              "bürgerschaftliches engagement": 0,
+              "soziale einbindung": 0,
+              "generationenübergreifend": 0
+            }
+          },
+          "2903": {
+            "Aufklärung und Prävention psychischer Gesundheit": {
+              "psychische gesundheit": 0,
+              "mental health": 0,
+              "gesundheitskompetenz": 1,
+              "aufklärung psychische erkrankungen": 0,
+              "schulpsychologen": 0,
+              "prävention psychischer erkrankungen": 0,
+              "resilienz": 7
+            }
+          },
+          "2904": {},
+          "2905": {}
+        }
+      }
+    ]
+  }
+}

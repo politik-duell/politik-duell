@@ -1,0 +1,97 @@
+{
+  "thema_id": 30,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "3005": [
+        "Angebot und Handel zurückdrängen",
+        "Risikominderung und Qualitätskontrolle"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Europol zu einer Zentralstelle mit gemeinsamem Daten- und Informationshaus ausbauen, unter anderem gegen Drogenkriminalität",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            3005
+          ],
+          "zitat": "Wir drängen darauf, dass die Staaten Europas auf dem Feld der inneren Sicherheit noch enger zusammenrücken. […] Europol muss so weiterentwickelt und ausgestattet werden, dass es eine Zentralstelle für Europa wird und ein gemeinsames Daten- und Informationshaus für die nationalen Sicherheitsbehörden bereitstellt – im Kampf gegen Organisierte Kriminalität, insbesondere Drogen- und Schleuserkriminalität, Cyberkriminalität und Terrorismus.",
+          "seite": 47
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 3005,
+          "seiten": [
+            4,
+            6,
+            39,
+            46
+          ],
+          "grund": "Cannabis-Gesetz abschaffen und Legalisierung zurücknehmen (S. 6, 39) bereits erfasst; Lieferketten (S. 4) und Zollpolizei für Finanzkriminalität (S. 46) betreffen keine illegalen Drogen."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "3005": {
+      "Angebot und Handel zurückdrängen": [
+        "drogenhandel",
+        "drogenkriminalität",
+        "betäubungsmittelgesetz",
+        "lieferketten",
+        "bekämpfung des drogenhandels",
+        "drogenschmuggel"
+      ],
+      "Risikominderung und Qualitätskontrolle": [
+        "drug-checking",
+        "drugchecking",
+        "schadensminderung",
+        "konsumräume",
+        "legalisierung",
+        "cannabis",
+        "kontrollierte abgabe"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "989e8187326a5b6bcb6d811f58d8d6f401a7c419083271ca4740f4961b8414ea",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "3001": {},
+          "3002": {},
+          "3003": {},
+          "3004": {},
+          "3005": {
+            "Angebot und Handel zurückdrängen": {
+              "drogenhandel": 0,
+              "drogenkriminalität": 0,
+              "betäubungsmittelgesetz": 0,
+              "lieferketten": 5,
+              "bekämpfung des drogenhandels": 0,
+              "drogenschmuggel": 0
+            },
+            "Risikominderung und Qualitätskontrolle": {
+              "drug-checking": 0,
+              "drugchecking": 0,
+              "schadensminderung": 0,
+              "konsumräume": 0,
+              "legalisierung": 1,
+              "cannabis": 2,
+              "kontrollierte abgabe": 0
+            }
+          },
+          "3006": {}
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "partei_id": 11,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Festhalten an der Option Kernenergie mit Forschung zu neuen Reaktorgenerationen und Fusion",
+      "ursachen_ids": [1801],
+      "buendel": "Kernenergie",
+      "zitat": "Wir halten an der Option Kernenergie fest. Dabei setzen wir auf die Forschung zu Kernenergie der vierten und fünften Generation, Small Modular Reactors und Fusionskraftwerken.",
+      "seite": 4
+    },
+    {
+      "beschreibung": "Ausbau von Netzen, Speichern und erneuerbaren Energien",
+      "ursachen_ids": [1801],
+      "buendel": "Ausbau erneuerbarer Stromerzeugung",
+      "zitat": "Wir bauen Netze, Speicher und alle Erneuerbaren aus und setzen auf Bezahlbarkeit und Versorgungssicherheit.",
+      "seite": 4
+    },
+    {
+      "beschreibung": "Förderung technologieoffener, emissionsarmer Wärmelösungen",
+      "ursachen_ids": [1801],
+      "zitat": "Wir fördern technologieoffen emissionsarme Wärmelösungen.",
+      "seite": 4
+    },
+    {
+      "beschreibung": "Pioniermärkte mit Quoten für klimaneutrales Gas, Heizöl und Stahl",
+      "ursachen_ids": [1801],
+      "zitat": "Wir setzen auf Pioniermärkte, mit denen über Quoten für Grüngas im Gasnetz, Grün-Heizöl oder beispielsweise klimaneutralen Stahl ein effizienter Markthochlauf gelingen kann.",
+      "seite": 22
+    },
+    {
+      "beschreibung": "Ausbau der Wasserstoff-Infrastruktur und Planungssicherheit",
+      "ursachen_ids": [1801],
+      "buendel": "Industrie und Wasserstoff",
+      "zitat": "Wasserstoff zum Erfolg führen. Dazu schaffen wir Planungssicherheit und die notwendige Infrastruktur.",
+      "seite": 23
+    },
+    {
+      "beschreibung": "Unterstützung anderer Länder beim Klimaschutz durch Technologie- und Wissenstransfer",
+      "ursachen_ids": [1801],
+      "buendel": "Klimaziele, Klimaschutzgesetz und internationale Abkommen",
+      "zitat": "Wir unterstützen andere Länder beim Klimaschutz. Dabei setzen wir auf Technologie- und Wissenstransfer mit Innovationen „Made in Germany“.",
+      "seite": 23
+    },
+    {
+      "beschreibung": "Schnellere steuerliche Absetzung von Investitionen in Klimatechnologien und Energieeffizienz",
+      "ursachen_ids": [1801],
+      "zitat": "Für mehr Klimaeffizienz. Investitionen in Klimatechnologien und Energieeffizienz sollen künftig steuerlich deutlich schneller und besser abgesetzt werden können.",
+      "seite": 24
+    },
+    {
+      "beschreibung": "Klimabonus als sozialer Ausgleich für Verbraucher und Unternehmen",
+      "ursachen_ids": [],
+      "ursachen_offen": [1801],
+      "zitat": "Um Verbraucher und Unternehmen schnell und effizient mit einem sozialen Ausgleich zu entlasten, schaffen wir einen Klimabonus.",
+      "seite": 24
+    },
+    {
+      "beschreibung": "Entschlackung des Bauordnungs- und Raumordnungsrechts und Abbau von Vorschriften",
+      "ursachen_ids": [1804],
+      "buendel": "Bauordnung und Genehmigungen vereinfachen",
+      "zitat": "Wir machen Bauen bezahlbar. Dazu entschlacken wir das Bauordnungs- und Raumordnungsrecht grundlegend und reduzieren die Vorschriften spürbar und verantwortungsbewusst.",
+      "seite": 10
+    },
+    {
+      "beschreibung": "Mehr Bauland durch Innenverdichtung, Neubaugebiete und Aufstockung",
+      "ursachen_ids": [1804],
+      "buendel": "Bauland ausweisen, Bauen nicht verteuern",
+      "zitat": "Schnell für mehr Bauland sorgen. Für mehr Neubau braucht es auch mehr Bauland – gerade in den Metropolen und Wachstumsregionen.",
+      "seite": 73
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 1806,
+      "seiten": [9, 25, 30, 69],
+      "grund": "Pflichtversicherung für Elementarschäden (S. 25) ist schon erfasst. Sonst nur Bekenntnisse zu Eigenverantwortung und Prävention ohne Versicherungsbezug (S. 9, 30, 69)."
+    },
+    {
+      "ursache": 1805,
+      "seiten": [25, 42],
+      "grund": "Küsten- und Hochwasserschutz (S. 25) schon erfasst. Zivil- und Katastrophenschutz (S. 42) ohne Hochwasserschutzmaßnahme, Ausstattung nur allgemein (R8)."
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 1801, "name": "Förderung emissionsarmer Wärme", "seite": 4 },
+    { "ursache": 1801, "name": "Quoten und Pioniermärkte für klimaneutrale Produkte", "seite": 22 },
+    { "ursache": 1801, "name": "Steuerliche Absetzung von Klimatechnologien", "seite": 24 },
+    { "ursache": 1801, "name": "Klimabonus", "seite": 24 }
+  ]
+}
+
+--- Protokoll (Teilauftrag 2, Thema 18 Hitze und Unwetter, Lösungsweg Fettdruck) ---
+
+Gelesen: Inhaltsverzeichnis; Fettdruck-Zeilen der Beschränkung für S. 4, 9, 10, 15, 21–26, 37, 42, 73, 80; Textdatei S. 4, 10, 22–25, 37, 42, 73.
+
+Nicht erfasst:
+- S. 4 und S. 22 (Emissionshandel): gleichartig zur bereits erfassten CO₂-Bepreisung (S. 24), Bündel belegt.
+- S. 4 (Stromsteuer und Netzentgelte senken): kein Klimaschutzinstrument (1801 nicht betroffen).
+- S. 4, S. 22 (Prüfauftrag zur Wiederaufnahme der Kernkraftwerke): nur Prüfung.
+- S. 10 (energetische Sanierung von der Erbschafts- und Schenkungsteuer abzugsfähig): gleicher Hebel wie die steuerliche Absetzung (S. 24), dort erfasst.
+- S. 23 (breite Energieforschung: Brennstoffzelle, Geothermie, Fusion): Forschung für Kernenergie schon bei S. 4 erfasst; allgemeine Forschung ohne eigene Maßnahme.
+- S. 24 (Klimaanpassung als Grundvoraussetzung, naturbasierte Lösungen): Bekenntnis, keine konkrete Maßnahme.
+- S. 24 (Klimaschutz vor Ort, Finanzierung klären): Finanzierungszusage ohne Zweck (R10).
+- S. 25 (Ökosystemleistungen, Naturschutz auf Zeit) und S. 37 (klimastabile Wälder): gehören zum Bündel „Natürliche Kohlenstoffspeicher“, das die Moorvernässung bereits belegt; nicht getrennt erfasst.
+- S. 26 (Wasser als höchstes Gut, Trockenheit): Bewusstseinsbildung und Gewässerzustand ohne Maßnahme zu Hitze oder Hochwasser.
+- S. 42 (Pakt für den Bevölkerungsschutz, Krisenkompetenz): Katastrophenschutz ohne Hochwasserschutzbezug (R8).
+- S. 73 (Baukostenmoratorium, Genehmigungsbeschleunigung): gleichartig zur Bauordnung (S. 10), Bündel dort belegt.
+- S. 73 (dauerhaftes Bauen, einfaches Bauen): gleichartig zur Bauordnung (S. 10).
+- S. 73 (Wohnungsbauförderung und Sonderabschreibung): Neubauförderung ohne Flächen- oder Versiegelungsbezug.
+- S. 80 (Planungs- und Genehmigungsverfahren beschleunigen): allgemein, nicht auf Bau oder Fläche bezogen.
+
+Richtungen ohne Maßnahme: 1806 (Versicherung) nur bereits erfasst; 1805 (Hochwasser) ohne neue Maßnahme.
+Grenzfälle: Klimabonus (S. 24) als offene Zuordnung zu 1801. Bündel „Bauland ausweisen“ wie im Auftrag der Ursache 1804 zugeordnet, obwohl die Richtung dem Flächenschutz entgegensteht; Bewertung entscheidet.
+Seiten ohne Text: keine Rolle.

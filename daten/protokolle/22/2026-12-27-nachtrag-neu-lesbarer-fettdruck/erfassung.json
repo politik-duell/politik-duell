@@ -1,0 +1,212 @@
+{
+  "thema_id": 22,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "2203": [
+        "Teilhabe und Gerechtigkeit stärken"
+      ],
+      "2204": [
+        "Werte und Verfassungstreue betonen"
+      ],
+      "2205": [
+        "Meinungsfreiheit und Bevormundung",
+        "Dialog und Streitkultur fördern"
+      ],
+      "2206": [
+        "Zusammenhalt und Respekt stärken",
+        "Toleranz und Offenheit für Gegenpositionen"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Verpflichtende Integrationsvereinbarungen mit klarem Bekenntnis zu den Werten",
+          "ursachen_ids": [
+            2204
+          ],
+          "buendel": "Werte und Verfassungstreue betonen",
+          "zitat": "Wir führen verpflichtende Integrationsvereinbarungen ein. Für ein klares Bekenntnis zu unseren Werten!",
+          "seite": 8
+        },
+        {
+          "beschreibung": "Breites Angebot an Deutsch- und Integrationskursen für bessere Startchancen",
+          "ursachen_ids": [
+            2203
+          ],
+          "buendel": "Teilhabe und Gerechtigkeit stärken",
+          "zitat": "Wir schaffen bessere Startchancen durch ein breites Angebot an Deutsch- und Integrationskursen.",
+          "seite": 8
+        },
+        {
+          "beschreibung": "Vorwürfe gegen Sicherheitsbehörden durch Staatsanwaltschaften und Gerichte aufklären lassen",
+          "ursachen_ids": [
+            2203
+          ],
+          "buendel": "Vertrauen in Institutionen und Rechtsstaat stärken",
+          "zitat": "Vertrauen in unsere Sicherheitsbehörden. Wo es Vorwürfe gegen sie gibt, müssen diese durch Staatsanwaltschaften und Gerichte aufgeklärt werden.",
+          "seite": 40
+        },
+        {
+          "beschreibung": "Erhöhung der Ehrenamts- und Übungsleiterpauschale",
+          "ursachen_ids": [
+            2206
+          ],
+          "buendel": "Zusammenhalt und Respekt stärken",
+          "zitat": "Wir entlasten Sportvereine und Menschen, die sich für andere engagieren. Die Ehrenamts- und die Übungsleiterpauschale erhöhen wir spürbar.",
+          "seite": 8
+        },
+        {
+          "beschreibung": "Umfassendes Paket gegen Altersdiskriminierung mit Aufklärung und altersfreundlicher Arbeit",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            2206
+          ],
+          "zitat": "Seniorenpolitik als Querschnittsaufgabe: Nein zu Altersdiskriminierung! Wir wollen ein Deutschland, in dem alle Generationen gleichberechtigt und respektvoll zusammenleben. Wir bringen daher ein umfassendes Paket zur Bekämpfung von Altersdiskriminierung auf den Weg.",
+          "seite": 63
+        }
+      ],
+      "neue_buendel": [
+        {
+          "ursache": 2206,
+          "name": "Paket gegen Altersdiskriminierung",
+          "seite": 63
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 2205,
+          "seiten": [
+            46,
+            57,
+            58
+          ],
+          "grund": "Dialog und Streitkultur: S. 46 und S. 57 bereits erfasst oder nur Bekenntnis; S. 58 nur Gendersprache (dort erfasst)."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "2203": {
+      "Teilhabe und Gerechtigkeit stärken": [
+        "teilhabe",
+        "gleichwertige lebensverhältnisse",
+        "soziale gerechtigkeit",
+        "abgehängt",
+        "vertrauen in die politik"
+      ]
+    },
+    "2204": {
+      "Werte und Verfassungstreue betonen": [
+        "grundgesetz",
+        "verfassungstreue",
+        "wehrhafte demokratie",
+        "rechtsstaatlichkeit",
+        "werte vermitteln",
+        "leitkultur"
+      ]
+    },
+    "2205": {
+      "Meinungsfreiheit und Bevormundung": [
+        "meinungsfreiheit",
+        "bevormundung",
+        "cancel culture",
+        "sprechverbote",
+        "meinungskorridor",
+        "debattenkultur"
+      ],
+      "Dialog und Streitkultur fördern": [
+        "streitkultur",
+        "dialog",
+        "gesprächsformate",
+        "miteinander reden",
+        "bürgerdialog",
+        "diskurs"
+      ]
+    },
+    "2206": {
+      "Zusammenhalt und Respekt stärken": [
+        "gesellschaftlicher zusammenhalt",
+        "respekt",
+        "spaltung überwinden",
+        "polarisierung"
+      ],
+      "Toleranz und Offenheit für Gegenpositionen": [
+        "toleranz",
+        "pluralismus",
+        "meinungsvielfalt",
+        "andere meinungen",
+        "kontroverse"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "03fde942372ad2d202cdf6e55205de52990016bc9168add0a2099e80612f2c91",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "2201": {},
+          "2202": {},
+          "2203": {
+            "Teilhabe und Gerechtigkeit stärken": {
+              "teilhabe": 7,
+              "gleichwertige lebensverhältnisse": 5,
+              "soziale gerechtigkeit": 0,
+              "abgehängt": 0,
+              "vertrauen in die politik": 0
+            }
+          },
+          "2204": {
+            "Werte und Verfassungstreue betonen": {
+              "grundgesetz": 6,
+              "verfassungstreue": 0,
+              "wehrhafte demokratie": 0,
+              "rechtsstaatlichkeit": 3,
+              "werte vermitteln": 0,
+              "leitkultur": 6
+            }
+          },
+          "2205": {
+            "Meinungsfreiheit und Bevormundung": {
+              "meinungsfreiheit": 0,
+              "bevormundung": 1,
+              "cancel culture": 0,
+              "sprechverbote": 0,
+              "meinungskorridor": 0,
+              "debattenkultur": 0
+            },
+            "Dialog und Streitkultur fördern": {
+              "streitkultur": 0,
+              "dialog": 5,
+              "gesprächsformate": 0,
+              "miteinander reden": 0,
+              "bürgerdialog": 0,
+              "diskurs": 0
+            }
+          },
+          "2206": {
+            "Zusammenhalt und Respekt stärken": {
+              "gesellschaftlicher zusammenhalt": 0,
+              "respekt": 9,
+              "spaltung überwinden": 0,
+              "polarisierung": 0
+            },
+            "Toleranz und Offenheit für Gegenpositionen": {
+              "toleranz": 6,
+              "pluralismus": 0,
+              "meinungsvielfalt": 1,
+              "andere meinungen": 0,
+              "kontroverse": 0
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -60,7 +60,8 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (8702, 31, 16, null, 'Studierendenwerke so finanzieren, dass sie Semesterbeiträge, Mensapreise und Wohnkosten senken können', '{3102}', 8670, 1, 2, null, 'Kann Mensapreise, Beiträge und Wohnkosten senken; der Effekt je Person ist klein und hängt von der Ausgestaltung ab. Hochschulen sind Ländersache, der Bund kann nur über einen Pakt mitfinanzieren.', 'https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=40', null, 'offen', '2026-10-10', false, true, 'blind', null),
   (8703, 31, 16, null, 'Studentische Beschäftigte tarifvertraglich absichern', '{3102}', null, 1, 1, null, 'Bessere Bezahlung studentischer Hilfskräfte senkt die nötige Arbeitszeit für einen Teil der Jobbenden; Tarifverträge schließen aber Länder und Tarifparteien, der Bund kann das kaum durchsetzen.', 'https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=41', null, 'offen', '2026-10-10', false, true, 'blind', null),
   (8704, 31, 17, null, 'BAföG reformieren, damit das Studium auskömmlich finanziert ist.', '{3102}', null, 2, 2, null, 'Eine auskömmliche Förderung setzt direkt am Zwang zur Erwerbsarbeit an, Zuschüsse stärken nachweislich den Abschluss; Höhe und Finanzierung bleiben aber unbestimmt.', 'https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=25', 'https://www.aeaweb.org/doi/10.1257/app.20180100', 'belegt', '2026-10-10', false, true, 'blind', null),
-  (8705, 31, 17, null, 'Hochschulsozialpakt für gute soziale Infrastruktur an den Hochschulen.', '{3102}', 8670, 1, 2, null, 'Kann Mensapreise, Beiträge und Wohnkosten senken; der Effekt je Person ist klein und hängt von der Ausgestaltung ab. Hochschulen sind Ländersache, der Bund kann nur über einen Pakt mitfinanzieren.', 'https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=25', null, 'offen', '2026-10-10', false, true, 'blind', null);
+  (8705, 31, 17, null, 'Hochschulsozialpakt für gute soziale Infrastruktur an den Hochschulen.', '{3102}', 8670, 1, 2, null, 'Kann Mensapreise, Beiträge und Wohnkosten senken; der Effekt je Person ist klein und hängt von der Ausgestaltung ab. Hochschulen sind Ländersache, der Bund kann nur über einen Pakt mitfinanzieren.', 'https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=25', null, 'offen', '2026-10-10', false, true, 'blind', null),
+  (11170, 31, 11, null, 'Stipendiensätze anheben, Stipendien in Art und Umfang ausbauen und möglichst unbürokratisch vergeben', '{3102}', null, 1, 3, null, 'Höhere und mehr Stipendien entlasten Geförderte, der Bund finanziert sie bereits mit. Sie erreichen aber nur wenige (Deutschlandstipendium: rund 1 % der Studierenden) und richten sich nach Begabung statt nach Bedarf; die Wirkung in Deutschland ist kaum untersucht.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=68', 'https://www.destatis.de/DE/Presse/Pressemitteilungen/2023/05/PD23_194_21.html', 'offen', '2026-12-27', false, true, 'blind', null);
 
 select setval(pg_get_serial_sequence('public.massnahmen', 'id'), (select max(id) from public.massnahmen));
 
@@ -89,10 +90,11 @@ insert into public.pruef_einheiten (id, thema_id) values
   (8699, 31),
   (8700, 31),
   (8703, 31),
-  (8704, 31);
+  (8704, 31),
+  (11170, 31);
 
 insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand, ki_entwurf, durchsucht_fuer) values
-  (31, 11, null, 'massnahmen', null, '2026-10-10', true, '{3101,3102}'),
+  (31, 11, null, 'massnahmen', null, '2026-12-27', true, '{3101,3102}'),
   (31, 12, null, 'massnahmen', null, '2026-10-10', true, '{3101,3102}'),
   (31, 13, null, 'massnahmen', null, '2026-10-10', true, '{3101,3102}'),
   (31, 14, null, 'massnahmen', null, '2026-10-10', true, '{3101,3102}'),

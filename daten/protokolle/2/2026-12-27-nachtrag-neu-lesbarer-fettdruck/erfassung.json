@@ -1,0 +1,145 @@
+{
+  "thema_id": 2,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "201": [
+        "Bauland mobilisieren, Leerstand aktivieren, Nachverdichtung"
+      ],
+      "203": [
+        "Baukosten und Bauvorschriften senken"
+      ],
+      "205": [
+        "Regionen stärken, Zuzug verteilen"
+      ],
+      "206": [
+        "Wohngeld statt Objektförderung"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Bauvorschriften lockern: dauerhaftes Bauen auch dort erlauben, wo bisher nur vereinfachtes Bauen nach Sonderregeln galt; einfaches und innovatives Bauen",
+          "ursachen_ids": [
+            203
+          ],
+          "zitat": "Mehr Pragmatismus. Wir erlauben dauerhaftes Bauen auch dort, wo bisher nur vereinfachtes Bauen nach Sonderregelungen erlaubt war. Zudem setzen wir auf einfaches und innovatives Bauen.",
+          "seite": 73
+        },
+        {
+          "beschreibung": "Bauordnungs- und Raumordnungsrecht entschlacken und Vorschriften spürbar reduzieren",
+          "ursachen_ids": [
+            203
+          ],
+          "zitat": "Wir machen Bauen bezahlbar. Dazu entschlacken wir das Bauordnungs- und Raumordnungsrecht grundlegend und reduzieren die Vorschriften spürbar und verantwortungsbewusst.",
+          "seite": 10
+        },
+        {
+          "beschreibung": "Stadt- und Dorfentwicklung, um gleichwertige Lebensverhältnisse in Stadt und Land zu erreichen",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            205
+          ],
+          "zitat": "In Stadt und Land gut leben. Wir wollen gleichwertige Lebensverhältnisse. Das unterstützen wir durch kluge Stadt- und Dorfentwicklung.",
+          "seite": 76
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 201,
+          "seiten": [
+            10,
+            73,
+            80
+          ],
+          "grund": "Bauland, Aufstockung und Verdichtung bereits erfasst (S. 73); Leerstand und Nachverdichtung nicht genannt. Förderung (Sonderabschreibung, Eigentumsförderung) und Genehmigungsbeschleunigung (S. 80) nicht Teil der Lösungsrichtung."
+        },
+        {
+          "ursache": 206,
+          "seiten": [
+            10,
+            73
+          ],
+          "grund": "Wohngeld-Zusage bereits erfasst; keine Umstellung von Objektförderung auf Wohngeld gefunden."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "201": {
+      "Bauland mobilisieren, Leerstand aktivieren, Nachverdichtung": [
+        "bauland",
+        "leerstand",
+        "nachverdicht",
+        "aufstockung"
+      ]
+    },
+    "203": {
+      "Baukosten und Bauvorschriften senken": [
+        "baukosten",
+        "bauvorschrift",
+        "baustandard",
+        "gebäudetyp"
+      ]
+    },
+    "205": {
+      "Regionen stärken, Zuzug verteilen": [
+        "ländliche räume",
+        "ländlicher raum",
+        "strukturschwach"
+      ]
+    },
+    "206": {
+      "Wohngeld statt Objektförderung": [
+        "wohngeld",
+        "subjektförder"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "f9f8c2915a8a1ddddaa83460b12ce6acf279cf094531dd29db90a3a0fd0ec3da",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "201": {
+            "Bauland mobilisieren, Leerstand aktivieren, Nachverdichtung": {
+              "bauland": 4,
+              "leerstand": 0,
+              "nachverdicht": 0,
+              "aufstockung": 1
+            }
+          },
+          "202": {},
+          "203": {
+            "Baukosten und Bauvorschriften senken": {
+              "baukosten": 5,
+              "bauvorschrift": 0,
+              "baustandard": 0,
+              "gebäudetyp": 1
+            }
+          },
+          "204": {},
+          "205": {
+            "Regionen stärken, Zuzug verteilen": {
+              "ländliche räume": 1,
+              "ländlicher raum": 0,
+              "strukturschwach": 0
+            }
+          },
+          "206": {
+            "Wohngeld statt Objektförderung": {
+              "wohngeld": 2,
+              "subjektförder": 0
+            }
+          }
+        }
+      }
+    ]
+  }
+}

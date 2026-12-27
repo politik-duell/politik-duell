@@ -387,7 +387,9 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (9940, 24, 17, 'ST', 'Landesinvestitionsprogramme auflegen und den Kommunalfinanzausgleich stärken', '{2404}', 9599, 2, 2, null, 'Mehr und verlässlichere Zuweisungen setzen direkt an der knappen Finanzlage an, die laut Umfragen Investitionen bremst. Das belastet aber den Landeshaushalt und hängt von der Höhe ab.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=19', 'https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_855680.html', 'belegt', '2026-10-11', false, true, 'blind', null),
   (9941, 24, 17, 'ST', 'Vollständige Entschuldung der Kommunen durch Bund und Land', '{2404}', 9613, 2, 1, null, 'Ein Schuldenschnitt würde den Kommunen große Spielräume verschaffen. Das Land kann ihn nicht allein umsetzen, die Finanzierung durch den Bund ist offen.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=19', null, 'offen', '2026-10-11', false, true, 'blind', null),
   (9942, 24, 17, 'ST', 'Planungs- und Umsetzungskapazitäten in Verwaltung und Kommunen dauerhaft ausbauen', '{2404}', 9607, 2, 2, null, 'Unterbesetzte Bauämter gelten laut Kommunalumfragen als zentrales Hemmnis für Investitionen. Mehr Personal setzt daran an, ist auf dem Arbeitsmarkt aber schwer zu gewinnen.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=19', 'https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_855680.html', 'belegt', '2026-10-11', false, true, 'blind', null),
-  (9943, 24, 17, 'ST', 'Landeseinheitliche Softwarelösungen, Bürokratieabbau und serviceorientierte Landesverwaltung gegenüber den Kommunen', '{2404}', 9605, 1, 2, null, 'Digitale Verfahren können Personalmangel in Verwaltungen teilweise ausgleichen. Die Umsetzung dauert erfahrungsgemäß lange, und die Wirkung ist kaum gemessen.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=76', null, 'offen', '2026-10-11', false, true, 'blind', null);
+  (9943, 24, 17, 'ST', 'Landeseinheitliche Softwarelösungen, Bürokratieabbau und serviceorientierte Landesverwaltung gegenüber den Kommunen', '{2404}', 9605, 1, 2, null, 'Digitale Verfahren können Personalmangel in Verwaltungen teilweise ausgleichen. Die Umsetzung dauert erfahrungsgemäß lange, und die Wirkung ist kaum gemessen.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=76', null, 'offen', '2026-10-11', false, true, 'blind', null),
+  (11163, 24, 11, null, 'Planungs- und Genehmigungsverfahren beschleunigen, unter anderem mit Genehmigungsfiktion', '{2404}', 9632, 1, 3, null, 'Schnellere Verfahren entlasten Behörden und Kommunen bei Bauprojekten. Wirkungsstudien zur Genehmigungsfiktion fehlen, und an der Finanzlage der Kommunen ändert sich wenig.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=80', null, 'offen', '2026-12-27', false, true, 'blind', null),
+  (11165, 24, 11, null, 'Verwaltungen mehr Ermessen geben, Gesetze am Regelfall ausrichten, Experimentierklauseln einführen', '{2404}', null, 1, 2, null, 'Mehr Ermessen kann Verwaltungen entlasten. Kommunale Experimente in Nordeuropa brachten viele Ideen, aber wenig Wissen über Wirkungen. An der Finanzlage ändert sich wenig, und viele Gesetze anzupassen dauert Jahre.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=79', 'https://vive.dk/en/publications/turning-innovation-into-evidence-based-policies-lessons-learned-from-free-commune-experiments-4xkqr6xr', 'offen', '2026-12-27', false, true, 'blind', null);
 
 select setval(pg_get_serial_sequence('public.massnahmen', 'id'), (select max(id) from public.massnahmen));
 
@@ -501,10 +503,11 @@ insert into public.pruef_einheiten (id, thema_id) values
   (9915, 24),
   (9929, 24),
   (9933, 24),
-  (9935, 24);
+  (9935, 24),
+  (11165, 24);
 
 insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand, ki_entwurf, durchsucht_fuer) values
-  (24, 11, null, 'massnahmen', null, '2026-10-11', true, '{2401,2402,2403,2404}'),
+  (24, 11, null, 'massnahmen', null, '2026-12-27', true, '{2401,2402,2403,2404}'),
   (24, 11, 'BE', 'massnahmen', null, '2026-10-11', true, '{2401,2402,2404}'),
   (24, 11, 'MV', 'massnahmen', null, '2026-10-11', true, '{2401,2402,2404}'),
   (24, 11, 'ST', 'massnahmen', null, '2026-10-11', true, '{2401,2402,2404}'),

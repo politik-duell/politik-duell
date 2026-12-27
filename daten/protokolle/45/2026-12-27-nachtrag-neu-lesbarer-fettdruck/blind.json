@@ -1,0 +1,246 @@
+{
+  "pruefsumme": "33104f865416e09d878bda8c4bb402310781cf618ba9340c27d94be1e0ee9584",
+  "thema": {
+    "id": 45,
+    "name": "Klimaschutz",
+    "ziel": "Die Emissionen sinken so schnell, dass die Klimaziele erreichbar bleiben und die Erderwärmung begrenzt wird."
+  },
+  "ursachen": [
+    {
+      "id": 4501,
+      "beschreibung": "Im Verkehr sinken die Emissionen nicht: 2025 lagen sie 2,1 Mio. t über dem Vorjahr, und der Expertenrat sieht den Verkehr für 2021 bis 2030 mit 60,8 Mio. t über seinem Budget.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4502,
+      "beschreibung": "Im Gebäudebereich sinken die Emissionen nicht: 2025 stiegen sie um 3,4 Mio. t, und der Expertenrat sieht das Gebäudebudget für 2021 bis 2030 um 23,0 Mio. t überschritten.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4503,
+      "beschreibung": "Die Emissionen der Landwirtschaft bleiben 2025 nahezu unverändert; Methan aus der Tierhaltung und Lachgas aus der Stickstoffdüngung machen den größten Teil aus.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4504,
+      "beschreibung": "Verfehlungen einzelner Sektoren gleichen Puffer anderer Sektoren im Gesamtbudget aus; nachsteuern muss die Regierung erst, wenn eine Überschreitung zweimal festgestellt ist.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        4501
+      ],
+      "text": "Zu 1 gehören die Treibhausgasemissionen des Verkehrs (Straße, Schiene, Luft, Schiff) und die Verfehlung im Verkehrssektor. Nicht dazu: Kosten von Tanken, Strom, E-Autos und Laden (Thema 15, Ursachen 1504, 1505); Bahn- und Busangebot (Thema 8). Treiber des Verkehrs (Fahrleistung, Güter, Flotte, Diesel) sind nicht gelesen und daher nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        4502
+      ],
+      "text": "Zu 2 gehören die Emissionen des Gebäudebereichs (Wärme, Gebäudebestand) und die Verfehlung im Gebäudesektor. Nicht dazu: Heizungsart, Heizkosten, Regeln, Wärmeplanung und Mieter (Ursachen 305, 1601 bis 1604). Treiber wie Sanierungstempo und Witterung nur als ursachen_offen, bis ERK Kapitel 10.3 gelesen ist."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        4503
+      ],
+      "text": "Zu 3 gehören die Treibhausgase der Landwirtschaft (Methan aus Tierhaltung, Lachgas aus Düngung). Nicht dazu: Landnutzung, Wald und Moore (LULUCF) und Lebensmittelpreise (Thema 11). Die Landwirtschaft liegt im Budget im Plus; die Ursache beschreibt das Tempo, nicht die Budgetverfehlung. Grenzfall Moorböden: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        4504
+      ],
+      "text": "Zu 4 gehören die Regeln, wie die Gesamtmenge und die Sektorbudgets verbindlich festgelegt, ausgeglichen und nachgesteuert werden (Klimaschutzgesetz, Gesamtbudget, Sektorausgleich, Nachsteuerung). Nicht dazu: einzelne Maßnahmen in Verkehr, Gebäuden oder Landwirtschaft (Ansatzpunkte in 1 bis 3 sowie 15, 16). Die Richtung der Lösung bleibt offen."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 10881,
+      "name": "Generelles Tempolimit auf Autobahnen einführen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Laut UBA spart Tempo 130 etwa 1,3-2,0 Mio. t, Tempo 120 mit 80 außerorts rund 6,6 Mio. t CO2-Äq. pro Jahr; per Gesetz sofort umsetzbar und kostengünstig, deckt aber nur einen Teil der Verkehrslücke.",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/themen/verkehr/nachhaltige-mobilitaet/tempolimit"
+    },
+    {
+      "id": 10882,
+      "name": "Generelles Tempolimit auf Autobahnen ablehnen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Hält den Status quo; die laut UBA mögliche Minderung von 1,3 bis 6,6 Mio. t CO2-Äq. pro Jahr bleibt ungenutzt, die Verkehrsemissionen sinken dadurch nicht.",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/themen/verkehr/nachhaltige-mobilitaet/tempolimit"
+    },
+    {
+      "id": 10883,
+      "name": "CO2-Preis und klimabezogene Abgaben im Verkehr senken oder abschaffen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Studien zeigen, dass CO2-Preise Emissionen auch bei niedrigen Preisen senken; ihr Abbau schwächt diesen Anreiz. Rechtlich national möglich, ab dem EU-Emissionshandel für Verkehr und Wärme aber begrenzt.",
+      "beleg_studie_url": "https://strathprints.strath.ac.uk/72023"
+    },
+    {
+      "id": 10884,
+      "name": "Straßenausbau, Fahrspuren und Straßenfinanzierung stärken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr Straßenkapazität senkt keine Emissionen; Studien zu induziertem Verkehr zeigen eher Mehrverkehr, die Größe des Effekts schwankt aber stark je nach Lage und Stauniveau."
+    },
+    {
+      "id": 10885,
+      "name": "Radwegenetz und Mobilstationen ausbauen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Neue Radwege werden genutzt, ersetzen laut Studien aber oft nur wenige Autofahrten; ohne begleitende Maßnahmen bleibt die CO2-Wirkung klein. Bund kann über Förderprogramme beitragen."
+    },
+    {
+      "id": 10886,
+      "name": "Neuzulassung nur emissionsfreier Pkw ab 2035 beibehalten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "belegt",
+      "begruendung": "EU-Flottengrenzwerte haben die Neuwagen-Emissionen 2019-2023 um rund 28 % gesenkt; die Wirkung auf den Bestand kommt aber verzögert, und die Regel hängt von EU-Entscheidungen ab.",
+      "beleg_studie_url": "https://www.eea.europa.eu/data-and-maps/indicators/average-co2-emissions-from-motor-vehicles-1/assessment"
+    },
+    {
+      "id": 10887,
+      "name": "Verbrenner-Aus 2035 und Flottengrenzwerte aufheben (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 1,
+      "evidenz": "belegt",
+      "begruendung": "Flottengrenzwerte haben die Neuwagen-Emissionen nachweislich gesenkt; ihre Aufhebung bremst die Minderung. Zudem kann Deutschland die EU-Verordnung nicht allein ändern.",
+      "beleg_studie_url": "https://www.eea.europa.eu/data-and-maps/indicators/average-co2-emissions-from-motor-vehicles-1/assessment"
+    },
+    {
+      "id": 10888,
+      "name": "Güterverkehr von der Straße auf Schiene und Wasserstraße verlagern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Schiene verursacht je Tonnenkilometer deutlich weniger Emissionen; trotz Förderung stagniert der Kombiverkehr aber, weil er privat rund 28 % teurer ist. Ausbau braucht Jahre.",
+      "beleg_studie_url": "https://repositum.tuwien.at/handle/20.500.12708/189196?mode=full"
+    },
+    {
+      "id": 10889,
+      "name": "Dünge-Vorgaben und Stoffstrombilanz lockern oder abschaffen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Weniger Kontrolle der Stickstoffüberschüsse senkt kein Lachgas, sondern riskiert mehr; der Nutzen der Stoffstrombilanz für die Beratung ist allerdings umstritten. Lockerungen stoßen an die EU-Nitratrichtlinie."
+    },
+    {
+      "id": 10890,
+      "name": "Sektorziele und verbindliche Nachsteuerung im Klimaschutzgesetz stärken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Der Expertenrat sah im Wegfall sektoraler Nachsteuerung eine erhöhte Gefahr der Zielverfehlung; zugleich wurden Sektorziele früher trotz Sofortprogrammen verfehlt. Per Gesetzesänderung schnell möglich.",
+      "beleg_studie_url": "https://www.aerzteblatt.de/news/expertenrat-sieht-ampelplaene-zum-klimaschutzgesetz-kritisch-bb9035c9-d676-4e4e-88fe-42c073c03dc9"
+    },
+    {
+      "id": 10891,
+      "name": "EU-Emissionshandel mit sinkender Obergrenze auf alle Sektoren ausweiten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "belegt",
+      "begruendung": "Der EU-Emissionshandel hat Emissionen nachweislich gesenkt, eine Obergrenze sichert die Gesamtmenge; Sektorverfehlungen werden aber nicht behoben, und die Ausweitung hängt von EU-Entscheidungen ab.",
+      "beleg_studie_url": "https://strathprints.strath.ac.uk/72023"
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Verkehrsinfrastruktur dauerhaft und unabhängig von schwankenden Haushaltsmitteln finanzieren, Kapital für den Investitionsstau mobilisieren",
+      "zitat": "Infrastruktur solide finanzieren. Wir sorgen für dauerhafte Finanzierungsstabilität, die unabhängig von schwankenden Haushaltsmitteln ist. Zudem müssen wir kurzfristig mehr Kapital mobilisieren, um den Investitionsstau zu lösen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4501
+      ],
+      "pruefsumme": "835e2f46d16f6e43"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Tierhalter bei artgerechter Haltung unterstützen; verlässliche Finanzierung tierwohlgerechter Ställe und Abbau genehmigungsrechtlicher Hürden",
+      "zitat": "Landwirtschaftliche Tierhalter unterstützen. Wir unterstützen unsere Landwirte bei der artgerechten Tierhaltung für mehr Tierwohl. […] Wir sorgen für eine verlässliche Finanzierung tierwohlgerechter Ställe und schaffen genehmigungsrechtliche Hürden ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4503
+      ],
+      "pruefsumme": "fb82d1ccfc8f4a5e"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Klimaschutz mit Kommunen und Ländern gemeinsam umsetzen und die langfristige Finanzierung klären",
+      "zitat": "Klimaschutz wird vor Ort gemacht. Unsere Kommunen verantworten vielfach die Umsetzung der Maßnahmen für Klimaschutz und Klimaanpassung. Für mehr Synergien stärken wir die Partnerschaft von Bund, Ländern und Kommunen und klären die langfristige Finanzierung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4504
+      ],
+      "pruefsumme": "4189f315b35c78cc"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Moore schützen und wiedervernässen, Anreize für Wiedervernässungsprojekte geben",
+      "zitat": "Moore schützen und wiedervernässen. Moore sind unverzichtbare CO2-Senken. Wir wollen den Schutz der Moore gemeinsam mit den Grundstückseigentümern intensivieren und Anreize für Wiedervernässungsprojekte geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4503
+      ],
+      "pruefsumme": "3783c44a3ff394e7"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Gesamtkosten des Luftverkehrs auf ein wettbewerbsfähiges europäisches Niveau zurückführen",
+      "zitat": "Luftverkehrsstandort Deutschland erhalten. Die Gesamtkosten des Luftverkehrs werden auf ein wettbewerbsfähiges europäisches Niveau zurückgeführt.",
+      "ursachen_ids": [
+        4501
+      ],
+      "pruefsumme": "629c20f676a8e0e4"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Infrastrukturvorhaben beschleunigen: Ersatzneubauten und unwesentliche Änderungen im Anzeigeverfahren statt Planfeststellung zulassen",
+      "zitat": "Infrastrukturvorhaben beschleunigen und vereinfachen. Ersatzneubauten, unwesentliche Änderungen oder Erweiterungen können anstelle des Planfeststellungsverfahrens durch ein Anzeigeverfahren zugelassen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4501
+      ],
+      "pruefsumme": "51ae58383fd34032"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Alternative Antriebe und energieeffiziente Kraftstoffe nutzen, etwa E-Fuels, Wasserstoff und nachhaltige Biokraftstoffe",
+      "zitat": "Mehr Technologie wagen. Neben der Elektromobilität sollen alle klimafreundlichen Möglichkeiten für alternative Antriebe und energieeffiziente Kraftstoffe genutzt werden.",
+      "ursachen_ids": [
+        4501
+      ],
+      "pruefsumme": "8dd185d2db3de55e"
+    }
+  ]
+}

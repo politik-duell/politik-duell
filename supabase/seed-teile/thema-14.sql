@@ -81,7 +81,8 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (7156, 14, 16, 'BE', 'Verwaltung digitaler und effizienter machen, Verwaltungsreform umsetzen', '{1401}', 7125, 2, 3, null, 'Setzt an den Hürden an, die Nutzer nennen: schwere Auffindbarkeit und Anträge, die hinterher doch auf Papier bearbeitet werden. Die meisten Leistungen erbringen Land und Kommunen selbst.', 'https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=11', null, 'gemischt', '2026-09-30', false, true, null, null),
   (7157, 14, 17, 'BE', 'Konkurrenzfähige Gehälter für IT-Fachkräfte im öffentlichen Dienst', '{1401,1402}', 7128, 2, 2, null, 'Setzt am Personalmangel an, den der Normenkontrollrat als drängend beschreibt; das Land konkurriert aber mit Wirtschaft und anderen Ländern um dieselben Fachkräfte.', 'https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=66', null, 'gemischt', '2026-09-30', false, true, null, null),
   (7225, 14, 14, null, 'Vorausgefüllte Steuererklärung bis zur vollautomatisierten Einkommensteuerveranlagung („Easy Tax“)', '{1401,1402}', 6986, 2, 2, null, 'Kann den Personalmangel abfedern und Bearbeitungszeiten senken, wie der Normenkontrollrat empfiehlt; Voraussetzung sind digitale Akten und vernetzte Daten, die vielerorts fehlen.', 'https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=15', null, 'gemischt', '2026-09-30', false, true, null, null),
-  (7226, 14, 14, null, 'Elterngeld und Familienleistungen digitalisieren und automatisieren, KI-basierte Beantragung', '{1401,1402}', 6986, 2, 2, null, 'Kann den Personalmangel abfedern und Bearbeitungszeiten senken, wie der Normenkontrollrat empfiehlt; Voraussetzung sind digitale Akten und vernetzte Daten, die vielerorts fehlen.', 'https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=30', null, 'gemischt', '2026-09-30', false, true, null, null);
+  (7226, 14, 14, null, 'Elterngeld und Familienleistungen digitalisieren und automatisieren, KI-basierte Beantragung', '{1401,1402}', 6986, 2, 2, null, 'Kann den Personalmangel abfedern und Bearbeitungszeiten senken, wie der Normenkontrollrat empfiehlt; Voraussetzung sind digitale Akten und vernetzte Daten, die vielerorts fehlen.', 'https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=30', null, 'gemischt', '2026-09-30', false, true, null, null),
+  (11145, 14, 11, null, 'Steuererklärung für Rentner und Pensionäre im Regelfall durch Quellenabzug entbehrlich machen', '{1404}', null, 2, 2, null, 'Erspart vielen Rentnern die Steuererklärung und den Finanzämtern Fälle; eine Expertenkommission empfiehlt den Abzug. Er hilft nur einer Gruppe, die Entlastung hängt vom Modell ab, und die Einführung braucht umfangreiche Vorarbeiten.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=18', 'https://www.deloitte-tax-news.de/steuern/arbeitnehmerbesteuerung-sozialversicherung/kommission-buergernahe-einkommensteuer-abschlussbericht-vorgelegt.html', 'offen', '2026-12-27', false, true, 'blind', null);
 
 select setval(pg_get_serial_sequence('public.massnahmen', 'id'), (select max(id) from public.massnahmen));
 
@@ -101,10 +102,11 @@ insert into public.pruef_einheiten (id, thema_id) values
   (7127, 14),
   (7128, 14),
   (7129, 14),
-  (7155, 14);
+  (7155, 14),
+  (11145, 14);
 
 insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand, ki_entwurf, durchsucht_fuer) values
-  (14, 11, null, 'massnahmen', null, '2026-09-30', true, null),
+  (14, 11, null, 'massnahmen', null, '2026-12-27', true, null),
   (14, 12, null, 'massnahmen', null, '2026-09-30', true, null),
   (14, 13, null, 'massnahmen', null, '2026-09-30', true, null),
   (14, 14, null, 'massnahmen', null, '2026-09-30', true, null),

@@ -296,7 +296,9 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (8980, 19, 17, 'BE', 'Pflichtfach Ethik/Lebenskunde personell stärken und interkulturell sowie werteorientiert ausrichten', '{1902}', null, 1, 2, null, 'Ethikunterricht kann Respekt vor anderen Weltanschauungen fördern, wirkt aber eher allgemein; zusätzliche Lehrkräfte sind knapp.', 'https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=37', null, 'offen', '2026-10-10', false, true, 'blind', null),
   (8981, 19, 17, 'BE', 'Ansprechstelle der Landesregierung für sexuelle und geschlechtliche Vielfalt wird nicht fortgeführt; Mittel sollen in Projekte gegen homophobe Gewalt fließen', '{1903}', 8721, 0, 3, null, 'Per Erlass oder Förderrichtlinie umsetzbar, reduziert aber Bildungs- und Akzeptanzarbeit, die Abwertung entgegenwirken soll; ein Beitrag zum Abbau abwertender Einstellungen ist nicht erkennbar.', 'https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=33', null, 'offen', '2026-10-10', false, true, 'blind', null),
   (8982, 19, 17, 'ST', 'Fortbildungen zur Sensibilisierung in staatlichen Institutionen für den Schutz gleichgeschlechtlicher Ehepaare und anderer Minderheiten', '{1904}', 8709, 1, 3, null, 'Metaanalyse: Trainings verbessern dauerhaft Wissen, Effekte auf Einstellungen und Verhalten lassen aber nach; eingebettet in Organisationsmaßnahmen wirken sie besser. Den Rechtsschutz der Betroffenen ändern sie nicht.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=38', 'https://business.cornell.edu/news/2016/07/28/successful-lasting-diversity-training/', 'gemischt', '2026-10-10', false, true, 'blind', null),
-  (8983, 19, 17, 'ST', 'Staatliche und kommunale Einrichtungen sollen keine Konzepte zu Geschlecht, Sexualität oder Identität gegen den Willen der Eltern einführen oder fördern', '{1903}', 8721, 0, 3, null, 'Per Erlass oder Förderrichtlinie umsetzbar, reduziert aber Bildungs- und Akzeptanzarbeit, die Abwertung entgegenwirken soll; ein Beitrag zum Abbau abwertender Einstellungen ist nicht erkennbar.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=39', null, 'offen', '2026-10-10', false, true, 'blind', null);
+  (8983, 19, 17, 'ST', 'Staatliche und kommunale Einrichtungen sollen keine Konzepte zu Geschlecht, Sexualität oder Identität gegen den Willen der Eltern einführen oder fördern', '{1903}', 8721, 0, 3, null, 'Per Erlass oder Förderrichtlinie umsetzbar, reduziert aber Bildungs- und Akzeptanzarbeit, die Abwertung entgegenwirken soll; ein Beitrag zum Abbau abwertender Einstellungen ist nicht erkennbar.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=39', null, 'offen', '2026-10-10', false, true, 'blind', null),
+  (11154, 19, 11, null, 'Selbstbestimmungsgesetz abschaffen, Schutz des Erziehungsrechts der Eltern betonen', '{1903}', null, 0, 2, null, 'Ein Beitrag zum Abbau abwertender Einstellungen ist nicht erkennbar; rechtliche Anerkennung geht laut Übersichtsarbeit eher mit weniger Belastung einher, bei unsicherer Beleglage. Der Bund kann das Gesetz aufheben, braucht aber eine verfassungskonforme Nachfolgeregelung.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=9', 'https://ideas.repec.org/a/eee/socmed/v378y2025ics0277953625004770.html', 'offen', '2026-12-27', false, true, 'blind', null),
+  (11155, 19, 11, null, 'Volksverhetzung verschärfen, Leugnen des Existenzrechts Israels strafbar machen, besonders schwerer Fall antisemitischer Volksverhetzung', '{1902}', null, 1, 1, null, 'In Australien ging nach Gesetzen gegen Hassrede abwertende Sprache in Medien zurück, auf der Straße nicht; Wirkung auf Einstellungen ist kaum untersucht. Strafrecht ist Bundessache, die Strafbarkeit der Leugnung laut Wissenschaftlichem Dienst aber wohl nicht mit Art. 5 GG vereinbar.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=46', 'https://www.cambridge.org/core/product/3BEF07B3A9C9598671FB64AF41C17262/core-reader', 'gemischt', '2026-12-27', false, true, 'blind', null);
 
 select setval(pg_get_serial_sequence('public.massnahmen', 'id'), (select max(id) from public.massnahmen));
 
@@ -358,10 +360,12 @@ insert into public.pruef_einheiten (id, thema_id) values
   (8908, 19),
   (8913, 19),
   (8937, 19),
-  (8980, 19);
+  (8980, 19),
+  (11154, 19),
+  (11155, 19);
 
 insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand, ki_entwurf, durchsucht_fuer) values
-  (19, 11, null, 'massnahmen', null, '2026-10-10', true, '{1901,1902,1903,1904}'),
+  (19, 11, null, 'massnahmen', null, '2026-12-27', true, '{1901,1902,1903,1904}'),
   (19, 11, 'BE', 'massnahmen', null, '2026-10-10', true, '{1902,1903,1904}'),
   (19, 11, 'MV', 'massnahmen', null, '2026-10-10', true, '{1902,1903,1904}'),
   (19, 11, 'ST', 'massnahmen', null, '2026-10-10', true, '{1902,1903,1904}'),

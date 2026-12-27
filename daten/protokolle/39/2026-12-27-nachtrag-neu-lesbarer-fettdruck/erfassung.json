@@ -1,0 +1,100 @@
+{
+  "thema_id": 39,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "3902": [
+        "Bauvorgaben vereinfachen und vereinheitlichen"
+      ],
+      "3903": [
+        "Sparen für Eigenkapital fördern",
+        "Vermögensübertragung in der Familie erleichtern",
+        "Erbschaftsteuer erhöhen (Gegenrichtung)"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Dauerhaftes Bauen auch dort erlauben, wo bisher nur vereinfachtes Bauen nach Sonderregelungen galt; einfaches und innovatives Bauen setzen",
+          "ursachen_ids": [
+            3902
+          ],
+          "buendel": "Bauvorgaben vereinfachen und vereinheitlichen",
+          "zitat": "Mehr Pragmatismus. Wir erlauben dauerhaftes Bauen auch dort, wo bisher nur vereinfachtes Bauen nach Sonderregelungen erlaubt war. Zudem setzen wir auf einfaches und innovatives Bauen.",
+          "seite": 73
+        },
+        {
+          "beschreibung": "Freibetrag für Erträge aus vermögenswirksamen Leistungen einführen, Haltefrist verlängern und den Freibetrag mit zusätzlichem Sparen steigern",
+          "ursachen_ids": [
+            3903
+          ],
+          "buendel": "Sparen für Eigenkapital fördern",
+          "zitat": "Attraktivere vermögenswirksame Leistungen. Wir wollen einen Freibetrag für Erträge aus vermögenswirksamen Leistungen einführen, um sie für Arbeitnehmerinnen und Arbeitnehmer attraktiver zu machen.",
+          "seite": 34
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "3902": {
+      "Bauvorgaben vereinfachen und vereinheitlichen": [
+        "bauordnung",
+        "baustandard",
+        "baukostensenk"
+      ]
+    },
+    "3903": {
+      "Sparen für Eigenkapital fördern": [
+        "bausparen",
+        "wohnungsbauprämie",
+        "vermögenswirksam"
+      ],
+      "Vermögensübertragung in der Familie erleichtern": [
+        "schenkung",
+        "erbschaftsteuerfreibetrag"
+      ],
+      "Erbschaftsteuer erhöhen (Gegenrichtung)": [
+        "erbschaftsteuer"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "0cd09d2b59afabe72f5c5b0477d6506240d180f2082bbc3ad55c971be51f311b",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "3901": {},
+          "3902": {
+            "Bauvorgaben vereinfachen und vereinheitlichen": {
+              "bauordnung": 2,
+              "baustandard": 0,
+              "baukostensenk": 0
+            }
+          },
+          "3903": {
+            "Sparen für Eigenkapital fördern": {
+              "bausparen": 0,
+              "wohnungsbauprämie": 1,
+              "vermögenswirksam": 2
+            },
+            "Vermögensübertragung in der Familie erleichtern": {
+              "schenkung": 3,
+              "erbschaftsteuerfreibetrag": 0
+            },
+            "Erbschaftsteuer erhöhen (Gegenrichtung)": {
+              "erbschaftsteuer": 2
+            }
+          },
+          "3904": {},
+          "3905": {}
+        }
+      }
+    ]
+  }
+}

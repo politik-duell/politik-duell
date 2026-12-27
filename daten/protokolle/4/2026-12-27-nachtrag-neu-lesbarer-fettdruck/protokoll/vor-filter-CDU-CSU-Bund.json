@@ -1,0 +1,51 @@
+{
+  "partei_id": 11,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "An der grundgesetzlichen Schuldenbremse festhalten",
+      "ursachen_ids": [
+        402
+      ],
+      "zitat": "An der grundgesetzlichen Schuldenbremse festhalten. Sie stellt sicher, dass Lasten nicht unseren Kindern und Enkeln aufgebürdet werden.",
+      "seite": 77
+    },
+    {
+      "beschreibung": "Begabtenförderungswerke für Talente der beruflichen Bildung weiter öffnen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        405
+      ],
+      "zitat": "Für mehr Talente in der beruflichen Bildung. Wir öffnen die Tür zu den Begabtenförderungswerken weiter.",
+      "seite": 68
+    },
+    {
+      "beschreibung": "Stipendiensätze anheben und Stipendien ausbauen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        405
+      ],
+      "zitat": "Stipendiensätze anheben. Stipendien sind ein wichtiges Instrument der Begabtenförderung. Sie müssen in Art und Umfang ausgebaut und möglichst unbürokratisch vergeben werden.",
+      "seite": 68
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 402,
+      "seiten": [
+        10,
+        77
+      ],
+      "grund": "Keine Lockerung der Schuldenbremse für Investitionen und kein Sondervermögen für Schulgebäude gefunden; Sanierung von Schulen nicht genannt. Schuldenbremse-Zusage (S. 77) als Lösungsweg „einhalten“ erfasst."
+    },
+    {
+      "ursache": 405,
+      "seiten": [
+        8,
+        57,
+        65
+      ],
+      "grund": "Keine Ressourcen nach Sozialindex oder Brennpunktschulen gefunden. Startchancen-Zusage betrifft Deutsch- und Integrationskurse (Thema Integration); Schulreife und Sprachförderung bereits erfasst oder Sprachstand (404)."
+    }
+  ]
+}

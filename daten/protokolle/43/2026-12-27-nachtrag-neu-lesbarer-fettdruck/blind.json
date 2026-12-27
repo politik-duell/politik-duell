@@ -1,0 +1,102 @@
+{
+  "pruefsumme": "1265c2cf3a2ec449fc9f2bc223e69e3f27e0834ec1a6719e80825469378f6981",
+  "thema": {
+    "id": 43,
+    "name": "Künstliche Intelligenz",
+    "ziel": "Menschen werden durch KI nicht getäuscht, nicht ohne Ausweg benachteiligt und können im Beruf mit der KI-Entwicklung Schritt halten."
+  },
+  "ursachen": [
+    {
+      "id": 4301,
+      "beschreibung": "Viele Tätigkeiten lassen sich technisch durch Computer übernehmen: 2022 arbeiteten 38 % der Beschäftigten in Berufen, in denen mindestens 70 % der Tätigkeiten ersetzbar sind.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4302,
+      "beschreibung": "Beschäftigte nutzen KI sehr ungleich: 2024 ohne Bildungsabschluss knapp ein Drittel, mit Hochschul-, Meister- oder Technikerabschluss fast 80 %. Eingeführt wird KI meist informell.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4303,
+      "beschreibung": "Kriminelle nutzen KI, um Angriffe effizienter und professioneller durchzuführen.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        4301
+      ],
+      "text": "Zu 1 gehören Aussagen zur Ersetzbarkeit von Tätigkeiten und Stellen durch KI sowie Maßnahmen, die KI-bedingte Verdrängung begrenzen oder den Übergang absichern. Nicht dazu: allgemeiner Stellenabbau durch Strukturwandel in der Industrie (502), Lohnfragen, Fachkräftemangel ohne KI-Bezug. Abgrenzung zu 2: 1 betrifft das Tätigkeitsrisiko, 2 den Zugang zu KI-Kompetenz. Grenzfall: Stellenabbau durch Arbeitgeber ohne ausdrücklichen KI-Bezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        4302
+      ],
+      "text": "Zu 2 gehören Aussagen zu Weiterbildung, Qualifizierung und Schulung für den Umgang mit KI sowie zum Zugang dazu. Nicht dazu: allgemeine Weiterbildung ohne KI-Bezug, Studienkosten (31), Schulbildung (4). Abgrenzung zu 1: 2 betrifft Zugang und Kompetenz, nicht den Umfang der Tätigkeiten. Grenzfall: allgemeine Weiterbildungsförderung mit KI als Beispiel: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        4303
+      ],
+      "text": "Zu 3 gehören Maßnahmen gegen den Einsatz von KI bei Betrug und Täuschung, etwa Strafbarkeit von Deepfakes und Stimmklonen, Löschpflichten und Haftung von Plattformen sowie Regeln für Anbieter offener Modelle. Nicht dazu: allgemeiner Online-Betrug ohne KI-Bezug (906), Hasskommentare (25, 2501, 2502). Grenzfall: Warnungen vor Betrugsmaschen ohne KI-Bezug: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 10825,
+      "name": "Kennzeichnungspflicht für KI-Inhalte und Bots durchsetzen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Kennzeichnung senkt in Experimenten die Glaubwürdigkeit markierter Inhalte etwas, trifft aber auch wahre Inhalte; Kriminelle umgehen Kennzeichnungen leicht. Die Pflicht besteht schon (KI-Verordnung), Aufsicht ist national.",
+      "beleg_studie_url": "https://academic.oup.com/pnasnexus/article/3/10/pgae403/7795946"
+    },
+    {
+      "id": 10826,
+      "name": "EU-Regeln zu KI und Plattformen national umsetzen und durchsetzen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Aufsicht nach KI-Verordnung und DSA kann Täuschung und illegale Inhalte eindämmen; die Zusage bleibt allgemein und die Wirkung auf KI-gestützte Kriminalität ist kaum untersucht."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "KI in Mittelstand und Wissenschaft stärken, mit einer branchenspezifischen Mittelstandsberatung",
+      "zitat": "KI in Mittelstand und Wissenschaft stärken. Dazu bauen wir mit Partnern aus der Wirtschaft eine branchenspezifische Mittelstandsberatung auf.",
+      "ursachen_ids": [
+        4301
+      ],
+      "pruefsumme": "849d135cb7aad131"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Verwaltung durch den Einsatz von KI effizienter und vollständig digital machen",
+      "zitat": "Mit KI schneller verwalten. Mit dem Einsatz von KI bauen wir in Deutschland eine effiziente, vollständig digitalisierte Verwaltung für Bürger und Unternehmen auf […]",
+      "ursachen_ids": [
+        4301
+      ],
+      "pruefsumme": "9b9ccf7b9555365d"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "AI Act verantwortungsvoll, bürokratiearm und innovationsoffen umsetzen; Übererfüllung ablehnen",
+      "zitat": "Freiräume für KI. Die Verordnung der EU („AI Act“) muss verantwortungsvoll, bürokratiearm und innovationsoffen umgesetzt und weiterentwickelt werden. Eine Übererfüllung lehnen wir strikt ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4301
+      ],
+      "pruefsumme": "08b4e0a4a97c5939"
+    }
+  ]
+}

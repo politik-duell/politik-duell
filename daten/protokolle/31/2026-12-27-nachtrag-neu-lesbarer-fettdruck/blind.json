@@ -1,0 +1,166 @@
+{
+  "pruefsumme": "4d3ced968d6636538fc9bba84ae19bb88570a8adc576fbb33113b65c55f0495b",
+  "thema": {
+    "id": 31,
+    "name": "Kosten von Studium und Ausbildung",
+    "ziel": "Studierende und Auszubildende können ihren Lebensunterhalt sichern und ihre Ausbildung abschließen, ohne finanziell überfordert zu werden."
+  },
+  "ursachen": [
+    {
+      "id": 3101,
+      "beschreibung": "Die vereinbarte Ausbildungsvergütung im ersten Jahr unterscheidet sich stark: 2023 im Handwerk durchschnittlich 816 Euro brutto, im öffentlichen Dienst 1.075 Euro (BIBB, 2025)",
+      "ebene": "bund"
+    },
+    {
+      "id": 3102,
+      "beschreibung": "Studierende finanzieren sich oft durch Erwerbsarbeit: 54,7 % mit und 63,6 % ohne BAföG waren 2021 erwerbstätig, 63,1 % bzw. 57,7 % nannten die Sicherung des Lebensunterhalts als Grund",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        3101,
+        3102
+      ],
+      "text": "Zu 3101 gehören Ausbildungsvergütung, Mindestvergütung, Tarifbindung der Ausbildungsbetriebe und Unterstützung von Auszubildenden (Wohnen, Mobilität); zu 3102 BAföG (Höhe, Freibeträge, Rückzahlung), Studienfinanzierung, Nebenjobs und Wohnheimplätze für Studierende."
+    },
+    {
+      "nr": 2,
+      "text": "Studiengebühren sind eine eigene Haltung. Allgemeine Mieten gehören zu Miete, Ausbildungsplatzangebot zu Abwanderung aus strukturschwachen Regionen. Eine Maßnahme zählt hier nur, wenn das Zitat Studierende, Auszubildende, BAföG oder Ausbildung nennt."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 8664,
+      "name": "Gesetzliche Mindestausbildungsvergütung anheben (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Hebt die Vergütung genau in den schwach bezahlten Bereichen direkt an; laut BIBB wird aber nur bei 3-4 % der Verträge genau der Mindestsatz vereinbart, und Simulationen warnten vor weniger Ausbildungsplätzen in einzelnen Segmenten.",
+      "beleg_studie_url": "https://www.bibb.de/de/pressemitteilung_229684.php"
+    },
+    {
+      "id": 8665,
+      "name": "Schulgeld in schulischen Ausbildungen abschaffen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Entfällt eine direkte Kostenlast für Auszubildende ohne Vergütung; Länder wie NRW übernehmen Schulgeld bereits mit spürbarer Entlastung. Der Bund kann es nur teils über Berufsgesetze und Finanzierung regeln.",
+      "beleg_studie_url": "https://www.bra.nrw.de/foerderportal-wirtschaft/foerderportal/schultraegerinnen-und-schultraeger/einstieg-die-schulgeldfreiheit-den-gesundheitsfachberufen"
+    },
+    {
+      "id": 8666,
+      "name": "BAföG-Sätze und Freibeträge regelmäßig an Lebenshaltungskosten anpassen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Verhindert, dass die Förderung real an Wert verliert; Zuschüsse erhöhen nachweislich den Studienabschluss. Eine Indexierung hält aber nur das bestehende Niveau, ohne es anzuheben.",
+      "beleg_studie_url": "https://www.aeaweb.org/doi/10.1257/app.20180100"
+    },
+    {
+      "id": 8667,
+      "name": "BAföG unabhängiger vom Elterneinkommen gestalten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Erweitert den Kreis der Geförderten, deren Eltern faktisch nicht zahlen; Zuschüsse stärken den Abschluss. DIW fand bei BAföG-Reformen aber nur kleine Effekte auf die Studienaufnahme, zudem hohe Mehrkosten.",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.87747.de/bafoeg-reform_hat_kaum_auswirkungen_auf_die_studienaufnahme.html"
+    },
+    {
+      "id": 8668,
+      "name": "Konditionen und Ausbau staatlicher Studien- und Bildungskredite (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Feste Zinsen und mehr Kreditvolumen erleichtern die Überbrückung, lösen aber nicht das Einkommensproblem und verlagern die Last als Schulden in die Zukunft; Wirkung auf Erwerbsarbeit kaum untersucht."
+    },
+    {
+      "id": 8669,
+      "name": "Aufstiegs-BAföG ausweiten und vereinfachen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Verbessert die Förderung für Fach- und Fortbildungsschüler über ein bestehendes Gesetz; erreicht aber nur eine kleine Gruppe, für Studierende kaum relevant, Wirkung wenig untersucht."
+    },
+    {
+      "id": 8670,
+      "name": "Bundesmittel für Studierendenwerke und soziale Infrastruktur an Hochschulen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Kann Mensapreise, Beiträge und Wohnkosten senken; der Effekt je Person ist klein und hängt von der Ausgestaltung ab. Hochschulen sind Ländersache, der Bund kann nur über einen Pakt mitfinanzieren."
+    },
+    {
+      "id": 8671,
+      "name": "Förderung von Wohnheimplätzen für Studierende und Auszubildende (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Wohnheimmieten liegen meist deutlich unter Marktmieten, das Bundesprogramm läuft bereits und hat die geförderten Plätze verdoppelt; die Wirkung bleibt aber auf die Bewohner begrenzt und ist kaum evaluiert.",
+      "beleg_studie_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1166126"
+    },
+    {
+      "id": 8672,
+      "name": "Vergünstigte Mobilität für Auszubildende (Ticket, Führerschein) (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Günstige Tickets entlasten laut DIW vor allem Junge, Auszubildende und Geringverdienende; es bleibt aber eine Entlastung bei einem Kostenposten, und der ÖPNV ist Ländersache mit Bundesmitfinanzierung.",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.869729.de/publikationen/wochenberichte/2023_14_1/9-euro-ticket__niedrigere_preise_allein_staerken_alltagsmobilitaet_mit_oeffentlichen_verkehrsmitteln_nicht.html"
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Stipendiensätze anheben, Stipendien in Art und Umfang ausbauen und möglichst unbürokratisch vergeben",
+      "zitat": "Stipendiensätze anheben. Stipendien sind ein wichtiges Instrument der Begabtenförderung. Sie müssen in Art und Umfang ausgebaut und möglichst unbürokratisch vergeben werden.",
+      "ursachen_ids": [
+        3102
+      ],
+      "pruefsumme": "dcc89946949fdbbd"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Aufstiegs-BAföG an den technologischen Wandel anpassen (Fortbildung von Fachkräften)",
+      "zitat": "Aufstiegs-BAföG dem technologischen Wandel anpassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        3102
+      ],
+      "pruefsumme": "7372c0bd1ddc361f"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "BAföG und KfW-Studienkredit besser abstimmen, BAföG auskömmlich machen und Anträge digital und schneller bescheiden",
+      "zitat": "Qualitative Bildung gerecht finanzieren. Wir stimmen das BAföG und den KfW-Studienkredit besser aufeinander ab. Das BAföG muss auskömmlich sein.",
+      "ursachen_ids": [
+        3102
+      ],
+      "pruefsumme": "34769cfc0e4ab347"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "BAföG verbessern, Hinzuverdienst ausweiten und die Beantragung unbürokratischer und schneller machen",
+      "zitat": "Wir verbessern das BAföG und die Hinzuverdienstmöglichkeiten. Zudem sorgen wir dafür, dass die Beantragung unbürokratischer und schneller wird.",
+      "ursachen_ids": [
+        3102
+      ],
+      "pruefsumme": "45f45c105c3bdfaf"
+    }
+  ]
+}
