@@ -1,0 +1,1903 @@
+{
+  "pruefsumme": "ab144c01d7fe1eb9a6d96f4f0abe9c162ec41f790ef90567ddb445a8c6fcbb8d",
+  "thema": {
+    "id": 5,
+    "name": "Arbeitsplätze",
+    "ziel": "Menschen finden und behalten sichere, fair bezahlte Arbeit in ihrer Region."
+  },
+  "ursachen": [
+    {
+      "id": 501,
+      "beschreibung": "Die Industrie verliert an Wettbewerbsfähigkeit: erhöhte Energiepreise, stärker als in anderen Ländern gestiegene Lohnstückkosten, politische Unsicherheit und geopolitische Veränderungen",
+      "ebene": "bund"
+    },
+    {
+      "id": 502,
+      "beschreibung": "Strukturwandel: Die Industrie baut Stellen ab, neue Jobs entstehen vor allem in anderen Branchen",
+      "ebene": "bund"
+    },
+    {
+      "id": 503,
+      "beschreibung": "Löhne in Ostdeutschland liegen weiterhin deutlich unter denen im Westen",
+      "ebene": "bund"
+    },
+    {
+      "id": 504,
+      "beschreibung": "Zu wenig öffentliche Investitionen, etwa in Verkehr, Bildung und Klimaschutz: Der zusätzliche Bedarf lag laut Studie von 2024 bei knapp 600 Mrd. Euro in zehn Jahren (vor dem Sondervermögen)",
+      "ebene": "bund"
+    },
+    {
+      "id": 505,
+      "beschreibung": "Hohe Bürokratiekosten: Unternehmen tragen jährlich rund 64 Mrd. Euro Kosten für Berichts- und Informationspflichten",
+      "ebene": "bund"
+    },
+    {
+      "id": 506,
+      "beschreibung": "Mehr zu arbeiten lohnt sich für Menschen in der Grundsicherung (früher Bürgergeld) oft kaum, weil der Hinzuverdienst größtenteils angerechnet wird",
+      "ebene": "bund"
+    },
+    {
+      "id": 507,
+      "beschreibung": "Nur knapp die Hälfte der Beschäftigten (49 %) arbeitet in einem tarifgebundenen Betrieb",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        501
+      ],
+      "text": "Zu 501 gehört, was die Industrie am Standort im internationalen Vergleich belastet oder stärkt: Strompreis und Energiekosten der Betriebe, Unternehmenssteuern, Lohnnebenkosten der Betriebe, Förderung von Industrie und Schlüsseltechnologien, Handel, Verlässlichkeit der Politik. Nicht dazu: Strompreis der Haushalte (T3), Folgen von Zöllen (T44), Berichtspflichten (505), öffentliche Infrastruktur (504), Abgaben der Beschäftigten (1104)."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        502
+      ],
+      "text": "Zu 502 gehört der Übergang von Beschäftigten in andere Tätigkeiten und Branchen: Weiterbildung, Umschulung, Kurzarbeit, Transfergesellschaften, Vermittlung, Mitbestimmung beim Umbau, Gründungen. Nicht dazu: Erhalt der Industrie durch bessere Bedingungen (501), Folgen von KI für Berufe (T43), Entwicklung einzelner Regionen (T24)."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        503
+      ],
+      "text": "Zu 503 gehört der Lohnabstand zwischen Ost und West. Das Zitat muss Ostdeutschland oder die Angleichung nennen. Tarifbindung allgemein gehört zu 507, Mindestlohn zu 1103 und 1105, Rentenangleichung zu T7."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        504
+      ],
+      "text": "Zu 504 gehören Umfang und Finanzierung öffentlicher Investitionen insgesamt: Investitionsfonds, Schuldenregel, Umschichtung im Haushalt, Finanzen der Kommunen, private Beteiligung, schnelleres Planen und Bauen. Nicht dazu: Zusagen nur für Schiene (T8), Straße (T12), Schule (T4) oder Netz (T13). Die Schuldenbremse als Grundsatz gehört zur Haltung; hier zählt sie nur, wenn das Zitat Investitionen nennt."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        505
+      ],
+      "text": "Zu 505 gehören Pflichten von Unternehmen zu Bericht, Nachweis und Dokumentation: Abbau, Moratorien, Ausnahmen für kleine Betriebe, Lieferkettengesetz, EU-Berichtspflichten, auch das Beibehalten oder Ausweiten von Pflichten. Nicht dazu: Behördengänge von Bürgerinnen und Bürgern (T14), Planungsverfahren (504)."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        506
+      ],
+      "text": "Zu 506 gehört, wie viel vom Hinzuverdienst bei Bürgergeld, Wohngeld und Kinderzuschlag bleibt: Freibeträge, Anrechnung, Zusammenlegen von Leistungen, Lohnabstand. Höhe und Berechnung der Grundsicherung gehören zu 2101; Sanktionen und Kürzungen gehören zur Haltung."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        507
+      ],
+      "text": "Zu 507 gehört, wie viele Beschäftigte unter einen Tarifvertrag fallen: Tariftreue, Allgemeinverbindlichkeit, OT-Mitgliedschaft, Mitbestimmung, Gewerkschaftsrechte, auch Zurückhaltung des Staates bei Tariffragen. Mindestlohn gehört zu 1103 und 1105."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 6089,
+      "name": "Stromsteuer und Netzentgelte senken",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Niedrigere Stromsteuer und Netzentgelte senken direkt die Energiekosten, die der Sachverständigenrat als Grund der Industrieschwäche nennt; allein gleichen sie den Kostenabstand aber nicht aus. Die Gegenfinanzierung ist offen."
+    },
+    {
+      "id": 6090,
+      "name": "Unternehmenssteuern senken",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Niedrigere Unternehmenssteuern können Investitionen anregen, setzen aber nicht an den vom Sachverständigenrat genannten Gründen (Energiepreise, Lohnstückkosten) an; Studien zur Wirkung sind gemischt. Die Gegenfinanzierung ist offen."
+    },
+    {
+      "id": 6091,
+      "name": "Bürokratie im nationalen Recht abbauen",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Systematischer Abbau von Pflichten setzt an den Bürokratiekosten an; bisherige Programme haben die Kosten laut Normenkontrollrat nur langsam gesenkt. Umsetzbar im nationalen Recht."
+    },
+    {
+      "id": 6092,
+      "name": "Hinzuverdienst in Grundsicherung und Wohngeld weniger anrechnen",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Geringere Anrechnung von Hinzuverdienst setzt direkt an der Ursache an; das ifo/ZEW-Gutachten für das Arbeitsministerium erwartet mehr Beschäftigung. Die Reform ist Bundesrecht, Kosten und Ausgestaltung sind offen."
+    },
+    {
+      "id": 6093,
+      "name": "Investitionsprämie für Unternehmen",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Eine Investitionsprämie kann Investitionen vorziehen, setzt aber nicht an den vom Sachverständigenrat genannten Gründen an; Studien finden teils Mitnahmeeffekte. Umsetzbar per Bundesgesetz, Finanzierung offen."
+    },
+    {
+      "id": 6094,
+      "name": "Mindestlohn auf 15 Euro anheben",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Ein höherer Mindestlohn hebt die unteren Löhne, von denen im Osten mehr Menschen betroffen sind; Studien zur Erhöhung auf 12 Euro fanden kaum Beschäftigungsverluste. Den Abstand oberhalb des Mindestlohns schließt er nicht. Per Bundesgesetz umsetzbar."
+    },
+    {
+      "id": 6095,
+      "name": "Allgemeinverbindlicherklärung von Tarifverträgen erleichtern",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Eine erleichterte Allgemeinverbindlicherklärung kann die Tarifbindung ganzer Branchen erhöhen, Tariftreue wirkt nur bei öffentlichen Aufträgen; die Wirkung auf die Tarifquote ist in Studien begrenzt belegt. Per Bundesgesetz umsetzbar."
+    },
+    {
+      "id": 6096,
+      "name": "Geförderte Weiterbildung beim Wechsel von Beruf oder Branche",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Geförderte Weiterbildung hilft Beschäftigten beim Wechsel in neue Branchen; Studien zeigen positive, aber je nach Maßnahme sehr unterschiedliche Effekte. Umsetzbar über die Arbeitsförderung, Finanzierung offen."
+    },
+    {
+      "id": 6097,
+      "name": "Berichtspflichten mit EU-rechtlicher Grundlage abschaffen",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Wegfall von Berichtspflichten setzt an den Bürokratiekosten an; bisherige Programme haben die Kosten laut Normenkontrollrat nur langsam gesenkt. Ein Teil der genannten Pflichten beruht auf EU-Recht, das Deutschland nicht allein ändern kann."
+    },
+    {
+      "id": 6098,
+      "name": "Schuldenbremse für Investitionen lockern oder abschaffen",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "belegt",
+      "begruendung": "Mehr Spielraum für öffentliche Investitionen setzt direkt an der Investitionslücke an. Eine Änderung der Schuldenbremse erfordert eine Grundgesetzänderung mit Zweidrittelmehrheit."
+    },
+    {
+      "id": 10970,
+      "name": "Deutschlandfonds für öffentliche und private Investitionen",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Ein Investitionsfonds setzt an der Investitionslücke an; wie viel privates Kapital er mobilisiert, ist offen. Der Fonds ist ohne Grundgesetzänderung möglich, eine Reform der Schuldenbremse nicht."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "bund",
+      "beschreibung": "Freibeträge indexieren, damit der Lohnabstand erhalten bleibt",
+      "zitat": "Die Freibeträge sollen indexiert werden, um auch zukünftig heimliche Steuererhöhungen auszuschließen. Diese Maßnahmen tragen dem Lohnabstandsgebot Rechnung und motivieren dazu, am Erwerbsleben teilzunehmen.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "c99ca993e744611f"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Rücknahme des Verbrenner-Verbots und des Heizungsgesetzes.",
+      "zitat": "Wir fordern die Rücknahme des Verbrenner-Verbots und des Heizungsgesetzes.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "3f0772b788a5b0e7"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "bund",
+      "beschreibung": "Das Instrument der Transfergesellschaften soll weiterentwickelt werden, damit auch kleinere Unternehmen es nutzen.",
+      "zitat": "Daneben werden wir das bestehende Instrument der Transfergesellschaften weiterentwickeln, damit auch kleinere Unternehmen sie besser nutzen können.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "5c9327ac3d621c78"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "bund",
+      "beschreibung": "Wahlinitiatorinnen und -initiatoren von Betriebsratswahlen sollen besser geschützt werden.",
+      "zitat": "Wir werden Wahlinitiator*innen von Betriebsratswahlen besser schützen.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "77bb5578be1bfe0d"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Die EU-Lieferkettenrichtlinie wird als gemeinsame, klare Regel für alle Unternehmen in Europa hervorgehoben.",
+      "zitat": "Mit der EU-Lieferkettenrichtlinie haben wir klare Regelungen und gleiche Voraussetzungen für alle Unternehmen in Europa geschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        505
+      ],
+      "pruefsumme": "a0b17e307b644ee1"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Klima- und umweltschädliche Subventionen abbauen",
+      "zitat": "Und wir wollen insbesondere klima- und umweltschädliche Subventionen abbauen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "eac32618fa4d1891"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Internationalen Handel durch Abbau von Handelshemmnissen und Handelsabkommen fördern",
+      "zitat": "Den internationalen Handel fördern wir, indem wir: den Austausch mit anderen Märkten erleichtern und intensivieren […] vorhandene Handelshemmnisse beseitigen",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "d20774665d207ef9"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Regionale Förderprogramme für die Wirtschaft (GRW, GAK) sollen fortgeführt werden.",
+      "zitat": "Die erfolgreichen Förderprogramme wie GRW oder GAK für die regionale Wirtschaft werden fortgeführt.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "2afc9bf281fad921"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter-Anreize zur Arbeitsaufnahme verbessern und Maßnahmen mit Arbeitgebern und Kammern schaffen",
+      "zitat": "Wir verbessern die Anreize zur Aufnahme von Arbeit und schaffen in Zusammenarbeit mit Arbeitgebern und Kammern Maßnahmen, um Menschen wieder an den Arbeitsmarkt heranzuführen.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "1820bfec20178736"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Bei geeigneten Vergaben Regionalität von Produkten als Kriterium ermöglichen",
+      "zitat": "Wir werden auch die Regionalität von Produkten und die Resilienz der europäischen Wirtschaft als Kriterien bei geeigneten Vergaben ermöglichen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "a2c96af5ca49bb77"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsfiktion, damit Anträge bei Behörden schneller beschieden werden.",
+      "zitat": "Planung, Genehmigung und Umsetzung beschleunigen. Regelungen, die in einem Bereich zur Verfahrensbeschleunigung beitragen, müssen auch auf andere Bereiche wie Verkehr, Bau und digitale Infrastrukturen übertragen werden. Mit einer Genehmigungsfiktion sorgen wir dafür, dass Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "5720bcf252dd8e50"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "bund",
+      "beschreibung": "Aufträge des Bundes nur an Unternehmen vergeben, die nach Tarif bezahlen (Tariftreuegesetz)",
+      "zitat": "Durch ein Tariftreuegesetz werden wir größere öffentliche Aufträge des Bundes an Unternehmen vergeben, die nach Tarif bezahlen, was deutlich mehr als 90 Prozent des gesamten Auftragsvolumens des Bundes umfasst.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "d598f8b36f27ccdc"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "bund",
+      "beschreibung": "Minijobs in sozialversicherungspflichtige Beschäftigung überführen.",
+      "zitat": "Wir wollen gesetzliche Grundlagen schaffen, um Minijobs in sozialversicherungspflichtige Beschäftigungsverhältnisse zu überführen und den Missbrauch von Werkverträgen und Leiharbeit zu beenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        506
+      ],
+      "pruefsumme": "d880def8a15cd45e"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "Eine einheitliche Basis-Körperschaftsteuer von 15 Prozent in Europa soll eingeführt werden.",
+      "zitat": "Außerdem setzen wir uns für eine einheitliche Basis-[…]Körperschaftsteuer von 15 Prozent auf einer einheitlichen Bemessungsgrundlage in Europa ein.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "f2db69cb7db4026b"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "bund",
+      "beschreibung": "Unterstützung bei beruflicher Weiterbildung oder Neuorientierung soll garantiert werden.",
+      "zitat": "Wir werden dafür sorgen, dass es Sicherheit in der Veränderung gibt, und garantieren Unterstützung, wenn berufliche Weiterbildung oder Neuorientierung nötig oder gewollt ist.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "f984b3040a981774"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Digitale Arbeitsverträge in allen Branchen ermöglichen",
+      "zitat": "Digitale Arbeitsverträge müssen in allen Branchen möglich sein.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "8d68672b732e217d"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "bund",
+      "beschreibung": "Freihandels- und Investitionsschutzabkommen ablehnen, die soziale Rechte oder nationale Regeln aushebeln.",
+      "zitat": "Freihandels- und Investitionsschutzabkommen, die in erster Linie darauf abzielen, im Interesse multinationaler Konzerne soziale Rechte oder andere nationale Regeln außer Kraft zu setzen, lehnen wir ab.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "2da37f59090480a8"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "bund",
+      "beschreibung": "Für kleine und mittlere Unternehmen Ist-Besteuerung und vereinfachte Gewinnermittlung ermöglichen",
+      "zitat": "So sollen mehr Unternehmen als bisher die Möglichkeit zur Ist-Besteuerung bei der Umsatzsteuer und zur vereinfachten Gewinnermittlung erhalten.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "e9bb223a4840a1b3"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "bund",
+      "beschreibung": "Sofortiges Baukostenmoratorium",
+      "zitat": "Mit einem sofortigen Baukostenmoratorium stoppen wir staatliche Kostentreiber.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "95c21e2259ccb1da"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "bund",
+      "beschreibung": "Betriebsratsgründungen erleichtern, mit besserem Kündigungsschutz für Initiatoren.",
+      "zitat": "Betriebsratsgründungen wollen wir erleichtern, unter anderem durch einen besseren Kündigungsschutz für die Initiatoren von Betriebsratswahlen.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "a84b769859c9d5a6"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche und private Investitionen sollen stärker über finanzielle Transaktionen gefördert werden.",
+      "zitat": "Die Möglichkeit, öffentliche wie auch private Investitionen über finanzielle Transaktionen zu fördern, soll stärker genutzt werden, sowohl vom Bund als auch von den Ländern.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "c7281a0ee48252f5"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "bund",
+      "beschreibung": "Erneuerbare Anlagen sollen ohne Vorrangeinspeisung und Subvention auskommen und ihren Nutzen nachweisen",
+      "zitat": "Zukünftig müssen Anlagen zur Erzeugung „Erneuerbarer Energien“ ihre uneingeschränkte Umweltverträglichkeit sowie ihren ökonomischen Nutzen durch den Verzicht auf Vorrangeinspeisung und Subvention nachweisen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        501
+      ],
+      "pruefsumme": "d4851d1052d4fd07"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Die Absenkung der Stromsteuer auf das europäische Mindestmaß soll entfristet werden.",
+      "zitat": "Wir werden außerdem die Absenkung der Stromsteuer auf das europäische Mindestmaß entfristen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "5392e01c5df43c42"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Mittelstand konsequent von bürokratischen Auflagen entlasten.",
+      "zitat": "Weil die Kosten zur Erfüllung bürokratischer Auflagen für kleinere Unternehmen relativ zum Umsatz viel höher sind als für Großunternehmen, wollen wir den […] Mittelstand konsequent von bürokratischen Auflagen entlasten.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "e4f62d15cd8ced34"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter sollen intensiv und qualifizierend vermitteln.",
+      "zitat": "Vermitteln, vermitteln, vermitteln. Viele Menschen sind seit vielen Jahren auf Unterstützung angewiesen. Wir legen den Fokus der Jobcenter auf eine intensive und qualifizierende Unterstützung der Hilfeempfänger.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "a27d867fe981c515"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Förderanträge in der Landwirtschaft EU-weit vereinfachen und digitalisieren.",
+      "zitat": "Wir wollen die Beantragung von Fördermitteln EU-weit vereinfachen und digitalisieren, damit Landwirt*innen weniger Zeit am Schreibtisch verbringen müssen.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "3a3eae564a45bc1d"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Investitionsfonds mit 200 Milliarden Euro für den Industrieumbau, mit Krediten oder Beteiligungen an Unternehmen.",
+      "zitat": "Wir fordern 200 Milliarden Euro für den Industrieumbau: Das Geld fließt in einen Investitionsfonds, aus dem Unternehmen entweder mit langfristigen Krediten oder im Austausch für Gesellschaftsanteile beim klimagerechten Umbau unterstützt werden.",
+      "ursachen_ids": [
+        501
+      ],
+      "ursachen_offen": [
+        504
+      ],
+      "pruefsumme": "b7e0f0d2ecc8faa0"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "bund",
+      "beschreibung": "Rüstungsausgaben senken und das Geld in Bildung, Soziales, Gesundheit und die Transformation umschichten.",
+      "zitat": "Wir wollen die Rüstungsausgaben drastisch senken und stattdessen Investitionen in Bildung, Soziales, Gesundheit und eine gerechte Transformation.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "e7503ebe55ed36f7"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Schuldenbremse einhalten und Ausgabendisziplin statt höherer Besteuerung",
+      "zitat": "Trotz gegenwärtig hoher Steuereinnahmen lassen die ständig steigenden konsumtiven Ausgaben zunehmend weniger Raum für notwendige Investitionen. […] Wir setzen uns für eine Abkehr von übermäßiger Besteuerung und im Gegenzug für Ausgabendisziplin ein, um die Privathaushalte und unsere Unternehmen zu stärken sowie die Schuldenbremse einzuhalten und Verschuldung zurückführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        504
+      ],
+      "pruefsumme": "8a302783393a43c2"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Turboabschreibungen als schneller Wachstumsimpuls für Unternehmen.",
+      "zitat": "Wir wollen Turboabschreibungen für einen schnellen Wachstumsimpuls.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "d2a2a7b4f15f6306"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Steuerfinanzierte Sozialleistungen wie Bürgergeld und Wohngeld in einer Leistung an einer Stelle zusammenfassen",
+      "zitat": "Wir wollen das bürokratische Wirr-Warr der verschiedenen Sozialleistungen reduzieren, indem wir die steuerfinanzierten Sozialleistungen – wie das Bürgergeld und das Wohngeld – in einer Leistung und an einer staatlichen Stelle zusammenfassen.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "ddab4ed2ce54ed31"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "bund",
+      "beschreibung": "Sozialversicherungsbeiträge wieder in Richtung 40 Prozent bringen.",
+      "zitat": "Geringverdiener entlasten. Wer arbeitet, muss mehr haben als der, der nicht arbeitet. Unser Ziel für die Sozialversicherungsbeiträge: Wir wollen uns wieder auf die 40 Prozent hinbewegen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "1d70f6ccee6b8ce8"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Online-Betriebsratssitzungen und Online-Wahl im Betriebsverfassungsgesetz.",
+      "zitat": "Online und analog. Wir ermöglichen Online-Betriebsratssitzungen und Online-Betriebsversammlungen als gleichwertige Alternativen zu Präsenzformaten. Zusätzlich soll die Option, online zu wählen, im Betriebsverfassungsgesetz verankert werden.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "d3690b9b664ed4cc"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "bund",
+      "beschreibung": "Gründungen durch rechtliche Vereinfachung und Begleitung aus einer Hand erleichtern",
+      "zitat": "Wir werden Gründungen erleichtern durch rechtliche Vereinfachungen, eine Digitalisierung und Automatisierung von Gründungsprozessen und indem wir Gründer*innen in One-Stop-Shops Begleitung und Beratung aus einer Hand anbieten.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "92e94b7ddfccd93b"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Vorteile für Unternehmen, die Kita-Plätze bereitstellen, bei stärkerer Pflicht dazu.",
+      "zitat": "Unternehmen sollen stärker in die Pflicht genommen werden, wenn es um die Bereitstellung von Kita-Plätzen geht. Im Gegenzug soll es für diese Unternehmen steuerliche Vorteile geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        501
+      ],
+      "pruefsumme": "968751b43c53d3ac"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Öffnung für privates Kapital bei der Finanzierung der Autobahn GmbH",
+      "zitat": "Wir wollen den Finanzierungskreislauf Straße stärken, eigene Einnahmen für die Autobahn GmbH durch die LKW-Maut und eine Öffnung für privates Kapital, um eine auskömmliche und überjährige Planung und Finanzierung zu ermöglichen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "a052abd549785c57"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Aufbau von Produktionskapazitäten für Schlüsseltechnologien wie Mikrochips und Batterien vorantreiben",
+      "zitat": "Insbesondere werden wir den Aufbau von Produktionskapazitäten für Schlüsseltechnologien wie beispielsweise Mikrochips und Batterien weiter vorantreiben.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "630e5f487b090588"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Energieerzeugung für Industrie und Bürger zum Eigenverbrauch steuer- und abgabenfrei halten",
+      "zitat": "Die Technologieoffenheit wird gewährleistet, und für die Industrie sowie die Bürger wird die Energieerzeugung zum Eigenverbrauch steuer- und abgabenfrei gehalten.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "a6373ada9134b65f"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "bund",
+      "beschreibung": "Förderung von Selbständigkeit und Unternehmensgründungen durch Abbau von Vorschriften",
+      "zitat": "Diese Ziele wollen wir verwirklichen durch: […] Förderung von Selbständigkeit und Unternehmensgründungen unter anderem durch Abbau von Vorschriften auf das notwendige Minimum,",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "a030c4c6d9325a5e"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Eine Privatisierung von Infrastruktur soll ausgeschlossen bleiben.",
+      "zitat": "Eine Privatisierung von Infrastruktur bleibt ausgeschlossen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "3daa407d94a67b65"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Arbeitgeberverbände dürfen keine Mitgliedschaften ohne Tarifbindung anbieten.",
+      "zitat": "Arbeitgeberverbände dürfen keine tariflosen Mitgliedschaften anbieten.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "3fca04649e9f4471"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "bund",
+      "beschreibung": "Betriebe müssen Fördergelder zurückzahlen, wenn sie betriebsbedingt kündigen oder Beschäftigungsvereinbarungen brechen.",
+      "zitat": "Wenn Betriebe betriebsbedingte Kündigungen aussprechen und sich nicht an Beschäftigungsvereinbarungen halten oder ökologische Standards ignorieren, müssen sie Fördergelder zurückzahlen.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "d9ab3919da84d0df"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Zentrale öffentliche Dienstleistungen für Unternehmen bündeln, Daten nur einmal einreichen (Once-Only)",
+      "zitat": "Wir wollen, dass zentrale öffentliche Dienstleistungen für Unternehmen an einer Stelle gebündelt werden und Daten nach dem Once-Only-Prinzip nur einmal eingereicht werden müssen.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "ce29b7802274229b"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Eine Genehmigungsfiktion soll Anträge automatisch genehmigen, wenn eine Behörde nicht innerhalb einer Frist reagiert.",
+      "zitat": "Wir führen eine Genehmigungsfiktion ein, bei der Anträge automatisch genehmigt sind, wenn die Behörde nicht innerhalb einer gesetzten Frist reagiert.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "d2a0b58ee15aae45"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "bund",
+      "beschreibung": "Keine neuen Baustandards ohne nennenswerten Mehrwert.",
+      "zitat": "Baukostenmoratorium erlassen. Mit uns gibt es keine neuen Standards, die Baukosten ohne nennenswerten Mehrwert erhöhen.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "c39d06ef9b917cef"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "bund",
+      "beschreibung": "Berechtigungsschein für private Arbeitsvermittlung für Beschäftigte über 50 bei Kündigung",
+      "zitat": "Zudem sollen Arbeitnehmer über 50 Jahre bereits zum Zeitpunkt der Kündigung durch den Arbeitgeber Anspruch auf einen Berechtigungsschein für eine private Arbeitsvermittlung erhalten.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "171fe4b67d9b1203"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "bund",
+      "beschreibung": "Mehr Investitionen in den sozialen Wohnungsbau sollen den Wohnungsbau stützen.",
+      "zitat": "Wir wollen die Investitionen in den sozialen Wohnungsbau auf hohem Niveau stärken und verstetigen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "583292a48d062bff"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "bund",
+      "beschreibung": "Vergabe ohne vergabefremde Kriterien",
+      "zitat": "Die Berücksichtigung von vergabefremden Kriterien bei der Auftragsvergabe lehnen wir ab.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "acf275911234cb94"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "bund",
+      "beschreibung": "EU-Lieferkettenrichtlinie abschaffen (Teil der Green-Deal-Regeln)",
+      "zitat": "Berichtspflichten aus dem „Green Deal“ der EU-Kommission wollen wir abschaffen. […] Denn Regelungen wie die EU-Taxonomie, die EU-Richtlinie zur Nachhaltigkeitsberichterstattung (Corporate Sustainability Reporting Directive), die EU-Lieferkettenrichtlinie (Corporate Sustainability Due Diligence Directive) oder der Aktionsplan für Kreislaufwirtschaft sorgen nicht für mehr Klimaschutz und Nachhaltigkeit, sondern in erster Linie für Frust in den Betrieben. […] Wir treten für die vollständige Abschaffung der oben genannten Regelungen des Green Deal ein.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "d5937a4a1a408ee0"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Sektorziele wiederherstellen und verbindliche Emissionsgrenzen für Konzerne festlegen.",
+      "zitat": "Wir wollen verbindliche Ziele und Emissionsgrenzen und machen den Konzernen klare Vorschriften. Die Sektorziele stellen wir wieder her.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        501
+      ],
+      "pruefsumme": "2c6df8564dba6a7c"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "bund",
+      "beschreibung": "Schuldzinsen und Lizenzen an ausländische Holdings nicht mehr von der Gewerbesteuer abziehen.",
+      "zitat": "Schuldzinsen und Lizenzzahlungen an Holdinggesellschaften im Ausland gehören zu den wichtigsten Instrumenten für international tätige Unternehmen, Gewinne ins steuergünstige Ausland zu verschieben. Diese sollten deshalb bei der Berechnung der Gewerbesteuer nicht mehr vom Gewerbeertrag abgezogen werden dürfen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "c57e7b210faa699c"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "bund",
+      "beschreibung": "Änderungen im Tarifvertragsgesetz stützen die Bereitschaft, sich an Tarifverträge zu binden.",
+      "zitat": "Positive und negative Koalitionsfreiheit schützen. Wir stützen durch Änderungen im Tarifvertragsgesetz die Bereitschaft, sich an Tarifverträge zu binden.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "5fa7263b732cd6f4"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "bund",
+      "beschreibung": "Mehr privates Kapital für den Netzausbau gewinnen.",
+      "zitat": "Ein besonderes Augenmerk legen wir auf den integrierten und grenzüberschreitenden Netzausbau sowie auf eine effiziente Verknüpfung des Ausbaus von Erneuerbaren Energien, Netzen und Speichern. Dafür wollen wir mehr privates Kapital gewinnen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "626aaa08c9142c02"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Neue Gesetze sollen mit Praxis-, Digital- und Bürgercheck geprüft und verbindlich verankert werden.",
+      "zitat": "Dazu werden wir die Instrumente des Bürgerchecks, des Praxischecks und des Digitalchecks verzahnen und verbindlich in der Gesetzgebungsarbeit verankern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        505
+      ],
+      "pruefsumme": "1f3df2b2c49c1b5d"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "bund",
+      "beschreibung": "Volle Sozialversicherung ab dem ersten Euro statt Minijobs und Midijobs.",
+      "zitat": "Volle Sozialversicherung in jedem Arbeitsverhältnis ab dem ersten Euro statt Minijobs, Midijobs und Ausnahmen für ausländische Saisonbeschäftigte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        506
+      ],
+      "pruefsumme": "d6050b85b5508cea"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "bund",
+      "beschreibung": "Berichts- und Dokumentationspflichten für kleine und mittlere Unternehmen durch Schwellenwerte senken.",
+      "zitat": "Wir wollen Schwellenwerte so gestalten, dass kleine und mittlere Unternehmen (KMU) stärker von Berichts- und Dokumentationspflichten befreit werden.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "18deb570e669bfb5"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "bund",
+      "beschreibung": "Die Ausgestaltung der Arbeitszeit soll den Tarifvertragsparteien überlassen bleiben.",
+      "zitat": "Die konkrete Ausgestaltung der Arbeitszeit ist ein Kernbestandteil der Tarifautonomie. Die Tarifvertragsparteien können in den Branchen besser die jeweiligen Bedürfnisse und Gegebenheiten beurteilen und passgenaue Lösungen finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        507
+      ],
+      "pruefsumme": "ff06ced5db55ad66"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "bund",
+      "beschreibung": "Langfristige Energieimportverträge, die sich am niedrigsten Preis orientieren.",
+      "zitat": "Wir brauchen wieder langfristige Verträge zu Energieimporten, die sich am Kriterium des niedrigsten Preises orientieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        501
+      ],
+      "pruefsumme": "b3b737c98e395a7e"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Keine Übererfüllung von EU-Standards bei der Umsetzung in nationales Recht.",
+      "zitat": "Wir lehnen die Übererfüllung von EU-Standards bei der Umsetzung in nationales Recht ab.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "447e8eaba502b5c9"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Klimaschutzverträge für Unternehmen mit der höchsten CO₂-Einsparung pro Euro ausweiten",
+      "zitat": "Den Anwendungsbereich der Klimaschutzverträge werden wir ausweiten und so diejenigen Unternehmen finanziell fördern, die pro Euro am meisten CO₂ einsparen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "afde0f3f47818faa"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "bund",
+      "beschreibung": "Intensivphase mit hoher Kontaktdichte zum Jobcenter zu Beginn des Leistungsbezugs",
+      "zitat": "Intensivphase zu Beginn des Leistungsbezugs einführen, sodass in den ersten 12 Monaten die Kontaktdichte zum Jobcenter besonders hoch ist.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "582e9cfcba6db807"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Bau von CCS- oder CCU-Anlagen mit Superabschreibungen oder öffentlichen Krediten fördern.",
+      "zitat": "Den Bau von CCS- oder CCU-Anlagen wollen wir mithilfe von Superabschreibungen oder öffentlicher Kredite fördern.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "4e2784bcfa8f6225"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Die Allgemeinverbindlicherklärung von Tarifverträgen soll erleichtert werden.",
+      "zitat": "Wir werden die Allgemeinverbindlicherklärung von Tarifverträgen erleichtern und ein Verbandsklagerecht für Gewerkschaften einführen.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "05a71ba4a42bab04"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "bund",
+      "beschreibung": "Ablehnung neuer Zwangspflichten wie der elektronischen Rechnungsstellung.",
+      "zitat": "Digitalisierung kann aber auch die Bürokratielasten nach oben treiben, vor allem für kleinere Betriebe und Selbstständige, wenn sie zwangsweise verfügt wird. Das ist etwa bei der Pflicht zur elektronischen Rechnungsstellung und zur elektronischen Budgetierung der Fall. […] Derartige Zwangsmaßnahmen lehnen wir ab.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "ebd818b3622ddc28"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "bund",
+      "beschreibung": "Förderung privater Investitionen und Beteiligungen an Seehäfen",
+      "zitat": "Wir befürworten daher eine konsequente Reduktion von Gebühren und bürokratischen Vorschriften, insbesondere von belastenden Klimaschutzbestimmungen, sowie eine Förderung der Digitalisierung, private Investitionen und Beteiligungen an unseren Häfen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "d4317e4dd7339e70"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "bund",
+      "beschreibung": "Schuldenbremse so reformieren, dass Kreditaufnahme dem Umfang staatlicher Investitionen folgt",
+      "zitat": "Um die notwendigen Investitionen in Infrastruktur, in die Dekarbonisierung unseres Landes und in eine starke, zukunftsfähige Wirtschaft zu finanzieren, wollen wir die Schuldenbremse im Einklang mit den europäischen Regeln reformieren. Die Aufnahme von staatlichen Krediten soll dazu in dem Umfang ermöglicht werden, wie vom Staat Investitionen getätigt werden.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "de98be7eae2009d5"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Gewerkschaften ein Verbandsklagerecht geben",
+      "zitat": "Zusätzlich wollen wir die Gewerkschaften mit einem Verbandsklagerecht stärken.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "26d15dbf77498cce"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "bund",
+      "beschreibung": "Lohn- und Arbeitsbedingungen in Ost und West angleichen, um Lohnunterschiede zu überwinden",
+      "zitat": "Durch eine Angleichung der Lebens- und Arbeitsbedingungen in Ost und West wollen wir die Lohn- und Gehaltsunterschiede langfristig überwinden.",
+      "ursachen_ids": [
+        503
+      ],
+      "pruefsumme": "32d5750b2cb9aa2a"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Planungszeiten für Infrastrukturprojekte mindestens halbieren",
+      "zitat": "Ziel ist es die Planungszeiten für alle Infrastrukturprojekte mindestens zu halbieren, um Straßen, Schienen, Wasserstraßen und digitale Netze schneller auszubauen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "b2597816cf27981c"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Once-Only-Prinzip: Daten für Unternehmen und Bürger nur einmal an die Verwaltung übermitteln.",
+      "zitat": "Wir machen den digitalen Vollzug zum Standard. Dafür setzen wir auch das „Once-Only“-Prinzip konsequent um, wonach Bürger und Unternehmen ihre Daten nur ein einziges Mal an die Verwaltung übermitteln müssen.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "624f49247a9c961a"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "bund",
+      "beschreibung": "Fonds, in den alle Unternehmen einer Branche für die Weiterbildung ihrer Beschäftigten einzahlen.",
+      "zitat": "Unternehmen müssen alle Beschäftigten für veränderte Anforderungen und Aufgaben weiterbilden. Deswegen brauchen wir einen Fonds, in den alle Unternehmen einer Branche einzahlen.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "f94de59d4dca148b"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "bund",
+      "beschreibung": "Die kommunalen Altschulden sollen gelöst werden.",
+      "zitat": "Es bedarf endlich einer Lösung des spezifischen Problems der kommunalen Altschulden. Dabei wollen wir dafür Sorge tragen, dass auch die Situation der ostdeutschen Kommunen berücksichtigt wird, welche ebenfalls durch unverschuldete Altlasten herausgefordert sind.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "9f31ad7f55785706"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Arbeitsmarktdrehscheiben und Job-to-Job-Vermittlung sollen gemeinsam mit Sozialpartnern und Arbeitsagentur gefördert werden.",
+      "zitat": "Wir wollen durch regionale Zusammenschlüsse von Sozialpartnern und der Bundesagentur für Arbeit Arbeitsmarktdrehscheiben und Job-to-Job-Vermittlung fördern und Arbeitslosigkeit bereits im Ansatz verhindern.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "dacdb960ce8f59d4"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "bund",
+      "beschreibung": "Sicherheitsrelevante Unternehmen vor Übernahmen durch systemische Rivalen schützen.",
+      "zitat": "Mehr Realismus statt Naivität. Wir schützen sicherheitsrelevante Technologien, kritische Infrastrukturen und Unternehmen vor Übernahmen durch systemische Rivalen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "a03c4c240c04181b"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "bund",
+      "beschreibung": "Kleine und mittlere Unternehmen von Betriebsbeauftragten befreien, Schwellenwerte vereinheitlichen.",
+      "zitat": "Schluss mit immer mehr Betriebsbeauftragten. Die Pflicht zur Bestellung von Betriebsbeauftragten – zum Beispiel für Abfall, Brandschutz oder Sicherheit – belastet kleine und mittlere Unternehmen sehr. Wir befreien sie davon und vereinheitlichen die Schwellenwerte, ab denen Beauftragte berufen werden müssen.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "9907199c23350373"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "bund",
+      "beschreibung": "Subventionen zurückfahren",
+      "zitat": "Wir wollen Subventionen zurückfahren, damit Finanzhilfen und Steuerermäßigungen auf ein angemessenes Verhältnis zur wirtschaftlichen Wertschöpfung gebracht werden. […] Bestehende und neue Subventionsprogramme müssen künftig konsequent zeitlich befristet, degressiv ausgestaltet und extern evaluiert werden.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "d1186be836c688b0"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "bund",
+      "beschreibung": "Streikrecht in kritischen Bereichen durch Schlichtung und Notbetrieb regeln",
+      "zitat": "In kritischen Bereichen wie Transport, Gesundheits- und Sozialversorgung, Kindertagesstätten, Energie, Brand- und Zivilschutz sowie Abfallentsorgung braucht es jedoch eine verpflichtende Schlichtungsvereinbarung zu Beginn von Tarifverhandlungen sowie Mindestankündigungsfristen sowie die Sicherstellung eines Notbetriebs.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "a15595a7572a9799"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Klimaneutrale Neuzulassung von Pkw ab 2035 beibehalten",
+      "zitat": "Wir bleiben dabei, ab 2035 nur noch klimaneutrale Antriebe neuzuzulassen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "7ee0a6290b503d28"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Wahl eines geringeren Arbeitslosengeld-Anspruchs bei geringeren Beiträgen ermöglichen",
+      "zitat": "Deshalb wollen wir die Möglichkeit schaffen, sich für geringere Beitragszahlungen und in der Folge einen geringeren Anspruch auf Arbeitslosengeld zu entscheiden.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "22997250cabc0887"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Deutsches Lieferkettengesetz abschaffen.",
+      "zitat": "Belastungen sofort stoppen. Das deutsche Lieferkettengesetz schaffen wir ab.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "1e12965e3cdd2670"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Industriefonds, der in Zukunftsbranchen und Schlüsselindustrien investiert und Start-ups Beteiligungskapital gibt.",
+      "zitat": "Wir wollen über einen Industriefonds in relevante Zukunftsbranchen und Schlüsselindustrien investieren und innovativen Start-ups mit „geduldigem“ Kapital, das keine schnellen Renditen erwartet, zum Erfolg verhelfen.",
+      "ursachen_ids": [
+        501,
+        502
+      ],
+      "pruefsumme": "805932dcc85f6c27"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "bund",
+      "beschreibung": "Volkshochschulen finanziell stärken.",
+      "zitat": "Bildung endet nicht im Erwachsenenalter. Volkshochschulen müssen finanziell gestärkt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        502
+      ],
+      "pruefsumme": "f28e32a3b5970086"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "bund",
+      "beschreibung": "Beschleunigung des Bauens, etwa durch vereinfachte Genehmigung für sozialen Wohnungsbau.",
+      "zitat": "Notwendig ist auch die Beschleunigung von Bauvorhaben, etwa durch die Vereinfachung von seriellem Bauen und die Einführung eines vereinfachten Genehmigungsverfahrens für sozialen Wohnungsbau.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "77522f62824965de"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Anti-Gold-Plating-Gesetz: keine Regeln über das EU-Recht hinaus.",
+      "zitat": "EU-Bürokratie kleinhalten. Mit einem Gesetz gegen Draufsatteln – „Anti-Gold-Plating-Gesetz“ – nehmen wir Regelungen zurück, die über europäisches Recht hinausgehen, und unterbinden künftig jegliche Übererfüllung.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "6a7e9ad763f777fd"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "bund",
+      "beschreibung": "Längerer Bezug und höheres Arbeitslosengeld, leichterer Zugang zur Arbeitslosenversicherung.",
+      "zitat": "Mit längeren Rahmenfristen und kürzeren Anwartschaftszeiten verschaffen wir wieder mehr Menschen Zugang zur Arbeitslosenversicherung. Das Arbeitslosengeld soll länger gezahlt und auf 68 Prozent erhöht werden.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "96bd9a476cc0b999"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "bund",
+      "beschreibung": "Mindest-Elterngeld soll bis zur Kindergrundsicherung nicht auf das Bürgergeld angerechnet werden.",
+      "zitat": "Bis zur Einführung einer Kindergrundsicherung soll das Mindest-Elterngeld nicht auf Bürgergeld und Leistungen nach dem Asylbewerberleistungsgesetz angerechnet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        506
+      ],
+      "pruefsumme": "0005f4db61f3e819"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "Erweiterte Kürzung für Grundstücksunternehmen bei der Gewerbesteuer streichen",
+      "zitat": "Die erweiterte Kürzung für Grundstücksunternehmen im Gewerbesteuerrecht streichen wir.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "09191bc865b12a3d"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter personell und finanziell besser ausstatten.",
+      "zitat": "Die Jobcenter müssen personell und finanziell besser ausgestattet werden, um eine effektive Beratung und Unterstützung sicherzustellen.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "25abd1512e9629d6"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld unattraktiver machen, damit sich Mehrarbeit für Erwerbsfähige lohnt",
+      "zitat": "Weitere Bausteine, die die Rente langfristig stabilisieren: […] Reduzierung von Fachkräftemangel durch höhere Erwerbsanreize, indem Einkommensteuern gesenkt werden und das Bürgergeld unattraktiver gemacht wird,",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "8c8e739ccf708ce3"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Investitionsprogramm „Kinder und Bildung“ für kinder-, jugend- und familienfreundliche Infrastruktur.",
+      "zitat": "Mit einem Investitionsprogramm „Kinder und Bildung“ wollen wir in eine kinder-, jugend- und familienfreundliche Infrastruktur investieren.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "2edf6aef982447a1"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "bund",
+      "beschreibung": "Bürokratiebremse im Grundgesetz und Erfüllungsaufwand um sechs Milliarden Euro senken",
+      "zitat": "Mit einer Bürokratiebremse im Grundgesetz verankern wir den Bürokratieabbau in unserer Verfassung. Wir wollen sicherstellen, den Erfüllungsaufwand für Betriebe im Saldo um mindestens sechs Milliarden Euro pro Legislaturperiode zu reduzieren.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "524652cbf997124e"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Langjährig Versicherte erhalten bei Arbeitslosigkeit 60 % des letzten Nettogehalts, bis sie eine zumutbare Beschäftigung finden.",
+      "zitat": "Um das Abrutschen in die Grundsicherung zu verhindern, sollen langjährig Versicherte so lange 60 Prozent ihres letzten Nettogehalts erhalten, bis ihnen eine zumutbare Beschäftigung angeboten wird oder sie eigenständig eine gefunden haben.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "f3bf3d0b2575d621"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "bund",
+      "beschreibung": "Auf EU-Ebene strengere soziale und ökologische Kriterien bei der EU-Taxonomie durchsetzen.",
+      "zitat": "[Partei] setzt sich für strengere soziale und ökologische Kriterien bei der EU-Taxonomie ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        505
+      ],
+      "pruefsumme": "38acd1aa1d784506"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Steuermittel für die Forschungsförderung nur an tarifgebundene Einrichtungen vergeben.",
+      "zitat": "Steuermittel für die Forschungsförderung sollen nur an tarifgebundene Einrichtungen vergeben werden.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "dad26e914551fe93"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "bund",
+      "beschreibung": "Sofortabschreibungsgrenze für geringwertige Wirtschaftsgüter erhöhen, Sammelabschreibung erweitern",
+      "zitat": "Wir erhöhen die Sofortabschreibungsgrenze für geringwertige Wirtschaftsgüter und erweitern die Sammelabschreibung für Wirtschaftsgüter, deren Wert über der Sofortabschreibungsgrenze liegt.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "68fe8b4dc1e50f0c"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "bund",
+      "beschreibung": "Allgemeinverbindlichkeit von Tarifverträgen stärken.",
+      "zitat": "Allgemeinverbindlichkeit von Tarifverträgen stärken. Die zentrale Rolle im Tarifausschuss müssen weiter die Sozialpartner spielen.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "8ecb213e09e58d85"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "bund",
+      "beschreibung": "Im Haushalt stärker priorisieren und effizienter mit Einnahmen umgehen",
+      "zitat": "Er ist aber kein Ersatz für die Aufgabe, im Haushalt stärker zu priorisieren und effizienter mit den vorhandenen Einnahmen umzugehen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "e9ec57f013894cce"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Beschäftigte bei strategischen Unternehmensentscheidungen in Umbrüchen beteiligen.",
+      "zitat": "Gerade in Zeiten wirtschaftlicher Umbrüche wollen wir dafür sorgen, dass die Beschäftigten auch bei strategischen […] beteiligt werden.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "ccfed7dbfc66f7c7"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Personenunternehmen sollen steuerlich entlastet werden, wenn sie ihre Gewinne wieder investieren.",
+      "zitat": "Wenn Personenunternehmen ihre Gewinne wieder investieren, wollen wir sie steuerlich entlasten.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "40f3fa17dff8c842"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "bund",
+      "beschreibung": "Weiterbildung nur bei Bildungsträgern, die ihren Vermittlungserfolg nachweisen",
+      "zitat": "Dazu wollen wir […] Weiterbildungsmaßnahmen nur noch bei Bildungsträgern durchführen, die den Vermittlungserfolg ihrer Maßnahmen nachweisen",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "2013e520cc49ff49"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Zuverdienste von Witwen und Witwern nicht auf die Hinterbliebenenrente anrechnen",
+      "zitat": "Wir wollen der Rentenversicherung mehr Beitragszahler zuführen, die Verrentung flexibler und gerechter gestalten und Anreize für eine freiwillige Verlängerung der Lebensarbeitszeit setzen, indem wir: […] die Zuverdienste von Witwen und Witwern nicht auf die Hinterbliebenenrente anrechnen",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "67ed319177a0134b"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "bund",
+      "beschreibung": "Beitragsstabilität in der Sozialversicherung, um den Anstieg der Lohnnebenkosten zu begrenzen",
+      "zitat": "Wir engagieren uns für eine Beitragsstabilität in der Sozialversicherung, um den Anstieg der Lohnnebenkosten zu begrenzen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "0d820d40dc47615c"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "bund",
+      "beschreibung": "Öffentlich geförderter Beschäftigungssektor mit zusätzlichen Arbeitsplätzen für dauerhaft vom Arbeitsmarkt Ausgeschlossene.",
+      "zitat": "Für Menschen, die dauerhaft vom regulären Arbeitsmarkt ausgeschlossen sind, schaffen wir zusätzliche Arbeitsplätze in einem öffentlich geförderten Beschäftigungssektor („sozialer Arbeitsmarkt“).",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "8d5f5fbc3ef9292f"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Versicherer und Pensionsfonds sollen stärker in Venture Capital investieren können",
+      "zitat": "Kapitalsammelstellen wie Versicherer und Pensionsfonds sollen stärker in Aktien und Venture Capital investieren können.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "46775f41b63a8716"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "bund",
+      "beschreibung": "Strompreiskompensation für energieintensive Unternehmen breiter ausgestalten",
+      "zitat": "Zudem setzen wir uns ein für eine breitere Ausgestaltung der Strompreiskompensation für energieintensive Unternehmen, die im globalen Wettbewerb stehen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "14bf8e6a0d92ae7b"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "bund",
+      "beschreibung": "Familien mit niedrigem Lohneinkommen sollen ohne ergänzendes Bürgergeld auskommen, durch Kindergeld, Kinderzuschlag und Wohngeld.",
+      "zitat": "Im nächsten Schritt wollen wir erreichen, dass Familien – insbesondere auch Alleinerziehende – mit eigenem niedrigem Lohneinkommen mit einer Kombination aus Kindergeld, Kinderzuschlag und Wohngeld nicht auf ergänzendes Bürgergeld angewiesen sind.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "f85b9c1f76c8b3fd"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "bund",
+      "beschreibung": "Schwellenwerte für die Definition von KMU moderat anheben, damit mehr Unternehmen Ausnahmen nutzen",
+      "zitat": "Damit mehr Unternehmen von den KMU-Ausnahmeregeln profitieren können, werden wir die Schwellenwerte für die Definition von KMU moderat anheben.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "df358bdabc7438c3"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "bund",
+      "beschreibung": "Aufstiegs-BAföG ausbauen und eine zweite Fortbildung fördern",
+      "zitat": "Das Aufstiegs-BAföG bauen wir zielgerichtet aus und ermöglichen die Förderung einer zweiten Fortbildung auf derselben Stufe.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "88128e7e3a5ad34c"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "bund",
+      "beschreibung": "Ausgaben für Forschung und Entwicklung bis 2030 auf mindestens 4 % der Wirtschaftsleistung steigern.",
+      "zitat": "Wir wollen die Ausgaben für Forschung und Entwicklung bis 2030 auf mindestens 4 % der Wirtschaftsleistung steigern.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "9c75477848e4a47f"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "bund",
+      "beschreibung": "Mit der EU-Kommission sollen die Flottenziele für Autos beibehalten, der Weg dorthin aber pragmatischer gestaltet werden.",
+      "zitat": "Wir werden mit der EU-Kommission in Verhandlungen treten, die Ziele beizubehalten, aber den Weg dorthin pragmatischer zu gestalten.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "3ee434e54ec44a5c"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "bund",
+      "beschreibung": "Berufliche Weiterqualifizierung in Transformationsnetzwerken, um Arbeitslosigkeit zu vermeiden",
+      "zitat": "Mit gezielten Forschungsprogrammen und dem Ausbau der regionalen Transformationsnetzwerke unterstützen wir die Fortentwicklung von Geschäftsmodellen und berufliche Weiterqualifizierung zur Vermeidung von Arbeitslosigkeit, insbesondere in den Bereichen vernetztes Fahren, Batteriezellen und KI.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "0d2478b1745a5cc2"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "bund",
+      "beschreibung": "Konnexitätsprinzip strikt einhalten, damit Kommunen nicht zusätzlich belastet werden",
+      "zitat": "In der Praxis wird dieses Prinzip zulasten insbesondere der Kommunen nicht durchgehend eingehalten, was dort zu erheblichen finanziellen Belastungen führt. Wir fordern die strikte Einhaltung des verfassungsrechtlich geregelten Prinzips.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "b36e8317df1e6046"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "bund",
+      "beschreibung": "Mercosur-Abkommen unverzüglich ratifizieren",
+      "zitat": "Wir engagieren uns für eine unverzügliche Ratifizierung des Mercosur-Abkommens.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "13e4b263e6f96d92"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Privates Kapital für den Ausbau der Wärmenetze aktivieren, Finanzierung durch Bürgschaften verbilligen",
+      "zitat": "Außerdem werden wir privates Kapital für den Ausbau der Wärmenetze aktivieren und die Finanzierungskosten durch öffentliche Bürgschaften senken.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "d912fae5e1394689"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "bund",
+      "beschreibung": "Rekommunalisierungsfonds aus Bundesmitteln, um privatisierte Betriebe zurück in die öffentliche Hand zu holen.",
+      "zitat": "Wir fordern einen Rekommunalisierungsfonds aus Bundesmitteln, auf den Kommunen und Länder zurückgreifen können, um privatisierte Betriebe zurück in die öffentliche Hand zu holen und gemeinnützig zu betreiben.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "5a68d6d6e0c62e90"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Qualifizierungszeiten in der Arbeitslosigkeit sollen die Bezugsdauer des Arbeitslosengelds nicht mehr verkürzen.",
+      "zitat": "Deshalb werden wir Zeiten einer Qualifizierung während der Arbeitslosigkeit nicht mehr auf die Bezugsdauer des Arbeitslosengelds anrechnen, sodass sich der Anspruch auf Unterstützung durch die Arbeitslosenversicherung entsprechend verlängert.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "4ba99161e65a5e6d"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn und Steuerentlastung kleiner Einkommen sollen sicherstellen, dass sich Erwerbsarbeit lohnt.",
+      "zitat": "Mit einem Mindestlohn von mindestens 15 Euro – spätestens ab 2026 16 Euro – sowie Steuerentlastungen für kleine Einkommen stellen wir sicher, dass sich Erwerbsarbeit lohnt.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "081206e691252733"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "bund",
+      "beschreibung": "Leitmärkte mit festen Anteilen von grünem Stahl made in Germany, etwa bei der Bahn.",
+      "zitat": "Damit Wasserstoff in Deutschland wirklich Fuß fassen kann, schaffen wir Leitmärkte für grünen Stahl made in Germany – das heißt, feste Anteile von grünem Stahl, zum Beispiel bei der Bahn oder in Umspannplattformen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "38b5c38bfa122678"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "bund",
+      "beschreibung": "Reform des Statusfeststellungsverfahrens, damit Auftraggeber Selbstständige rechtssicher beauftragen können.",
+      "zitat": "Wir streben eine Reform des Statusfeststellungsverfahrens an, damit Musikschulen, Volkshochschulen und Unternehmen wieder rechtssicher und ohne Angst vor Nachzahlungen oder gar vor strafrechtlicher Verfolgung Selbstständige beauftragen können, wenn diese nicht längerfristig überwiegend für denselben Auftraggeber arbeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        502
+      ],
+      "pruefsumme": "18e160d9d22f1a84"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "bund",
+      "beschreibung": "Mehr Tariföffnungsklauseln für passendere Regelungen vor Ort.",
+      "zitat": "Mehr Tariföffnungsklauseln. So ermöglichen wir Regelungen, die sowohl für Mitarbeiterinnen und Mitarbeiter als auch für Betriebe vor Ort passender sein können als unflexible Pauschalregelungen in der Fläche.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "2b68245cb38eed63"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "bund",
+      "beschreibung": "Forschungsausgaben von Wirtschaft und Staat bis 2030 auf 3,5 Prozent des BIP.",
+      "zitat": "Höhere Ausgaben sichern. Wir sorgen dafür, dass Wirtschaft und Staat bis 2030 jährlich 3,5 Prozent des Bruttoinlandsprodukts für Forschung und Entwicklung aufwenden.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "a65b61995161600a"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Gründungsfinanzierung ausbauen und steuerliche Bedingungen für Wagniskapital verbessern.",
+      "zitat": "Deutschland als Venture Capital- und Startup-Standort etablieren. Wir bauen die Gründungsfinanzierung für innovative Unternehmen aus und schaffen attraktive steuerliche Bedingungen für Wagniskapital.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "d7a257a965a3ab98"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "bund",
+      "beschreibung": "Aufhebung des faktischen Verbrenner-Verbots ab 2035",
+      "zitat": "Deshalb setzen wir uns für eine umgehende Aufhebung des faktischen Verbrenner-Verbots ab dem Jahr 2035",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "83a2f92fd69a809f"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "bund",
+      "beschreibung": "Mitbestimmungsrechte der Betriebe bei Qualifizierung und Klimaschutz erweitern",
+      "zitat": "Personalräte, Schwerbehinderten-, Jugend- und Ausbildungsvertretungen – stärken, indem wir die Mitbestimmungsrechte in Sachen Klima- und Umweltschutz, Qualifizierungsmaßnahmen, Personalentwicklung sowie Gleichstellung im Betrieb erweitern.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "d410f3cc18418cb3"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "bund",
+      "beschreibung": "Energiesteuer auf Heiz- und Kraftstoffe bis auf null abschmelzen",
+      "zitat": "Die EU-Mindestsätze für die Energiesteuer auf Heiz- und Kraftstoffe wollen wir angesichts des tendenziell steigenden CO2-Preises sukzessive bis auf null abschmelzen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "202f9f0aacb9eab9"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "bund",
+      "beschreibung": "Besitzstandsregelung abschaffen, um den Regelsatz abzusenken",
+      "zitat": "Deshalb wollen wir mit der Abschaffung der sogenannten Besitzstandsregelung die Voraussetzung dafür schaffen, den Regelsatz abzusenken.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "4116fc9b575f0c68"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "bund",
+      "beschreibung": "Eine generelle Privatisierung des Wassers und der Wasserwerke ausschließen",
+      "zitat": "Eine generelle «Privatisierung» des Wassers oder der Wasserwerke, die durch Richtlinien der EU angeregt wird, darf es nicht geben.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "9095c9eba3b44a80"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld abschaffen und durch eine Neue Grundsicherung ersetzen.",
+      "zitat": "„Bürgergeld“ abschaffen. Das sogenannte „Bürgergeld“ in der jetzigen Form schaffen wir ab und ersetzen es durch eine Neue Grundsicherung.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "f1100f250b435cd3"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "bund",
+      "beschreibung": "Vergaberecht modernisieren, um nachhaltige Beschaffung zu vereinfachen",
+      "zitat": "Um die Vergabestellen gerade der Kommunen und die Wirtschaft um Verwaltungskosten von über einer Milliarde Euro zu entlasten, modernisieren wir das Vergaberecht umfassend, um nachhaltige Beschaffung zu vereinfachen und zur Regel zu machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        507
+      ],
+      "pruefsumme": "af9467202b5c73e2"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "bund",
+      "beschreibung": "EU-Lieferkettenrichtlinie unbürokratisch in deutsches Recht übertragen",
+      "zitat": "Wir sorgen dafür, dass die Lieferkettenrichtlinie unbürokratisch in deutsches Recht übertragen wird.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "fee26537c4ab8b1d"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsprozesse für Glasfaser- und Mobilfunkausbau beschleunigen",
+      "zitat": "Wir werden bessere Rahmenbedingungen für den Ausbau von Glasfaser und 5G-Mobilfunk schaffen, indem wir Genehmigungsprozesse beschleunigen, alternative Verlegemethoden erleichtern und Open Access fördern.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "afefba18d3ee4f38"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "bund",
+      "beschreibung": "Betriebsratswahlen erleichtern, Behinderung von Wahlen strenger verfolgen und Gewerkschaften Zugang gewähren.",
+      "zitat": "Kein Betrieb ohne Betriebsrat! Betriebsratswahlen müssen einfacher werden, Behinderung von Wahlen und Betriebsräten muss strenger verfolgt und Gewerkschaften müssen verlässlich Zugang bekommen, insbesondere auch digital.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "32f7d1f5811b1adb"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "bund",
+      "beschreibung": "Kommunen die nötigen finanziellen Mittel bereitstellen, damit sie ihre Ausgaben selbst priorisieren können.",
+      "zitat": "Sie sollen zukünftig selbst die Prioritäten ihrer Ausgaben festlegen dürfen. Es soll das gemacht werden, was gebraucht wird und nicht nur das, wofür gerade Fördermittel da sind. Dafür sind den Kommunen die erforderlichen finanziellen Mittel bereitzustellen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "351e78e627c5b3a5"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "bund",
+      "beschreibung": "DSGVO abschaffen und durch ein schlankes Bundesdatenschutzgesetz ersetzen",
+      "zitat": "Die DSGVO kommt ihrem eigentlichen Ziel […] belastet aber gerade kleine und mittlere Unternehmen […]. Daher fordert [Partei] die Abschaffung der DSGVO und Rückkehr zu einem schlanken, aber effektiven Bundesdatenschutzgesetz.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "a32351bf6dfd6a18"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "bund",
+      "beschreibung": "Sozialleistungen aus einer Hand bei den Berechtigten ankommen lassen.",
+      "zitat": "Leistung aus einer Hand. Sozialleistungen müssen künftig nicht nur bürokratiearm und digital, sondern auch aus einer Hand bei den Leistungsberechtigten ankommen.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "95f604062036f03b"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche Fördermittel für den Umbau von Unternehmen sollen an Tarifbindung, Standort, Beschäftigungssicherung und Qualifizierung gebunden werden.",
+      "zitat": "Wenn öffentliche Gelder und Fördermittel für die Bewältigung der Transformation von Unternehmen eingesetzt werden, sollen sie konsequent an die Kriterien Tarifbindung, Standortentwicklung, Beschäftigungssicherung und Qualifizierungsstrategien gebunden werden.",
+      "ursachen_ids": [
+        507
+      ],
+      "ursachen_offen": [
+        502
+      ],
+      "pruefsumme": "06335eec3986db91"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "bund",
+      "beschreibung": "Mehr Tarifbindung soll die Löhne in Ostdeutschland stärken.",
+      "zitat": "Entscheidend bleibt aber, die Tarifbindung zu stärken, um die Löhne in Ostdeutschland zu stärken und langfristig Löhne oberhalb des Mindestlohns zu sichern.",
+      "ursachen_ids": [
+        503
+      ],
+      "pruefsumme": "04e95d05d15d7aa0"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "bund",
+      "beschreibung": "Online-Portal als One-Stop-Shop mit Once-Only-Prinzip für Behördendienste.",
+      "zitat": "Mit einem zentralen Online-Portal für Bürger und Unternehmen als „One-Stop-Shop“ für alle behördlichen Dienstleistungen, in dem Daten nur einmal eingegeben werden müssen („Once-Only-Prinzip“) wollen wir das Leben für die Menschen vereinfachen.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "90c72520dfeb065f"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "bund",
+      "beschreibung": "Sozialabgaben auf höchstens 40 Prozent begrenzen",
+      "zitat": "Wir wollen ausschließen, dass die Sozialabgaben über das Niveau von 40 Prozent immer weiter steigen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "218e2913f749ff32"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "bund",
+      "beschreibung": "Anspruch auf Arbeitslosengeld für neue Beschäftigte erst nach Beitragsjahren und zunächst befristet",
+      "zitat": "Grundsätzlich soll der Anspruch auf Arbeitslosengeld für Personen, die ab 2026 erstmalig eine sozialversicherungspflichtige Beschäftigung aufnehmen, erst nach drei vollen Beitragsjahren eintreten und zunächst auf sechs Monate beschränkt werden.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "d76fdd46cfe11590"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "bund",
+      "beschreibung": "Beschäftigungsgesellschaften für Beschäftigte, die durch den Umbau ihre Stelle verlieren, mit Weitervermittlung.",
+      "zitat": "Für Beschäftigte, die aufgrund des sozialökologischen Umbaus der Wirtschaft ihre alte Arbeitsstelle verlieren, wollen wir Beschäftigungsgesellschaften gründen, sodass sie gute Arbeitsbedingungen nicht verlieren und ihre Regionen nicht verlassen müssen.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "91955698bf96b42a"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "bund",
+      "beschreibung": "Krankenversicherungsbeiträge über geringere Verwaltungskosten senken",
+      "zitat": "Ein weiterer Ansatzpunkt zur Senkung der Krankenversicherungsbeiträge sind die exorbitant hohen Verwaltungskosten, die wir durch eine Zusammenführung von Kranken- und Pflegeversicherung […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        501
+      ],
+      "pruefsumme": "6e288bbd210445e0"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "bund",
+      "beschreibung": "Regionale Wirtschaftskreisläufe fördern und Importabhängigkeiten verringern.",
+      "zitat": "Wir wollen regionale Wirtschaftskreisläufe fördern und Importabhängigkeiten verringern.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "b963b6b082e10c8a"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "bund",
+      "beschreibung": "Minijobs schrittweise in sozialversicherungspflichtige Beschäftigung überführen",
+      "zitat": "Minijobs wollen wir schrittweise in sozialversicherungspflichtige Beschäftigung überführen, mit Ausnahmen für Rentner*innen, Schüler*innen und Studierende.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "db146e55fe18bb39"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "bund",
+      "beschreibung": "Handelsabkommen sollen im EU-Ministerrat mit qualifizierter Mehrheit entschieden und schneller abgeschlossen werden.",
+      "zitat": "Handelsabkommen sollen daher durch eine qualifizierte Mehrheit im Ministerrat der EU entschieden werden.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "c4a857a414ee0b30"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "bund",
+      "beschreibung": "Keine Übererfüllung von EU-Richtlinien (Gold-Plating-Verbot, 1:1-Umsetzung)",
+      "zitat": "Deshalb muss es ein striktes Gold Plating-Verbot geben, das heißt: Europäische Richtlinien dürfen nur 1:1 in deutsches Recht umgesetzt werden.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "5d07d91632153ccc"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "bund",
+      "beschreibung": "Kindergrundsicherung einführen",
+      "zitat": "Deshalb wollen wir schnellstmöglich eine Kindergrundsicherung einführen.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "66d1f13ff08bf36f"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "bund",
+      "beschreibung": "Kindergrundsicherung, die vier soziale Leistungen für Kinder bündelt.",
+      "zitat": "Um Kinderarmut wirksam zu bekämpfen, wollen wir eine eigenständige Kindergrundsicherung einführen, von der alle Kinder und Jugendlichen profitieren. Sie bündelt vier soziale Leistungen:",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "abe125ccb1618632"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "bund",
+      "beschreibung": "Verbot des Verbrennungsmotors im Verkehrssektor aufheben",
+      "zitat": "Im Verkehrssektor wird sich [Partei] auf allen Ebenen dafür einsetzen, das Verbot des Verbrennungsmotors aufzuheben.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "edd4feccaf139c03"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "bund",
+      "beschreibung": "Bundesweites Kommunalentschuldungspaket und Befreiung der Kommunen von Haushaltssicherungskonzepten.",
+      "zitat": "Um Kommunen wieder handlungsfähig zu machen, müssen sie von Haushaltssicherungskonzepten, Haushaltskonsolidierungen und Nothaushalten befreit werden. Es braucht ein bundesweites Kommunalentschuldungspaket.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "2ed8ad3f42385a59"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "bund",
+      "beschreibung": "Verbrenner-Verbot rückgängig machen.",
+      "zitat": "Wir stehen zum Auto und zur Automobilindustrie. Das Verbrenner-Verbot muss rückgängig gemacht werden.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "5caac290054d8ce3"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "bund",
+      "beschreibung": "Handelsabkommen nur unter verbindlichen Standards und Prinzipien verhandeln",
+      "zitat": "Wir verhandeln entsprechend folgender Prinzipien: rechtsverbindliche und einklagbare ökonomische, soziale und ökologische Standards […] und die Begrenzung von zukünftigen Investitionsabkommen auf direkte Enteignung und Diskriminierung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        501
+      ],
+      "pruefsumme": "a1f5950d28092cbf"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "bund",
+      "beschreibung": "Lieferkettengesetz stärken mit Beschwerdemechanismen und Haftungsregeln.",
+      "zitat": "Deswegen fordern wir ein stärkeres Lieferkettengesetz, das Beschwerdemechanismen für Betroffene und Haftungsregeln bei Verstößen gegen die unternehmerischen Sorgfaltspflichten enthält.",
+      "ursachen_ids": [
+        505
+      ],
+      "pruefsumme": "25d2a4fe90841068"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "bund",
+      "beschreibung": "Tarifautonomie respektieren, keine politischen Eingriffe in die Mindestlohnkommission",
+      "zitat": "Wir respektieren die Tarifautonomie und lehnen politische Eingriffe in die Arbeit der unabhängigen Mindestlohnkommission ab.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "74dfc8b2ce11340e"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "bund",
+      "beschreibung": "Allgemeinverbindlichkeitserklärung von Tarifverträgen erleichtern.",
+      "zitat": "Zudem wollen wir die Allgemeinverbindlichkeitserklärung von Tarifverträgen erleichtern.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "fd52a55bdff22e30"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "bund",
+      "beschreibung": "Die Tarifbindung soll deutlich erhöht werden; wer nach Tarif arbeitet, soll höhere Bezahlung bekommen.",
+      "zitat": "Wir werden die Tarifbindung deutlich erhöhen. Wer mit Tarifvertrag arbeitet, bekommt höhere Bezahlung und bessere Arbeitsbedingungen.",
+      "ursachen_ids": [
+        507
+      ],
+      "pruefsumme": "76a3738174afc543"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "bund",
+      "beschreibung": "Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen.",
+      "zitat": "Geringqualifizierte finden leichter Schritt für Schritt zum Berufsabschluss. Deshalb werden wir Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen.",
+      "ursachen_ids": [
+        502
+      ],
+      "pruefsumme": "db626df38d6c57b3"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "bund",
+      "beschreibung": "Körperschaftsteuer auf 25 Prozent anheben.",
+      "zitat": "Wir fordern, dass die Körperschaftsteuer auf 25 Prozent erhöht wird.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "364803d4f545b5e0"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "bund",
+      "beschreibung": "Keine zusätzliche Netzentgeltbelastung für industrielle Großverbraucher.",
+      "zitat": "Eine zusätzliche Netzentgeltbelastung für industrielle Großverbraucher, die nicht flexibel produzieren können, lehnen wir ab.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "71aab004b91d98be"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "bund",
+      "beschreibung": "Mehr Stunden sollen sich für Menschen mit ergänzender Unterstützung stärker lohnen",
+      "zitat": "Wenn Menschen trotz Arbeit auf zusätzliche Unterstützung angewiesen sind, soll es sich für sie noch mehr als bisher lohnen, ihren Stundenumfang zu erhöhen.",
+      "ursachen_ids": [
+        506
+      ],
+      "pruefsumme": "99c2b1c319bcf533"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "bund",
+      "beschreibung": "Die Schuldenregel im Grundgesetz soll so reformiert werden, dass Zukunftsinvestitionen nicht behindert werden.",
+      "zitat": "Deshalb wollen wir die Schuldenregel im Grundgesetz so reformieren, dass Investitionen in die Zukunftsfähigkeit unseres Landes und in den Wohlstand nicht behindert werden.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "17424c505f1c53da"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "bund",
+      "beschreibung": "Neue Kernforschungszentren und Kernkraftwerke schaffen, um die Position in der Kerntechnik zurückzugewinnen",
+      "zitat": "[Partei] wird in Deutschland neue, dringend benötigte Kernforschungszentren und Kernkraftwerke schaffen, um seine führende Position in der Kerntechnik zurückzugewinnen.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "6748063858d40369"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "bund",
+      "beschreibung": "Rechtsrahmen für Fusionskraftwerke schaffen (Fusionsforschung)",
+      "zitat": "Wir wollen ein technologieoffenes Forschungsfreiheitsgesetz und damit in Deutschland durch exzellente Fusionsforschung die Voraussetzungen für den Bau von Fusionskraftwerken schaffen, den hinderlichen Rechtsrahmen für Gentechnologie reformieren",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "60d8093b031325b1"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "bund",
+      "beschreibung": "Die steuerliche Forschungsförderung soll auch auf größere Unternehmen ausgeweitet werden.",
+      "zitat": "Wir werden uns für eine beihilfekonforme Regelung einsetzen, mit der wir die steuerliche Forschungsförderung auch auf größere Unternehmen ausweiten.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "a1f31a3a842753e8"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "bund",
+      "beschreibung": "Wer eine Leistung veranlasst, soll ihre Finanzierung tragen (Konnexität).",
+      "zitat": "Wer bestellt, bezahlt. Wir orientieren uns am Grundsatz der Konnexität. Für uns ist klar: Wer eine Leistung veranlasst oder ausweitet, muss für ihre Finanzierung aufkommen.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "495319f45a75a222"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "bund",
+      "beschreibung": "Gewerbesteuer durch eine andere Unternehmensteuer ersetzen und das Steuerrecht entbürokratisieren",
+      "zitat": "Dazu wollen wir das deutsche Steuerrecht entbürokratisieren, die Gewerbesteuer durch eine international systemtaugliche Alternative ersetzen und Einkünfte aus Kapitalvermögen, aus Vermietung und Verpachtung einfacher besteuern.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "5fe8a0ffb185ab03"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "bund",
+      "beschreibung": "Mercosur-Abkommen zügig in Kraft setzen.",
+      "zitat": "Abkommen schließen. Mercosur ist ausverhandelt und muss jetzt zügig in Kraft treten.",
+      "ursachen_ids": [
+        501
+      ],
+      "pruefsumme": "6024ce7d6d11a962"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "bund",
+      "beschreibung": "Kommunen durch auskömmlichere Finanzierung und den Deutschlandfonds Investitionen ermöglichen",
+      "zitat": "Durch eine auskömmlichere Finanzierung der Kommunen und den Deutschlandfonds geben wir Kommunen endlich die Möglichkeit, diese dringend notwendigen Investitionen zu finanzieren.",
+      "ursachen_ids": [
+        504
+      ],
+      "pruefsumme": "1cb8f6d17a901ff3"
+    }
+  ]
+}
