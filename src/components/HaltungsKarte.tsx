@@ -1,5 +1,5 @@
 import { useDaten } from '../data/kontext'
-import { haltungskarte, POSITION_TEXT } from '../logic/haltung'
+import { haltungskarte, POSITION_TEXT, wenigPositionenHinweis } from '../logic/haltung'
 import { ProgrammLink } from './belege'
 import { parteiStil } from './stil'
 
@@ -20,11 +20,17 @@ export function HaltungsKarte({ haltungId, onThema }: { haltungId: number; onThe
   const karte = haltungskarte(daten, haltungId)
   if (!karte) return null
   const { haltung } = karte
+  const wenige = wenigPositionenHinweis(karte)
 
   return (
     <section className="haltungskarte" aria-label="Haltungskarte">
       <h3>{haltung.frage}</h3>
       <p className="meta">{haltung.beschreibung}</p>
+      {wenige && (
+        <p className="meta" role="note">
+          <strong>{wenige}</strong>
+        </p>
+      )}
 
       <ul className="position-liste">
         {karte.positionen.map(({ partei, position: p }) => (

@@ -277,7 +277,8 @@ export interface AnalyseAntwort {
   thema_id: number | null
   /**
    * Nur bei einer Nachfrage zu einem Problem, wenn die KI beim Thema unsicher war oder mehrere Probleme erkannt
-   * hat: bis zu zwei weitere Themen, die in Frage kommen (docs/plan-zuordnung.md). Sonst fehlend.
+   * hat: bis zu zwei weitere Themen, die in Frage kommen (docs/plan-zuordnung.md). Passt zu einem Problem kein
+   * Thema: bis zu drei verwandte Themen zum Antippen (docs/plan-abdeckung.md). Sonst fehlend.
    */
   thema_kandidaten?: number[]
   /** Antwort auf „Nichts davon passt“: Thema ohne Ursachen, ohne Wertung („noch nicht erfasst“). */

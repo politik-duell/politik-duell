@@ -175,7 +175,9 @@ ${
 - "thema_sicher": true nur, wenn genau ein Thema eindeutig passt. Passen mehrere Themen oder berührt die
   Schilderung das Thema nur am Rand: false.
 - "thema_kandidaten": bei "thema_sicher": false oder "mehrere_probleme": true bis zu zwei weitere Themen-IDs,
-  die ebenfalls in Frage kommen; sonst [].
+  die ebenfalls in Frage kommen. Bei "thema_id": null und "typ": "problem": bis zu drei Themen-IDs, die denselben
+  Lebensbereich berühren und der Person weiterhelfen könnten – die nächstliegende zuerst; ohne erkennbaren Bezug [].
+  Sonst [].
 - "mehrere_probleme": true, wenn die Person mehrere verschiedene Probleme nennt, die zu verschiedenen Themen
   gehören (z. B. „Der Hausarzt ist weit weg, und der Bus fährt kaum“). Dann "thema_id" für das Problem, das sie
   zuerst oder am deutlichsten nennt, die übrigen in "thema_kandidaten", und in "nachfrage" genau eine kurze,
@@ -499,12 +501,14 @@ export async function ordneEin(
   // Der Satz zur Abweichung steht nur über einer Auswahl ohne Vorauswahl – nie neben vorausgewählten Ursachen.
   const satz = abweichung && antwort.nachfrage && antwort.thema_id === thema?.id ? bereinigeAbweichung(abweichung, parteien) : null
   if (satz) antwort = { ...antwort, abweichung: satz }
-  // Weitere Themen nur, wenn die Person ohnehin gefragt wird – die App kann sie dann zur Wahl stellen.
+  // Weitere Themen nur, wenn die Person ohnehin gefragt wird oder kein Thema passt – die App stellt sie zur Wahl
+  // (docs/plan-abdeckung.md); gewertet wird erst nach bestätigten Ursachen.
+  const ohneThema = antwort.typ === 'problem' && antwort.thema_id === null && !antwort.nachfrage
   const weitere = (Array.isArray(r1.thema_kandidaten) ? r1.thema_kandidaten.map(Number) : [])
     .filter((id, i, alle) => id !== antwort.thema_id && themen.some((t) => t.id === id) && alle.indexOf(id) === i)
-    .slice(0, 2)
+    .slice(0, ohneThema ? 3 : 2)
   return {
-    antwort: antwort.typ === 'problem' && antwort.nachfrage && weitere.length ? { ...antwort, thema_kandidaten: weitere } : antwort,
+    antwort: antwort.typ === 'problem' && (antwort.nachfrage || ohneThema) && weitere.length ? { ...antwort, thema_kandidaten: weitere } : antwort,
     unsicher,
   }
 }

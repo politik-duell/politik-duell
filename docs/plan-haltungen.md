@@ -109,7 +109,7 @@ Eine **Wertfrage**, über die vernünftige Menschen verschieden urteilen und bei
 
 Aufnahmekriterien:
 
-1. Die Frage kommt in mindestens drei der sieben Bundesprogramme mit erkennbarer Position vor.
+1. Die Frage kommt in mindestens drei der sieben Bundesprogramme mit erkennbarer Position vor. *In der Beta seit 27. 12. 2026: mindestens zwei, mit Hinweis auf der Karte ([`plan-abdeckung.md`](plan-abdeckung.md)).*
 2. Die Frage ist keine Tatsachenfrage („Steigt die Kriminalität?“ gehört zu Ursachen bzw. Teil C).
 3. Die Frage stellt nicht die Würde oder Gleichberechtigung einer Gruppe zur Abstimmung (Teil D).
 4. Frage und Beschreibung sind so formuliert, dass sich Anhänger:innen beider Seiten darin wiederfinden. Das prüfen mindestens zwei Personen mit unterschiedlicher politischer Haltung (wird bei der Besetzung der Prüfenden berücksichtigt).

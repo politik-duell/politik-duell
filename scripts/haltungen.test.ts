@@ -171,10 +171,10 @@ describe('Datenkatalog: Haltungen', () => {
     expect(naechsteHaltungsId(k)).toBe(5)
   })
 
-  it('warnt, wenn weniger als drei Programme eine erkennbare Position haben (Aufnahmekriterium)', () => {
+  it('warnt, wenn weniger als zwei Programme eine erkennbare Position haben (Aufnahmekriterium)', () => {
     // Nur eine Warnung, kein Fehler: Ob die Frage ins Spiel gehört, entscheiden Menschen.
-    const drei = pruefe(haltung({ positionen: [position(), position({ partei_id: 2, beleg_programm_url: 'https://zwei.de/programm.pdf#page=3' })] }))
-    expect(drei.warnungen.join('\n')).toMatch(/nur 2 Programme mit erkennbarer Position/)
+    const zwei = pruefe(haltung({ positionen: [position(), position({ partei_id: 2, beleg_programm_url: 'https://zwei.de/programm.pdf#page=3' })] }))
+    expect(zwei.warnungen.join('\n')).not.toMatch(/erkennbarer Position/)
     const keine = pruefe(haltung({ positionen: [keineAussage({ partei_id: 1 }), keineAussage()] }))
     expect(keine.fehler).toEqual([])
     expect(keine.warnungen.join('\n')).toMatch(/nur 0 Programme mit erkennbarer Position – Aufnahmekriterium/)

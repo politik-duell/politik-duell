@@ -231,7 +231,9 @@ ${ursachen ? `Zuordnung ("thema_id" bei "problem" und "forderung", alles Weitere
 - "thema_sicher": true nur, wenn genau ein Thema eindeutig passt. Passen mehrere Themen oder ber\xFChrt die
   Schilderung das Thema nur am Rand: false.
 - "thema_kandidaten": bei "thema_sicher": false oder "mehrere_probleme": true bis zu zwei weitere Themen-IDs,
-  die ebenfalls in Frage kommen; sonst [].
+  die ebenfalls in Frage kommen. Bei "thema_id": null und "typ": "problem": bis zu drei Themen-IDs, die denselben
+  Lebensbereich ber\xFChren und der Person weiterhelfen k\xF6nnten \u2013 die n\xE4chstliegende zuerst; ohne erkennbaren Bezug [].
+  Sonst [].
 - "mehrere_probleme": true, wenn die Person mehrere verschiedene Probleme nennt, die zu verschiedenen Themen
   geh\xF6ren (z. B. \u201EDer Hausarzt ist weit weg, und der Bus f\xE4hrt kaum\u201C). Dann "thema_id" f\xFCr das Problem, das sie
   zuerst oder am deutlichsten nennt, die \xFCbrigen in "thema_kandidaten", und in "nachfrage" genau eine kurze,
@@ -459,9 +461,10 @@ async function ordneEin(frage, verlauf, { themen, ursachen, parteien = [], haltu
     ...antwort,
     abweichung: satz
   };
-  const weitere = (Array.isArray(r1.thema_kandidaten) ? r1.thema_kandidaten.map(Number) : []).filter((id, i, alle) => id !== antwort.thema_id && themen.some((t) => t.id === id) && alle.indexOf(id) === i).slice(0, 2);
+  const ohneThema = antwort.typ === "problem" && antwort.thema_id === null && !antwort.nachfrage;
+  const weitere = (Array.isArray(r1.thema_kandidaten) ? r1.thema_kandidaten.map(Number) : []).filter((id, i, alle) => id !== antwort.thema_id && themen.some((t) => t.id === id) && alle.indexOf(id) === i).slice(0, ohneThema ? 3 : 2);
   return {
-    antwort: antwort.typ === "problem" && antwort.nachfrage && weitere.length ? {
+    antwort: antwort.typ === "problem" && (antwort.nachfrage || ohneThema) && weitere.length ? {
       ...antwort,
       thema_kandidaten: weitere
     } : antwort,

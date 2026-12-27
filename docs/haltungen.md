@@ -277,3 +277,14 @@ Zweiter Lauf für die bisher zurückgestellten Haltungen 6, 17, 22, 23, 27–30 
 - 27: Die „teils“ (SPD, Grüne, FDP, Linke, BSW) stützen sich überwiegend auf allgemeine Familienförderung oder Kinderwunschbehandlung; nur die AfD nennt mehr Geburten als Ziel.
 - 29: Alle vier Positionen (SPD, Grüne, Linke, BSW) wären „teils“; die Zitate betreffen finanzielle Teilhabe, kein Mitentscheidungsrecht.
 - 30: Das SPD-Zitat („kostenfreie Bildung von der Kita an“) nennt Studiengebühren nicht; ohne es bleiben zwei Positionen (AfD teils, Linke nein).
+
+**Nachtrag 27. 12. 2026 – Aufnahmekriterium in der Beta** (Entscheidung der Betreiberin, [`plan-abdeckung.md`](plan-abdeckung.md)): Es genügen zwei Programme mit erkennbarer Position; die Karte nennt die Zahl. Aus dem Lauf vom 22. 12. 2026 (KI-Entwurf, Einordnung ohne Parteinamen) eingetragen:
+
+| ID | Frage | erkennbare Positionen |
+| --- | --- | --- |
+| 17 | Soll die Zahlung der historisch begründeten Staatsleistungen an die Kirchen beendet werden? | FDP: ja (S. 25), Linke: ja (S. 50) |
+| 22 | Soll Kirchenasyl in Deutschland weiterhin möglich sein? | Grüne: ja (S. 129), AfD: nein (S. 108) |
+| 23 | Soll Eltern erlaubt werden, ihre Kinder zu Hause statt in der Schule zu unterrichten? | CDU/CSU: nein (S. 65), AfD: teils (S. 160) |
+| 36 | Sollen Behörden und Schulen geschlechtergerechte Sprache verwenden? | CDU/CSU: nein (S. 58), AfD: nein (S. 173) |
+
+Haltung 6 bleibt zurückgestellt, weil 36 dieselbe Sache positiv fragt. Weiter zurückgestellt sind 3 und 28 (weniger als zwei Positionen) sowie 27, 29 und 30 (die Zitate tragen die Frage nicht).

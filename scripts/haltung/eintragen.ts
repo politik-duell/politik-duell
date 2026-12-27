@@ -1,5 +1,5 @@
 // Trägt die Positionen in die Haltungsdateien ein (ungeprüfter KI-Entwurf) und legt Funde, Blindliste, Kennungen
-// und Antwort unter daten/protokolle/haltung-<ID>/<Datum>/ ab. Weniger als drei erkennbare Positionen
+// und Antwort unter daten/protokolle/haltung-<ID>/<Datum>/ ab. Weniger als zwei erkennbare Positionen
 // (Aufnahmekriterium): diese Haltung nicht eintragen, außer mit --trotzdem; die übrigen laufen weiter.
 // Aufruf: npm run haltung:eintragen -- <Haltungs-ID> [<Haltungs-ID> …] [--trotzdem] [--stand JJJJ-MM-TT]
 import { readFileSync, writeFileSync } from 'node:fs'
@@ -7,6 +7,7 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { erkennbar, positionenEintragen, pruefeHaltungAntwort, type HaltungAntwort, type HaltungBlindliste } from '../haltung-erfassung.ts'
 import { erstesJsonObjekt } from '../entwurf/json-text.ts'
+import { MIN_ERKENNBAR } from '../../src/data/katalog.ts'
 import { pruefeDatenordner } from '../katalog-laden.ts'
 import { bereiteArchivVor } from '../protokoll-ablage.ts'
 import { formatiere } from '../pruefung-export.ts'
@@ -45,8 +46,8 @@ for (const { haltung, datei, arbeit } of haltungen) {
   const original = readFileSync(datei, 'utf8')
   const neu = positionenEintragen(katalog, JSON.parse(original), funde, kennungen, antwort, heute)
   const n = erkennbar(neu)
-  if (n < 3 && !trotzdem) {
-    melde(`nur ${n} Programme mit erkennbarer Position – Aufnahmekriterium sind drei. Nicht eingetragen (zurückstellen oder mit --trotzdem und Begründung).`)
+  if (n < MIN_ERKENNBAR && !trotzdem) {
+    melde(`nur ${n} Programme mit erkennbarer Position – Aufnahmekriterium sind ${MIN_ERKENNBAR}. Nicht eingetragen (zurückstellen oder mit --trotzdem und Begründung).`)
     continue
   }
   const archiv = fileURLToPath(new URL(`daten/protokolle/haltung-${haltung.id}/${heute}/`, WURZEL))

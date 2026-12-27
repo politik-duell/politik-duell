@@ -453,7 +453,7 @@ Eine **Haltung** ist eine Wertfrage, über die man verschieden denken kann, als 
 - `position`: `ja` (klar dafür), `nein` (klar dagegen), `teils` (nur ein Teil oder unter Bedingungen – die Kurzfassung sagt, welcher) oder `keine_aussage` (durchsucht, nichts gefunden). Bei `ja`/`nein`/`teils` sind `kurzfassung`, `zitat` und `beleg_programm_url` (Programm der Partei mit `#page=`) Pflicht; bei `keine_aussage` nur `begruendung` (was durchsucht wurde). Je Partei höchstens eine Position; `stand` nicht vor dem `programm_stand`. Zunächst nur Bundesprogramme.
 - Anders als bei Maßnahmen kommt das **Zitat in die Datenbank** und ist auf der Karte aufklappbar: Bei Haltungen ist der Wortlaut der eigentliche Beleg. `npm run zitate:pruefen` prüft es mit.
 - `geprueft` nur mit `pruefung`: bei `ja`/`nein`/`teils` `{ "belege_geprueft": Datum, "einordnung_bestaetigt": n }` – die Betreiberin hat Zitat und Seite geprüft, und mindestens zwei Prüfende haben die Einordnung bestätigt, ohne die Partei zu sehen (nur das Zitat); bei `keine_aussage` `{ "belege_geprueft": Datum, "zweite_suche": "…" }`. `ki_entwurf` wie bei Maßnahmen: öffentlich zählt nur Geprüftes, Entwürfe erscheinen nur in der geschlossenen Testphase.
-- **Alle sieben oder keine:** Die Karte erscheint erst, wenn jede Partei eine Position hat (sonst Warnung). Weniger als drei Programme mit erkennbarer Position (Aufnahmekriterium) meldet die Prüfung ebenfalls als Warnung.
+- **Alle sieben oder keine:** Die Karte erscheint erst, wenn jede Partei eine Position hat (sonst Warnung). Weniger als zwei Programme mit erkennbarer Position (Aufnahmekriterium in der Beta, regulär drei) meldet die Prüfung ebenfalls als Warnung.
 - `schlagwoerter` (optional, nur für den Mock ohne KI): Wörter, an denen die Mock-Analyse eine Haltung dieser Frage zuordnet.
 - **IDs:** eigener Nummernkreis 1, 2, … (`npm run daten:id -- --haltung`), nie wiederverwendet; eine entfernte Haltung kommt mit Grund in [`ids.json`](ids.json) → `haltungen_stillgelegt`.
 
@@ -539,7 +539,7 @@ npm run haltung:auftrag -- 4 5 6                         # Haltungen: je Bundesp
 npm run haltung:programm-pruefen -- .cache/haltung/lauf/protokoll/fund-SPD-Bund.json   # Selbstprüfung: je Haltung ein Fund, Zitat wörtlich auf der Seite; speichert .cache/haltung/<ID>/funde/
 npm run haltung:blind -- 4 5 6                           # je Haltung blind.json ohne Parteinamen (Kennungen H1 …), kennungen.json für das Eintragen
 npm run haltung:antwort-pruefen -- 4                     # Selbstprüfung des Agenten haltung-einordnung (je Haltung)
-npm run haltung:eintragen -- 4 5 6                       # Positionen als KI-Entwurf (nicht unter drei erkennbaren, nie über geprüfte), Protokoll nach daten/protokolle/haltung-<ID>/
+npm run haltung:eintragen -- 4 5 6                       # Positionen als KI-Entwurf (nicht unter zwei erkennbaren, nie über geprüfte), Protokoll nach daten/protokolle/haltung-<ID>/
 ```
 
 **Nachtrag eines Lösungswegs:** Steht in `erfassung.json` ein `nachtrag` (`{ "forderung": "…", "richtungen": { "<Ursache>": ["<Richtung>", …] } }`, Richtungen mit Suchbegriffen im Leitfaden), beschränken die Skripte Suchbegriffe, Ursachen und Aufträge auf diese Richtungen, beauftragen nur schon erfasste Programme (mit der Liste der bereits erfassten Zitate) und `entwurf:eintragen` ergänzt die vorhandenen Einträge, statt neue anzulegen.

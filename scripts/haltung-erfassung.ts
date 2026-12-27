@@ -146,5 +146,5 @@ export function positionenEintragen(k: Katalog, datei: Json, funde: HaltungFund[
   return { ...datei, positionen }
 }
 
-/** Programme mit erkennbarer Position (Aufnahmekriterium: mindestens drei). */
+/** Programme mit erkennbarer Position (Aufnahmekriterium: mindestens `MIN_ERKENNBAR`). */
 export const erkennbar = (d: Json) => ((d.positionen as Json[] | undefined) ?? []).filter((p) => p.position !== 'keine_aussage').length
