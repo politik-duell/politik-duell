@@ -31,10 +31,10 @@ Stand: 28. 9. 2026 · KI-Entwurf, von der Betreiberin freigegeben (Quellen im Or
 | 501 *geändert* | Industrie verliert an Wettbewerbsfähigkeit: Energiepreise, Lohnstückkosten, Unsicherheit, Geopolitik | Bund | Sachverständigenrat Wirtschaft, Jahresgutachten 2025/26 | Standortkosten senken (eher wirtschaftsliberal/konservativ); Industriestrompreis, Transformation fördern (eher links) |
 | 502 | Strukturwandel: Stellenabbau in der Industrie | Bund | IAB | Weiterbildung, Umschulung – breit geteilt |
 | 503 | Löhne im Osten niedriger | Bund | Destatis | Angleichung – breit geteilt, Wege verschieden |
-| **504** *neu* | Zu wenig öffentliche Investitionen (rund 600 Mrd. Euro über zehn Jahre) | Bund | gemeinsame Studie IW (arbeitgebernah) und IMK (gewerkschaftsnah), 2024 | Investitionsoffensive – breit geteilt, Finanzierung strittig (Schulden vs. Umschichtung) |
+| **504** *neu* | Zu wenig öffentliche Investitionen (Bedarf 2024: knapp 600 Mrd. Euro über zehn Jahre, vor dem Sondervermögen) | Bund | gemeinsame Studie IW (arbeitgebernah) und IMK (gewerkschaftsnah), 2024 | Investitionsoffensive – breit geteilt, Finanzierung strittig (Schulden vs. Umschichtung) |
 | **505** *neu* | Hohe Bürokratiekosten für Unternehmen (rund 64 Mrd. Euro jährlich) | Bund | Nationaler Normenkontrollrat, Jahresbericht 2025 | Bürokratieabbau (eher wirtschaftsliberal, inzwischen breit geteilt) |
-| **506** *neu* | Mehrarbeit lohnt sich im Bürgergeld oft kaum (hohe Anrechnung) | Bund | ifo/ZEW im Auftrag des BMAS, 2023 | Arbeitsanreize (eher wirtschaftsliberal/konservativ; höhere Freibeträge auch bei SPD/Grünen diskutiert) |
-| **507** *neu* | Nur knapp die Hälfte der Beschäftigten in tarifgebundenen Betrieben | Bund | Destatis 2025 | Tarifbindung stärken, Tariftreue (eher links/gewerkschaftsnah) |
+| **506** *neu* | Mehrarbeit lohnt sich in der Grundsicherung (früher Bürgergeld) oft kaum (hohe Anrechnung) | Bund | ifo/ZEW im Auftrag des BMAS, 2023 | Arbeitsanreize (eher wirtschaftsliberal/konservativ; höhere Freibeträge auch bei SPD/Grünen diskutiert) |
+| **507** *neu* | Nur knapp die Hälfte der Beschäftigten in tarifgebundenen Betrieben | Bund | Destatis 2026 | Tarifbindung stärken, Tariftreue (eher links/gewerkschaftsnah) |
 
 Bei 501 ist neu, dass die Gründe benannt sind, die der Sachverständigenrat nennt. Vorher stand dort nur „Strukturwandel und geopolitische Veränderungen“. Dadurch hätten Maßnahmen gegen hohe Energiepreise nur indirekt gepasst. Die Schlagwörter „tarif“, „niedriglohn“, „wenig verdienen“ und „schlecht bezahlt“ sind von 503 zu 507 gewandert.
 
@@ -74,8 +74,8 @@ Die Maßnahmen waren schon erfasst (politik-duell/politik-duell#10, #14), bevor 
 
 | ID | Ursache (kurz) | Ebene | Quelle | Diagnose aus der Debatte |
 | --- | --- | --- | --- | --- |
-| 701 *geändert* | Immer weniger Beitragszahlende je Rentner; nach geltendem Recht steigt der Beitrag bis 2039 auf 21,2 %, das Rentenniveau sinkt auf 46,3 % | Bund | Rentenversicherungsbericht 2025 (Bundesregierung) | längeres Arbeiten, Kapitaldeckung, mehr Erwerbstätige (eher wirtschaftsliberal/konservativ); Rentenniveau sichern, mehr Einzahlende (eher links) |
-| 702 | Niedrige Löhne und Lücken im Erwerbsleben führen zu niedrigen Ansprüchen | Bund | DIW (Erwerbsverläufe der Babyboomer) | Mindestlohn, Aufwertung niedriger Renten (eher links); Vorsorgepflicht für Selbstständige (breit geteilt) |
+| 701 *geändert* | Immer weniger Beitragszahlende je Rentner; nach geltendem Recht steigt der Beitrag bis 2040 auf 21,0 %, das Rentenniveau sinkt auf 46,4 % | Bund | Rentenversicherungsbericht 2026 (Drucksache 21/9300) | längeres Arbeiten, Kapitaldeckung, mehr Erwerbstätige (eher wirtschaftsliberal/konservativ); Rentenniveau sichern, mehr Einzahlende (eher links) |
+| 702 | Niedrige Löhne und Lücken im Erwerbsleben führen zu niedrigen Ansprüchen | Bund | Bertelsmann Stiftung, Studie zur Altersarmut (2017) | Mindestlohn, Aufwertung niedriger Renten (eher links); Vorsorgepflicht für Selbstständige (breit geteilt) |
 | 703 *geändert* | Betriebliche und private Zusatzvorsorge erreicht Geringverdienende, Menschen mit Erwerbsunterbrechungen und kleine Betriebe deutlich seltener | Bund | DIW Wochenbericht 16/2026 (auf Basis des Alterssicherungsberichts 2024 und SOEP) | geförderte Depots, Aktienrente (eher wirtschaftsliberal); Opt-out, öffentlicher Fonds, Arbeitgeberbeteiligung (eher links/Mitte) |
 
 Bei 701 ist neu, dass beide Folgen des Missverhältnisses genannt sind: steigende Beiträge und sinkendes Rentenniveau. Vorher stand dort nur das Verhältnis. Damit war nicht zu erkennen, dass sowohl Maßnahmen zur Finanzierung als auch Maßnahmen zum Leistungsniveau hier ansetzen. Auch die steigende Rentenbezugsdauer gehört zu 701, weil sie das Verhältnis von Rentnern zu Beitragszahlenden verschiebt.
@@ -503,7 +503,7 @@ Ziel: „Menschen können sich mit ihrem Einkommen Lebensmittel und den täglich
 
 | ID | Ursache (kurz) | Ebene | Quelle | Diagnose aus der Debatte |
 | --- | --- | --- | --- | --- |
-| 1101 | Lebensmittelpreise hängen an den Energiekosten (Landwirtschaft, Transport, Lagerung, Dünger); nach dem Preisschub ab 2021 steigen sie mit dem Energiepreisschock 2026 voraussichtlich erneut | Bund | Bundesbank, Monatsbericht Juni 2026 (Deutschland-Prognose) | Energiekosten und Abgaben senken (eher konservativ/wirtschaftsliberal, auch BSW/Linke); Mehrwertsteuer auf Lebensmittel senken (quer durch das Spektrum) |
+| 1101 | Lebensmittelpreise hängen auch an den Energiekosten (Landwirtschaft, Transport, Lagerung, Dünger); der Energiepreisschock 2026 verteuert sie voraussichtlich | Bund | Bundesbank, Monatsbericht Juni 2026 (Deutschland-Prognose) | Energiekosten und Abgaben senken (eher konservativ/wirtschaftsliberal, auch BSW/Linke); Mehrwertsteuer auf Lebensmittel senken (quer durch das Spektrum) |
 | 1102 | Lebensmittelhandel stark konzentriert (vier Gruppen, rund 87 % Umsatzanteil), Preisaufschläge zeitgleich gestiegen | Bund | Monopolkommission, Sondergutachten 84 (2025) | Fusionskontrolle, Preisbeobachtung, Übergewinne (eher links/Mitte); mehr Wettbewerb und Markteintritt (eher wirtschaftsliberal) |
 | 1103 | Reallöhne sanken 2020–2023, 2025 erst wieder fast auf dem Niveau von 2019 | Bund | Destatis, Pressemitteilung 068/2026 | höhere Löhne, Mindestlohn, Tarifbindung (eher links/gewerkschaftsnah); Wachstum und Produktivität (eher wirtschaftsliberal) |
 | 1104 | Hohe Steuern und Sozialabgaben: Abgabenkeil 49,3 %, zweithöchster Wert in der OECD | Bund | OECD, Taxing Wages 2026 (Länderbericht Deutschland) | Einkommensteuer und Sozialabgaben senken, kalte Progression (eher wirtschaftsliberal/konservativ); Entlastung unten, Gegenfinanzierung oben (eher links) |
@@ -557,7 +557,7 @@ Ziel: „Menschen haben zu Hause schnelles Internet und unterwegs verlässlichen
 
 | ID | Ursache (kurz) | Ebene | Quelle | Diagnose aus der Debatte |
 | --- | --- | --- | --- | --- |
-| 1301 | Glasfaser erst für rund 43 % der Haushalte; wo sich der Ausbau nicht lohnt, braucht es teure Förderung, die privaten Ausbau teils verdrängt | Bund | WIK, Kurzstudie März 2026 | staatlicher oder kommunaler Ausbau, mehr Förderung (eher links/Mitte); Förderung zielgenauer, weniger Bürokratie, privater Ausbau zuerst (eher wirtschaftsliberal/konservativ) |
+| 1301 | Glasfaser erst für rund 43 % der Haushalte; wo sich der Ausbau nicht lohnt, braucht es teure Förderung, die privaten Ausbau verdrängen kann | Bund | WIK, Kurzstudie März 2026 | staatlicher oder kommunaler Ausbau, mehr Förderung (eher links/Mitte); Förderung zielgenauer, weniger Bürokratie, privater Ausbau zuerst (eher wirtschaftsliberal/konservativ) |
 | 1302 | Rund 2 % der Fläche ohne 4G/5G, vor allem Wald, Höhenlagen, Schutz- und Grenzgebiete | Bund | Bundesministerium für Digitales und Staatsmodernisierung, Analyse der weißen Flecken, 28. 10. 2025 | Versorgungsauflagen, staatliche Masten (eher links/Mitte); schnellere Genehmigung, Mitnutzung, nationales Roaming (quer durch das Spektrum) |
 
 **1301:** Laut WIK liegt die Glasfaserquote (Homes Passed) bei rund 42,9 % (Juni 2025). Rund 12 % der Glasfaserversorgung ist gefördert; die Studie sieht im Förderregime Anreize zur Überförderung und zum Verdrängen des eigenwirtschaftlichen Ausbaus. Die Ursache nennt beides: die Lücke dort, wo sich der Ausbau nicht lohnt, und die Schwächen der Förderung.
@@ -1427,3 +1427,17 @@ Vor der KI-Freigabe der Themen 2, 4, 6, 8, 10, 12, 14 und 16 wurden die Quellen 
 - **804:** Preis ab 1. 1. 2027.
 - **1401:** „werden nicht schneller bearbeitet“ und „schwer zu finden“ sind in der Quelle nur Erwartungen.
 - **1602:** Neue Quelle belegt beide Änderungen und den CO₂-Preis; der europäische CO₂-Preis ab 2028 steht dort nicht.
+
+## Quellenprüfung weiterer Bundesthemen (27. 12. 2026)
+
+Vor der KI-Freigabe der Themen 1, 5, 7, 11 und 13 wurden die Quellen aller 20 Ursachen erneut gelesen. Elf tragen unverändert, bei 507 wurde nur der Link erneuert. Acht wurden nach Entscheidung der Betreiberin angepasst; Zuschnitt, Ebene, Ziele und zugeordnete Maßnahmen blieben unverändert.
+
+- **102:** Link auf die Zusammenfassung des Gutachtens (S. 6), weil die Übersichtsseite die Aussage nicht enthielt.
+- **501:** Die Kurzfassung nennt keine Lohnstückkosten; Link auf die Gesamtausgabe (S. 79), Text folgt ihr.
+- **504:** Die Schätzung stammt von 2024, vor dem Sondervermögen. Laut IMK (Policy Brief 213, 2026, S. 12) schließt es bestenfalls rund zwei Drittel der Lücke.
+- **506:** Die Leistung heißt jetzt Grundsicherungsgeld (§ 19 SGB II), auch im Alltagssatz angepasst; die Anrechnung steht weiter in § 11b. Link auf die Kurzfassung der Studie (S. 14).
+- **507:** Neuer Link für 2025, Wert unverändert 49 %.
+- **701:** Zahlen aus dem Rentenversicherungsbericht 2026 (S. 7, Vorabfassung). Beitragszahlende je Rentner: Rentnerquotient 0,54 (2026) → 0,63 (2040), S. 50.
+- **702:** Die alte Quelle belegt Arbeitslosigkeit und Teilzeit, aber keine niedrigen Löhne; die neue nennt beides, ist aber von 2017.
+- **1101:** Alte Seite meldet einen Serverfehler, Link auf das PDF (S. 20). „Stark“ und der Preisschub ab 2021 waren dort nicht zu finden und sind gestrichen.
+- **1301:** Verdrängung privaten Ausbaus nennt die Studie nur als Risiko.
