@@ -2,12 +2,13 @@
 // und Antwort unter daten/protokolle/haltung-<ID>/<Datum>/ ab. Weniger als drei erkennbare Positionen
 // (Aufnahmekriterium): diese Haltung nicht eintragen, außer mit --trotzdem; die übrigen laufen weiter.
 // Aufruf: npm run haltung:eintragen -- <Haltungs-ID> [<Haltungs-ID> …] [--trotzdem] [--stand JJJJ-MM-TT]
-import { copyFileSync, readFileSync, writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { erkennbar, positionenEintragen, pruefeHaltungAntwort, type HaltungAntwort, type HaltungBlindliste } from '../haltung-erfassung.ts'
 import { erstesJsonObjekt } from '../entwurf/json-text.ts'
 import { pruefeDatenordner } from '../katalog-laden.ts'
+import { archiviereDatei, fuerArchiv } from '../protokoll-ablage.ts'
 import { formatiere } from '../pruefung-export.ts'
 import { ids, katalogUndHaltungen, leseFunde, oderAbbruch, ordnerAnlegen, WURZEL } from './gemeinsam.ts'
 
@@ -57,9 +58,9 @@ for (const { haltung, datei, arbeit } of haltungen) {
   }
   const archiv = fileURLToPath(new URL(`daten/protokolle/haltung-${haltung.id}/${heute}/`, WURZEL))
   ordnerAnlegen(join(archiv, 'funde'))
-  for (const f of ['blind.json', 'kennungen.json']) copyFileSync(join(arbeit, f), join(archiv, f))
-  copyFileSync(join(arbeit, 'protokoll', 'einordnung-antwort.txt'), join(archiv, 'einordnung-antwort.txt'))
-  for (const f of funde) writeFileSync(join(archiv, 'funde', `${f.partei_id}.json`), JSON.stringify(f, null, 2) + '\n')
+  for (const f of ['blind.json', 'kennungen.json']) archiviereDatei(join(arbeit, f), join(archiv, f))
+  archiviereDatei(join(arbeit, 'protokoll', 'einordnung-antwort.txt'), join(archiv, 'einordnung-antwort.txt'))
+  for (const f of funde) writeFileSync(join(archiv, 'funde', `${f.partei_id}.json`), fuerArchiv(JSON.stringify(f, null, 2) + '\n', arbeit))
   console.log(`Haltung ${haltung.id}: ${(neu.positionen as unknown[]).length} Positionen eingetragen, ${n} erkennbar. Protokoll: ${archiv}`)
 }
 if (probleme) process.exitCode = 1

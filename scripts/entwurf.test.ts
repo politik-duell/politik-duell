@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { pruefeKatalog, type Datei } from '../src/data/katalog'
-import { BUENDEL_FUER_HEBEL, BUENDEL_OHNE, begriffePruefsumme, offeneBuendel, ohneLokalenPfad, bewertungsHinweise, leitfadenLuecken, pruefeLeitfaden, pruefeProgramm, zitatHinweise, zuordnungsBilanz, type Leitfaden, blindListe, blindReste, eintragen, erfassungsHinweise, neutralisiere, resteSchwelle, zuordnungsHinweise, kennungen, ohneParteinamen, programmServer, PROTOKOLL, pruefeBewertung, pruefeErfassung, pruefeKennungen, ordneKennungen, pruefeProtokoll, vergleicheErfassung, ohneBuendel, teilbewertung, fuehreTeilbewertungZusammen, kurzbericht, enthaeltParteinamen, pruefeAntwort, type BlindListe, ursachenFreigegeben, pruefeNachtrag, type Bewertung, type Erfassung, type Kennung, type Treffermatrix, type Zuordnung } from './entwurf'
+import { BUENDEL_FUER_HEBEL, BUENDEL_OHNE, begriffePruefsumme, offeneBuendel, bewertungsHinweise, leitfadenLuecken, pruefeLeitfaden, pruefeProgramm, zitatHinweise, zuordnungsBilanz, type Leitfaden, blindListe, blindReste, eintragen, erfassungsHinweise, neutralisiere, resteSchwelle, zuordnungsHinweise, kennungen, ohneParteinamen, programmServer, PROTOKOLL, pruefeBewertung, pruefeErfassung, pruefeKennungen, ordneKennungen, pruefeProtokoll, vergleicheErfassung, ohneBuendel, teilbewertung, fuehreTeilbewertungZusammen, kurzbericht, enthaeltParteinamen, pruefeAntwort, type BlindListe, ursachenFreigegeben, pruefeNachtrag, type Bewertung, type Erfassung, type Kennung, type Treffermatrix, type Zuordnung } from './entwurf'
 import { seitenOhneText } from './programme'
 import { auftragText } from './entwurf/auftrag-text'
 import { erstesJsonObjekt, fehlerStelle } from './entwurf/json-text'
@@ -1220,15 +1220,5 @@ describe('Hebel-Checkliste und gekoppelte Ursachen', () => {
     expect(pruefeAntwort(liste, b, { teil: false }).join('\n')).toMatch(/gehören laut Liste \(„gekoppelt“\) zusammen – auch 1702/)
     b.zuordnung[0].ursachen = [1701, 1702]
     expect(pruefeAntwort(liste, b, { teil: false })).toEqual([])
-  })
-})
-
-describe('ohneLokalenPfad', () => {
-  it('macht Pfade im Projektordner relativ und lässt anderes stehen', () => {
-    expect(ohneLokalenPfad('Liste: /Users/jo/duell/.cache/a.json, https://x.de/Users/jo', '/Users/jo/duell/')).toBe('Liste: .cache/a.json, https://x.de/Users/jo')
-    expect(ohneLokalenPfad('Liste: /Users/jo/duell-alt/a.json', '/Users/jo/duell')).toBe('Liste: /Users/jo/duell-alt/a.json')
-  })
-  it('kennt beide Schreibweisen von Windows-Pfaden', () => {
-    expect(ohneLokalenPfad('C:/Users/jo/duell/a.json C:\\Users\\jo\\duell\\b.json', 'C:\\Users\\jo\\duell\\')).toBe('a.json b.json')
   })
 })
