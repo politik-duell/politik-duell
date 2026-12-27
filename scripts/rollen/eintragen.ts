@@ -2,11 +2,11 @@
 // unter daten/protokolle/rollen-<ID>/<Datum>/ ab (dort erkennt rollen:blind, welche Wege schon bearbeitet sind).
 // Aufruf: npm run rollen:eintragen -- <Thema-ID> [--stand JJJJ-MM-TT]
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { basename, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { erstesJsonObjekt } from '../entwurf/json-text.ts'
 import { pruefeDatenordner } from '../katalog-laden.ts'
-import { archiviereDatei } from '../protokoll-ablage.ts'
+import { bereiteArchivVor } from '../protokoll-ablage.ts'
 import { formatiere } from '../pruefung-export.ts'
 import { pruefkontext } from '../nebenwirkungen.ts'
 import { werkzeugeDesTeils } from '../nebenwirkungen/transkript.ts'
@@ -51,16 +51,19 @@ const original = readFileSync(pfad, 'utf8')
 const thema = JSON.parse(original)
 const { eingetragen, entfernt, fehlend } = rollenEintragen(thema, antworten)
 if (fehlend.length) abbruch(`Lösungswege nicht in der Themendatei: ${fehlend.join(', ')} – Blindliste veraltet, neu erzeugen.`)
+const archiv = fileURLToPath(new URL(`${ROLLEN_PROTOKOLL(themaId)}/${heute}/`, wurzel))
+// Vor dem Eintragen: Findet die Sperre einen Benutzernamen, bleibt der Katalog unverändert.
+let ablegen: () => void
+try {
+  ablegen = bereiteArchivVor(teile.flatMap((t) => [t, join('protokoll', `antwort-${t.match(/\d+/)![0]}.txt`)].map((d) => ({ von: join(arbeit, d), nach: join(archiv, basename(d)) }))))
+} catch (e) {
+  abbruch(e instanceof Error ? e.message : String(e))
+}
 writeFileSync(pfad, formatiere(thema) + '\n')
 const nachher = pruefeDatenordner()
 if (nachher.fehler.length) {
   writeFileSync(pfad, original)
   abbruch(`Eintragen verworfen, Katalog wäre fehlerhaft:\n  ${nachher.fehler.join('\n  ')}`)
 }
-const archiv = fileURLToPath(new URL(`${ROLLEN_PROTOKOLL(themaId)}/${heute}/`, wurzel))
-for (const t of teile) {
-  const n = t.match(/\d+/)![0]
-  archiviereDatei(join(arbeit, t), join(archiv, t))
-  archiviereDatei(join(arbeit, 'protokoll', `antwort-${n}.txt`), join(archiv, `antwort-${n}.txt`))
-}
+ablegen!()
 console.log(`Thema ${themaId}: ${eingetragen} Lösungswege mit Modifikatoren (KI-Entwurf), ${entfernt} ohne Beleg entfernt. Protokoll: ${archiv}`)

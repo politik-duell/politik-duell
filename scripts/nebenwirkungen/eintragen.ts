@@ -2,11 +2,11 @@
 // daten/protokolle/nebenwirkungen-<ID>/<Datum>/ ab. Menschlich geprüfte Hinweise bleiben unberührt.
 // Aufruf: npm run nebenwirkungen:eintragen -- <Thema-ID> [--stand JJJJ-MM-TT]
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { basename, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { erstesJsonObjekt } from '../entwurf/json-text.ts'
 import { pruefeDatenordner } from '../katalog-laden.ts'
-import { archiviereDatei } from '../protokoll-ablage.ts'
+import { bereiteArchivVor } from '../protokoll-ablage.ts'
 import { formatiere } from '../pruefung-export.ts'
 import { werkzeugeDesTeils } from './transkript.ts'
 import { NEBEN_ORDNER, nebenwirkungenEintragen, pruefeNebenAntwort, pruefkontext, type NebenAntwort, type NebenBlindliste } from '../nebenwirkungen.ts'
@@ -49,16 +49,19 @@ const original = readFileSync(pfad, 'utf8')
 const thema = JSON.parse(original)
 const { eingetragen, fehlend } = nebenwirkungenEintragen(thema, antworten, heute)
 if (fehlend.length) abbruch(`Lösungswege nicht in der Themendatei: ${fehlend.join(', ')} – Blindliste veraltet, neu erzeugen.`)
+const archiv = fileURLToPath(new URL(`daten/protokolle/nebenwirkungen-${themaId}/${heute}/`, wurzel))
+// Vor dem Eintragen: Findet die Sperre einen Benutzernamen, bleibt der Katalog unverändert.
+let ablegen: () => void
+try {
+  ablegen = bereiteArchivVor(teile.flatMap((t) => [t, join('protokoll', `antwort-${t.match(/\d+/)![0]}.txt`)].map((d) => ({ von: join(arbeit, d), nach: join(archiv, basename(d)) }))))
+} catch (e) {
+  abbruch(e instanceof Error ? e.message : String(e))
+}
 writeFileSync(pfad, formatiere(thema) + '\n')
 const nachher = pruefeDatenordner()
 if (nachher.fehler.length) {
   writeFileSync(pfad, original)
   abbruch(`Eintragen verworfen, Katalog wäre fehlerhaft:\n  ${nachher.fehler.join('\n  ')}`)
 }
-const archiv = fileURLToPath(new URL(`daten/protokolle/nebenwirkungen-${themaId}/${heute}/`, wurzel))
-for (const t of teile) {
-  const n = t.match(/\d+/)![0]
-  archiviereDatei(join(arbeit, t), join(archiv, t))
-  archiviereDatei(join(arbeit, 'protokoll', `antwort-${n}.txt`), join(archiv, `antwort-${n}.txt`))
-}
+ablegen!()
 console.log(`Thema ${themaId}: ${eingetragen} Lösungswege mit Hinweisen eingetragen (KI-Entwurf). Protokoll: ${archiv}`)
