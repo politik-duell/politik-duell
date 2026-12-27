@@ -1,0 +1,166 @@
+{
+  "pruefsumme": "416d781ab0f982491bfdf82c71ef51a1cbc0097c071cb5f20725166ce1e846b9",
+  "thema": {
+    "id": 16,
+    "name": "Heizungstausch",
+    "ziel": "Eigentümer und Mieter wissen, welche Heizung künftig erlaubt und sinnvoll ist, und können sich den Umstieg leisten."
+  },
+  "ursachen": [
+    {
+      "id": 1601,
+      "beschreibung": "Viele halten den Umstieg für nicht lohnend oder können ihn nicht bezahlen: 43 % der Interessierten zweifeln an der Wirtschaftlichkeit einer Wärmepumpe, 32 % fehlt das Geld (2026)",
+      "ebene": "bund"
+    },
+    {
+      "id": 1602,
+      "beschreibung": "Die Regeln für neue Heizungen wurden zweimal grundlegend geändert: Ab 2024 galt die 65-Prozent-Vorgabe, im Juli 2026 strich sie der Bundestag; dazu kommt der CO₂-Preis auf Heizöl und Gas",
+      "ebene": "bund"
+    },
+    {
+      "id": 1603,
+      "beschreibung": "Viele wissen noch nicht, ob Fernwärme oder ein Wärmenetz kommt: Erst 26 % der Gemeinden haben ihre Wärmeplanung abgeschlossen (Juni 2026)",
+      "ebene": "land"
+    },
+    {
+      "id": 1604,
+      "beschreibung": "Mieterinnen und Mieter können über die Heizung nicht entscheiden, tragen aber die Heizkosten: Sie nutzen fast viermal seltener klimafreundliche Technik als Eigenheimbesitzer (15 % zu 59 %)",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        1601,
+        1602
+      ],
+      "text": "Der Begriff „wärmepumpe“ steht bei 1601 und 1602. Kosten, Förderung, Kredit und Stromtarif für Wärmepumpen gehören zu 1601. Vorgaben, Pflichten und Verbote für Wärmepumpen gehören zu 1602. Ein Text, der nur das Wort nennt, wird beiden Ursachen zugeordnet und dann nach Thema geprüft."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        1601
+      ],
+      "text": "Gehört dazu: Kosten und Wirtschaftlichkeit des Umstiegs für Eigentümer: Förderung, Kredit, Eigenanteil, Stromtarif für Wärmepumpen, Zweifel an der Wirtschaftlichkeit, Weiterbetrieb alter Heizungen. Nicht dazu: Regeln und Pflichten für Heizungen (1602), Wärmeplanung und Wärmenetze (1603), Heizkostenverteilung zwischen Mietern und Vermietern (1604). Allgemeine Strom- und Gaspreise: Energiepreise (3). Finanzierung von Wohneigentum allgemein: Wohneigentum (39)."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        1602
+      ],
+      "text": "Gehört dazu: Gesetze und Regeln für Heizungen (Gebäudeenergiegesetz, Heizungsgesetz, Gebäudemodernisierungsgesetz), Verlässlichkeit und Übergangsfristen, Vorgaben wie der 65-Prozent-Anteil, Einbau- und Pflichtregeln, Technologieoffenheit, sowie der CO2-Preis auf Heizöl und Gas. Nicht dazu: Förderhöhe und Kosten (1601), Wärmeplanung (1603), CO2-Kostenaufteilung im Mietverhältnis (1604). Allgemeine Klimaziele: Klimaschutz (45)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        1603
+      ],
+      "text": "Gehört dazu: Stand, Fristen und Verbindlichkeit der kommunalen Wärmeplanung sowie Ausbau von Fernwärme und Wärmenetzen und die Frage, welche Gebiete Netz oder Einzellösung bekommen. Nicht dazu: Pflichten der Eigentümer beim Heizungstausch (1602), Kosten der Heizung (1601). Ob nach der Planung tatsächlich ein Anschluss folgt (Netzausbau, Anschlusspflicht): nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        1604
+      ],
+      "text": "Gehört dazu: Verteilung der Heizkosten zwischen Vermietern und Mietern (Heizkostenumlage, CO2-Kostenaufteilung, Modernisierungsumlage, Warmmietenneutralität), Anreize für Vermieter und Mitentscheidung der Mieter über die Heizung. Nicht dazu: Miethöhe allgemein: Miete (2). Die Modernisierungsumlage gehört hierher nur, soweit sie die Heizung betrifft. Kosten der Technik für Eigentümer: 1601. Heizungsarten und Vorgaben: 1602."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 7034,
+      "name": "Zuschüsse für neue klimafreundliche Heizungen fortführen oder ausbauen",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt die Investition, die viele Haushalte scheuen oder nicht aufbringen können, und setzt damit an den laut KfW größten Hindernissen an. Ob sie Haushalte mit wenig Geld erreicht, hängt von der Staffelung ab.",
+      "beleg_studie_url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-KfW-Energiewendebarometer/KfW-Energiewendebarometer-2026.pdf"
+    },
+    {
+      "id": 7035,
+      "name": "Wärmepumpen-Leasing oder Wärme-Contracting ohne hohe Startinvestition",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Nimmt Haushalten die hohe Anfangsinvestition ab, die laut KfW oft fehlt; solche Angebote gibt es bisher nur vereinzelt, ihre Wirkung in der Breite ist kaum untersucht."
+    },
+    {
+      "id": 7036,
+      "name": "Heizungsgesetz abschaffen, freie Wahl der Heizung",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Schafft Wahlfreiheit und beendet den Streit um die 65-Prozent-Vorgabe; ist aber selbst eine weitere Änderung der Regeln, und mit dem steigenden CO₂-Preis bleibt offen, welche Heizung sich langfristig lohnt. 2026 mit dem Gebäudemodernisierungsgesetz weitgehend umgesetzt."
+    },
+    {
+      "id": 7037,
+      "name": "Geltende Vorgaben beibehalten, Planungssicherheit bis 2045",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Vermeidet weitere Wechsel der Regeln; die Vorgaben selbst waren stark umstritten, und ob sie Regierungswechsel überdauern, ist offen – 2026 wurden sie grundlegend geändert."
+    },
+    {
+      "id": 7038,
+      "name": "Kommunale Wärmeplanung und Wärmenetze fördern",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Beschleunigt die Wärmepläne, auf die viele Eigentümer warten, und den Bau von Wärmenetzen; planen und bauen müssen die Kommunen, der Bund kann nur Geld und Beratung geben.",
+      "beleg_studie_url": "https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/analysen-kompakt/2026/ak-09-2026.html"
+    },
+    {
+      "id": 7039,
+      "name": "Modernisierungsumlage für energetische Sanierung abschaffen, Warmmietenneutralität",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Schützt Mieterinnen und Mieter vor Mietsteigerungen durch den Heizungstausch; zugleich sinkt der Anreiz für Vermieter, die Heizung zu erneuern, sodass Mieter länger die Kosten alter Heizungen tragen können."
+    },
+    {
+      "id": 7158,
+      "name": "Kommunale Wärmeplanung und Wärmenetze unterstützen: Beratung, Personal, Förderung (Landesprogramm)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Beschleunigt die Wärmepläne und den Bau von Wärmenetzen, auf die viele Eigentümer warten; das Land kann Kommunen mit Geld und Fachleuten helfen."
+    },
+    {
+      "id": 7159,
+      "name": "Kommunale Wärmeplanung vereinfachen, realistische Vorgaben (Landesprogramm)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann die Planung für kleine Gemeinden beschleunigen; wenn Pläne gröber werden, wissen Eigentümer aber weniger genau, was kommt."
+    },
+    {
+      "id": 7160,
+      "name": "Pflicht zur kommunalen Wärmeplanung abschaffen (Landesprogramm)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Nimmt Kommunen eine Pflicht ab und Eigentümern das Warten auf einen Plan, schafft aber keine Klarheit, ob ein Wärmenetz kommt. Die Pflicht steht im Bundesrecht; das Land kann nur sein Ausführungsgesetz ändern oder im Bundesrat werben."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Pioniermärkte mit Quoten für Grüngas im Gasnetz und Grün-Heizöl schaffen",
+      "zitat": "Mehr Markt, weniger Staat. Wir setzen auf Pioniermärkte, mit denen über Quoten für Grüngas im Gasnetz, Grün-Heizöl oder beispielsweise klimaneutralen Stahl ein effizienter Markthochlauf gelingen kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1602
+      ],
+      "pruefsumme": "2c06fdca26f0ca6a"
+    }
+  ]
+}

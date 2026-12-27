@@ -1,0 +1,291 @@
+{
+  "pruefsumme": "1005d86075f1599e223f66b1a780575d8455beaf85e906082b8e99ebe90283ba",
+  "thema": {
+    "id": 8,
+    "name": "Bus und Bahn",
+    "ziel": "Menschen kommen mit Bus und Bahn zuverlässig, in vertretbarer Zeit und zu bezahlbaren Preisen ans Ziel, auch auf dem Land."
+  },
+  "ursachen": [
+    {
+      "id": 801,
+      "beschreibung": "Rund 21 Millionen Menschen fehlt ein gutes Grundangebot an Bus und Bahn, besonders auf dem Land",
+      "ebene": "land"
+    },
+    {
+      "id": 802,
+      "beschreibung": "Marodes Schienennetz; laut Bundesrechnungshof ist die bisherige Vereinbarung, mit der der Bund den Erhalt steuert, gescheitert",
+      "ebene": "bund"
+    },
+    {
+      "id": 803,
+      "beschreibung": "Zu wenige Bus- und Straßenbahnfahrerinnen und -fahrer; in den nächsten zehn Jahren gehen rund vier von zehn Beschäftigten in Verkehrsberufen in den Ruhestand",
+      "ebene": "land"
+    },
+    {
+      "id": 804,
+      "beschreibung": "Tickets werden teurer: Das Deutschlandticket kostet ab Januar 2027 66,80 Euro im Monat (2026: 63 Euro); den Preis legen die Länder fest, Bund und Länder zahlen je 1,5 Milliarden Euro im Jahr zu",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        801
+      ],
+      "text": "Zu 801 gehört, wie viel Bus- und Bahnangebot in der Fläche besteht: Linien, Takt, Strecken, Rufbusse, Bedarfsverkehr, Mindestangebot, Zuständigkeit für das Angebot und die Kosten des Angebots. Nicht dazu: Zustand von Gleisen und Anlagen (802), Fahrpersonal (803), Ticketpreise (804), Straßen und Autoverkehr (12, 15). Abgrenzung zu 24: Daseinsvorsorge im ländlichen Raum allgemein gehört zu 24, nur der Fahrplan zu 801. Klimaschutz als Begründung zählt zu 45."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        801,
+        803
+      ],
+      "text": "Autonome oder fahrerlose Fahrzeuge zählen zu 801, wenn sie das Angebot erweitern (Linien, Rufbus), und zu 803, wenn sie Fahrpersonal ersetzen sollen. Nennt eine Maßnahme beides, gelten beide IDs. Reine Technikförderung ohne Bezug zu Angebot oder Personal wird nicht zugeordnet."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        801,
+        804
+      ],
+      "text": "Regionalisierungsmittel, Umschichtung und Zuschüsse für den Nahverkehr: Zu 801 gehört der Einsatz des Geldes für Fahrten und Takt. Zu 804 gehört der Einsatz für den Ticketpreis (Zuschuss fürs Deutschlandticket). Wirkt eine Maßnahme auf beides, etwa das Umschichten vom Ticket ins Angebot, gelten 801 und 804. Nicht dazu: Mittel für Schienennetz und Gleise (802)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        802
+      ],
+      "text": "Erhalt und Modernisierung der Schieneninfrastruktur (Gleise, Weichen, Stellwerke, Eisenbahnbrücken) und Steuerung der Mittel dafür durch Bund und Netzgesellschaft. Nicht dazu: Busse (nicht von 802 erfasst), Strecken und Fahrplan (801), Personal (803), Ticketpreise (804). Straßenbrücken zählen zu 12. Trassenpreise zählen zu 802 nur als Finanzierungsfrage des Netzes."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        803
+      ],
+      "text": "Fehlendes Fahr- und Betriebspersonal im Bus- und Straßenbahnbetrieb: Bezahlung, Ausbildung, Quereinstieg, Anerkennung ausländischer Abschlüsse, Anwerbung, Weiterarbeit im Ruhestand, Busführerschein. Nicht dazu: Angebotsumfang (801), Ticketpreise (804). Der Pkw-Führerschein gehört zu 35. Zuwanderung allgemein ist ein Grenzfall: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        804
+      ],
+      "text": "Preise und Finanzierung des Deutschlandtickets und ähnlicher Tickets: Monatspreis und seine Anpassung, Sozialtickets und Ermäßigungen, Jobticket, Zuschüsse von Bund und Ländern. Nicht dazu: Angebotsumfang (801), Schienenfinanzierung (802), Lohn und Personal (803). Umschichtung ins Angebot gilt zugleich für 801 (Regel 3)."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 6740,
+      "name": "Mehr Bundesmittel für den Nahverkehr (Regionalisierungsmittel)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr Geld erlaubt den Ländern, mehr Züge und Busse zu bestellen; ob es beim Angebot auf dem Land ankommt oder etwa für gestiegene Kosten oder Ticketpreise gebraucht wird, entscheiden die Länder."
+    },
+    {
+      "id": 6741,
+      "name": "Netz und Betrieb der Deutschen Bahn stärker trennen",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Soll Wettbewerb und klare Verantwortung für das Netz schaffen; in anderen Ländern hat die Trennung nicht einheitlich zu einem besseren Netz geführt, und die Umstrukturierung bindet Jahre."
+    },
+    {
+      "id": 6742,
+      "name": "Überjährige Finanzierung der Schiene über einen Fonds",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verlässliche Mittel über mehrere Jahre erleichtern die Planung von Sanierungen, wie der Bahninfrastrukturfonds der Schweiz zeigt; ohne bessere Steuerung ist nicht gesichert, dass mehr Geld den Zustand verbessert."
+    },
+    {
+      "id": 6743,
+      "name": "Busführerschein und Berufskraftfahrerqualifikation günstiger und einfacher",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt eine Hürde für den Berufseinstieg; die Regeln stammen zum großen Teil aus EU-Richtlinien, und Bezahlung und Arbeitszeiten bleiben die Hauptgründe für den Mangel."
+    },
+    {
+      "id": 6744,
+      "name": "Schienennetz mit mehr Mitteln sanieren und ausbauen",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Setzt direkt am maroden Netz an, wirkt wegen Bauzeiten aber erst nach Jahren; der Bundesrechnungshof bezweifelt, dass mehr Mittel ohne bessere Steuerung den Zustand verbessern."
+    },
+    {
+      "id": 6745,
+      "name": "Bund steuert die Infrastruktur der Deutschen Bahn wirksamer",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Setzt an der vom Bundesrechnungshof kritisierten Steuerung an; wie viel das für Pünktlichkeit bringt, ist kaum untersucht."
+    },
+    {
+      "id": 6746,
+      "name": "Bessere Bezahlung und Arbeitsbedingungen im Nahverkehr (Tariftreue, Personalübernahme)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Bessere Bedingungen machen den Fahrdienst attraktiver und halten Beschäftigte im Beruf; die Kosten tragen Länder und Kommunen, und Vergaben regeln vor allem die Länder."
+    },
+    {
+      "id": 6747,
+      "name": "Stillgelegte Bahnstrecken reaktivieren",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verbessert die Anbindung einzelner ländlicher Orte deutlich, erreicht insgesamt aber nur wenige Menschen; Planung und Bau dauern viele Jahre."
+    },
+    {
+      "id": 6748,
+      "name": "Verbindliches Mindestangebot an Bus und Bahn (Mobilitätsgarantie)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Setzt direkt am fehlenden Grundangebot an; ein flächendeckender Takt ist teuer und scheitert derzeit auch am fehlenden Fahrpersonal. Zuständig sind die Länder, der Bund kann über Geld und Rahmenrecht beitragen."
+    },
+    {
+      "id": 6749,
+      "name": "Landesweites Bus- und Bahnnetz ausbauen, Takte verdichten",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Häufigere Fahrten und direkte Verbindungen verbessern das Angebot spürbar und ziehen mehr Fahrgäste an; das Land muss die zusätzlichen Fahrten dauerhaft bezahlen und braucht Fahrpersonal."
+    },
+    {
+      "id": 6750,
+      "name": "Rufbusse und On-Demand-Verkehre ausbauen",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Schließt Lücken dort, wo Linienbusse fast leer fahren würden; Rufbusse befördern wenige Menschen je Fahrt und sind teuer, ersetzen also keinen dichten Takt."
+    },
+    {
+      "id": 6751,
+      "name": "Verbindliches Mindestangebot (z. B. Stundentakt für jeden Ort, 10-Minuten-Takt in der Stadt)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Setzt direkt am fehlenden Grundangebot an; ein flächendeckender Takt ist teuer und braucht Fahrpersonal, das derzeit fehlt."
+    },
+    {
+      "id": 6752,
+      "name": "Stillgelegte Strecken und Haltepunkte reaktivieren (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verbessert die Anbindung einzelner Orte deutlich, erreicht insgesamt aber wenige Menschen; Planung und Bau dauern Jahre."
+    },
+    {
+      "id": 6753,
+      "name": "Tariftreue und bessere Bezahlung im Nahverkehr (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Bessere Bezahlung macht den Fahrdienst attraktiver und hält Beschäftigte; das Land kann Tariftreue in der Vergabe und bei eigenen Unternehmen durchsetzen, muss die Mehrkosten aber tragen."
+    },
+    {
+      "id": 6754,
+      "name": "Offensive zur Gewinnung und Ausbildung von Fahrpersonal",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Schnellere Qualifizierung, Anerkennung ausländischer Abschlüsse und eigene Ausbildung setzen direkt am Mangel an; ohne bessere Bedingungen verlassen viele den Beruf wieder."
+    },
+    {
+      "id": 6837,
+      "name": "Deutschlandticket günstiger machen (Bund gemeinsam mit den Ländern)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Ein niedrigerer Preis entlastet alle Fahrgäste direkt; das Neun-Euro-Ticket und die Einführung des Deutschlandtickets haben die Nutzung deutlich erhöht. Jeder Euro weniger kostet Bund und Länder Hunderte Millionen im Jahr, den Preis legen die Länder fest."
+    },
+    {
+      "id": 6838,
+      "name": "Vergünstigtes Deutschlandticket für bestimmte Gruppen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Entlastet Gruppen mit wenig Geld wie Auszubildende, Studierende oder Menschen mit geringem Einkommen gezielt; für alle anderen ändert sich nichts. Der Bund kann es nur gemeinsam mit den Ländern einführen und mitfinanzieren."
+    },
+    {
+      "id": 6839,
+      "name": "Deutschlandticket mit Landesmitteln erhalten",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Sichert den bundesweit einheitlichen Preis, verhindert aber weitere Preiserhöhungen nicht; das Land zahlt seinen Anteil schon heute."
+    },
+    {
+      "id": 6840,
+      "name": "Vergünstigte Tickets für bestimmte Gruppen (Sozial-, Senioren-, Azubi-, Schülerticket)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Entlastet die Gruppen spürbar, für die der Preis am ehesten eine Hürde ist; das Land muss die Rabatte dauerhaft bezahlen, und für alle anderen bleibt der Preis gleich."
+    },
+    {
+      "id": 6841,
+      "name": "Kostenloser Nahverkehr für junge Menschen (Schüler, Auszubildende, unter 21 oder 27 Jahren)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Nimmt jungen Menschen die Kosten ganz ab; kostenlose Schülertickets gibt es in mehreren Ländern bereits. Das Land muss die Einnahmeausfälle dauerhaft ausgleichen."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Verbot der Vorbeschäftigung nach Erreichen der Regelaltersgrenze abschaffen, damit Arbeitsverträge rechtssicher sind",
+      "zitat": "Vorbeschäftigungsverbot nach dem Erreichen der Regelaltersgrenze abschaffen. Damit machen wir Arbeitsverträge rechtssicher. So sorgen wir auch für mehr Flexibilität.",
+      "ursachen_ids": [
+        803
+      ],
+      "pruefsumme": "840dab186f230593"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Paket gegen Altersdiskriminierung im Berufsalltag, Förderung altersfreundlicher Arbeitsmodelle",
+      "zitat": "Seniorenpolitik als Querschnittsaufgabe: Nein zu Altersdiskriminierung! […] Wir bringen daher ein umfassendes Paket zur Bekämpfung von Altersdiskriminierung auf den Weg. Dazu gehören […] die Förderung altersfreundlicher Arbeitsmodelle und klare Regelungen, um Diskriminierung im Berufsalltag entgegenzutreten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        803
+      ],
+      "pruefsumme": "4a9691b10d65caa2"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Aktivrente: Gehalt bis 2.000 Euro monatlich steuerfrei bei freiwilligem Weiterarbeiten nach dem Rentenalter",
+      "zitat": "Wir führen eine Aktivrente ein. Wer über das gesetzliche Rentenalter hinaus freiwillig weiterarbeitet, bekommt sein Gehalt bis zu 2.000 Euro im Monat steuerfrei.",
+      "ursachen_ids": [
+        803
+      ],
+      "pruefsumme": "fbaf2f353bd730a1"
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "thema_id": 9,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "901": [
+        "Sichtbare Polizei, Videoschutz, Kontrollen",
+        "Offene Drogenszenen auflösen",
+        "Gestaltung, Beleuchtung, Belebung",
+        "Bahnhöfe und Nahverkehr"
+      ],
+      "902": [
+        "Mehr Polizei und Ermittler",
+        "Mehr Richter und Staatsanwälte",
+        "Ermittlungsbefugnisse und Datenzugriff",
+        "Schnellere und vereinfachte Verfahren",
+        "Strafen und Aufklärung allgemein"
+      ],
+      "903": [
+        "Jugendstrafrecht verschärfen, Strafmündigkeit",
+        "Messer- und Waffenverbote"
+      ],
+      "904": [
+        "Fußfessel, Kontaktverbote, Hochrisikomanagement, Strafen"
+      ],
+      "905": [
+        "Zuzug begrenzen und steuern",
+        "Straffällige Ausländer ausweisen und abschieben",
+        "Arbeitsmarktzugang, Sprache, Bleibeperspektive, Integration",
+        "Einordnung nach Alter, Geschlecht, Anzeigeverhalten"
+      ],
+      "906": [
+        "IP-Adressen speichern, Ermittlungsbefugnisse",
+        "Haftung von Banken und Plattformen"
+      ],
+      "907": [
+        "Islamismus und Gefährder",
+        "Rechtsextremismus",
+        "Linksextremismus",
+        "Prävention, Ausstieg, Demokratieförderung",
+        "Extremismus und Hasskriminalität allgemein"
+      ],
+      "909": [
+        "Herkunft offener nennen, mehr Lagebilder"
+      ],
+      "911": [
+        "Suchthilfe"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Strafverfahren beschleunigen, damit die Strafe der Tat auf dem Fuße folgt",
+          "ursachen_ids": [
+            902
+          ],
+          "buendel": "Beschleunigte und vereinfachte Verfahren",
+          "zitat": "Wir verschärfen das Strafrecht und beschleunigen Verfahren. Die Strafe muss der Tat auf dem Fuße folgen.",
+          "seite": 6
+        },
+        {
+          "beschreibung": "Strafrecht allgemein verschärfen (ohne Bezug zu einem Deliktfeld)",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            902
+          ],
+          "zitat": "Wir verschärfen das Strafrecht und beschleunigen Verfahren.",
+          "seite": 6
+        },
+        {
+          "beschreibung": "Cannabis-Legalisierung der Vorgängerregierung rückgängig machen",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            911
+          ],
+          "zitat": "Wir schaffen das Cannabis-Gesetz der Ampel ab. Dieses Gesetz schützt Dealer und setzt unsere Kinder und Jugendlichen dem Drogenkonsum und der Sucht aus.",
+          "seite": 6
+        },
+        {
+          "beschreibung": "Moscheen schließen, in denen Hass und Antisemitismus gepredigt werden",
+          "ursachen_ids": [
+            907
+          ],
+          "buendel": "Vereins- und Organisationsverbote, Finanzierung extremistischer Strukturen",
+          "zitat": "Wir schließen Moscheen, in denen Hass und Antisemitismus gepredigt wird.",
+          "seite": 7
+        },
+        {
+          "beschreibung": "Einfluss ausländischer Regierungen auf Moscheevereine und Islamverbände unterbinden",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            907
+          ],
+          "zitat": "Wir unterbinden einen ferngesteuerten Islam. Schluss mit dem Einfluss ausländischer Regierungen über Moscheevereine und Islamverbände auf die deutschen Muslime!",
+          "seite": 8
+        },
+        {
+          "beschreibung": "Leugnen des Existenzrechts Israels strafbar machen; besonders schwere Volksverhetzung mit antisemitischem Handeln einführen",
+          "ursachen_ids": [
+            907
+          ],
+          "buendel": "Strafrecht und Strafverfolgung bei politisch motivierten Taten",
+          "zitat": "Israelhass und Antisemitismus härter bestrafen. […] Deshalb verschärfen wir den Volksverhetzungs-Paragrafen im Strafgesetzbuch so, dass das Leugnen des Existenzrechts künftig strafbar ist.",
+          "seite": 46
+        },
+        {
+          "beschreibung": "Bundesgeförderten Organisationen ein Bekenntnis gegen Antisemitismus und zur Grundordnung abverlangen",
+          "ursachen_ids": [
+            907
+          ],
+          "buendel": "Prävention, Ausstieg und Demokratieförderung",
+          "zitat": "Kein staatliches Geld für Antisemitismus. Zivilgesellschaftliche Organisationen, die vom Bund gefördert werden, sollen künftig ein Bekenntnis zur freiheitlich-demokratischen Grundordnung und zum Existenzrecht Israels abgeben […]",
+          "seite": 46
+        },
+        {
+          "beschreibung": "Clankriminalität bekämpfen: Bund-Länder-Initiative stärken",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            902
+          ],
+          "zitat": "Clankriminalität immer im Blick haben. Wir stärken die „Bund-Länder-Initiative zur Bekämpfung der Clankriminalität“.",
+          "seite": 46
+        },
+        {
+          "beschreibung": "Zollpolizei schaffen und polizeiliche Ermittlungsdienste im Bereich Finanzkriminalität bündeln",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            902
+          ],
+          "zitat": "Eine echte Zollpolizei schaffen. Wir bündeln die zerstreuten polizeilichen Ermittlungsdienste im Bereich der Finanzkriminalität und statten sie mit umfassenden Kompetenzen aus.",
+          "seite": 46
+        },
+        {
+          "beschreibung": "Polizeibeauftragten des Bundes abschaffen (Sonderermittler für Polizei)",
+          "ursachen_ids": [
+            902
+          ],
+          "buendel": "Unabhängige Kontrolle und Beschwerdeverfahren",
+          "zitat": "Vertrauen in unsere Sicherheitsbehörden. Wo es Vorwürfe gegen sie gibt, müssen diese durch Staatsanwaltschaften und Gerichte aufgeklärt werden. Sonderermittler, wie den von der Ampel eingerichteten Polizeibeauftragten des Bundes, schaffen wir ab.",
+          "seite": 40
+        },
+        {
+          "beschreibung": "Feinde der freiheitlich-demokratischen Grundordnung schneller aus dem öffentlichen Dienst entfernen",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            907
+          ],
+          "neue_buendel": [
+            {
+              "ursache": 907,
+              "name": "Entfernung von Extremisten aus dem öffentlichen Dienst",
+              "seite": 41
+            }
+          ],
+          "zitat": "Bundesdisziplinargesetz und Soldatengesetz ändern. Feinde unserer freiheitlich-demokratischen Grundordnung sind schneller aus dem Öffentlichen Dienst zu entfernen.",
+          "seite": 41
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 901,
+          "seiten": [
+            6,
+            39
+          ],
+          "grund": "Videokameras an Brennpunkten (S. 6) sind dieselbe Zusage wie bereits erfasst (S. 39). Keine neue Stelle zu Orten, Präsenz oder Drogenszenen in den neu lesbaren Zeilen."
+        },
+        {
+          "ursache": 903,
+          "seiten": [
+            39,
+            40
+          ],
+          "grund": "Mindestalter der Strafmündigkeit nur als Prüfauftrag; Heranwachsende und Messer sind bereits erfasst."
+        },
+        {
+          "ursache": 905,
+          "seiten": [
+            6,
+            8,
+            43
+          ],
+          "grund": "Zurückweisungen, Integration, Asylverfahren und sichere Herkunftsländer ohne Straftaten- oder Sicherheitsbezug (Thema 6); Ausweisung und Abschiebung von Straftätern bereits erfasst."
+        },
+        {
+          "ursache": 906,
+          "seiten": [
+            6,
+            40,
+            42
+          ],
+          "grund": "IP-Speicherung und Ermittlungsbefugnisse bereits erfasst; Kinder- und Jugendschutz im Netz (S. 42) und Cybersicherheit des Staates (S. 41) liegen außerhalb von 906."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "901": {
+      "Sichtbare Polizei, Videoschutz, Kontrollen": [
+        "polizeipräsenz",
+        "präsenz",
+        "polizeistreife",
+        "fußstreife",
+        "streifendienst",
+        "streifenwagen",
+        "videoüberwachung",
+        "videoschutz",
+        "kameraüberwachung",
+        "kontrolldruck",
+        "ordnungsdienst",
+        "ordnungsamt",
+        "kriminalitätsschwerpunkt",
+        "gefährliche orte",
+        "brennpunkt"
+      ],
+      "Offene Drogenszenen auflösen": [
+        "drogenszene",
+        "offene szene",
+        "drogenhandel",
+        "dealer"
+      ],
+      "Gestaltung, Beleuchtung, Belebung": [
+        "beleuchtung",
+        "angstraum",
+        "angsträum",
+        "öffentlicher raum",
+        "öffentlichen raum",
+        "städtebauliche kriminalprävention",
+        "belebung"
+      ],
+      "Bahnhöfe und Nahverkehr": [
+        "bahnhof",
+        "bahnhöfe",
+        "bahnhöfen",
+        "nahverkehr",
+        "öpnv",
+        "sicherheit in bus",
+        "sicherheitspersonal",
+        "bundespolizei"
+      ]
+    },
+    "902": {
+      "Mehr Polizei und Ermittler": [
+        "polizist",
+        "polizeibeamt",
+        "stellen bei der polizei",
+        "polizeistellen",
+        "ermittler",
+        "kriminalpolizei",
+        "ausstattung der polizei",
+        "sicherheitsbehörden"
+      ],
+      "Mehr Richter und Staatsanwälte": [
+        "richterstell",
+        "richterinnen",
+        "richterschaft",
+        "staatsanw",
+        "justizpersonal",
+        "pakt für den rechtsstaat",
+        "rechtsstaatspakt",
+        "gerichtsverfahren",
+        "gerichtsstandort",
+        "ausstattung der justiz"
+      ],
+      "Ermittlungsbefugnisse und Datenzugriff": [
+        "polizeigesetz",
+        "polizeirecht",
+        "eingriffsbefugnis",
+        "überwachungsbefugnis",
+        "datenzugriff",
+        "vorratsdatenspeicherung",
+        "online-durchsuchung",
+        "quellen-tkü",
+        "telekommunikationsüberwachung",
+        "gesichtserkennung",
+        "datenanalyse",
+        "palantir"
+      ],
+      "Schnellere und vereinfachte Verfahren": [
+        "verfahrensbeschleunig",
+        "beschleunigung der verfahren",
+        "schnellverfahren",
+        "beschleunigtes verfahren",
+        "verfahrensdauer",
+        "strafprozess",
+        "strafverfahren",
+        "auf dem fuße"
+      ],
+      "Strafen und Aufklärung allgemein": [
+        "aufklärungsquote",
+        "strafverfolgung",
+        "mindeststrafe",
+        "strafrahmen",
+        "strafverschärfung",
+        "clan",
+        "organisierte kriminalität",
+        "vermögensabschöpfung"
+      ]
+    },
+    "903": {
+      "Jugendstrafrecht verschärfen, Strafmündigkeit": [
+        "jugendstrafrecht",
+        "strafmündigkeit",
+        "jugendgerichtsgesetz",
+        "heranwachsend",
+        "jugendliche straftäter",
+        "jugendkriminalität",
+        "intensivtäter"
+      ],
+      "Messer- und Waffenverbote": [
+        "messer",
+        "messerangriff",
+        "messerkriminalität",
+        "waffenrecht"
+      ]
+    },
+    "904": {
+      "Fußfessel, Kontaktverbote, Hochrisikomanagement, Strafen": [
+        "fußfessel",
+        "elektronische aufenthaltsüberwachung",
+        "kontaktverbot",
+        "näherungsverbot",
+        "gewaltschutzgesetz",
+        "hochrisiko",
+        "femizid",
+        "stalking",
+        "wegweisung"
+      ]
+    },
+    "905": {
+      "Zuzug begrenzen und steuern": [
+        "zuwanderung begrenz",
+        "migration begrenz",
+        "zurückweisung",
+        "grenzkontroll",
+        "obergrenze",
+        "irreguläre migration"
+      ],
+      "Straffällige Ausländer ausweisen und abschieben": [
+        "ausweisung",
+        "abschieb",
+        "straftäter",
+        "straffällig",
+        "ausreisepflicht",
+        "abschiebehaft",
+        "staatsangehörigkeit entziehen",
+        "ausländerkriminalität"
+      ],
+      "Arbeitsmarktzugang, Sprache, Bleibeperspektive, Integration": [
+        "arbeitsverbot",
+        "beschäftigungsverbot",
+        "arbeitsmarktzugang",
+        "integrationskurs",
+        "sprachkurs",
+        "bleibeperspektive",
+        "spurwechsel",
+        "bleiberecht"
+      ],
+      "Einordnung nach Alter, Geschlecht, Anzeigeverhalten": [
+        "tatverdächtig",
+        "nichtdeutsch",
+        "migrant",
+        "zugewandert"
+      ]
+    },
+    "906": {
+      "IP-Adressen speichern, Ermittlungsbefugnisse": [
+        "ip-adress",
+        "ip-adressen",
+        "speicherpflicht",
+        "cybercrime",
+        "cyberkriminalität",
+        "internetkriminalität"
+      ],
+      "Haftung von Banken und Plattformen": [
+        "phishing",
+        "betrug",
+        "haftung",
+        "zahlungsdienst",
+        "überweisung",
+        "plattform",
+        "fake-shop",
+        "enkeltrick",
+        "schockanruf",
+        "callcenter",
+        "anrufer"
+      ]
+    },
+    "907": {
+      "Islamismus und Gefährder": [
+        "islamis",
+        "gefährder",
+        "dschihad",
+        "salafis",
+        "politischer islam",
+        "terror"
+      ],
+      "Rechtsextremismus": [
+        "rechtsextrem",
+        "rechter terror",
+        "neonazi",
+        "reichsbürger",
+        "rechtsradikal"
+      ],
+      "Linksextremismus": [
+        "linksextrem",
+        "antifa",
+        "linksradikal",
+        "linke gewalt"
+      ],
+      "Prävention, Ausstieg, Demokratieförderung": [
+        "demokratie leben",
+        "demokratieförder",
+        "demokratiefördergesetz",
+        "ausstiegsprogramm",
+        "deradikalisierung",
+        "extremismusprävention",
+        "prävention"
+      ],
+      "Extremismus und Hasskriminalität allgemein": [
+        "extremis",
+        "politisch motiviert",
+        "hasskriminalität",
+        "hass und hetze",
+        "antisemitis",
+        "vereinsverbot",
+        "verbotsverfahren"
+      ]
+    },
+    "909": {
+      "Herkunft offener nennen, mehr Lagebilder": [
+        "herkunft",
+        "nationalität",
+        "lagebild",
+        "täterherkunft",
+        "nennung der staatsangehörigkeit"
+      ]
+    },
+    "911": {
+      "Suchthilfe": [
+        "suchthilfe",
+        "suchtberatung",
+        "sucht",
+        "drogenabhängig",
+        "alkoholabhängig",
+        "substitution"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "3f95df41989295ec99f06492546bf020524b3fba503740703f090117ca286d56",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "901": {
+            "Sichtbare Polizei, Videoschutz, Kontrollen": {
+              "polizeipräsenz": 0,
+              "präsenz": 6,
+              "polizeistreife": 0,
+              "fußstreife": 0,
+              "streifendienst": 0,
+              "streifenwagen": 0,
+              "videoüberwachung": 0,
+              "videoschutz": 1,
+              "kameraüberwachung": 0,
+              "kontrolldruck": 0,
+              "ordnungsdienst": 0,
+              "ordnungsamt": 0,
+              "kriminalitätsschwerpunkt": 1,
+              "gefährliche orte": 0,
+              "brennpunkt": 1
+            },
+            "Offene Drogenszenen auflösen": {
+              "drogenszene": 0,
+              "offene szene": 0,
+              "drogenhandel": 0,
+              "dealer": 1
+            },
+            "Gestaltung, Beleuchtung, Belebung": {
+              "beleuchtung": 0,
+              "angstraum": 0,
+              "angsträum": 0,
+              "öffentlicher raum": 0,
+              "öffentlichen raum": 4,
+              "städtebauliche kriminalprävention": 0,
+              "belebung": 0
+            },
+            "Bahnhöfe und Nahverkehr": {
+              "bahnhof": 0,
+              "bahnhöfe": 1,
+              "bahnhöfen": 1,
+              "nahverkehr": 2,
+              "öpnv": 3,
+              "sicherheit in bus": 0,
+              "sicherheitspersonal": 0,
+              "bundespolizei": 2
+            }
+          },
+          "902": {
+            "Mehr Polizei und Ermittler": {
+              "polizist": 6,
+              "polizeibeamt": 0,
+              "stellen bei der polizei": 0,
+              "polizeistellen": 0,
+              "ermittler": 2,
+              "kriminalpolizei": 0,
+              "ausstattung der polizei": 0,
+              "sicherheitsbehörden": 14
+            },
+            "Mehr Richter und Staatsanwälte": {
+              "richterstell": 0,
+              "richterinnen": 0,
+              "richterschaft": 0,
+              "staatsanw": 2,
+              "justizpersonal": 0,
+              "pakt für den rechtsstaat": 1,
+              "rechtsstaatspakt": 0,
+              "gerichtsverfahren": 2,
+              "gerichtsstandort": 0,
+              "ausstattung der justiz": 0
+            },
+            "Ermittlungsbefugnisse und Datenzugriff": {
+              "polizeigesetz": 0,
+              "polizeirecht": 0,
+              "eingriffsbefugnis": 0,
+              "überwachungsbefugnis": 0,
+              "datenzugriff": 0,
+              "vorratsdatenspeicherung": 0,
+              "online-durchsuchung": 1,
+              "quellen-tkü": 0,
+              "telekommunikationsüberwachung": 1,
+              "gesichtserkennung": 3,
+              "datenanalyse": 1,
+              "palantir": 0
+            },
+            "Schnellere und vereinfachte Verfahren": {
+              "verfahrensbeschleunig": 1,
+              "beschleunigung der verfahren": 0,
+              "schnellverfahren": 0,
+              "beschleunigtes verfahren": 0,
+              "verfahrensdauer": 0,
+              "strafprozess": 0,
+              "strafverfahren": 0,
+              "auf dem fuße": 2
+            },
+            "Strafen und Aufklärung allgemein": {
+              "aufklärungsquote": 0,
+              "strafverfolgung": 1,
+              "mindeststrafe": 0,
+              "strafrahmen": 0,
+              "strafverschärfung": 0,
+              "clan": 4,
+              "organisierte kriminalität": 4,
+              "vermögensabschöpfung": 0
+            }
+          },
+          "903": {
+            "Jugendstrafrecht verschärfen, Strafmündigkeit": {
+              "jugendstrafrecht": 1,
+              "strafmündigkeit": 2,
+              "jugendgerichtsgesetz": 0,
+              "heranwachsend": 2,
+              "jugendliche straftäter": 0,
+              "jugendkriminalität": 0,
+              "intensivtäter": 0
+            },
+            "Messer- und Waffenverbote": {
+              "messer": 1,
+              "messerangriff": 0,
+              "messerkriminalität": 0,
+              "waffenrecht": 1
+            }
+          },
+          "904": {
+            "Fußfessel, Kontaktverbote, Hochrisikomanagement, Strafen": {
+              "fußfessel": 2,
+              "elektronische aufenthaltsüberwachung": 0,
+              "kontaktverbot": 0,
+              "näherungsverbot": 0,
+              "gewaltschutzgesetz": 0,
+              "hochrisiko": 0,
+              "femizid": 0,
+              "stalking": 1,
+              "wegweisung": 0
+            }
+          },
+          "905": {
+            "Zuzug begrenzen und steuern": {
+              "zuwanderung begrenz": 0,
+              "migration begrenz": 0,
+              "zurückweisung": 2,
+              "grenzkontroll": 1,
+              "obergrenze": 0,
+              "irreguläre migration": 0
+            },
+            "Straffällige Ausländer ausweisen und abschieben": {
+              "ausweisung": 2,
+              "abschieb": 4,
+              "straftäter": 5,
+              "straffällig": 0,
+              "ausreisepflicht": 5,
+              "abschiebehaft": 0,
+              "staatsangehörigkeit entziehen": 0,
+              "ausländerkriminalität": 0
+            },
+            "Arbeitsmarktzugang, Sprache, Bleibeperspektive, Integration": {
+              "arbeitsverbot": 0,
+              "beschäftigungsverbot": 1,
+              "arbeitsmarktzugang": 0,
+              "integrationskurs": 3,
+              "sprachkurs": 1,
+              "bleibeperspektive": 0,
+              "spurwechsel": 0,
+              "bleiberecht": 0
+            },
+            "Einordnung nach Alter, Geschlecht, Anzeigeverhalten": {
+              "tatverdächtig": 0,
+              "nichtdeutsch": 0,
+              "migrant": 0,
+              "zugewandert": 1
+            }
+          },
+          "906": {
+            "IP-Adressen speichern, Ermittlungsbefugnisse": {
+              "ip-adress": 3,
+              "ip-adressen": 3,
+              "speicherpflicht": 0,
+              "cybercrime": 0,
+              "cyberkriminalität": 1,
+              "internetkriminalität": 0
+            },
+            "Haftung von Banken und Plattformen": {
+              "phishing": 0,
+              "betrug": 2,
+              "haftung": 7,
+              "zahlungsdienst": 0,
+              "überweisung": 0,
+              "plattform": 4,
+              "fake-shop": 0,
+              "enkeltrick": 2,
+              "schockanruf": 0,
+              "callcenter": 0,
+              "anrufer": 0
+            }
+          },
+          "907": {
+            "Islamismus und Gefährder": {
+              "islamis": 6,
+              "gefährder": 3,
+              "dschihad": 0,
+              "salafis": 0,
+              "politischer islam": 2,
+              "terror": 16
+            },
+            "Rechtsextremismus": {
+              "rechtsextrem": 4,
+              "rechter terror": 0,
+              "neonazi": 0,
+              "reichsbürger": 1,
+              "rechtsradikal": 0
+            },
+            "Linksextremismus": {
+              "linksextrem": 3,
+              "antifa": 0,
+              "linksradikal": 0,
+              "linke gewalt": 0
+            },
+            "Prävention, Ausstieg, Demokratieförderung": {
+              "demokratie leben": 1,
+              "demokratieförder": 0,
+              "demokratiefördergesetz": 0,
+              "ausstiegsprogramm": 0,
+              "deradikalisierung": 0,
+              "extremismusprävention": 0,
+              "prävention": 9
+            },
+            "Extremismus und Hasskriminalität allgemein": {
+              "extremis": 15,
+              "politisch motiviert": 0,
+              "hasskriminalität": 0,
+              "hass und hetze": 0,
+              "antisemitis": 18,
+              "vereinsverbot": 0,
+              "verbotsverfahren": 0
+            }
+          },
+          "908": {},
+          "909": {
+            "Herkunft offener nennen, mehr Lagebilder": {
+              "herkunft": 9,
+              "nationalität": 0,
+              "lagebild": 0,
+              "täterherkunft": 0,
+              "nennung der staatsangehörigkeit": 0
+            }
+          },
+          "911": {
+            "Suchthilfe": {
+              "suchthilfe": 0,
+              "suchtberatung": 0,
+              "sucht": 1,
+              "drogenabhängig": 0,
+              "alkoholabhängig": 0,
+              "substitution": 0
+            }
+          }
+        }
+      }
+    ]
+  }
+}

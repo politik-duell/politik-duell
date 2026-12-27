@@ -294,7 +294,9 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (9256, 22, 17, 'ST', 'Regelmäßige, repräsentativ besetzte Bürgerräte auf Landes- und Kommunalebene einrichten', '{2205}', 8997, 2, 3, null, 'Deliberation senkte im Feldexperiment affektive Polarisierung deutlich und gibt Mitsprache. Dagegen: erreicht direkt nur wenige; Effekte auf Vertrauen der übrigen Bevölkerung uneinheitlich.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=11', 'https://deliberation.stanford.edu/publications/journal-articles/deliberation-antidote-extreme-partisan-polarization-reflections', 'gemischt', '2026-10-10', false, true, 'blind', null),
   (9257, 22, 17, 'ST', 'Entscheidungen aus Volksentscheiden für Regierung und Parlament bindend machen', '{2205}', 8999, 1, 1, null, 'Verfügbare Volksrechte gehen in der Schweiz mit mehr Vertrauen einher, häufige Nutzung teils mit weniger. Quoren stehen meist in der Landesverfassung, Änderung braucht Zweidrittelmehrheit.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=11', 'https://www.cogitatiopress.com/politicsandgovernance/article/view/820', 'gemischt', '2026-10-10', false, true, 'blind', null),
   (9258, 22, 17, 'ST', 'Beteiligung von Schülerinnen und Schülern an ihren Schulen stärken', '{2205}', 8994, 1, 3, null, 'Mitwirkung in Schulgremien hängt in Panelstudien mit politischer Wirksamkeit und Beteiligung zusammen und übt Streitkultur. Dagegen: Effekt auf Eskalation politischer Gespräche nicht direkt untersucht.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=73', 'https://chairedemocratie.openum.ca/fr/publications/the-relation-between-civic-education-and-political-attitudes-and-behavior/', 'gemischt', '2026-10-10', false, true, 'blind', null),
-  (9259, 22, 17, 'ST', 'Klare Leitlinien und transparente Beschwerdewege an Hochschulen für eine pluralistische Wissenschaftskultur', '{2205}', 9001, 1, 3, null, 'Kann das Gefühl verringern, Positionen würden sanktioniert, und Streit an Hochschulen versachlichen. Dagegen: bestehender Grundrechtsschutz, unklare Reichweite; Wirkung kaum untersucht.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=55', null, 'offen', '2026-10-10', false, true, 'blind', null);
+  (9259, 22, 17, 'ST', 'Klare Leitlinien und transparente Beschwerdewege an Hochschulen für eine pluralistische Wissenschaftskultur', '{2205}', 9001, 1, 3, null, 'Kann das Gefühl verringern, Positionen würden sanktioniert, und Streit an Hochschulen versachlichen. Dagegen: bestehender Grundrechtsschutz, unklare Reichweite; Wirkung kaum untersucht.', 'https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=55', null, 'offen', '2026-10-10', false, true, 'blind', null),
+  (11159, 22, 11, null, 'Verpflichtende Integrationsvereinbarungen mit klarem Bekenntnis zu den Werten', '{2204}', null, 1, 3, null, 'Verlangt ein Bekenntnis zu Grundwerten. Dagegen: Frankreichs Integrationsvertrag brachte kurzfristig mehr Beschäftigung, aber keine dauerhaften Integrationsgewinne; ob ein Bekenntnis Einstellungen ändert, ist kaum untersucht. Erreicht nur Zugewanderte.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=8', 'https://ideas.repec.org/p/hal/journl/halshs-04954339.html', 'gemischt', '2026-12-27', false, true, 'blind', null),
+  (11160, 22, 11, null, 'Breites Angebot an Deutsch- und Integrationskursen für bessere Startchancen', '{2203}', null, 1, 3, null, 'Kurse gingen im Panel mit besserem Deutsch, mehr Kontakten und Verbundenheit einher und erleichtern Teilhabe. Dagegen: Einfache Kurse blieben ohne Beschäftigungseffekt; Wirkung auf Institutionenvertrauen und Radikalisierung ist nicht belegt.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=8', 'https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/fb11-integrationspanel.pdf', 'gemischt', '2026-12-27', false, true, 'blind', null);
 
 select setval(pg_get_serial_sequence('public.massnahmen', 'id'), (select max(id) from public.massnahmen));
 
@@ -369,10 +371,12 @@ insert into public.pruef_einheiten (id, thema_id) values
   (9225, 22),
   (9228, 22),
   (9231, 22),
-  (9237, 22);
+  (9237, 22),
+  (11159, 22),
+  (11160, 22);
 
 insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand, ki_entwurf, durchsucht_fuer) values
-  (22, 11, null, 'massnahmen', null, '2026-10-10', true, '{2201,2202,2203,2204,2205,2206}'),
+  (22, 11, null, 'massnahmen', null, '2026-12-27', true, '{2201,2202,2203,2204,2205,2206}'),
   (22, 11, 'BE', 'massnahmen', null, '2026-10-10', true, '{2201,2204,2205,2206}'),
   (22, 11, 'MV', 'massnahmen', null, '2026-10-10', true, '{2201,2204,2205,2206}'),
   (22, 11, 'ST', 'massnahmen', null, '2026-10-10', true, '{2201,2204,2205,2206}'),

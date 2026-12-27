@@ -1,0 +1,369 @@
+{
+  "pruefsumme": "a910bb03727a47497ddab5b7b8f6480b0e9e2a9981c6814e6157005f10f04890",
+  "thema": {
+    "id": 4,
+    "name": "Schule",
+    "ziel": "Kinder bekommen verlässlichen Unterricht in intakten Schulgebäuden und lernen, was sie brauchen."
+  },
+  "ursachen": [
+    {
+      "id": 401,
+      "beschreibung": "Zu wenige Lehrkräfte: Kurz- und mittelfristig ist das Angebot geringer als der Einstellungsbedarf",
+      "ebene": "land"
+    },
+    {
+      "id": 402,
+      "beschreibung": "Großer Sanierungsstau bei Schulgebäuden (rund 68 Mrd. Euro, größter Posten der Kommunen)",
+      "ebene": "land"
+    },
+    {
+      "id": 403,
+      "beschreibung": "Wachsende Lernrückstände: Ein Drittel der Neuntklässler verfehlt den Mindeststandard in Mathematik",
+      "ebene": "land"
+    },
+    {
+      "id": 404,
+      "beschreibung": "Viele Kinder haben schon vor der Einschulung Sprachförderbedarf; die Länder erfassen und fördern das sehr unterschiedlich",
+      "ebene": "land"
+    },
+    {
+      "id": 405,
+      "beschreibung": "Der Schulerfolg hängt stark von der sozialen Herkunft ab",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        401
+      ],
+      "text": "Zu 401 gehören Mangel und Angebot an Lehrkräften: Ausbildung, Quer- und Seiteneinstieg, Bindung im Beruf, Besoldung, Unterrichtsverpflichtung, Klassengröße, Bedarfsberechnung und Schulassistenz als Entlastung. Unterrichtsausfall gehört hierher als Folge fehlender Lehrkräfte, Ansatzpunkt ist die Vertretung. Nicht dazu: Erzieherinnen und Erzieher in Kitas (Thema 17), Gebäude (402), Lernstände (403)."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        402
+      ],
+      "text": "Zu 402 gehören Zustand und Sanierung von Schulgebäuden sowie ihre Finanzierung: Investitionsmittel von Bund, Ländern und Kommunen, Schuldenregeln, Zuständigkeit (Kooperationsverbot), Bauverfahren, Bauvorschriften und Neubau statt Sanierung. Nicht dazu: Lehrkräfte (401). Digitale Geräte und WLAN nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        403
+      ],
+      "text": "Zu 403 gehören messbare Lernrückstände und sinkende Leistungen in Schulen (Vergleichstests, Mindeststandards, Abschlüsse) und Wege, sie aufzuholen. Sammelursache, eher Folge: nur als Ansatzpunkt für Maßnahmen. Nicht dazu: Ursachen einzelner Rückstände wie Personalmangel (401), Sprachstand vor der Einschulung (404) oder soziale Herkunft (405). Nur als ursachen_offen: Bildschirmzeit und Smartphones (Thema 33), Mobbing und Schulklima (Thema 23)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        404
+      ],
+      "text": "Zu 404 gehören der Sprachstand von Kindern vor der Einschulung und das Erkennen und Fördern von Sprachförderbedarf: Sprachstandserhebungen, Förderpflicht, Vorlaufkurse, Sprach-Kitas. Herkunftssprache und Mehrsprachigkeit gehören hierher, soweit sie den Sprachstand Deutsch betreffen. Nicht dazu: Zahl der Kita-Plätze und Betreuungszeiten (Thema 17), Sprachstand nach der Einschulung (403)."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        405
+      ],
+      "text": "Zu 405 gehört der Zusammenhang zwischen sozialer Herkunft und Schulerfolg und die Frage, wie Schulen dies ausgleichen: Ressourcen nach Sozialindex, Schulstruktur und Übergang nach der Grundschule, Leistungsgruppen, Ganztag mit Ausgleichsziel. Ganztag gehört nur hierher, wenn der Ausgleich sozialer Herkunft Ziel ist. Nicht dazu: Einkommen und Transfers der Familien (Thema 21), Lernrückstände allgemein (403), Sprachstand (404)."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 6067,
+      "name": "Kostenloses Mittagessen in Kitas und Schulen, gemeinsam mit den Ländern",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Kostenfreies Essen entlastet benachteiligte Familien; Studien finden teils positive, meist kleine Effekte auf Lernen. Finanzierung mit den Ländern ist aufwendig."
+    },
+    {
+      "id": 6068,
+      "name": "Investitionsprogramm des Bundes für Schulgebäude, ohne genannten Betrag",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Investitionsmittel setzen direkt am Sanierungsstau an; der Umfang ist nicht beziffert. Der Bund kann Schulbau nur über Finanzhilfen mitfinanzieren."
+    },
+    {
+      "id": 6069,
+      "name": "Verbindliche Sprachstandsfeststellung vor der Einschulung mit Förderpflicht",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Eine verbindliche Sprachstandsfeststellung mit anschließender Förderpflicht setzt direkt am Sprachförderbedarf an; Studien zu Sprachförderprogrammen zeigen unterschiedlich starke Effekte. Das Land ist zuständig und kann das per Gesetz regeln."
+    },
+    {
+      "id": 6070,
+      "name": "Mehr Unterrichtszeit für Deutsch und Mathematik",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr Unterrichtszeit für Lesen, Schreiben und Rechnen kann Basiskompetenzen stärken; Studien finden Effekte vor allem bei gezielter, gut angeleiteter Übung. Braucht zusätzliche Lehrkräftestunden, die knapp sind."
+    },
+    {
+      "id": 6071,
+      "name": "Mehr Mittel und Personal für Schulen in schwieriger Lage (Sozialindex)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Zusätzliche Mittel und Personal für Schulen in schwieriger Lage setzen an der Kopplung von Herkunft und Schulerfolg an; die Evaluation des Startchancen-Programms läuft noch, internationale Erfahrungen sind gemischt. Das Land kann Mittel umverteilen, zusätzliches Personal ist knapp."
+    },
+    {
+      "id": 6072,
+      "name": "Verwaltungs-, IT- und Assistenzkräfte an Schulen",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verwaltungs- und Unterstützungskräfte nehmen Lehrkräften Aufgaben ab und schaffen Zeit für Unterricht; Studien zu solchen Assistenzkräften zeigen positive, aber unterschiedlich große Effekte. Das Land kann die Stellen schaffen, Finanzierung und Bewerberlage sind die Hürden."
+    },
+    {
+      "id": 6073,
+      "name": "Mehr und praxisnähere Lehramtsausbildung",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr und praxisnähere Lehramtsausbildung setzt am Lehrkräftemangel an, wirkt aber erst nach Jahren; wie viele zusätzliche Lehrkräfte im Land ankommen, ist offen. Das Land kann seine Hochschulen selbst steuern."
+    },
+    {
+      "id": 6074,
+      "name": "Zulagen, Stipendien oder Verpflichtungen für unterversorgte Regionen und Fächer",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Zulagen, Stipendien oder Verpflichtungen können Lehrkräfte in unterversorgte Regionen oder Schulen lenken; die Gesamtzahl der Lehrkräfte steigt dadurch kaum. Für das Land finanzierbar, aber mit dauerhaften Kosten."
+    },
+    {
+      "id": 6075,
+      "name": "Seiten- und Quereinstieg mit Qualifizierung",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Seiten- und Quereinstieg mit Qualifizierung gewinnt kurzfristig zusätzliche Lehrkräfte; wie gut das gelingt, hängt stark von der Nachqualifizierung ab. Das Land ist zuständig und praktiziert das bereits."
+    },
+    {
+      "id": 6076,
+      "name": "Schulbauprogramm des Landes ohne genannten Betrag",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Ein Schulbauprogramm setzt direkt am Sanierungsstau an; wie weit es reicht, hängt von Umfang, Baukapazitäten und Kommunen ab. Das Programm nennt keinen Betrag, die Finanzierung muss das Land im Haushalt sichern."
+    },
+    {
+      "id": 6077,
+      "name": "Mehr Sprachförderung in Kitas, ohne Förderpflicht",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr Sprachförderung in Kitas setzt am Sprachförderbedarf an; ohne verbindliche Feststellung und Förderpflicht erreicht sie nicht sicher alle Kinder mit Bedarf. Das Land ist zuständig."
+    },
+    {
+      "id": 6078,
+      "name": "Schulsozialarbeit ausbauen und dauerhaft finanzieren",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Schulsozialarbeit unterstützt Kinder in schwierigen Lagen; Wirkungen auf Leistungen sind kaum belegt. Das Land kann die Finanzierung übernehmen."
+    },
+    {
+      "id": 6079,
+      "name": "Längeres gemeinsames Lernen, mehr Gemeinschaftsschulen",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Längeres gemeinsames Lernen soll den Einfluss der Herkunft verringern; ob die Schulstruktur den Schulerfolg beeinflusst, ist in der Forschung nicht entschieden. Eine Strukturreform braucht Jahre."
+    },
+    {
+      "id": 6080,
+      "name": "Ganztagsangebote an Schulen ausbauen",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Ganztag kann Kinder aus benachteiligten Familien unterstützen, Effekte auf Leistungen hängen laut Studien stark von der Qualität ab. Der Ausbau braucht Personal und Räume."
+    },
+    {
+      "id": 6081,
+      "name": "Lehrkräfte im Ruhestand zurückgewinnen",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Pensionierte Lehrkräfte zurückzugewinnen hilft kurzfristig; erfahrungsgemäß kehren nur wenige zurück, eine dauerhafte Lösung ist es nicht. Für das Land leicht umsetzbar."
+    },
+    {
+      "id": 6082,
+      "name": "Leistungsabhängiger Zugang zum Gymnasium",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Leistungsabhängige Übergänge ins Gymnasium sollen passgenauer fördern; ob die Schulstruktur die Leistungen verbessert, ist in der Forschung nicht entschieden. Das Land kann es im Schulgesetz regeln."
+    },
+    {
+      "id": 6083,
+      "name": "Handyverbot an Schulen",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Ein Handyverbot kann Ablenkung im Unterricht verringern; Studien zu Wirkungen auf Leistungen sind gemischt. Das Land kann es per Erlass oder Gesetz regeln."
+    },
+    {
+      "id": 6084,
+      "name": "Kostenloses Schulessen und Lernmittel aus Landesmitteln",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Kostenfreies Essen und Lernmittel entlasten benachteiligte Familien; Studien finden teils positive, meist kleine Effekte auf das Lernen. Dauerhafte Kosten für das Land."
+    },
+    {
+      "id": 6085,
+      "name": "Schulsanierung beschleunigen, ohne Umfang und Finanzierung",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr Tempo bei Schulsanierungen setzt am Sanierungsstau an; das Programm nennt aber weder Umfang noch Finanzierung."
+    },
+    {
+      "id": 6086,
+      "name": "Verbindliches Vorschuljahr mit Sprachbildung",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Ein verbindliches Vorschuljahr kann Sprachrückstände vor der Einschulung verringern; ohne Feststellung des Förderbedarfs ist die Förderung weniger gezielt. Braucht Fachkräfte in Kitas oder Grundschulen."
+    },
+    {
+      "id": 6087,
+      "name": "Getrennte Sprachklassen vor dem Regelunterricht",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Getrennte Sprachklassen vor dem Regelunterricht können gezielt Deutsch vermitteln; Studien zu getrenntem und gemeinsamem Unterricht sind gemischt. Braucht zusätzliche Lehrkräfte."
+    },
+    {
+      "id": 6088,
+      "name": "Leichtere Anerkennung ausländischer Lehrkräfte",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Leichtere Anerkennung ausländischer Lehrkräfte (etwa mit nur einem Fach) erschließt kurzfristig zusätzliche Bewerberinnen und Bewerber; ihre Zahl ist begrenzt, das Sprachniveau bleibt eine Hürde. Das Land ist zuständig."
+    },
+    {
+      "id": 10963,
+      "name": "Investitionen in Schulgebäude von der Schuldenbremse ausnehmen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "belegt",
+      "begruendung": "Mehr Investitionsspielraum kann den Sanierungsstau abbauen, wenn das Geld bei Ländern und Kommunen ankommt. Eine Änderung der Schuldenbremse erfordert eine Grundgesetzänderung mit Zweidrittelmehrheit."
+    },
+    {
+      "id": 10964,
+      "name": "Bundesweit einheitliche Bildungsstandards und vergleichbares Abitur (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Einheitliche Standards und Vergleichsprüfungen machen Leistungen und Rückstände sichtbar, beheben sie aber nicht selbst; die Wirkung ist in der Forschung umstritten. Zuständig sind die Länder."
+    },
+    {
+      "id": 10965,
+      "name": "Mehr pädagogisches Personal, Schulpsychologie und Schulsozialarbeit an Schulen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr Fachpersonal ermöglicht individuelle Förderung und setzt an Lernrückständen an; die Wirkung ist unterschiedlich belegt. Stellen schaffen die Länder, und Personal fehlt schon jetzt."
+    },
+    {
+      "id": 10966,
+      "name": "Verbindliche Sprachförderung vor der Einschulung, meist mit Test (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verbindliche Förderung vor der Einschulung setzt direkt am Sprachförderbedarf an, eine frühe Feststellung hilft dabei; Studien zeigen unterschiedlich starke Effekte. Die Umsetzung liegt bei den Ländern."
+    },
+    {
+      "id": 10967,
+      "name": "Startchancen-Programm auf Kitas in benachteiligten Lagen ausweiten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Gezielte Mittel nach sozialer Lage setzen früh an der Kopplung von Herkunft und Bildungserfolg an; die Evidenz zu solchen Programmen ist gemischt. Braucht zusätzliche Mittel und eine Einigung mit den Ländern."
+    },
+    {
+      "id": 10968,
+      "name": "Länder bei der Ausbildung und beim Quereinstieg von Lehrkräften unterstützen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr Ausbildung und neue Zugangswege setzen am Lehrkräftemangel an, wirken aber erst mittelfristig; die Qualität des Quereinstiegs ist umstritten. Die Umsetzung liegt bei den Ländern, der Bund kann unterstützen."
+    },
+    {
+      "id": 10969,
+      "name": "Längeres gemeinsames Lernen statt früher Aufteilung nach Klasse 4 (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Später aufzuteilen soll die Kopplung von Herkunft und Schulerfolg verringern; internationale Studien stützen das teilweise, deutsche Vergleiche sind uneinheitlich. Die Schulstruktur bestimmen die Länder."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "An der grundgesetzlichen Schuldenbremse festhalten",
+      "zitat": "An der grundgesetzlichen Schuldenbremse festhalten. Sie stellt sicher, dass Lasten nicht unseren Kindern und Enkeln aufgebürdet werden.",
+      "ursachen_ids": [
+        402
+      ],
+      "pruefsumme": "1d31886c3e2a4658"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Stipendiensätze anheben und Stipendien ausbauen",
+      "zitat": "Stipendiensätze anheben. Stipendien sind ein wichtiges Instrument der Begabtenförderung. Sie müssen in Art und Umfang ausgebaut und möglichst unbürokratisch vergeben werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        405
+      ],
+      "pruefsumme": "dbb5dcab1c71a549"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Begabtenförderungswerke für Talente der beruflichen Bildung weiter öffnen",
+      "zitat": "Für mehr Talente in der beruflichen Bildung. Wir öffnen die Tür zu den Begabtenförderungswerken weiter.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        405
+      ],
+      "pruefsumme": "05eccb0744061454"
+    }
+  ]
+}

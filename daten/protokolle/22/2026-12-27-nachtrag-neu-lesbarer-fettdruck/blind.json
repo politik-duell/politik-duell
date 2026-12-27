@@ -1,0 +1,483 @@
+{
+  "pruefsumme": "77ed48cb940bc4489c3d2ecf1142d5e0b5b2a7368ef0d83eb1ea62f12ea9eaf6",
+  "thema": {
+    "id": 22,
+    "name": "Radikalisierung und Extremismus",
+    "ziel": "Menschen können politische Meinungsverschiedenheiten respektvoll austragen und ihr Leben ohne Hinwendung zu menschenfeindlichen, demokratiefeindlichen oder gewaltlegitimierenden Ideologien gestalten."
+  },
+  "ursachen": [
+    {
+      "id": 2201,
+      "beschreibung": "Kontakt zu extremistischen Gleichgesinnten hängt mit radikalen Einstellungen zusammen (Metaanalyse 2021, 127 Studien: r = 0,17); Bindungen im Milieu können den Verbleib stützen",
+      "ebene": "land"
+    },
+    {
+      "id": 2202,
+      "beschreibung": "Passiver Kontakt mit extremistischen Medieninhalten hängt mit radikalen Einstellungen zusammen (Metaanalyse 2021: r = 0,26); die Evidenzqualität ist laut Review niedrig",
+      "ebene": "bund"
+    },
+    {
+      "id": 2203,
+      "beschreibung": "Das Gefühl, unfair behandelt zu werden, und geringes Institutionenvertrauen gehen mit radikalen Einstellungen einher (Metaanalyse 2021: r = 0,11 bis 0,16 bzw. −0,17)",
+      "ebene": "bund"
+    },
+    {
+      "id": 2204,
+      "beschreibung": "Überlegenheitsdenken der eigenen Gruppe, autoritäre Deutungen und Rechtfertigung von Gewalt hängen mit radikalen Einstellungen zusammen (Metaanalyse 2021: r = 0,25 bis 0,34)",
+      "ebene": "land"
+    },
+    {
+      "id": 2205,
+      "beschreibung": "Wahrgenommene Ungleichbehandlung, Bevormundung und Kontrollverlust lassen politische Gespräche emotional eskalieren (Fokusgruppen mit 42 Personen, 2021/22)",
+      "ebene": "land"
+    },
+    {
+      "id": 2206,
+      "beschreibung": "Wo gegenseitiger Respekt und Zuhören als schwach erlebt werden, sind Toleranz und Kooperationsbereitschaft geringer (Befragung 2023 in 12 Ländern, 12.041 Personen)",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        2201,
+        2202,
+        2203,
+        2204,
+        2205,
+        2206
+      ],
+      "text": "Maßnahmen gegen Extremismus aller Richtungen (rechts, links, islamistisch, auslandsbezogen) zählen gleich. Zu 2201 Ausstieg, Prävention und Zugang zu Milieus, zu 2202 extremistische Online-Inhalte und Medienkompetenz, zu 2203 Vertrauen und Teilhabe, zu 2204 Ideologie und Gewaltrechtfertigung, zu 2205 und 2206 Streit- und Gesprächskultur."
+    },
+    {
+      "nr": 2,
+      "text": "Strafverfolgung, Verbote und Gefahrenabwehr bei Straftaten gehören zu Sicherheit, individuelle Online-Anfeindungen zu Hass im Internet, Bundesförderung von Demokratieprojekten ist eine eigene Haltung. Pauschale Bekenntnisse zu Demokratie oder Zusammenhalt ohne Instrument sind keine Maßnahme."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 8984,
+      "name": "Ausstiegs-, Distanzierungs- und Deradikalisierungsberatung ausbauen und absichern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Setzt direkt an Bindungen ans Milieu an; Review zeigt Erfolge v. a. bei Ausstieg mit Bildung, Arbeit, sozialer Einbindung. Dagegen: wenige belastbare Wirkungsevaluationen, Deradikalisierung im engeren Sinn wirkt im Schnitt schwächer.",
+      "beleg_studie_url": "https://jd.journals.publicknowledgeproject.org/index.php/jd/article/view/1027"
+    },
+    {
+      "id": 8985,
+      "name": "Präventions- und Demokratieprojekte gegen Extremismus fördern und gesetzlich absichern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Programme, die Schutzfaktoren stärken (Jugendarbeit, Beratung, Bildung), zeigen in den besten Studien Wirkung. Dagegen: Evidenz insgesamt schwach, auf Gruppen zugeschnittene oder überwachende Ansätze können schaden.",
+      "beleg_studie_url": "https://jd.journals.publicknowledgeproject.org/index.php/jd/article/view/577"
+    },
+    {
+      "id": 8986,
+      "name": "Strategien und Konzepte gegen Extremismus und Rassismus erarbeiten oder bestehende Programme überprüfen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann Prävention bündeln und Lücken schließen; ohne zusätzliche Angebote bleibt die Wirkung aber mittelbar und hängt von der späteren Umsetzung ab. Zur Wirkung solcher Strategien gibt es kaum Studien."
+    },
+    {
+      "id": 8987,
+      "name": "Allgemeine Jugend- und Straßensozialarbeit ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Bietet Jugendlichen Anlaufstellen und Alternativen zu Milieus, ist aber nicht gezielt auf Radikalisierung ausgerichtet; Fachkräfte sind knapp. Spezifische Wirkung auf Extremismus kaum untersucht."
+    },
+    {
+      "id": 8988,
+      "name": "Staatliche Förderung und Kooperation für extremistische Organisationen ausschließen (Demokratieklausel) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Verhindert, dass öffentliche Mittel extremistische Strukturen stützen; solche Förderungen sind aber selten. Unbestimmte Klauseln wurden gerichtlich beanstandet (VG Dresden 2012), rechtssichere Fassung ist möglich. Wirkung kaum untersucht."
+    },
+    {
+      "id": 8989,
+      "name": "Förderpraxis auf Ausgewogenheit ausrichten, Förderung von Meldestellen und Kampagnenprojekten beenden (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann bei Teilen der Bevölkerung das Gefühl von Bevormundung und Ungleichbehandlung mindern. Dagegen: Streichungen schwächen Dokumentation und Präventionsarbeit; Wirkung auf Gesprächskultur nicht untersucht."
+    },
+    {
+      "id": 8990,
+      "name": "Politische und historische Bildung in Kita, Schule, Lehrkräftebildung und Landeszentrale ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Politische Bildung hängt in Studien mit Interesse, Vertrauen und Toleranz zusammen. Dagegen: Effekte auf extremistische Einstellungen klein und kaum kausal belegt; Wirkung hängt stark von Unterrichtsform ab.",
+      "beleg_studie_url": "https://chairedemocratie.openum.ca/fr/publications/the-relation-between-civic-education-and-political-attitudes-and-behavior/"
+    },
+    {
+      "id": 8991,
+      "name": "Antisemitismus- und Rassismusprävention in Schulen und Hochschulen verankern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Setzt an Vorurteilen und Überlegenheitsdenken an; Begegnungsformate wirken eher. Dagegen: Metaanalyse findet bei vielen Vorurteilsprogrammen nur kurzfristige, kleine Effekte und Hinweise auf Publikationsbias.",
+      "beleg_studie_url": "https://collaborate.princeton.edu/en/publications/prejudice-reduction-progress-and-challenges/"
+    },
+    {
+      "id": 8992,
+      "name": "Soziales Lernen, Respekt und Toleranz als schulischen Auftrag stärken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Programme zum sozialen Lernen verbessern Sozialverhalten und Einstellungen nachweislich. Die Maßnahmen bleiben aber meist unbestimmt, und ein Effekt auf politische Toleranz ist kaum untersucht.",
+      "beleg_studie_url": "https://ojp.gov/ncjrs/virtual-library/abstracts/impact-enhancing-students-social-and-emotional-learning-meta"
+    },
+    {
+      "id": 8993,
+      "name": "Neutralitäts- und Kontroversitätsgebot für den Unterricht verschärfen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Ein offenes Klassenklima kann Vertrauen und Toleranz fördern; das Kontroversitätsgebot gilt aber bereits weitgehend. Strengere Neutralität kann Lehrkräfte auch von der Auseinandersetzung mit Extremismus abhalten."
+    },
+    {
+      "id": 8994,
+      "name": "Schülermitbestimmung und Klassenrat stärken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Mitwirkung in Schulgremien hängt in Panelstudien mit politischer Wirksamkeit und Beteiligung zusammen und übt Streitkultur. Dagegen: Effekt auf Eskalation politischer Gespräche nicht direkt untersucht.",
+      "beleg_studie_url": "https://chairedemocratie.openum.ca/fr/publications/the-relation-between-civic-education-and-political-attitudes-and-behavior/"
+    },
+    {
+      "id": 8995,
+      "name": "Fortbildung von Beschäftigten in Schule, Polizei und Verwaltung zu Demokratie, Diskriminierung und Extremismus (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Trainings verbessern Wissen dauerhaft, Einstellungseffekte schwinden aber ohne Einbettung. Erreicht Multiplikatoren, wirkt auf die Bevölkerung nur mittelbar.",
+      "beleg_studie_url": "https://business.cornell.edu/news/2016/07/28/successful-lasting-diversity-training/"
+    },
+    {
+      "id": 8996,
+      "name": "Verfassungstreue im öffentlichen Dienst prüfen und Verfassungsfeinde schneller entfernen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Verhindert, dass Staatsbedienstete extremistische Ideologien weitertragen, und schützt Vertrauen in Institutionen. Ändert Einstellungen in der Bevölkerung kaum; Wirkung nicht untersucht."
+    },
+    {
+      "id": 8997,
+      "name": "Geloste Bürgerräte auf Landes- und Kommunalebene einrichten und fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Deliberation senkte im Feldexperiment affektive Polarisierung deutlich und gibt Mitsprache. Dagegen: erreicht direkt nur wenige; Effekte auf Vertrauen der übrigen Bevölkerung uneinheitlich.",
+      "beleg_studie_url": "https://deliberation.stanford.edu/publications/journal-articles/deliberation-antidote-extreme-partisan-polarization-reflections"
+    },
+    {
+      "id": 8998,
+      "name": "Sonstige Beteiligungs- und Dialogformate zwischen Politik, Verwaltung und Bürgern ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann Kontrollverlust und Gefühl der Bevormundung mindern. Dagegen: Wirkung hängt davon ab, ob Ergebnisse berücksichtigt werden; ohne Folgen droht Enttäuschung. Kaum untersucht."
+    },
+    {
+      "id": 8999,
+      "name": "Direkte Demokratie im Land ausbauen (niedrigere Quoren, Volksbefragungen, Verbindlichkeit) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Verfügbare Volksrechte gehen in der Schweiz mit mehr Vertrauen einher, häufige Nutzung teils mit weniger. Quoren stehen meist in der Landesverfassung, Änderung braucht Zweidrittelmehrheit.",
+      "beleg_studie_url": "https://www.cogitatiopress.com/politicsandgovernance/article/view/820"
+    },
+    {
+      "id": 9000,
+      "name": "Dialog- und Begegnungsformate fördern (interreligiös, interkulturell, moderierte Debattenräume) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Kontakt verringert Vorurteile laut Metaanalysen und Feldexperimenten. Dagegen: neuere vorregistrierte Studien finden kleinere Effekte, die oft auf die getroffenen Personen begrenzt bleiben.",
+      "beleg_studie_url": "https://forrt.org/open-social-psychology/chapter12.html"
+    },
+    {
+      "id": 9001,
+      "name": "Wissenschafts- und Meinungsfreiheit sowie offene Debattenkultur an Hochschulen absichern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann das Gefühl verringern, Positionen würden sanktioniert, und Streit an Hochschulen versachlichen. Dagegen: bestehender Grundrechtsschutz, unklare Reichweite; Wirkung kaum untersucht."
+    },
+    {
+      "id": 9002,
+      "name": "Staatliche Zurückhaltung gegenüber nicht strafbaren Meinungsäußerungen und Protesten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann wahrgenommene Bevormundung und Ungleichbehandlung mindern. Dagegen: Rechtslage schützt nicht strafbare Äußerungen bereits weitgehend; Wirkung nicht untersucht."
+    },
+    {
+      "id": 9003,
+      "name": "Lokaljournalismus und Bürgermedien fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Schließungen von Lokalzeitungen erhöhen nachweislich politische Polarisierung, auch in Deutschland. Dagegen: ob Förderung Schließungen verhindert, ist offen; Umfang der Förderung entscheidet.",
+      "beleg_studie_url": "https://ideas.repec.org/a/cup/bjposi/v54y2024i4p1256-1275_12.html"
+    },
+    {
+      "id": 9004,
+      "name": "Löschpflichten und Moderation von Plattformen zurücknehmen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Studien zeigen, dass Sperren extremistischer Accounts deren Reichweite senkt; weniger Moderation erhöht eher den Kontakt mit solchen Inhalten. Plattformrecht ist durch den DSA europäisch geregelt.",
+      "beleg_studie_url": "https://www.rutgers.edu/news/permanent-twitter-ban-extremist-influencers-can-detoxify-social-media"
+    },
+    {
+      "id": 9005,
+      "name": "Zusammenarbeit mit Moscheegemeinden und staatliche Aufsicht gegen islamistischen Einfluss (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Kann Zugang zu Milieus und Verbreitung islamistischer Ideologie erschweren. Dagegen: Pflichten für Verbände berühren Religionsfreiheit; Review warnt vor Nebenwirkungen gruppenbezogener Ansätze."
+    },
+    {
+      "id": 9006,
+      "name": "Verpflichtende Werte- und Politikkurse für Zugewanderte (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Vermittelt demokratische Grundwerte; Integrationskurse regelt aber der Bund, das Land kann kaum verpflichten. Wirkung auf Einstellungen kaum untersucht."
+    },
+    {
+      "id": 9007,
+      "name": "Medien- und Nachrichtenkompetenz für alle Altersgruppen fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Experimente zeigen, dass Medienkompetenz-Trainings die Unterscheidung von Falsch- und Qualitätsnachrichten verbessern. Effekte sind moderat und schwinden; Schulbildung liegt bei den Ländern.",
+      "beleg_studie_url": "https://collaborate.princeton.edu/en/publications/a-digital-media-literacy-intervention-increases-discernment-betwe/"
+    },
+    {
+      "id": 9008,
+      "name": "Bestehende Plattformregeln (DSA) gegen rechtswidrige Inhalte konsequent durchsetzen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Sperren extremistischer Akteure senkten deren Reichweite deutlich. Dagegen: Inhalte wandern teils auf andere Plattformen ab, wo Nutzer sich weiter radikalisieren können.",
+      "beleg_studie_url": "https://www.rutgers.edu/news/permanent-twitter-ban-extremist-influencers-can-detoxify-social-media"
+    },
+    {
+      "id": 9009,
+      "name": "Zusätzliche EU-Pflichten für Plattformen gegen Desinformation (Faktencheck, KI-Kennzeichnung, Haftung) (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Faktenchecks korrigieren Fehlinformationen moderat, bei politisch Überzeugten schwächer; Desinformation ist nicht gleich extremistischer Inhalt. Hängt von EU-Entscheidungen ab.",
+      "beleg_studie_url": "https://cris.haifa.ac.il/en/publications/fact-checking-a-meta-analysis-of-what-works-and-for-whom/"
+    },
+    {
+      "id": 9010,
+      "name": "Geloste Bürgerräte auf Bundesebene etablieren und gesetzlich absichern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Deliberation senkte im Feldexperiment affektive Polarisierung deutlich und kann Vertrauen stärken. Dagegen: erreicht direkt nur wenige; Wirkung auf die Gesamtbevölkerung uneinheitlich.",
+      "beleg_studie_url": "https://deliberation.stanford.edu/publications/journal-articles/deliberation-antidote-extreme-partisan-polarization-reflections"
+    },
+    {
+      "id": 9011,
+      "name": "Volksbegehren und Volksentscheide auf Bundesebene einführen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Verfügbare Volksrechte gehen mit mehr Institutionenvertrauen einher, häufige Nutzung teils mit weniger. Erfordert eine Grundgesetzänderung mit Zweidrittelmehrheit.",
+      "beleg_studie_url": "https://www.cogitatiopress.com/politicsandgovernance/article/view/820"
+    },
+    {
+      "id": 9012,
+      "name": "Integritätsregeln für Politik: Karenzzeiten, Spendenbegrenzung, legislative Fußspur, Kontrolle (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Setzt am geringen Vertrauen in Institutionen an, indem Interessenkonflikte begrenzt werden. Dagegen: Wirkung auf Vertrauen und radikale Einstellungen kaum untersucht, eher mittelbar."
+    },
+    {
+      "id": 9013,
+      "name": "Unabhängigkeit von Staatsanwaltschaft und Richterwahl von der Politik stärken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Kann Vertrauen in eine unparteiische Justiz stärken. Dagegen: Zusammenhang mit radikalen Einstellungen nur mittelbar; teils Grundgesetz- und Länderfragen berührt."
+    },
+    {
+      "id": 9014,
+      "name": "Amtszeitbegrenzung und Direktwahl des Bundespräsidenten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Soll Bürgernähe und Vertrauen stärken; Wirkung auf Institutionenvertrauen nicht untersucht. Erfordert Grundgesetzänderungen."
+    },
+    {
+      "id": 9015,
+      "name": "Aufsicht und Programmauftrag des öffentlich-rechtlichen Rundfunks auf Staatsferne und Vielfalt ausrichten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Kann Misstrauen gegenüber Medien und Gefühl der Bevormundung verringern. Dagegen: Wirkung kaum untersucht; Rundfunkrecht ist Ländersache, der Bund kann es nicht regeln."
+    },
+    {
+      "id": 9016,
+      "name": "Neutralität von Lehrkräften und freie Meinungsäußerung von Schülern sichern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Offenes Klassenklima kann Vertrauen und Toleranz stützen; Neutralitäts- und Kontroversitätsgebot gelten bereits. Schulrecht ist Ländersache."
+    },
+    {
+      "id": 9017,
+      "name": "Verbände mit Extremismusbezug von Förderung und staatlicher Kooperation ausschließen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Verhindert, dass staatliche Mittel und Anerkennung extremistische Milieus stützen. Dagegen: rechtssichere, bestimmte Kriterien nötig; Wirkung auf Einstellungen nicht untersucht."
+    },
+    {
+      "id": 9018,
+      "name": "Staatliche Förderung von Meldestellen und meinungsbildenden Akteuren beenden (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann bei Teilen der Bevölkerung das Gefühl der Bevormundung mindern. Dagegen: Wegfall von Dokumentation und Beratung; Wirkung auf Gesprächskultur nicht untersucht."
+    },
+    {
+      "id": 9019,
+      "name": "Imamausbildung im Inland, Religionsunterricht ohne Auslandseinfluss, Transparenz religiöser Finanzierung (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Kann ausländische und islamistische Einflussnahme auf Gemeinden begrenzen. Dagegen: Pflichten berühren Religionsfreiheit und Länderzuständigkeit; Wirkung kaum untersucht."
+    },
+    {
+      "id": 9020,
+      "name": "Bundesförderung politischer und historischer Bildung und Gedenkstätten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Bildungsarbeit setzt an Ideologien an; der Bund fördert bereits. Dagegen: Wirkung von Gedenkstättenbesuchen und Bildungsangeboten auf Einstellungen schwer belegbar, Erwartungen laut Forschung oft überzogen.",
+      "beleg_studie_url": "https://www.news4teachers.de/2023/01/holocaust-gedenktag-debatte-um-verpflichtende-gedenkstaetten-besuche-von-schuelern-was-bringen-sie-wirklich/"
+    },
+    {
+      "id": 9021,
+      "name": "Politische Bildung und Gedenkstättenbesuche verbindlich in Schulen verankern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Kann historisches Bewusstsein stärken. Dagegen: Pflichtbesuche wirken laut Forschung nur mit guter Vor- und Nachbereitung, sonst teils Abwehr; Schule ist Ländersache, der Bund kann nur fördern.",
+      "beleg_studie_url": "https://www.news4teachers.de/2023/01/holocaust-gedenktag-debatte-um-verpflichtende-gedenkstaetten-besuche-von-schuelern-was-bringen-sie-wirklich/"
+    },
+    {
+      "id": 9022,
+      "name": "Verfassungsfeinde schneller aus dem öffentlichen Dienst entfernen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Verhindert, dass Staatsbedienstete extremistische Ideologien weitertragen. Ändert Einstellungen in der Bevölkerung kaum; Wirkung nicht untersucht."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Erhöhung der Ehrenamts- und Übungsleiterpauschale",
+      "zitat": "Wir entlasten Sportvereine und Menschen, die sich für andere engagieren. Die Ehrenamts- und die Übungsleiterpauschale erhöhen wir spürbar.",
+      "ursachen_ids": [
+        2206
+      ],
+      "pruefsumme": "4b88fdcc465f9188"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Verpflichtende Integrationsvereinbarungen mit klarem Bekenntnis zu den Werten",
+      "zitat": "Wir führen verpflichtende Integrationsvereinbarungen ein. Für ein klares Bekenntnis zu unseren Werten!",
+      "ursachen_ids": [
+        2204
+      ],
+      "pruefsumme": "8e7513167544ddcb"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Vorwürfe gegen Sicherheitsbehörden durch Staatsanwaltschaften und Gerichte aufklären lassen",
+      "zitat": "Vertrauen in unsere Sicherheitsbehörden. Wo es Vorwürfe gegen sie gibt, müssen diese durch Staatsanwaltschaften und Gerichte aufgeklärt werden.",
+      "ursachen_ids": [
+        2203
+      ],
+      "pruefsumme": "19ba695ef13a4d50"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Umfassendes Paket gegen Altersdiskriminierung mit Aufklärung und altersfreundlicher Arbeit",
+      "zitat": "Seniorenpolitik als Querschnittsaufgabe: Nein zu Altersdiskriminierung! Wir wollen ein Deutschland, in dem alle Generationen gleichberechtigt und respektvoll zusammenleben. Wir bringen daher ein umfassendes Paket zur Bekämpfung von Altersdiskriminierung auf den Weg.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        2206
+      ],
+      "pruefsumme": "7d77c918f82a4012"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Breites Angebot an Deutsch- und Integrationskursen für bessere Startchancen",
+      "zitat": "Wir schaffen bessere Startchancen durch ein breites Angebot an Deutsch- und Integrationskursen.",
+      "ursachen_ids": [
+        2203
+      ],
+      "pruefsumme": "b0fbb3d5c1c8bffd"
+    }
+  ]
+}

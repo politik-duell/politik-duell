@@ -1,0 +1,244 @@
+{
+  "pruefsumme": "bc8a7a97a3e839e2f81ad613b7eb3f34080ee80db14ad7881a9ebcfbc0d163a2",
+  "thema": {
+    "id": 37,
+    "name": "Finanzierung von Sportvereinen und Sportstätten",
+    "ziel": "Menschen können dauerhaft in ihrem Sportverein trainieren und an Wettkämpfen teilnehmen, mit bezahlbaren Beiträgen und geeigneten Sportstätten."
+  },
+  "ursachen": [
+    {
+      "id": 3701,
+      "beschreibung": "Der geschätzte Investitionsrückstand der Kommunen bei Sportstätten stieg im Kommunalpanel 2026 um 6,0 Milliarden Euro gegenüber dem Vorjahr",
+      "ebene": "land"
+    },
+    {
+      "id": 3702,
+      "beschreibung": "Im Sportbereich mussten laut Kommunalpanel 2026 60 % der Kommunen mit eigenen Betrieben zuletzt Verluste ausgleichen (beim ÖPNV 52 %)",
+      "ebene": "land"
+    },
+    {
+      "id": 3703,
+      "beschreibung": "Der Problemdruck der Vereine durch den Zustand der Sportstätten (+3,7 %) und ihre finanzielle Situation (+2,5 %) ist im Sportentwicklungsbericht 2023 bis 2025 gegenüber 2020 gestiegen",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        3701,
+        3702,
+        3703
+      ],
+      "text": "Zu 3701 gehören Sanierung und Neubau von Sportstätten und Sporthallen, zu 3702 Betriebs- und Nutzungskosten (Hallenmieten, Energiekosten, Zuschüsse für den Betrieb), zu 3703 Förderung der Vereine selbst (Vereinsförderung, Ehrenamt, Entlastung von Vereinen)."
+    },
+    {
+      "nr": 2,
+      "text": "Sanierung von Schulgebäuden gehört zu Schule, Straßen und Wege zu Straßen und Brücken, Kosten für Freizeit von Kindern zu Freizeitangebote und Treffpunkte für Jugendliche. Allgemeine Sportförderung (Spitzensport, Großveranstaltungen) ohne Bezug zu Vereinen oder Sportstätten ist keine Maßnahme dieses Themas."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 9348,
+      "name": "Landesmittel bzw. Investitionsprogramm für Sanierung und Neubau von Sportstätten aufstocken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Setzt direkt am Sanierungsstau an; Studien zeigen, dass Sportplätze und Bäder die Vereinsteilnahme stützen. Landesmittel sind aber klein gegenüber dem Rückstand in Milliardenhöhe und hängen vom Haushalt ab.",
+      "beleg_studie_url": "https://www.bisp-surf.de/Record/PU201407006674"
+    },
+    {
+      "id": 9349,
+      "name": "Bestehende Sportstättenförderung des Landes fortführen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Sichert die bisherige Förderung ab und ist leicht umsetzbar; zusätzliche Mittel gegen den wachsenden Rückstand sind damit nicht verbunden."
+    },
+    {
+      "id": 9350,
+      "name": "Planung, Datengrundlage und schnellere Förder- und Genehmigungsverfahren für Sportstättenbau (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kommunen wünschen weniger Bürokratie in Förderprogrammen, und bessere Daten lenken Mittel gezielter. Ohne zusätzliches Geld bleibt der Abbau des Sanierungsstaus aber begrenzt; Wirkung kaum untersucht.",
+      "beleg_studie_url": "https://kommunal.de/sportstaetten-sanierung-kommunen-finanzen"
+    },
+    {
+      "id": 9351,
+      "name": "Prioritäten bei Sportstätteninvestitionen setzen (Bestand, Schulsport, Bäder) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann knappe Mittel auf den Bestand lenken und ist einfach umsetzbar; ändert aber nichts an der Höhe der verfügbaren Mittel."
+    },
+    {
+      "id": 9352,
+      "name": "Sportflächen bei Neubauvorhaben einplanen bzw. vorschreiben (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Schafft zusätzliche, meist offene Sportflächen bei Neubauten; der Rückstand bei bestehenden Hallen und Bädern bleibt unberührt. Verpflichtungen für Investoren brauchen Bauplanungsrecht und Verträge."
+    },
+    {
+      "id": 9353,
+      "name": "Öffentliche Sportstätten für Vereine kostenfrei oder stark vergünstigt nutzbar machen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Sportstättenkosten bestimmen laut Panelstudie die Höhe der Vereinsbeiträge, daher entlastet freie Nutzung spürbar. Die Kosten tragen aber Kommunen, deren Sportbetriebe oft schon Verluste haben; Ausgleich durch das Land nötig.",
+      "beleg_studie_url": "https://www.bisp-surf.de/Record/PU202008006689"
+    },
+    {
+      "id": 9354,
+      "name": "Bestehende gebührenfreie Nutzung von Sportstätten und Bädern für Vereine beibehalten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Verhindert Beitragserhöhungen durch neue Nutzungsgebühren, die laut Studien auf Beiträge durchschlagen; bringt gegenüber heute aber keine zusätzliche Entlastung.",
+      "beleg_studie_url": "https://www.bisp-surf.de/Record/PU202008006689"
+    },
+    {
+      "id": 9355,
+      "name": "Energetische Sanierung von Bädern und Eishallen zur Senkung der Betriebskosten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Messungen in Pilotbädern zeigen deutliche Einsparungen bei Wärme und Strom und senken so Betriebsverluste. Hohe Investitionen nötig; Wirkung erst nach Jahren.",
+      "beleg_studie_url": "https://www.energiezukunft.eu/bauen/bauzukunft/energieeffizient-im-spa"
+    },
+    {
+      "id": 9356,
+      "name": "Vereinspauschalen bzw. Grundförderung des Landes für Sportvereine erhöhen und dynamisieren (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Mehr und breitere Einnahmen gehen laut Panelstudie mit niedrigeren Beiträgen einher und verbessern die Finanzlage der Vereine. Dauerhafte Mehrausgaben belasten den Landeshaushalt.",
+      "beleg_studie_url": "https://www.bisp-surf.de/Record/PU202008006689"
+    },
+    {
+      "id": 9357,
+      "name": "Bestehende Förderung des Landessportbunds langfristig fortführen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Gibt Vereinen Planungssicherheit und ist leicht umsetzbar; zusätzliche Mittel gegen gestiegene Kosten sind damit nicht verbunden."
+    },
+    {
+      "id": 9358,
+      "name": "Landesförderung für Personal in Vereinen (Übungsleiter, Trainer, Hauptamt, Weiterbildung) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Kosten für Trainer und Übungsleiter treiben laut Panelstudie die Beiträge; Zuschüsse entlasten Vereine direkt. Umfang meist unbestimmt, Finanzierung aus dem Landeshaushalt nötig.",
+      "beleg_studie_url": "https://www.bisp-surf.de/Record/PU202008006689"
+    },
+    {
+      "id": 9359,
+      "name": "Für höhere steuerfreie Übungsleiter- und Ehrenamtspauschalen eintreten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Kann Ehrenamt etwas attraktiver machen, eine Wirkung auf das Engagement ist aber nicht belegt; die Pauschalen wurden 2026 bereits erhöht. Regelt nur der Bund, das Land kann sich nur einsetzen."
+    },
+    {
+      "id": 9360,
+      "name": "Anerkennung und Rahmenbedingungen für Ehrenamtliche verbessern (Ehrenamtskarte, Freistellung, Vereinbarkeit) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Würdigt Ehrenamt und erleichtert Engagement; Evaluationen zeigen Zufriedenheit der Karteninhaber, aber keinen Nachweis für mehr Engagement. Die Finanzlage der Vereine ändert sich kaum.",
+      "beleg_studie_url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/erprobung-der-ehrenamtskarte-laeuft-erfolgreich"
+    },
+    {
+      "id": 9361,
+      "name": "Bürokratie für Vereine abbauen, Förderverfahren vereinfachen und Digitalisierung unterstützen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Bürokratie ist eine der größten Belastungen für Vereinsvorstände; Vereinfachung entlastet Ehrenamtliche. Viele Pflichten sind Bundes- oder EU-Recht, und die Wirkung auf die Vereinsfinanzen ist kaum untersucht."
+    },
+    {
+      "id": 9362,
+      "name": "Kooperationen von Schulen und Kitas mit Sportvereinen fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann Vereinen Nachwuchs und bezahlte Ganztagsstunden bringen; belastet aber zugleich Ehrenamtliche, und die Wirkung auf die Vereinssituation ist kaum untersucht."
+    },
+    {
+      "id": 9363,
+      "name": "Bundesprogramm zur Sanierung von Sportstätten und Schwimmbädern fortführen und ausbauen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Setzt am Sanierungsstau an, und Sportstätten stützen die Vereinsteilnahme nachweislich. Der Bund finanziert solche Programme bereits; die Summen decken aber nur einen Teil des Rückstands.",
+      "beleg_studie_url": "https://www.bisp-surf.de/Record/PU201407006674"
+    },
+    {
+      "id": 9364,
+      "name": "Steuerfreie Übungsleiter- und Ehrenamtspauschale erhöhen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Vom Bund einfach umsetzbar und für Engagierte spürbar; eine Wirkung auf Zahl der Ehrenamtlichen oder Vereinsfinanzen ist nicht belegt, Vereine müssen die Zahlungen selbst aufbringen."
+    },
+    {
+      "id": 9365,
+      "name": "Vereine bei Bürokratie, Haftung und Datenschutzpflichten entlasten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Entlastet Vorstände bei häufig genannten Belastungen; Datenschutz ist zum Teil EU-Recht, und die Wirkung auf Vereinsfinanzen und Sportstätten ist kaum untersucht."
+    },
+    {
+      "id": 9366,
+      "name": "Ehrenamt im Breitensport allgemein stärken und neue Engagierte gewinnen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Zielt auf das Ehrenamt als Rückgrat der Vereine; konkrete Instrumente fehlen, und der Bund hat im Vereinssport nur begrenzte Hebel."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Anerkennung der Gemeinnützigkeit für E-Sport",
+      "zitat": "Breite E-Sport-Landschaft fördern. E-Sport ist in Deutschland so etabliert, dass wir nun die Gemeinnützigkeit anerkennen.",
+      "ursachen_ids": [
+        3703
+      ],
+      "pruefsumme": "151b3e5ece6d4c5c"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Datenschutzauflagen für gemeinnützige Vereine ändern, sodass sie keinen Datenschutzbeauftragten mehr bestellen müssen",
+      "zitat": "Datenschutz an die Praxis anpassen. Wir ändern die Datenschutzauflagen für gemeinnützige Vereine. Sie sollen keinen Datenschutzbeauftragten mehr bestellen müssen.",
+      "ursachen_ids": [
+        3703
+      ],
+      "pruefsumme": "4e2e18554e12d79a"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "partei_id": 11,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Konzepte wie das Freiwillige Handwerksjahr für Schulabgänger und Studienabbrecher bekannter machen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        2403
+      ],
+      "zitat": "Aufgeben ist keine Option. Innovative Konzepte für Schulabgänger, Studienabbrecher und -zweifler, wie das Freiwillige Handwerksjahr, müssen sich mehr herumsprechen.",
+      "seite": 67
+    },
+    {
+      "beschreibung": "Planungs- und Genehmigungsverfahren beschleunigen, unter anderem mit Genehmigungsfiktion",
+      "ursachen_ids": [
+        2404
+      ],
+      "buendel": "Verfahren und Verwaltung vereinfachen",
+      "zitat": "Planung, Genehmigung und Umsetzung beschleunigen. Regelungen, die in einem Bereich zur Verfahrensbeschleunigung beitragen, müssen auch auf andere Bereiche wie Verkehr, Bau und digitale Infrastrukturen übertragen werden. Mit einer Genehmigungsfiktion sorgen wir dafür, dass Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "seite": 80
+    },
+    {
+      "beschreibung": "Förderprogramme des Bundes für Kommunen bündeln, Antragsverfahren vereinfachen, Nachweispflichten reduzieren",
+      "ursachen_ids": [
+        2404
+      ],
+      "zitat": "Förderungen vereinfachen. Wir machen die kommunal relevanten Förderprogramme des Bundes einfacher in der Abwicklung, indem wir sie zusammenfassen und auf einer Online-Plattform bündeln. Fristen fassen wir realitätsnah, vereinfachen Antragsverfahren und reduzieren Nachweispflichten.",
+      "seite": 77
+    },
+    {
+      "beschreibung": "Verwaltungen mehr Ermessen geben, Gesetze am Regelfall ausrichten, Experimentierklauseln einführen",
+      "ursachen_ids": [
+        2404
+      ],
+      "zitat": "Verwaltung größeren Ermessenspielraum geben. Wir richten Gesetze und andere Regelungen wieder stärker auf den grundsätzlichen Anwendungsfall aus, nicht in erster Linie auf den Ausnahmefall. Mit einer Experimentierklausel eröffnen wir unbürokratische Erprobungsräume.",
+      "seite": 79
+    }
+  ],
+  "neue_buendel": [
+    {
+      "ursache": 2403,
+      "name": "Bekanntmachung von Orientierungskonzepten für Schulabgänger",
+      "seite": 67
+    },
+    {
+      "ursache": 2404,
+      "name": "Förderverfahren vereinfachen",
+      "seite": 77
+    },
+    {
+      "ursache": 2404,
+      "name": "Verwaltungsermessen und Experimentierklauseln",
+      "seite": 79
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 2403,
+      "seiten": [
+        66,
+        67
+      ],
+      "grund": "Duale Ausbildung und Berufsschulen (S. 66) betreffen Ausbildungsplätze, nicht Orientierung oder Vermittlung; Gleichwertigkeit beruflicher und akademischer Bildung (S. 67) ist eine Statusregel."
+    }
+  ]
+}

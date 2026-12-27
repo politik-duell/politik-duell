@@ -1,0 +1,26 @@
+{
+  "partei_id": 11,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Elternzeit und Elterngeld verbessern, damit Familien mehr Zeit haben und Aufgaben teilen können", "ursachen_ids": [4003], "buendel": "Elternzeit und Familienzeit", "zitat": "Wir verbessern Elternzeit und Elterngeld. Sie geben Familien mehr Zeit und unterstützen den Wunsch nach Aufgabenteilung.", "seite": 8 },
+    { "beschreibung": "Mobiles Arbeiten innerhalb der EU rechtssicher und möglichst flexibel machen", "ursachen_ids": [], "ursachen_offen": [4003], "buendel": "Mobiles Arbeiten", "zitat": "In Europa mobil arbeiten. Das grenzüberschreitende mobile Arbeiten innerhalb der EU muss sowohl für Arbeitnehmerinnen und Arbeitnehmer als auch für Arbeitgeberinnen und Arbeitgeber rechtssicher und möglichst flexibel werden.", "seite": 15 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4001, "seiten": [3, 14, 15], "grund": "Mehrarbeit und Höchstarbeitszeit stehen in den fetten Zeilen nur als bereits erfasste Zusagen (S. 3, 14). Die Pauschale und die Überstundenzuschläge sind bereits erfasst; neue Zusagen fehlen." }
+  ]
+}
+
+## Protokoll
+
+Gelesen: Beschränkung-Zeilen S. 3, 8, 14, 15, 62, 71 sowie Textdatei S. 8, 14, 15, 62, 71 vollständig.
+
+Grenzfall: „In Europa mobil arbeiten“ (S. 15) betrifft mobiles Arbeiten ohne ausdrückliche Betreuungs- oder Pflegebegründung. R3 verlangt diese Begründung, deshalb als ursachen_offen 4003.
+
+Nicht erfasst:
+- S. 15 „Hürden aus dem Weg räumen. Vor allem Frauen in Teilzeit … braucht es bessere Rahmenbedingungen“: Lagebeschreibung und Ziel, keine Maßnahme.
+- S. 62 „Auf gute Partnerschaft. Wir bekennen uns zur Elternzeit und zum Elterngeld … Wir verbessern das Elterngeld“: bereits erfasst (Elterngeld).
+- S. 71 „Angehörigen den Rücken stärken … Vereinbarkeit von Pflege und Beruf stärken“: Ziel ohne konkrete Maßnahme für Freistellung.
+- S. 71 „Vorsorge bezahlbar und nachhaltig machen … Wir prüfen die bessere steuerliche Absetzbarkeit“: Prüfauftrag.
+- S. 3 und S. 14 „wöchentliche Höchstarbeitszeit“, „Überstundenzuschläge“, „Homeoffice“: bereits erfasst.
+
+Seiten ohne Text: keine relevanten.
