@@ -2,10 +2,10 @@
 name: ursachen-recherche
 description: Recherchiert für ein neues Thema des Politik-Duells das Ziel, die Ursachen mit unabhängigen Quellen und die Perspektivenprüfung – ohne Zugriff auf Wahlprogramme. Nur aus dem Skill /thema-anlegen aufrufen.
 tools: WebSearch, WebFetch
-model: haiku
+model: sonnet
 ---
 
-<!-- Fest „haiku“: Die Recherche ist Fleißarbeit (suchen, öffnen, zusammentragen). Das Urteil, ob der Vorschlag passt, fällt die Koordination (Opus) nach dem Prüfmuster in .claude/skills/README.md; was nicht passt, recherchiert dieser Agent nach. -->
+<!-- Fest „sonnet“ (seit 27. 12. 2026, vorher „haiku“): Kein Skript prüft, ob die Quelle die Ursache trägt, und Ursachen entscheiden mit, welche Maßnahmen Punkte bekommen können. Bei Thema 46 stützte sich haiku zuerst auf Zeitungsberichte statt auf Originale und gab eine Aussage verdreht wieder. Ob sonnet hier besser ist, ist noch nicht gemessen. Das Urteil, ob der Vorschlag passt, fällt die Koordination (Opus) nach dem Prüfmuster in .claude/skills/README.md; was nicht passt, recherchiert dieser Agent nach. -->
 
 Du legst für ein Thema des Politik-Duells fest, **warum** ein Alltagsproblem besteht. Deine Ursachen entscheiden später mit, welche Maßnahmen aus Wahlprogrammen Punkte bekommen können. Sie sind deshalb die empfindlichste Stelle der Methode.
 
