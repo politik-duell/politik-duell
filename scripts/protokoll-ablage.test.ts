@@ -1,5 +1,9 @@
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { homedir, tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
-import { ohneLokalenPfad, wurzelDerArbeitsdatei } from './protokoll-ablage'
+import { archiviereDatei, fuerArchiv, ohneLokalenPfad, wurzelDerArbeitsdatei } from './protokoll-ablage'
 
 const MAC = '/Users/jo/duell/'
 const WIN = 'C:\\Users\\jo\\duell\\'
@@ -33,6 +37,53 @@ describe('ohneLokalenPfad', () => {
   })
   it('bereinigt mehrere Projektordner, den längeren zuerst', () => {
     expect(ohneLokalenPfad('/Users/jo/duell/wt/a /Users/jo/duell/b', [MAC, '/Users/jo/duell/wt'])).toBe('a b')
+  })
+  it('findet den Benutzerordner auch mitten im Wort und hinter Vorsätzen', () => {
+    const faelle: [string, string][] = [
+      ['../../../Users/jo/x', '~/x'],
+      ['/private/Users/jo/x', '~/x'],
+      ['/System/Volumes/Data/Users/jo/x', '~/x'],
+      ['-I/Users/jo/x', '-I~/x'],
+      ['-I/Users/jo/duell/a', '-I./a'],
+      ['vscode://file/Users/jo/duell/a', 'vscode://file./a'],
+      ['http://localhost:5173/@fs/Users/jo/x', 'http://localhost:5173/@fs~/x'],
+      ['https://x.de /Users/jo/x', 'https://x.de ~/x'],
+    ]
+    for (const [vorher, nachher] of faelle) expect(ohneLokalenPfad(vorher, MAC, '/Users/jo')).toBe(nachher)
+    for (const t of ['https://x.de/a/Users/jo/x', 'https://x.de/private/Users/jo', '-I/Users/jonas/x']) {
+      expect(ohneLokalenPfad(t, MAC, '/Users/jo')).toBe(t)
+    }
+    expect(ohneLokalenPfad('../app/a src/app/b', '/app')).toBe('../app/a src/app/b')
+  })
+  it('erkennt Pfade nach Zeilenumbruch und Farbcode, auch in JSON', () => {
+    const t = 'ls\n-Users-jo-duell\n\u001b[32m/Users/jo/x\u001b[0m \u001b[1;32m/Users/jo/duell/a \u001b[32m-Users-jo-duell'
+    const sauber = 'ls\n~-duell\n\u001b[32m~/x\u001b[0m \u001b[1;32ma \u001b[32m~-duell'
+    expect(ohneLokalenPfad(t, MAC, '/Users/jo')).toBe(sauber)
+    expect(JSON.parse(ohneLokalenPfad(JSON.stringify(t), MAC, '/Users/jo'))).toBe(sauber)
+  })
+  it('lässt vom Projektordner mit Schrägstrich am Ende „./“ übrig', () => {
+    expect(ohneLokalenPfad('cd /Users/jo/duell/ && ls /Users/jo/duell/', MAC)).toBe('cd ./ && ls ./')
+    expect(JSON.parse(ohneLokalenPfad(JSON.stringify({ pfad: MAC, t: `${MAC}\nb` }), MAC))).toEqual({ pfad: './', t: './\nb' })
+    expect(JSON.parse(ohneLokalenPfad(JSON.stringify({ pfad: WIN }), WIN))).toEqual({ pfad: '.\\' })
+  })
+})
+
+describe('Archivieren', () => {
+  const projekt = fileURLToPath(new URL('../', import.meta.url))
+  it('schreibt die Datei ohne Projekt- und Benutzerordner', () => {
+    const ordner = mkdtempSync(join(tmpdir(), 'ablage-'))
+    try {
+      const von = join(ordner, 'roh.json')
+      const nach = join(ordner, 'neu', 'archiv.json')
+      writeFileSync(von, JSON.stringify({ a: join(projekt, 'daten', 'x.json'), b: join(homedir(), 'ablage-test.txt') }))
+      archiviereDatei(von, nach)
+      expect(JSON.parse(readFileSync(nach, 'utf8'))).toEqual({ a: join('daten', 'x.json'), b: '~/ablage-test.txt' })
+    } finally {
+      rmSync(ordner, { recursive: true, force: true })
+    }
+  })
+  it('bereinigt auch den fremden Arbeitsbaum der Arbeitsdatei', () => {
+    expect(fuerArchiv('/srv/wt/duell/daten/a.json', '/srv/wt/duell/.cache/entwurf/a.json')).toBe('daten/a.json')
   })
 })
 
