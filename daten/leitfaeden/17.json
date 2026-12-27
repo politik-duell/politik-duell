@@ -1,0 +1,50 @@
+{
+  "thema_id": 17,
+  "stand": "2026-12-23",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [1701], "text": "Zu 1701: Zu wenige Betreuungsplätze für unter Dreijährige gemessen am Bedarf, auch Rechtsanspruch und Betreuungsumfang bei knappem Angebot. Dazu: Platzausbau, Tagespflege, Betriebskitas, Betreuung zu Hause, Begrenzung der Betreuungsstunden. Nicht dazu: Personalmangel bei vorhandenen Plätzen (1702), Betreuungsschlüssel (1703), Elternbeiträge (1705). Grenzfall Ganztag für Schulkinder: nur als ursachen_offen." },
+    { "nr": 2, "ursachen": [1702], "text": "Zu 1702: Zu wenige Fachkräfte in Kitas und zu wenig Zeit für Leitung und Verwaltung, gemessen an den vorhandenen Gruppen. Dazu: Fachkräfte gewinnen (Ausbildung, Ausland, Quereinstieg), Arbeitsbedingungen und Gehalt in der Kita, Leitung und Verwaltung entlasten, Fachkraftquote senken. Nicht dazu: Zahl der Kinder je Fachkraft als Qualitätsnorm (1703), Schließungen (1704), Beiträge (1705)." },
+    { "nr": 3, "ursachen": [1703], "text": "Zu 1703: Betreuungsschlüssel (Kinder je Fachkraft) und Gruppengröße liegen unter oder über wissenschaftlichen Empfehlungen. Dazu: Schlüssel verbessern oder lockern, Gruppen verkleinern oder vergrößern, Qualitätsstandards anheben oder lockern, Öffnungszeiten begrenzen. Nicht dazu: fehlende Fachkräfte selbst (1702), Ausfall durch Schließung (1704). Grenzfall Öffnungszeiten als Vereinbarkeitsfrage: nur als ursachen_offen." },
+    { "nr": 4, "ursachen": [1704], "text": "Zu 1704: Die Kita schließt oder fällt an Tagen aus, die nicht angekündigt waren, und Eltern müssen kurzfristig Vertretung oder Notbetreuung organisieren. Dazu: Schließtage begrenzen, Vertretungsregeln, Notbetreuung, Teamtage zulassen (als geplante Schließtage). Nicht dazu: Personalmangel als Grund (1702, hier nur die Folge), Betreuungsschlüssel (1703). Grenzfall andere geplante Schließungen: nur als ursachen_offen." },
+    { "nr": 5, "ursachen": [1705], "text": "Zu 1705: Höhe, Staffelung und Befreiung von Elternbeiträgen und Kita-Gebühren, auch Kostendeckung durch Beiträge. Dazu: Beitragsfreiheit, Senken der Beiträge, Staffelung nach Einkommen, Qualität vor Beitragsfreiheit (Beiträge erhöhen). Nicht dazu: Zahl der Plätze (1701), Personal und Betreuungsqualität (1702/1703). Grenzfall Verpflegungskosten: nur als ursachen_offen." }
+  ],
+  "suchbegriffe": {
+    "1701": {
+      "Mehr Plätze schaffen": ["kitaplätz", "kita-plätz", "betreuungsplätz", "kitaausbau", "kita-ausbau"],
+      "Rechtsanspruch erfüllen": ["rechtsanspruch auf betreuung", "rechtsanspruch auf kita"],
+      "Tagespflege stärken": ["tagespfleg"],
+      "Betriebskitas fördern": ["betriebskita", "betriebs-kita"],
+      "Betreuung in der Familie stärken": ["betreuungsgeld", "betreuung zu hause", "betreuung zuhause"],
+      "Betreuungsumfang begrenzen": ["bedarfsprüfung kita", "betreuungsstunden"]
+    },
+    "1702": {
+      "Fachkräfte gewinnen": ["fachkräft", "erzieherausbild", "erzieherinnenausbild", "fachkräfte aus dem ausland"],
+      "Quereinstieg erleichtern": ["quereinst"],
+      "Arbeitsbedingungen verbessern": ["arbeitsbedingungen in kita", "arbeitsbedingungen in der kita", "kita-arbeitsbedingung", "gehalt in der kita", "tarifbindung"],
+      "Leitung und Verwaltung entlasten": ["verwaltungsaufgab", "entlastung der leitung", "leitungen entlast"],
+      "Fachkraftquote senken": ["fachkraftquot"]
+    },
+    "1703": {
+      "Betreuungsschlüssel verbessern": ["betreuungsschlüssel", "personalschlüssel", "fachkraft-kind"],
+      "Betreuungsschlüssel lockern": ["betreuungsschlüssel", "personalschlüssel"],
+      "Gruppen verkleinern": ["gruppengröß", "kleinere gruppen"],
+      "Gruppen vergrößern": ["gruppengröß", "größere gruppen"],
+      "Standards anheben": ["qualitätsstandard", "kindgerecht besetz"],
+      "Standards lockern": ["qualitätsstandard", "ausnahmen von den standards"],
+      "Öffnungszeiten begrenzen": ["kita-öffnungszeit", "öffnungszeiten der kita", "öffnungszeiten kürz"]
+    },
+    "1704": {
+      "Schließtage begrenzen": ["schließtag", "kita schließ", "kitas schließ", "kita-schließ"],
+      "Vertretungsregeln einführen": ["vertretungsregel", "vertretung in der kita"],
+      "Notbetreuung ausbauen": ["notbetreu", "notgruppe"],
+      "Teamtage zulassen": ["teamtag", "team-tag"]
+    },
+    "1705": {
+      "Beitragsfreiheit einführen": ["beitragsfrei", "gebührenfrei"],
+      "Elternbeiträge senken": ["elternbeitr", "kita-gebühr", "kitagebühr"],
+      "Beiträge nach Einkommen staffeln": ["beitragsstaffel", "einkommensabhäng"],
+      "Qualität vor Beitragsfreiheit": ["beitragserhöh", "kostendeckend"]
+    }
+  }
+}

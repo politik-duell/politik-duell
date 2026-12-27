@@ -1,0 +1,37 @@
+{
+  "thema_id": 14,
+  "stand": "2026-12-23",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [1401], "text": "Zu 1401 gehören: Online-Angebote der Verwaltung sind schwer zu finden; Verfahren sind nur teilweise digital (Digitalisierung nur an der Oberfläche, Papier oder Schriftform im Ablauf). Nicht dazu: Datenaustausch zwischen Behörden (1403), Personalmangel (1402), Aufgaben und Vorschriften (1404). Nutzerkonten gehören zu 1401, wenn der Zugang zum Online-Dienst fehlt. Grenzfall: Dauer der Bearbeitung digitaler Anträge (in der Quelle nur Erwartung): nur als ursachen_offen." },
+    { "nr": 2, "ursachen": [1402], "text": "Zu 1402 gehören: zu wenig Beschäftigte in Verwaltungen, Ausscheiden durch Ruhestand, Schwierigkeiten bei Gewinnung und Bezahlung, Entlastung der Verwaltung durch Automatisierung der Bearbeitung. Nicht dazu: Zahl der Aufgaben und Vorschriften (1404), fehlende Datenverknüpfung (1403), fehlende Online-Antragswege (1401). Grenzfall Automatisierung: zu 1402, wenn sie Personal entlastet oder ersetzt; zu 1401, wenn es um den Online-Zugang geht." },
+    { "nr": 3, "ursachen": [1403], "text": "Zu 1403 gehören: Register sind nicht vernetzt, Behörden tauschen Daten kaum aus, dieselben Angaben und Nachweise müssen mehrfach eingereicht werden. Dazu: Registermodernisierung, einheitliche Identifikationsnummer und Einmalerfassung (Once-Only). Nicht dazu: fehlende Online-Antragsstrecke (1401), Personalmängel (1402), Umfang der Vorschriften (1404). Datenschutz in der Verwaltung ist die Gegenrichtung zu 1403, keine Ursache. Vorgeschriebene Nachweispflichten gehören zu 1404." },
+    { "nr": 4, "ursachen": [1404], "text": "Zu 1404 gehören: Verwaltungen sind mit Aufgaben und kleinteiligen Vorschriften überladen, Aufgabenanstieg bei Kommunen, Finanzierung übertragener Aufgaben, Dokumentations- und Kontrollpflichten als Vorschriftenlast. Nicht dazu: Personalzahl (1402), Datenaustausch (1403), Online-Angebote (1401). Bürokratie für Unternehmen gehört zu Thema 5, Planungs- und Vergaberecht zu Thema 12, Ausländerbehörden zu Thema 6: nicht hierher, außer die Regel betrifft Verfahren für Bürgerinnen und Bürger." }
+  ],
+  "suchbegriffe": {
+    "1401": {
+      "Auffindbarkeit verbessern (Verwaltungsportal, Onlineangebot)": ["verwaltungsportal", "bürgerportal", "onlineangebot", "online-angebot"],
+      "Durchgängig digital (Onlinedienste, Onlineantrag)": ["onlinedienst", "online-dienst", "onlineantrag", "online-antrag", "digitaler antrag", "digitale verwaltung", "digitalisierung der verwaltung", "onlinezugangsgesetz", "online-zugangsgesetz"],
+      "Nutzerkonto für den Zugang": ["nutzerkonto", "bürgerkonto", "servicekonto"],
+      "Analoger Zugang bleibt, kein Digitalzwang": ["analoger zugang", "papierantrag", "papierform", "schriftform", "persönlich vorsprechen"]
+    },
+    "1402": {
+      "Mehr Personal gewinnen und besser bezahlen": ["verwaltungspersonal", "personalgewinnung", "nachbesetzung", "fachkräfte in der verwaltung", "besoldung"],
+      "Automatisierung und Effizienz der Bearbeitung": ["automatisierung der verwaltung", "automatisierte bearbeitung", "ki in der verwaltung"],
+      "Personal abbauen, Stellen streichen": ["personalabbau", "personalreduzierung", "stellenabbau", "stellenstreichung"]
+    },
+    "1403": {
+      "Register vernetzen (Registermodernisierung)": ["registermodernisierung", "registerverknüpfung", "vernetzung der register", "register vernetzen", "datenaustausch zwischen behörden"],
+      "Einmal erfassen (Once-Only)": ["once-only", "once only", "einmalerfassung", "einmal angeben"],
+      "Einheitliche Identifikationsnummer nutzen": ["identifikationsnummer", "steuer-id", "steuer id", "personenkennziffer"],
+      "Datenschutz in der Verwaltung, Daten getrennt halten": ["datenschutz in der verwaltung", "zweckbindung der daten", "zentralregister", "dezentrale datenhaltung"],
+      "Nachweise entfallen lassen, Eigenerklärung": ["eigenerklärung", "nachweisverzicht", "auf nachweise verzichten", "nachweise entfallen"]
+    },
+    "1404": {
+      "Aufgaben kritisch prüfen und bündeln": ["aufgabenkritik", "aufgaben überprüfen", "aufgabenbündelung", "vorschriften abbauen", "bürokratieabbau", "entbürokratisierung"],
+      "Staatsreform, weniger Verwaltungsebenen": ["staatsreform", "verwaltungsreform", "verwaltungsebenen abbauen"],
+      "Finanzierung übertragener Aufgaben (Konnexität)": ["konnexität", "konnexitätsprinzip", "übertragene aufgaben", "finanzierung übertragener aufgaben"],
+      "Standards und Kontrollpflichten sichern": ["kontrollpflichten", "dokumentationspflichten", "verfahrensstandards", "verwaltungsstandards"]
+    }
+  }
+}

@@ -1,12 +1,59 @@
 {
   "thema_id": 6,
-  "stand": "2026-10-05",
-  "herkunft": "Nachtrag zur Forderung „Identität und Hintergrund bei der Einreise strenger prüfen“ (Liste vom 5. 10. 2026, /forderung-erfassen), vor dem Blick in die Programme geschrieben; enthält nur die Richtungen dieses Nachtrags, die Gegenrichtung (weniger Datenzugriff, Datenschutz) ist mit aufgenommen.",
-  "regeln": [],
+  "stand": "2026-12-23",
+  "herkunft": "Zwei Richtungen zur Identitätsprüfung (604): Nachtrag zur Forderung „Identität und Hintergrund bei der Einreise strenger prüfen“ (Liste vom 5. 10. 2026, /forderung-erfassen), vor dem Blick in die Programme geschrieben; die Gegenrichtung (weniger Datenzugriff, Datenschutz) ist mit aufgenommen. Übriger Leitfaden: KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [601], "text": "Zu 601 gehören Unterbringungsplätze und Unterkünfte vor Ort, Personal und Aufgaben der Ausländerbehörden sowie Obergrenzen oder Zuzugsbegrenzung für die Gesamtzahl der Neuankommenden. Nicht dazu: Verfahrensdauer (602), Grenzkontrollen, Zurückweisungen an den Grenzen und EU-Verteilung (605), Mieten und Wohnungsmarkt allgemein (Thema Miete). Grenzfall: Verteilung innerhalb Deutschlands zwischen Ländern und Kommunen nur als ursachen_offen." },
+    { "nr": 2, "ursachen": [602], "text": "Zu 602 gehören Dauer und Ausgang von Asylverfahren bis zur Entscheidung oder Rechtskraft: Beschleunigung, GEAS-Verfahrensregeln, Schnellverfahren, sichere Herkunftsstaaten, Personal beim BAMF und bei Verwaltungsgerichten, Einzelfallprüfung und Eilrechtsschutz. Nicht dazu: Abschiebung nach Ablehnung (604), Sprachkurse und Arbeitsmarkt (603), Duldung nach Ablehnung (606). Grenzfall: Reformen, die den Schutzstatus selbst ändern, nur als ursachen_offen." },
+    { "nr": 3, "ursachen": [603], "text": "Zu 603 gehören Sprachkurse (Zugang, Plätze, Wartezeit), Anerkennung ausländischer Berufsabschlüsse und Hürden für Erwerbstätigkeit während des Verfahrens: Beschäftigungsverbot, Vorrangprüfung, Wohnsitzauflage als Hürde für Arbeit. Nicht dazu: Dauer des Asylverfahrens (602), Duldung und Bleiberecht (606), Diskriminierung bei Bewerbungen (Thema Diskriminierung im Alltag). Grenzfall: allgemeine Fachkräftezuwanderung nur als ursachen_offen." },
+    { "nr": 4, "ursachen": [604], "text": "Zu 604 gehören Maßnahmen, damit Ausreisepflichtige ausreisen: Abschiebung und Rückführung, Vollzug und Abschiebeflüge, Rückübernahme durch Herkunftsstaaten, freiwillige Rückkehr, Abschiebestopp und Abschiebungsschutz als Gegenrichtung. Auch Identitätsfeststellung für Rückführung. Nicht dazu: Dublin-Überstellungen (605), Bleiberecht (606), Straftaten Ausreisepflichtiger (Thema Sicherheit). Grenzfall: Leistungskürzungen bei fehlender Mitwirkung nur als ursachen_offen." },
+    { "nr": 5, "ursachen": [605], "text": "Zu 605 gehören Regeln und Kontrollen innerhalb der EU und an den Binnengrenzen: Dublin-Zuständigkeit und Überstellungen, Grenzkontrollen und Zurückweisungen, Schengen, europäische Verteilung und Solidaritätsmechanismen, GEAS-Verteilung. GEAS-Verfahrensregeln gehören zu 602. Nicht dazu: Verfahrensdauer (602), Rückführung in Herkunftsstaaten (604), Obergrenzen für die Gesamtzahl (601). Grenzfall: Zurückweisungen als Begrenzung des Zuzugs insgesamt nur als ursachen_offen." },
+    { "nr": 6, "ursachen": [606], "text": "Zu 606 gehören Duldungen als Dauerzustand: Bleiberecht und Chancen- oder Altfallregelungen für lange Geduldete, Befristung von Kettenduldungen, Verlängerung der Duldung, Aufenthaltsbeendigung nach Fristen. Nicht dazu: Abschiebung und Rückführungsvollzug im Einzelfall (604), Arbeitsmarktzugang während der Duldung (603). Grenzfall: Aufenthaltstitel für Arbeit oder Ausbildung ohne Duldungsbezug nur als ursachen_offen." }
+  ],
   "suchbegriffe": {
+    "601": {
+      "Zugang begrenzen": ["obergrenz", "zuzugsbegrenz", "aufnahmestopp"],
+      "Zugang erweitern (legale Wege)": ["aufnahmeprogramm", "resettlement", "neuansiedl"],
+      "Unterbringung ausbauen": ["unterbringung ausbau", "unterbringungsplätz", "unterbringungskapazität"],
+      "Unterbringung reduzieren": ["unterbringung reduzier", "unterbringungsplätz", "unterbringungskapazität"],
+      "Ausländerbehörden personell stärken": ["ausländerbehörde", "personalaufstock", "personalausstattung"],
+      "Aufgaben der Ausländerbehörden verlagern": ["ausländerbehörde", "aufgabenverlagerung", "aufgaben übertrag"]
+    },
+    "602": {
+      "Asylverfahren beschleunigen": ["asylverfahr", "verfahrensbeschleun", "schnellverfahr", "schnell-verfahr"],
+      "Asylverfahren gründlich prüfen und Rechtsschutz stärken": ["asylverfahr", "einzelfallprüf", "eilrechtsschutz", "eil-rechtsschutz"],
+      "Sichere Herkunftsstaaten ausweiten": ["sichere herkunft", "herkunftsstaatenliste"],
+      "Sichere Herkunftsstaaten ablehnen": ["sichere herkunft", "herkunftsstaatenliste"],
+      "Personal beim BAMF und bei Verwaltungsgerichten aufstocken": ["personal beim bamf", "verwaltungsgerichte", "asylverfahr"]
+    },
+    "603": {
+      "Sprachkurse ausbauen und früher öffnen": ["sprachkurs", "integrationskurs"],
+      "Sprachkurszugang nach Bleibeperspektive begrenzen": ["sprachkurs", "integrationskurs"],
+      "Anerkennung ausländischer Berufsabschlüsse beschleunigen": ["anerkennung ausländischer", "berufsanerkenn"],
+      "Anerkennung nur bei Gleichwertigkeit": ["anerkennung ausländischer", "gleichwertigkeitsprüf"],
+      "Arbeitsmarktzugang früher öffnen": ["arbeitsmarktzugang", "arbeitsmarkt-zugang", "beschäftigungsverbot"],
+      "Arbeitsmarktzugang an Vorrangprüfung knüpfen": ["arbeitsmarktzugang", "arbeitsmarkt-zugang", "vorrangprüf"],
+      "Wohnsitzauflage abschaffen": ["wohnsitzauflage", "wohnsitzregelung"],
+      "Wohnsitzauflage ausweiten": ["wohnsitzauflage", "wohnsitzregelung"]
+    },
     "604": {
+      "Rückführungen durchsetzen": ["abschiebung", "ausreisepflicht", "abschiebeflug", "rückübernahm", "vollzugsdefizit"],
+      "Abschiebungen begrenzen": ["abschiebung", "ausreisepflicht", "abschiebestopp", "abschiebungsverbot", "abschiebungsschutz"],
+      "Freiwillige Rückkehr stärken": ["freiwillige rückkehr", "freiwillige ausreise", "rückkehrförder", "rückkehrberat"],
       "Identität und Hintergrund bei Einreise und Registrierung strenger prüfen": ["identitätsfeststellung", "identitätsprüfung", "identitätsnachweis", "identität", "hintergrundprüfung", "sicherheitsüberprüfung", "sicherheitsprüfung", "biometrisch", "fingerabdruck", "eurodac", "datenträger", "mobiltelefon", "handydaten", "ohne papiere", "ohne pass"],
       "Identitätsprüfung und Datenzugriff begrenzen, Datenschutz für Geflüchtete wahren": ["datenschutz für geflüchtete", "handydaten auslesen ablehn", "auslesen von handys", "auslesen von mobiltelefonen", "datenträgerauswertung"]
+    },
+    "605": {
+      "Grenzkontrollen und Zurückweisungen verstärken": ["grenzkontroll", "zurückweisung", "grenzschutz"],
+      "Binnengrenzen offen halten (Schengen)": ["schengen", "grenzfreiheit", "binnengrenz"],
+      "Europäische Verteilung und Solidaritätsmechanismus": ["dublin", "verteilschlüssel", "solidaritätsmechanism"],
+      "Nationale Zuständigkeit nach Dublin durchsetzen": ["dublin", "überstell", "ersteinreiseland"]
+    },
+    "606": {
+      "Bleiberecht für lange Geduldete": ["bleiberecht", "chancenaufenthalt", "altfallregel", "geduldet"],
+      "Aufenthaltsbeendigung nach Fristen": ["aufenthaltsbeendig", "duldung", "geduldet"],
+      "Kettenduldung befristen oder abschaffen": ["kettenduldung", "ketten-duldung", "duldung"],
+      "Duldung verlängern oder beibehalten": ["verlängerung der duldung", "duldung", "geduldet"]
     }
   }
 }
