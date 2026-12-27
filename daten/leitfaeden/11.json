@@ -1,0 +1,65 @@
+{
+  "thema_id": 11,
+  "stand": "2026-12-27",
+  "herkunft": "KI-Entwurf vom 27. 12. 2026: Regeln und Suchbegriffe aus Ursachen und Perspektivenprüfung, von der Koordination unter der Phase-A-Sperre ohne Zugriff auf Wahlprogramme und frühere Erfassungen geschrieben. Die Koordination hatte vorher an anderen Themen mit Programmstellen gearbeitet. Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [1101], "text": "Zu 1101 gehören Kosten, die über Energie, Landwirtschaft, Transport und Dünger in den Lebensmittelpreis eingehen, und Steuern auf Lebensmittel: Agrardiesel, CO₂-Preis, Umsatzsteuer auf Lebensmittel, Vorgaben und Beihilfen für Betriebe. Nicht dazu: Marktmacht des Handels (1102), Strom und Heizung im Haushalt (T3), Kraftstoff für private Fahrten (T15). Senkung wie Erhöhung oder Beibehaltung zählt." },
+    { "nr": 2, "ursachen": [1102], "text": "Zu 1102 gehört die Marktmacht im Lebensmittelhandel und in der Verarbeitung: Kartellrecht, Fusionskontrolle, Preisbeobachtung, Preisobergrenzen, unlautere Handelspraktiken, Stellung der Erzeuger, Markteintritt. Kartellrecht allgemein nur als ursachen_offen, wenn das Zitat Lebensmittel oder den Handel nicht nennt." },
+    { "nr": 3, "ursachen": [1103, 1105], "text": "Mindestlohn: Er wirkt auf den Niedriglohnbereich (1105). 1103 gilt zusätzlich, wenn das Zitat die Löhne insgesamt, die Kaufkraft oder den Ausgleich steigender Preise nennt." },
+    { "nr": 4, "ursachen": [1103], "text": "Zu 1103 gehört die Entwicklung der Löhne im Verhältnis zu den Preisen: Lohnentwicklung, Tarifabschlüsse, Produktivität, Preisstabilität, Geldpolitik. Tarifbindung und Tariftreue gehören zu 507 und gelten hier nur, wenn das Zitat höhere Löhne nennt. Steuern auf den Lohn gehören zu 1104." },
+    { "nr": 5, "ursachen": [1104], "text": "Zu 1104 gehört, wie hoch Einkommensteuer und Sozialbeiträge auf Arbeit sind und wer entlastet wird, auch die Gegenfinanzierung durch höhere Steuern anderer. Nicht dazu: nur die kalte Progression (4201), Verteilung der Steuerarten (4203), Finanzen einzelner Sozialversicherungen (701, 3801). Eine Zusage zum Tarif, die kleine und mittlere Einkommen entlastet, gilt hier." },
+    { "nr": 6, "ursachen": [1105], "text": "Zu 1105 gehört der Niedriglohnbereich: Mindestlohn, Minijobs, Leiharbeit, Befristung, Kontrolle, Qualifizierung und Aufstieg. Nicht dazu: Hinzuverdienst im Bürgergeld (506), Weiterbildung wegen des Umbaus der Industrie (502), Lohnabstand zwischen Frauen und Männern (T28)." }
+  ],
+  "suchbegriffe": {
+    "1101": {
+      "Umsatzsteuer auf Lebensmittel senken": ["mehrwertsteuer", "umsatzsteuer", "grundnahrungsmittel"],
+      "Umsatzsteuer nach Klima- oder Gesundheitswirkung": ["mehrwertsteuer", "umsatzsteuer", "zuckersteuer", "zuckerabgabe", "tierwohlcent", "tierwohlabgabe"],
+      "Kosten der Landwirtschaft senken": ["agrardiesel", "düngeverordnung", "düngemittel", "düngerecht"],
+      "Beihilfen für die Landwirtschaft ändern": ["agrarsubvention", "agrarförder", "direktzahlung", "gemeinsame agrarpolitik"],
+      "CO₂-Preis senken oder abschaffen": ["co2-preis", "co2-abgabe", "co2-steuer", "co2-bepreis"],
+      "CO₂-Einnahmen auszahlen": ["klimageld", "klimaprämie"],
+      "Transportkosten senken": ["lkw-maut", "mauterhöh"],
+      "Regionale Erzeugung stärken": ["regionale lebensmittel", "regionale wertschöpf", "ernährungssouverän", "selbstversorgung", "ökolandbau", "ökologischen landbau"]
+    },
+    "1102": {
+      "Kartellrecht und Entflechtung": ["kartell", "entflecht", "fusionskontroll", "marktmacht", "marktbeherrsch"],
+      "Preise beobachten": ["preisbeobacht", "markttransparenz", "shrinkflation", "mogelpackung"],
+      "Preise begrenzen": ["preiskontroll", "preisdeckel", "preisobergrenz", "preisstopp", "preisaufsicht"],
+      "Übergewinne besteuern": ["übergewinn"],
+      "Erzeuger gegenüber dem Handel stärken": ["unlautere handelspraktiken", "unlauteren handelspraktiken", "lebensmitteleinzelhandel", "lebensmittelhandel", "erzeugerpreis", "handelsketten"],
+      "Mehr Wettbewerb und Markteintritt": ["ladenöffnung", "markteintritt", "fairer wettbewerb", "fairen wettbewerb"]
+    },
+    "1103": {
+      "Höhere Löhne durch Tarife": ["reallohn", "lohnerhöh", "lohnsteiger", "höhere löhne", "gute löhne"],
+      "Mindestlohn anheben": ["mindestlohn"],
+      "Mindestlohn der Kommission überlassen": ["mindestlohnkommission"],
+      "Produktivität und Wachstum": ["produktivität", "wirtschaftswachstum"],
+      "Preisstabilität und Geldpolitik": ["preisstabilität", "inflation", "zentralbank", "geldpolitik"],
+      "Zuschläge und Mehrarbeit begünstigen": ["überstunden", "mehrarbeit", "inflationsausgleich"]
+    },
+    "1104": {
+      "Einkommensteuer senken": ["einkommensteuer", "spitzensteuersatz", "mittelstandsbauch", "grundfreibetrag", "kalte progression"],
+      "Unten entlasten, oben belasten": ["einkommensteuer", "spitzensteuersatz", "reichensteuer", "vermögensteuer", "vermögenssteuer"],
+      "Solidaritätszuschlag abschaffen oder behalten": ["solidaritätszuschlag"],
+      "Sozialabgaben begrenzen": ["sozialabgaben", "sozialversicherungsbeitr", "sozialbeiträge", "40 prozent"],
+      "Sozialabgaben breiter finanzieren": ["beitragsbemessungsgrenze", "versicherungsfremd", "kapitaleinkünfte", "kapitalerträge"],
+      "Pauschalen und Freibeträge für Beschäftigte": ["pendlerpauschale", "entfernungspauschale", "arbeitnehmerpauschbetrag", "arbeitnehmer-pauschbetrag", "steuergutschrift"],
+      "Besteuerung von Paaren ändern": ["ehegattensplitting", "splitting", "steuerklasse"]
+    },
+    "1105": {
+      "Mindestlohn anheben": ["mindestlohn", "15 euro"],
+      "Mindestlohn der Kommission überlassen": ["mindestlohnkommission"],
+      "Mindestlohn ändern oder ausnehmen": ["ausnahmen vom mindestlohn", "mindestlohn"],
+      "Minijobs begrenzen": ["minijob", "mini-job"],
+      "Minijobs ausweiten": ["minijob", "mini-job", "minijobgrenze"],
+      "Leiharbeit und Befristung begrenzen": ["leiharbeit", "zeitarbeit", "sachgrundlos", "werkvertr"],
+      "Leiharbeit und Befristung erleichtern": ["zeitarbeit", "arbeitnehmerüberlass", "sachgrundlos"],
+      "Kontrollen gegen Lohnbetrug": ["schwarzarbeit", "finanzkontrolle", "arbeitsausbeutung", "zeiterfassung"],
+      "Qualifizierung und Aufstieg": ["berufsabschluss", "teilqualifi", "nachqualifi", "aufstiegs-bafög", "meisterausbildung"]
+    }
+  },
+  "suchbegriffe_geprueft": {
+    "kartell": "Trifft gewollt „Kartellrecht“ und „Bundeskartellamt“",
+    "splitting": "Trifft gewollt „Ehegattensplitting“ und „Familiensplitting“"
+  }
+}

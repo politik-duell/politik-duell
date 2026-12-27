@@ -1,0 +1,32 @@
+{
+  "thema_id": 13,
+  "stand": "2026-12-27",
+  "herkunft": "KI-Entwurf vom 27. 12. 2026: Regeln und Suchbegriffe aus Ursachen und Perspektivenprüfung, von der Koordination unter der Phase-A-Sperre ohne Zugriff auf Wahlprogramme und frühere Erfassungen geschrieben. Die Koordination hatte vorher an anderen Themen mit Programmstellen gearbeitet. Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [1301], "text": "Zu 1301 gehört der Festnetz- und Glasfaserausbau: Förderung, Eigenausbau der Telekommunikationsunternehmen, kommunale und staatliche Netze, Doppelausbau, Rechtsanspruch, Verfahren und Verlegung, Wechsel von Kupfer zu Glasfaser. Nicht dazu: Mobilfunk (1302), Internet in Schulen (T4), digitale Verwaltung (T14)." },
+    { "nr": 2, "ursachen": [1302], "text": "Zu 1302 gehört die Versorgung der Fläche mit Mobilfunk: Auflagen bei Frequenzen, staatlich geförderte Masten, Genehmigung und Standorte, Mitnutzung, Roaming, Satellit. Nicht dazu: Festnetz (1301), Sicherheit von Netztechnik aus dem Ausland ohne Bezug zum Empfang." },
+    { "nr": 3, "ursachen": [1301, 1302], "text": "Nennt eine Zusage den Ausbau digitaler Netze oder schnelleres Genehmigen allgemein, ohne Festnetz und Mobilfunk zu trennen, gelten 1301 und 1302. Nennt sie nur eines davon, gilt nur diese Ursache." }
+  ],
+  "suchbegriffe": {
+    "1301": {
+      "Ausbau mit öffentlichem Geld fördern": ["glasfaser", "breitband", "gigabit", "weiße flecken", "graue flecken"],
+      "Öffentliche und kommunale Netze": ["glasfaser", "breitband", "kommunale netze", "netze in öffentliche", "digitale daseinsvorsorge"],
+      "Privater Ausbau zuerst": ["glasfaser", "breitband", "eigenwirtschaftlich", "privatwirtschaftlich"],
+      "Förderung begrenzen oder gezielt einsetzen": ["glasfaser", "breitband", "breitbandförder", "gigabitförder", "voucher"],
+      "Recht auf schnelles Internet": ["schnelles internet", "recht auf internet", "mindestbandbreite", "universaldienst"],
+      "Genehmigen und Verlegen vereinfachen": ["glasfaser", "verlegemethod", "verlegeverfahren", "überragendes öffentliches interesse"],
+      "Doppelten Ausbau verhindern oder Netze öffnen": ["doppelausbau", "überbau", "open access", "open-access"],
+      "Vom Kupfernetz auf Glasfaser wechseln": ["kupfernetz", "kupferabschalt"]
+    },
+    "1302": {
+      "Auflagen für Netzbetreiber": ["versorgungsauflage", "ausbauverpflicht", "frequenzvergabe", "frequenzauktion", "frequenzversteiger"],
+      "Staatlich geförderte Masten": ["mobilfunk", "funkmast", "mobilfunkförder", "mobilfunkinfrastruktur"],
+      "Mobilfunkausbau dem Markt überlassen": ["mobilfunk", "negativauktion", "technologieoffen"],
+      "Schneller genehmigen": ["mobilfunk", "mobilfunkmast", "genehmigungsfiktion"],
+      "Netze gemeinsam nutzen": ["roaming", "mitnutzung", "infrastruktursharing", "diensteanbieterverpflicht"],
+      "Funklöcher schließen": ["funkloch", "funklöcher", "5g", "6g", "netzabdeckung"],
+      "Satelliten nutzen": ["satellit"],
+      "Strahlenschutz und Bedenken gegen Masten": ["strahlenschutz", "mobilfunkstrahl"]
+    }
+  }
+}
