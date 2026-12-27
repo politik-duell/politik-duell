@@ -1,0 +1,1483 @@
+{
+  "pruefsumme": "de3988bd30d94a78a064ed4c5925cfa012cad29a3d7c2207ac10562a48a7a9de",
+  "thema": {
+    "id": 11,
+    "name": "Preise und Löhne",
+    "ziel": "Menschen können sich mit ihrem Einkommen Lebensmittel und den täglichen Bedarf dauerhaft leisten."
+  },
+  "ursachen": [
+    {
+      "id": 1101,
+      "beschreibung": "Lebensmittelpreise hängen auch an den Energiekosten in Landwirtschaft, Transport, Lagerung und Dünger; der Energiepreisschock 2026 verteuert sie voraussichtlich",
+      "ebene": "bund"
+    },
+    {
+      "id": 1102,
+      "beschreibung": "Der Lebensmittelhandel ist stark konzentriert: Vier Handelsgruppen haben rund 87 % des Umsatzes, und die Preisaufschläge in der Lieferkette sind zeitgleich mit der Konzentration gestiegen",
+      "ebene": "bund"
+    },
+    {
+      "id": 1103,
+      "beschreibung": "Die Löhne hielten mit den Preisen lange nicht mit: Die Reallöhne sanken von 2020 bis 2023 und erreichten 2025 erst wieder fast das Niveau von 2019",
+      "ebene": "bund"
+    },
+    {
+      "id": 1104,
+      "beschreibung": "Hohe Steuern und Sozialabgaben auf Arbeit: Bei einem alleinstehenden Durchschnittsverdiener gehen 49,3 % der Arbeitskosten an Staat und Sozialversicherung, der zweithöchste Wert in der OECD (2025)",
+      "ebene": "bund"
+    },
+    {
+      "id": 1105,
+      "beschreibung": "Rund 6,3 Millionen Jobs (16 %) liegen im Niedriglohnbereich, vor allem in Gastgewerbe, Landwirtschaft und Kultur (April 2025)",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        1101
+      ],
+      "text": "Zu 1101 gehören Kosten, die über Energie, Landwirtschaft, Transport und Dünger in den Lebensmittelpreis eingehen, und Steuern auf Lebensmittel: Agrardiesel, CO₂-Preis, Umsatzsteuer auf Lebensmittel, Vorgaben und Beihilfen für Betriebe. Nicht dazu: Marktmacht des Handels (1102), Strom und Heizung im Haushalt (T3), Kraftstoff für private Fahrten (T15). Senkung wie Erhöhung oder Beibehaltung zählt."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        1102
+      ],
+      "text": "Zu 1102 gehört die Marktmacht im Lebensmittelhandel und in der Verarbeitung: Kartellrecht, Fusionskontrolle, Preisbeobachtung, Preisobergrenzen, unlautere Handelspraktiken, Stellung der Erzeuger, Markteintritt. Kartellrecht allgemein nur als ursachen_offen, wenn das Zitat Lebensmittel oder den Handel nicht nennt."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        1103,
+        1105
+      ],
+      "text": "Mindestlohn: Er wirkt auf den Niedriglohnbereich (1105). 1103 gilt zusätzlich, wenn das Zitat die Löhne insgesamt, die Kaufkraft oder den Ausgleich steigender Preise nennt."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        1103
+      ],
+      "text": "Zu 1103 gehört die Entwicklung der Löhne im Verhältnis zu den Preisen: Lohnentwicklung, Tarifabschlüsse, Produktivität, Preisstabilität, Geldpolitik. Tarifbindung und Tariftreue gehören zu 507 und gelten hier nur, wenn das Zitat höhere Löhne nennt. Steuern auf den Lohn gehören zu 1104."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        1104
+      ],
+      "text": "Zu 1104 gehört, wie hoch Einkommensteuer und Sozialbeiträge auf Arbeit sind und wer entlastet wird, auch die Gegenfinanzierung durch höhere Steuern anderer. Nicht dazu: nur die kalte Progression (4201), Verteilung der Steuerarten (4203), Finanzen einzelner Sozialversicherungen (701, 3801). Eine Zusage zum Tarif, die kleine und mittlere Einkommen entlastet, gilt hier."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        1105
+      ],
+      "text": "Zu 1105 gehört der Niedriglohnbereich: Mindestlohn, Minijobs, Leiharbeit, Befristung, Kontrolle, Qualifizierung und Aufstieg. Nicht dazu: Hinzuverdienst im Bürgergeld (506), Weiterbildung wegen des Umbaus der Industrie (502), Lohnabstand zwischen Frauen und Männern (T28)."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 6879,
+      "name": "Mehrwertsteuer auf Lebensmittel senken (von 7 auf 5 %)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt die Preise einmalig um knapp 2 %, wenn der Handel die Senkung weitergibt; an den Ursachen der Preissteigerung ändert das nichts. Rechtlich und finanziell ohne große Hürden möglich."
+    },
+    {
+      "id": 6880,
+      "name": "Mehrwertsteuer auf Grundnahrungsmittel abschaffen (0 %)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt die Preise für Grundnahrungsmittel um bis zu 6,5 % und entlastet vor allem Haushalte mit wenig Geld, wenn die Senkung weitergegeben wird; seit 2022 erlaubt das EU-Recht einen Nullsatz. Dagegen spricht der hohe Steuerausfall, und ob der Handel die Senkung vollständig weitergibt, ist umstritten."
+    },
+    {
+      "id": 6881,
+      "name": "Preisbeobachtung oder Preisüberwacher für Lebensmittel",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Macht Preise und Margen entlang der Lieferkette sichtbar und kann Kartellverfahren anstoßen; ob Transparenz allein die Preise senkt, ist kaum untersucht."
+    },
+    {
+      "id": 6882,
+      "name": "Marktbeherrschende Handelskonzerne entflechten",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Setzt an der Konzentration im Lebensmittelhandel an; ob kleinere Händler niedrigere Preise bringen, ist offen. Eine Entflechtung ohne Rechtsverstoß ist verfassungsrechtlich umstritten und dauert Jahre."
+    },
+    {
+      "id": 6883,
+      "name": "Fusionskontrolle und Wettbewerbsrecht stärken",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Kann weitere Konzentration im Handel bremsen, wie es die Monopolkommission empfiehlt; auf die Preise wirkt das erst langfristig und nicht sicher.",
+      "beleg_studie_url": "https://www.monopolkommission.de/publikationen/lebensmittel/s/wettbewerb-in-der-lebensmittellieferkette"
+    },
+    {
+      "id": 6884,
+      "name": "Einkommensteuer für kleine und mittlere Einkommen senken, gegenfinanziert",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Erhöht das Nettoeinkommen von Geringverdienenden und der Mitte direkt; die Gegenfinanzierung über höhere Steuern für hohe Einkommen oder Vermögen ist umsetzbar, aber politisch und rechtlich aufwendig."
+    },
+    {
+      "id": 6885,
+      "name": "Einkommensteuertarif abflachen und Grundfreibetrag erhöhen",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "belegt",
+      "begruendung": "Erhöht das Nettoeinkommen fast aller Steuerzahlenden, am stärksten in absoluten Beträgen bei höheren Einkommen; die Kosten sind hoch und die Finanzierung ist nicht geklärt."
+    },
+    {
+      "id": 6886,
+      "name": "Grundfreibetrag stark anheben (auf rund 15.000 Euro bzw. die Armutsgefährdungsschwelle)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "belegt",
+      "begruendung": "Entlastet besonders kleine Einkommen spürbar; die Steuerausfälle lägen im hohen zweistelligen Milliardenbereich, eine Finanzierung ist nicht geklärt."
+    },
+    {
+      "id": 6887,
+      "name": "Sozialabgaben bei 40 % begrenzen",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verhindert weitere Beitragssteigerungen, senkt die Abgaben aber nicht; dafür wären Reformen in Rente, Gesundheit und Pflege nötig, die noch offen sind."
+    },
+    {
+      "id": 6888,
+      "name": "Beiträge für Bürgergeldbeziehende aus Steuern statt aus Beiträgen finanzieren",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt die Kranken- und Pflegebeiträge etwas, weil der Bund die Kosten trägt; die Entlastung der Beschäftigten ist gering und belastet den Bundeshaushalt mit rund zehn Milliarden Euro im Jahr."
+    },
+    {
+      "id": 6889,
+      "name": "Mindestlohn auf 15 Euro oder 60 % des Medianlohns anheben",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Erhöht die Löhne im Niedriglohnbereich direkt; Studien zur Einführung 2015 und zur Erhöhung 2022 fanden kaum Jobverluste. Der Bundestag kann die Höhe per Gesetz festlegen, wie 2022 geschehen."
+    },
+    {
+      "id": 6890,
+      "name": "Tarifbindung stärken (Tariftreuegesetz, Allgemeinverbindlichkeit erleichtern)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Wer nach Tarif arbeitet, verdient im Schnitt mehr; Tariftreue greift aber nur bei öffentlichen Aufträgen, und wie stark die Tarifbindung dadurch steigt, ist offen."
+    },
+    {
+      "id": 6891,
+      "name": "Minijobs in sozialversicherungspflichtige Beschäftigung überführen",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Minijobs sind überwiegend schlecht bezahlt; ob ihre Umwandlung zu höheren Stundenlöhnen führt oder nur zu mehr Sozialversicherung bei gleichem Netto, ist umstritten."
+    },
+    {
+      "id": 6892,
+      "name": "Steuerermäßigung für Agrardiesel wieder einführen",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Senkt die Energiekosten landwirtschaftlicher Betriebe um wenige Hundert Millionen Euro im Jahr; auf die Lebensmittelpreise wirkt das kaum."
+    },
+    {
+      "id": 7228,
+      "name": "Geringqualifizierte zum Berufsabschluss führen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Ein Berufsabschluss führt oft aus dem Niedriglohnbereich heraus, weil Fachkräfte deutlich mehr verdienen als Helfer; die Wirkung stellt sich erst über Jahre ein, und die Programme nennen kaum konkrete Instrumente."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "bund",
+      "beschreibung": "Leiharbeit und sachgrundlose Befristungen abschaffen.",
+      "zitat": "Um Sicherheit und Planbarkeit des Lebens zu ermöglichen, wollen wir Leiharbeit und sachgrundlose Befristungen abschaffen.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "aa08c979fb412427"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Steuerbetrug und Schwarzarbeit konsequent bekämpfen",
+      "zitat": "Wir wollen Steuerbetrug, andere Finanzkriminalität und Schwarzarbeit konsequent bekämpfen",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "5cdc0f0c4cf382a9"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "bund",
+      "beschreibung": "Steuerklassen 3 und 5 abschaffen",
+      "zitat": "Die ökonomische Freiheit von Frauen stärken wir durch bessere steuerliche Regelungen, insbesondere durch die Abschaffung der Steuerklassen 3 und 5, für die wir uns weiterhin einsetzen.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "12b422791d34d5a8"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "bund",
+      "beschreibung": "Ehegattensplitting zum Familiensplitting ausweiten",
+      "zitat": "Als eine der wichtigsten Maßnahmen in Anlehnung an den Wortlaut des Grundgesetzes fordern wir eine Ausweitung des Ehegattensplittings auf das Familiensplitting.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "e98a613b59740076"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Das Vorbeschäftigungsverbot soll abgeschafft werden, sodass ein neuer befristeter Vertrag beim selben Arbeitgeber möglich ist.",
+      "zitat": "Darum schaffen wir das Vorbeschäftigungsverbot ab, es kann also ein neuer befristeter Arbeitsvertrag mit demselben Arbeitgeber geschlossen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1105
+      ],
+      "pruefsumme": "551dfb2269e12501"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Verwaltungskosten der Krankenversicherung senken, um Beiträge zu senken",
+      "zitat": "Ein weiterer Ansatzpunkt zur Senkung der Krankenversicherungsbeiträge sind die exorbitant hohen Verwaltungskosten, die wir durch eine Zusammenführung von Kranken- und Pflegeversicherung […]",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "aec32b4f579ba537"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Verdeckte Preiserhöhungen durch Mogelpackungen und unfaire Handelspraktiken abstellen",
+      "zitat": "Verdeckte Preiserhöhungen durch Mogelpackungen und unfaire Handelspraktiken stellen wir ab.",
+      "ursachen_ids": [
+        1102
+      ],
+      "pruefsumme": "b381cc3d119c1732"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Überstundenzuschläge bei Vollzeitarbeit steuerfrei stellen.",
+      "zitat": "Wir stellen Überstundenzuschläge bei Vollzeitarbeit steuerfrei. Wer freiwillig mehr arbeiten will, soll mehr Netto vom Brutto haben.",
+      "ursachen_ids": [
+        1103
+      ],
+      "ursachen_offen": [
+        1104
+      ],
+      "pruefsumme": "3eb0ac7737e9d5bf"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Eine Mindestbesteuerung für große Betriebsvermögen soll im Erbschaftsteuerrecht eingeführt werden.",
+      "zitat": "Innerhalb des bestehenden progressiven Steuertarifs führen wir eine effektive Mindestbesteuerung für große Betriebsvermögen ein, die auch für vermögenshaltende Familienstiftungen gilt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1104
+      ],
+      "pruefsumme": "975b29fc95d6e545"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Pendlerpauschale erhöhen.",
+      "zitat": "Wir erhöhen die Pendlerpauschale. So stärken wir unsere Leistungsträger im ländlichen Raum.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "d74d06a85d1ffff3"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "bund",
+      "beschreibung": "Erhöhung der CO₂-bezogenen Lkw-Maut zurücknehmen, weil sie Waren verteuert",
+      "zitat": "Die massive CO₂-bezogene Erhöhung der Lkw-Maut muss zurückgenommen werden, da sie vor allem die Waren verteuert.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "0784c8b1c8106461"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "bund",
+      "beschreibung": "Solidaritätszuschlag für die reichsten zehn Prozent behalten, kleine Einkommen entlasten.",
+      "zitat": "Wir wollen den Solidaritätszuschlag für die reichsten 10 Prozent der Einkommen erhalten und Menschen mit geringen Einkommen entlasten.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "5e6fced9cc124b00"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "bund",
+      "beschreibung": "Modernes Kartell- und Wettbewerbsrecht in Europa.",
+      "zitat": "Fairer Wettbewerb in Europa. Wir setzen uns für ein modernes Kartell- und Wettbewerbsrecht ein, das den globalen Markt als Maßstab zugrunde legt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1102
+      ],
+      "pruefsumme": "640fa6f0ce03dd9c"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "Finanzkontrolle Schwarzarbeit stärken.",
+      "zitat": "Die Finanzkontrolle Schwarzarbeit stärken wir weiter und gehen so härter gegen die vor, die illegale Beschäftigung betreiben oder „schwarz“ arbeiten.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "4b1e91575d7aaeb1"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "bund",
+      "beschreibung": "Unterstützung bei beruflicher Weiterbildung oder Neuorientierung soll garantiert werden.",
+      "zitat": "Wir werden dafür sorgen, dass es Sicherheit in der Veränderung gibt, und garantieren Unterstützung, wenn berufliche Weiterbildung oder Neuorientierung nötig oder gewollt ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1105
+      ],
+      "pruefsumme": "214d449cddcccd16"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Stoffstrombilanz im Düngerecht streichen, EU-Bodengesetz abwenden.",
+      "zitat": "Konkret wollen wir auf die Stoffstrombilanz im Düngerecht verzichten, ein EU-Bodengesetz dauerhaft abwenden und die EU-Taxonomie auch für die Land- und Forstwirtschaft entschärfen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "711e5b501ebf7da2"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "bund",
+      "beschreibung": "Einkommen aus Kapital soll über den Einkommensteuertarif besteuert werden.",
+      "zitat": "Außerdem wollen wir Einkommen aus Kapital über den Einkommensteuertarif besteuern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1104
+      ],
+      "pruefsumme": "80bedc4b866f202e"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "bund",
+      "beschreibung": "Solidaritätszuschlag in den Einkommensteuertarif integrieren",
+      "zitat": "Den Solidaritätszuschlag werden wir in den Einkommensteuertarif integrieren.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "58c040c9e42b9dfd"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "bund",
+      "beschreibung": "Förderanträge in der Landwirtschaft EU-weit vereinfachen und digitalisieren.",
+      "zitat": "Wir wollen die Beantragung von Fördermitteln EU-weit vereinfachen und digitalisieren, damit Landwirt*innen weniger Zeit am Schreibtisch verbringen müssen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "8ec36cc83391e513"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "bund",
+      "beschreibung": "Der Entlastungsbetrag für Alleinerziehende soll in einen Abzug von der Steuerschuld umgewandelt werden.",
+      "zitat": "Für Alleinerziehende wollen wir den Entlastungsbetrag in einen Abzug von der Steuerschuld umwandeln.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "1ee304341c4d5be7"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "bund",
+      "beschreibung": "Einheitlichen europäischen Emissionshandel als Leitinstrument der Klimapolitik etablieren",
+      "zitat": "Dafür wollen wir einen einheitlichen europäischen Emissionshandel als Leitinstrument der Klimapolitik etablieren.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "8bf8fbfd2ad49528"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "bund",
+      "beschreibung": "Zuschläge für Mehrarbeit über die Vollzeit hinaus sollen steuerfrei gestellt werden.",
+      "zitat": "Damit sich Mehrarbeit auszahlt, werden Zuschläge für Mehrarbeit, die über die tariflich vereinbarte Vollzeitarbeit hinausgehen, steuerfrei gestellt.",
+      "ursachen_ids": [
+        1103
+      ],
+      "pruefsumme": "f9cb7075fdc80d3b"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Aufbau regionaler Schlacht- und Verarbeitungskapazitäten sowie staatliche Regionalsiegel.",
+      "zitat": "Regionale Wirtschaftskreisläufe: Aufbau regionaler Schlacht- und Verarbeitungskapazitäten, die Unterstützung regionaler Marketinginitiativen, Bürgerräte sowie täuschungssichere staatliche Regionalsiegel.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "f18d49ab0c4a1206"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Ermäßigte Umsatzsteuer für Handwerk, Arzneimittel, Kinderprodukte und Reparaturdienste.",
+      "zitat": "Für arbeitsintensives Handwerk, Arzneimittel und Produkte für Kinder wollen wir ermäßigte Steuersätze. Das gilt auch für Reparaturdienstleistungen und Demontage, damit Reparatur und Wiedernutzung Vorrang vor Entsorgung haben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1101
+      ],
+      "pruefsumme": "091d3216ec35131b"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "bund",
+      "beschreibung": "Dokumentationspflichten beim Mindestlohn vereinfachen",
+      "zitat": "Das Arbeitsrecht wollen wir entschlacken und Dokumentationspflichten beim Mindestlohn vereinfachen.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "1a598c53a2b5ee3d"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Der Arbeitgeberbeitrag zur Arbeitslosen- und Rentenversicherung soll an Beschäftigte im Rentenalter ausgezahlt werden.",
+      "zitat": "Für alle, die das Rentenalter erreicht haben, soll der Arbeitgeberbeitrag zur Arbeitslosenversicherung und auch der Rentenversicherung direkt an die Beschäftigten ausgezahlt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1104
+      ],
+      "pruefsumme": "6453b05295a1c4e7"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Soziales Klimageld als Direktzahlung an jede Person aus den CO₂-Einnahmen.",
+      "zitat": "[Partei] will deshalb rückwirkend zum 1. Januar 2025 ein soziales Klimageld von 320 Euro jährlich pro Person als Direktzahlung einführen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "86d98d523ef5c798"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "bund",
+      "beschreibung": "Mindesterzeugerpreise für Landwirt*innen, wo es nötig ist.",
+      "zitat": "Wo es nötig ist, wollen wir mit Mindesterzeugerpreisen Landwirt*innen schützen.",
+      "ursachen_ids": [
+        1102
+      ],
+      "pruefsumme": "1cc69d9cc6693393"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Grundfreibetrag um mindestens 1.000 Euro anheben",
+      "zitat": "Den Grundfreibetrag wollen wir im Zuge der Bürgergeldreform schrittweise um mindestens 1.000 Euro anheben.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "298555c4eefd1f69"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Grundfreibetrag: Einkommen bis zu einer hohen Grenze bleiben steuerfrei.",
+      "zitat": "Alle zu versteuernden Einkommen unter 16 800 Euro im Jahr bleiben steuerfrei – das entspricht der Höhe unseres Modells des Existenzminimums.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "567b3b46c6b63c88"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Beitragsstabilität in der Sozialversicherung sichern",
+      "zitat": "Wir engagieren uns für eine Beitragsstabilität in der Sozialversicherung, um den Anstieg der Lohnnebenkosten zu begrenzen.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "a24cdcfc63d24027"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "bund",
+      "beschreibung": "Schluss mit Mogelpackungen und versteckten Preiserhöhungen.",
+      "zitat": "Schluss mit «Mogelpackung»en und versteckten Preiserhöhungen",
+      "ursachen_ids": [
+        1102
+      ],
+      "pruefsumme": "1e4996c8e6d02816"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Großteil der CO₂-Einnahmen als sozial gestaffeltes Klimageld auszahlen",
+      "zitat": "Einen Großteil dieser Einnahmen werden wir als sozial gestaffeltes Klimageld an Menschen mit niedrigen und mittleren Einkommen auszahlen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "bcf9d29eecc6fae9"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "bund",
+      "beschreibung": "Bundeskartellamt-Eingriffe nur bei einem Rechtsverstoß.",
+      "zitat": "„Grundgesetz der Sozialen Marktwirtschaft“ rechtssicher machen. Wir binden die wettbewerbsrechtlichen Befugnisse des Bundeskartellamts zum Markteingriff wieder an einen Rechtsverstoß.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1102
+      ],
+      "pruefsumme": "cff546712bb2d523"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "bund",
+      "beschreibung": "Zulagen für Überstunden und Sondereinsätze bei Polizei und Rettungskräften",
+      "zitat": "Bundeseinheitliche Besoldung und angemessene Vergütungen mit Gefährdungszulagen sowie weitere Zulagen für Überstunden und Sondereinsätze für Polizei und Rettungskräfte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1103
+      ],
+      "pruefsumme": "3f547ec06cfe1d4b"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Fachkräfteoffensive für mehr Produktivität.",
+      "zitat": "Mit einer Fachkräfteoffensive bekämpfen wir das Problem und sorgen für mehr Produktivität.",
+      "ursachen_ids": [
+        1103
+      ],
+      "pruefsumme": "497bb35937f1d74e"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Agrarförderung auf Familienbetriebe und Genossenschaften ausrichten, Hofnachfolge vereinfachen",
+      "zitat": "Die Agrarförderung muss die Leistungen von Familienbetrieben und Genossenschaften berücksichtigen sowie die Hofnachfolge vereinfachen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "65732b8c94a0dd4b"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Preisüberwacher nach Schweizer Vorbild, der Gewinnspannen transparent macht.",
+      "zitat": "Wir brauchen einen Preisüberwacher nach Schweizer Vorbild, um hohe Gewinnspannen einzelner Marktteilnehmer transparent zu machen und, soweit erforderlich, dagegen vorzugehen.",
+      "ursachen_ids": [
+        1102
+      ],
+      "pruefsumme": "096be1e5d8ec574e"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "bund",
+      "beschreibung": "Der gesetzlich beschlossene CO₂-Preis soll in den festgelegten Stufen gelten.",
+      "zitat": "Der bereits gesetzlich beschlossene CO 2 -Preis pro Tonne von […] 55 Euro in 2025 und maximal 65 Euro in 2026 gilt.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "3da8c28c67c94165"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Arbeitstagepauschale ersetzt Homeoffice-, Arbeitszimmer- und Entfernungspauschale",
+      "zitat": "Eine großzügige Arbeitstagepauschale ersetzt und vereinfacht die bisherigen Regelungen zum häuslichen Arbeitszimmer, zur Homeoffice- und Entfernungskostenpauschale.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "3efa1d07f784a6d1"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Klimabonus als sozialer Ausgleich für Verbraucher und Unternehmen.",
+      "zitat": "Menschen entlasten. Um Verbraucher und Unternehmen schnell und effizient mit einem sozialen Ausgleich zu entlasten, schaffen wir einen Klimabonus.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "bc97af6e8833cb87"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "bund",
+      "beschreibung": "Umsatzsteuer auf Speisen in der Gastronomie auf sieben Prozent senken.",
+      "zitat": "Gastro-Steuer runter. Wir reduzieren die Umsatzsteuer auf Speisen in der Gastronomie auf sieben Prozent.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "4c3a846bf3218101"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Regionale Wirtschaftskreisläufe und Erzeugung mit kurzen Lieferwegen stärken.",
+      "zitat": "Wir setzen auf regionale Wirtschaftskreisläufe mit kurzen Lieferwegen. Das macht uns nicht nur unabhängiger vom Weltmarkt, sondern stärkt auch den ländlichen Raum durch die Ansiedlung und den Erhalt von kleinen und mittelgroßen Molkereien, Schlachtereien und Lebensmittelläden.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "8a2c35ef9116fed7"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Die Reform der Agrarförderung soll Landwirtschaftsbetriebe stärken, die am Anfang der Wertschöpfungskette stehen.",
+      "zitat": "Wir wollen den Landwirtinnen und Landwirten durch die Reform der Agrarförderung Rückendeckung geben, denn sie stehen am Anfang der landwirtschaftlichen Wertschöpfungskette.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "3b5aa690afdfea94"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "bund",
+      "beschreibung": "Die Mindestlohnkommission darf nicht mehr gegen die Gewerkschaften entscheiden.",
+      "zitat": "Die Mindestlohnkommission darf nicht mehr gegen die Stimmen der Gewerkschaften entscheiden.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "d7ecf49d441a3d40"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "bund",
+      "beschreibung": "Gebot des Kaufs zu kostendeckenden Preisen entlang der Lebensmittelkette einführen",
+      "zitat": "Deswegen führen wir das Gebot des Kaufs zu kostendeckenden Preisen entlang der gesamten Lebensmittelkette ein.",
+      "ursachen_ids": [
+        1102
+      ],
+      "pruefsumme": "ab83a919d1cbaed2"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "bund",
+      "beschreibung": "Arbeitnehmerpauschbetrag auf mindestens 1.500 Euro anheben",
+      "zitat": "Um die Erwerbstätigen bürokratisch und finanziell zu entlasten, werden wir die Arbeitnehmerpauschbeträge in der Einkommensteuererklärung anheben. Wir wollen eine Anhebung auf mindestens 1.500 Euro.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "a87c47ef32a9cd43"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "bund",
+      "beschreibung": "CO₂-Abgaben ersatzlos abschaffen",
+      "zitat": "Die CO₂-Abgaben erhöhen die Produktionskosten und führen zu einem Wettbewerbsnachteil für die deutsche Industrie. […] Wir fordern eine ersatzlose Abschaffung der CO₂-Abgaben.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "848273c386a64b10"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "bund",
+      "beschreibung": "Recht auf einen Ausbildungsplatz für jeden jungen Menschen garantieren.",
+      "zitat": "Jedem jungen Menschen ist das Recht auf einen Ausbildungsplatz zu garantieren.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "5985d72cf5858f90"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Einkommensteuertarif mit wenigen Stufen und niedrigeren Steuersätzen",
+      "zitat": "[Partei] wird das Steuerrecht durch einen geänderten Einkommensteuertarif mit wenigen Stufen vereinfachen. Die Steuersätze werden wir senken",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "c6e9ad12b4478496"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "bund",
+      "beschreibung": "Ehegattensplitting durch eine Individualbesteuerung ersetzen.",
+      "zitat": "Das Ehegattensplitting wollen wir durch eine Individualbesteuerung ersetzen, wobei das nicht ausgeschöpfte steuerliche Existenzminimum zwischen Eheleuten bzw. Lebenspartner*innen übertragbar sein soll.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "93ea71e38307acba"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosenversicherung flexibler gestalten, geringere Beiträge ermöglichen",
+      "zitat": "Wir wollen die Arbeitslosenversicherung […] flexibler gestalten, sodass geringere Beiträge und mehr Netto vom Brutto möglich sind.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "987abb78ad9b0313"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "bund",
+      "beschreibung": "Mehrwertsteuer für Speisen und Getränke in der Gastronomie auf 7 % senken",
+      "zitat": "Deshalb fordern wir einen einheitlichen Mehrwertsteuersatz für die Gastronomie von 7 %.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "d7a8079e5ef0e082"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Terminmärkte für mehr Preisstabilität weiterentwickeln.",
+      "zitat": "Für mehr Preisstabilität entwickeln wir die Terminmärkte weiter. Versorgungsunternehmen müssen ihre Lieferverträge besser und preisgünstiger absichern können.",
+      "ursachen_ids": [
+        1103
+      ],
+      "pruefsumme": "28ba80f772b2fd5d"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "bund",
+      "beschreibung": "Produktivität steigern und Rationalisierungsinvestitionen durch Unternehmenssteuersenkungen erleichtern",
+      "zitat": "Weitere Bausteine, die die Rente langfristig stabilisieren: […] Erleichterung von Rationalisierungsinvestitionen zur Erhöhung der Produktivität und der Löhne durch Unternehmenssteuersenkungen,",
+      "ursachen_ids": [
+        1103
+      ],
+      "pruefsumme": "c82c9e85879c03af"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "bund",
+      "beschreibung": "Abschaffung des CO₂-Preises.",
+      "zitat": "Den CO2-Preis, der alles teurer macht, ohne dass es für die meisten Menschen Alternativen gibt, wollen wir abschaffen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "8e89e9d7f47c25c5"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "bund",
+      "beschreibung": "Befristungen mit Sachgrund deutlich reduzieren, sachgrundlose und Kettenbefristungen ablehnen.",
+      "zitat": "Befristungen mit Sachgrund wollen wir deutlich reduzieren. Sachgrundlose Befristungen und Kettenbefristungen lehnen wir ab.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "3896972b33b6e44c"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "bund",
+      "beschreibung": "Die EU-Mindestlohnrichtlinie soll über die Mindestlohnkommission bei der Höhe des Mindestlohns berücksichtigt werden.",
+      "zitat": "Wir werden dafür sorgen, dass dieses europäische Recht von der Mindestlohnkommission künftig berücksichtigt wird.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "dfc5dc04a451d365"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Spitzensteuersatz an der Beitragsbemessungsgrenze der Rentenversicherung orientieren",
+      "zitat": "Konkret fordern wir, dass sich der Spitzensteuersatz künftig an der aktuellen Beitragsbemessungsgrenze der Rentenversicherung orientiert.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "f083ea76198b936d"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Die Tarifbindung soll deutlich erhöht werden.",
+      "zitat": "Wir werden die Tarifbindung deutlich erhöhen. Wer mit Tarifvertrag arbeitet, bekommt höhere Bezahlung und bessere Arbeitsbedingungen.",
+      "ursachen_ids": [
+        1103
+      ],
+      "pruefsumme": "a7d6d101db2e962e"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "bund",
+      "beschreibung": "Ehegattensplitting beibehalten, Kinder stärker berücksichtigen.",
+      "zitat": "Ehegattensplitting erhalten. Ehepartner, die unterschiedlich verdienen, dürfen nicht benachteiligt werden. Deshalb halten wir am Ehegattensplitting fest und wollen Kinder künftig stärker berücksichtigen.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "abc3f249ae7aac0c"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Versicherungsfremde Leistungen aus dem Bundeshaushalt statt aus Sozialbeiträgen finanzieren",
+      "zitat": "Versicherungsfremde Leistungen sind daher nicht aus den Beiträgen zu den Sozialversicherungen, sondern aus dem Bundeshaushalt zu finanzieren.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "5a3f45624eb4c6c8"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Kartellrechtliche Prüfung im oligopolen Lebensmittelhandel",
+      "zitat": "Wir wollen eine kartellrechtliche Prüfung, um auch im oligopolen Lebensmittelhandel faire Erzeugerpreise und Wettbewerb zu sichern.",
+      "ursachen_ids": [
+        1102
+      ],
+      "pruefsumme": "e864a812b80b33d6"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "bund",
+      "beschreibung": "Keine Vermögensteuer; Menschen beim Vermögensaufbau unterstützen.",
+      "zitat": "Keine Vermögensteuer. Wir wollen Menschen, die sich etwas erarbeitet und aufgebaut haben, nicht bestrafen. Stattdessen wollen wir alle Menschen beim Aufbau eines eigenen Vermögens unterstützen. Eine Vermögensteuer lehnen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1104
+      ],
+      "pruefsumme": "af799c26d69e8da3"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "bund",
+      "beschreibung": "Klimadividende: Einnahmen aus dem Emissionshandel pro Kopf an die Bevölkerung zurückzahlen",
+      "zitat": "Wir wollen eine Klimadividende einführen, um Einnahmen aus dem Emissionshandel direkt und pauschal pro Kopf an die Bürgerinnen und Bürger zurückzuzahlen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "93687275c5b93fa8"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn über die Kommission der Sozialpartner festlegen, nicht im Bundestag.",
+      "zitat": "Für eine starke Mindestlohnkommission. Wir setzen auf eine gute Zusammenarbeit von Arbeitgeber- und Arbeitnehmerseite und erwarten eine einvernehmliche Entscheidungsfindung in der unabhängigen Mindestlohnkommission. Wir wollen keine Mindestlohnentscheidung im Deutschen Bundestag. Das ist Ausdruck unseres Respekts gegenüber Sozialpartnerschaft und Tarifautonomie – und für uns der Schlüssel für eine gute und faire Lohnfindung.",
+      "ursachen_ids": [
+        1103,
+        1105
+      ],
+      "pruefsumme": "fec00572e062089c"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Hohe Einkommen stärker besteuern, niedrige und mittlere Einkommen entlasten.",
+      "zitat": "Hohe Einkommen wollen wir stärker besteuern. Ab 85.000 Euro Einkommen im Jahr (betrifft die top 5 Prozent) beträgt der Steuersatz 53 Prozent.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "15e3905bfae3fc2e"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "bund",
+      "beschreibung": "Erzeuger und Lieferanten vor unlauteren Handelspraktiken schützen.",
+      "zitat": "Missbrauchskontrolle starker Abnehmer verbessern. Wir stärken den Schutz von Erzeugern und Lieferanten vor unlauteren Handelspraktiken.",
+      "ursachen_ids": [
+        1102
+      ],
+      "pruefsumme": "361f64117471dfd3"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Keine politischen Eingriffe in die unabhängige Mindestlohnkommission",
+      "zitat": "Löhne und Gehälter werden in der sozialen Marktwirtschaft zwischen Arbeitnehmern und Arbeitgebern ausgehandelt. Wir respektieren die Tarifautonomie und lehnen politische Eingriffe in die Arbeit der unabhängigen Mindestlohnkommission ab.",
+      "ursachen_ids": [
+        1103,
+        1105
+      ],
+      "pruefsumme": "4215bd549ec4a59c"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Aufstiegs-BAföG reformieren, Unterhaltszuschuss auch in Teilzeit",
+      "zitat": "Für Berufstätige, die beispielsweise einen Meister machen wollen, reformieren wir das Aufstiegs-BAföG und ermöglichen den Bezug des Unterhaltszuschusses auch in Teilzeit.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "172959322c236434"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "bund",
+      "beschreibung": "Neue Lenkungsabgaben, etwa auf Zucker, ablehnen",
+      "zitat": "Eingriffe in Rezepturen lehnen wir ab, ebenso neue Lenkungsabgaben z. B. auf Zucker.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "f2310461048c80ee"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "bund",
+      "beschreibung": "Die Maßnahmen zur Stabilisierung der Energiepreise sollen auch die Landwirtschaft entlasten.",
+      "zitat": "Unsere Maßnahmen zur Stabilisierung wettbewerbsfähiger Energiepreise werden auch die Landwirtschaft entlasten.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "75e8c2a8ea2622b4"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Unnötige Bürokratie in der Landwirtschaft abbauen, ohne Standards zu senken",
+      "zitat": "Unnötige Bürokratie werden wir aktiv abbauen, ohne notwendige Standards im Umwelt-, Tier- und Verbraucherschutz abzubauen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "de3289e2e5d7f07f"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "bund",
+      "beschreibung": "Aufstiegs-BAföG ausbauen und eine zweite Fortbildung auf derselben Stufe fördern",
+      "zitat": "Das Aufstiegs-BAföG bauen wir zielgerichtet aus und ermöglichen die Förderung einer zweiten Fortbildung auf derselben Stufe.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "11f227ade0286c4b"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "bund",
+      "beschreibung": "Agrarbudget in Brüssel gut ausgestattet halten.",
+      "zitat": "Eigenständiges EU-Agrarbudget weiter gut ausstatten; GAP drastisch vereinfachen. Wir machen uns in Brüssel dafür stark, dass das Agrarbudget gut ausgestattet bleibt.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "bf292f8904134d91"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "bund",
+      "beschreibung": "Missbrauch bei Minijobs soll bekämpft werden.",
+      "zitat": "Wir wollen Missbrauch bekämpfen und Beschäftigten den Weg aus Mini-Jobs in sozial gut abgesicherte Arbeit öffnen.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "c6eac97922650d47"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "bund",
+      "beschreibung": "Landwirtschaftliche Betriebe mit regionalem Lebensmittelhandwerk verbinden, Förderung regionaler Wertschöpfungsketten",
+      "zitat": "Deshalb wollen wir landwirtschaftliche Betriebe mit dem regionalen Lebensmittelhandwerk zusammenbringen – beispielsweise mit der Förderung regionaler Wertschöpfungsketten.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "fe03709cb3fb3da6"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Düngeregeln lockern, um bedarfsgerechte Nährstoffversorgung wieder zu ermöglichen",
+      "zitat": "[Partei] wird deshalb die bedarfsgerechte Nährstoffversorgung von Kulturpflanzen nach guter fachlicher Praxis wieder ermöglichen und den bürokratischen Aufwand auf das absolut notwendige Minimum beschränken.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "19d80580538f3161"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Solidaritätszuschlag vollständig abschaffen",
+      "zitat": "Darüber hinaus wollen wir den Solidaritätszuschlag vollständig abschaffen.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "3aafe4b9d9bfbddd"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Zuschläge für Überstunden bei Vollzeitarbeit von der Lohnsteuer befreien",
+      "zitat": "Um zusätzliche Arbeitsanreize zu schaffen, wollen wir Zuschläge für Überstunden bei Vollzeitarbeit von der Lohnsteuer befreien.",
+      "ursachen_ids": [
+        1104
+      ],
+      "ursachen_offen": [
+        1103
+      ],
+      "pruefsumme": "6cac9997694524eb"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Keine Fleischsteuer oder andere staatliche Abgaben, die Lebensmittel verteuern.",
+      "zitat": "Lebensmittel dürfen nicht durch staatliche Abgaben wie eine Fleischsteuer noch teurer gemacht werden.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "89ec25f1a3e8bfe9"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn für Beschäftigte in Werkstätten für Menschen mit Behinderung erhalten",
+      "zitat": "Behinderten in Werkstätten möchten wir durch Mittelumschichtung den Erhalt des Mindestlohns […]",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "61ad9ec5326e7475"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "bund",
+      "beschreibung": "CO₂-Preis als zentralen Hebel für Klimaschutz stärken",
+      "zitat": "So stärken wir den CO₂-Preis als einen zentralen Hebel für mehr Klimaschutz in Deutschland und Europa.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "574c4cf2c9172f7e"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Ein Klimageld soll dafür sorgen, dass niemand durch die steigenden CO₂-Preise überfordert wird.",
+      "zitat": "Wenn ab 2027 die europäische Regelung in Kraft tritt, werden wir durch geeignete Maßnahmen auf europäischer und nationaler Ebene (zum Beispiel „Klimageld“) dafür Sorge tragen, dass niemand überfordert wird.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "574a8f2d6c8ff8e9"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "bund",
+      "beschreibung": "Der Solidaritätszuschlag soll weitergeführt werden.",
+      "zitat": "Bei der Bewältigung der Generationenaufgabe Wiedervereinigung hat sich der Solidaritätszuschlag bewährt. Wir werden dieses Instrument weiterführen; es dient der Finanzierung der Transformation unseres Landes.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "3248d5aba2c367a0"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "bund",
+      "beschreibung": "Häufigere Kontrollen der Arbeitszeit und des Mindestlohns, Zoll-Personal gegen Lohnbetrug verdoppeln.",
+      "zitat": "Um Beschäftigte und ehrliche Betriebe besser zu schützen, brauchen wir häufigere Kontrollen der Arbeitszeit- und Mindestlohnregelungen, auch durch unkomplizierte Nachweise der Unternehmen per E-Mail. Das Personal beim Zoll zum Aufdecken von Lohnbetrug wollen wir verdoppeln.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "4632daf76489b733"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "Eine Herstellerabgabe auf zuckerhaltige Getränke soll Lebensmittel mit weniger Zucker lohnend machen.",
+      "zitat": "Um den Zucker-, Salz- und Fettgehalt in unseren Lebensmitteln zu reduzieren, legen wir verbindliche Ziele fest und setzen ökonomische Anreize für weniger gesundheitsschädliche Produkte – über eine Herstellerabgabe für zuckerhaltige Getränke.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "f0cb52cbe19d598c"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "bund",
+      "beschreibung": "Gerechtere Besteuerung pflanzlicher Lebensmittel",
+      "zitat": "Dazu soll auch eine gerechtere Besteuerung pflanzlicher Lebensmittel beitragen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "7912cf6d9f23c61a"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Datenschutz vereinfachen, um Datennutzung und Produktivität zu steigern",
+      "zitat": "Um das große Potenzial von Datenkollaboration für Innovation und Produktivität zu heben, muss die Umsetzung des Datenschutzes stark vereinfacht und weniger bürokratisch werden, ohne das Datenschutzniveau zu senken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1103
+      ],
+      "pruefsumme": "af6dfecb4789412f"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Förderung des ökologischen Umbaus der Agrarbetriebe, unter anderem durch Düngemittelalternativen.",
+      "zitat": "Durch eine ambitionierte Pestizidreduktionsstrategie und die Entwicklung von Düngemittelalternativen unterstützen wir die Agrarbetriebe beim ökologischen Umbau.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "c439a28cf00ffcfb"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "bund",
+      "beschreibung": "Aus dem Euro-System austreten und nationale Währung wiederherstellen",
+      "zitat": "Deutschland muss aus dem Euro-System austreten",
+      "ursachen_ids": [
+        1103
+      ],
+      "pruefsumme": "541af8e82ecaba8c"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Faire Erzeugerpreise und bessere Marktstellung der Erzeuger, u. a. durch Direktvermarktung",
+      "zitat": "Wir setzen uns für faire Erzeugerpreise und eine bessere Marktstellung u.a. durch Direktvermarktung ein.",
+      "ursachen_ids": [
+        1102
+      ],
+      "pruefsumme": "7b59b70acb4d3576"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "bund",
+      "beschreibung": "Ehegattensplitting für neue Ehen durch individuelle Besteuerung mit übertragbarem Grundfreibetrag ersetzen",
+      "zitat": "In der jetzigen Form stellt das Ehegattensplitting ein Erwerbshindernis für Frauen dar und ist weder gerecht noch zeitgemäß. Deshalb wollen wir es grundlegend geschlechtergerecht reformieren, indem wir für Neuehen eine individuelle Besteuerung mit übertragbarem Grundfreibetrag einführen.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "0b6c65514d6212bb"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Zwecklose Dokumentationspflichten und Auflagen für Betriebe der Landwirtschaft abschaffen",
+      "zitat": "Zwecklose und unverhältnismäßige Dokumentationspflichten und Auflagen schaffen wir ab.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "f3ab936ea38cd8f7"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn ohne Ausnahmen, auch in Werkstätten, für Jugendliche und Langzeiterwerbslose.",
+      "zitat": "Der Mindestlohn muss ohne Ausnahmen gelten – so etwa auch für Beschäftigte in Werkstätten für Menschen mit Behinderung, für Beschäftigte unter 18 Jahren und ohne Berufsausbildung sowie für Langzeiterwerbslose.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "148d2e1511fe08d4"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "bund",
+      "beschreibung": "Bei ungelernten Personen vorrangig Erwerbsfähige qualifizieren, die bereits heute legal in Deutschland leben",
+      "zitat": "Folgende Maßnahmen werden wir in diesem Zusammenhang umsetzen: […] Bei ungelernten Personen sind in erster Linie Erwerbsfähige zu qualifizieren, die bereits heute legal in Deutschland leben.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "716cddb8016872a0"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "bund",
+      "beschreibung": "Solidaritätszuschlag für alle abschaffen",
+      "zitat": "Mehr Netto vom Brutto schaffen wir durch: […] Abschaffung des Solidaritätszuschlags für alle",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "092fdf68950a54d2"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Gegen Missbrauch von Werkverträgen und Scheinselbstständigkeit vorgehen",
+      "zitat": "Gegen Scheinselbstständigkeit, etwa bei Plattformunternehmen, den Missbrauch von Werkverträgen und Schwarzarbeit wollen wir entschieden vorgehen.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "5cea4bc11aaf6ec3"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Umsatzsteuer auf 0 Prozent für Grundnahrungsmittel senken.",
+      "zitat": "Stattdessen fordern wir eine Absenkung der Mehrwertsteuer auf 0 Prozent für Grundnahrungsmittel wie Fleisch, Getreide, Milchprodukte, sowie Obst und Gemüse.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "c1af07729c3970f0"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "bund",
+      "beschreibung": "Tarifeckwerte bis zum Spitzensteuersatz verschieben",
+      "zitat": "Die korrespondierende Verschiebung von weiteren Tarifeckwerten bis hin zum Spitzensteuersatz halten wir ebenfalls für erforderlich.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "91caf2ccb87016fb"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Rest-Solidaritätszuschlag abschaffen.",
+      "zitat": "Weg mit dem Rest-Soli. Wir schaffen den restlichen Solidaritätszuschlag ab.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "26f0835500e2b0dd"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "bund",
+      "beschreibung": "Mandat der EZB um Vollbeschäftigung und nachhaltige Entwicklung erweitern.",
+      "zitat": "Das Mandat der EZB soll erweitert werden: Neben Preisstabilität soll sie auch die Ziele Vollbeschäftigung und nachhaltige wirtschaftliche Entwicklung […] verfolgen.",
+      "ursachen_ids": [
+        1103
+      ],
+      "pruefsumme": "d89825ee35dbda12"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "bund",
+      "beschreibung": "Die vorausgefüllte Einkommensteuererklärung soll zum Standard werden.",
+      "zitat": "Die vorausgefüllte Einkommensteuererklärung soll zum Standard werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1104
+      ],
+      "pruefsumme": "a0df6bd9467ae634"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Einmaliger steuerfinanzierter Inflationsausgleich für Rentner*innen, Auszubildende, Studierende und Beschäftigte.",
+      "zitat": "Rentner*innen, Auszubildende und Studierende sowie Beschäftigte, die bisher keinen Anspruch darauf hatten, sollen einen einmaligen steuerfinanzierten Inflationsausgleich bekommen.",
+      "ursachen_ids": [
+        1103
+      ],
+      "pruefsumme": "fc576631fd472acf"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "bund",
+      "beschreibung": "Grundfreibetrag bei der Einkommensteuer erhöhen",
+      "zitat": "Den Grundfreibetrag erhöhen wir.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "2447e638fe813899"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "bund",
+      "beschreibung": "Vorbeschäftigungsverbot nach der Regelaltersgrenze abschaffen.",
+      "zitat": "Vorbeschäftigungsverbot nach dem Erreichen der Regelaltersgrenze abschaffen. Damit machen wir Arbeitsverträge rechtssicher. So sorgen wir auch für mehr Flexibilität.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "6c218c5a2fe7f3cd"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "bund",
+      "beschreibung": "Keine gesonderte Steuer auf Lebensmittel wie Fleisch- oder Zuckersteuer",
+      "zitat": "Deshalb lehnen wir jede Form der gesonderten Lebensmittelbesteuerung ab, wie z. B. eine Fleisch- oder Zuckersteuer.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "bacb412796349827"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "bund",
+      "beschreibung": "Landwirte durch Fokus auf Produktivität und Innovation statt Subventionen unabhängig von staatlichen Zuwendungen machen",
+      "zitat": "Durch den Fokus auf Produktivitätssteigerung und Innovationen statt ineffektiver Subventionen machen wir Landwirte unabhängig von staatlichen Zuwendungen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "ursachen_offen": [
+        1103
+      ],
+      "pruefsumme": "eb506d9577603c72"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "bund",
+      "beschreibung": "Arbeitszeiterfassung digital und manipulationssicher, besonders in Schwarzarbeitsbranchen",
+      "zitat": "Die Arbeitszeiterfassung muss für alle Beschäftigten unbürokratisch und digital möglich sein und im Arbeitszeitgesetz geregelt werden. In Branchen, die von Schwarzarbeit betroffen sind, muss dies manipulationssicher erfolgen.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "113535412633bb37"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "bund",
+      "beschreibung": "Vom Bund anteilig finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe gegen Wetterextreme.",
+      "zitat": "Zur Anpassung an klimabedingte Wetterextreme wollen wir eine vom Bund anteilig finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe bundesweit etablieren.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "83d34980a93b5201"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "bund",
+      "beschreibung": "Mehr Kontrollen der Finanzkontrolle Schwarzarbeit gegen Schwarzarbeit und Leistungsmissbrauch.",
+      "zitat": "Den Missbrauch von Sozialleistungen, heute etwa Bürgergeldbezug bei gleichzeitiger Schwarzarbeit, wollen wir unterbinden – insbesondere durch mehr Kontrollen durch die Finanzkontrolle Schwarzarbeit beim Zoll.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "00b4cd2b2842ba89"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "bund",
+      "beschreibung": "Einnahmen der Autobahn GmbH über die Lkw-Maut stärken",
+      "zitat": "Wir wollen den Finanzierungskreislauf Straße stärken, eigene Einnahmen für die Autobahn GmbH durch die LKW-Maut und eine Öffnung für privates Kapital, um eine auskömmliche und überjährige Planung und Finanzierung zu ermöglichen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "d326e02d79942d42"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "bund",
+      "beschreibung": "Agrarbeihilfen ab 2027 an öffentlichen Leistungen ausrichten",
+      "zitat": "Für die anstehende Neugestaltung ab 2027 gilt für uns: öffentliche Gelder für öffentliche Leistungen.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "6887246b06ddc421"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Vermögensteuer ab 25 Millionen Euro Vermögen mit 1 bis 3 Prozent Steuersatz.",
+      "zitat": "Die Vermögenssteuer wollen wir für Vermögen ab 25 Millionen Euro mit einem Steuersatz von 1 Prozent reaktivieren, der ab 100 Millionen Euro Vermögen auf 2 Prozent und ab 1 Mrd. Euro auf 3 Prozent steigt.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "af875d6c66477526"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "bund",
+      "beschreibung": "CO₂-Preis und CO₂-Zuschlag im Transportgewerbe reduzieren.",
+      "zitat": "Transportkosten senken. Wir reduzieren die übermäßige Belastung durch CO2-Preis und CO2-Zuschlag im Transportgewerbe.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "114aa9e06e373e17"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn über einen Referenzwert von 60 Prozent des Medianlohns im Gesetz verankern",
+      "zitat": "Hierfür verankern wir den Referenzwert von 60 Prozent des Medianlohns aus der EU-Mindestlohnrichtlinie in das deutsche Mindestlohngesetz.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "c71d4256e2a16b34"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "bund",
+      "beschreibung": "CO₂-Bepreisung zum Leitinstrument ausbauen und die Einnahmen zurückgeben.",
+      "zitat": "Die CO2-Bepreisung bauen wir im Instrumentenmix zum Leitinstrument aus und geben deren Einnahmen an Verbraucher und Wirtschaft zurück.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "5fc61a0579017077"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "bund",
+      "beschreibung": "Steuergutschrift für Alleinerziehende, mindestens in Höhe des heutigen Entlastungsbetrags und regelmäßig erhöht.",
+      "zitat": "Außerdem fordern wir eine Steuergutschrift, die mindestens der maximalen Wirkung des heutigen Entlastungsbetrags von 2.028 Euro im Jahr entspricht und die regelmäßig erhöht wird.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "31d794d53cb939c4"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "bund",
+      "beschreibung": "Ermäßigten Umsatzsteuersatz-Katalog vereinfachen und entbürokratisieren",
+      "zitat": "Wir wollen den Katalog der Umsätze zum ermäßigten Steuersatz vereinfachen und entbürokratisieren.",
+      "ursachen_ids": [
+        1101
+      ],
+      "pruefsumme": "688a8f018bce0549"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "bund",
+      "beschreibung": "Anspruch auf das Aufstiegs-BAföG für dreijährige schulische Fachausbildungen, ohne Sanktionen.",
+      "zitat": "Wer eine solche dreijährige Ausbildung durchläuft, soll Anspruch auf das sogenannte «Aufstiegs-BaföG» (AFBG) haben und keinerlei Sanktionen unterliegen.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "1decab97b43c3538"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "bund",
+      "beschreibung": "Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen.",
+      "zitat": "Geringqualifizierte finden leichter Schritt für Schritt zum Berufsabschluss. Deshalb werden wir Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "d3f37e1cfd233249"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Sachgrundlose Befristungen von Arbeitsverträgen sollen abgeschafft werden.",
+      "zitat": "Wir werden sachgrundlose Befristungen von Arbeitsverträgen abschaffen und die Sachgründe für Befristungen kritisch überprüfen.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "f3e1d89a7240e942"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "bund",
+      "beschreibung": "Die Überführung der Steuerklassen-Kombination III/V in das Faktorverfahren soll schnell umgesetzt werden.",
+      "zitat": "Die bereits eingeleitete Überführung der Steuerklassen-Kombination III/V in das Faktorverfahren der Steuerklasse IV wollen wir daher schnellstmöglich umsetzen.",
+      "ursachen_ids": [
+        1104
+      ],
+      "pruefsumme": "e197b3e11d9c27b7"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "bund",
+      "beschreibung": "Am gesetzlichen Mindestlohn und der Mindestlohnkommission festhalten.",
+      "zitat": "Wir stehen zum gesetzlichen Mindestlohn und einer starken, unabhängigen Mindestlohnkommission.",
+      "ursachen_ids": [
+        1105
+      ],
+      "pruefsumme": "4bbee8a4ac234948"
+    }
+  ]
+}
