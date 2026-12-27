@@ -34,7 +34,7 @@ Die Suche ist schon gemacht: Alle Programme haben dieselben Begriffe, gezählt h
    **Hebel-Checkliste:** Nennt der Auftrag eine, beantwortest du jeden Hebel – mit einer Maßnahme (`buendel` = Hebel) oder unter `hebel_nicht_gefunden`. **Gekoppelte Ursachen** (im Auftrag) nennst du immer zusammen.
 8. Gleiche Vorschläge an mehreren Stellen: einmal erfassen, die aussagekräftigste Stelle zitieren.
 9. **Beschreibung** höchstens 200 Zeichen, sinngemäß, ohne Parteinamen, keine Zahl, die nicht im Zitat steht.
-10. **Programmstand:** Nennt das PDF einen anderen Stand als der Auftrag (Titelseite, Fußzeile), trage ihn in `stand_im_pdf` ein.
+10. **Beschlussdatum:** Der Auftrag nennt, wann das Programm beschlossen wurde. Nennt das PDF ein anderes **Beschlussdatum** (Titelseite, Impressum, Schlussteil), trage es in `stand_im_pdf` ein. Ein späterer Redaktionsstand („Stand: …“) ist keine Abweichung.
 
 ## Regeln für Zitate
 
@@ -72,7 +72,7 @@ Weitere Angaben im JSON (nur wenn zutreffend; das Skript prüft sie und gibt sie
 - `"nicht_erfasst": [{ "ursache": 909, "seiten": [35, 66], "grund": "…" }]` – Ursache ohne Maßnahme: gelesene Fundstellen (PDF-Seiten) und warum nichts passt. **Pflicht** für jede Pflichtursache des Auftrags ohne Maßnahme, sonst lehnt die Prüfung ab; für andere Ursachen ohne Maßnahme, wenn du Fundstellen gelesen hast;
 - `"neue_buendel": [{ "ursache": 905, "name": "…", "seite": 33 }]` – eigenes Instrument, das in keinem Bündel des Auftrags steht;
 - `"eigene_synonyme": [{ "begriff": "rückführ", "ursache": 905, "richtung": "…" }]` – Begriffe, die im Programm für eine Richtung stehen und in der Suche fehlen;
-- `"stand_im_pdf": "…"` – nur wenn das PDF einen anderen Stand nennt als der Auftrag;
+- `"stand_im_pdf": "…"` – nur wenn das PDF ein anderes Beschlussdatum nennt als der Auftrag (nicht bei späterem Redaktionsstand);
 - `"hebel_nicht_gefunden": [{ "ursache": 1801, "hebel": "Tempolimit", "seiten": [36, 37], "grund": "…" }]` – **Pflicht** für jeden Hebel der Checkliste ohne Maßnahme: gelesene Seiten (Kapitel, Fundstellen) und warum nichts passt.
 
 **Protokoll** (unter dem JSON, kurz): gelesene Seiten und Kapitel; „Nicht erfasst“ mit Seite und Grund für Stellen, die du gelesen und nicht aufgenommen hast (Ursachen ohne Maßnahme stehen schon in `nicht_erfasst`); Richtungen ohne Maßnahme; Seiten ohne Text, falls sie eine Rolle spielten.
