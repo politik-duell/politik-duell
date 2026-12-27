@@ -1,0 +1,57 @@
+{
+  "thema_id": 8,
+  "stand": "2026-12-23",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [801], "text": "Zu 801 gehört, wie viel Bus- und Bahnangebot in der Fläche besteht: Linien, Takt, Strecken, Rufbusse, Bedarfsverkehr, Mindestangebot, Zuständigkeit für das Angebot und die Kosten des Angebots. Nicht dazu: Zustand von Gleisen und Anlagen (802), Fahrpersonal (803), Ticketpreise (804), Straßen und Autoverkehr (12, 15). Abgrenzung zu 24: Daseinsvorsorge im ländlichen Raum allgemein gehört zu 24, nur der Fahrplan zu 801. Klimaschutz als Begründung zählt zu 45." },
+    { "nr": 2, "ursachen": [801, 803], "text": "Autonome oder fahrerlose Fahrzeuge zählen zu 801, wenn sie das Angebot erweitern (Linien, Rufbus), und zu 803, wenn sie Fahrpersonal ersetzen sollen. Nennt eine Maßnahme beides, gelten beide IDs. Reine Technikförderung ohne Bezug zu Angebot oder Personal wird nicht zugeordnet." },
+    { "nr": 3, "ursachen": [801, 804], "text": "Regionalisierungsmittel, Umschichtung und Zuschüsse für den Nahverkehr: Zu 801 gehört der Einsatz des Geldes für Fahrten und Takt. Zu 804 gehört der Einsatz für den Ticketpreis (Zuschuss fürs Deutschlandticket). Wirkt eine Maßnahme auf beides, etwa das Umschichten vom Ticket ins Angebot, gelten 801 und 804. Nicht dazu: Mittel für Schienennetz und Gleise (802)." },
+    { "nr": 4, "ursachen": [802], "text": "Erhalt und Modernisierung der Schieneninfrastruktur (Gleise, Weichen, Stellwerke, Eisenbahnbrücken) und Steuerung der Mittel dafür durch Bund und Netzgesellschaft. Nicht dazu: Busse (nicht von 802 erfasst), Strecken und Fahrplan (801), Personal (803), Ticketpreise (804). Straßenbrücken zählen zu 12. Trassenpreise zählen zu 802 nur als Finanzierungsfrage des Netzes." },
+    { "nr": 5, "ursachen": [803], "text": "Fehlendes Fahr- und Betriebspersonal im Bus- und Straßenbahnbetrieb: Bezahlung, Ausbildung, Quereinstieg, Anerkennung ausländischer Abschlüsse, Anwerbung, Weiterarbeit im Ruhestand, Busführerschein. Nicht dazu: Angebotsumfang (801), Ticketpreise (804). Der Pkw-Führerschein gehört zu 35. Zuwanderung allgemein ist ein Grenzfall: nur als ursachen_offen." },
+    { "nr": 6, "ursachen": [804], "text": "Preise und Finanzierung des Deutschlandtickets und ähnlicher Tickets: Monatspreis und seine Anpassung, Sozialtickets und Ermäßigungen, Jobticket, Zuschüsse von Bund und Ländern. Nicht dazu: Angebotsumfang (801), Schienenfinanzierung (802), Lohn und Personal (803). Umschichtung ins Angebot gilt zugleich für 801 (Regel 3)." }
+  ],
+  "suchbegriffe": {
+    "801": {
+      "Grundangebot festlegen (Mindestangebot, Taktgarantie)": ["mindestangebot", "grundangebot", "taktgarantie"],
+      "Angebot nach Nachfrage statt Fläche": ["nachfrageorientier", "bedarfsorientier"],
+      "Mehr Geld fürs Angebot": ["regionalisierungsmittel", "angebotsfinanzier", "umschicht"],
+      "Angebot ausbauen (mehr Linien, dichterer Takt)": ["angebotsausbau", "linienausbau", "taktverdicht", "reaktivier"],
+      "Rufbus und On-Demand": ["rufbus", "ondemand", "on-demand", "bedarfsverkehr"],
+      "Autonome Busse": ["autonom", "fahrerlos"],
+      "Angebot straffen (Linien streichen, Takt ausdünnen)": ["angebotskürz", "linienstreich", "taktausdünn"],
+      "Kosten des Angebots begrenzen": ["angebotskosten", "kostendeckungsgrad"],
+      "Zuständigkeit neu ordnen": ["aufgabenträger", "verkehrsverbund"]
+    },
+    "802": {
+      "Mehr Geld für das Schienennetz (Sanierungsfonds)": ["schienennetz", "schieneninfrastruktur", "sanierungsmittel", "infrastrukturfond", "instandhaltungsmittel"],
+      "Mittel für das Schienennetz kürzen": ["schienennetz", "schieneninfrastruktur", "mittelkürz", "investitionskürz"],
+      "Netz und Betrieb trennen": ["schienennetz", "schieneninfrastruktur", "netzgesellschaft", "entflecht"],
+      "Netz und Betrieb zusammenführen": ["schienennetz", "schieneninfrastruktur", "konzernintegr", "trennung aufheb"],
+      "Stärkere Steuerung des Schienennetzes durch den Bund": ["schienennetz", "schieneninfrastruktur", "leistungsvereinbar", "zielvereinbar", "steuerung des bundes"],
+      "Mehr Spielraum für Betreiber des Schienennetzes": ["schienennetz", "schieneninfrastruktur", "mehr spielraum", "unternehmerisch"],
+      "Trassenpreise senken": ["schienennetz", "schieneninfrastruktur", "trassenpreissenk", "trassenentgelt"]
+    },
+    "803": {
+      "Bezahlung verbessern (Tariftreue, Lohnerhöhung)": ["busfahrer", "fahrpersonal", "tariftreu", "lohnerhöh", "gehaltserhöh"],
+      "Personalkosten senken": ["busfahrer", "fahrpersonal", "personalkostensenk", "lohnmoderation"],
+      "Ausbildung und Quereinstieg beschleunigen": ["busfahrer", "fahrpersonal", "ausbildungsoffensiv", "quereinstieg", "qualifizierungsoffensiv"],
+      "Qualifikationsanforderungen halten": ["busfahrer", "fahrpersonal", "qualifikationsanforder", "ausbildungsvorgab"],
+      "Busführerschein günstiger machen": ["busfahrer", "fahrpersonal", "busführerschein", "bus-führerschein"],
+      "Ausländische Fachkräfte anwerben und anerkennen": ["busfahrer", "fahrpersonal", "fachkräfteanwerb", "berufsanerkenn", "auslandsabschl"],
+      "Zuwanderung begrenzen": ["busfahrer", "fahrpersonal", "zuwanderung begrenz", "einwanderung begrenz"],
+      "Ältere länger im Beruf halten": ["busfahrer", "fahrpersonal", "weiterarbeit", "aktivrente"],
+      "Fahrpersonal durch Technik ersetzen": ["busfahrer", "fahrpersonal", "autonom", "fahrerlos"]
+    },
+    "804": {
+      "Ticketpreis senken": ["deutschlandticket", "deutschland-ticket", "ticketpreissenk", "ticketpreis gesenkt"],
+      "Sozialticket und Ermäßigung": ["deutschlandticket", "deutschland-ticket", "sozialticket", "ermäßig"],
+      "Jobticket und Arbeitgeberbeteiligung": ["deutschlandticket", "deutschland-ticket", "jobticket", "arbeitgeberzuschuss"],
+      "Bund-Länder-Zuschuss sichern": ["deutschlandticket", "deutschland-ticket", "bundesbeteilig", "ticketzuschuss", "bundeszuschuss"],
+      "Umschichten ins Angebot": ["deutschlandticket", "deutschland-ticket", "umschicht"],
+      "Ticketpreis erhöhen oder an Kosten koppeln": ["deutschlandticket", "deutschland-ticket", "ticketerhöh", "preisindex", "preisanpass"],
+      "Ticketpreis einfrieren": ["deutschlandticket", "deutschland-ticket", "preiseinfrier", "preisstopp"],
+      "Zuschüsse kürzen": ["deutschlandticket", "deutschland-ticket", "zuschusskürz", "zuschüsse kürz"],
+      "Ticket abschaffen oder ersetzen": ["deutschlandticket", "deutschland-ticket", "ticketabschaff"]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "thema_id": 4,
+  "stand": "2026-12-23",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [401], "text": "Zu 401 gehören Mangel und Angebot an Lehrkräften: Ausbildung, Quer- und Seiteneinstieg, Bindung im Beruf, Besoldung, Unterrichtsverpflichtung, Klassengröße, Bedarfsberechnung und Schulassistenz als Entlastung. Unterrichtsausfall gehört hierher als Folge fehlender Lehrkräfte, Ansatzpunkt ist die Vertretung. Nicht dazu: Erzieherinnen und Erzieher in Kitas (Thema 17), Gebäude (402), Lernstände (403)." },
+    { "nr": 2, "ursachen": [402], "text": "Zu 402 gehören Zustand und Sanierung von Schulgebäuden sowie ihre Finanzierung: Investitionsmittel von Bund, Ländern und Kommunen, Schuldenregeln, Zuständigkeit (Kooperationsverbot), Bauverfahren, Bauvorschriften und Neubau statt Sanierung. Nicht dazu: Lehrkräfte (401). Digitale Geräte und WLAN nur als ursachen_offen." },
+    { "nr": 3, "ursachen": [403], "text": "Zu 403 gehören messbare Lernrückstände und sinkende Leistungen in Schulen (Vergleichstests, Mindeststandards, Abschlüsse) und Wege, sie aufzuholen. Sammelursache, eher Folge: nur als Ansatzpunkt für Maßnahmen. Nicht dazu: Ursachen einzelner Rückstände wie Personalmangel (401), Sprachstand vor der Einschulung (404) oder soziale Herkunft (405). Nur als ursachen_offen: Bildschirmzeit und Smartphones (Thema 33), Mobbing und Schulklima (Thema 23)." },
+    { "nr": 4, "ursachen": [404], "text": "Zu 404 gehören der Sprachstand von Kindern vor der Einschulung und das Erkennen und Fördern von Sprachförderbedarf: Sprachstandserhebungen, Förderpflicht, Vorlaufkurse, Sprach-Kitas. Herkunftssprache und Mehrsprachigkeit gehören hierher, soweit sie den Sprachstand Deutsch betreffen. Nicht dazu: Zahl der Kita-Plätze und Betreuungszeiten (Thema 17), Sprachstand nach der Einschulung (403)." },
+    { "nr": 5, "ursachen": [405], "text": "Zu 405 gehört der Zusammenhang zwischen sozialer Herkunft und Schulerfolg und die Frage, wie Schulen dies ausgleichen: Ressourcen nach Sozialindex, Schulstruktur und Übergang nach der Grundschule, Leistungsgruppen, Ganztag mit Ausgleichsziel. Ganztag gehört nur hierher, wenn der Ausgleich sozialer Herkunft Ziel ist. Nicht dazu: Einkommen und Transfers der Familien (Thema 21), Lernrückstände allgemein (403), Sprachstand (404)." }
+  ],
+  "suchbegriffe": {
+    "401": {
+      "Mehr Lehrkräfte ausbilden": ["lehrkräftemangel", "lehrermangel", "lehramtsstudi", "lehramtsausbild"],
+      "Quer- und Seiteneinstieg öffnen": ["lehrkräftemangel", "quereinst", "seiteneinst"],
+      "Lehramtsqualifikation vor Einstellung verlangen": ["lehrkräftemangel", "lehramtsbefähigung", "lehramtsqualifik"],
+      "Lehrkräfte im Beruf halten": ["lehrkräftemangel", "lehrerbesoldung", "verbeamt"],
+      "Pensionierte Lehrkräfte zurückholen": ["lehrkräftemangel", "pensionier", "ruhestand"],
+      "Unterrichtsverpflichtung erhöhen": ["unterrichtsausfall", "unterrichtsverpflicht", "lehrverpflicht", "pflichtstund"],
+      "Unterrichtsverpflichtung senken": ["unterrichtsausfall", "anrechnungsstund", "entlastungsstund"],
+      "Klassengrößen erhöhen": ["klassengröß", "klassenfrequenz"],
+      "Klassengrößen verringern": ["klassengröß", "klassenteiler"],
+      "Schulassistenz und nicht-lehrendes Personal einsetzen": ["schulassistenz", "nichtlehrend", "nicht lehrend", "nicht-lehrend"],
+      "Unterricht nur durch Lehrkräfte mit Lehramt": ["lehramtsbefähigung", "lehramtsqualifik"],
+      "Bedarfsberechnung überprüfen": ["lehrkräftemangel", "bedarfsprognos", "modellrechnung", "einstellungsbedarf"],
+      "Bedarfsberechnung beibehalten": ["lehrkräftemangel", "bedarfsprognos", "modellrechnung", "einstellungsbedarf"],
+      "Vertretungsreserve aufbauen": ["unterrichtsausfall", "vertretungsreserve", "vertretungslehr"],
+      "Stundentafel kürzen": ["unterrichtsausfall", "stundentafel", "stundenkürz"]
+    },
+    "402": {
+      "Sanierungsförderung von Bund und Ländern ausbauen": ["schulgebäude", "schulsanier", "sanierungsförder", "schulbau"],
+      "Neubau statt Sanierung": ["schulgebäude", "schulneubau", "ersatzneubau", "schulbau"],
+      "Kommunen mehr Investitionsmittel geben": ["schulgebäude", "kommunalinvest", "investitionsstau", "investitionsrückstand"],
+      "Kommunale Ausgaben begrenzen": ["schulgebäude", "haushaltskonsolid", "kommunalhaushalt"],
+      "Schuldenbremse für Investitionen lockern": ["schuldenbremse", "sondervermögen", "kreditaufnahm"],
+      "Schuldenbremse einhalten": ["schuldenbremse", "schuldenregel", "kreditaufnahm"],
+      "Kooperationsverbot aufheben": ["kooperationsverbot", "gemeinschaftsaufgab"],
+      "Länderzuständigkeit beibehalten": ["länderzuständig", "bildungshoheit"],
+      "Bauverfahren und Vergabe beschleunigen": ["bauverfahr", "vergaberecht", "baugenehmig"],
+      "Bauvorschriften und Standards beibehalten": ["bauvorschrift", "baustandard"]
+    },
+    "403": {
+      "Nachhilfe und Lernzeit ausbauen": ["lernrückstand", "nachhilfe", "lernzeit", "aufholprogramm"],
+      "Unterrichtsqualität statt Nachhilfe verbessern": ["lernrückstand", "unterrichtsqualität", "leistungsabfall"],
+      "Lehrpläne und Kernwissen verbindlicher machen": ["lernrückstand", "lehrplanreform", "kernwissen", "bildungsstandard"],
+      "Kompetenzorientierung statt Kernwissen": ["lernrückstand", "kompetenzorientier", "lehrplanreform"],
+      "Leseförderung in der Grundschule ausbauen": ["lernrückstand", "lesekompetenz", "leseförder", "lesefähigkeit"],
+      "Leistungsanforderungen erhöhen": ["lernrückstand", "leistungsanforder", "anspruchsniveau", "leistungsniveau"],
+      "Leistungsdruck verringern": ["lernrückstand", "notenverzicht", "ziffernnot", "sitzenbleib"]
+    },
+    "404": {
+      "Sprachstand bei allen Kindern verpflichtend prüfen": ["sprachstand", "sprachstandserhebung", "sprachstandstest", "sprachstandsfeststell"],
+      "Sprachstand über Kita-Beobachtung erfassen": ["sprachstand", "sprachbeobacht", "entwicklungsdokumentation"],
+      "Sprachförderung vor der Einschulung verpflichtend machen": ["sprachförderbedarf", "sprachförderpflicht", "vorlaufkurs"],
+      "Sprachförderung auf Freiwilligkeit stellen": ["sprachförderbedarf", "freiwillige sprachförder", "freiwillige sprachförderung"],
+      "Sprach-Kitas ausbauen": ["sprachförderbedarf", "sprachkita", "sprach-kita"],
+      "Herkunftssprache und Mehrsprachigkeit stärken": ["sprachförderbedarf", "herkunftssprach", "mehrsprach"],
+      "Deutsch vor Herkunftssprache fördern": ["sprachförderbedarf", "deutschkenntnis", "deutschförderung"]
+    },
+    "405": {
+      "Schulen nach Sozialindex besser ausstatten": ["soziale herkunft", "sozialindex", "startchancen", "brennpunktschul"],
+      "Längeres gemeinsames Lernen": ["soziale herkunft", "gemeinschaftsschul", "gesamtschul", "gemeinsames lernen"],
+      "Gegliedertes Schulsystem beibehalten": ["soziale herkunft", "gegliedert", "gymnasium", "realschul"],
+      "Grundschulempfehlung abschaffen": ["soziale herkunft", "grundschulempfehl", "elternwille", "elternwahl"],
+      "Grundschulempfehlung verbindlich machen": ["soziale herkunft", "grundschulempfehl", "übergangsverfahren", "verbindliche empfehlung"],
+      "Leistungsgruppen einführen": ["soziale herkunft", "leistungsgrupp", "leistungsorientier"],
+      "Heterogene Lerngruppen": ["soziale herkunft", "heterogene lerngruppe", "gemeinsames lernen"],
+      "Schwächere gezielt fördern": ["soziale herkunft", "förderstund", "leistungsschwach", "förderkurs"],
+      "Besonders Begabte fördern": ["soziale herkunft", "begabtenförder", "hochbegabt"],
+      "Ganztagsschule als Ausgleich ausbauen": ["soziale herkunft", "ganztagsschul", "ganztagsangebot", "bildungsgerechtigkeit"]
+    }
+  }
+}

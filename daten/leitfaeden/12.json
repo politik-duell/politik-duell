@@ -1,0 +1,46 @@
+{
+  "thema_id": 12,
+  "stand": "2026-12-23",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "regeln": [
+    { "nr": 1, "ursachen": [1201], "text": "Zu 1201 gehören Brücken an Bundesautobahnen: Modernisierung, Erhalt, Neubau, Finanzierung und Vollzug durch Bund bzw. Autobahn GmbH. Nicht dazu: Brücken an Bundes-, Landes- oder kommunalen Straßen (1202, 1203) und die allgemeine Bauverwaltung (1203). Grenzfall: Neubau oder Ausbau von Autobahnstrecken ohne Brückenbezug nur als ursachen_offen." },
+    { "nr": 2, "ursachen": [1202], "text": "Zu 1202 gehören Straßen und Verkehrswege in kommunaler Hand: Sanierungsstau, kommunale Finanzausstattung, Altschulden, Aufgabenkritik und Standards. Nicht dazu: Autobahnbrücken (1201) und die Umsetzung von Bauvorhaben wie Personal, Genehmigung und Vergabe (1203). Grenzfall: allgemeine kommunale Finanznot ohne Straßenbezug nur als ursachen_offen." },
+    { "nr": 3, "ursachen": [1203], "text": "Zu 1203 gehören Umsetzung und Tempo geplanter Bauvorhaben: Personal und Ausbildung in Bauverwaltungen, Genehmigungs- und Vergabeverfahren, Planung. Nicht dazu: der Sanierungsstau und die Höhe der Mittel (1202) sowie Autobahnbrücken (1201). Vergabe-Standards wie Tariftreue gehören hierher, nicht zur Mittelhöhe." },
+    { "nr": 4, "ursachen": [1204], "text": "Zu 1204 gehören Unfälle und Sicherheit von Radfahrenden: Radwege und Kreuzungen, Schutzausrüstung, Verkehrserziehung, Rücksicht im Verkehr. Nicht dazu: Unfälle von Autofahrenden und Tempo-Regeln für Autos allgemein (Autofahren, 15), Bus und Bahn (8) und Radwegeausbau als Klimamaßnahme (Klimaschutz, 45). Tempo-30-Begriffe zählen nur, wenn sie Radfahrende schützen sollen; sonst nur als ursachen_offen." },
+    { "nr": 5, "ursachen": [1201, 1203], "text": "Gemeinsame Regel für 1201 und 1203: Begriffe zur schnelleren Planung (planungsbeschleun) zählen zu 1201, wenn es um Autobahnbauwerke geht, und zu 1203, wenn es um Bauvorhaben in Land und Kommunen geht. Ist der Gegenstand nicht erkennbar, nur als ursachen_offen." }
+  ],
+  "suchbegriffe": {
+    "1201": {
+      "Mehr Geld und Fonds für Brückensanierung": ["brückensanier", "autobahnbrück", "sondervermögen infrastruktur"],
+      "Mittel begrenzen, Sparvorgaben": ["mittelkürz", "sparvorgab", "haushaltskonsolid"],
+      "Erhalt vor Neubau": ["brückenerhalt", "erhalt vor neubau", "neubau zurückstell"],
+      "Neubau und Ausbau vorziehen": ["brückenneubau", "autobahnausbau", "lückenschluss"],
+      "Planung beschleunigen, weniger Vorgaben": ["planungsbeschleun", "brückenplanung", "vorgaben abbau"],
+      "Mehr Prüfung und Beteiligung": ["umweltprüf", "beteiligungsverfahr", "verbandsklag"]
+    },
+    "1202": {
+      "Mehr Geld für kommunale Straßen": ["kommunalfinanz", "straßensanier", "kommunale straßen"],
+      "Altschulden übernehmen oder abbauen": ["altschuld", "schuldenübernahm", "kommunalschulden"],
+      "Aufgaben kritisch prüfen und abbauen": ["aufgabenkritik", "aufgabenabbau", "standardabbau"],
+      "Ausgaben begrenzen, Konsolidierung": ["ausgabenbegrenz", "konsolidierungsauflag", "haushaltssicherungskonzept"],
+      "Kommunen selbst für Schulden verantwortlich": ["schuldentragung", "kommunale selbstfinanzierung", "finanzverantwortung"],
+      "Aufgaben und Standards ausweiten": ["ausbaustandard", "qualitätsstandard", "aufgabenausweit"]
+    },
+    "1203": {
+      "Planung, Genehmigung und Bauvorhaben beschleunigen": ["planungsbeschleun", "genehmigungsbeschleun", "bauvorhaben beschleun"],
+      "Mehr Personal in Bauverwaltungen": ["bauverwaltung", "personalaufbau", "stellen schaff"],
+      "Ingenieurnachwuchs ausbilden": ["bauingenieur", "ingenieurnachwuchs", "ausbildungsplätz"],
+      "Planung an externe Büros vergeben": ["planungsbüro", "fremdvergab", "externe planung"],
+      "Vergaben an Standards binden": ["tariftreue", "vergabemindest", "vergabekontroll"],
+      "Genehmigungen gründlicher prüfen": ["genehmigungsprüf", "genehmigungsauflag", "bauaufsicht"]
+    },
+    "1204": {
+      "Getrennte, sichere Radwege und Kreuzungen": ["radweg", "radinfrastruktur", "kreuzungsumbau"],
+      "Mischverkehr statt getrennter Wege": ["mischverkehr", "fahrbahnradel", "benutzungspflicht"],
+      "Helm und Schutzausrüstung": ["fahrradhelm", "fahrrad-helm", "schutzausrüstung"],
+      "Helm freiwillig statt Pflicht": ["helmfrei", "helmverzicht", "helmpflicht ablehn"],
+      "Verkehrserziehung und Training": ["verkehrserzieh", "radfahrtraining", "fahrsicherheitstraining"],
+      "Tempo und Fahrzeugtechnik für Autos": ["tempo 30", "tempo-30", "abbiegeassist"]
+    }
+  }
+}
