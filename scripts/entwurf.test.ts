@@ -746,6 +746,8 @@ describe('Erfassungsauftrag', () => {
     const k = katalog()
     const e = { ...erfassung(), leitfaden: LEITFADEN }
     const text = auftragText(k, e, { partei_id: 1, kurzname: 'Eins', land: null, url: 'https://eins.de/p.pdf', stand: '2025-01-01' }, seiten, { textPfad: 't.txt', ergebnisPfad: 'protokoll/erfassung-Eins-Bund.txt' })
+    // Beschlussdatum, nicht der Redaktionsstand der Titelseite (sonst melden die Agenten falsche Abweichungen).
+    expect(text).toContain('https://eins.de/p.pdf (beschlossen am 2025-01-01)')
     expect(text).toMatch(/\*\*1701\*\* \(Land\)/)
     expect(text).toMatch(/\*\*R1\*\* \[1702\]/)
     expect(text).toMatch(/„Vergütung“ · „Ausbildung“/)

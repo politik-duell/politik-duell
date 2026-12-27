@@ -107,7 +107,7 @@ export function auftragText(k: Katalog, e: Pick<Erfassung, 'thema_id' | 'suchbeg
   z.push('| | |', '| --- | --- |')
   z.push(`| partei_id | ${p.partei_id} |`)
   z.push(`| land | ${p.land ? `"${p.land}"` : 'null (Bundesprogramm)'} |`)
-  z.push(`| Programm | ${p.url} (Stand ${p.stand ?? 'unbekannt'}) |`)
+  z.push(`| Programm | ${p.url} (beschlossen am ${p.stand ?? 'unbekannt'}) |`)
   z.push(`| Textdatei | \`${o.textPfad}\` (${seiten.length} PDF-Seiten${leer.length ? `; fast ohne Text: ${leer.join(', ')}` : ''}) |`)
   z.push(`| Ergebnis | \`${o.ergebnisPfad}\` – JSON und Protokoll hierhin schreiben |`)
   z.push(`| Selbstprüfung | \`npm run -s entwurf:programm-pruefen '--' ${o.ergebnisPfad}\` |`, '')
