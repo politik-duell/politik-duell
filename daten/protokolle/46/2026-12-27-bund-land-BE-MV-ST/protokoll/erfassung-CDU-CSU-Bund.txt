@@ -1,0 +1,61 @@
+{
+  "partei_id": 11,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Grundversorgung im Krankenhaus-Strukturwandel erhalten; die Planungshoheit der Länder bleibt unberührt.",
+      "ursachen_ids": [4603],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Die stationäre Versorgung mit einer flächendeckenden Grund- und Regelversorgung insbesondere im ländlichen Raum […] Ziel muss sein, einen […] kalten Strukturwandel in der Krankenhauslandschaft zu verhindern.",
+      "seite": 69
+    },
+    {
+      "beschreibung": "Krankenhausreform fortführen und Fehlsteuerungen aus der Reform korrigieren.",
+      "ursachen_ids": [4602],
+      "ursachen_offen": [4603],
+      "buendel": "Reform fortführen",
+      "zitat": "Fehlsteuerungen in Folge der Krankenhausreform werden wir korrigieren.",
+      "seite": 70
+    },
+    {
+      "beschreibung": "Standort- und Wettbewerbsbedingungen der Pharma- und Gesundheitswirtschaft verbessern, neue Produkte schneller zulassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4604],
+      "buendel": "Inlandsproduktion stärken",
+      "zitat": "Wir werden die Standort- und Wettbewerbsbedingungen verbessern und die Entwicklung neuer Produkte erleichtern, zum Beispiel durch schnellere Zulassungsverfahren.",
+      "seite": 70
+    },
+    {
+      "beschreibung": "Lieferketten auch für die Grundversorgung sichern, um Engpässe bei Arzneimitteln und Medizinprodukten abzubauen.",
+      "ursachen_ids": [4604],
+      "zitat": "Dazu müssen wir Lieferketten – auch bei der Grundversorgung – sichern.",
+      "seite": 71
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4601,
+      "seiten": [69, 70, 71],
+      "grund": "Kapitel Gesundheit (S. 69–72) enthält keine Zusage zu Investitionsmitteln der Länder; Standort- und Betriebsaussagen gehören zu 3 bzw. T27/T38."
+    },
+    {
+      "ursache": 4605,
+      "seiten": [70, 71],
+      "grund": "Kapitel Gesundheit (S. 69–72) enthält keine Zusage zu Arzneimittelpreisen, Festbeträgen, Rabatten oder Vergabe; die Pharma-Standortzusage (S. 70) ist Ursache 4 zugeordnet."
+    }
+  ],
+  "neue_buendel": []
+}
+
+--- Protokoll ---
+Gelesen: Inhaltsverzeichnis (S. 2); Kapitel „Ja zu guter Gesundheit und Pflege“ (PDF-S. 69–72) vollständig; Fundstellen S. 42 (Zivil- und Katastrophenschutz, KRITIS), S. 69–71 (Krankenhausreform, Pharma, Arzneimittel, Lieferketten); Kapitel Wirtschaft/Versorgungssicherheit (S. 19–21) und Verkehr (S. 74) nur auf Treffer für Versorgung, Reserve, Preis und Lieferkette durchsucht.
+Maßnahmen: 4603 Standorterhalt (S. 69); 4602 Reform korrigieren (S. 70, Grenzfall offen 4603, Bündel „Reform fortführen“); 4604 Standortbedingungen Pharma (S. 70, Grenzfall offen, Bündel „Inlandsproduktion stärken“); 4604 Lieferketten (S. 71).
+Nicht erfasst:
+- S. 42 „Bestandsschutz … für die Grundversorgung“ (KRITIS-Strategie allgemein, nicht auf Krankenhäuser bezogen).
+- S. 70 Notfallversorgung und Rettungsdienste (Steuerung und Versorgung, nicht Ursachen 1–5).
+- S. 70 Apothekenreform und Präsenzapotheken (Versorgung vor Ort, kein Herstellungs-, Preis- oder Standortbezug zu den Ursachen).
+- S. 70 Finanzierung GKV „mehr Effizienz beim Einsatz von Beitragsgeldern“ (T38).
+- S. 70 Pflege, Prävention, Rehabilitation (nicht zu den Ursachen).
+- S. 71 Reserveantibiotika, Impfstoffe, Kinderarzneimittel als Forschungsziele (Entwicklung, keine Herstellungs-Zusage).
+Richtungen ohne Treffer im Text: Länder-Investitionen, Fonds, Beitragsfinanzierung der Investitionen, Vorhaltevergütung, Fallpauschalen, Mengenanreize, Reform zurücknehmen, Leistungsvergütung, gemeinsame Planung mit dem Bund, Leistungsgruppen, Schließung kleiner Standorte, Trägerschaft, Herstellung in Europa, breiter Einkauf, Qualitätskontrollen, Frühwarnsystem, Arzneimittelreserve (Reserveantibiotika sind Entwicklung), Preisregeln, Festbeträge und Rabattverträge, Ausschreibung nach Lieferfähigkeit, Mehrfachvergabe, Preiswettbewerb.
+Seiten ohne Text: S. 1, 82 (nicht relevant).

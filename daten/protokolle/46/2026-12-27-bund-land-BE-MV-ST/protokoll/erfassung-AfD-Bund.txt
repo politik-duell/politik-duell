@@ -1,0 +1,56 @@
+{
+  "partei_id": 15,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Fallpauschalen im Krankenhaus vollständig abschaffen; mittelfristig Rückkehr zu Budgetvereinbarungen auf Landesebene",
+      "ursachen_ids": [4602],
+      "buendel": "Fallpauschalen abschaffen oder ergänzen",
+      "zitat": "Notwendig ist die vollständige Abschaffung der Fallpauschalen und mittelfristig die Rückkehr zu individuellen Budgetvereinbarungen zwischen den Krankenhäusern und den Spitzenverbänden der GKV auf Landesebene.",
+      "seite": 28
+    },
+    {
+      "beschreibung": "Pharmazeutische Produktion weitgehend nach Deutschland und in sichere Herkunftsländer zurückverlagern",
+      "ursachen_ids": [4604],
+      "ursachen_offen": [4605],
+      "buendel": "Inlandsproduktion stärken",
+      "zitat": "Die weitgehende, mögliche Rückverlagerung der pharmazeutischen Produktion nach Deutschland und in sichere Herkunftsländer ist ein Gebot für Versorgungssicherheit und gleichbleibende Qualität.",
+      "seite": 29
+    },
+    {
+      "beschreibung": "Arzneimittelgroßhandel zur Vorhaltung von zwei Monatsbedarfen versorgungsrelevanter Arzneimittel verpflichten",
+      "ursachen_ids": [],
+      "ursachen_offen": [4604],
+      "buendel": "Arzneimittelreserve",
+      "zitat": "Der Arzneimittelgroßhandel in Deutschland wird verpflichtet werden, mindestens die Menge der durchschnittlichen zwei Monatsbedarfe bei versorgungsrelevanten Arzneimitteln vorzuhalten.",
+      "seite": 29
+    }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4601, "seiten": [27, 28], "grund": "Krankenhaus-Kapitel gelesen: keine Aussage zu Investitionsmitteln der Länder, Bundesfonds oder Investitionen aus Beiträgen. Nur Fallvergütung und Personal genannt." },
+    { "ursache": 4603, "seiten": [27, 28, 29], "grund": "Krankenhaus-Kapitel gelesen: keine Aussage zu Planung, Standorten oder Trägerschaft der Kliniken. Treffer Privatisierung (S. 84, 89) betreffen Wasser und Bundeswehr, Grundversorgung (S. 95, 175) andere Bereiche." },
+    { "ursache": 4605, "seiten": [29], "grund": "Arzneimittel-Abschnitt gelesen: Versandhandelsverbot, Rückverlagerung und Vorhaltung genannt, aber keine Preis-, Festbetrags-, Rabatt- oder Ausschreibungsregel." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "rückverlager", "ursache": 4604, "richtung": "Inlandsproduktion stärken" },
+    { "begriff": "vorzuhalten", "ursache": 4604, "richtung": "Arzneimittelreserve" }
+  ]
+}
+
+Protokoll
+
+Gelesen: Inhaltsverzeichnis (S. 2–6); Kapitel „Soziale Marktwirtschaft und Gesundheit“ S. 25–34 (Bürgergeld-Abschnitt S. 25–26 nur als Kontext, Krankenhaus-Abschnitt S. 27–28, ambulant und stationär S. 28–29, Arzneimittel S. 29, Entbürokratisierung S. 33–34); Fundstellen S. 27, 28, 39, 84, 89, 95, 166, 175 geprüft.
+
+Erfasst: Fallpauschalen abschaffen (S. 28, Ursache 4602); Rückverlagerung der Arzneimittelproduktion (S. 29, 4604, offen 4605); Pflicht zur Vorhaltung von Arzneimitteln beim Großhandel (S. 29, offen 4604, Grenzfall: wirkt auf Engpässe, nicht auf Herstellungsprobleme selbst).
+
+Nicht erfasst:
+- S. 28: Krankenhausreform wird als „nicht geeignet“ bewertet, ohne eigene Handlungszusage (keine Rücknahme gefordert). Kein Bündel „Reform zurücknehmen“ erfasst.
+- S. 28: Personalbemessung in pflegesensitiven Bereichen und Finanzierung des Personalaufwuchses. Personal gehört zu keiner Ursache.
+- S. 28: Ambulante Versorgung (Budgetierung, Bonussysteme, Niederlassungshilfen). Ambulant, nicht Krankenhaus.
+- S. 29: Verbot des Versandhandels mit rezeptpflichtigen Medikamenten (Wettbewerb, kein Bezug zu Einkauf oder Erstattung nach Preis).
+- S. 33–34: Entbürokratisierung und Verwaltungskosten, Lagebeschreibung ohne Ursachenbezug.
+
+Richtungen ohne Maßnahme: Länder erhöhen Investitionsmittel, Bund übernimmt über Fonds, Investitionen über Krankenkassenbeiträge (4601); Vorhaltung pauschal vergüten, Mengenanreize begrenzen, Vergütung nach Leistung beibehalten (4602, Gegenposition); Planung gemeinsam mit dem Bund, Leistungsgruppen, Schließung oder Zusammenlegung kleiner Standorte, Standorterhalt, öffentliche Trägerschaft, private Träger und Wettbewerb (4603, keine Fundstelle im Krankenhausbezug); Europäische Herstellung, breiter Einkauf, Qualitätskontrollen, Frühwarnsystem (4604); Preisregeln lockern, Festbeträge und Rabattverträge, Ausschreibung nach Lieferfähigkeit, Mehrfachvergabe, Preiswettbewerb (4605).
+
+Seiten ohne Text: S. 35 (Trennseite zwischen Gesundheit und Bauen), kein Einfluss auf das Kapitel.
+Stand: PDF entspricht dem Auftrag (Riesa, 11./12. Januar 2025).

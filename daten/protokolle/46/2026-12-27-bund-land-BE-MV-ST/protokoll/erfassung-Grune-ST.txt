@@ -1,0 +1,90 @@
+{
+  "partei_id": 13,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Land fördert über ein Landesprogramm den barrierefreien Um- und Neubau von Praxen, Gesundheitszentren und Krankenhäusern.",
+      "ursachen_ids": [4601],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Mit einem Landesprogramm wollen wir den barrierefreien Um- und Neubau von Praxen, Gesundheitszentren und Krankenhäusern fördern.",
+      "seite": 80
+    },
+    {
+      "beschreibung": "Land unterstützt landesseitig finanzierte Sicherstellungszuschläge, um Krankenhausstandorte und die Versorgung zu sichern.",
+      "ursachen_ids": [4603],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Zur Sicherung der Versorgung unterstützen wir landesseitig finanzierte Sicherstellungszuschläge wie auch die Rekommunalisierung […] von Krankenhäusern.",
+      "seite": 79
+    },
+    {
+      "beschreibung": "Land unterstützt die Rekommunalisierung von Krankenhäusern, also die Rückführung in kommunale Trägerschaft.",
+      "ursachen_ids": [4603],
+      "buendel": "Öffentliche Trägerschaft",
+      "zitat": "Zur Sicherung der Versorgung unterstützen wir landesseitig finanzierte Sicherstellungszuschläge wie auch die Rekommunalisierung […] von Krankenhäusern.",
+      "seite": 79
+    },
+    {
+      "beschreibung": "Die vom Bund vorgesehene Krankenhausreform soll das Land mutig umsetzen, um die stationäre Versorgung abzusichern und ambulant zu ergänzen.",
+      "ursachen_ids": [4603],
+      "buendel": "Planung gemeinsam mit dem Bund",
+      "zitat": "Dabei wollen wir als Land die vom Bund vorgesehene Krankenhausreform mutig und weitsichtig umsetzen, um die stationäre Versorgung fachlich hochwertig und erreichbar abzusichern.",
+      "seite": 80
+    },
+    {
+      "beschreibung": "Das Modell hebammengeleiteter Kreißsäle soll landesweit etabliert werden, damit Gebärende es wählen können.",
+      "ursachen_ids": [4603],
+      "buendel": "Leistungsgruppen ausbauen",
+      "zitat": "Das Erfolgsprojekt „hebammengeleiteter Kreißsaal“ in Halle, Dessau-Roßlau, Stendal und Wernigerode wollen wir landesweit etablieren, sodass jede Gebärende die Wahl hat, ihr Kind in einer solchen Umgebung zur Welt zu bringen.",
+      "seite": 82
+    },
+    {
+      "beschreibung": "Land will kommunale Gesundheitszentren fördern, um die wohnortnahe Versorgung zu sichern, mit Förderprogramm und Ideenwettbewerb.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "zitat": "Wir wollen kommunale Gesundheitszentren fördern, um die wohnortnahe Versorgung zu sichern.",
+      "seite": 80
+    },
+    {
+      "beschreibung": "Kommunale Gesundheitskonferenzen mit allen Akteuren vor Ort sollen gesetzlich verbindlich geregelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "zitat": "Kommunale Gesundheitskonferenzen, bei der alle Akteur*innen vor Ort beteiligt werden, wollen wir als Ausgangspunkte für eine bedarfsgerechte kommunale Gesundheitspolitik gesetzlich verbindlich regeln.",
+      "seite": 83
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4603, "name": "Förderung kommunaler Gesundheitszentren", "seite": 80 },
+    { "ursache": 4603, "name": "Regionale Gesundheitsplanung", "seite": 83 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Krankenhausreform", "ursache": 4603, "richtung": "Planung gemeinsam mit dem Bund" },
+    { "begriff": "Sicherstellungszuschl", "ursache": 4603, "richtung": "Standorte und Grundversorgung erhalten" },
+    { "begriff": "Rekommunalisier", "ursache": 4603, "richtung": "Öffentliche Trägerschaft" },
+    { "begriff": "Kreißsaal", "ursache": 4603, "richtung": "Leistungsgruppen ausbauen" }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4601, "seiten": [79], "grund": "Sicherstellungszuschläge sind Betriebsfinanzierung und Rekommunalisierung ist Trägerschaft, nicht Investitionsmittel (R1); aufgenommen unter 4603." },
+    { "ursache": 4603, "seiten": [80], "grund": "Rettungsdienst-Leitstelle (112/116 117) und Ersthelfer-App betreffen Notfallsteuerung, nicht Krankenhausplanung (R3 schließt Notaufnahmen aus)." },
+    { "ursache": 4603, "seiten": [81], "grund": "Opt-out-Verträge und Anreize für Fachärzt*innen betreffen Arztbindung und ambulante Versorgung, nicht Krankenhausstandorte, Investitionen oder Planung." },
+    { "ursache": 4603, "seiten": [81], "grund": "Hitzeschutzkonzepte für Krankenhäuser sind Gesundheitsförderung im Klimaschutz, kein Bezug zu Planung oder Investitionen." },
+    { "ursache": 4603, "seiten": [83, 84], "grund": "Stärkung regionaler und gemeinnütziger Träger im Pflege- und Gesundheitsbereich; kein Krankenhausbezug erkennbar (Grenzfall, nicht aufgenommen)." },
+    { "ursache": 4603, "seiten": [84], "grund": "Landeszentrum für Telemedizin: Digitalisierung und Vernetzung, keine Standort-, Planungs- oder Investitionsmaßnahme." }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (PDF S. 2–5); Kapitel 4.3 „Gesundes Sachsen-Anhalt“ vollständig (S. 79–84, Krankenhaus-, Geburtshilfe-, Notfall-, Gesundheitsförderungs- und Strukturabschnitte); Fundstellen S. 17, 52, 80, 84, 89, 98 gelesen. Kapitel 4.6 Pflege nur auf Stichworte Krankenhaus/Klinik geprüft, ohne Treffer zu Krankenhäusern. Seiten 1 und 100 ohne Text, nicht relevant. Stand: Titel „Wahlprogramm zur Landtagswahl 2026“, beschlossen am 9. Mai 2026 (wie Auftrag).
+
+Gleichartige Stellen (nicht eigens erfasst):
+- Barrierefreiheit von Praxen und Kliniken durch ausgeweitete Förderungen (S. 52): gleicher Hebel wie Landesprogramm S. 80, dort erfasst.
+- Kommunale MVZ-Förderung „unabhängig von privaten Investoren“ (S. 80): gleicher Hebel wie Rekommunalisierung (öffentliche Trägerschaft), dort erfasst; ambulant.
+- Sicherung der ambulanten und stationären Geburtshilfe und Kinderheilkunde (S. 79–80): nur Ziel („gilt es zu sichern“), keine Handlung, daher nicht eigens erfasst.
+
+Nicht erfasst (Grund siehe JSON): Leitstelle Rettungsdienst, Opt-out, Fachärzte, Hitzeschutz, gemeinnützige Träger, Telemedizin, Pflegeplätze (S. 83, Pflege ohne Krankenhausbezug).
+
+Grenzfälle: Gesundheitszentren, Gesundheitskonferenzen (ambulant bzw. regional; ursachen_offen 4603). Hebammengeleiteter Kreißsaal als Angebot (Bündel Leistungsgruppen ausbauen). Rekommunalisierung unter öffentlicher Trägerschaft.
+
+Neue Bündel (Richtungen aus dem Auftrag, im Leitfaden noch nicht bei den Ursachen geführt; Koordination bitte ergänzen): „Länder erhöhen Investitionsmittel“ (4601); „Standorte und Grundversorgung erhalten“, „Öffentliche Trägerschaft“, „Planung gemeinsam mit dem Bund“, „Leistungsgruppen ausbauen“ (alle 4603).
+
+Richtungen ohne Maßnahme: 4601 „Bund übernimmt über Fonds“ (nur Transformationsfonds für Industrie-KMU, S. 89); 4601 „Investitionen über Krankenkassenbeiträge“ (nichts gefunden, S. 79–80); 4603 „Kleine Standorte schließen oder zusammenlegen“ (nichts gefunden, S. 79–82); 4603 „Private Träger und Wettbewerb“ (nichts zu privaten Krankenhausträgern; Trefferstellen S. 17 und 98 betreffen Patente und Flächen; MVZ-Aussage S. 80 siehe gleichartige Stellen).

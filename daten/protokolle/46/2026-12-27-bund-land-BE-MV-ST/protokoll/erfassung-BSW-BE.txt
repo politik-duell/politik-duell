@@ -1,0 +1,62 @@
+{
+  "partei_id": 17,
+  "land": "BE",
+  "massnahmen": [
+    {
+      "beschreibung": "Land soll den Investitionsstau bei Krankenhäusern beenden und seiner gesetzlichen Pflicht zur Investitionsfinanzierung nachkommen.",
+      "ursachen_ids": [4601],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Der Investitionsstau von mehreren hundert Millionen Euro muss beendet werden – das Land Berlin muss seiner gesetzlichen Pflicht zur Investitionsfinanzierung nachkommen.",
+      "seite": 21
+    },
+    {
+      "beschreibung": "Krankenhausreform des Bundes so umsetzen, dass notwendige Standorte nicht schließen; Land wirkt dafür auf Bundesebene mit.",
+      "ursachen_ids": [4603],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Wir werden uns dafür einsetzen, dass das Land Berlin seinen Beitrag auf Bundesebene dafür leistet, dass die Krankenhausreform zu einer Verbesserung der örtlichen Gesundheitsversorgung führt und nicht zu planlosen und politisch motivierten Krankhausschließungen notwendiger Standorte, um Finanzierungslöcher zu stopfen.",
+      "seite": 21
+    },
+    {
+      "beschreibung": "Gemeinwohlorientierte Krankenhausplanung unter Beteiligung der Bevölkerung.",
+      "ursachen_ids": [4603],
+      "zitat": "Das BSW Berlin fordert eine gemeinwohlorientierte Krankenhausplanung unter Einbeziehung der Bürgerinnen und Bürger.",
+      "seite": 21
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4603, "name": "Bürgerbeteiligung an der Krankenhausplanung", "seite": 21 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "krankhausschließ", "ursache": 4603, "richtung": "Standorte und Grundversorgung erhalten" }
+  ]
+}
+
+Protokoll BSW Berlin (Thema 46, Krankenhaus und Medikamente)
+
+Gelesene Seiten: S. 1–6 (Vorwort, Forderungen; kein Inhaltsverzeichnis in der Textdatei), Kapitel Gesundheitswesen S. 21–25 vollständig, Fundstellen S. 42–44 (Wirtschaft, Infrastruktur, Kriegswirtschaft), S. 63 (Finanzen). Keine Seiten ohne Text in Betracht.
+
+Neue Bündel (Hinweis der Prüfung): „Länder erhöhen Investitionsmittel“ (4601) und „Standorte und Grundversorgung erhalten“ (4603) stehen im Auftrag, im Leitfaden der Prüfung aber nicht bei diesen Ursachen. Erfasst mit dem Auftragsnamen. Zusätzlich neu: „Bürgerbeteiligung an der Krankenhausplanung“ (4603, S. 21).
+
+Hebel-Checkliste (Auftrag), ohne Maßnahme – als hebel_nicht_gefunden nicht ins JSON übernommen, weil die Prüfung für diesen Auftrag keine Hebel-Liste kennt und Einträge mit den Auftragsnamen ablehnt:
+- 4601 „Bund übernimmt über Fonds“: S. 42–43 gelesen; Sondervermögen des Bundes nur für Infrastruktur allgemein und Energie, Krankenhäuser nicht genannt.
+- 4601 „Investitionen über Krankenkassenbeiträge“: S. 21–25 gelesen; Beiträge nur für Versicherung und Bürgerversicherung, keine Krankenhausinvestitionen.
+- 4603 „Planung gemeinsam mit dem Bund“: S. 21; einziger Bundesbezug ist der Einsatz für eine Krankenhausreform ohne Schließungen, dort als Standorterhalt erfasst. Keine eigene Planungszusage gemeinsam mit dem Bund.
+- 4603 „Leistungsgruppen ausbauen“: S. 21, 23; nicht genannt. S. 23 fordert nur demenzsensible Strukturen, ohne Handlungszusage zum Angebot.
+- 4603 „Kleine Standorte schließen oder zusammenlegen“: S. 21; BSW lehnt Schließungen notwendiger Standorte ab.
+- 4603 „Öffentliche Trägerschaft“: S. 21, 24; Grundsatz „gehört in öffentliche oder gemeinnützige Hand“ ohne Handlungszusage. Rückführung von Ausgliederungen (S. 24) betrifft Personal.
+- 4603 „Private Träger und Wettbewerb“: S. 21, 24, 63; Ablehnung der Privatisierung nur für Landesvermögen allgemein (S. 63), nichts zu privaten Krankenhausträgern oder Wettbewerb.
+
+Weitere gleichartige Stellen: S. 21 „Die Landesförderung soll gezielt Krankenhäuser unterstützen …“ (Zielgruppe der Landesförderung, gleicher Hebel wie der Investitionsstau, nicht gesondert erfasst).
+
+Nicht erfasst:
+- S. 21: „Strukturanpassungen müssen mit einer Arbeitsplatzsicherung verbunden werden.“ – Auflage zu Strukturänderungen, kein eigenes Instrument.
+- S. 21: DRG-Umbau der Krankenhausfinanzierung – Vergütung (Ursache 2), nicht im Auftrag.
+- S. 21: „Gestaltungsspielräume für seine Krankenhausplanung“ – Forderung nach Autonomie, ohne Handlung.
+- S. 5: „Investitionen … in die ärztliche Versorgung (z. B. Krankenhäuser) müssen ausschließlich am Bedarf … orientiert sein.“ – Grundsatz im Militär-Kontext, ohne eigene Handlung.
+- S. 43: „Investitionsmittel bereitzustellen … Straßen, Brücken, Sportstätten, Schulen sowie weitere öffentliche Einrichtungen“ – allgemeine Infrastruktur, Krankenhäuser nicht genannt.
+- S. 22: Hausärzte, Primärversorgungszentren, Notaufnahmen, Terminvergabe – Ursache T1, nicht 4601/4603.
+- S. 24: Ausgegliederte Betriebe von Charité und Vivantes werden rückgeführt – Personal, nicht R1/R3.
+- S. 23: Sozialpädiatrische Zentren ausbauen – kein Krankenhausangebot im Sinne von R3, allgemeine Ausbauforderung.
+- S. 23: demenzsensible Strukturen und Entlassmanagement in Krankenhäusern – Forderung ohne Handlungszusage zum Angebot.
+- S. 44: „Mit einem eigenen Krankenhausplan soll die zivile Gesundheitsversorgung weiter abgebaut …“ – Kritik am Bund, keine Zusage des Landes.
+- S. 63: Ablehnung der Privatisierung (Landesvermögen) – kein Krankenhausbezug.
