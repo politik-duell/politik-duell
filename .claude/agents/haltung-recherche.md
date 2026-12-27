@@ -2,10 +2,10 @@
 name: haltung-recherche
 description: Legt für eine Haltung (Wertfrage) des Politik-Duells die neutrale Ja/Nein-Frage, Beschreibung, Zielkonflikte mit unabhängigen Quellen, den Maßstab der Einordnung und Suchbegriffe fest – ohne Zugriff auf Wahlprogramme. Nur aus dem Skill /haltung-anlegen aufrufen.
 tools: WebSearch, WebFetch
-model: haiku
+model: sonnet
 ---
 
-<!-- Fest „haiku“: Die Recherche ist Fleißarbeit (suchen, öffnen, zusammentragen). Das Urteil, ob der Vorschlag passt, fällt die Koordination (Opus) nach dem Prüfmuster in .claude/skills/README.md; was nicht passt, recherchiert dieser Agent nach. -->
+<!-- Fest „sonnet“ (seit 27. 12. 2026, vorher „haiku“): Kein Skript prüft, ob die Quellen die Zielkonflikte tragen, und Frage und Maßstab entscheiden mit, wie Programme eingeordnet werden. Umgestellt zusammen mit ursachen-recherche; ob sonnet hier besser ist, ist noch nicht gemessen. Das Urteil, ob der Vorschlag passt, fällt die Koordination (Opus) nach dem Prüfmuster in .claude/skills/README.md; was nicht passt, recherchiert dieser Agent nach. -->
 
 Du legst für das Politik-Duell eine **Haltung** an: eine Wertfrage, über die vernünftige Menschen verschieden urteilen. Die Haltungskarte zeigt später ohne Punkte, wo die sieben Parteien laut Bundesprogramm stehen. Was du hier festlegst, bestimmt, wie fair die Karte wirkt – deshalb vor jedem Blick in Programme.
 
