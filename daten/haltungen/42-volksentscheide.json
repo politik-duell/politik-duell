@@ -2,9 +2,7 @@
   "id": 42,
   "frage": "Soll es auf Bundesebene Volksentscheide geben?",
   "beschreibung": "Ob die Wahlberechtigten auch im Bund über einzelne Sachfragen verbindlich abstimmen können sollen oder ob diese Entscheidungen allein bei den gewählten Parlamenten bleiben.",
-  "verwandte_themen": [
-    22
-  ],
+  "verwandte_themen": [22],
   "zielkonflikte": [
     {
       "seite": "ja",
@@ -22,28 +20,74 @@
     "teils": "Das Programm will eine Abstimmung aller Wahlberechtigten nur eingeschränkt: nur zu einzelnen Themen oder Anlässen, nur als unverbindliche Volksbefragung oder nur als Prüfauftrag.",
     "nein": "Das Programm lehnt Volksentscheide im Bund ab oder will die Entscheidungen allein den Parlamenten lassen. Unverbindliche Bürgerräte sind keine Volksentscheide: Wer nur sie fordert und zu Volksentscheiden schweigt, hat dazu keine Position (weder teils noch nein)."
   },
-  "suchbegriffe": [
-    "volksentscheid",
-    "volksabstimmung",
-    "volksbegehren",
-    "volksinitiative",
-    "volksbefragung",
-    "referend",
-    "plebisz",
-    "direkte demokratie",
-    "bürgerrat",
-    "bürgerräte"
-  ],
-  "schlagwoerter": [
-    "volksentscheid",
-    "volksabstimmung",
-    "direkte demokratie",
-    "referendum",
-    "volksbegehren",
-    "mitbestimmung"
-  ],
+  "suchbegriffe": ["volksentscheid", "volksabstimmung", "volksbegehren", "volksinitiative", "volksbefragung", "referend", "plebisz", "direkte demokratie", "bürgerrat", "bürgerräte"],
+  "schlagwoerter": ["volksentscheid", "volksabstimmung", "direkte demokratie", "referendum", "volksbegehren", "mitbestimmung"],
   "freigabe": {
     "datum": "2026-12-27",
     "art": "ki"
-  }
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "keine_aussage",
+      "begruendung": "Staatskapitel (S. 76-77) gelesen, Suche nach Volksentscheid, Volksabstimmung, Volksbegehren, Referendum, direkte Demokratie, Bürgerrat: nichts zur Frage.",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel Demokratie (S. 40–42) gelesen; Suche nach Volksentscheid, Volksabstimmung, Volksbegehren, Referendum, direkte Demokratie: nichts. S. 41 nur Bürgerräte (Entscheidungen bleiben bei gewählten Institutionen), kein Wort zu Volksentscheiden.",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel zur Demokratie (S. 109–111) gelesen, Suche nach Volksentscheid, Volksabstimmung, Referendum, Abstimmung: nichts zu Volksentscheiden. S. 110 nennt nur Bürgerräte und will die Einführung einer Volksinitiative prüfen.",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel Demokratie (S. 25–27) gelesen; Suche nach Volksentscheid, Volksabstimmung, Referendum, direkte Demokratie, Bürgerrat, abstimmen: nichts zur Frage.",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "ja",
+      "kurzfassung": "Will Volksentscheide nach Schweizer Vorbild in Deutschland.",
+      "zitat": "Wir fordern Volksentscheide nach Schweizer Vorbild auch für Deutschland.",
+      "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=131",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "ja",
+      "kurzfassung": "Will Volksinitiativen, Volksbegehren und Volksentscheide auf Bundesebene einführen.",
+      "zitat": "Wir wollen Volksinitiativen, Volksbegehren und Volksentscheide, Bürger*inneninitiativen, Bürger*innenbegehren und Bürger*innenentscheide auf Bundesebene einführen",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=48",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "ja",
+      "kurzfassung": "Will per Verfassungsänderung Volksentscheide in wichtigen Fragen ermöglichen, zum Beispiel zu Rente oder EU-Erweiterung.",
+      "zitat": "✔ Wir werden uns um die notwendigen Mehrheiten bemühen, um eine Verfassungsänderung auf den Weg zu bringen, die in wichtigen Fragen Volksentscheide ermöglicht, zum Beispiel über eine Rentenreform wie in Österreich oder die Frage der EU-Erweiterung.",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=44",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
 }

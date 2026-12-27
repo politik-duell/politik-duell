@@ -2,11 +2,7 @@
   "id": 50,
   "frage": "Soll Deutschland schon vor dem gesetzlichen Enddatum 2038 ganz aus der Kohleverstromung aussteigen?",
   "beschreibung": "Ob Deutschland die Stromerzeugung aus Kohle schon vor 2038 vollständig beenden soll oder ob es beim gesetzlichen Enddatum bleiben oder Kohle länger genutzt werden soll.",
-  "verwandte_themen": [
-    45,
-    3,
-    24
-  ],
+  "verwandte_themen": [45, 3, 24],
   "zielkonflikte": [
     {
       "seite": "ja",
@@ -29,25 +25,78 @@
     "teils": "Will nur einen Teil früher beenden (etwa ein Revier), oder nennt ein früheres Ende als Ziel oder Wunsch nur unter Bedingungen (etwa Versorgung, Strukturwandel) oder ohne es festlegen zu wollen.",
     "nein": "Will keinen früheren Ausstieg: hält am geltenden Recht fest (spätestens 2038, samt beschlossener früherer Abschaltungen im Rheinland), will Kohle länger nutzen oder das Enddatum streichen. Das gilt auch, wenn nur erwartet wird, dass der Markt früher aussteigt."
   },
-  "suchbegriffe": [
-    "kohleausstieg",
-    "kohleverstrom",
-    "kohlekraft",
-    "braunkohle",
-    "steinkohle",
-    "kohlerevier",
-    "2038"
-  ],
-  "schlagwoerter": [
-    "kohleausstieg",
-    "kohle",
-    "braunkohle",
-    "kohlekraftwerke",
-    "kohlestrom",
-    "lausitz"
-  ],
+  "suchbegriffe": ["kohleausstieg", "kohleverstrom", "kohlekraft", "braunkohle", "steinkohle", "kohlerevier", "2038"],
+  "schlagwoerter": ["kohleausstieg", "kohle", "braunkohle", "kohlekraftwerke", "kohlestrom", "lausitz"],
   "freigabe": {
     "datum": "2026-12-27",
     "art": "ki"
-  }
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "nein",
+      "kurzfassung": "Will am vereinbarten Kohleausstieg festhalten und Kohlekraftwerke erst endgültig abschalten, wenn Ersatz gebaut ist.",
+      "zitat": "Wir stehen zum Kohlekompromiss und zum vereinbarten Kohleausstieg. Auf dem Weg darf es kein weiteres endgültiges Abschalten von Kohlekraftwerken geben, solange als Ersatz keine neuen Gaskraftwerke und Kraft-Wärme-Kopplungs-Anlagen gebaut sind.",
+      "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=21",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "keine_aussage",
+      "begruendung": "Energie (S. 6–7) und Klimaschutz (S. 33) gelesen; Suche nach Kohle, Kohleausstieg, Braunkohle, 2038, fossil: keine Aussage zum Kohleausstieg (S. 33 nur allgemein: beschlossene Gesetze werden umgesetzt).",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "ja",
+      "kurzfassung": "Will alle verbliebenen Kohlekraftwerke ab 2030 nicht mehr befeuern und die Kohleförderung in Deutschland einstellen.",
+      "zitat": "Gerade damit die Kohleregionen Planungssicherheit haben und der Strukturwandel geordnet unterstützt werden kann, halten wir daran fest, alle verbliebenen Kohlekraftwerke ab 2030 nicht mehr zu befeuern und mit dem Kohleausstieg die Kohleförderung in Deutschland einzustellen.",
+      "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=43",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "nein",
+      "kurzfassung": "Lehnt ein Ende der Braunkohleförderung vor dem gesetzlichen Ausstieg bis 2038 ab.",
+      "zitat": "Eine frühere Beendigung der Braunkohleförderung vor dem gesetzlich festgelegten Ausstieg bis 2038 lehnen wir ab.",
+      "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=12",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "nein",
+      "kurzfassung": "Lehnt den geplanten Ausstieg aus der Braunkohleverstromung ab.",
+      "zitat": "Den geplanten Ausstieg aus der Braunkohleverstromung wird es mit der AfD nicht geben.",
+      "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=42",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "ja",
+      "kurzfassung": "Will den Kohleausstieg bis 2030 umsetzen.",
+      "zitat": "Der Kohleausstieg muss bis 2030 umgesetzt werden",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=34",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "keine_aussage",
+      "begruendung": "Nächstliegende Stelle (S. 9) ohne eindeutige Position: Das Zitat beschreibt nur mögliche Folgen fehlender Gaskraftwerke und fordert kein bestimmtes Datum für den Kohleausstieg.",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
 }

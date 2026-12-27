@@ -2,10 +2,7 @@
   "id": 52,
   "frage": "Soll für die Änderung des Geschlechtseintrags eine Erklärung beim Standesamt genügen?",
   "beschreibung": "Ob der Geschlechtseintrag wie bisher allein durch eine Erklärung beim Standesamt geändert werden kann oder ob dafür eine zusätzliche Prüfung nötig sein soll, etwa durch Gutachten, Gericht oder Behörde.",
-  "verwandte_themen": [
-    14,
-    19
-  ],
+  "verwandte_themen": [14, 19],
   "zielkonflikte": [
     {
       "seite": "ja",
@@ -23,25 +20,80 @@
     "teils": "Will die Erklärung im Grundsatz behalten, aber mit Bedingungen, etwa einer Prüfung bei Verdacht auf Missbrauch oder strengeren Regeln für Minderjährige; oder lässt eine Überprüfung mit offenem Ergebnis erwarten.",
     "nein": "Will, dass eine Erklärung allgemein nicht mehr genügt, etwa durch Pflicht zu Gutachten, Attest, Gerichts- oder Behördenprüfung, oder will das Selbstbestimmungsgesetz abschaffen."
   },
-  "suchbegriffe": [
-    "selbstbestimmungsgesetz",
-    "geschlechtseintrag",
-    "transsexuellengesetz",
-    "personenstand",
-    "geschlechtsidentität",
-    "geschlechtswechsel",
-    "transgeschlecht",
-    "transsexu"
-  ],
-  "schlagwoerter": [
-    "selbstbestimmungsgesetz",
-    "geschlechtseintrag",
-    "geschlechtseintrag aendern",
-    "vornamen aendern",
-    "transsexuellengesetz"
-  ],
+  "suchbegriffe": ["selbstbestimmungsgesetz", "geschlechtseintrag", "transsexuellengesetz", "personenstand", "geschlechtsidentität", "geschlechtswechsel", "transgeschlecht", "transsexu"],
+  "schlagwoerter": ["selbstbestimmungsgesetz", "geschlechtseintrag", "geschlechtseintrag aendern", "vornamen aendern", "transsexuellengesetz"],
   "freigabe": {
     "datum": "2026-12-27",
     "art": "ki"
-  }
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "nein",
+      "kurzfassung": "Will das Selbstbestimmungsgesetz abschaffen.",
+      "zitat": "Wir schaffen das Selbstbestimmungsgesetz der Ampel wieder ab.",
+      "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=9",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "ja",
+      "kurzfassung": "Will am Selbstbestimmungsgesetz festhalten und lehnt eine Rücknahme ab.",
+      "zitat": "Die SPD steht hinter dem Selbstbestimmungsgesetz und den bisherigen queerpolitischen Errungenschaften. Ein Zurück wird es mit uns nicht geben.",
+      "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=49",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "ja",
+      "kurzfassung": "Will das Selbstbestimmungsgesetz schützen und die Rechte queerer Menschen weiter stärken.",
+      "zitat": "Bereits erkämpfte Rechte wie das Selbstbestimmungsgesetz schützen wir vor Angriffen und setzen uns weiterhin für die Stärkung von Rechten queerer Menschen und ihrer Selbstbestimmung ein.",
+      "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=121",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel Offene Gesellschaft (S. 25–26, LSBTI, Queer leben, Art. 3 GG) und Frauen (S. 29) gelesen; Suche nach Selbstbestimmungsgesetz, Geschlechtseintrag, Personenstand, trans, Standesamt: nichts zum Geschlechtseintrag.",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "nein",
+      "kurzfassung": "Will das Selbstbestimmungsgesetz vollständig zurücknehmen.",
+      "zitat": "Das Selbstbestimmungsgesetz, welches am 01. November 2024 das Transsexuellengesetz von 1980 abgelöst hat, ist vollumfänglich zurückzunehmen.",
+      "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=152",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "ja",
+      "kurzfassung": "Will das Selbstbestimmungsgesetz verbessern und Regelungen zum Kriegsfall sowie Ausschlüsse etwa von Geflüchteten streichen.",
+      "zitat": "Das Selbstbestimmungsgesetz (SBGG) ist in seiner jetzigen Form mangelhaft und muss verbessert werden. Absurde Regelungen etwa mit Blick auf den Kriegsfall oder rassistische Ausschlüsse (etwa von Geflüchteten) müssen gestrichen werden",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=47",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "nein",
+      "kurzfassung": "Lehnt das Gesetz ab und will den Wechsel nur mit ärztlichem Gutachten ermöglichen.",
+      "zitat": "Wir lehnen dieses Gesetz ausdrücklich ab. Der Wechsel der Geschlechtsidentität sollte für die Wenigen, die ihn für ein zufriedenes Leben wirklich benötigen, diskriminierungsfrei mit einem ärztlichen Gutachten möglich sein.",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=34",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
 }

@@ -312,3 +312,25 @@ Phase A als KI-Entwurf, KI-Freigabe 27. 12. 2026. Die Zitate der Quellen hat ein
 | 52 | Soll für die Änderung des Geschlechtseintrags eine Erklärung beim Standesamt genügen? | [bpb.de](https://www.bpb.de/themen/gender-diversitaet/geschlechtliche-vielfalt-trans/573323/die-rechtsstellung-von-trans-personen-in-deutschland/), [beck-aktuell.de](https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/interview-selbstbestimmungsgesetz-missbrauch-liebich-jumiko-2026-06-22) |
 
 Bei 46 fehlt der Zielkonflikt „Druck auf den Haushalt“: Die gefundene Studie entstand laut Agent im Auftrag eines Interessenverbands. Die verwandten Themen von 44 und 47 hat die Koordination ergänzt, der Agent sah keinen direkten Bezug.
+
+Ergebnis (KI-Entwurf, Einordnung ohne Parteinamen, 27. 12. 2026; Seite im Bundesprogramm in Klammern):
+
+| ID | ja | teils | nein | keine Aussage |
+| --- | --- | --- | --- | --- |
+| 38 | SPD (46), Grüne (96), FDP (34), Linke (20) | – | CDU/CSU (39), AfD (32) | BSW |
+| 39 | Grüne (25), Linke (36) | – | CDU/CSU (74), FDP (42), AfD (42), BSW (29) | SPD |
+| 40 | AfD (175) | FDP (27), Linke (55), BSW (41) | SPD (49), Grüne (140) | CDU/CSU |
+| 41 | SPD (27), Grüne (85), Linke (48) | – | AfD (135) | CDU/CSU, FDP, BSW |
+| 42 | AfD (131), Linke (48), BSW (44) | – | – | CDU/CSU, SPD, Grüne, FDP |
+| 43 | Grüne (87), FDP (34) | – | AfD (32) | CDU/CSU, SPD, Linke, BSW |
+| 44 | Grüne (91) | – | AfD (31) | CDU/CSU, SPD, FDP, Linke, BSW |
+| 45 | Grüne (127), Linke (53) | – | CDU/CSU (57), AfD (111) | SPD, FDP, BSW |
+| 46 | AfD (97) | CDU/CSU (50), FDP (50) | SPD (64), Grüne (157), Linke (25) | BSW |
+| 47 | CDU/CSU (49), FDP (50) | Grüne (147) | Linke (23), BSW (8) | SPD, AfD |
+| 48 | CDU/CSU (40) | SPD (45) | Grüne (115), FDP (24), AfD (125), Linke (49), BSW (43) | – |
+| 49 | CDU/CSU (57) | – | FDP (32) | SPD, Grüne, AfD, Linke, BSW |
+| 50 | Grüne (43), Linke (34) | – | CDU/CSU (21), FDP (12), AfD (42) | SPD, BSW |
+| 51 | CDU/CSU (40) | – | Grüne (115), FDP (24), Linke (49) | SPD, AfD, BSW |
+| 52 | SPD (49), Grüne (121), Linke (47) | – | CDU/CSU (9), AfD (152), BSW (34) | FDP |
+
+In vier Zitaten (38, 45, 48, 52) blieb das Wort „Ampel“ für die Einordnung sichtbar.

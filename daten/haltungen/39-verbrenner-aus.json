@@ -2,11 +2,7 @@
   "id": 39,
   "frage": "Soll die Neuzulassung von Autos mit Verbrennungsmotor in der EU ab 2035 enden?",
   "beschreibung": "Ob in der EU ab 2035 nur noch neue Autos ohne CO2-Ausstoß am Auspuff zugelassen werden sollen oder ob auch danach neue Autos mit Verbrennungsmotor erlaubt bleiben.",
-  "verwandte_themen": [
-    15,
-    45,
-    5
-  ],
+  "verwandte_themen": [15, 45, 5],
   "zielkonflikte": [
     {
       "seite": "ja",
@@ -29,27 +25,80 @@
     "teils": "Hält an einem Enddatum grundsätzlich fest, will aber Ausnahmen (etwa für Plug-in-Hybride oder klimaneutrale Kraftstoffe), ein späteres Datum oder macht das Ende von Bedingungen oder einer Überprüfung abhängig.",
     "nein": "Will das Verbrenner-Aus abschaffen oder neue Verbrenner auch nach 2035 ohne Enddatum zulassen, auch unter Verweis auf Technologieoffenheit oder E-Fuels."
   },
-  "suchbegriffe": [
-    "verbrenner",
-    "verbrennungsmotor",
-    "e-fuel",
-    "synthetische kraftstoffe",
-    "technologieoffen",
-    "flottengrenz",
-    "flottenziel",
-    "elektromobil",
-    "e-auto"
-  ],
-  "schlagwoerter": [
-    "verbrenner-aus",
-    "verbrennerverbot",
-    "verbrenner",
-    "verbrennungsmotor",
-    "e-auto",
-    "e-fuels"
-  ],
+  "suchbegriffe": ["verbrenner", "verbrennungsmotor", "e-fuel", "synthetische kraftstoffe", "technologieoffen", "flottengrenz", "flottenziel", "elektromobil", "e-auto"],
+  "schlagwoerter": ["verbrenner-aus", "verbrennerverbot", "verbrenner", "verbrennungsmotor", "e-auto", "e-fuels"],
   "freigabe": {
     "datum": "2026-12-27",
     "art": "ki"
-  }
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "nein",
+      "kurzfassung": "Will das Verbrenner-Verbot rückgängig machen, Flottengrenzwerte überprüfen und Strafzahlungen verhindern.",
+      "zitat": "Das Verbrenner-Verbot muss rückgängig gemacht werden. Die Flottengrenzwerte müssen überprüft, Strafzahlungen verhindert werden.",
+      "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=74",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "keine_aussage",
+      "begruendung": "Nächstliegende Stelle (S. 7) ohne eindeutige Position: Es geht um Strafzahlungen und den Weg zu den CO2-Flottenzielen. Ob die Ziele das Ende neuer Verbrenner ab 2035 einschließen, sagt das Zitat nicht; deshalb bleibt ein Zweifel.",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "ja",
+      "kurzfassung": "Will ab 2035 nur noch klimaneutrale Antriebe neu zulassen und unterstützt die EU-Flottengrenzwerte.",
+      "zitat": "Wir bleiben dabei, ab 2035 nur noch klimaneutrale Antriebe neu zuzulassen. Wir unterstützen die EU-Flottengrenzwerteverordnung mit ihren Zielen für die CO₂-Reduktion für die Jahre 2025, 2030 und 2035.",
+      "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=25",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "nein",
+      "kurzfassung": "Will statt eines Verbots des Verbrennungsmotors alternative Kraftstoffe wie E-Fuels ermöglichen.",
+      "zitat": "Statt eines Verbotes des Verbrennungsmotors, ermöglichen wir alternative Kraftstoffe wie etwa E-Fuels. Denn nicht die Antriebstechnik, sondern die fossilen Kraftstoffe sind das Problem.",
+      "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=42",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "nein",
+      "kurzfassung": "Will das Verbot des Verbrennungsmotors aufheben.",
+      "zitat": "Im Verkehrssektor wird sich die AfD auf allen Ebenen dafür einsetzen, das Verbot des Verbrennungsmotors aufzuheben.",
+      "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=42",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "ja",
+      "kurzfassung": "Will am Auslaufen des Neuwagenverkaufs für Verbrenner nach geltendem EU-Recht festhalten.",
+      "zitat": "Deshalb ist die Orientierung auf E-Autos richtig. Es braucht langfristige Planungssicherheit für Verbaucher*innen und Industrie, daher halten wir am Auslaufen vom Neuwagenverkauf für Verbrenner entsprechend der gültigen EU-Richtlinie […] fest",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=36",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "nein",
+      "kurzfassung": "Will das Verbrennerverbot kippen und verschiedene Antriebe, Kraftstoffe und sparsamere Verbrenner fördern.",
+      "zitat": "Statt blind auf E-Mobilität zu setzen, wollen wir verschiedene Ansätze fördern, darunter neue Antriebstechnologien, alternative Kraftstoffe und die Entwicklung sparsamerer Verbrennermotoren. ✔ Das Verbrennerverbot wollen wir kippen.",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=29",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
 }

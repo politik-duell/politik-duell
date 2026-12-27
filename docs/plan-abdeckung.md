@@ -20,7 +20,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 - [x] 2 Spiel: Rest besser auffangen (verwandte Themen, Haltungen 17, 22, 23, 36) – Deploy der Edge Function und Seed stehen aus (Freigabe nötig)
 - [ ] 3 Löcher in vorhandenen Themen
 - [ ] 4 Neue Themen
-- [ ] 5 Neue Haltungen und Forderungen
+- [ ] 5 Neue Haltungen und Forderungen – Block 1 erledigt (Haltungen 38–52, 27. 12. 2026)
 - [ ] 6 Nachmessen
 
 ### Trefferquote
@@ -28,6 +28,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 | Datum | Eingaben mit Ergebnis | nach Häufigkeit gewichtet | Probleme | Forderungen | Haltungen |
 | --- | --- | --- | --- | --- | --- |
 | 27. 12. 2026 (Ausgang) | 137 von 311 (44 %) | 52 % | 41 % | 70 % | 38 % |
+| 27. 12. 2026 (Haltungen 17, 22, 23, 36, 38–52) | 156 von 311 (50 %) | 57 % | 41 % | 70 % | 80 % |
 
 **Grenzen der Messung:** Eingaben, Häufigkeit (1–3) und Zuordnung stammen von der KI (`docs/abdeckung/eingaben.json`); der Katalog war ihr beim Schreiben in Umrissen schon bekannt. Ob die Spiel-KI jede Eingabe wirklich so zuordnet, zeigt erst die Stichprobe mit `ki:testset`.
 
@@ -35,8 +36,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 
 - **Neue Themen:** Familie (10) · Verbraucherschutz (8) · Lärm und Luft (6) · Post und Bank (6) · Tiere und Landwirtschaft (6) · Natur und Wasser (5) · Demokratie und Medien (5) · Selbstständige (4) · Ganztag (4) · Müll (4) · Wohnungslosigkeit (3) · Überschuldung (3) · Geburtshilfe (3) · Datenschutz (3) · Justiz (2)
 - **Fehlende Ursachen in vorhandenen Themen:** Thema 2 (12) · Thema 5 (10) · Thema 1 (7) · Thema 4 (7) · Thema 26 (6) · Thema 7 (6) · Thema 40 (5) · Thema 15 (5) · Thema 42 (4) · Thema 38 (4) · Thema 6 (4) · Thema 46 (3) · Thema 41 (3) · Thema 11 (2) · Thema 28 (2) · Thema 10 (2) · Thema 14 (2) · Thema 12 (2) · Thema 3 (2) · Thema 30 (2) · Thema 9 (2) · Thema 21 (2) · Thema 24 (2) · Thema 37 (2) · Thema 39 (1) · Thema 20 (1) · Thema 31 (1) · Thema 25 (1) · Thema 43 (1) · Thema 32 (1) · Thema 29 (1)
-- **Fehlende Haltungen:** Cannabis (3) · Organspende (2) · Böllerverbot (2) · Verbrenner-Aus (2) · Rundfunkbeitrag (2) · Volksentscheide (2) · Geschlechtseintrag (2) · Überwachung (2) · Wahlalter (1) · Sterbehilfe (1) · Doppelpass (1) · Entwicklungshilfe (1) · Nahost (1) · Kohleausstieg (1) · Klimaziele (1) · Staat und Wirtschaft (1) · China (1) · Dienstpflicht (1) · Grundeinkommen (1) · Sonntagsöffnung (1) · Kopftuch (1) · Atomwaffen (1) · Gemeinsames-Lernen (1)
-- **Zurückgestellte Haltungen:** Haltung 36 (3) · Haltung 17 (1)
+- **Fehlende Haltungen:** Böllerverbot (2) · Organspende als Problem geschildert (1) · Klimaziele (1) · Staat und Wirtschaft (1) · China (1) · Grundeinkommen (1) · Sonntagsöffnung (1) · Kopftuch (1) · Atomwaffen (1) · Gemeinsames-Lernen (1) · Chatkontrolle (1)
 - **Forderungen ohne Lösungsweg:** Thema 8 (3) · Thema 2 (2) · Thema 6 (2) · Demokratie und Medien (2) · Thema 33 (1) · Thema 40 (1) · Thema 30 (1) · Tiere und Landwirtschaft (1) · Müll (1)
 
 ## Arbeitspakete (nacheinander, je Paket eigener Zweig und Pull Request)
