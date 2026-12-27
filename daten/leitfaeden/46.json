@@ -1,0 +1,171 @@
+{
+  "thema_id": 46,
+  "stand": "2026-12-27",
+  "herkunft": "Perspektivenprüfung 27. 12. 2026",
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        4601
+      ],
+      "text": "Zu 1 gehört, dass Länder die Investitionen der Krankenhäuser (Gebäude, Geräte, Umbau) nicht in dem Umfang finanzieren, den der Bedarf verlangt. Nicht dazu: Vergütung je Behandlung (2), Planung der Standorte (3), Betriebskosten und Personal (T27, T38). Grenzfall: Investitionen, die Kliniken aus Behandlungserlösen decken, nur als ursachen_offen zu 2."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        4602
+      ],
+      "text": "Zu 2 gehört, dass Krankenhäuser ihre Erlöse überwiegend je Behandlungsfall erhalten und Vorhaltung (Bereitschaft ohne Fallzahl) nicht pauschal vergütet wird. Nicht dazu: fehlende Investitionsmittel der Länder (1), Planung der Standorte (3), Kassenausgaben und Zuzahlungen (T38). Die Vorhaltevergütung der Reform ist ein eigener Vergütungsbestandteil; ihr Wirkungsbeginn ist nicht Teil der Ursache."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        4603
+      ],
+      "text": "Zu 3 gehört, dass Zahl, Größe und Angebot der Krankenhäuser in einer Region nicht zum Bedarf passen, also Planung und Investitionen je Haus. Nicht dazu: Geldmangel für Investitionen allgemein (1), Fallvergütung (2), Steuerung in Notaufnahmen und Arzttermine (T1). Die Ursache sagt nicht, ob Standorte reduziert oder erhalten werden sollen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        4604
+      ],
+      "text": "Zu 4 gehört, dass Probleme bei der Herstellung von Arzneimitteln und Wirkstoffen (etwa Qualitätsmängel, Pannen, Kontrollen) die Lieferung unterbrechen. Nicht dazu: Konzentration der Hersteller sowie Preis- und Vergabelogik (5), allgemeine Rohstoffabhängigkeit der Industrie (T44). Grenzfall: Nachfragesprünge bei einzelnen Arzneimitteln nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        4605
+      ],
+      "text": "Zu 5 gehört, dass Einkauf und Erstattung von Arzneimitteln überwiegend auf den Preis ausgerichtet sind und dadurch Auslagerung und Konzentration der Hersteller gefördert werden. Rabattverträge gehören zu 5, soweit sie Preis oder Vergabe regeln. Nicht dazu: Herstellungsprobleme selbst (4). Grenzfall: Wirkung auf einzelne Arzneimittel nur als ursachen_offen."
+    }
+  ],
+  "suchbegriffe": {
+    "4601": {
+      "Länder erhöhen Investitionsmittel": [
+        "investitionsförder",
+        "investitionsmittel",
+        "krankenhausinvestition",
+        "klinikinvestition"
+      ],
+      "Bund übernimmt über Fonds": [
+        "transformationsfonds"
+      ],
+      "Investitionen über Krankenkassenbeiträge": [
+        "monistisch",
+        "investitionskostenfinanz"
+      ]
+    },
+    "4602": {
+      "Vorhaltung pauschal vergüten": [
+        "vorhaltevergütung",
+        "vorhaltepauschale",
+        "vorhaltekosten",
+        "vorhaltefinanzier"
+      ],
+      "Fallpauschalen abschaffen oder ergänzen": [
+        "fallpauschale",
+        "drg-system",
+        "drg-vergütung"
+      ],
+      "Mengenanreize begrenzen": [
+        "mengenanreiz",
+        "mengensteuerung",
+        "mengenausweitung"
+      ],
+      "Reform fortführen": [
+        "krankenhausreform",
+        "khvvg"
+      ],
+      "Reform zurücknehmen oder verschieben": [
+        "khag",
+        "reformpause"
+      ],
+      "Vergütung nach Leistung beibehalten": [
+        "fallvergütung",
+        "leistungsvergütung"
+      ]
+    },
+    "4603": {
+      "Planung gemeinsam mit dem Bund": [
+        "krankenhausplanung",
+        "klinikplanung"
+      ],
+      "Leistungsgruppen ausbauen": [
+        "leistungsgruppe"
+      ],
+      "Kleine Standorte schließen oder zusammenlegen": [
+        "klinikschließ",
+        "krankenhausschließ",
+        "klinikfusion",
+        "kleinkrankenhaus"
+      ],
+      "Standorte und Grundversorgung erhalten": [
+        "grundversorgung",
+        "basisversorgung",
+        "krankenhauserhalt",
+        "standorterhalt"
+      ],
+      "Öffentliche Trägerschaft": [
+        "kommunalkrankenhaus",
+        "krankenhausträgerschaft"
+      ],
+      "Private Träger und Wettbewerb": [
+        "privatisier",
+        "privatklinik",
+        "klinikwettbewerb",
+        "krankenhauswettbewerb"
+      ]
+    },
+    "4604": {
+      "Inlandsproduktion stärken": [
+        "arzneimittelproduktion",
+        "wirkstoffproduktion",
+        "produktionsstandort"
+      ],
+      "Europäische Herstellung bevorzugen": [
+        "eu-produktion",
+        "eu-herstellung"
+      ],
+      "Breiter weltweit einkaufen": [
+        "bezugsquelle",
+        "lieferantenvielfalt"
+      ],
+      "Qualitätskontrollen verschärfen": [
+        "qualitätskontroll",
+        "gmp-inspektion"
+      ],
+      "Frühwarnsystem": [
+        "frühwarnsystem",
+        "lieferengpassmeldung"
+      ],
+      "Arzneimittelreserve": [
+        "arzneimittelreserve",
+        "vorratshaltung"
+      ]
+    },
+    "4605": {
+      "Preisregeln lockern": [
+        "preisbindung",
+        "festpreis",
+        "preisregel"
+      ],
+      "Festbeträge und Rabattverträge beibehalten": [
+        "festbetrag",
+        "rabattvertrag"
+      ],
+      "Ausschreibung auf Lieferfähigkeit ausrichten": [
+        "lieferfähigkeit",
+        "ausschreibungskriter",
+        "zuschlagskriter"
+      ],
+      "Mehrfachvergabe": [
+        "mehrfachvergabe",
+        "mehrpartnervertrag"
+      ],
+      "Preiswettbewerb zulassen": [
+        "preiswettbewerb",
+        "preisfreigabe"
+      ]
+    }
+  }
+}

@@ -1192,6 +1192,38 @@ Verworfen: **Treiber im Verkehr** (Güterverkehr wächst: UBA 2015 veraltet, Des
 
 Tragende Zitate: 4501, 4502 – ERK, S. 19: gestiegene Emissionen „insbesondere in den Sektoren Gebäude (+3,4 Mt CO2-Äq. bzw. +3,4 %) und Verkehr (+2,1 Mt CO2-Äq. bzw. +1,5 %)“; S. 20: Saldo aus „Verkehr (Zielüberschreitung: +60,8 Mt CO2-Äq.) und Gebäude (+23,0 Mt CO2-Äq.)“ gegenüber Energiewirtschaft (−95,5), Industrie (−65,1) und Landwirtschaft (−18,4). 4503 – UBA: 53,3 Mio. t, 8,2 % der Emissionen; Tierhaltung direkt 34,6 Mio. t (64,5 %); Methan 61,6 %, Lachgas 31,9 %. 4504 – ERK, S. 20: maßgeblich ist das Gesamtbudget 2021–2030 von 6 199 Mt CO2-Äq.; S. 29: „Feststellung einer zweimaligen Zielüberschreitung durch den Expertenrat“ als Voraussetzung für weitere Maßnahmen (§ 8 KSG).
 
+## Krankenhaus und Medikamente (46)
+
+Stand: 27. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: auf Wunsch der Betreiberin nach einem Abgleich des Katalogs mit Umfragen; Krankenhäuser und nicht lieferbare Medikamente kamen bisher in keiner Ursache vor. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv). Die beiden tragenden PDFs konnte der Agent nicht öffnen; die Koordination hat sie mit `quelle:text` gelesen und ihm die Stellen wörtlich gegeben. Nach der Rückfrage gab es eine zusätzliche Runde nur für Textkorrekturen, ohne neue Recherche.
+
+Ziel: „Menschen erreichen die medizinische Versorgung, die sie brauchen, und bekommen verordnete Medikamente, wenn sie sie brauchen.“ Praxistermine und Steuerung bleiben bei Arzttermine (1), Personal bei 27, Beiträge und Zuzahlungen bei 38.
+
+| ID | Ursache (kurz) | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 4601 | Fördermittel der Länder für Krankenhäuser 1991 bis 2017 real um rund 36 % gesunken | Land (Investitionen sind Ländersache) | Sachverständigenrat Wirtschaft, Jahresgutachten 2018/19, Kap. 8 (A) | Länder sollen mehr zahlen (eher Krankenhausseite); Bund beteiligt sich über Fonds (eher Bundesregierung); Investitionen über Kassenbeiträge (eher wettbewerbsorientiert) |
+| 4602 | Vergütung überwiegend je Behandlungsfall (74 bis 90 %) | Bund (Vergütungsrecht) | dasselbe Gutachten (A) | Fallpauschalen setzen Mengenanreize, Vorhaltung pauschal bezahlen (eher Reformbefürworter); Reform ändern oder verschieben (eher kommunal); Vergütung nach Leistung beibehalten (eher Kassenseite) |
+| 4603 | Krankenhausplanung nicht bedarfsgerecht | Land (Planungshoheit) | dasselbe Gutachten (A) | Zu viele kleine, wenig spezialisierte Häuser (eher wettbewerbsorientiert); Häuser in dünn besiedelten Gebieten sind unverzichtbar (eher regional- und versorgungsorientiert) |
+| 4604 | Fertigungsprobleme: die Hälfte der Ursachen gemeldeter Engpässe | Bund (Arzneimittelrecht, daneben EU) | Europäischer Rechnungshof, Sonderbericht 19/2025 (A) | Herstellung in Europa stärken (eher industriepolitisch); breiter einkaufen (eher marktorientiert); Frühwarnung und Vorräte (eher vorsorgeorientiert) |
+| 4605 | Einkauf überwiegend auf den Preis ausgerichtet, Hersteller konzentrieren sich | Bund (Erstattung, Rabattverträge) | derselbe Bericht (A) | Preisregeln lockern (eher Herstellerseite); Festbeträge und Rabattverträge beibehalten (eher Kassenseite) |
+
+Verworfen:
+
+- *Lange Wartezeit in der Notaufnahme, weil Betten zur Weiterverlegung fehlen:* nur die Blitzumfrage der Fachgesellschaft DGINA vom November 2023 (C; 389 Notaufnahmen, 36,5 %, nicht repräsentativ). 83 % meldeten verzögerte Verlegungen. Eine zweite Quelle aus A oder B war nicht lesbar (Notfall + Rettungsmedizin, HTTP 503) oder nicht ausgewertet (SVR Gesundheit 2018). Kandidat für eine spätere Prüfung.
+- *Fehlsteuerung in die Notaufnahme:* gehört zu Arzttermine (102).
+- *Apothekenschließungen:* kein unabhängiger Beleg für die Gründe. Die Kurzfassung einer Studie für Bayern (LGL, 2025) nennt „altersbedingte Nachfolgelücken“ als Risiko, aber nur für Bayern; nicht vollständig ausgewertet. Verbandszahlen (C) reichen allein nicht. Kandidat für später.
+- *Rabattverträge als eigene Ursache:* Auftragsgutachten beider Seiten widersprechen sich (IGES 2019 für Pro Generika, GÖG 2020 für den GKV-Spitzenverband). Maßnahmen dazu gehören zu 4605.
+- *Personalmangel in Kliniken:* Thema 27.
+
+Symptomgruppen: keine. Keine Quelle nennt eine gemeinsame Folge, etwa die Schließung einer Abteilung, für jede der Ursachen.
+
+Tragende Zitate (von der KI gelesen, noch nicht von der Betreiberin bestätigt), Seiten = `#page=N`:
+
+- 4601, S. 33: „Bis zum Jahr 2017 hat die Fördersumme real um rund 36 % abgenommen.“ Einschränkung dort: „Erst seit dem Jahr 2012 haben sich die Fördermittel real nicht weiter reduziert.“ Neuere Zahlen fehlen.
+- 4602, S. 32: „So liegt der Anteil des DRG-Erlösbudgets an der gesamten Krankenhausvergütung je nach Berechnung zwischen 74 % und 90 %“. Die Krankenhausreform führt eine Vorhaltevergütung ein; ab wann sie wirkt, ist hier nicht amtlich belegt. Vor einer menschlichen Freigabe prüfen.
+- 4603, S. 29: „Die Koexistenz von Überkapazitäten auf der aggregierten Ebene mit häufig zu geringen Investitionen auf der Ebene einzelner Einrichtungen deutet auf eine nicht bedarfsgerechte Krankenhausbedarfsplanung hin.“ Gegenstimme, S. 36: Häuser in dünn besiedelten Gebieten können „für eine flächendeckende Basisversorgung als unverzichtbar eingestuft werden“.
+- 4604, S. 30: „NCAs analysed 83 266 shortage notifications and found that manufacturing issues represented half of all root causes“ (24 EWR-Länder, 2022 bis 2023; keine Zahl nur für Deutschland).
+- 4605, S. 8: „National medicine procurement is primarily price focused and does not reward resilient supply“.
+
 ## Forschungsstand: Integration, Abschiebung, Zuzug (1. 10. 2026)
 
 Stand: 1. 10. 2026 · KI-Recherche, noch nicht von der Betreiberin bestätigt. Geprüft am 1. 10. 2026: im Volltext Foged u. a., Dustmann u. a., Gehrsitz/Ungerer, ifo; im Abstract (Verlagsseite) Couttenier u. a., Pinotti, Fasani u. a., Hines/Peri, Lange/Sommerfeld, Marie/Pinotti. Miles/Cox und die Zahlen zu den Abgeschobenen nur über [EconoFact](https://econofact.org/does-deporting-immigrants-lower-crime-evidence-from-secure-communities) (Hines/Peri); die Originalseiten (SSRN) waren nicht abrufbar.
