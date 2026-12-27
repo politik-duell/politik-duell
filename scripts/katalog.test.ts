@@ -234,6 +234,33 @@ describe('Datenkatalog: Länder und Stand der Forschung', () => {
     expect(spielbareAbdeckung(katalog).filter((a) => a.land).map((a) => a.partei_id)).toEqual([1])
   })
 
+  it('zählt ein Land erst, wenn für alle Parteien ein Programm oder „kein_programm“ eingetragen ist', () => {
+    const p = mitLaendern()
+    delete (p.inhalt as { parteien: Record<string, unknown>[] }).parteien[1].landesprogramme
+    const { katalog, fehler, warnungen } = pruefeKatalog(p, [mitLandEintrag()])
+    expect(fehler).toEqual([])
+    expect(warnungen.join('\n')).toMatch(/Sachsen-Anhalt zählt noch nicht im Spiel/)
+    expect(spielbareLandesprogramme(katalog)).toEqual([])
+    expect(spielbareAbdeckung(katalog, true).filter((a) => a.land)).toEqual([])
+    expect(spielbareMassnahmen(katalog, true).map((m) => m.id)).toEqual([1])
+    // Die Prüfung bleibt möglich, bevor das Land zählt.
+    expect(pruefEinheiten(katalog).map((e) => e.id)).toContain(5)
+  })
+
+  it('zählt ein Landesthema erst, wenn es für alle Parteien mit Programm erfasst ist', () => {
+    const p = mitLaendern()
+    ;(p.inhalt as { parteien: Record<string, unknown>[] }).parteien[1].landesprogramme = [
+      { land: 'ST', landtagswahl: '2026-09-06', url: 'https://zwei.de/st.pdf', stand: '2026-04-01', sha256: 'e'.repeat(64) },
+    ]
+    const t = mitLandEintrag()
+    const { katalog, fehler, warnungen } = pruefeKatalog(p, [t])
+    expect(fehler).toEqual([])
+    expect(warnungen.join('\n')).toMatch(/Sachsen-Anhalt, Thema \d+: zählt noch nicht im Spiel/)
+    expect(spielbareLandesprogramme(katalog)).toHaveLength(2)
+    expect(spielbareAbdeckung(katalog, true).filter((a) => a.land)).toEqual([])
+    expect(spielbareMassnahmen(katalog, true).map((m) => m.id)).toEqual([1])
+  })
+
   it('verwirft Landesprogramme früherer Wahlperioden mit Warnung', () => {
     const p = mitLaendern()
     const inhalt = p.inhalt as { laender: Record<string, unknown>[] }
@@ -483,8 +510,11 @@ describe('Datenkatalog im Repo (daten/)', () => {
   })
 
   it('seed.sql enthält alle Prüfeinheiten für die Edge Function `pruefung`', () => {
-    const sql = seedSql(katalog)
-    for (const e of pruefEinheiten(katalog)) expect(sql).toContain(`(${e.id}, ${e.thema_id})`)
+    // Einmal einlesen statt je ID den ganzen Seed durchsuchen (lief sonst in die Zeitüberschreitung).
+    const paare = new Set(seedSql(katalog).match(/\(\d+, \d+\)/g))
+    const einheiten = pruefEinheiten(katalog)
+    expect(einheiten.length).toBeGreaterThan(0)
+    expect(einheiten.map((e) => `(${e.id}, ${e.thema_id})`).filter((x) => !paare.has(x))).toEqual([])
   })
 })
 
