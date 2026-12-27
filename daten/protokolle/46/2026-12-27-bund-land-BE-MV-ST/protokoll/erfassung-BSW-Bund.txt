@@ -1,0 +1,87 @@
+{
+  "partei_id": 17,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Erhalt und bessere Integration der Krankenhäuser in der Versorgung vor Ort fordern",
+      "ursachen_ids": [
+        4603
+      ],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Wir fordern einen Erhalt und bessere Integration der Krankenhäuser in die Gesundheitsversorgung vor Ort.",
+      "seite": 27
+    },
+    {
+      "beschreibung": "Kommunale Ebene in Planung und Organisation der Versorgung stärken; Privatisierung zurückdrängen",
+      "ursachen_ids": [
+        4603
+      ],
+      "buendel": "Öffentliche Trägerschaft",
+      "zitat": "Wir wollen eine Stärkung der kommunalen Ebene in der Planung und Organisation der Gesundheits- und Pflegeversorgung. Die in den letzten Jahren verstärkte Privatisierung hat keine […] Verbesserung der Versorgung erbracht und muss zurückgedrängt werden.",
+      "seite": 26
+    },
+    {
+      "beschreibung": "Integrierte, sektorenübergreifende Versorgungskonzepte verstetigen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "zitat": "Wir fordern die Verstetigung der innovativen integrativen Versorgungskonzepte, die vor Ort bislang entwickelt wurden und eine vernetzte Versorgung über alle Akteure hinweg vorsehen.",
+      "seite": 27
+    },
+    {
+      "beschreibung": "Aktuelle Krankenhausreform ablehnen, weil sie nicht in eine Entwicklungsperspektive eingebunden ist",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4602
+      ],
+      "buendel": "Reform zurücknehmen oder verschieben",
+      "zitat": "Krankenhausschließungen und die aktuelle Krankenhausreform lehnen wir ab, da der ambulante Sektor die Versorgung nicht übernehmen kann und die Reform nicht in eine wirksame Entwicklungsperspektive eingebunden ist.",
+      "seite": 27
+    },
+    {
+      "beschreibung": "Abhängigkeit von Arzneimittelimporten verringern",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4604
+      ],
+      "buendel": "Inlandsproduktion stärken",
+      "zitat": "Importabhängigkeiten etwa bei Medikamenten wollen wir verringern.",
+      "seite": 13
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4601,
+      "seiten": [
+        16,
+        25,
+        26,
+        27
+      ],
+      "grund": "Länderinvestitionen nur als Lage beschrieben (S. 27: Länder kommen Investitionsverpflichtungen nicht nach); keine eigene Zusage zu Investitionsmitteln. S. 25 Hochschulbau und S. 16 Kommunalmittel betreffen keine Krankenhäuser."
+    },
+    {
+      "ursache": 4605,
+      "seiten": [
+        26,
+        44
+      ],
+      "grund": "Medikamentenpreise nur kritisiert (S. 26); keine Zusage zu Einkauf, Festbeträgen, Rabatten oder Vergabe. S. 44 betrifft Pharma-Kooperationen und Gremien, nicht Erstattung oder Einkauf."
+    }
+  ],
+  "neue_buendel": [
+    {
+      "ursache": 4603,
+      "name": "Sektorenübergreifende Versorgung",
+      "seite": 27
+    }
+  ]
+}
+
+Protokoll (BSW, Bund, Thema 46):
+- Gelesene Seiten: Präambel S. 2–3 (Überblick), Kapitel „Gesundheit und Pflege“ S. 26–28 vollständig, Fundstellen S. 13 (Medikamente, Wirtschaftskreisläufe), S. 15 (Investitionen Schuldenbremse), S. 16 (Infrastruktur-Garantie, Kommunalfinanzen), S. 44–45 (Pharma-Kooperation). Inhaltsverzeichnis im Programm nicht vorhanden; Kapitel über Suchbegriffe bestimmt.
+- Zu 4603: Erhalt (S. 27) und Trägerschaft (S. 26) sind verschiedene Hebel und getrennt erfasst. S. 16 „regional erreichbare Krankenhäuser … vom Staat zu gewährleisten“ gleichartig zum Erhalt, nicht zusätzlich erfasst. S. 27 „Geburtskliniken … wohnortnah“ gleichartig zum Erhalt.
+- Grenzfälle: S. 13 Importabhängigkeit bei Medikamenten (Ziel mit Hebel Inlandsproduktion, daher ursachen_offen 4604). S. 27 Reform-Ablehnung (ursachen_offen 4602). S. 27 Sektorenübergreifende Versorgung (ursachen_offen 4603, neues Bündel).
+- Nicht erfasst: S. 26–27 Bürgerversicherung, Zusatzbeiträge, Steuerfinanzierung versicherungsfremder Leistungen (Finanzierung der Kassen, nicht Ursache 1–5). S. 27 höhere Vergütung für Hausärzte (keine Krankenhausvergütung). S. 15 Investitionen in Schulen, Netze, Wohnungen aus der Schuldenbremse (keine Krankenhäuser genannt). S. 27 Pflege- und Medizinstudienplätze (andere Themen).
+- Seiten ohne Text: keine im Kapitel.

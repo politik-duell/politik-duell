@@ -1,0 +1,75 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Einheitliches, einfaches Vergütungssystem, das die Vorhaltekosten der Leistungserbringer absichert",
+      "ursachen_ids": [4602],
+      "buendel": "Vorhaltung pauschal vergüten",
+      "zitat": "Unser Ziel ist zudem ein einheitliches und einfaches Vergütungssystem, das zugleich die Vorhaltekosten der Leistungserbringer absichert.",
+      "seite": 29
+    },
+    {
+      "beschreibung": "Krankenhausreform fortführen und durch weitere Strukturreformen die Versorgung in strukturschwachen Regionen sichern",
+      "ursachen_ids": [4602],
+      "ursachen_offen": [4603],
+      "buendel": "Reform fortführen",
+      "zitat": "Wir haben eine längst überfällige Reform zur Verbesserung der Versorgungsqualität in unseren Krankenhäusern durchgesetzt […] Diesen erfolgreichen Kurs werden wir fortführen und die Versorgungssicherheit durch weitere Strukturreformen verbessern, insbesondere um die medizinische Versorgung in strukturschwachen Regionen zu sichern.",
+      "seite": 29
+    },
+    {
+      "beschreibung": "Krankenkassen sollen größere Mengen und längere Laufzeiten bei Therapien einkaufen dürfen, wenn sie in Deutschland hergestellt werden",
+      "ursachen_ids": [4604],
+      "ursachen_offen": [4605],
+      "buendel": "Inlandsproduktion stärken",
+      "zitat": "Außerdem wollen wir für eine stärkere Produktion von Arzneimitteln in Deutschland und Europa sorgen: Krankenkassen sollen zusammen mit anderen nationalen und europäischen Akteuren größere Mengen an Therapien über längere Zeiträume einkaufen dürfen, wenn diese bei uns hergestellt werden.",
+      "seite": 30
+    },
+    {
+      "beschreibung": "Die bisherigen Verbesserungen bei der Liefersicherheit von Arzneimitteln sollen schnell für alle Arzneimittel greifen",
+      "ursachen_ids": [4604],
+      "zitat": "Ferner wollen wir dafür sorgen, dass die Verbesserungen der letzten Jahre bei der Liefersicherheit von Arzneimitteln schnell für alle Arzneimittel greifen.",
+      "seite": 30
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4601,
+      "seiten": [28, 29, 30],
+      "grund": "Gesundheitskapitel gelesen; keine Zusage zu Investitionsmitteln der Länder für Krankenhäuser (Gebäude, Geräte, Umbau). Krankenhausreform nennt nur Vergütung und Versorgungsqualität."
+    },
+    {
+      "ursache": 4605,
+      "seiten": [29, 30],
+      "grund": "Keine Festbeträge, Rabatt- oder Preisregeln genannt. Einzige Vergabe-Zusage (größere Mengen, längere Laufzeit) steht als ursachen_offen."
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4604, "name": "Liefersicherheitsregeln auf alle Arzneimittel ausweiten", "seite": 30 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "liefersicherheit", "ursache": 4604, "richtung": "Liefersicherheit von Arzneimitteln verbessern" },
+    { "begriff": "engpass", "ursache": 4604, "richtung": "Lieferengpässe verringern" }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 3); Kapitel 10 „Gesundheitsversorgung in Stadt und Land“ vollständig (S. 28–30); Fundstellen S. 6, 8, 16, 29, 35, 48. Kapitel 11 Pflege (S. 31 ff.) nicht einschlägig.
+
+Fundstellen ohne Bezug: S. 6 „Produktionsstandort“ (allgemeine Wirtschaft); S. 8, 16, 35 „Privatisierung“ (Daseinsvorsorge allgemein, Infrastruktur, Bahn; keine Krankenhäuser); S. 48 „Grundversorgung“ (Schwangerschaftsabbruch).
+
+Grenzfälle:
+- S. 30 Einkauf größerer Mengen über längere Zeiträume, wenn in Deutschland hergestellt: als Inlandsproduktion (4604, Bündel) und als Vergabelogik (4605, ursachen_offen) erfasst. Die Formulierung „in Deutschland und Europa“ gehört zur selben Zusage; eine eigene Erfassung für „Europäische Herstellung bevorzugen“ gibt es nicht.
+- S. 29 „Unser Ziel ist … Vergütungssystem …“ ist als konkrete Systemzusage aufgenommen, nicht als allgemeines Ziel.
+- S. 29 „Diesen erfolgreichen Kurs werden wir fortführen …“ bezieht sich auf die Krankenhausreform; als Bündel „Reform fortführen“ (4602) und mit Strukturreform für strukturschwache Regionen (4603, ursachen_offen).
+
+Nicht erfasst (gelesen, nicht aufgenommen):
+- S. 28: „regionale Versorgungsnetze“, Digitalisierung, Prävention („setzen wir auf“): Leitbild ohne eigene Handlung zu Krankenhausstandorten.
+- S. 29: „Wir möchten die Notfallversorgung und den Rettungsdienst verstärken“, „passgenaue Zusammenarbeit vom Notfall bis zur planbaren Operation“, „Termingarantie“: keine Planung von Zahl oder Standorten der Krankenhäuser (Steuerung in Notaufnahmen gehört zu T1).
+- S. 29: „mehr Regionalisierung, bedarfsgerechte Steuerung“: Haltung ohne konkrete Maßnahme.
+- S. 30: Telepharmazie, Apotheken vor Ort, Gesundheitskioske, Psychotherapie: keine der Ursachen 4601–4605.
+
+Richtungen ohne Maßnahme: 4601 (alle drei Richtungen); 4602 Fallpauschalen abschaffen oder ergänzen, Mengenanreize begrenzen, Vergütung nach Leistung beibehalten, Reform zurücknehmen; 4603 Planung mit dem Bund, Leistungsgruppen, Schließung kleiner Standorte, öffentliche Trägerschaft, private Träger; 4604 Qualitätskontrollen verschärfen, breiter weltweit einkaufen, Arzneimittelreserve; 4605 Festbeträge und Rabattverträge, Preisregeln, Ausschreibung auf Lieferfähigkeit, Mehrfachvergabe, Preiswettbewerb.
+
+Seiten ohne Text (1, 2, 67, 68) spielten keine Rolle.

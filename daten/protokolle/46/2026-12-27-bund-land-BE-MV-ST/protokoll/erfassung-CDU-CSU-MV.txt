@@ -1,0 +1,43 @@
+{
+  "partei_id": 11,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Die Investitionsförderung der Krankenhäuser soll schrittweise auf einen Zielwert von 8 Prozent der Krankenhausumsätze steigen.", "ursachen_ids": [4601], "buendel": "Länder erhöhen Investitionsmittel", "zitat": "Die reguläre Investitionsförderung wird kontinuierlich auf einen Zielwert von 8 Prozent der Krankenhausumsätze angehoben.", "seite": 74 },
+    { "beschreibung": "Ein Landes-Härtefallfonds von 15 Millionen Euro jährlich soll finanziell angeschlagene Krankenhäuser unterstützen.", "ursachen_ids": [], "ursachen_offen": [4601], "zitat": "Zusätzlich wird ein Härtefallfonds in Höhe von 15 Millionen Euro pro Jahr eingerichtet, um finanziell angeschlagene Krankenhäuser zu unterstützen.", "seite": 74 },
+    { "beschreibung": "Zukunftsperspektive für alle Krankenhausstandorte; Erreichbarkeit der Grundversorgung und Notaufnahmen innerhalb von 30 Minuten PKW-Fahrtzeit.", "ursachen_ids": [4603], "buendel": "Standorte und Grundversorgung erhalten", "zitat": "Wir schaffen eine verlässliche Zukunftsperspektive für alle Krankenhausstandorte im Land, indem finanzielle, personelle und rechtliche Rahmenbedingungen gesichert werden. Die Erreichbarkeit der Grundversorgung sowie der stationären Notaufnahmen soll innerhalb von maximal 30 Minuten PKW-Fahrtzeit gewährleistet werden, um eine flächendeckende Versorgung sicherzustellen.", "seite": 74 },
+    { "beschreibung": "Die Krankenhausplanung soll regionale Besonderheiten sowie ambulante und sektorenverbindende Angebote stärker berücksichtigen.", "ursachen_ids": [4603], "buendel": "Planung gemeinsam mit dem Bund", "zitat": "Wir fördern […] und entwickeln die Krankenhausplanung weiter, sodass regionale Besonderheiten sowie ambulante und sektorenverbindende Versorgungsangebote stärker berücksichtigt werden.", "seite": 74 },
+    { "beschreibung": "Kooperationsanreize zwischen Krankenhäusern werden gefördert.", "ursachen_ids": [], "ursachen_offen": [4603], "zitat": "Wir fördern attraktivere Kooperationsanreize zwischen Krankenhäusern […]", "seite": 74 },
+    { "beschreibung": "Kleinere Krankenhäuser sollen sich zu regionalen Versorgungszentren weiterentwickeln.", "ursachen_ids": [], "ursachen_offen": [4603], "zitat": "Wir entwickeln bestehende Versorgungsstrukturen zu regionalen Gesundheitszentren weiter […]. Besonders kleinere Krankenhäuser sollen sich zu regionalen Versorgungszentren weiterentwickeln, präventive Angebote integrieren und mit anderen Leistungsanbietern enger vernetzt arbeiten können.", "seite": 73 },
+    { "beschreibung": "Mehr Entscheidungsspielraum der Länder bei Ausnahmen von Mindestmengen; dafür Einsatz beim Bund.", "ursachen_ids": [], "ursachen_offen": [4603], "zitat": "Um eine gute Versorgung vor Ort zu sichern, sollten die Länder bei Ausnahmeregelungen zu Mindestmengen mehr Entscheidungsspielraum erhalten. Dafür werden wir uns beim Bund einsetzen.", "seite": 74 },
+    { "beschreibung": "Stärkung der Schwerpunkt- und Universitätskliniken für komplexe und spezialisierte Behandlungen.", "ursachen_ids": [], "ursachen_offen": [4603], "zitat": "Für komplexe und spezialisierte Behandlungen braucht es leistungsfähige Kliniken mit hoher medizinischer Qualität. Wir stärken die Schwerpunkt- und Universitätskliniken im Land.", "seite": 74 }
+  ],
+  "neue_buendel": [
+    { "ursache": 4601, "name": "Härtefallfonds für Krankenhäuser", "seite": 74 },
+    { "ursache": 4603, "name": "Kooperationsanreize zwischen Krankenhäusern", "seite": 74 },
+    { "ursache": 4603, "name": "Umbau kleinerer Krankenhäuser zu Versorgungszentren", "seite": 73 },
+    { "ursache": 4603, "name": "Mindestmengen-Ausnahmen beim Bund", "seite": 74 },
+    { "ursache": 4603, "name": "Schwerpunkt- und Universitätskliniken stärken", "seite": 74 }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis S. 2–6 (Liste „Verbindlich“ S. 6); Kapitel E I „Medizinische Versorgung“ S. 71–77 vollständig; Fundstellen S. 41, 73, 74, 76, 87, 118, 135 (Index, nicht relevant). S. 1 und 139 ohne Text, außerhalb des Kapitels.
+
+Grenzfälle: Härtefallfonds (S. 74) als Investitionshilfe oder Finanzhilfe nicht eindeutig, daher ursachen_offen 4601. Planung (S. 74) ist Landesplanung ohne ausdrücklichen Bund-Bezug; Bund-Bezug nur bei Mindestmengen (eigenes Instrument). Kooperation, Umbau kleinerer Häuser, Mindestmengen und Schwerpunktkliniken als ursachen_offen 4603.
+
+Nicht erfasst:
+- S. 41: Investitionsmittel für Kommunen (Finanzausgleich), keine Krankenhäuser.
+- S. 73: Investitionszuschüsse für kommunale Versorgungszentren (ambulant), kein Krankenhaus.
+- S. 73: Einbeziehung der ambulanten Bedarfsplanung in die Krankenhausplanung (Planung, gleichartig zu S. 74, dort erfasst).
+- S. 73: ambulantes Operieren und Hybridbehandlungen (Verlagerung von Leistungen, kein Standort- oder Angebotsbezug zur Krankenhausstruktur).
+- S. 74: Geriatrie-Angebote (Versorgungsangebot ohne Standort- oder Planungsbezug).
+- S. 74: rechtliche Vorgaben abbauen für sektorenverbindende Versorgung (keine konkrete Maßnahme für Krankenhäuser).
+- S. 6: „Erhalt aller Krankenhausstandorte“ (gleichartig zu S. 74, dort die konkretere Stelle).
+- S. 76: Integrierte Notfallzentren mit Investitionsmitteln (Land-Investitionsmittel, gleichartig zu S. 74; keine eigene Krankenhausinvestition).
+- S. 75: Apotheken, Pharmastrategie, Medikamentenreserve (Medikamente, nicht Ursache 4601 oder 4603).
+- S. 77: Landesinvestitionsprogramm für Pflegeeinrichtungen (Pflege, kein Krankenhaus).
+
+Richtungen ohne Maßnahme: Bund übernimmt über Fonds; Investitionen über Krankenkassenbeiträge; Leistungsgruppen ausbauen; Kleine Standorte schließen oder zusammenlegen; Öffentliche Trägerschaft; Private Träger und Wettbewerb.
+
+Seiten ohne Text: S. 1 und 139 (Titel- und Endseite), ohne Bezug zum Kapitel.

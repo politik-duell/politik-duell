@@ -1,0 +1,82 @@
+{
+  "partei_id": 12,
+  "land": "BE",
+  "massnahmen": [
+    {
+      "beschreibung": "Neue Kinderklinik gemeinsam mit der Universitätsklinik errichten.",
+      "ursachen_ids": [4601],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Wir werden gemeinsam mit der Charité Berlin eine neue hochmoderne, barrierefreie und digitale Kinderklinik errichten.",
+      "seite": 33
+    },
+    {
+      "beschreibung": "Bundes-Sondervermögen für die Sanierung der Krankenhäuser einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4601],
+      "buendel": "Bund übernimmt über Fonds",
+      "zitat": "Das spiegelt sich auch in der Belegung des Sondervermögens des Bundes wider: […] Fünftens die Sanierung unserer Krankenhäuser",
+      "seite": 7
+    },
+    {
+      "beschreibung": "Angebote der Außenbezirks-Krankenhäuser mit den Kliniken im Berliner Umland in gemeinsamer Planung abstimmen.",
+      "ursachen_ids": [4603],
+      "buendel": "Planung gemeinsam mit dem Bund",
+      "zitat": "Besonders Außenbezirke brauchen bessere haus- und fachärztliche sowie therapeutische Angebote; die Angebote der Krankenhäuser der Außenbezirke werden wir im Rahmen der gemeinsamen Krankenhausplanung Berlin-Brandenburg mit den Kliniken im Berliner Umland abstimmen.",
+      "seite": 33
+    },
+    {
+      "beschreibung": "Krankenhausreform vorantreiben, mit Spezialisierung, Kooperation und Qualität.",
+      "ursachen_ids": [4603],
+      "neue_buendel": "Krankenhausreform vorantreiben",
+      "zitat": "Gleichzeitig treiben wir die Krankenhausreform voran. Sie setzt auf Spezialisierung, Kooperation und Qualität.",
+      "seite": 33
+    },
+    {
+      "beschreibung": "Wohnortnahe Krankenhausversorgung und Notfallstrukturen auch künftig sichern.",
+      "ursachen_ids": [4603],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Wir sichern auch künftig wohnortnahe Versorgung und Notfallstrukturen.",
+      "seite": 33
+    },
+    {
+      "beschreibung": "Landeseigene und kommunale Klinikträger stärken und ihre Zusammenarbeit ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "buendel": "Öffentliche Trägerschaft",
+      "zitat": "Wir stärken beide Träger weiter. Ihre Zusammenarbeit bauen wir aus.",
+      "seite": 33
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4601,
+      "seiten": [7, 33],
+      "grund": "Landesmittel für Investitionen mehrfach genannt (Schwerpunkt Krankenhaussanierung, Charité-Zuschuss mit Investitionshilfe) – gleichartig zur Kinderklinik, nicht eigens erfasst."
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4603, "name": "Krankenhausreform vorantreiben", "seite": 33 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Landesmittel", "ursache": 4601, "richtung": "Länder erhöhen Investitionsmittel" }
+  ]
+}
+
+Protokoll
+
+Gelesen: Inhaltsverzeichnis (S. 3–6); Kapitel „Investitionen in eine funktionierende Stadt“ (S. 7); Kapitel „Gute Gesundheitsversorgung für alle“ (S. 33–35, inkl. Krankenhausversorgung, ambulante Versorgung, Psychische Gesundheit, Pflege, Gesundheit für alle); Fundstelle S. 63 (Privatisierungsbremse). Fundstellen S. 14, 26, 37 (Wirtschaftsförderung, Straßen, Eigenbetriebe Kita) gelesen, nicht einschlägig. Seiten ohne Text (1, 2, 57, 65, 66) spielen keine Rolle.
+
+Nicht erfasst:
+- S. 33: „Auskömmliche Finanzierung“ der Kliniken (Betriebskosten, Ursache 2 außerhalb dieses Auftrags); „Auf Bundesebene kämpfen wir für gerechte Finanzierung“ (kein Fonds, Bekenntnis).
+- S. 33: Charité-Zuschuss und Investitionshilfe („erhöhen wir den staatlichen Zuschuss … helfen auch mit eigenen Mitteln bei der Finanzierung erforderlicher Investitionen“) – gleichartig zur Kinderklinik (Bündel „Länder erhöhen Investitionsmittel“), nicht eigens erfasst.
+- S. 7: „Investitionen … deutlich erhöhen“ und die Investitionsschwerpunkte insgesamt – Bekenntnis und Schwerpunktliste, nur die Krankenhaus-Belegung des Bundes-Sondervermögens ist als Grenzfall erfasst.
+- S. 33: „Wir wollen neben den landeseigenen Häusern auch bei anderen Krankenhausträgern Entlastungstarifverträge“ – Personal, nicht Ursache 4601/4603.
+- S. 33–34: Ambulante Versorgung, Bedarfsplanung KV, Notdienstpraxen, Community Health Nurses, Psychiatrie, Pflege – keine Krankenhausplanung im Sinne von 4603 bzw. Investitionen der Krankenhäuser.
+- S. 63: Privatisierungsbremse – Krankenhäuser nicht genannt.
+
+Hebel-Checkliste (ohne Maßnahme; Begründung für die Koordination, da die Prüfung die Einträge unter hebel_nicht_gefunden derzeit nicht annimmt):
+- 4601 „Investitionen über Krankenkassenbeiträge“ – S. 33: nur „auskömmliche“ und „gerechte Finanzierung“ genannt, keine Investitionsfinanzierung über Beiträge oder monistische Finanzierung.
+- 4603 „Leistungsgruppen ausbauen“ – S. 33: Leistungsgruppen nicht genannt; die Krankenhausreform („Spezialisierung, Kooperation und Qualität“) ist als neues Bündel „Krankenhausreform vorantreiben“ erfasst.
+- 4603 „Kleine Standorte schließen oder zusammenlegen“ – S. 33: keine Schließung oder Zusammenlegung; S. 33 sichert wohnortnahe Versorgung und Notfallstrukturen zu.
+- 4603 „Private Träger und Wettbewerb“ – S. 63: Privatisierungsbremse für Daseinsvorsorge-Landesunternehmen (Wasser, Strom, Fernwärme); Krankenhäuser nicht genannt, keine Aussage zur Krankenhausplanung.
+Grenzfälle (ursachen_offen): Bundes-Sondervermögen für Krankenhaussanierung (S. 7, 4601); Öffentliche Trägerschaft „stärken“ (S. 33, 4603) – hängt eher an Trägerfrage als an Planung.
