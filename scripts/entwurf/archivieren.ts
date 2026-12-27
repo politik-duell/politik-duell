@@ -4,9 +4,10 @@
 // Nicht kopiert werden Programmtexte (texte/) und Aufträge (auftraege/, enthalten lange Programmauszüge) –
 // sie sind urheberrechtlich geschützt und lassen sich aus dem Programm neu erzeugen.
 // Aufruf: npm run entwurf:archivieren -- <erfassung.json> [--name <Bezeichnung>] [--datum JJJJ-MM-TT]
-import { copyFileSync, existsSync, mkdirSync, readdirSync, statSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { ohneLokalenPfad } from '../entwurf.ts'
 import { leseErfassung } from './erfassung-datei.ts'
 
 const args = process.argv.slice(2)
@@ -34,11 +35,13 @@ if (existsSync(ziel)) {
 // Nur diese Dateien und Ordner; alles andere im Arbeitsordner bleibt draußen.
 const dateien = ['erfassung.json', 'kennungen.json', 'blind.json', 'bewertung.json', 'pr-daten.md', 'ohne-buendel.txt', 'treffer.txt']
 const ordnerListe = ['protokoll', 'staende']
+const wurzel = fileURLToPath(new URL('../../', import.meta.url))
 let groesse = 0
 let anzahl = 0
 const kopiere = (von: string, nach: string) => {
   mkdirSync(join(nach, '..'), { recursive: true })
-  copyFileSync(von, nach)
+  // Das Repository ist öffentlich: Aufträge nennen absolute Pfade und damit den Benutzernamen des Rechners.
+  writeFileSync(nach, ohneLokalenPfad(readFileSync(von, 'utf8'), wurzel))
   groesse += statSync(von).size
   anzahl++
 }
