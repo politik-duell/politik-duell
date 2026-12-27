@@ -1,0 +1,288 @@
+{
+  "thema": 11,
+  "teile": 11,
+  "loesungswege": 60,
+  "rueckfragen": 10,
+  "fortsetzungen": 0,
+  "websuchen": 281,
+  "abrufe": 129,
+  "limitabbrueche": 0,
+  "tokens": {
+    "eingabe": 814,
+    "cache_schreiben": 2194926,
+    "cache_lesen": 46695740,
+    "ausgabe": 645415
+  },
+  "nacharbeit": {
+    "eingabe": 154,
+    "cache_schreiben": 474945,
+    "cache_lesen": 12414871,
+    "ausgabe": 160004
+  },
+  "teile_einzeln": [
+    {
+      "teil": 1,
+      "runden": 1,
+      "anfragen": 0,
+      "fortsetzungen": 0,
+      "websuchen": 24,
+      "abrufe": 9,
+      "werkzeuge": 73,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 50,
+        "cache_schreiben": 163039,
+        "cache_lesen": 2328414,
+        "ausgabe": 45769
+      },
+      "nacharbeit": {
+        "eingabe": 0,
+        "cache_schreiben": 0,
+        "cache_lesen": 0,
+        "ausgabe": 0
+      },
+      "start": "2026-12-27T13:34:57.836Z",
+      "ende": "2026-12-27T13:41:03.120Z"
+    },
+    {
+      "teil": 2,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 31,
+      "abrufe": 25,
+      "werkzeuge": 128,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 90,
+        "cache_schreiben": 245864,
+        "cache_lesen": 6270969,
+        "ausgabe": 92303
+      },
+      "nacharbeit": {
+        "eingabe": 16,
+        "cache_schreiben": 38665,
+        "cache_lesen": 1618175,
+        "ausgabe": 17979
+      },
+      "start": "2026-12-27T13:34:59.075Z",
+      "ende": "2026-12-27T13:47:57.851Z"
+    },
+    {
+      "teil": 3,
+      "runden": 4,
+      "anfragen": 3,
+      "fortsetzungen": 0,
+      "websuchen": 26,
+      "abrufe": 7,
+      "werkzeuge": 111,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 114,
+        "cache_schreiben": 424949,
+        "cache_lesen": 6216968,
+        "ausgabe": 80826
+      },
+      "nacharbeit": {
+        "eingabe": 48,
+        "cache_schreiben": 286041,
+        "cache_lesen": 3591354,
+        "ausgabe": 45374
+      },
+      "start": "2026-12-27T14:04:42.789Z",
+      "ende": "2026-12-27T15:06:36.039Z"
+    },
+    {
+      "teil": 4,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 25,
+      "abrufe": 9,
+      "werkzeuge": 87,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 70,
+        "cache_schreiben": 166608,
+        "cache_lesen": 3451285,
+        "ausgabe": 62761
+      },
+      "nacharbeit": {
+        "eingabe": 22,
+        "cache_schreiben": 43576,
+        "cache_lesen": 1509723,
+        "ausgabe": 24773
+      },
+      "start": "2026-12-27T14:04:44.039Z",
+      "ende": "2026-12-27T14:15:45.019Z"
+    },
+    {
+      "teil": 5,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 30,
+      "abrufe": 17,
+      "werkzeuge": 156,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 124,
+        "cache_schreiben": 258451,
+        "cache_lesen": 8889098,
+        "ausgabe": 95521
+      },
+      "nacharbeit": {
+        "eingabe": 22,
+        "cache_schreiben": 39911,
+        "cache_lesen": 2175998,
+        "ausgabe": 29016
+      },
+      "start": "2026-12-27T14:17:53.780Z",
+      "ende": "2026-12-27T14:32:04.093Z"
+    },
+    {
+      "teil": 6,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 35,
+      "abrufe": 32,
+      "werkzeuge": 150,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 122,
+        "cache_schreiben": 235149,
+        "cache_lesen": 7867998,
+        "ausgabe": 81341
+      },
+      "nacharbeit": {
+        "eingabe": 22,
+        "cache_schreiben": 33670,
+        "cache_lesen": 2024240,
+        "ausgabe": 16384
+      },
+      "start": "2026-12-27T14:17:55.023Z",
+      "ende": "2026-12-27T14:31:15.296Z"
+    },
+    {
+      "teil": 7,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 28,
+      "abrufe": 16,
+      "werkzeuge": 97,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 82,
+        "cache_schreiben": 179512,
+        "cache_lesen": 4685361,
+        "ausgabe": 55379
+      },
+      "nacharbeit": {
+        "eingabe": 12,
+        "cache_schreiben": 15816,
+        "cache_lesen": 885411,
+        "ausgabe": 11243
+      },
+      "start": "2026-12-27T14:32:17.583Z",
+      "ende": "2026-12-27T14:43:06.214Z"
+    },
+    {
+      "teil": 8,
+      "runden": 1,
+      "anfragen": 0,
+      "fortsetzungen": 0,
+      "websuchen": 23,
+      "abrufe": 0,
+      "werkzeuge": 59,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 42,
+        "cache_schreiben": 127533,
+        "cache_lesen": 1808751,
+        "ausgabe": 24591
+      },
+      "nacharbeit": {
+        "eingabe": 0,
+        "cache_schreiben": 0,
+        "cache_lesen": 0,
+        "ausgabe": 0
+      },
+      "start": "2026-12-27T14:32:18.880Z",
+      "ende": "2026-12-27T14:35:33.336Z"
+    },
+    {
+      "teil": 9,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 22,
+      "abrufe": 5,
+      "werkzeuge": 66,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 52,
+        "cache_schreiben": 157508,
+        "cache_lesen": 2479675,
+        "ausgabe": 46722
+      },
+      "nacharbeit": {
+        "eingabe": 6,
+        "cache_schreiben": 8394,
+        "cache_lesen": 317836,
+        "ausgabe": 7409
+      },
+      "start": "2026-12-27T14:43:17.916Z",
+      "ende": "2026-12-27T14:53:13.413Z"
+    },
+    {
+      "teil": 10,
+      "runden": 2,
+      "anfragen": 1,
+      "fortsetzungen": 0,
+      "websuchen": 22,
+      "abrufe": 9,
+      "werkzeuge": 66,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 36,
+        "cache_schreiben": 145115,
+        "cache_lesen": 1654442,
+        "ausgabe": 41922
+      },
+      "nacharbeit": {
+        "eingabe": 6,
+        "cache_schreiben": 8872,
+        "cache_lesen": 292134,
+        "ausgabe": 7826
+      },
+      "start": "2026-12-27T14:43:19.081Z",
+      "ende": "2026-12-27T14:53:16.771Z"
+    },
+    {
+      "teil": 11,
+      "runden": 1,
+      "anfragen": 0,
+      "fortsetzungen": 0,
+      "websuchen": 15,
+      "abrufe": 0,
+      "werkzeuge": 37,
+      "limitabbrueche": 0,
+      "tokens": {
+        "eingabe": 32,
+        "cache_schreiben": 91198,
+        "cache_lesen": 1042779,
+        "ausgabe": 18280
+      },
+      "nacharbeit": {
+        "eingabe": 0,
+        "cache_schreiben": 0,
+        "cache_lesen": 0,
+        "ausgabe": 0
+      },
+      "start": "2026-12-27T14:55:23.749Z",
+      "ende": "2026-12-27T14:58:03.996Z"
+    }
+  ]
+}

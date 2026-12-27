@@ -80,7 +80,27 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 2,
       "begruendung": "Niedrigere Stromsteuer und Netzentgelte senken direkt die Energiekosten, die der Sachverständigenrat als Grund der Industrieschwäche nennt; allein gleichen sie den Kostenabstand aber nicht aus. Die Gegenfinanzierung ist offen.",
-      "evidenz": "belegt"
+      "evidenz": "belegt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Allein die Stromsteuersenkung für 2027 ist mit 4,98 Mrd. Euro Mindereinnahmen veranschlagt; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238142",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "wirtschaft",
+            "richtung": "vorteil",
+            "text": "Auch private Haushalte würden beim Strom entlastet: Netzentgelte machen laut Bundesnetzagentur ca. 30 Prozent der Stromkosten eines Haushalts aus.",
+            "quelle_url": "https://www.bundesnetzagentur.de/1112856",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6090,
@@ -88,7 +108,29 @@
       "wirksamkeit": 1,
       "umsetzbarkeit": 2,
       "begruendung": "Niedrigere Unternehmenssteuern können Investitionen anregen, setzen aber nicht an den vom Sachverständigenrat genannten Gründen (Energiepreise, Lohnstückkosten) an; Studien zur Wirkung sind gemischt. Die Gegenfinanzierung ist offen.",
-      "evidenz": "gemischt"
+      "evidenz": "gemischt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Die Senkung der Körperschaftsteuer auf 10 % kostet laut DIW-Schätzung voll wirksam 23,4 Mrd. Euro im Jahr; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.960813.de/bachdiw_stellungnahme_2025_06_23ba.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://dserver.bundestag.de/brd/2025/0233-25.pdf"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "nachteil",
+            "text": "Bei einer Senkung der Körperschaftsteuer auf 10 % gehen laut DIW-Schätzung zunächst rund 72 % der Entlastung an das einkommensstärkste 1 % der Bevölkerung.",
+            "quelle_url": "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.960813.de/bachdiw_stellungnahme_2025_06_23ba.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://www.aeaweb.org/doi/10.1257/aer.20240404"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6091,
@@ -96,7 +138,12 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 2,
       "begruendung": "Systematischer Abbau von Pflichten setzt an den Bürokratiekosten an; bisherige Programme haben die Kosten laut Normenkontrollrat nur langsam gesenkt. Umsetzbar im nationalen Recht.",
-      "evidenz": "gemischt"
+      "evidenz": "gemischt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6092,
@@ -104,7 +151,20 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 2,
       "begruendung": "Geringere Anrechnung von Hinzuverdienst setzt direkt an der Ursache an; das ifo/ZEW-Gutachten für das Arbeitsministerium erwartet mehr Beschäftigung. Die Reform ist Bundesrecht, Kosten und Ausgestaltung sind offen.",
-      "evidenz": "belegt"
+      "evidenz": "belegt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "In Modellvarianten von ifo und IAB mit durchgehend nur 70 Prozent Anrechnung entstehen ohne Verhaltensänderungen Mehrkosten von knapp 7 bis über 8 Milliarden Euro; andere Varianten kosten weniger.",
+            "quelle_url": "https://doku.iab.de/forschungsbericht/2026/fb1026.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6093,
@@ -112,7 +172,12 @@
       "wirksamkeit": 1,
       "umsetzbarkeit": 2,
       "begruendung": "Eine Investitionsprämie kann Investitionen vorziehen, setzt aber nicht an den vom Sachverständigenrat genannten Gründen an; Studien finden teils Mitnahmeeffekte. Umsetzbar per Bundesgesetz, Finanzierung offen.",
-      "evidenz": "gemischt"
+      "evidenz": "gemischt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6094,
@@ -120,7 +185,34 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 3,
       "begruendung": "Ein höherer Mindestlohn hebt die unteren Löhne, von denen im Osten mehr Menschen betroffen sind; Studien zur Erhöhung auf 12 Euro fanden kaum Beschäftigungsverluste. Den Abstand oberhalb des Mindestlohns schließt er nicht. Per Bundesgesetz umsetzbar.",
-      "evidenz": "belegt"
+      "evidenz": "belegt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Für die Mindestlohnverordnung von 2025 wurden 2,18 Mrd. Euro (2026) und 3,44 Mrd. Euro (2027) höhere Lohnkosten der Arbeitgeber geschätzt; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.bundesanzeiger.de/pub/publication/dxBwCWrBb2yEzAmv5S2/content/dxBwCWrBb2yEzAmv5S2/BAnz%20AT%2015.09.2025%20B2.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "vorteil",
+            "text": "Von einer Erhöhung des Mindestlohns profitieren Frauen laut Bundesregierung eher als Männer, weil sie häufiger zum Mindestlohn arbeiten.",
+            "quelle_url": "https://www.bundesanzeiger.de/pub/publication/dxBwCWrBb2yEzAmv5S2/content/dxBwCWrBb2yEzAmv5S2/BAnz%20AT%2015.09.2025%20B2.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "vorteil",
+            "text": "Gesundheit: Laut einer IAB-Studie verbesserte die Einführung des Mindestlohns 2015 die selbst eingeschätzte Gesundheit der Betroffenen, möglicherweise durch kürzere Wochenarbeitszeiten.",
+            "quelle_url": "https://doku.iab.de/discussionpapers/2019/dp1719.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6095,
@@ -128,7 +220,27 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 3,
       "begruendung": "Eine erleichterte Allgemeinverbindlicherklärung kann die Tarifbindung ganzer Branchen erhöhen, Tariftreue wirkt nur bei öffentlichen Aufträgen; die Wirkung auf die Tarifquote ist in Studien begrenzt belegt. Per Bundesgesetz umsetzbar.",
-      "evidenz": "gemischt"
+      "evidenz": "gemischt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "gemischt",
+            "text": "Laut einem Forschungsüberblick können Arbeitgeber davon profitieren, hohe Tariflöhne allen vorzuschreiben, weil die höheren Kosten kleine Firmen vom Markteintritt abhalten.",
+            "quelle_url": "https://wol.iza.org/uploads/articles/607/pdfs/employment-and-wage-effects-of-extending-collective-bargaining-agreements.pdf",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "gemischt",
+            "text": "Allgemeinverbindlichkeit trifft Außenseiter ohne Tarifbindung; ihre Koalitionsfreiheit sieht das Bundesverfassungsgericht laut Wissenschaftlichem Dienst des Bundestags dadurch nicht verletzt.",
+            "quelle_url": "https://www.bundestag.de/resource/blob/585478/89edc4e497c01297b2641bc79c97f184/WD-3-370-18-pdf-data.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6096,
@@ -136,7 +248,12 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 2,
       "begruendung": "Geförderte Weiterbildung hilft Beschäftigten beim Wechsel in neue Branchen; Studien zeigen positive, aber je nach Maßnahme sehr unterschiedliche Effekte. Umsetzbar über die Arbeitsförderung, Finanzierung offen.",
-      "evidenz": "gemischt"
+      "evidenz": "gemischt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6097,
@@ -144,7 +261,20 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 1,
       "begruendung": "Wegfall von Berichtspflichten setzt an den Bürokratiekosten an; bisherige Programme haben die Kosten laut Normenkontrollrat nur langsam gesenkt. Ein Teil der genannten Pflichten beruht auf EU-Recht, das Deutschland nicht allein ändern kann.",
-      "evidenz": "gemischt"
+      "evidenz": "gemischt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "wirtschaft",
+            "richtung": "nachteil",
+            "text": "Laut EZB schränkt eine engere EU-Nachhaltigkeitsberichtspflicht die Firmendaten ein, mit denen sie Klimarisiken in ihrer Bilanz und ihren Sicherheiten im Detail bewerten kann.",
+            "quelle_url": "https://www.ecb.europa.eu/pub/pdf/other/ecb.mepletter250815_Eickhout_Gerbrandy_Pietikainen_Saramo_Wolters~25dd21fe84.en.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 6098,
@@ -152,7 +282,20 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 1,
       "begruendung": "Mehr Spielraum für öffentliche Investitionen setzt direkt an der Investitionslücke an. Eine Änderung der Schuldenbremse erfordert eine Grundgesetzänderung mit Zweidrittelmehrheit.",
-      "evidenz": "belegt"
+      "evidenz": "belegt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "gemischt",
+            "text": "Eine Lockerung erlaubt mehr Schulden: Beim Reformvorschlag der Bundesbank von 2025 läge der Kreditspielraum des Bundes bis 2030 um rund 100 bis 220 Mrd. Euro höher, je nach Schuldenquote.",
+            "quelle_url": "https://publikationen.bundesbank.de/caas/v1/media/952152/localSettings,referenceDoc/d15c862fddedcdc3e164eb75760513e4",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 10970,
@@ -160,7 +303,20 @@
       "wirksamkeit": 2,
       "umsetzbarkeit": 2,
       "begruendung": "Ein Investitionsfonds setzt an der Investitionslücke an; wie viel privates Kapital er mobilisiert, ist offen. Der Fonds ist ohne Grundgesetzänderung möglich, eine Reform der Schuldenbremse nicht.",
-      "evidenz": "gemischt"
+      "evidenz": "gemischt",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "gemischt",
+            "text": "Der Bund stellt für den Deutschlandfonds Mittel und Garantien von rund 30 Mrd. Euro bereit; Garantien belasten den Haushalt nicht unmittelbar, sondern nur bei einem Zahlungsausfall.",
+            "quelle_url": "https://www.kfw.de/PDF/Newsroom/Der-Deutschlandfonds_Faktenblatt_10-2026.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11181,
@@ -170,7 +326,27 @@
       "begruendung": "Die Aufhebung könnte den Übergang für Zulieferer strecken; ein Papier mehrerer Forschungseinrichtungen sieht dagegen Nachteile durch fehlende Investitionssicherheit und wachsenden Rückstand. Entschieden wird auf EU-Ebene.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://idw-online.de/de/news847908",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "umwelt",
+            "richtung": "nachteil",
+            "text": "Schon eine Lockerung auf ein 90-%-Ziel ließe laut Folgenabschätzung der EU-Kommission den CO2-Ausstoß von Pkw und Transportern 2030–2050 um 167 Mio. Tonnen steigen.",
+            "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/51480/imfname_11559059.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "nachteil",
+            "text": "Bei gelockertem 2035-Ziel erwartet die EU-Kommission für 2035 gekaufte Autos höhere Gesamtkosten: rund 100 Euro für Erst-, 440 für Zweit- und 580 Euro für Drittbesitzer.",
+            "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/51480/imfname_11559059.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11182,
@@ -180,7 +356,12 @@
       "begruendung": "Setzt direkt beim Übergang nach Stellenabbau an. Bisher nutzen vor allem große Firmen Transfergesellschaften, neue Arbeitgeber sind selten eingebunden; die Wirkung ist erst begrenzt belegt. Mehrkosten sind zu finanzieren.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/unsere-projekte/beschaeftigung-im-wandel/projektnachrichten/bruecken-in-die-zukunft-wie-arbeitsmarktpolitik-berufliche-uebergaenge-staerken-kann",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11183,
@@ -190,7 +371,12 @@
       "begruendung": "Betriebsräte können Information und Produktivität verbessern, vor allem in tarifgebundenen Betrieben. Ob mehr Betriebsräte auch die Tarifbindung erhöhen, ist kaum gezeigt. Per Bundesgesetz ohne große Kosten umsetzbar.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://wol.iza.org/articles/do-works-councils-raise-or-lower-firm-productivity/lang/de",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11184,
@@ -199,7 +385,27 @@
       "umsetzbarkeit": 2,
       "begruendung": "Weniger Subventionen können Mittel freisetzen und Verzerrungen mindern, senken aber weder Energie- noch Lohnkosten der Industrie und belasten bisher geförderte Betriebe. Über Haushalt und Steuerrecht schrittweise machbar.",
       "evidenz": "offen",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "vorteil",
+            "text": "Ein Abbau der Vergünstigungen für Diesel, fossile Dienstwagen, Agrarfahrzeuge und Entfernungspauschale brächte laut Umweltbundesamt zweistellige Milliarden-Mehreinnahmen.",
+            "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/umweltschaedliche-subventionen-fast-die-haelfte",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "umwelt",
+            "richtung": "vorteil",
+            "text": "Trifft der Abbau umweltschädliche Subventionen bei Energie, hilft das laut Umweltbundesamt Klima und Umwelt, unter anderem durch Anreize zum Energiesparen.",
+            "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_143-2021_umweltschaedliche_subventionen.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11185,
@@ -209,7 +415,20 @@
       "begruendung": "Zollabbau erleichtert Industrieexporte. Modellrechnungen erwarten selbst für mehrere Abkommen zusammen nur mäßige Gewinne, für dieses allein entsprechend weniger. Über das Inkrafttreten entscheidet Deutschland nicht allein.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.ftd.de/wirtschaft-und-politik/konjunktur/standort-deutschland-etwas-rueckenwind-durch-freihandelsvertraege-der-eu/",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "umwelt",
+            "richtung": "nachteil",
+            "text": "Eine begutachtete Studie schätzt, dass das Abkommen in Brasilien zusätzlich 56 bis 173 Tausend Hektar Entwaldung verursacht; teils wären indigene Gebiete bedroht.",
+            "quelle_url": "https://www.mdpi.com/2073-445X/10/11/1243/pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11186,
@@ -218,7 +437,27 @@
       "umsetzbarkeit": 1,
       "begruendung": "Verbindliche Standards können Beschäftigte vor Unterbietung schützen, verbessern aber die Kosten- und Absatzlage der Industrie nicht und können Abkommen verzögern. Handelspolitik ist EU-Zuständigkeit.",
       "evidenz": "offen",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "umwelt",
+            "richtung": "vorteil",
+            "text": "Klauseln zum Wald- und Artenschutz in Handelsabkommen glichen laut einer Studie den zusätzlichen Waldverlust ganz aus, den ähnliche Abkommen ohne sie brachten, vor allem in Tropenländern.",
+            "quelle_url": "https://documents1.worldbank.org/curated/en/980421616686312761/pdf/The-Effectiveness-of-Environmental-Provisions-in-Regional-Trade-Agreements.pdf",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "vorteil",
+            "text": "Handelsabkommen mit Arbeitsklauseln erhöhten laut einer ILO-Auswertung im Schnitt die Erwerbsbeteiligung, besonders die von Frauen.",
+            "quelle_url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40dgreports/%40inst/documents/publication/wcms_498952.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11187,
@@ -228,7 +467,21 @@
       "begruendung": "In einem Modellversuch in Österreich verkürzte engere Betreuung die Arbeitslosigkeit um rund zwei Monate und trug ihre Kosten; Löhne und Dauer der neuen Stellen blieben gleich. Nötig sind mehr Personal und Mittel.",
       "evidenz": "belegt",
       "beleg_studie_url": "https://www.jku.at/nachhaltigkeit/news-events/detail/news/intensivere-betreuung-von-arbeitslosen-verkuerzt-die-arbeitslosigkeit/",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "grundrechte",
+            "richtung": "nachteil",
+            "text": "In einem Feldversuch in Österreich führte engere Betreuung öfter zu Sanktionen: Betreuten wurde häufiger das Arbeitslosengeld gesperrt als der Vergleichsgruppe.",
+            "quelle_url": "https://www.wifo.ac.at/wp-content/uploads/upload-3134/wp_2022_647_.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://econpapers.repec.org/RePEc:iab:iabjlr:v:57:i::p:a031"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11188,
@@ -238,7 +491,27 @@
       "begruendung": "Schnellere Verfahren lassen Investitionen früher wirken. Eine Behördenbefragung nennt komplexes Recht und fehlendes Personal als Hemmnisse; Fristen oder Fiktionen allein lösen das nicht. Länder und EU-Recht setzen Grenzen.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.ihk.de/hannover/hauptnavigation/innovation/umwelt/umweltrecht/projektbericht-6680968",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "umwelt",
+            "richtung": "gemischt",
+            "text": "Laut Infrastruktur-Zukunftsgesetz von 2026 kann bei wichtigen Verkehrsvorhaben Geld den Naturausgleich gleichrangig ersetzen; es soll eine mindestens gleichwertige ökologische Aufwertung bringen.",
+            "quelle_url": "https://dserver.bundestag.de/brd/2026/0390-26.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "nachteil",
+            "text": "Laut Infrastruktur-Zukunftsgesetz von 2026 kann im Bahnbau die Erörterung mit Betroffenen entfallen, und Klagen gegen Genehmigungen haben keine aufschiebende Wirkung.",
+            "quelle_url": "https://dserver.bundestag.de/brd/2026/0390-26.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11189,
@@ -248,7 +521,12 @@
       "begruendung": "Die Bedingung setzt einen Anreiz, erreicht aber nur geförderte Betriebe oder Einrichtungen. Bei Tariftreueregeln der Länder fand eine Auswertung keinen Anstieg der Tarifbindung; andere sehen eine Stabilisierung.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.iwkoeln.de/studien/helena-bach-hagen-lesch-ein-ernuechternder-blick-auf-die-empirie.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11190,
@@ -257,7 +535,29 @@
       "umsetzbarkeit": 3,
       "begruendung": "Bringt Einnahmen und kann Steuervermeidung mindern, entlastet die Industrie aber nicht, sondern erhöht Steuern einzelner Gruppen oder aller Unternehmen. Wie stark Investitionen reagieren, ist umstritten. Per Bundesgesetz möglich.",
       "evidenz": "gemischt",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "vorteil",
+            "text": "Zum Vergleich: Die Senkung der Körperschaftsteuer auf 10 % kostet laut DIW-Schätzung voll wirksam 23,4 Mrd. Euro im Jahr; das sind nicht die Einnahmen dieses Wegs.",
+            "quelle_url": "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.960813.de/bachdiw_stellungnahme_2025_06_23ba.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://dserver.bundestag.de/brd/2025/0233-25.pdf"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "vorteil",
+            "text": "Zum Vergleich: Von einer Senkung der Körperschaftsteuer auf 10 % gingen laut DIW zunächst rund 72 % an das einkommensstärkste 1 %; das ist nicht die Wirkung dieses Wegs.",
+            "quelle_url": "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.960813.de/bachdiw_stellungnahme_2025_06_23ba.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://www.bundesbank.de/resource/blob/754130/92fca4dbf7ecfe47350e717afc852420/472B63F073F071307366337C94F8C870/2024-04-10-phf-pressegespraech-data.pdf"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11191,
@@ -267,7 +567,12 @@
       "begruendung": "Privates Kapital kann einzelne Vorhaben zusätzlich finanzieren. Beim Autobahnbau fand der Bundesrechnungshof meist höhere Kosten als bei staatlicher Finanzierung. Rechtlich möglich, wirkt nur in Teilbereichen.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/gutachten-privat-finanzierter-autobahnbau-rechnet-sich-nicht-3000017",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11192,
@@ -276,7 +581,12 @@
       "umsetzbarkeit": 3,
       "begruendung": "Der Ausschluss sichert öffentliche Kontrolle und vermeidet teurere private Finanzierung, bringt aber keine zusätzlichen Investitionen. Er schreibt weitgehend den bestehenden Zustand fort.",
       "evidenz": "offen",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11193,
@@ -286,7 +596,20 @@
       "begruendung": "Langfristiges Kapital kann Umbau und neue Produktion am Standort ermöglichen. Ökonomen streiten, ob der Staat die richtigen Branchen auswählt und Mitnahme vermeidet. Als Fonds möglich, das Kapital ist aber aufzubringen.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.bpb.de/themen/wirtschaft/freihandel/geopolitik-und-welthandel/546858/das-elend-der-industriepolitik/",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "gemischt",
+            "text": "Zum Vergleich: Für den Deutschlandfonds stellt der Bund Mittel und Garantien von rund 30 Mrd. Euro bereit; Garantien belasten den Haushalt nur bei Ausfall. Das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.kfw.de/PDF/Newsroom/Der-Deutschlandfonds_Faktenblatt_10-2026.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11194,
@@ -296,7 +619,12 @@
       "begruendung": "Mehr Forschung stärkt die Wettbewerbsfähigkeit; bei der Forschungszulage löste ein Förder-Euro mindestens einen Euro Forschung im Betrieb aus. Der Zielwert hängt aber stark von Unternehmen ab, konkrete Mittel fehlen.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1211970",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11195,
@@ -306,7 +634,12 @@
       "begruendung": "Verhindert zusätzliche nationale Pflichten. Der Normenkontrollrat führt neue Bürokratiekosten aber vor allem auf die EU-Vorgaben selbst zurück, die bestehen bleiben. Der Bund kann das selbst regeln.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.bundestag.de/1231602",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11196,
@@ -315,7 +648,29 @@
       "umsetzbarkeit": 2,
       "begruendung": "Entfallen doppelte Meldungen, sinkt der Aufwand der Betriebe spürbar; die Pflichten selbst bleiben. Wie viel Unternehmen sparen, ist nicht genau beziffert. Register und Länder müssen über Jahre angebunden werden.",
       "evidenz": "gemischt",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "aufwand",
+            "richtung": "vorteil",
+            "text": "Für Bürger: Bei vollständig umgesetztem Once-Only-Prinzip könnten sie laut Gutachten des Normenkontrollrats (2017) rund 84 Mio. Stunden Behördenaufwand im Jahr sparen.",
+            "quelle_url": "https://dserver.bundestag.de/btd/19/242/1924226.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://dserver.bundestag.de/brd/2020/0563-20.pdf"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "nachteil",
+            "text": "Die Datenschutzkonferenz warnte, eine verwaltungsübergreifende Personenkennzahl für den Datenaustausch berge die Gefahr missbräuchlicher Verknüpfung von Daten und umfassender Persönlichkeitsprofile.",
+            "quelle_url": "https://www.Datenschutzkonferenz-online.de/media/pm/20210225_pm_registermod.pdf",
+            "belegstufe": "C",
+            "zweite_quelle_url": "https://dserver.bundestag.de/btd/19/242/1924226.pdf"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11197,
@@ -325,7 +680,27 @@
       "begruendung": "Mildert Einkommensverluste nach einem Stellenabbau und lässt mehr Zeit für die Suche. Studien finden zugleich, dass längerer Bezug die Arbeitslosigkeit verlängert. Per Bundesgesetz möglich, mit Mehrkosten.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.iwkoeln.de/studien/holger-schaefer-stefanie-seele-einheitliche-bezugsdauer-spart-milliarden.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Höchstens 12 Monate Bezugsdauer hätten laut IAB bei den Zugängen Oktober 2021 bis September 2022 rund 2,4 Mrd. Euro gespart; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://doku.iab.de/kurzber/2026/kb2026-16.pdf",
+            "belegstufe": "B"
+          },
+          {
+            "bereich": "grundrechte",
+            "richtung": "vorteil",
+            "text": "Gesundheit: In Österreich führte ein um 9 Wochen längerer Arbeitslosengeld-Anspruch laut Studie bei Frauen zu weniger Rezepten für Antidepressiva und Opioide; bei Männern zeigte sich kein Effekt.",
+            "quelle_url": "https://apackham.github.io/mywebsite/ue_rhb_webcopy.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11198,
@@ -335,7 +710,27 @@
       "begruendung": "Hohe Kassenkredite gehen mit niedrigen Investitionen einher, eine Entlastung schafft Spielraum; ob er für Investitionen genutzt wird, ist wenig untersucht. Eine Übernahme durch den Bund braucht voraussichtlich eine Grundgesetzänderung.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.iwkoeln.de/studien/martin-beznoska-bjoern-kauder-verschuldung-und-investitionen-der-kommunen-in-deutschland-432514.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Übernähme der Bund die Altschulden, ginge es um große Summen: Die übermäßigen Kassenkredite in den finanzschwachen Flächenländern lagen Ende 2024 bei 28,4 Milliarden Euro.",
+            "quelle_url": "https://dserver.bundestag.de/brd/2026/0254-26.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "vorteil",
+            "text": "Entlastet würden vor allem strukturschwache Orte: Übermäßige Kassenkredite lassen sich laut Studien, auf die sich die Bundesregierung stützt, zu einem großen Teil mit Strukturschwäche erklären.",
+            "quelle_url": "https://dserver.bundestag.de/brd/2026/0254-26.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11199,
@@ -344,7 +739,12 @@
       "umsetzbarkeit": 2,
       "begruendung": "Schützt Kommunen vor neuen ungedeckten Aufgaben und damit mittelbar ihre Investitionen, schließt die bestehende Lücke aber nicht. Als Selbstbindung möglich, eine strikte Pflicht des Bundes bräuchte mehr.",
       "evidenz": "offen",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11200,
@@ -353,7 +753,12 @@
       "umsetzbarkeit": 2,
       "begruendung": "Niedrigere Beiträge dämpfen die Lohnkosten; Auswertungen finden meist mäßige Beschäftigungseffekte. Es wird nur ein Ziel genannt, kein Weg. Möglich wären Reformen oder Steuerzuschüsse, beides mit großem Aufwand.",
       "evidenz": "gemischt",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11201,
@@ -363,7 +768,12 @@
       "begruendung": "Beschäftigte könnten früher auf Weiterbildung und Standortsicherung drängen. Studien finden teils Vorteile bei Information und Qualifikation, teils langsamere Entscheidungen; Übergänge in neue Stellen sind kaum untersucht.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://wol.iza.org/articles/do-works-councils-raise-or-lower-firm-productivity/lang/de",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11202,
@@ -372,7 +782,20 @@
       "umsetzbarkeit": 2,
       "begruendung": "Umschichten kann Mittel für Investitionen freimachen. Wo gekürzt und wie viel zusätzlich investiert würde, bleibt offen, und der Bedarf ist groß. Im Haushalt möglich, viele Ausgaben sind aber gesetzlich gebunden.",
       "evidenz": "offen",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "verteilung",
+            "richtung": "nachteil",
+            "text": "Laut einer Studie zu 18 Industrieländern (1978–2009) verschlechtert Sparen über Ausgabenkürzungen tendenziell die Einkommensverteilung, Steuererhöhungen wirken eher ausgleichend.",
+            "quelle_url": "https://publications.banque-france.fr/sites/default/files/medias/documents/document-de-travail_382_2012.pdf",
+            "belegstufe": "B"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11203,
@@ -382,7 +805,20 @@
       "begruendung": "Öffentliche Investitionen erhöhen laut Modellrechnung die Wirtschaftsleistung um mehr als ihre Kosten. Ein Programm für nur einen Bereich deckt aber einen kleinen Teil des Bedarfs. Der Bund kann mit Geld beitragen.",
       "evidenz": "belegt",
       "beleg_studie_url": "https://www.diw.de/de/diw_01.c.936278.de/oeffentliche_investitionen_sind_notwendig__selbsttragend_und_kurbeln_die_wirtschaft_an.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Für das Startchancen-Programm an Schulen stellt der Bund bis zu 1 Milliarde Euro jährlich zusätzlich bereit; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/bildung/schule/startchancen-programm-274440",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11204,
@@ -391,7 +827,34 @@
       "umsetzbarkeit": 2,
       "begruendung": "Gebündelte Leistungen können Brüche beim Hinzuverdienst mildern. Je nach Ausgestaltung kann das Arbeitsangebot steigen oder sinken, und das Ziel ist vor allem weniger Kinderarmut. Der Umbau ist aufwendig und kostet Geld.",
       "evidenz": "gemischt",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Der Regierungsentwurf zur Kindergrundsicherung von 2023 nannte Mehrausgaben von rund 1,95 Mrd. Euro 2025 und bis zu 5,93 Mrd. Euro 2028; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://dserver.bundestag.de/btd/20/090/2009092.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "aufwand",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Der Entwurf von 2023 sah für die Bundesverwaltung rund 408,6 Mio. Euro Erfüllungsaufwand im Jahr vor (laut Normenkontrollrat unvollständig); das sind nicht die Werte dieses Wegs.",
+            "quelle_url": "https://dserver.bundestag.de/btd/20/090/2009092.pdf",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "verteilung",
+            "richtung": "vorteil",
+            "text": "Familien mit Unterstützungsbedarf: Der Regierungsentwurf von 2023 wollte Kinderarmut bekämpfen und bis zu 5,6 Millionen Kinder erreichen, davon fast zwei Millionen im Bürgergeld-Bezug.",
+            "quelle_url": "https://dserver.bundestag.de/btd/20/090/2009092.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11205,
@@ -400,7 +863,12 @@
       "umsetzbarkeit": 2,
       "begruendung": "Einfachere Verfahren senken Hürden für Gründungen und können neue Stellen begünstigen. Für den Übergang von Industriebeschäftigten ist der Beitrag klein und kaum untersucht. Bund, Länder und Kommunen müssen mitziehen.",
       "evidenz": "offen",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11206,
@@ -410,7 +878,12 @@
       "begruendung": "Tarifverträge gehen mit höheren Löhnen einher, und im Osten ist die Tarifbindung geringer. Genannt wird aber nur das Ziel; die Wirkung hängt vom gewählten Mittel ab, frühere Reformen brachten keinen Anstieg.",
       "evidenz": "gemischt",
       "beleg_studie_url": "https://www.iwkoeln.de/studien/sandra-vogel-wirkung-und-bedeutung-der-reform-von-2014.html",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11207,
@@ -419,7 +892,12 @@
       "umsetzbarkeit": 3,
       "begruendung": "Mehr Raum für die Tarifparteien kann Tarifverträge attraktiver machen, bindet aber keine zusätzlichen Betriebe. Tarifautonomie und unabhängige Mindestlohnkommission (seit 2015) gelten bereits; die Wirkung ist kaum untersucht.",
       "evidenz": "offen",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [],
+        "ki_entwurf": true
+      }
     },
     {
       "id": 11208,
@@ -428,7 +906,27 @@
       "umsetzbarkeit": 2,
       "begruendung": "Mehr Netto oder höherer Lohn vergrößert den Abstand zur Grundsicherung. Die Anrechnung des Hinzuverdiensts, die Mehrarbeit unattraktiv macht, bleibt aber unverändert. Bundesrecht, Steuerausfälle sind zu finanzieren.",
       "evidenz": "offen",
-      "entwurf_herkunft": "blind"
+      "entwurf_herkunft": "blind",
+      "nebenwirkungen": {
+        "geprueft": "2026-12-27",
+        "hinweise": [
+          {
+            "bereich": "haushalt",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Für die Einkommensteuerreform 2027 nennt der Regierungsentwurf 4,515 Mrd. Euro Mindereinnahmen im Jahr 2027; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1221672",
+            "belegstufe": "A"
+          },
+          {
+            "bereich": "wirtschaft",
+            "richtung": "nachteil",
+            "text": "Zum Vergleich: Für die Mindestlohnverordnung von 2025 wurden 2,18 Mrd. Euro (2026) und 3,44 Mrd. Euro (2027) höhere Lohnkosten der Arbeitgeber geschätzt; das sind nicht die Kosten dieses Wegs.",
+            "quelle_url": "https://www.bundesanzeiger.de/pub/publication/dxBwCWrBb2yEzAmv5S2/content/dxBwCWrBb2yEzAmv5S2/BAnz%20AT%2015.09.2025%20B2.pdf",
+            "belegstufe": "A"
+          }
+        ],
+        "ki_entwurf": true
+      }
     }
   ],
   "abdeckung": [
@@ -469,7 +967,12 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5004,
@@ -506,7 +1009,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11210,
@@ -533,7 +1041,28 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Die befristete degressive AfA von 30 % kostet laut Regierungsentwurf 2027 (volle Jahreswirkung) 9.765 Mio. Euro, knapp 10 Mrd. Euro; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/brd/2025/0233-25.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Von der Entlastung durch die befristete degressive Abschreibung von 30 % gehen laut DIW-Schätzung zunächst rund 65 % an das einkommensstärkste 1 % der Bevölkerung.",
+                "quelle_url": "https://www.diw.de/documents/dokumentenarchiv/17/diw_01.c.960813.de/bachdiw_stellungnahme_2025_06_23ba.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://www.bundesbank.de/resource/blob/754130/92fca4dbf7ecfe47350e717afc852420/472B63F073F071307366337C94F8C870/2024-04-10-phf-pressegespraech-data.pdf"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11212,
@@ -581,7 +1110,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Sicherheit: Eine strengere Prüfung kritischer Übernahmen soll laut einem Regierungsentwurf zum Außenwirtschaftsgesetz die öffentliche Ordnung und Sicherheit Deutschlands wirksamer schützen.",
+                "quelle_url": "https://dserver.bundestag.de/btd/19/188/1918895.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11216,
@@ -619,7 +1161,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11219,
@@ -700,7 +1247,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11227,
@@ -737,7 +1289,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11230,
@@ -752,7 +1309,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Öffnungsklauseln geben Betrieben Spielraum: Sie dürfen unter bestimmten Voraussetzungen tarifliche Standards unterschreiten, auch bei der Lohnfindung.",
+                "quelle_url": "https://doku.iab.de/forum/2013/Forum1_2013_Ellguth_Gerner_Stegmaier.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         }
       ]
     },
@@ -793,7 +1363,12 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5014,
@@ -853,7 +1428,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11233,
@@ -880,7 +1460,12 @@
           "evidenz": "belegt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11235,
@@ -896,7 +1481,20 @@
           "evidenz": "belegt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Für die bestehende Forschungszulage sind beim Bund jährlich 1,5 Mrd. Euro Mindereinnahmen veranschlagt; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://bundesrechnungshof.de/fileadmin/import/___Alte_Struktur/Downloads/DE/Berichte/2026/subventionsbericht-volltext.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11236,
@@ -911,7 +1509,27 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "nachteil",
+                "text": "CO2-armer Stahl ist nach Schätzungen, die die EU-Folgenabschätzung anführt, in der Beschaffung rund 33 bis 70 % teurer als herkömmlicher.",
+                "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/62386/imfname_11588904.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Für eine EU-Quote von 25 % CO2-armem Stahl in Autos und Bau erwartet die EU-Folgenabschätzung 2030 weniger CO2-Ausstoß; das ist nicht die Wirkung dieses Wegs.",
+                "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/62386/imfname_11588904.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11237,
@@ -926,7 +1544,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11238,
@@ -941,7 +1564,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11239,
@@ -979,7 +1607,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11242,
@@ -995,7 +1628,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11243,
@@ -1087,7 +1725,27 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Der Regierungsentwurf zur Kindergrundsicherung von 2023 nannte Mehrausgaben von rund 1,95 Mrd. Euro 2025 und bis zu 5,93 Mrd. Euro 2028; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/20/090/2009092.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "aufwand",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Die Wohngeld-Erhöhung 2023 sollte laut Regierungsentwurf den Antragsaufwand der Bürger um 2,595 Mio. Stunden im Jahr erhöhen; das sind nicht die Werte dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/brd/2022/0483-22.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11251,
@@ -1216,7 +1874,20 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Für die Einkommensteuerreform 2027 nennt der Regierungsentwurf 4,515 Mrd. Euro Mindereinnahmen im Jahr 2027; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1221672",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5028,
@@ -1243,7 +1914,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Für die bestehende Strompreiskompensation sind 2027 fünf Milliarden Euro vorgesehen, nach vier Milliarden 2026; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1205500",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Profitieren würden weitere strom- und handelsintensive Branchen: Schon die zuletzt genehmigte Ausweitung bringt die begünstigten Sektoren von elf auf 31.",
+                "quelle_url": "https://www.bundesumweltministerium.de/PM11846",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11257,
@@ -1270,7 +1961,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Für die zuletzt vergebenen CO2-Differenzverträge liegt das Fördervolumen bei maximal 4,92 Milliarden Euro; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://www.ptj.de/veroeffentlichungen/aktuelles/co2-differenzvertraege-gewinner-des-gebotsverfahrens-2026-stehen-fest",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Die Vorhaben der ersten Gebotsrunde können über 15 Jahre voraussichtlich bis zu rund 17 Millionen Tonnen CO2 einsparen; das ist nicht die Wirkung dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/002/2100283.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11259,
@@ -1286,7 +1997,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "vorteil",
+                "text": "Beibehalten vermeidet Mehrausstoß: Eine Lockerung auf ein 90-%-Ziel ließe laut EU-Folgenabschätzung den CO2-Ausstoß von Pkw und Transportern 2030–2050 um 167 Mio. Tonnen steigen.",
+                "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/51480/imfname_11559059.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "vorteil",
+                "text": "Autokäufern bleiben Mehrkosten erspart: Bei Lockerung erwartet die EU-Kommission für 2035 gekaufte Autos rund 100 Euro Mehrkosten für Erst-, 440 für Zweit- und 580 Euro für Drittbesitzer.",
+                "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/51480/imfname_11559059.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11260,
@@ -1302,7 +2033,34 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Allein für das Chipwerk von ESMC in Dresden genehmigte die EU eine deutsche Beihilfe von 5 Mrd. Euro; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/de/ip_24_4287/IP_24_4287_DE.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Wasser: Laut einer Studie für das Umweltbundesamt kann ein Wandel zu wasserintensiver Produktion wie Halbleitern die Einsparungen durch effizientere Wassernutzung überlagern.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-07/Texte_106_2026_bf.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Sicherheit: Ein gefördertes Chipwerk wie ESMC in Dresden soll laut EU-Kommission die Versorgungssicherheit Europas stärken und im Krisenfall wichtige Produkte in Europa herstellen.",
+                "quelle_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/de/ip_24_4287/IP_24_4287_DE.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11261,
@@ -1350,7 +2108,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11265,
@@ -1410,7 +2173,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11270,
@@ -1469,7 +2237,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11276,
@@ -1484,7 +2257,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11277,
@@ -1522,7 +2300,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "aufwand",
+                "richtung": "nachteil",
+                "text": "Die Tariftreue bringt den Unternehmen zusätzlichen Erfüllungsaufwand, laut Haushaltsausschuss des Bundestags rund 1,3 Mio. Euro im Jahr.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/043/2104344.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11280,
@@ -1537,7 +2328,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         }
       ]
     },
@@ -1589,7 +2385,12 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5035,
@@ -1603,7 +2404,12 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5036,
@@ -1640,7 +2446,34 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Dem Bund entfielen Einnahmen: Die Energiesteuer brachte 2025 laut Statistischem Bundesamt 37,6 Mrd. Euro.",
+                "quelle_url": "https://destatis.de/DE/Themen/Staat/Steuern/Steuereinnahmen/steuereinnahmen.html",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Niedrigere Kraftstoffsteuern schwächen Anreize, weniger zu verbrauchen und Treibhausgase zu senken; das Umweltbundesamt zeigt dies am günstiger besteuerten Diesel.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_143-2021_umweltschaedliche_subventionen.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "vorteil",
+                "text": "Die heutige Kraftstoffsteuer belastet laut einer Studie untere Einkommen leicht überproportional; diese Belastung entfiele.",
+                "quelle_url": "https://www.leuphana.de/news/meldungen-universitaet/ansicht/2022/10/11/studie-kann-die-energiesteuer-in-deutschland-zu-einer-gelbwesten-bewegung-fuehren.html",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11282,
@@ -1655,7 +2488,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "gemischt",
+                "text": "Die Kommunen bräuchten Ersatz: Die Gewerbesteuer brachte den Gemeinden 2025 brutto rund 76,4 Mrd. Euro ein.",
+                "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_369_712.html",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11283,
@@ -1670,7 +2516,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11284,
@@ -1707,7 +2558,27 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Fusionsabfall: Hochradioaktiven sollte man laut Technikfolgen-Studie des Bundestags vermeiden können, schwach- und mittelradioaktiver fiele aber weit mehr an als bei heutigen Kernkraftwerken.",
+                "quelle_url": "https://dserver.bundestag.de/btd/20/143/2014352.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Sicherheit: Tritium aus Fusionsanlagen ist auch für Kernwaffen nutzbar; eine Abzweigung zu verhindern, erfordert laut Technikfolgen-Studie für den Bundestag äußerst hohen Aufwand.",
+                "quelle_url": "https://dserver.bundestag.de/btd/20/143/2014352.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11287,
@@ -1755,7 +2626,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11291,
@@ -1781,7 +2657,27 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Ist der Schutz wählbar, können laut einer Studie Menschen mit geringem Risiko aussteigen; das treibt die Preise für die übrigen nach oben (Risikoauslese).",
+                "quelle_url": "https://personal.lse.ac.uk/SPINNEWI/selectionUI.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Wahlfreiheit: Laut einer Studie aus Schweden wäre es trotz Risikoauslese nachteilig, Menschen mit geringer Zahlungsbereitschaft zu einem Zusatzschutz über der Mindestpflicht zu verpflichten.",
+                "quelle_url": "https://personal.lse.ac.uk/SPINNEWI/selectionUI.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11293,
@@ -1808,7 +2704,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Zur ähnlichen „One in, one out“-Regel warnt eine Studie für das Umweltbundesamt: Um den Aufwand der Wirtschaft konstant zu halten, könnten Lasten auf Bürger und Verwaltung verschoben werden.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/378/publikationen/texte_50_2016_analyse_des_erfuellungsaufwands_und_der_one_in_one_out_regel.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11295,
@@ -1834,7 +2743,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11297,
@@ -1849,7 +2763,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "In Branchen nach dem Schwarzarbeitsbekämpfungsgesetz hielt der Bericht des Bundestags-Rechtsausschusses die Schriftform zum Schutz der Beschäftigten für erforderlich; diese Ausnahme fiele weg.",
+                "quelle_url": "https://dserver.bundestag.de/btd/20/130/2013015.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11298,
@@ -1865,7 +2792,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "vorteil",
+                "text": "Gehen Wohngeld und Kinderzuschlag in der Grundsicherung auf, spart das laut Simulation von IAB und ifo in fast allen Varianten 1,2 bis 6,3 Mrd. Euro, ohne Verhaltensanpassung gerechnet.",
+                "quelle_url": "https://doku.iab.de/forschungsbericht/2026/fb1026.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Gehen Wohngeld und Kinderzuschlag in der Grundsicherung auf, verlieren Haushalte mit Leistungsbezug laut Simulation von IAB und ifo im Schnitt, je nach Variante 0,6 bis 4,7 Prozent Einkommen.",
+                "quelle_url": "https://doku.iab.de/forschungsbericht/2026/fb1026.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11299,
@@ -1881,7 +2828,28 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "aufwand",
+                "richtung": "vorteil",
+                "text": "Ohne Tariftreue entfiele für Unternehmen Erfüllungsaufwand, den der Haushaltsausschuss des Bundestags auf rund 1,3 Mio. Euro im Jahr beziffert.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/043/2104344.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Öffentliche Käufe verursachen laut DIW-Schätzung mindestens zwölf Prozent der deutschen Treibhausgase; ohne Klimakriterien bei der Vergabe entfiele ein Weg, sie zu senken.",
+                "quelle_url": "https://www.diw.de/documents/publikationen/73/diw_01.c.701190.de/19-51-1.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://www.umweltbundesamt.de/themen/wirtschaft-konsum/umweltfreundliche-beschaffung"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11300,
@@ -1907,7 +2875,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "gemischt",
+                "text": "Greift in die Koalitionsfreiheit ein; laut Wissenschaftlichem Dienst des Bundestags kann der Schutz unbeteiligter Dritter das rechtfertigen, aber nur, wenn es verhältnismäßig ist.",
+                "quelle_url": "https://bundestag.de/resource/blob/1006570/9041c7915439b5bf300ac93151166779/WD-6-005-24-pdf.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11302,
@@ -1937,7 +2918,34 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Mit der CO₂-Abgabe entfielen Einnahmen: Der nationale Emissionshandel brachte 2025 rund 16 Mrd. Euro ein.",
+                "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/emissionshandel-21-milliarden-euro-fliessen-in-den",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Ohne nationalen CO₂-Preis entfiele eine Einsparung, die eine Studie für das Umweltbundesamt für das Jahr 2030 auf 9,2 Mio. Tonnen CO₂-Äquivalente schätzt.",
+                "quelle_url": "https://www.uba.de/system/files/medien/11850/publikationen/59_2024_cc.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "vorteil",
+                "text": "Der nationale CO₂-Preis belastet laut einer Studie für das Umweltbundesamt Haushalte mit geringem Einkommen relativ stärker; diese Belastung entfiele.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-06/35_2026_CC.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5042,
@@ -1951,7 +2959,27 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Kernkraft verursacht laut Bundesamt für nukleare Entsorgung anders als fossile Kraftwerke wie Kohle keine direkten CO₂-Emissionen, hinterlässt aber langlebige, hochradioaktive Abfälle.",
+                "quelle_url": "https://www.base.bund.de/shareddocs/faktencheck/base/de/akw-energie-umweltfreundlich.html",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Sicherheit: Laut einer EU-Verordnung könnten Russlands Einnahmen aus Gaslieferungen nach Europa dazu dienen, den Angriffskrieg gegen die Ukraine zu finanzieren.",
+                "quelle_url": "https://data.consilium.europa.eu/doc/document/PE-63-2025-INIT/de/pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5043,
@@ -1976,7 +3004,21 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "In einem Feldversuch in Österreich führte engere Betreuung öfter zu Sanktionen: Betreuten wurde häufiger das Arbeitslosengeld gesperrt als der Vergleichsgruppe.",
+                "quelle_url": "https://www.wifo.ac.at/wp-content/uploads/upload-3134/wp_2022_647_.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://econpapers.repec.org/RePEc:iab:iabjlr:v:57:i::p:a031"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5045,
@@ -1990,7 +3032,27 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Laut Infrastruktur-Zukunftsgesetz von 2026 kann bei wichtigen Verkehrsvorhaben Geld den Naturausgleich gleichrangig ersetzen; es soll eine mindestens gleichwertige ökologische Aufwertung bringen.",
+                "quelle_url": "https://dserver.bundestag.de/brd/2026/0390-26.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Laut Infrastruktur-Zukunftsgesetz von 2026 kann im Bahnbau die Erörterung mit Betroffenen entfallen, und Klagen gegen Genehmigungen haben keine aufschiebende Wirkung.",
+                "quelle_url": "https://dserver.bundestag.de/brd/2026/0390-26.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5046,
@@ -2015,7 +3077,20 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Die Wissenschaftlichen Dienste des Bundestags sehen verfassungsrechtliche Bedenken gegen eine Arbeitspflicht; ein Verstoß gegen das Verbot des Arbeitszwangs sei nicht ganz auszuschließen.",
+                "quelle_url": "https://www.bundestag.de/resource/blob/908702/a7b73dc2522aa7bf7a4c6038ac42fd7b/WD-6-046-22-pdf-data.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11303,
@@ -2030,7 +3105,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Wer keinen Strom selbst erzeugen kann, trüge mehr Netzkosten; laut Bundesnetzagentur träfe das besonders Mieter und Haushalte mit geringem Einkommen.",
+                "quelle_url": "https://www.bundesnetzagentur.de/1111278",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11304,
@@ -2057,7 +3145,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Handelsabkommen ohne Waldschutzklauseln erhöhten laut einer Weltbank-Studie den Waldverlust, vor allem in Tropenländern; solche Klauseln glichen den Zuwachs ganz aus.",
+                "quelle_url": "https://documents1.worldbank.org/curated/en/980421616686312761/pdf/The-Effectiveness-of-Environmental-Provisions-in-Regional-Trade-Agreements.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Laut der EU-Forschungsstelle JRC brächten zehn Abkommen mehr Konkurrenz für Rind-, Schaf- und Geflügelfleisch, Reis und Zucker in der EU.",
+                "quelle_url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/new-trade-agreements-result-positive-cumulative-impact-eu-agri-food-trade-balance-2024-02-22_en",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11306,
@@ -2073,7 +3181,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "Kernkraft verursacht laut Bundesamt für nukleare Entsorgung anders als fossile Kraftwerke keine direkten CO2-Emissionen, hinterlässt aber langlebige, hochradioaktive Abfälle.",
+                "quelle_url": "https://www.base.bund.de/shareddocs/faktencheck/base/de/akw-energie-umweltfreundlich.html",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Sicherheit: Das Bundesamt für nukleare Entsorgung nennt Atomkraft eine Hochrisikotechnologie; künftige Unfälle könnten nie ausgeschlossen werden.",
+                "quelle_url": "https://www.base.bund.de/shareddocs/faktencheck/base/de/akw-energie-umweltfreundlich.html",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11307,
@@ -2088,7 +3216,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Sicherheit: Laut Bundesamt für Soziale Sicherung können strikte Grenzen für Kassen-Verwaltungskosten in Ausnahmefällen dringend notwendige Investitionen unmöglich machen.",
+                "quelle_url": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/Gesetze_und_Verordnungen/Stellungnahmen_WP21/GKV-BStabG/Bundesamt_fuer_Soziale_Sicherung.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11308,
@@ -2115,7 +3256,27 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Höchstens 12 Monate Bezug für alle hätten laut IAB bei den Zugängen eines Jahres rechnerisch 2,4 Mrd. Euro gespart; das ist nicht die Ersparnis dieses Wegs.",
+                "quelle_url": "https://doku.iab.de/kurzber/2026/kb2026-16.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Bei kürzerem Bezug zahlt die Arbeitsagentur auch weniger Rentenbeiträge; laut IAB könnten dadurch die späteren Renten der Betroffenen geringer ausfallen.",
+                "quelle_url": "https://doku.iab.de/kurzber/2026/kb2026-16.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11310,
@@ -2131,7 +3292,12 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11311,
@@ -2147,7 +3313,21 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "verteilung",
+                "richtung": "nachteil",
+                "text": "Träger könnten Menschen mit mehreren Vermittlungshemmnissen oder ohne Bildungsabschluss seltener aufnehmen, um hohe Erfolgsquoten zu erreichen, befürchtete eine IAB-Studie.",
+                "quelle_url": "https://doku.iab.de/discussionpapers/2008/dp1708.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://ssc.wisc.edu/~econjeff/PAPERS/Barnow%20and%20Smith%20%282004%29%20PFM%20Performance%20Management%20of%20US%20Job%20Training%20Programs.pdf"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11312,
@@ -2217,7 +3397,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11318,
@@ -2258,7 +3443,27 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Für den bestehenden Industriestrompreis sind 2027 rund 2,45 Mrd. Euro veranschlagt; das sind nicht die Kosten dieses Wegs.",
+                "quelle_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-a-1194768",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "gemischt",
+                "text": "Entlastet würden strom- und handelsintensive Betriebe: Beim bestehenden Modell betrifft das mehrere tausend Unternehmen aus 91 Sektoren.",
+                "quelle_url": "https://www.bundestag.de/resource/blob/1201224/WD-5-025-26.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5053,
@@ -2305,7 +3510,27 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "gemischt",
+                "text": "Laut einem Forschungsüberblick können Arbeitgeber davon profitieren, hohe Tariflöhne allen vorzuschreiben, weil die höheren Kosten kleine Firmen vom Markteintritt abhalten.",
+                "quelle_url": "https://wol.iza.org/uploads/articles/607/pdfs/employment-and-wage-effects-of-extending-collective-bargaining-agreements.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "gemischt",
+                "text": "Allgemeinverbindlichkeit trifft Außenseiter ohne Tarifbindung; ihre Koalitionsfreiheit sieht das Bundesverfassungsgericht laut Wissenschaftlichem Dienst des Bundestags dadurch nicht verletzt.",
+                "quelle_url": "https://www.bundestag.de/resource/blob/585478/89edc4e497c01297b2641bc79c97f184/WD-3-370-18-pdf-data.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11319,
@@ -2342,7 +3567,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11322,
@@ -2379,7 +3609,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "nachteil",
+                "text": "Kleine Betriebe bekommen aus solchen Umlagefonds seltener Geld als große; das zeigt eine OECD-Studie für Italien mit Daten von 2015.",
+                "quelle_url": "https://oecd.org/content/dam/oecd/it/about/programmes/dg-reform/incentivare-l%27investimento-in-competenze-delle-imprese-italiane/Raising_skills_in_SMEs_Italy.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11325,
@@ -2395,7 +3638,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Gesundheit: Laut IAB-Evaluation wirkte sich die geförderte Beschäftigung positiv auf die Lebenszufriedenheit der Teilnehmenden und ihre Zufriedenheit mit der eigenen Gesundheit aus.",
+                "quelle_url": "https://doku.iab.de/forschungsbericht/2024/fb0424.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11326,
@@ -2410,7 +3666,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11327,
@@ -2437,7 +3698,20 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Sicherheit: Gekürzt würde bei der Verteidigung. Die Bundesregierung sieht Russland als größte und direkteste Bedrohung und setzt deshalb auf stärkere Abschreckungs- und Verteidigungsfähigkeit.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/058/2105850.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11329,
@@ -2453,7 +3727,28 @@
           "evidenz": "gemischt",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "wirtschaft",
+                "richtung": "nachteil",
+                "text": "Durch Sorgfaltspflichten könnten sich Firmen aus schwierigen Regionen zurückziehen, was die Lage der betroffenen Lieferanten dort verschlechtern würde.",
+                "quelle_url": "https://lichtenbergkolleg.uni-goettingen.de/de/document/download/5ab745f115715a4d8cfb9aa839839595.pdf/sorgfaltspflichten-unternehmen.pdf",
+                "belegstufe": "C",
+                "zweite_quelle_url": "https://data.consilium.europa.eu/doc/document/ST-6533-2022-ADD-4/en/pdf"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "vorteil",
+                "text": "Zivilrechtliche Haftung ermöglicht es laut EU-Kommission Menschen, die durch Schäden in Lieferketten betroffen sind, Abhilfe zu suchen, und hilft, Sorgfaltspflichten durchzusetzen.",
+                "quelle_url": "https://data.consilium.europa.eu/doc/document/ST-6533-2022-ADD-4/en/pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11330,
@@ -2468,7 +3763,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11331,
@@ -2483,7 +3783,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11332,
@@ -2520,7 +3825,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Das Verbot beschnitte ein Recht der Arbeitgeberverbände: Laut Wissenschaftlichem Dienst folgt das Angebot solcher Mitgliedschaften aus der grundgesetzlichen Koalitionsfreiheit.",
+                "quelle_url": "https://www.bundestag.de/resource/blob/825666/28653e512f1216dbccdede7116d62290/WD-6-002-21-pdf-data.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11335,
@@ -2561,7 +3879,20 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Sicherheit: Laut einer EU-Verordnung könnten Russlands Einnahmen aus Gaslieferungen nach Europa dazu dienen, den Angriffskrieg gegen die Ukraine zu finanzieren.",
+                "quelle_url": "https://data.consilium.europa.eu/doc/document/PE-63-2025-INIT/de/pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5062,
@@ -2575,7 +3906,34 @@
           "evidenz": "gemischt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Mit dem CO₂-Preis entfielen Einnahmen: Der nationale Emissionshandel brachte 2025 rund 16 Mrd. Euro ein.",
+                "quelle_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/emissionshandel-21-milliarden-euro-fliessen-in-den",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Ohne nationalen CO₂-Preis entfiele eine Einsparung, die eine Studie für das Umweltbundesamt für das Jahr 2030 auf 9,2 Mio. Tonnen CO₂-Äquivalente schätzt.",
+                "quelle_url": "https://www.uba.de/system/files/medien/11850/publikationen/59_2024_cc.pdf",
+                "belegstufe": "B"
+              },
+              {
+                "bereich": "verteilung",
+                "richtung": "vorteil",
+                "text": "Der nationale CO₂-Preis belastet laut einer Studie für das Umweltbundesamt Haushalte mit geringem Einkommen relativ stärker; diese Belastung entfiele.",
+                "quelle_url": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-06/35_2026_CC.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5063,
@@ -2589,7 +3947,27 @@
           "evidenz": "belegt",
           "stand": "2026-09-29",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "haushalt",
+                "richtung": "nachteil",
+                "text": "Öffentliche Haushalte müssten Kosten übernehmen, die heute über Netzentgelte bezahlt werden; beim Strom sind das laut Bundesnetzagentur rund 37 Mrd. Euro im Jahr.",
+                "quelle_url": "https://www.bundesnetzagentur.de/1112856",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "wirtschaft",
+                "richtung": "vorteil",
+                "text": "Auch private Haushalte würden beim Strom entlastet: Netzentgelte machen laut Bundesnetzagentur ca. 30 Prozent der Stromkosten eines Haushalts aus.",
+                "quelle_url": "https://www.bundesnetzagentur.de/1112856",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 5064,
@@ -2648,7 +4026,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Lange Lieferverträge für Flüssiggas bergen laut einer Prognos-Studie für die Wissenschaftsplattform Klimaschutz erhebliche Lock-in-Risiken, also eine lange Bindung an fossile Energie.",
+                "quelle_url": "https://www.prognos.com/sites/default/files/2023-06/WPKS-Studie%20LockIn%20und%20Stranded%20Assets.pdf",
+                "belegstufe": "B"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11338,
@@ -2674,7 +4065,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "umwelt",
+                "richtung": "gemischt",
+                "text": "CCS braucht laut Umweltbundesamt zusätzliche Energie; stammt sie aus fossilen Quellen, verringert das die positive Klimawirkung.",
+                "quelle_url": "https://www.umweltbundesamt.de/themen/klima-energie/klimaschutz-energiepolitik-in-deutschland/carbon-capture-storage-ccs",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11340,
@@ -2733,7 +4137,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11345,
@@ -2781,7 +4190,12 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11349,
@@ -2807,7 +4221,34 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "aufwand",
+                "richtung": "vorteil",
+                "text": "Zum Vergleich: Der Bau-Turbo-Entwurf schätzte jährlich rund 505,5 Mio. Euro weniger Aufwand für Bürger und 333,7 Mio. Euro für die Wirtschaft; das ist nicht die Wirkung dieses Wegs.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/007/2100781.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "umwelt",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Laut Bau-Turbo-Entwurf wirken Erleichterungen beim Bauland für Wohnungen naturgemäß auf den Flächenverbrauch und können zum Verlust von Grünflächen beitragen.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/007/2100781.pdf",
+                "belegstufe": "A"
+              },
+              {
+                "bereich": "grundrechte",
+                "richtung": "nachteil",
+                "text": "Zum Vergleich: Beim Bau-Turbo hat die Gemeinde nur die Möglichkeit, der betroffenen Öffentlichkeit vor ihrer Zustimmung Gelegenheit zur Stellungnahme zu geben.",
+                "quelle_url": "https://dserver.bundestag.de/btd/21/007/2100781.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11351,
@@ -2855,7 +4296,20 @@
           "evidenz": "offen",
           "stand": "2026-12-27",
           "geprueft": false,
-          "ki_entwurf": true
+          "ki_entwurf": true,
+          "nebenwirkungen": {
+            "geprueft": "2026-12-27",
+            "hinweise": [
+              {
+                "bereich": "aufwand",
+                "richtung": "nachteil",
+                "text": "Ohne Pflicht entfiele eine Entlastung der Wirtschaft beim Erfüllungsaufwand, die im Gesetzentwurf auf mehr als 1 Mrd. Euro im Jahr angesetzt war.",
+                "quelle_url": "https://dserver.bundestag.de/btd/20/086/2008628.pdf",
+                "belegstufe": "A"
+              }
+            ],
+            "ki_entwurf": true
+          }
         },
         {
           "id": 11357,
