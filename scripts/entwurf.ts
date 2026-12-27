@@ -775,12 +775,6 @@ export const PROTOKOLL = {
   rueckfragen: 'rueckfragen.md',
 }
 
-/** Macht Pfade unter dem Projektordner relativ, damit archivierte Protokolle keinen Benutzernamen nennen. */
-export function ohneLokalenPfad(text: string, wurzel: string): string {
-  const basis = wurzel.replace(/[\\/]+$/, '')
-  return text.replaceAll(`${basis.replace(/\\/g, '/')}/`, '').replaceAll(`${basis}\\`, '')
-}
-
 /**
  * Liegt alles vor, was ein Eingriff des Koordinators sichtbar macht? Die Rohantwort jedes
  * Erfassungs-Agenten, der Auftrag an den Bewertungs-Agenten (mit der Prüfsumme der Blindliste, die er

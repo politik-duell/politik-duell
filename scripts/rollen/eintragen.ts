@@ -1,11 +1,12 @@
 // Trägt die Rollen-Modifikatoren aller Teile eines Themas als KI-Entwurf ein und legt Blindlisten und Antworten
 // unter daten/protokolle/rollen-<ID>/<Datum>/ ab (dort erkennt rollen:blind, welche Wege schon bearbeitet sind).
 // Aufruf: npm run rollen:eintragen -- <Thema-ID> [--stand JJJJ-MM-TT]
-import { copyFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { erstesJsonObjekt } from '../entwurf/json-text.ts'
 import { pruefeDatenordner } from '../katalog-laden.ts'
+import { archiviereDatei } from '../protokoll-ablage.ts'
 import { formatiere } from '../pruefung-export.ts'
 import { pruefkontext } from '../nebenwirkungen.ts'
 import { werkzeugeDesTeils } from '../nebenwirkungen/transkript.ts'
@@ -57,10 +58,9 @@ if (nachher.fehler.length) {
   abbruch(`Eintragen verworfen, Katalog wäre fehlerhaft:\n  ${nachher.fehler.join('\n  ')}`)
 }
 const archiv = fileURLToPath(new URL(`${ROLLEN_PROTOKOLL(themaId)}/${heute}/`, wurzel))
-mkdirSync(archiv, { recursive: true })
 for (const t of teile) {
   const n = t.match(/\d+/)![0]
-  copyFileSync(join(arbeit, t), join(archiv, t))
-  copyFileSync(join(arbeit, 'protokoll', `antwort-${n}.txt`), join(archiv, `antwort-${n}.txt`))
+  archiviereDatei(join(arbeit, t), join(archiv, t))
+  archiviereDatei(join(arbeit, 'protokoll', `antwort-${n}.txt`), join(archiv, `antwort-${n}.txt`))
 }
 console.log(`Thema ${themaId}: ${eingetragen} Lösungswege mit Modifikatoren (KI-Entwurf), ${entfernt} ohne Beleg entfernt. Protokoll: ${archiv}`)
