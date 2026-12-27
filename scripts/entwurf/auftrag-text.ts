@@ -113,7 +113,7 @@ export function auftragText(k: Katalog, e: Pick<Erfassung, 'thema_id' | 'suchbeg
   z.push(`| Selbstprüfung | \`npm run -s entwurf:programm-pruefen '--' ${o.ergebnisPfad}\` |`, '')
   if (e.nachtrag) {
     z.push(`## Nachtrag: Lösungsweg „${e.nachtrag.forderung}“`, '')
-    z.push('Das Programm ist zu diesem Thema schon erfasst. Erfasse **nur** Zusagen zu den Lösungsrichtungen unten (Ursachen und Suchbegriffe sind darauf beschränkt). Findest du keine, gilt „keine_massnahme“ nur für diesen Lösungsweg. Stellen aus der Liste „Bereits erfasst“ nimmst du nicht erneut auf.', '')
+    z.push('Das Programm ist zu diesem Thema schon erfasst. Erfasse **nur** Zusagen zu den Lösungsrichtungen unten (Ursachen und Suchbegriffe sind darauf beschränkt). Findest du keine, gilt „keine_massnahme“ nur für diesen Lösungsweg.' + (o.bereits?.length ? ' Stellen aus der Liste „Bereits erfasst“ nimmst du nicht erneut auf.' : ''), '')
     for (const [u, rs] of Object.entries(e.nachtrag.richtungen)) z.push(`- Ursache ${u}: ${rs.map((r) => `„${r}“`).join(', ')}`)
     z.push('')
     if (o.bereits?.length) {

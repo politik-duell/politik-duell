@@ -125,6 +125,11 @@ export interface Nachtrag {
   forderung: string
   /** Ursache → Lösungsrichtungen (Schlüssel in `suchbegriffe`). */
   richtungen: Record<string, string[]>
+  /**
+   * Nachträgliche Ursachen (docs/methode.md): Das Programm wird nach allen ihren Lösungsrichtungen durchsucht, danach
+   * stehen sie in `durchsucht_fuer` – auch ohne Fund. Schon erfasste Stellen zählen zusätzlich für die neue Ursache.
+   */
+  neue_ursachen?: number[]
 }
 
 /** Ursachen eines Nachtrags (undefined = normale Erfassung, alle Ursachen). */
@@ -142,6 +147,11 @@ export function pruefeNachtrag(k: Katalog, e: Erfassung, leitfaden: Leitfaden | 
     if (!Array.isArray(rs) || !rs.length) f.push(`nachtrag: Ursache ${u} ohne Lösungsrichtung`)
     for (const r of Array.isArray(rs) ? rs : [])
       if (!(leitfaden?.suchbegriffe ?? e.suchbegriffe)?.[u]?.[r]?.length) f.push(`nachtrag: Richtung „${r}“ hat im Leitfaden bei Ursache ${u} keine Suchbegriffe – erst dort eintragen (gilt dann für alle Programme)`)
+  }
+  for (const u of n.neue_ursachen ?? []) {
+    if (!k.ursachen.find((x) => x.id === u)?.nachtraeglich) f.push(`nachtrag: neue Ursache ${u} ist im Thema nicht als „nachtraeglich“ gekennzeichnet`)
+    const fehlt = Object.keys(leitfaden?.suchbegriffe?.[u] ?? {}).filter((r) => !n.richtungen[u]?.includes(r))
+    if (!n.richtungen[u] || fehlt.length) f.push(`nachtrag: neue Ursache ${u} braucht alle Lösungsrichtungen des Leitfadens (fehlt: ${fehlt.join(', ') || 'alle'})`)
   }
   return f
 }
@@ -1493,6 +1503,11 @@ export function eintragen(k: Katalog, datei: Json, e: Erfassung, b: Bewertung, h
     const bleiben = p.massnahmen.flatMap((m, j) => (verworfen(m, zuordnungVon(i, j)) ? [] : [j]))
     const alt = e.nachtrag ? vorhanden(p) : -1
     if (e.nachtrag && alt < 0) throw new Error(`Nachtrag: ${partei.kurzname} (${p.land ?? 'Bund'}) hat noch keinen Eintrag – erst das Thema erfassen`)
+    const neueUrsachen = (e.nachtrag?.neue_ursachen ?? []).filter((u) => durchsucht.includes(u))
+    if (alt >= 0 && neueUrsachen.length) {
+      const bisher = (abdeckung[alt].durchsucht_fuer as number[] | undefined) ?? durchsucht.filter((u) => !k.ursachen.find((x) => x.id === u)?.nachtraeglich)
+      abdeckung[alt] = { ...abdeckung[alt], durchsucht_fuer: [...new Set([...bisher, ...neueUrsachen])].sort((a, b) => a - b) }
+    }
     if (e.nachtrag && !bleiben.length) continue
     if (!bleiben.length) {
       // Treffer aller Suchbegriffe im Programm: Anhaltspunkt für die zweite Suche vor „geprueft“.
@@ -1532,10 +1547,14 @@ export function eintragen(k: Katalog, datei: Json, e: Erfassung, b: Bewertung, h
     })
     if (alt >= 0) {
       const eintrag = abdeckung[alt]
-      const bisher = (eintrag.massnahmen as Json[] | undefined) ?? []
+      // Dieselbe Stelle ist schon erfasst: Sie zählt zusätzlich für die neue Ursache, statt doppelt dazustehen.
+      const bisher = ((eintrag.massnahmen as Json[] | undefined) ?? []).map((m) => {
+        const dazu = massnahmen.filter((x) => zitatSchluessel(x.zitat) === zitatSchluessel(m.zitat)).flatMap((x) => x.ursachen_ids).filter((u) => neueUrsachen.includes(u))
+        return dazu.length ? { ...m, ursachen_ids: [...new Set([...((m.ursachen_ids as number[] | undefined) ?? []), ...dazu])] } : m
+      })
       const schon = new Set(bisher.map((m) => zitatSchluessel(m.zitat)))
       const neu = massnahmen.filter((m) => !schon.has(zitatSchluessel(m.zitat)))
-      if (!neu.length) continue
+      if (!neu.length && !neueUrsachen.length) continue
       const { keine_massnahme: _k, massnahmen: _m, ...kopfAlt } = eintrag
       abdeckung[alt] = { ...kopfAlt, massnahmen: [...bisher, ...neu] }
       continue

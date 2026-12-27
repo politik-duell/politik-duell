@@ -60,7 +60,7 @@ Die Ursachenliste entscheidet mit, welche Lösungswege überhaupt zum Problem pa
 
 **Das Ziel ist der Maßstab.** Gemessen wird an ihm, nicht an einzelnen Ursachen. Es wird deshalb wie die Ursachen darauf geprüft, dass es keinen Lösungsweg vorgibt, und von der Betreiberin mit Datum freigegeben, bevor Maßnahmen erfasst werden.
 
-**Nachträgliche Ursachen** sind die Ausnahme und folgen einem festen Verfahren: Fachquelle, Recherche ohne Zugriff auf die Programme, Freigabe durch eine zweite Person, Neusuche in allen Programmen; bis dahin gilt die Ursache für alle Parteien als „noch nicht erfasst“. Sind mehr als ein Drittel der Ursachen eines Themas nachträglich, wird das ganze Thema neu geprüft.
+**Nachträgliche Ursachen** sind die Ausnahme und folgen einem festen Verfahren: Fachquelle, Recherche ohne Zugriff auf die Programme, Freigabe durch eine zweite Person, Neusuche in allen Programmen; bis dahin gilt die Ursache für alle Parteien als „noch nicht erfasst“. In der Beta genügt statt der zweiten Person die KI-Freigabe (Entscheidung der Betreiberin, 27. 12. 2026); die Ursache bleibt als nachträglich gekennzeichnet, die menschliche Freigabe folgt vor dem regulären Betrieb. Sind mehr als ein Drittel der Ursachen eines Themas nachträglich, wird das ganze Thema neu geprüft.
 
 Mehr Ursachen bedeuten nicht mehr Punkte: Die KI ordnet einem Problem nur die Ursachen zu, die dazu passen.
 

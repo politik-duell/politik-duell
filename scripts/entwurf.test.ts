@@ -497,6 +497,31 @@ describe('Nachtrag eines Lösungswegs', () => {
     expect(neu.abdeckung[2]).toEqual((vorher as { abdeckung: unknown[] }).abdeckung[2])
     expect(vergleicheStand(k, r.katalog)).toEqual([])
   })
+
+  it('trägt eine nachträgliche Ursache nach: durchsucht_fuer auch ohne Fund, schon erfasste Stelle zählt zusätzlich', () => {
+    const vorher = eintragen(katalog(), themaInhalt(), erfassung(), bewertung(erfassung()), '2026-10-01') as { ursachen: object[] }
+    const mit = { ...vorher, ursachen: [...vorher.ursachen, { id: 1703, beschreibung: 'Neu', quelle_url: 'https://destatis.de/c', ebene: 'land', nachtraeglich: '2026-10-05: Lücke' }] }
+    const k = katalog(mit)
+    const lf: Leitfaden = { ...leitfaden, suchbegriffe: { '1703': { 'Ferienbetreuung ausbauen': ['ferien'] } } }
+    const neu = { forderung: 'Ursache 1703', richtungen: { '1703': ['Ferienbetreuung ausbauen'] }, neue_ursachen: [1703] }
+    const e: Erfassung = {
+      thema_id: 17, suchbegriffe: lf.suchbegriffe!, nachtrag: neu,
+      programme: [
+        { partei_id: 1, land: null, massnahmen: [{ beschreibung: 'Schon erfasst', ursachen_ids: [1703], zitat: 'Wir Freie Demokraten fördern Kitaplätze.', seite: 12 }] },
+        { partei_id: 2, land: null, massnahmen: [], keine_massnahme: 'Nichts.' },
+        { partei_id: 2, land: 'ST', massnahmen: [], keine_massnahme: 'Nichts.' },
+      ],
+    }
+    expect(pruefeNachtrag(k, e, lf)).toEqual([])
+    expect(pruefeNachtrag(k, { ...e, nachtrag: { ...neu, neue_ursachen: [1701] } }, lf).join()).toMatch(/nicht als „nachtraeglich“/)
+    const b: Bewertung = { neue_instrumente: [], zuordnung: [{ kennung: kennungen(e)[0].kennung, instrument: 1, ursachen: [1703] }] }
+    const r = pruefeKatalog(PARTEIEN, [{ pfad: 'themen/17-kita.json', inhalt: eintragen(k, mit, e, b, '2026-10-05') }], { pfad: 'ids.json', inhalt: { stillgelegt: [] } })
+    expect(r.fehler).toEqual([])
+    expect(r.katalog.abdeckung.map((a) => a.durchsucht_fuer)).toEqual([[1701, 1702, 1703], [1701, 1702, 1703], [1701, 1703]])
+    const m = r.katalog.massnahmen.filter((x) => x.zitat === 'Wir Freie Demokraten fördern Kitaplätze.')
+    expect(m).toHaveLength(1)
+    expect(m[0].ursachen_ids).toEqual([1701, 1703])
+  })
 })
 
 describe('Vergleich mit dem Zielzweig', () => {
