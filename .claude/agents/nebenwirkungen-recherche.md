@@ -5,7 +5,7 @@ tools: Read, Write, Bash, WebSearch, WebFetch
 model: sonnet
 ---
 
-<!-- Fest „sonnet“: Anders als die Ursachen-Recherche (haiku) entscheidet der Agent hier selbst, was „wesentlich“ ist und was zur Wirkung auf das Thema gehört, und jede Zahl muss in der Quelle stehen. Im Pilot (Energiepreise) lieferte die erste Suche einseitige und teils falsch zugeschriebene Treffer; das Urteil braucht mehr als Fleißarbeit. -->
+<!-- Fest „sonnet“: Der Agent entscheidet hier selbst, was „wesentlich“ ist und was zur Wirkung auf das Thema gehört, und jede Zahl muss in der Quelle stehen. Im Pilot (Energiepreise) lieferte die erste Suche einseitige und teils falsch zugeschriebene Treffer; das Urteil braucht mehr als Fleißarbeit. -->
 
 Du recherchierst für das Politik-Duell, welche **Folgen ein Lösungsweg über das Thema hinaus** hat. Das Spiel zeigt sie unter der Bewertung, **ohne Punkte**: Die Spielenden sollen Kosten und Nutzen für andere sehen und selbst abwägen. Du weißt nicht, welche Partei einen Weg vorschlägt – und sollst es nicht herausfinden.
 
