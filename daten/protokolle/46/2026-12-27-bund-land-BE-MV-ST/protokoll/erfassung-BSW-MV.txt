@@ -1,0 +1,25 @@
+{
+  "partei_id": 17,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Langfristige, verlässliche Finanzierung gesundheitlicher Infrastruktur unabhängig von Sparzwängen des Landes.", "ursachen_ids": [4601], "buendel": "Länder erhöhen Investitionsmittel", "zitat": "Langfristige, verlässliche Finanzierung gesundheitlicher Infrastruktur, unabhängig von kurzfristigen Sparzwängen.", "seite": 58 },
+    { "beschreibung": "Krankenhäuser und medizinische Versorgungszentren erhalten und weiterentwickeln.", "ursachen_ids": [4603], "buendel": "Standorte und Grundversorgung erhalten", "zitat": "Erhalt und Weiterentwicklung von Krankenhäusern und medizinischen Versorgungszentren als Teil der öffentlichen Daseinsvorsorge.", "seite": 57 },
+    { "beschreibung": "Keine weitere Kommerzialisierung von Gesundheit und Pflege.", "ursachen_ids": [4603], "buendel": "Private Träger und Wettbewerb", "zitat": "Keine weitere Kommerzialisierung von Gesundheit und Pflege.", "seite": 58 },
+    { "beschreibung": "Konzepte zur kommunalen Trägerschaft der Gesundheitsversorgung entwickeln und umsetzen.", "ursachen_ids": [4603], "buendel": "Öffentliche Trägerschaft", "zitat": "Entwicklung und Umsetzung von Konzepten zur kommunalen Trägerschaft der Gesundheitsversorgung.", "seite": 59 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4603, "seiten": [60], "grund": "Ausbau ambulanter Versorgung, um stationäre Behandlungen zu vermeiden oder zu verkürzen: Verlagerung der Versorgung, keine Planung oder Investition je Krankenhaus." },
+    { "ursache": 4601, "seiten": [65], "grund": "Übernahme der Investitionskosten stationärer Pflegeeinrichtungen durch das Land: Pflegeeinrichtungen, keine Krankenhäuser." }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Titelseite und Inhaltsverzeichnis (S. 1–6); Kapitel 5 Gesundheit, Therapie, Suchtprävention und Pflege, Abschnitt 5.1 Gesundheitsversorgung (S. 57–59), Therapie und Prävention als Rahmen (S. 59–61); Abschnitt Gesundheitswirtschaft (S. 39–40); Pflege (S. 65–66); Fundstelle S. 48 (Schulbezug). S. 43 fast ohne Text, außerhalb der Gesundheitskapitel. Stand im PDF nicht geprüft (Titelseite ohne Datum gelesen).
+
+Hebel der Checkliste ohne Maßnahme (nicht in JSON, weil der Leitfaden für Thema 46 keine Hebel-Liste führt und die Prüfung „hebel_nicht_gefunden“ nur Leitfaden-Hebel akzeptiert): 4601 „Bund übernimmt über Fonds“ (S. 57–58, kein Bundesfonds für Krankenhausinvestitionen); 4601 „Investitionen über Krankenkassenbeiträge“ (S. 57–58, keine Aussage); 4603 „Planung gemeinsam mit dem Bund“ (S. 57, keine Aussage zu Krankenhausplanung mit dem Bund); 4603 „Leistungsgruppen ausbauen“ (S. 48, nur Schulbezug); 4603 „Kleine Standorte schließen oder zusammenlegen“ (S. 57, keine Aussage).
+
+Neue Bündel: keine eigenen Instrumente. Die Richtungen des Auftrags (Länder erhöhen Investitionsmittel, Standorte und Grundversorgung erhalten, Private Träger und Wettbewerb, Öffentliche Trägerschaft) sind im Leitfaden-Hebel nicht geführt; Koordination bitte prüfen.
+
+Nicht erfasst (Ziele und Bekenntnisse): „Verhütung bezahlbar machen“ (S. 57) ohne Bezug zu Krankenhausfinanzierung; „Ausbau integrierter Versorgungsmodelle“ (S. 57) ohne Bezug zu Krankenhausplanung oder Investitionen; „Förderung kommunaler und gemeinwohlorientierter Trägerstrukturen … unabhängig von Renditeinteressen“ (S. 57) gleiche Richtung wie S. 59, dort erfasst; Arbeitsbedingungen, Digitalisierung und Therapieversorgung (S. 56–61) betreffen Personal, Ambulanz und Digitales, nicht 4601/4603.
+
+Grenzfälle: Zusage „Langfristige, verlässliche Finanzierung …“ (S. 58) als Investitionszusage zu 4601 gewertet, obwohl in einer Zielliste; „Erhalt … von Krankenhäusern“ (S. 57) als Standorterhalt zu 4603 gewertet, obwohl als Ziel formuliert; „Keine weitere Kommerzialisierung“ (S. 58) zu „Private Träger und Wettbewerb“ gezählt.

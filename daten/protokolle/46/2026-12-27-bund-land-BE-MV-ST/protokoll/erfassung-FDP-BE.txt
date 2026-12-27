@@ -1,0 +1,60 @@
+{
+  "partei_id": 14,
+  "land": "BE",
+  "massnahmen": [
+    {
+      "beschreibung": "Bau eines weiteren Bettenhauses an der Charité, des Berliner Universitätsklinikums",
+      "ursachen_ids": [4601],
+      "zitat": "Wir unterstützen die Charité dabei, ihre Vision 2030 zu verwirklichen […] Dazu gehört der Bau eines weiteren Bettenhauses, um die Umnutzung der historischen Klinikgebäude zu Verwaltungs- und Forschungszwecken zu ermöglichen.",
+      "seite": 14
+    },
+    {
+      "beschreibung": "Stärkung der maximalversorgenden Krankenhäuser und Spezialisierung der stationären Krankenhausversorgung",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "zitat": "Deshalb setzen wir uns für die Stärkung der maximalversorgenden Krankenhäuser und die Spezialisierung der stationären Versorgung ein.",
+      "seite": 114
+    },
+    {
+      "beschreibung": "Vollständige Integration des Deutschen Herzzentrums und des Berliner Instituts für Gesundheitswirtschaft in die Charité anstreben",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "zitat": "Beim Berliner Institut für Gesundheitswirtschaft und dem Deutschen Herzzentrum ist eine vollständige Integration in die Charité anzustreben, ohne dabei die Zusammenarbeit mit privaten Partnern zu vernachlässigen.",
+      "seite": 14
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4601, "name": "Länder erhöhen Investitionsmittel", "seite": 14 },
+    { "ursache": 4603, "name": "Leistungsgruppen ausbauen", "seite": 114 },
+    { "ursache": 4603, "name": "Öffentliche Trägerschaft", "seite": 14 }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4601,
+      "seiten": [114],
+      "grund": "Neuordnung der Krankenhausfinanzierung betrifft die Vergütung je Behandlung (nicht Investitionen); Ablehnung ungleicher Behandlung privater Träger ist eine Haltung ohne Handlung."
+    },
+    {
+      "ursache": 4603,
+      "seiten": [114],
+      "grund": "Ziel einer bedarfsgerechteren Notfallversorgung und Modernisierung des Rettungsdienstes ohne konkrete Maßnahme; telefonische Vorberatung und 'ambulant vor stationär' betreffen Steuerung (T1)."
+    }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 1–6); Kapitel „Gesundheit“ (S. 114–117); Fundstellen S. 14, 40, 46, 51, 93; Kapitel „Wissenschaft“ S. 14 (Charité) und „Wirtschaft“ S. 26 (Gesundheitswirtschaft) gelesen.
+
+Grenzfälle:
+- S. 14 Charité: Bettenhaus als Land-Investition in ein Krankenhaus → ursachen_ids 4601.
+- S. 114 „Spezialisierung der stationären Versorgung“: Angebotsplanung pro Haus (R3), als Grenzfall offen; Hebel „Leistungsgruppen ausbauen“ nur wegen Nähe zur Angebotsplanung.
+- S. 14 Herzzentrum/BIG-Integration „anzustreben“: Trägerschaft ist nicht ausdrücklich R3, daher offen; Hebel „Öffentliche Trägerschaft“.
+
+Neue Bündel (Richtungen des Auftrags, im Leitfaden noch nicht bei diesen Ursachen): „Länder erhöhen Investitionsmittel“ (4601), „Leistungsgruppen ausbauen“ (4603), „Öffentliche Trägerschaft“ (4603).
+
+Richtungen ohne Maßnahme (je gezielt gesucht): Bund übernimmt über Fonds (4601) – kein Fonds für Krankenhausinvestitionen (Treffer betreffen Venture Capital und Bodenpolitik); Investitionen über Krankenkassenbeiträge (4601) – nichts; Planung gemeinsam mit dem Bund (4603) – Bundesebene nur für Niederlassung, S. 114–115; Kleine Standorte schließen oder zusammenlegen (4603) – nichts; Standorte und Grundversorgung erhalten (4603) – einziger Treffer S. 93 betrifft den Internet-Universaldienst, kein Krankenhaus; Private Träger und Wettbewerb (4603) – nur Ablehnung ungleicher Behandlung privater Träger bei der Finanzierung (S. 114), Treffer S. 40, 46, 51 betreffen Flächen, Wohnungen und Recycling.
+
+Nicht erfasst: S. 114 Krankenhausfinanzierung (Vergütung, Ursache 2 nicht Teil dieses Auftrags); S. 114 Notfall/Rettungsdienst (Ziel, T1); S. 114 Ablehnung Planungshoheit der Krankenkassen und ungleicher Behandlung privater Träger (Haltung); S. 115–117 Cybersicherheit, Prävention, Pflege, Hebammen, Sucht (keine Ursache dieses Themas).
+
+Seiten ohne Text: S. 1, 94, 100, 105 – nicht im Kapitel Gesundheit, ohne Auswirkung.

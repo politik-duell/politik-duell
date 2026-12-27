@@ -1,0 +1,40 @@
+{
+  "partei_id": 11,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Krankenhausstandorte bis 2030 zu profilierten Zentren in regionalen Versorgungsnetzwerken entwickeln",
+      "ursachen_ids": [4603],
+      "zitat": "Wir werden […] Krankenhäuser zu starken Knotenpunkten entwickeln: Bis 2030 entwickeln wir die Krankenhausstandorte zu klar profilierten Zentren innerhalb regionaler Versorgungsnetzwerke.",
+      "seite": 27
+    },
+    {
+      "beschreibung": "Sektorenübergreifende Planung der Versorgung mit integrierten Versorgungszentren bis 2030",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "zitat": "Wir beenden das Denken in starren Sektoren. Integrierte Versorgungszentren, sektorenübergreifende Planung und länderübergreifende Kooperationen sorgen bis 2030 für effizientere Abläufe, bessere Qualität und kürzere Wege für Patientinnen und Patienten.",
+      "seite": 28
+    },
+    {
+      "beschreibung": "Bis 2030 eine leistungsfähige digitale Infrastruktur in Praxen, Kliniken und Pflegeeinrichtungen schaffen",
+      "ursachen_ids": [],
+      "ursachen_offen": [4601],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Bis 2030 schaffen wir eine leistungsfähige digitale Infrastruktur in Praxen, Kliniken und Pflegeeinrichtungen.",
+      "seite": 29
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4603, "name": "Krankenhausstandorte zu profilierten Zentren entwickeln", "seite": 27 },
+    { "ursache": 4603, "name": "Sektorenübergreifende Versorgungsplanung", "seite": 28 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4601, "seiten": [26, 27, 28, 29], "grund": "Investitionen in Krankenhäuser nur als Rückblick genannt; ansonsten keine Zusage zu Investitionsmitteln für Krankenhäuser. Trägervielfalt-Bekenntnis (S. 27) ist Bestandssicherung ohne Handlung." }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Inhaltsverzeichnis (S. 1–2), Kapitel „Gute Gesundheit und Pflege überall“ (S. 26–29 vollständig), Fundstelle S. 16 (Wirtschaftsförderung, kein Bezug zu Krankenhäusern). Weitere Fundstellen über Suchbegriffe im Text geprüft (Kapitel Wirtschaft, Bildung, Finanzen ohne Krankenhauszusage).
+Richtungen ohne Maßnahme: Länder erhöhen Investitionsmittel für Krankenhäuser (nur Rückblick S. 26 „Investitionen in Krankenhäuser“ – kein Ausblick); Bund-Fonds, Investitionen über Beiträge – keine Fundstelle.
+Nicht erfasst: S. 26 „Die CDU Sachsen-Anhalt hat … Investitionen in Krankenhäuser …“ – Rückblick. S. 27 „Die Trägervielfalt bleibt erhalten …“ – Bekenntnis zu Bestehendem. S. 29 „Universitätskliniken entwickeln wir zu Innovationsmotoren weiter“ – keine Investitionszusage. Medi-Bus, Praxisförderung, Apotheke, Landarztquote – nicht Krankenhaus-Ursachen.
+Neue Bündel: 4601 „Länder erhöhen Investitionsmittel“ bei Maßnahme 3 nur als ursachen_offen (digitale Infrastruktur der Kliniken, Grenzfall zu R1). Seiten ohne Text: S. 1 (Titel), keine Rolle.

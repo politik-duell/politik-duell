@@ -1,0 +1,55 @@
+{
+  "partei_id": 15,
+  "land": "BE",
+  "massnahmen": [
+    {
+      "beschreibung": "Land soll die Investitionskostenzuschüsse für Krankenhäuser an den tatsächlichen Bedarf anpassen und deutlich erhöhen.",
+      "ursachen_ids": [
+        4601
+      ],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Die unzureichenden Investitionskostenzuschüsse müssen dem tatsächlichen Bedarf angepasst und deutlich erhöht werden.",
+      "seite": 69
+    },
+    {
+      "beschreibung": "Flächendeckende Klinikkapazitäten für stationäre und ambulante Betreuung, besonders für Säuglinge und Kleinkinder, sollen vorhanden sein.",
+      "ursachen_ids": [
+        4603
+      ],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Wir fordern flächendeckende Klinikkapazitäten für die stationäre und ambulante Betreuung insbesondere für Säuglinge und Kleinkinder.",
+      "seite": 69
+    }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 3); Kapitel Gesundheit (S. 69–73, Ziel-Kapitel); Haushaltskapitel S. 96–97 (Hebel Bund-Fonds); Fundstellen S. 8, 47, 90 (S. 8 Wohnungsbestände, S. 47 Steuerpolitik allgemein, S. 90 Rundfunk: keine Krankenhausmaßnahme).
+
+Zu 4601 erfasst: S. 69 Investitionskostenzuschüsse erhöhen (Land).
+
+Zu 4603 erfasst: S. 69 flächendeckende Klinikkapazitäten, Bündel „Standorte und Grundversorgung erhalten“. Grenzfall: „Wir fordern …“ ist eher ein Ziel; aufgenommen, weil es Angebot und Standorte der Krankenhäuser betrifft.
+
+Nicht erfasst:
+- S. 69: Fallpauschalen durch leistungsgerechtes System ersetzen, Vergütungsvereinbarungen, Arbeitsverdichtung, Digitalisierung (Vergütung/Personal, nicht Ursache 1 oder 3).
+- S. 69: „Die Schere zwischen stagnierenden Einnahmen und steigenden Ausgaben muss … geschlossen werden“ (Betriebskosten, nicht Investitionen).
+- S. 70: Ambulante Versorgung (Praxen, KV-Notdienstpraxis, Zulassungsbereiche, Studienplätze), Apotheken und Arzneimittel (nicht Krankenhaus-Ursachen).
+- S. 71: Pflegegeld und Investitionszuschuss für Pflegeheime (Pflege, nicht Krankenhaus).
+- S. 97: Investitionsstau allgemein und Regeln für Sondervermögen (keine Krankenhausinvestition).
+- S. 47: „Investitionsoffensive“ für Schulen, Verkehr, Verwaltung (kein Krankenhausbezug).
+
+Richtungen ohne Maßnahme: Bund übernimmt über Fonds; Investitionen über Krankenkassenbeiträge; Planung mit dem Bund; Leistungsgruppen; Schließung kleiner Standorte; Öffentliche Trägerschaft; Private Träger und Wettbewerb (siehe hebel_nicht_gefunden).
+
+Seiten ohne Text: S. 68, 74 (Kapitelübergänge) – keine Rolle, da Text auf S. 69–73 vorhanden.
+
+Hebel-Checkliste (nicht im JSON, weil daten/leitfaeden/46.json keine Hebel-Liste für Ursache 4601/4603 enthält und die Prüfung hebel_nicht_gefunden nur gegen diese Liste akzeptiert; Bitte Koordination prüfen, ob der Leitfaden die Hebel aus dem Auftrag übernehmen soll):
+- 4601 „Bund übernimmt über Fonds“ (S. 97): Haushaltskapitel (S. 96–97) gelesen: nur allgemeine Regeln für Sondervermögen und Bundesmittel, keine Übernahme von Krankenhausinvestitionen durch den Bund.
+- 4601 „Investitionen über Krankenkassenbeiträge“ (S. 69): Gesundheitskapitel (S. 69–73) gelesen: Vergütung durch Krankenkassen wird als Problem genannt, aber keine Finanzierung von Investitionen über Beiträge gefordert.
+- 4603 „Planung gemeinsam mit dem Bund“ (S. 69): Gesundheitskapitel (S. 69–73) gelesen: keine Planung der Krankenhäuser gemeinsam mit dem Bund.
+- 4603 „Leistungsgruppen ausbauen“ (S. 69): Gesundheitskapitel (S. 69–73) gelesen: keine Aussage zu Leistungsgruppen.
+- 4603 „Kleine Standorte schließen oder zusammenlegen“ (S. 69): Gesundheitskapitel (S. 69–73) gelesen: nur Forderung nach Kapazitäten, keine Schließung oder Zusammenlegung von Standorten.
+- 4603 „Öffentliche Trägerschaft“ (S. 69): Gesundheitskapitel (S. 69–73) gelesen: keine Aussage zur Trägerschaft der Krankenhäuser.
+- 4603 „Private Träger und Wettbewerb“ (S. 8, 69): Treffer S. 8 betrifft Wohnungsbestände, nicht Krankenhäuser; Gesundheitskapitel ohne Aussage zu privaten Trägern oder Wettbewerb.
+
+Hinweis Bündel: Die Bündel „Länder erhöhen Investitionsmittel“ (4601) und „Standorte und Grundversorgung erhalten“ (4603) stehen im Auftrag, aber nicht im Leitfaden-Datei daten/leitfaeden/46.json (dort keine buendel-Liste). Keine neuen Bündel erfasst.

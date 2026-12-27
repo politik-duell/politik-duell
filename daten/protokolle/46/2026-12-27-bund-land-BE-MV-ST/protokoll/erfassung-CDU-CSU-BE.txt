@@ -1,0 +1,63 @@
+{
+  "partei_id": 11,
+  "land": "BE",
+  "massnahmen": [
+    {
+      "beschreibung": "Land will die Krankenhausreform mit den Krankenhausträgern umsetzen und gezielt in Infrastruktur und Ausstattung der Krankenhäuser investieren.",
+      "ursachen_ids": [
+        4601
+      ],
+      "ursachen_offen": [
+        4603
+      ],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Wir werden die Umsetzung der Krankenhausreform mit einem klaren, verlässlichen und gemeinsam mit allen Berliner Krankenhausträgern erarbeiteten Konzept vorantreiben. Durch gezielte Investitionen in Infrastruktur und Ausstattung werden wir eine moderne, leistungsfähige und bedarfsgerechte Versorgung sicherstellen.",
+      "seite": 97
+    },
+    {
+      "beschreibung": "Land will Berliner Krankenhäuser krisenfest machen; dafür sollen verlässliche Finanzierungsregelungen für notwendige Reservekapazitäten gelten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "zitat": "Wir werden die Berliner Krankenhäuser krisenfest machen und ihre Resilienz nachhaltig stärken […]. Grundlage hierfür bilden klare Krisenpläne, regelmäßige Übungen, verlässliche Finanzierungsregelungen für notwendige Reservekapazitäten […].",
+      "seite": 100
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4603,
+      "seiten": [
+        96,
+        97,
+        98,
+        100
+      ],
+      "grund": "Keine Zusage zu Leistungsgruppen, Schließung, Zusammenlegung oder Trägerschaft von Krankenhäusern; Krankenhausreform-Konzept als Grenzfall in der ersten Maßnahme erfasst."
+    }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 2–3); Kapitel IX „Gesund und umsorgt in jeder Lebensphase“ (S. 97–100, vollständig); Kapitel VIII „Neue Liegenschaftspolitik“ und „Starke landeseigene Unternehmen“ (S. 92–93); Kapitel IV „Das Boston an der Spree“ (S. 50–51, Charité und Gesundheitswirtschaft); Fundstellen S. 38, 93, 96, 97, 120.
+
+Maßnahme 1 (S. 97): Krankenhausreform mit Konzept und gezielte Investitionen in Infrastruktur und Ausstattung. Grenzfall: Krankenhausplanung (4603) als ursachen_offen. Gleichartige Stelle, nicht erfasst (Hebel Investitionsmittel, eigene Maßnahme nicht nötig): S. 97, Charité „auskömmliche Investitionsmittel in Infrastruktur, Digitalisierung, Spitzenforschung“ – die allgemeinere Krankenhaus-Zusage wurde gewählt.
+
+Maßnahme 2 (S. 100): Resilienz der Krankenhäuser mit Finanzierungsregelungen für Reservekapazitäten. Grenzfall, Zuordnung zu 4601 offen; kein Bündel, da anderer Hebel (Krisenvorsorge, nicht Investitionsförderung allgemein).
+
+Nicht erfasst (gelesen, nicht aufgenommen): S. 97/99 Bürokratieabbau für Krankenhäuser (kein Bezug zu Investitionen oder Planung); S. 97 Charité-Forschung und Ausbildung; S. 98 Bedarfsplanung Psychotherapie (ambulant, nicht Krankenhausplanung); S. 99/100 Personal, Pflegeausbildung, Pflegeinfrastruktur (T27/T38 bzw. andere Themen); S. 100 Notfallversorgung und Portalpraxen an Kliniken (T1); S. 93 Investitionsmittel der Wohnungsbaugesellschaften (kein Krankenhausbezug); S. 50–51 KIS und Gesundheitswirtschaft (Digitalisierung, nicht Ursache); S. 120 Transformationsfonds (Kultur).
+
+Richtungen ohne Maßnahme: siehe hebel_nicht_gefunden (Bund-Fonds, Krankenkassenbeiträge, alle Richtungen der 4603 außer Planung als Grenzfall).
+
+Seiten ohne Text: keine relevanten Seiten betroffen (Seite 95 und 106 sind Kapitel-Trennseiten).
+
+Hebel ohne Fund (Richtungen aus dem Auftrag):
+- 4601 Bund übernimmt über Fonds (S. 120): Der Transformationsfonds steht nur für die Kulturlandschaft (Depotflächen, Ticketverkauf), nicht für Krankenhäuser.
+- 4601 Investitionen über Krankenkassenbeiträge (S. 97, 99): Keine Finanzierung von Krankenhausinvestitionen aus Krankenkassenbeiträgen; Pflegekassen sind nur für das Pflegenotfall-Telefon genannt.
+- 4603 Planung gemeinsam mit dem Bund (S. 97, 100): Krankenhausreform wird nur mit Berliner Krankenhausträgern erarbeitet; kein Bund-Bezug bei der Krankenhausplanung. Land-Konzept als Grenzfall in Maßnahme 1 (ursachen_offen).
+- 4603 Leistungsgruppen ausbauen (S. 97): Krankenhausreform erwähnt, aber keine Aussage zu Leistungsgruppen.
+- 4603 Kleine Standorte schließen oder zusammenlegen (S. 97, 100): Keine Aussage zur Schließung oder Zusammenlegung von Krankenhausstandorten.
+- 4603 Standorte und Grundversorgung erhalten (S. 38, 96): Grundversorgung auf S. 96 meint die Sozialplattform und Teilhabe, nicht Krankenhausstandorte; S. 38 ist eine Liste abgelehnter Vorhaben ohne Zusage.
+- 4603 Öffentliche Trägerschaft (S. 93, 97): Landeseigene Unternehmen (S. 93) betreffen Wohnungsbau und Daseinsvorsorge, keine Krankenhäuser; keine Zusage zur Krankenhausträgerschaft.
+- 4603 Private Träger und Wettbewerb (S. 38, 97): Das Privatisierungsverbot auf S. 38 steht in einer Liste abgelehnter Vorhaben und betrifft nicht Krankenhäuser; keine Aussage zu privaten Krankenhausträgern.
