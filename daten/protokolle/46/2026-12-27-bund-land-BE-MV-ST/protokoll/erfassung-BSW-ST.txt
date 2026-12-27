@@ -1,0 +1,53 @@
+{
+  "partei_id": 17,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Sich gegen die Schließung von Krankenhäusern einsetzen, um die Versorgung in den Regionen zu erhalten.",
+      "ursachen_ids": [4603],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Das BSW Sachsen-Anhalt setzt sich gegen die Schließung von Krankenhäusern ein.",
+      "seite": 57
+    },
+    {
+      "beschreibung": "Krankenhäuser, die für private Träger unattraktiv geworden sind, in die öffentliche Hand zurückführen.",
+      "ursachen_ids": [4603],
+      "buendel": "Öffentliche Trägerschaft",
+      "zitat": "Krankenhäuser, die unter diesen Voraussetzungen für private Träger unattraktiv geworden sind, werden als Teil der öffentlichen Daseinsvorsorge unverzüglich in die öffentliche Hand zurückgeführt.",
+      "seite": 57
+    },
+    {
+      "beschreibung": "Landesförderung und Klinikfinanzierung gezielt für Hebammenstellen und hebammengeleitete Kreißsäle stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4601],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Wir fordern die Landesregierung auf, […] die Klinikfinanzierung gezielt für den Ausbau von Hebammenstellen und hebammengeleiteten Kreißsälen zu stärken.",
+      "seite": 61
+    }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Klinikfinanzierung", "ursache": 4601, "richtung": "Länder erhöhen Investitionsmittel" },
+    { "begriff": "Schließung von Krankenhäusern", "ursache": 4603, "richtung": "Standorte und Grundversorgung erhalten" },
+    { "begriff": "in die öffentliche Hand", "ursache": 4603, "richtung": "Öffentliche Trägerschaft" }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 2–6); Kapitel 4.4 Gesundheit (S. 54–60, dazu Unterkapitel Gesundheit braucht Forschung S. 53); Hebammen (S. 61); Kapitel Kommunen, Daseinsvorsorge (S. 76–77); Fundstellen S. 2, 27, 30–32, 40, 55–57, 66–67, 72, 76–77 (Titel- und Inhaltsverzeichnis, sonst Privatisierung in Wohnen, Polizei, Bahn, Kultur, Kommunen).
+Stand: Titelseite „Beschlossen am 07. März 2026“, entspricht dem Auftrag.
+
+Nicht erfasst:
+- S. 56: Land ist verpflichtet, Krankenhausinvestitionen sicherzustellen, wird dem nicht nachkommen – Lagebeschreibung, keine eigene Zusage.
+- S. 57: Gegen eine zunehmende Privatisierung im Gesundheitswesen aussprechen – Bekenntnis ohne Handlung; Bündel „Private Träger und Wettbewerb“ daher ohne Maßnahme.
+- S. 57: Verbindliches Tariftreuegesetz für Krankenhäuser (Löhne und Tarifbindung, kein Investitions-, Planungs- oder Trägerschaftsinstrument im Sinne R1/R3; Personal nicht Teil dieses Auftrags).
+- S. 53: Unikliniken in die Universitäten eingliedern (Organisation, Forschung und Lehre). Gleichartig zu „Öffentliche Trägerschaft“, dort bereits die konkretere Stelle S. 57 erfasst.
+- S. 53: Bauvorhaben und Investitionen der Unikliniken realistisch und transparent planen und finanzieren – Ziel und Kritik am Sondervermögen, keine konkrete Zusage.
+- S. 58: Bedarfsplanung Psychotherapie anpassen – ambulant, nicht Krankenhaus.
+- S. 76: Land muss ständige Grundfinanzierung für Investitionen in die Daseinsvorsorge vorhalten – allgemein, nicht auf Krankenhäuser bezogen. Gleichartig zu „Länder erhöhen Investitionsmittel“, dort bereits die konkretere Stelle S. 61 erfasst (Grenzfall, nicht in JSON).
+- S. 76–77: Rekommunalisierung sozialer Infrastruktur – allgemein, Krankenhäuser nicht genannt.
+
+Richtungen ohne Maßnahme: Länder erhöhen Investitionsmittel (nur S. 61 als Grenzfall); Bund übernimmt über Fonds; Investitionen über Krankenkassenbeiträge; Planung gemeinsam mit dem Bund; Leistungsgruppen ausbauen; Kleine Standorte schließen oder zusammenlegen (nur Ablehnung der Schließung, S. 56–57, erfasst als Standorterhalt); Private Träger und Wettbewerb (nur Bekenntnis, S. 57).
+Seiten ohne Text: keine relevanten.
+
+Neue Bündel: keine. Die Hinweise zu den Bündeln „Standorte und Grundversorgung erhalten“, „Öffentliche Trägerschaft“ und „Länder erhöhen Investitionsmittel“ betreffen Bündel, die im Auftrag bei den Treffern stehen, aber nicht im Leitfaden; kein eigenes Instrument.

@@ -1,0 +1,59 @@
+{
+  "partei_id": 14,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Land will gezielt in eine moderne, digitale und bedarfsgerechte Krankenhausinfrastruktur investieren.",
+      "ursachen_ids": [4601],
+      "ursachen_offen": [4603],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Wir investieren gezielt in eine moderne, digitale und bedarfsgerechte Infrastruktur.",
+      "seite": 61
+    },
+    {
+      "beschreibung": "Land schließt den begonnenen Prozess der Krankenhausplanung zügig ab, damit Investitionen in sinnvolle Strukturen fließen.",
+      "ursachen_ids": [4603],
+      "buendel": "Planung gemeinsam mit dem Bund",
+      "zitat": "Dafür werden wir sicherstellen, dass das Land den begonnenen Prozess der Krankenhausplanung zügig abschließt. Dadurch wird sichergestellt, dass Investitionen in sinnvolle Strukturen getätigt werden.",
+      "seite": 61
+    },
+    {
+      "beschreibung": "Einsatz für den Erhalt tragfähiger Krankenhausstandorte und eine Strukturreform wegen demografischem Wandel und Fachkräftemangel.",
+      "ursachen_ids": [4603],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Zugleich setzen wir uns für den Erhalt tragfähiger Krankenhausstandorte sowie einer Strukturreform zur Bewältigung der Herausforderungen durch den demografischen Wandel sowie den Fachkräftemangel ein.",
+      "seite": 61
+    },
+    {
+      "beschreibung": "Kliniken sollen digital vernetzt werden, so dass Spezialwissen auch an kleinere Standorte gelangt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "neue_buendel": [{ "ursache": 4603, "name": "Digitale Vernetzung von Kliniken", "seite": 61 }],
+      "zitat": "Kliniken werden so vernetzt, dass spezialisierte Expertise, zum Beispiel in den Bereichen der Radiologie, Pädiatrie und Neurologie, digital in kleinere Standorte hineinwirkt.",
+      "seite": 61
+    }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4603, "seiten": [9, 61, 62], "grund": "Privatisierungsoffensive S. 9 betrifft Landesbeteiligungen allgemein, keine Krankenhäuser. S. 61 Gesundheitszentren (sektorübergreifend) und S. 62 Kooperation der Unikliniken (Forschung und Verwaltung) ohne Bezug zu Planung oder Standorten." }
+  ],
+  "stand_im_pdf": "Stand: 05.06.2026 (Titelseite); Auftrag: 2026-04-25"
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 2); Kapitel 4 „Gleichwertige Lebensverhältnisse“ S. 56–58 (Landesentwicklung, Lage); Kapitel „Gesundheit und Rettungswesen“ S. 59–64 vollständig (Krankenhauslandschaft S. 61, Universitätsmedizin S. 62, Rettungsdienst S. 62–63, Apotheken S. 63, Pflege S. 63–64); Fundstellen S. 8, 9, 28, 55, 61 geprüft. S. 1 ohne Text (Titelseite, unkritisch).
+
+Maßnahmen: Krankenhausinvestitionen (4601) S. 61; Planung (4603) S. 61; Standorterhalt (4603) S. 61; digitale Vernetzung kleiner Standorte (4603, ursachen_offen, Grenzfall zu R3, im Zweifel aufgenommen) S. 61.
+
+Bündel-Hinweis: Das Bündel „Planung gemeinsam mit dem Bund“ ist hier für eine reine Landesplanung genutzt (gleicher Hebel Planung, Programm nennt keinen Bund-Bezug). Koordination bitte prüfen.
+
+Nicht erfasst:
+- S. 8 „Investitionsmittel“: Bürokratie und Wirtschaft, nicht Krankenhäuser.
+- S. 9 Privatisierungsoffensive: Landesbeteiligungen allgemein, kein Bezug zu Krankenhäusern.
+- S. 56 Krankenhausdruck und offene Planung: Lagebeschreibung.
+- S. 59–60 mobile Versorgung, Prävention, Ambulant, Physician Assistant: kein Krankenhaus-Bezug zu 4601/4603.
+- S. 61 lokale Gesundheitszentren: sektorübergreifend, kein Planungs- oder Investitionshebel.
+- S. 62 Universitätskliniken (Kooperationsverträge, Abbau Doppelstrukturen in Forschung und Verwaltung), Innovationsfonds, KIMBIO: Forschung und Verwaltung, nicht Krankenhausplanung.
+- S. 62–63 Rettungsdienst, Telenotarzt, Leitstellen: Notfallversorgung, nicht 4601/4603.
+
+Richtungen ohne Maßnahme: Bund übernimmt über Fonds (keine Treffer, Bund-Ebene nicht Teil des Landesprogramms); Investitionen über Krankenkassenbeiträge (keine Fundstelle); Leistungsgruppen ausbauen; Kleine Standorte schließen oder zusammenlegen (kein Treffer, Programm will Standorte erhalten); Öffentliche Trägerschaft; Private Träger und Wettbewerb (nur S. 9, Landesbeteiligungen, nicht erfasst).

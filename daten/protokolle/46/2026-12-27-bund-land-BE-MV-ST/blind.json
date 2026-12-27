@@ -1,0 +1,1468 @@
+{
+  "pruefsumme": "f91da8d6f494c305442e58dc7e65b33fecec148fd637732d8153417f6c28a6db",
+  "thema": {
+    "id": 46,
+    "name": "Krankenhaus und Medikamente",
+    "ziel": "Menschen erreichen die medizinische Versorgung, die sie brauchen, und bekommen verordnete Medikamente, wenn sie sie brauchen."
+  },
+  "ursachen": [
+    {
+      "id": 4601,
+      "beschreibung": "Die Fördermittel der Länder für Krankenhäuser sind 1991 bis 2017 real um rund 36 % gesunken (SVR-Gutachten 2018/19).",
+      "ebene": "land"
+    },
+    {
+      "id": 4602,
+      "beschreibung": "Krankenhäuser erlösen überwiegend je Behandlungsfall: Der DRG-Anteil liegt bei 74 bis 90 % der Krankenhausvergütung (SVR-Gutachten 2018/19).",
+      "ebene": "bund"
+    },
+    {
+      "id": 4603,
+      "beschreibung": "Das Nebeneinander von Überkapazitäten insgesamt und zu geringen Investitionen je Einrichtung deutet auf eine nicht bedarfsgerechte Krankenhausplanung der Länder hin (SVR-Gutachten 2018/19).",
+      "ebene": "land"
+    },
+    {
+      "id": 4604,
+      "beschreibung": "Fertigungsprobleme machten laut EU-Rechnungshof 2025 die Hälfte der Ursachen gemeldeter Engpässe aus (24 EWR-Länder, 2022/2023).",
+      "ebene": "bund"
+    },
+    {
+      "id": 4605,
+      "beschreibung": "Der Einkauf von Arzneimitteln ist überwiegend auf den Preis ausgerichtet; das fördert Auslagerung und Konzentration der Hersteller (EU-Rechnungshof 2025, S. 8).",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        4601
+      ],
+      "text": "Zu 1 gehört, dass Länder die Investitionen der Krankenhäuser (Gebäude, Geräte, Umbau) nicht in dem Umfang finanzieren, den der Bedarf verlangt. Nicht dazu: Vergütung je Behandlung (2), Planung der Standorte (3), Betriebskosten und Personal (T27, T38). Grenzfall: Investitionen, die Kliniken aus Behandlungserlösen decken, nur als ursachen_offen zu 2."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        4602
+      ],
+      "text": "Zu 2 gehört, dass Krankenhäuser ihre Erlöse überwiegend je Behandlungsfall erhalten und Vorhaltung (Bereitschaft ohne Fallzahl) nicht pauschal vergütet wird. Nicht dazu: fehlende Investitionsmittel der Länder (1), Planung der Standorte (3), Kassenausgaben und Zuzahlungen (T38). Die Vorhaltevergütung der Reform ist ein eigener Vergütungsbestandteil; ihr Wirkungsbeginn ist nicht Teil der Ursache."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        4603
+      ],
+      "text": "Zu 3 gehört, dass Zahl, Größe und Angebot der Krankenhäuser in einer Region nicht zum Bedarf passen, also Planung und Investitionen je Haus. Nicht dazu: Geldmangel für Investitionen allgemein (1), Fallvergütung (2), Steuerung in Notaufnahmen und Arzttermine (T1). Die Ursache sagt nicht, ob Standorte reduziert oder erhalten werden sollen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        4604
+      ],
+      "text": "Zu 4 gehört, dass Probleme bei der Herstellung von Arzneimitteln und Wirkstoffen (etwa Qualitätsmängel, Pannen, Kontrollen) die Lieferung unterbrechen. Nicht dazu: Konzentration der Hersteller sowie Preis- und Vergabelogik (5), allgemeine Rohstoffabhängigkeit der Industrie (T44). Grenzfall: Nachfragesprünge bei einzelnen Arzneimitteln nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        4605
+      ],
+      "text": "Zu 5 gehört, dass Einkauf und Erstattung von Arzneimitteln überwiegend auf den Preis ausgerichtet sind und dadurch Auslagerung und Konzentration der Hersteller gefördert werden. Rabattverträge gehören zu 5, soweit sie Preis oder Vergabe regeln. Nicht dazu: Herstellungsprobleme selbst (4). Grenzfall: Wirkung auf einzelne Arzneimittel nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Einsatz für den Erhalt tragfähiger Krankenhausstandorte und eine Strukturreform wegen demografischem Wandel und Fachkräftemangel.",
+      "zitat": "Zugleich setzen wir uns für den Erhalt tragfähiger Krankenhausstandorte sowie einer Strukturreform zur Bewältigung der Herausforderungen durch den demografischen Wandel sowie den Fachkräftemangel ein.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "8bcda3f2f57e5186"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Arzneimittelpreise sollen in der EU einheitlich festgelegt werden.",
+      "zitat": "Preise müssen in der EU einheitlich festgelegt werden.",
+      "ursachen_ids": [
+        4605
+      ],
+      "pruefsumme": "ce4c1b0373e83aa2"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Universitätsmedizinen sollen in der Versorgungsplanung der Krankenhausstrukturen eine zentrale Rolle einnehmen.",
+      "zitat": "Im Rahmen der Krankenhausstrukturen des Landes werden wir dafür sorgen, dass die Universitätsmedizinen in [Land] und [Land] eine zentrale Rolle in der Versorgungsplanung einnehmen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "bf027f875c16e798"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "bund",
+      "beschreibung": "Patente für lebenswichtige Medikamente sollen überwunden werden, um monopolartige Preisbildung zu verhindern.",
+      "zitat": "Patente für lebenswichtige Medikamente müssen (auch international) überwunden werden, um monopolartige Preisbildungen zu verhindern.",
+      "ursachen_ids": [
+        4605
+      ],
+      "pruefsumme": "764b4a75ab37db49"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Rekommunalisierung von Krankenhäusern, die private Träger aufgeben.",
+      "zitat": "Wir streben die Rekommunalisierung an, wo Private sich aus der Verantwortung ziehen und Häuser oder Abteilungen aufgeben und Qualitäts- und Personalstandards unterlaufen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "a372ab2737c6d9bd"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Alle Krankenhäuser sollen erhalten bleiben; flächendeckende stationäre Grundversorgung in allen Regionen wird zugesagt.",
+      "zitat": "Wir haben es geschafft, dass alle Krankenhäuser im Land erhalten worden sind. Diesen Einsatz für eine gute und erreichbare Versorgung in [Land] werden wir fortsetzen! Konkret werden wir eine flächendeckende stationäre Versorgung in der Regel- und Grundversorgung in allen Regionen unseres Landes gewährleisten.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "6b22a21408232b67"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Standort- und Wettbewerbsbedingungen der Pharma- und Gesundheitswirtschaft verbessern, neue Produkte schneller zulassen.",
+      "zitat": "Wir werden die Standort- und Wettbewerbsbedingungen verbessern und die Entwicklung neuer Produkte erleichtern, zum Beispiel durch schnellere Zulassungsverfahren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4604
+      ],
+      "pruefsumme": "6f0a38ff159d461f"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Private Betreiber sollen Krankenhäuser ohne Gewinnmöglichkeit führen dürfen.",
+      "zitat": "Private Konzerne sollen zwar weiterhin Krankenhäuser betreiben dürfen, aber ohne Gewinnmöglichkeit",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "b171dd3380a7c953"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Konzepte zur kommunalen Trägerschaft der Gesundheitsversorgung entwickeln und umsetzen.",
+      "zitat": "Entwicklung und Umsetzung von Konzepten zur kommunalen Trägerschaft der Gesundheitsversorgung.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "c13a15c53e04a0c9"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser, die für private Träger unattraktiv geworden sind, in die öffentliche Hand zurückführen.",
+      "zitat": "Krankenhäuser, die unter diesen Voraussetzungen für private Träger unattraktiv geworden sind, werden als Teil der öffentlichen Daseinsvorsorge unverzüglich in die öffentliche Hand zurückgeführt.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "51f07ac062565fb5"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Land will [Land] Krankenhäuser krisenfest machen; dafür sollen verlässliche Finanzierungsregelungen für notwendige Reservekapazitäten gelten.",
+      "zitat": "Wir werden die [Land] Krankenhäuser krisenfest machen und ihre Resilienz nachhaltig stärken […]. Grundlage hierfür bilden klare Krisenpläne, regelmäßige Übungen, verlässliche Finanzierungsregelungen für notwendige Reservekapazitäten […].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "6721854c3e08de1a"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "bund",
+      "beschreibung": "Notwendige Anpassungen der Krankenhausstruktur sollen planvoll und bedarfsgerecht erfolgen, nicht über Insolvenzen.",
+      "zitat": "Notwendige Strukturanpassungen […] müssen planvoll und bedarfsgerecht stattfinden statt über die kalte Strukturbereinigung durch Krankenhaus-Insolvenzen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "ebb3354092f14c75"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Die vom Bund vorgesehene Krankenhausreform soll das Land mutig umsetzen, um die stationäre Versorgung abzusichern und ambulant zu ergänzen.",
+      "zitat": "Dabei wollen wir als Land die vom Bund vorgesehene Krankenhausreform mutig und weitsichtig umsetzen, um die stationäre Versorgung fachlich hochwertig und erreichbar abzusichern.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "0390169595947993"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Land fördert über ein Landesprogramm den barrierefreien Um- und Neubau von Praxen, Gesundheitszentren und Krankenhäusern.",
+      "zitat": "Mit einem Landesprogramm wollen wir den barrierefreien Um- und Neubau von Praxen, Gesundheitszentren und Krankenhäusern fördern.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "91c024efce750f3c"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Zukunftsperspektive für alle Krankenhausstandorte; Erreichbarkeit der Grundversorgung und Notaufnahmen innerhalb von 30 Minuten PKW-Fahrtzeit.",
+      "zitat": "Wir schaffen eine verlässliche Zukunftsperspektive für alle Krankenhausstandorte im Land, indem finanzielle, personelle und rechtliche Rahmenbedingungen gesichert werden. Die Erreichbarkeit der Grundversorgung sowie der stationären Notaufnahmen soll innerhalb von maximal 30 Minuten PKW-Fahrtzeit gewährleistet werden, um eine flächendeckende Versorgung sicherzustellen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "36bca838fe64b9de"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Regionale Spielräume für Versorgung schaffen, darunter Regionalbudgets und Aufhebung der Trennung ambulant und stationär",
+      "zitat": "Den verantwortlichen Akteuren vor Ort werden wir gesetzliche und finanzielle Spielräume einräumen, die regional zugeschnittene Versorgung und kreative Lösungen ermöglichen, darunter Regionalbudgets und die weitere Aufhebung der strikten Trennung von ambulanter und stationärer Versorgung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "f73cb77fe37924fc"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "bund",
+      "beschreibung": "Der Bund soll regionale Grundversorgung und sektorenübergreifende Behandlung verlässlich finanzieren.",
+      "zitat": "Dafür muss der Bund sektorenübergreifende Behandlung und regionale Grundversorgung verlässlich und ausreichend finanzieren",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "e7e73db5693efdca"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Landesweit eine integrierte Bedarfsplanung, in der ambulante und stationäre Versorgung gemeinsam betrachtet werden.",
+      "zitat": "Wir wollen eine integrierte Bedarfsplanung auf Landesebene, bei der ambulante und stationäre Versorgung gemeinsam betrachtet werden.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "32884edf41b5bc80"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Sich gegen die Schließung von Krankenhäusern einsetzen, um die Versorgung in den Regionen zu erhalten.",
+      "zitat": "[Partei] [Land] setzt sich gegen die Schließung von Krankenhäusern ein.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "e79ce7f451af1867"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Privatisierungsstopp für Daseinsvorsorge, auch im Gesundheitsbereich, mit Rückholung in die öffentliche Hand.",
+      "zitat": "Wir werden einen Privatisierungsstopp verhängen und die Bereiche des täglichen Lebens Stück für Stück in die öffentliche Hand zurückholen […] Wohnen, Nahverkehr, Sorgearbeit und Gesundheit muss uns allen dienen – nicht dem Profit privater Konzerne.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "94ea6b10a9a43fc5"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Keine Privatisierung von Krankenhäusern mehr: Kommunen und Land haben Vorrang vor privaten Käufern.",
+      "zitat": "Grundsatz muss sein: Kommunen und das Land haben immer Vorrang vor privaten Käufern.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "e0a3449dda94f6ff"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "bund",
+      "beschreibung": "Verteilung niedergelassener Ärzte besser organisieren und enger mit der Krankenhausplanung der Länder verknüpfen.",
+      "zitat": "Die Verteilung von niedergelassenen Ärzt*innen muss besser organisiert und enger mit der Krankenhausplanung der Länder verknüpft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "1cd5e6783e61f400"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Land sichert die Investitionskostenfinanzierung der Krankenhäuser und unterstützt Umbaumaßnahmen aus Landesmitteln.",
+      "zitat": "Dazu werden wir die bestehenden Krankenhäuser durch eine verlässliche, langfristig ausgerichtete Investitionskostenfinanzierung sichern und Umbaumaßnahmen aus Landesmitteln unterstützen.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "68b9d9111152e66a"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Kleinere Krankenhäuser sollen sich zu regionalen Versorgungszentren weiterentwickeln.",
+      "zitat": "Wir entwickeln bestehende Versorgungsstrukturen zu regionalen Gesundheitszentren weiter […]. Besonders kleinere Krankenhäuser sollen sich zu regionalen Versorgungszentren weiterentwickeln, präventive Angebote integrieren und mit anderen Leistungsanbietern enger vernetzt arbeiten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "9316f79815096164"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Kommunale integrierte Versorgungszentren sollen ambulante, stationäre und Notfallleistungen aus einer Hand anbieten.",
+      "zitat": "Wir wollen: integrierte Versorgungszentren in kommunaler Trägerschaft, die ambulante, stationäre und Notfallleistungen aus einer Hand anbieten und eine bessere Anbindung an Krankenhäuser höherer Versorgungsstufen gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "8ae5a80a867ebd70"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Land will kommunale Gesundheitszentren fördern, um die wohnortnahe Versorgung zu sichern, mit Förderprogramm und Ideenwettbewerb.",
+      "zitat": "Wir wollen kommunale Gesundheitszentren fördern, um die wohnortnahe Versorgung zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "2df7453925548dea"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Land schließt den begonnenen Prozess der Krankenhausplanung zügig ab, damit Investitionen in sinnvolle Strukturen fließen.",
+      "zitat": "Dafür werden wir sicherstellen, dass das Land den begonnenen Prozess der Krankenhausplanung zügig abschließt. Dadurch wird sichergestellt, dass Investitionen in sinnvolle Strukturen getätigt werden.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "840bc5030cda5373"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Ein Landes-Härtefallfonds von 15 Millionen Euro jährlich soll finanziell angeschlagene Krankenhäuser unterstützen.",
+      "zitat": "Zusätzlich wird ein Härtefallfonds in Höhe von 15 Millionen Euro pro Jahr eingerichtet, um finanziell angeschlagene Krankenhäuser zu unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "35429eb91cbc826b"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Bessere Vergütungsregelungen für unverzichtbare Arzneimittel der Grund- und Notfallversorgung etablieren.",
+      "zitat": "Bei unverzichtbaren Medikamenten der Grund- und Notfallversorgung ist es unser Ziel, bessere Vergütungsregelungen zu etablieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4605
+      ],
+      "pruefsumme": "de120506df17d9bc"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Wohnortnahe Krankenhausversorgung und Notfallstrukturen auch künftig sichern.",
+      "zitat": "Wir sichern auch künftig wohnortnahe Versorgung und Notfallstrukturen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "00cd9b1e0d60852f"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Abhängigkeit von Arzneimittelimporten verringern",
+      "zitat": "Importabhängigkeiten etwa bei Medikamenten wollen wir verringern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4604
+      ],
+      "pruefsumme": "b3508fa744a7dce5"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Fehlanreize, die zu Überversorgung und Überangebot an Krankenhausleistungen führen, sollen beseitigt werden.",
+      "zitat": "Fehlanreize für eine Überversorgung und ein Überangebot an Krankenhausleistungen müssen bereinigt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "cf97059635fe6b09"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Stärkung der Schwerpunkt- und Universitätskliniken für komplexe und spezialisierte Behandlungen.",
+      "zitat": "Für komplexe und spezialisierte Behandlungen braucht es leistungsfähige Kliniken mit hoher medizinischer Qualität. Wir stärken die Schwerpunkt- und Universitätskliniken im Land.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "f32e92e8e2ac4d8d"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Krankenhausreform vorantreiben, mit Spezialisierung, Kooperation und Qualität.",
+      "zitat": "Gleichzeitig treiben wir die Krankenhausreform voran. Sie setzt auf Spezialisierung, Kooperation und Qualität.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "93dfcaf8a204b2a3"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Kliniken sollen digital vernetzt werden, so dass Spezialwissen auch an kleinere Standorte gelangt.",
+      "zitat": "Kliniken werden so vernetzt, dass spezialisierte Expertise, zum Beispiel in den Bereichen der Radiologie, Pädiatrie und Neurologie, digital in kleinere Standorte hineinwirkt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "8bb46242b7a18602"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Krankenhausreform weiter umsetzen und gemeinsam mit den Ländern vorantreiben.",
+      "zitat": "Die Umsetzung der Krankenhausreform werden wir weiter vorantreiben und gemeinsam mit den Ländern umsetzen.",
+      "ursachen_ids": [
+        4602
+      ],
+      "pruefsumme": "d757c2f24999f635"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Gesundheitsregionen als Verbünde von Krankenhäusern, Praxen und Versorgungszentren schaffen.",
+      "zitat": "Wir sorgen für eine gute Versorgung vor Ort: Mit niedrigschwelligen Gesundheitskiosken ermöglichen wir wohnortnahe Beratung und mit Gesundheitsregionen schaffen wir Verbünde von Krankenhäusern, niedergelassenen Ärzt*innen und Versorgungszentren, in denen alle Gesundheitsberufe zusammenarbeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "09657fb785f4fa4f"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Krankenhausplanung des Landes soll sich an Bedarfen orientieren und als demokratische Planung gegen Marktversagen wirken.",
+      "zitat": "[Land] muss diese Chance nutzen, um dem Marktversagen eine starke, demokratische Planung entgegenzusetzen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "75d721d4a422862e"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Angebote der Außenbezirks-Krankenhäuser mit den Kliniken im [Land] Umland in gemeinsamer Planung abstimmen.",
+      "zitat": "Besonders Außenbezirke brauchen bessere haus- und fachärztliche sowie therapeutische Angebote; die Angebote der Krankenhäuser der Außenbezirke werden wir im Rahmen der gemeinsamen Krankenhausplanung [Land]-[Land] mit den Kliniken im [Land] Umland abstimmen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "697f60060506a17c"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Land soll Krankenhausinvestitionen auf bedarfsgerechtes Niveau steigern und die Kürzungen zurücknehmen.",
+      "zitat": "Wir werden die vom jetzigen [Land] verursachten Kürzungen nicht nur zurücknehmen, sondern die Krankenhausinvestitionen auf ein bedarfsgerechtes Niveau steigern.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "d045adc1f4a6a8e2"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Bundes-Sondervermögen für die Sanierung der Krankenhäuser einsetzen.",
+      "zitat": "Das spiegelt sich auch in der Belegung des Sondervermögens des Bundes wider: […] Fünftens die Sanierung unserer Krankenhäuser",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "c4231e630a3cf353"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Kriseninterventionszentren mit Kurzzeitaufnahme sollen in jedem Bezirk eingerichtet werden.",
+      "zitat": "Kriseninterventionszentren mit Kurzzeitaufnahme, Notfall-Chats und aufsuchenden Hilfen sollen in jedem Bezirk eingerichtet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "8489c9ea38c88340"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Land unterstützt landesseitig finanzierte Sicherstellungszuschläge, um Krankenhausstandorte und die Versorgung zu sichern.",
+      "zitat": "Zur Sicherung der Versorgung unterstützen wir landesseitig finanzierte Sicherstellungszuschläge wie auch die Rekommunalisierung […] von Krankenhäusern.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "98a82378fd53f9c3"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Krankenhaus- und ambulante Versorgung sollen gemeinsam und sektorenübergreifend geplant werden.",
+      "zitat": "Wir wollen: […] eine Strukturreform, die ambulante und stationäre Versorgung nicht mehr getrennt plant, sondern gemeinsam und sektorenübergreifend strukturiert",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "5df113334275ddd6"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Wohnortnahe, ausreichende Versorgung mit Geburtshilfe sichern.",
+      "zitat": "Für eine geschlechtergerechte Gesundheitsversorgung wollen wir: • eine wohnortnahe, ausreichende Versorgung der Geburtshilfe […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "e89fd301d6947895"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser sollen über eine angemessene Investitionsfinanzierung des Landes ausreichend finanziert werden, damit die flächendeckende Versorgung gesichert ist.",
+      "zitat": "Krankenhausreform vorantreiben: Durch die sektorenübergreifende medizinische Versorgung, die bedarfsgerechte Öffnung der Krankenhäuser für ambulante Leistungen im ländlichen Raum sowie durch eine angemessene Investitionsfinanzierung der Krankenhäuser stellen wir die flächendeckende Versorgung der Bevölkerung sicher.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "78d502bd06c2dcd5"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "bund",
+      "beschreibung": "Kommunale Versorgungszentren als Rückgrat der wohnortnahen Versorgung fördern.",
+      "zitat": "Wir wollen kommunale Versorgungszentren als Rückgrat der wohnortnahen Gesundheitsversorgung fördern!",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "26254d1e5711ae22"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "bund",
+      "beschreibung": "Privatversicherte an den Transformationskosten der Krankenhausreform beteiligen.",
+      "zitat": "Wir werden weiter darauf achten, dass sich auch die privaten Versicherungen an den Transformationskosten beteiligen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "b0a3fa551126055b"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Land unterstützt bei erforderlichen Rekommunalisierungen von Krankenhäusern finanziell und engagiert sich für die Krankenhauslandschaft.",
+      "zitat": "Auch wenn der Sicherstellungsauftrag bei den Landkreisen und kreisfreien Städten liegt, wird sich das Land zur Sicherung der Krankenhauslandschaft engagieren und bei erforderlichen Rekommunalisierungen finanzielle Unterstützung leisten.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "793e0581b751c3c6"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Spezialisierte Angebote in der Krankenhausversorgung vorhalten",
+      "zitat": "In der Krankenhausversorgung wollen wir spezialisierte und damit bessere Angebote vorhalten […]",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "a31876cfb1234657"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Bestehende Geburtsstationen werden gesichert, sofern die medizinische Qualität gewährleistet ist.",
+      "zitat": "Bestehende Geburtsstationen werden gesichert, sofern die medizinische Qualität gewährleistet ist.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "de722489029c9d14"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Regionale Grundversorgung, Notaufnahmen und Geburtshilfe per Budget-Vereinbarung flächendeckend absichern",
+      "zitat": "Regionale Grundversorgung, Notaufnahmen und Geburtshilfestationen werden wir daher durch individuelle Budget-Vereinbarungen flächendeckend absichern.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "a66796974f6b139b"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "bund",
+      "beschreibung": "Integrierte, sektorenübergreifende Versorgungskonzepte verstetigen",
+      "zitat": "Wir fordern die Verstetigung der innovativen integrativen Versorgungskonzepte, die vor Ort bislang entwickelt wurden und eine vernetzte Versorgung über alle Akteure hinweg vorsehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "233961d85a243705"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Das Netz der Krankenhausstandorte als Ankerpunkte der Versorgung erhalten und weiterentwickeln, auch bei der Umsetzung der Krankenhausreform.",
+      "zitat": "Wir wollen: […] Das Netz der Krankenhausstandorte im Zuge der Umsetzung der bundesweiten Krankenhausreform als Ankerpunkte der medizinischen Versorgung erhalten und weiterentwickeln.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "ccc3d529c4689d69"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Land will die Krankenhausreform mit den Krankenhausträgern umsetzen und gezielt in Infrastruktur und Ausstattung der Krankenhäuser investieren.",
+      "zitat": "Wir werden die Umsetzung der Krankenhausreform mit einem klaren, verlässlichen und gemeinsam mit allen [Land] Krankenhausträgern erarbeiteten Konzept vorantreiben. Durch gezielte Investitionen in Infrastruktur und Ausstattung werden wir eine moderne, leistungsfähige und bedarfsgerechte Versorgung sicherstellen.",
+      "ursachen_ids": [
+        4601
+      ],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "d99632adc4afa7e7"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "bund",
+      "beschreibung": "Arzneimittelgroßhandel zur Vorhaltung von zwei Monatsbedarfen versorgungsrelevanter Arzneimittel verpflichten",
+      "zitat": "Der Arzneimittelgroßhandel in Deutschland wird verpflichtet werden, mindestens die Menge der durchschnittlichen zwei Monatsbedarfe bei versorgungsrelevanten Arzneimitteln vorzuhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4604
+      ],
+      "pruefsumme": "6559e5e264cb2cc2"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "bund",
+      "beschreibung": "Bund und Länder sollen nachhaltig in Krankenhäuser investieren; die Vermögensteuer könnte dabei helfen.",
+      "zitat": "Bund und Länder müssen nachhaltig in die Krankenhäuser investieren! Die Vermögensteuer kann ihnen dabei helfen.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "c0b6808e8e2fd8bd"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Das Modell hebammengeleiteter Kreißsäle soll landesweit etabliert werden, damit Gebärende es wählen können.",
+      "zitat": "Das Erfolgsprojekt „hebammengeleiteter Kreißsaal“ in Halle, [Land], Stendal und Wernigerode wollen wir landesweit etablieren, sodass jede Gebärende die Wahl hat, ihr Kind in einer solchen Umgebung zur Welt zu bringen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "0d71e0d3df3f390c"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Einheitliches, einfaches Vergütungssystem, das die Vorhaltekosten der Leistungserbringer absichert",
+      "zitat": "Unser Ziel ist zudem ein einheitliches und einfaches Vergütungssystem, das zugleich die Vorhaltekosten der Leistungserbringer absichert.",
+      "ursachen_ids": [
+        4602
+      ],
+      "pruefsumme": "b52c9871f16ed5e2"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Kommunale Ebene in Planung und Organisation der Versorgung stärken; Privatisierung zurückdrängen",
+      "zitat": "Wir wollen eine Stärkung der kommunalen Ebene in der Planung und Organisation der Gesundheits- und Pflegeversorgung. Die in den letzten Jahren verstärkte Privatisierung hat keine […] Verbesserung der Versorgung erbracht und muss zurückgedrängt werden.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "7c96de754b05e8e4"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Ein bestimmtes [Land] Krankenhaus soll als vollwertiges Krankenhaus erhalten werden.",
+      "zitat": "Wir wollen das Jüdische Krankenhaus [Land] als vollwertiges Krankenhaus erhalten – am besten in Kooperation mit der öffentlichen Hand.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "2fca354d487c0a38"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Langfristige, verlässliche Finanzierung gesundheitlicher Infrastruktur unabhängig von Sparzwängen des Landes.",
+      "zitat": "Langfristige, verlässliche Finanzierung gesundheitlicher Infrastruktur, unabhängig von kurzfristigen Sparzwängen.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "4192f938e2414df8"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser im ländlichen Raum sollen bedarfsgerecht für ambulante Leistungen geöffnet werden.",
+      "zitat": "Krankenhausreform vorantreiben: Durch die sektorenübergreifende medizinische Versorgung, die bedarfsgerechte Öffnung der Krankenhäuser für ambulante Leistungen im ländlichen Raum […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "051bc0a6931504d7"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Land will gezielt in eine moderne, digitale und bedarfsgerechte Krankenhausinfrastruktur investieren.",
+      "zitat": "Wir investieren gezielt in eine moderne, digitale und bedarfsgerechte Infrastruktur.",
+      "ursachen_ids": [
+        4601
+      ],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "3d356c3089749c3e"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "bund",
+      "beschreibung": "Erhalt und bessere Integration der Krankenhäuser in der Versorgung vor Ort fordern",
+      "zitat": "Wir fordern einen Erhalt und bessere Integration der Krankenhäuser in die Gesundheitsversorgung vor Ort.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "f5c5fe2764a57662"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser werden mit 250 Mio. Euro aus einem Bundes-Sondervermögen für Infrastruktur und Klimaneutralität gestärkt.",
+      "zitat": "Aus dem Sondervermögen für Infrastruktur- und Klimaneutralität des Bundes stärken wir die Krankenhäuser in [Land] mit insgesamt 250 Millionen Euro.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "3b2100a1a3df8a19"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Die bisherigen Verbesserungen bei der Liefersicherheit von Arzneimitteln sollen schnell für alle Arzneimittel greifen",
+      "zitat": "Ferner wollen wir dafür sorgen, dass die Verbesserungen der letzten Jahre bei der Liefersicherheit von Arzneimitteln schnell für alle Arzneimittel greifen.",
+      "ursachen_ids": [
+        4604
+      ],
+      "pruefsumme": "fbf8a14b1549e0c1"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Land stellt einen Rettungsschirm von 300 Mio. Euro für Krankenhäuser bereit, um ausbleibende Investitionsförderung auszugleichen.",
+      "zitat": "Wir wollen: […] einen Rettungsschirm für Krankenhäuser von 300 Mio. Euro vom Land, um die ausbleibende Investitionsförderung auszugleichen und weitere Insolvenzen und Schließungen zu verhindern",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "5d2c700a120ff59e"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Krankenkassen sollen größere Mengen und längere Laufzeiten bei Therapien einkaufen dürfen, wenn sie in Deutschland hergestellt werden",
+      "zitat": "Außerdem wollen wir für eine stärkere Produktion von Arzneimitteln in Deutschland und Europa sorgen: Krankenkassen sollen zusammen mit anderen nationalen und europäischen Akteuren größere Mengen an Therapien über längere Zeiträume einkaufen dürfen, wenn diese bei uns hergestellt werden.",
+      "ursachen_ids": [
+        4604
+      ],
+      "ursachen_offen": [
+        4605
+      ],
+      "pruefsumme": "de5d518bb2f20de1"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Eine zentrale digitale Agentur soll Investitionsvorhaben im Gesundheitsbereich von der Planung bis zur Eröffnung begleiten.",
+      "zitat": "Wir werden: eine zentrale, digitale One-Stop-Agency für Gesundheitsinvestitionen einrichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "f74a4accfd2598fb"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "bund",
+      "beschreibung": "Grundversorgung im Krankenhaus-Strukturwandel erhalten; die Planungshoheit der Länder bleibt unberührt.",
+      "zitat": "Die stationäre Versorgung mit einer flächendeckenden Grund- und Regelversorgung insbesondere im ländlichen Raum […] Ziel muss sein, einen […] kalten Strukturwandel in der Krankenhauslandschaft zu verhindern.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "78769377c7de585a"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Einführung der Leistungsgruppen soll an die Gegebenheiten des Landes angepasst statt starr nach bundesweiten Maßstäben umgesetzt werden.",
+      "zitat": "Wir werden dafür sorgen, dass die Einführung von Leistungsgruppen nicht starr nach bundesweiten Maßstäben erfolgt",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "e51c7196bba7aa27"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "land",
+      "beschreibung": "Gemeinwohlorientierte Krankenhausplanung unter Beteiligung der Bevölkerung.",
+      "zitat": "[Partei] [Land] fordert eine gemeinwohlorientierte Krankenhausplanung unter Einbeziehung der Bürgerinnen und Bürger.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "69b3bfa2f74ec7ed"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Bau eines weiteren Bettenhauses an der Charité, des [Land] Universitätsklinikums",
+      "zitat": "Wir unterstützen die Charité dabei, ihre Vision 2030 zu verwirklichen […] Dazu gehört der Bau eines weiteren Bettenhauses, um die Umnutzung der historischen Klinikgebäude zu Verwaltungs- und Forschungszwecken zu ermöglichen.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "b6a847dc989cb73f"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Leistungsgruppen der Krankenhausreform vollständig an Universitätskliniken und deren Kooperationspartnern vorhalten",
+      "zitat": "Gleichzeitig ist es unerlässlich, dass die im Zuge der Krankenhausreform vorgesehenen Leistungsgruppen auch vollständig an den Universitätskliniken und deren Kooperationspartnern des Landes vorgehalten werden.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "f98c964bb60dc1f6"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Alle Möglichkeiten nutzen, die Krankenhausreform und Transformationsfonds des Bundes bieten, um [Land] Krankenhäuser zu modernisieren.",
+      "zitat": "Daher werden wir alle Möglichkeiten bestmöglich nutzen, die uns die Krankenhausreformpläne des Bundes und der damit zusammenhängende Transformationsfonds bieten, um [Land] Krankenhäuser moderner, besser und digitaler aufzustellen.",
+      "ursachen_ids": [
+        4601
+      ],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "0e4bf3b152849089"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Die Investitionsförderung der Krankenhäuser soll schrittweise auf einen Zielwert von 8 Prozent der Krankenhausumsätze steigen.",
+      "zitat": "Die reguläre Investitionsförderung wird kontinuierlich auf einen Zielwert von 8 Prozent der Krankenhausumsätze angehoben.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "3d231d3c0b70c8d2"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Krankenhaus- und Pflegekonzernen soll die Börsenzulassung entzogen werden.",
+      "zitat": "Wir wollen, dass Krankenhaus-, Pflege- und Immobilienkonzernen die Börsenzulassung entzogen wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "e9631d3701bd2727"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Flächendeckende Klinikkapazitäten für stationäre und ambulante Betreuung, besonders für Säuglinge und Kleinkinder, sollen vorhanden sein.",
+      "zitat": "Wir fordern flächendeckende Klinikkapazitäten für die stationäre und ambulante Betreuung insbesondere für Säuglinge und Kleinkinder.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "705769a8221a561e"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Pharmazeutische Produktion weitgehend nach Deutschland und in sichere Herkunftsländer zurückverlagern",
+      "zitat": "Die weitgehende, mögliche Rückverlagerung der pharmazeutischen Produktion nach Deutschland und in sichere Herkunftsländer ist ein Gebot für Versorgungssicherheit und gleichbleibende Qualität.",
+      "ursachen_ids": [
+        4604
+      ],
+      "ursachen_offen": [
+        4605
+      ],
+      "pruefsumme": "abcdbc092b9a43b7"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Krankenhausreform fortführen und durch weitere Strukturreformen die Versorgung in strukturschwachen Regionen sichern",
+      "zitat": "Wir haben eine längst überfällige Reform zur Verbesserung der Versorgungsqualität in unseren Krankenhäusern durchgesetzt […] Diesen erfolgreichen Kurs werden wir fortführen und die Versorgungssicherheit durch weitere Strukturreformen verbessern, insbesondere um die medizinische Versorgung in strukturschwachen Regionen zu sichern.",
+      "ursachen_ids": [
+        4602
+      ],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "81ca35767be6ce35"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Land erhöht die Investitionsmittel für Krankenhäuser deutlich und setzt sie zweckgebunden für Sanierung, Modernisierung und Ausbau ein.",
+      "zitat": "Wir benötigen deshalb eine deutliche Erhöhung der Investitionsmittel. Unser Ziel ist, das Investitionsvolumen von 180 Millionen Euro aus dem Jahr 2005 wieder zu erreichen. Diese Gelder müssen zweckgebunden für die Sanierung, Modernisierung und den Ausbau von Krankenhäusern in [Land] eingesetzt werden.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "802f2d6ba6e787ca"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Bundesmittel aus dem Sondervermögen sollen unter anderem in die Stärkung der regionalen Gesundheitsversorgung fließen.",
+      "zitat": "Investitionen konzentrieren sich insbesondere auf […] die Stärkung der regionalen Gesundheitsversorgung",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "d5550be17bbb6d5b"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Fallpauschalen für Krankenhäuser vollständig abschaffen.",
+      "zitat": "Die Fallpauschalen müssen vollständig abgeschafft werden.",
+      "ursachen_ids": [
+        4602
+      ],
+      "pruefsumme": "5478e5a8ae664495"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "bund",
+      "beschreibung": "Rückverlagerung der Produktion wichtiger Arzneimittel in Inland und Europa",
+      "zitat": "Wir setzen uns für eine Rückverlagerung der Produktion wichtiger Arzneimittel nach Deutschland und Europa ein.",
+      "ursachen_ids": [
+        4604
+      ],
+      "ursachen_offen": [
+        4605
+      ],
+      "pruefsumme": "ef095587efc05cb7"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "bund",
+      "beschreibung": "Gesundheitssicherstellungsgesetz mit Vorrat an Arzneimitteln und Medizinprodukten für Krisenfälle.",
+      "zitat": "Wir wollen unser Gesundheitswesen durch ein Gesundheitssicherstellungsgesetz auf Epidemien, Pandemien, große Katastrophen und militärische Bedrohungen besser vorbereiten. Das betrifft zum Beispiel […] den Vorrat an Arzneimitteln und Medizinprodukten sowie regelmäßige Katastrophenschutzübungen.",
+      "ursachen_ids": [
+        4604
+      ],
+      "pruefsumme": "bf9565023ac7cad3"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "Fallpauschalen im Krankenhaus vollständig abschaffen; mittelfristig Rückkehr zu Budgetvereinbarungen auf Landesebene",
+      "zitat": "Notwendig ist die vollständige Abschaffung der Fallpauschalen und mittelfristig die Rückkehr zu individuellen Budgetvereinbarungen zwischen den Krankenhäusern und den Spitzenverbänden der GKV auf Landesebene.",
+      "ursachen_ids": [
+        4602
+      ],
+      "pruefsumme": "048d9e694643041e"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Bereits privatisierte Krankenhäuser sollen, wo medizinisch geboten, in Trägerschaft von Land, Kommunen oder gemeinnützigen Trägern zurückgeführt werden.",
+      "zitat": "Darüber hinaus setzen wir uns dafür ein, bereits privatisierte Häuser dort, wo es medizinisch geboten ist, wieder in die Verantwortung von Land, Kommunen oder gemeinnützigen Trägern zu überführen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "cd982156a04c6402"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Lieferketten auch für die Grundversorgung sichern, um Engpässe bei Arzneimitteln und Medizinprodukten abzubauen.",
+      "zitat": "Dazu müssen wir Lieferketten – auch bei der Grundversorgung – sichern.",
+      "ursachen_ids": [
+        4604
+      ],
+      "pruefsumme": "442175cd1ac9afea"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Gewinne aus dem Betrieb von Krankenhäusern verhindern und Steuergelder nur für die Versorgung einsetzen.",
+      "zitat": "Wir wollen: […] Gewinne aus dem Betrieb von Krankenhäusern verhindern und Steuergelder ausschließlich für die Versorgung einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "5bea403c89095898"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Grund- und Regelversorgung sollen in allen Regionen erhalten bleiben; Qualitätssicherung soll keine Strukturbereinigung auslösen.",
+      "zitat": "Qualitätssicherung ist wichtig, aber sie darf nicht zu einer kalten Strukturbereinigung führen. Grund- und Regelversorgung müssen in allen Regionen [Land] erhalten bleiben.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "04b655599f22dcb3"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Private Krankenhäuser, die von privaten Betreibern aufgegeben werden, sollen in die öffentliche Hand überführt werden, unterstützt durch einen Re-Kommunalisierungsfonds.",
+      "zitat": "Wir wollen: […] dass Krankenhäuser, die von privaten Betreibern aufgegeben werden, in die öffentliche Hand überführt werden und zu diesem Zweck Kommunen und Länder auf einen sogenannten Re-Kommunalisierungsfonds zugreifen können",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "f88e73a2e26ada64"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Runden Tisch „Barrierefreie Stadt“ reaktivieren, um Gesundheitseinrichtungen einschließlich Krankenhäusern sukzessive barrierefrei umzubauen.",
+      "zitat": "Wir werden den Runden Tisch „Barrierefreie Stadt“ der [Land] für Stadtentwicklung und Gesundheit reaktivieren, um Einrichtungen der Gesundheitsversorgung – einschließlich Krankenhäusern – sukzessive barrierefrei umzubauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "b0888bbf70e2f4df"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Aktuelle Krankenhausreform ablehnen, weil sie nicht in eine Entwicklungsperspektive eingebunden ist",
+      "zitat": "Krankenhausschließungen und die aktuelle Krankenhausreform lehnen wir ab, da der ambulante Sektor die Versorgung nicht übernehmen kann und die Reform nicht in eine wirksame Entwicklungsperspektive eingebunden ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4602
+      ],
+      "pruefsumme": "1e8c39bfaf8dec11"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Keine weitere Kommerzialisierung von Gesundheit und Pflege.",
+      "zitat": "Keine weitere Kommerzialisierung von Gesundheit und Pflege.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "a062101ef72ef5ee"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Krankenhausreform des Bundes so umsetzen, dass notwendige Standorte nicht schließen; Land wirkt dafür auf Bundesebene mit.",
+      "zitat": "Wir werden uns dafür einsetzen, dass das Land [Land] seinen Beitrag auf Bundesebene dafür leistet, dass die Krankenhausreform zu einer Verbesserung der örtlichen Gesundheitsversorgung führt und nicht zu planlosen und politisch motivierten Krankhausschließungen notwendiger Standorte, um Finanzierungslöcher zu stopfen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "db4203c5e98268e4"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Mehr Entscheidungsspielraum der Länder bei Ausnahmen von Mindestmengen; dafür Einsatz beim Bund.",
+      "zitat": "Um eine gute Versorgung vor Ort zu sichern, sollten die Länder bei Ausnahmeregelungen zu Mindestmengen mehr Entscheidungsspielraum erhalten. Dafür werden wir uns beim Bund einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "b3197d96a32ef717"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Therapieerfolge bei Arzneimitteln besonders vergüten",
+      "zitat": "Therapieerfolge wollen wir besonders vergüten.",
+      "ursachen_ids": [
+        4605
+      ],
+      "pruefsumme": "0ae7db64e3e06b4d"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Krankenhausreform fortführen und Fehlsteuerungen aus der Reform korrigieren.",
+      "zitat": "Fehlsteuerungen in Folge der Krankenhausreform werden wir korrigieren.",
+      "ursachen_ids": [
+        4602
+      ],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "4ec9a0a55ab8eb81"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Land investiert in Gebäude und Geräte der beiden Universitätsmedizinen.",
+      "zitat": "Wir wollen beide Standorte weiter stärken und gezielt so ausstatten, dass sie ihrer besonderen Verantwortung für das Land auch in Zukunft gerecht werden können. […] Wir investieren weiterhin in beide Standorte, um die bauliche Infrastruktur und die Geräteausstattung auf Spitzenniveau zu erhalten und zu modernisieren.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "26f9ee6de8fcf027"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser und medizinische Versorgungszentren erhalten und weiterentwickeln.",
+      "zitat": "Erhalt und Weiterentwicklung von Krankenhäusern und medizinischen Versorgungszentren als Teil der öffentlichen Daseinsvorsorge.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "b3179d015b3fa04d"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "bund",
+      "beschreibung": "Wichtige Arzneimittelwirkstoffe wieder stärker in Deutschland oder Europa produzieren.",
+      "zitat": "Angesichts instabiler Lieferketten wollen wir, dass wichtige Arzneimittelwirkstoffe wieder stärker in Deutschland oder Europa produziert werden.",
+      "ursachen_ids": [
+        4604
+      ],
+      "pruefsumme": "41ee87dc700dddb4"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Kommunale Gesundheitskonferenzen mit allen Akteuren vor Ort sollen gesetzlich verbindlich geregelt werden.",
+      "zitat": "Kommunale Gesundheitskonferenzen, bei der alle Akteur*innen vor Ort beteiligt werden, wollen wir als Ausgangspunkte für eine bedarfsgerechte kommunale Gesundheitspolitik gesetzlich verbindlich regeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "f4c77b2e4b89332a"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Gesundheits- und Pflegeeinrichtungen bei der klimagerechten Anpassung ihrer Gebäude unterstützen.",
+      "zitat": "Wir wollen die Gesundheits- und Pflegeeinrichtungen dabei unterstützen ihre Gebäude an die Klimakrise anzupassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "9527f3cf2863837e"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Neue Kinderklinik gemeinsam mit der Universitätsklinik errichten.",
+      "zitat": "Wir werden gemeinsam mit der Charité [Land] eine neue hochmoderne, barrierefreie und digitale Kinderklinik errichten.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "be401cdc0d014b14"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Vorhaltekosten von Krankenhäusern sollen zunächst durch eine regionale Basisfinanzierung der Länder gedeckt werden.",
+      "zitat": "Wir werden […] eine Deckung der zusätzliche Vorhaltekosten zunächst durch eine Art regionale Basisfinanzierung der Länder sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "3a0c50e5db3a9569"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Spezialisierung der Krankenhäuser in speziellen Leistungsbereichen und mehr Kooperation zwischen den Häusern.",
+      "zitat": "Konkret werden wir […] gleichzeitig Spezialisierungen der Krankenhäuser für eine qualitativ hochwertige Versorgung in speziellen Leistungsbereichen forcieren. Dazu müssen die Kooperationen zwischen den Krankenhäusern weiter verstärkt werden.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "543c1da72f13f9fd"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Für alle Krankenhausstandorte (außer psychiatrischen) ist eine Notaufnahme vorgesehen; Standorte als Basis- oder Schwerpunktversorger vernetzt.",
+      "zitat": "Für alle Standorte (mit Ausnahme der psychiatrischen Krankenhäuser) ist eine Notaufnahme vorzusehen. […] Damit ist die Notfall- und Basisversorgung für jeden Standort gesichert",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "3aeae3572975dc07"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Land soll die Investitionskostenzuschüsse für Krankenhäuser an den tatsächlichen Bedarf anpassen und deutlich erhöhen.",
+      "zitat": "Die unzureichenden Investitionskostenzuschüsse müssen dem tatsächlichen Bedarf angepasst und deutlich erhöht werden.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "7a1613439729203e"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Stärkung der maximalversorgenden Krankenhäuser und Spezialisierung der stationären Krankenhausversorgung",
+      "zitat": "Deshalb setzen wir uns für die Stärkung der maximalversorgenden Krankenhäuser und die Spezialisierung der stationären Versorgung ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "e911a1760df97ef5"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Private Trägerschaften von Krankenhäusern sollen unterstützt werden.",
+      "zitat": "Private Trägerschaften unterstützen wir.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "7f442ebdd08f05a2"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Zusammenarbeit zweier [Land] Kliniken in einem Eltern-Kind-Zentrum soll ermöglicht werden.",
+      "zitat": "In [Land]´s größter und geburtenstärkster Stadt stellen wir die Versorgung von Neugeborenen und Müttern auf komplett neue Füße, indem die Umsetzung eines wegweisenden Konzepts zur Zusammenarbeit der beiden großen Kliniken in [Land] in einem Eltern-Kind-Zentrum (ELKI) ermöglicht wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "a788cfa6d2b7c205"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Das Land soll die Investitionsfinanzierung für Krankenhäuser nachhaltig verbessern (einfordern).",
+      "zitat": "Wir werden: eine nachhaltige Verbesserung der Investitionsfinanzierung für maximalversorgende und kleinere, spezialisierte Krankenhäuser einfordern.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "4cb551263e8634ba"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Krankenhäuser, die private Betreiber aufgeben, sollen in die öffentliche Hand überführt werden.",
+      "zitat": "Wir wollen Krankenhäuser, die von privaten Betreibern aufgegeben werden, in die öffentliche Hand überführen.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "50ad093435c2057b"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Psychiatrische Einrichtungen personell und finanziell fördern, um lange Wartezeiten zu verringern.",
+      "zitat": "Um lange Wartezeiten zu reduzieren, fördern wir psychiatrische Einrichtungen personell und finanziell",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "ae753de4de7e2744"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Kooperationsanreize zwischen Krankenhäusern werden gefördert.",
+      "zitat": "Wir fördern attraktivere Kooperationsanreize zwischen Krankenhäusern […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "987b787acf5225f1"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Landesförderung und Klinikfinanzierung gezielt für Hebammenstellen und hebammengeleitete Kreißsäle stärken.",
+      "zitat": "Wir fordern die Landesregierung auf, […] die Klinikfinanzierung gezielt für den Ausbau von Hebammenstellen und hebammengeleiteten Kreißsälen zu stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "d083ad48edb6111b"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Landeseigene und kommunale Klinikträger stärken und ihre Zusammenarbeit ausbauen.",
+      "zitat": "Wir stärken beide Träger weiter. Ihre Zusammenarbeit bauen wir aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "4430db293dd093ea"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "bund",
+      "beschreibung": "Gemeinwohlorientierung stärken und öffentliche sowie gemeinnützige Träger im Gesundheitswesen fördern.",
+      "zitat": "Wir wollen daher das Prinzip der Gemeinwohlorientierung stärker etablieren und öffentliche und gemeinnützige Träger fördern, denn eine Profitorientierung birgt Risiken für die Versorgungsqualität und -sicherheit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "41236f15cd527c76"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Bis 2030 eine leistungsfähige digitale Infrastruktur in Praxen, Kliniken und Pflegeeinrichtungen schaffen",
+      "zitat": "Bis 2030 schaffen wir eine leistungsfähige digitale Infrastruktur in Praxen, Kliniken und Pflegeeinrichtungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "de4a9e46a8f1c68b"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Vollständige Integration des Deutschen Herzzentrums und des [Land] Instituts für Gesundheitswirtschaft in die Charité anstreben",
+      "zitat": "Beim [Land] Institut für Gesundheitswirtschaft und dem Deutschen Herzzentrum ist eine vollständige Integration in die Charité anzustreben, ohne dabei die Zusammenarbeit mit privaten Partnern zu vernachlässigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "a93a1a76d14325e6"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "land",
+      "beschreibung": "Hebammengeführte Kreißsäle werden gezielt ausgebaut.",
+      "zitat": "Hebammengeführte Kreißsäle werden gezielt ausgebaut.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "5ae348f936883921"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Kliniken sollen die medizinische Versorgung bei Schwangerschaftsabbrüchen gewährleisten.",
+      "zitat": "Deshalb machen wir Beratung im Fall von Schwangerschaftskonflikten niedrigschwellig und mehrsprachig zugänglich und sorgen dafür, dass medizinische Versorgung zum Abbruch von Schwangerschaften von den landeseigenen Kliniken gewährleistet wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "9194f84806c4ec58"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Krankenhausstandorte bis 2030 zu profilierten Zentren in regionalen Versorgungsnetzwerken entwickeln",
+      "zitat": "Wir werden […] Krankenhäuser zu starken Knotenpunkten entwickeln: Bis 2030 entwickeln wir die Krankenhausstandorte zu klar profilierten Zentren innerhalb regionaler Versorgungsnetzwerke.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "8e55a25db08a2402"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Die Krankenhausplanung soll regionale Besonderheiten sowie ambulante und sektorenverbindende Angebote stärker berücksichtigen.",
+      "zitat": "Wir fördern […] und entwickeln die Krankenhausplanung weiter, sodass regionale Besonderheiten sowie ambulante und sektorenverbindende Versorgungsangebote stärker berücksichtigt werden.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "a66001b2bc2d14bb"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Sektorenübergreifende Planung der Versorgung mit integrierten Versorgungszentren bis 2030",
+      "zitat": "Wir beenden das Denken in starren Sektoren. Integrierte Versorgungszentren, sektorenübergreifende Planung und länderübergreifende Kooperationen sorgen bis 2030 für effizientere Abläufe, bessere Qualität und kürzere Wege für Patientinnen und Patienten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "5116e780cc995816"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Kleine Krankenhäuser können in Praxiskliniken unter Führung niedergelassener Ärzte umstrukturiert werden, wenn die Versorgungsqualität der Region nicht abnimmt.",
+      "zitat": "Wir stehen einer notwendigen Umstrukturierung ineffizienter kleiner Krankenhäuser in Praxiskliniken unter Führung von niedergelassenen Ärzten zum Wohle und zur flächendeckenden Versorgung der Patienten nicht im Weg, sofern die Versorgungsqualität der Region hierdurch nicht abnimmt.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "14fa96f40690c7d0"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Land soll den Investitionsstau bei Krankenhäusern beenden und seiner gesetzlichen Pflicht zur Investitionsfinanzierung nachkommen.",
+      "zitat": "Der Investitionsstau von mehreren hundert Millionen Euro muss beendet werden – das Land [Land] muss seiner gesetzlichen Pflicht zur Investitionsfinanzierung nachkommen.",
+      "ursachen_ids": [
+        4601
+      ],
+      "pruefsumme": "f9f7074de71161e9"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Der Bund soll die Länder mit einer jährlichen Pauschale bei Krankenhausinvestitionen unterstützen.",
+      "zitat": "Investitionsfinanzierung (Der Bund soll die Länder bei Investitionen unterstützen, etwa durch eine jährliche Pauschale von bis zu 2,5 Milliarden Euro, um Neuanschaffungen, Umbauten und Modernisierungen zu finanzieren)",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4601
+      ],
+      "pruefsumme": "a5653b6e727dd990"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Land unterstützt die Rekommunalisierung von Krankenhäusern, also die Rückführung in kommunale Trägerschaft.",
+      "zitat": "Zur Sicherung der Versorgung unterstützen wir landesseitig finanzierte Sicherstellungszuschläge wie auch die Rekommunalisierung […] von Krankenhäusern.",
+      "ursachen_ids": [
+        4603
+      ],
+      "pruefsumme": "f9b0919f474e89e5"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "bund",
+      "beschreibung": "Vorhaltevergütung der Krankenhausreform sachgerecht weiterentwickeln.",
+      "zitat": "Wo erforderlich werden wir diese […] weiterentwickeln, insbesondere im Hinblick auf […] eine sachgerechte Vorhaltevergütung.",
+      "ursachen_ids": [
+        4602
+      ],
+      "pruefsumme": "143ac6c95fb76bd2"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Telemedizin ausbauen und telemedizinische Kooperation von Krankenhäusern, Rettungsdienst und ambulanter Versorgung schaffen.",
+      "zitat": "Um jedoch eine flächendeckende medizinische Versorgung sicherzustellen, werden wir die Telemedizin im Land weiter ausbauen und telemedizinische Kooperationen zwischen den Krankenhäusern, dem Rettungsdienst, der ambulanten Versorgung, den Reha-Kliniken und den Pflegeeinrichtungen schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4603
+      ],
+      "pruefsumme": "29c0c8df36025f91"
+    }
+  ]
+}

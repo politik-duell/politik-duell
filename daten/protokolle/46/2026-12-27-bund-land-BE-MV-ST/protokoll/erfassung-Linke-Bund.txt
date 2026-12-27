@@ -1,0 +1,110 @@
+{
+  "partei_id": 16,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Fallpauschalen für Krankenhäuser vollständig abschaffen.",
+      "ursachen_ids": [4602],
+      "zitat": "Die Fallpauschalen müssen vollständig abgeschafft werden.",
+      "seite": 18
+    },
+    {
+      "beschreibung": "Bund und Länder sollen nachhaltig in Krankenhäuser investieren; die Vermögensteuer könnte dabei helfen.",
+      "ursachen_ids": [4601],
+      "zitat": "Bund und Länder müssen nachhaltig in die Krankenhäuser investieren! Die Vermögensteuer kann ihnen dabei helfen.",
+      "seite": 18
+    },
+    {
+      "beschreibung": "Der Bund soll regionale Grundversorgung und sektorenübergreifende Behandlung verlässlich finanzieren.",
+      "ursachen_ids": [4603],
+      "zitat": "Dafür muss der Bund sektorenübergreifende Behandlung und regionale Grundversorgung verlässlich und ausreichend finanzieren",
+      "seite": 18
+    },
+    {
+      "beschreibung": "Notwendige Anpassungen der Krankenhausstruktur sollen planvoll und bedarfsgerecht erfolgen, nicht über Insolvenzen.",
+      "ursachen_ids": [4603],
+      "zitat": "Notwendige Strukturanpassungen […] müssen planvoll und bedarfsgerecht stattfinden statt über die kalte Strukturbereinigung durch Krankenhaus-Insolvenzen.",
+      "seite": 18
+    },
+    {
+      "beschreibung": "Krankenhäuser, die private Betreiber aufgeben, sollen in die öffentliche Hand überführt werden.",
+      "ursachen_ids": [4603],
+      "zitat": "Wir wollen Krankenhäuser, die von privaten Betreibern aufgegeben werden, in die öffentliche Hand überführen.",
+      "seite": 18
+    },
+    {
+      "beschreibung": "Private Betreiber sollen Krankenhäuser ohne Gewinnmöglichkeit führen dürfen.",
+      "ursachen_ids": [4603],
+      "zitat": "Private Konzerne sollen zwar weiterhin Krankenhäuser betreiben dürfen, aber ohne Gewinnmöglichkeit",
+      "seite": 18
+    },
+    {
+      "beschreibung": "Krankenhaus- und Pflegekonzernen soll die Börsenzulassung entzogen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "zitat": "Wir wollen, dass Krankenhaus-, Pflege- und Immobilienkonzernen die Börsenzulassung entzogen wird.",
+      "seite": 14
+    },
+    {
+      "beschreibung": "Kommunale Versorgungszentren als Rückgrat der wohnortnahen Versorgung fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "zitat": "Wir wollen kommunale Versorgungszentren als Rückgrat der wohnortnahen Gesundheitsversorgung fördern!",
+      "seite": 19
+    },
+    {
+      "beschreibung": "Arzneimittelpreise sollen in der EU einheitlich festgelegt werden.",
+      "ursachen_ids": [4605],
+      "zitat": "Preise müssen in der EU einheitlich festgelegt werden.",
+      "seite": 19
+    },
+    {
+      "beschreibung": "Patente für lebenswichtige Medikamente sollen überwunden werden, um monopolartige Preisbildung zu verhindern.",
+      "ursachen_ids": [4605],
+      "zitat": "Patente für lebenswichtige Medikamente müssen (auch international) überwunden werden, um monopolartige Preisbildungen zu verhindern.",
+      "seite": 25
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4602, "name": "Fallpauschalen abschaffen oder ergänzen", "seite": 18 },
+    { "ursache": 4601, "name": "Länder erhöhen Investitionsmittel", "seite": 18 },
+    { "ursache": 4603, "name": "Standorte und Grundversorgung erhalten", "seite": 18 },
+    { "ursache": 4603, "name": "Planung gemeinsam mit dem Bund", "seite": 18 },
+    { "ursache": 4603, "name": "Öffentliche Trägerschaft", "seite": 18 },
+    { "ursache": 4603, "name": "Private Träger und Wettbewerb", "seite": 18 },
+    { "ursache": 4603, "name": "Börsenzulassung für Klinikkonzerne entziehen", "seite": 14 },
+    { "ursache": 4603, "name": "Förderung kommunaler Versorgungszentren", "seite": 19 },
+    { "ursache": 4605, "name": "EU-einheitliche Arzneimittelpreise", "seite": 19 },
+    { "ursache": 4605, "name": "Patentfreigabe für lebenswichtige Medikamente", "seite": 25 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4604, "seiten": [7, 19, 25], "grund": "Frühwarnsystem (S. 7) ist eine Preisaufsicht für Preisschocks der Wirtschaft, nicht für Lieferengpässe. S. 19 und 25 nennen Forschung, Preise und Patente, aber keine Probleme bei der Herstellung." }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Kapitel 5 „Gesundheit und Pflege“ (S. 17–20, vollständig); Fundstellen S. 7, 14, 18, 19, 25, 30, 44, 45 (Kontext); Inhaltsverzeichnis S. 2–3. S. 1, 59, 60 ohne Text (Titel-, Rück- und Leerseiten).
+
+Pflichtursache 4603: 6 Maßnahmen auf S. 18 (Grundversorgung, Planung, Trägerschaft, Gewinnverbot), dazu Grenzfälle Börsenzulassung (S. 14) und Versorgungszentren (S. 19, ursachen_offen).
+
+Richtungen ohne Maßnahme (Auftragsrichtungen, im Leitfaden keine Hebel-Liste): 4601 Fonds des Bundes (S. 18, 30, 44: kein Krankenhausfonds; KTF betrifft Industrie, Rekommunalisierungsfonds Kommunen); 4601 Krankenkassenbeiträge für Investitionen (S. 18: Kassen sollen Betriebskosten finanzieren, keine Investitionen); 4602 Vorhaltung pauschal (S. 18: keine Vorhaltepauschale); 4602 Mengenanreize begrenzen, Reform fortführen oder zurücknehmen (S. 17, 18: nur Kritik an der Reform); 4603 Leistungsgruppen, kleine Standorte schließen (S. 18: nur Kritik am Sterben kleiner Häuser); 4604 Inlandsproduktion, EU-Herstellung, breiter Einkauf, Qualitätskontrollen, Arzneimittelreserve (S. 19, 25: keine Zusage zu Herstellung oder Vorräten; S. 30 betrifft Industrie allgemein); 4604 Frühwarnsystem (S. 7: Preisaufsicht für Wirtschaft allgemein); 4605 Preisregeln lockern, Festbeträge und Rabatte, Vergabe nach Lieferfähigkeit, Mehrfachvergabe, Preiswettbewerb (S. 19, 25: Gegenteil oder nicht genannt).
+
+Bündel-Hinweise:
+- Die Bündel des Auftrags sind im Leitfaden 46 nicht hinterlegt, deshalb keine buendel-Angaben, sondern neue_buendel mit den Richtungsnamen aus dem Auftrag.
+- Planung (S. 18) nennt keinen Bund; gleicher Hebel Planung. Weitere Stelle: S. 19 (stationäre und ambulante Versorgung gemeinsam planen), ambulant, nicht erfasst.
+- Gewinnverbot (S. 18) als Private Träger. Die Ausgliederung von Küche, Reinigung und Logistik (S. 18) betrifft Personal und Tarif, nicht den Träger – nicht erfasst.
+- Öffentliche Trägerschaft: weitere gleichartige Stelle Rekommunalisierungsfonds (S. 44), allgemein für privatisierte Betriebe – nicht erfasst.
+- Versorgungszentren (S. 19) gleicher Hebel wie Modellprojekte für Stadtteilgesundheitszentren und Polikliniken (S. 45); S. 19 gewählt.
+- Patente (S. 25) gleicher Hebel wie lizenzfreie Nachproduktion aus steuerfinanzierter Forschung (S. 25); Patentstelle gewählt, da sie den Preisbezug nennt.
+
+Nicht erfasst:
+- S. 18: „Wir wollen, dass die notwendigen Betriebskosten der Krankenhäuser von den Krankenkassen vollständig finanziert werden“ – Kassenausgaben und Betriebskosten, nicht Ursache 2 (R2).
+- S. 19: „Wir wollen den Einfluss der Pharmakonzerne zurückdrängen“ – allgemeines Ziel ohne konkrete Handlung.
+- S. 19: Versorgungsbezirke für die ambulante Bedarfsplanung kleiner bemessen – ambulant, nicht Krankenhaus.
+- S. 44: „Schluss mit Privatisierung und Kürzungen“ in der Daseinsvorsorge – allgemein, Krankenhäuser nicht genannt.
+- S. 52: Investitionsmittel für Geflüchtete – nicht Krankenhaus.
+- S. 17–18: Kritik an der Krankenhausreform ohne eigene Zusage.
+- S. 20: Pflegeheime (Eigenanteile, Pflegekonzerne) – Pflege ist nicht Teil des Themas.
+
+Stand im PDF: Titelseite nennt keinen Stand; Auftrag: 2025-01-18.

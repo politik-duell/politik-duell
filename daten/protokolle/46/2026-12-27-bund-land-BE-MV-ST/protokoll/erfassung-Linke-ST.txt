@@ -1,0 +1,90 @@
+{
+  "partei_id": 16,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Land stellt einen Rettungsschirm von 300 Mio. Euro für Krankenhäuser bereit, um ausbleibende Investitionsförderung auszugleichen.",
+      "ursachen_ids": [4601],
+      "buendel": "Länder erhöhen Investitionsmittel",
+      "zitat": "Wir wollen: […] einen Rettungsschirm für Krankenhäuser von 300 Mio. Euro vom Land, um die ausbleibende Investitionsförderung auszugleichen und weitere Insolvenzen und Schließungen zu verhindern",
+      "seite": 52
+    },
+    {
+      "beschreibung": "Der Bund soll die Länder mit einer jährlichen Pauschale bei Krankenhausinvestitionen unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4601],
+      "zitat": "Investitionsfinanzierung (Der Bund soll die Länder bei Investitionen unterstützen, etwa durch eine jährliche Pauschale von bis zu 2,5 Milliarden Euro, um Neuanschaffungen, Umbauten und Modernisierungen zu finanzieren)",
+      "seite": 54
+    },
+    {
+      "beschreibung": "Für alle Krankenhausstandorte (außer psychiatrischen) ist eine Notaufnahme vorgesehen; Standorte als Basis- oder Schwerpunktversorger vernetzt.",
+      "ursachen_ids": [4603],
+      "buendel": "Standorte und Grundversorgung erhalten",
+      "zitat": "Für alle Standorte (mit Ausnahme der psychiatrischen Krankenhäuser) ist eine Notaufnahme vorzusehen. […] Damit ist die Notfall- und Basisversorgung für jeden Standort gesichert",
+      "seite": 50
+    },
+    {
+      "beschreibung": "Krankenhaus- und ambulante Versorgung sollen gemeinsam und sektorenübergreifend geplant werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "neue_buendel": "Sektorenübergreifende Planung",
+      "zitat": "Wir wollen: […] eine Strukturreform, die ambulante und stationäre Versorgung nicht mehr getrennt plant, sondern gemeinsam und sektorenübergreifend strukturiert",
+      "seite": 53
+    },
+    {
+      "beschreibung": "Kommunale integrierte Versorgungszentren sollen ambulante, stationäre und Notfallleistungen aus einer Hand anbieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "neue_buendel": "Integrierte Versorgungszentren",
+      "zitat": "Wir wollen: integrierte Versorgungszentren in kommunaler Trägerschaft, die ambulante, stationäre und Notfallleistungen aus einer Hand anbieten und eine bessere Anbindung an Krankenhäuser höherer Versorgungsstufen gewährleisten.",
+      "seite": 49
+    },
+    {
+      "beschreibung": "Private Krankenhäuser, die von privaten Betreibern aufgegeben werden, sollen in die öffentliche Hand überführt werden, unterstützt durch einen Re-Kommunalisierungsfonds.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "buendel": "Öffentliche Trägerschaft",
+      "zitat": "Wir wollen: […] dass Krankenhäuser, die von privaten Betreibern aufgegeben werden, in die öffentliche Hand überführt werden und zu diesem Zweck Kommunen und Länder auf einen sogenannten Re-Kommunalisierungsfonds zugreifen können",
+      "seite": 53
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4601, "name": "Bund-Pauschale für Krankenhausinvestitionen", "seite": 54 },
+    { "ursache": 4603, "name": "Sektorenübergreifende Planung", "seite": 53 },
+    { "ursache": 4603, "name": "Integrierte Versorgungszentren", "seite": 49 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "rekommunalisier", "ursache": 4603, "richtung": "Öffentliche Trägerschaft" },
+    { "begriff": "investitionsverpflichtung", "ursache": 4601, "richtung": "Länder erhöhen Investitionsmittel" }
+  ]
+}
+
+Protokoll
+
+Gelesen: S. 1–6 (Inhalt); Kapitel 3 „Gerechte Finanzen“ (S. 17–19); Kapitel 7, Abschnitte „Flächendeckende medizinische Versorgung“ und „Stationäre Versorgung in öffentliche Hand“ bis „Versorgungssicherheit bei seltenen Erkrankungen“ (S. 47–52), „Kooperative Gesundheitsversorgung“ bis „Ambulante Versorgung“ (S. 52–55); Pflege (S. 55–57) nur zur Abgrenzung; Fundstellen S. 87, 111, 125, 141 (Wirtschaft, Landwirtschaft, Wasser, Justizvollzug – kein Krankenhausbezug). S. 1 ist Titelseite.
+
+Nicht erfasst:
+- S. 18: Investitionsbank und Regional-Investitionsfonds – Steuerung von Investitionsmitteln, kein Krankenhausbezug.
+- S. 19: Investitionsprogramm „Zukunft Sachsen-Anhalt“ für Gesundheit (allgemein, nicht Krankenhäuser) – gleiches Bündel „Länder erhöhen Investitionsmittel“, dort schon S. 52 erfasst.
+- S. 48: Entökonomisierung, Fallpauschalen – Vergütung (Ursache 2, nicht im Auftrag).
+- S. 49: Klinikverbund, Landesbeteiligung, Eigenkapital und Bürgschaften für kommunale Häuser – Trägerschaft, gleiches Bündel wie S. 53; dort eine Maßnahme.
+- S. 50: Landesweite Notfallversorgung Havelberg, Genthin, Gardelegen (S. 55) – gleiches Bündel wie Notaufnahme S. 50.
+- S. 52: ergänzende ambulante Leistungen der Krankenhäuser – Angebot, Hebel wie Versorgungszentren S. 49; dort erfasst.
+- S. 52: „Die künftige Krankenhausplanung muss als Steuerungsinstrument … ausgebaut werden“ – allgemeine Forderung ohne konkrete Handlung.
+- S. 53: Betriebskosten durch Krankenkassen, Fallpauschalen abschaffen, Selbstkostendeckung, Personal – Betrieb und Vergütung, nicht Ursache 1 oder 3.
+- S. 54: Krankenhäuser in öffentlicher Hand gegen Abteilungsschließungen – Trägerschaft, gleiches Bündel wie S. 53.
+- S. 56: Pflegeeinrichtungen in öffentliche Trägerschaft – Pflege, kein Krankenhaus.
+
+Neue Bündel (Hinweise der Prüfung): „Länder erhöhen Investitionsmittel“ (4601, S. 52), „Standorte und Grundversorgung erhalten“ (4603, S. 50) und „Öffentliche Trägerschaft“ (4603, S. 53) stehen im Auftrag bei den Treffern, nicht im Leitfaden; zur Ergänzung durch die Koordination gemeldet.
+
+Richtungen ohne Maßnahme:
+- Bund übernimmt über Fonds: kein Fund. Der Re-Kommunalisierungsfonds (S. 53) ist ein Landes-/Kommunalfonds für Trägerschaft und ist dort erfasst.
+- Investitionen über Krankenkassenbeiträge: kein Fund (S. 53 betrifft Betriebskosten).
+- Leistungsgruppen ausbauen: kein Fund.
+- Kleine Standorte schließen oder zusammenlegen: kein Fund; die Texte wollen Standorte erhalten.
+- Planung gemeinsam mit dem Bund: S. 52 nur allgemeine Forderung (siehe oben); die Strukturreform S. 53 ist sektorenübergreifend, ohne Bundesbezug, und ist als Grenzfall „Sektorenübergreifende Planung“ eingetragen.
+
+Grenzfälle: S. 54 Bund-Pauschale (Ebene Bund, Ursache 1, offen); S. 53 Re-Kommunalisierung (Trägerschaft, offen zu 3); S. 53 Strukturreform (Planung, offen zu 3); S. 49 Versorgungszentren (Angebot, offen zu 3).
+
+Seiten ohne Text: keine Rolle gespielt.
+Stand im PDF: Titelseite nennt Beschluss vom 14. März 2026, entspricht dem Auftrag.

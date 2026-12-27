@@ -1,0 +1,55 @@
+{
+  "partei_id": 15,
+  "land": "MV",
+  "massnahmen": [
+    {
+      "beschreibung": "Regionale Grundversorgung, Notaufnahmen und Geburtshilfe per Budget-Vereinbarung flächendeckend absichern",
+      "ursachen_ids": [4603],
+      "zitat": "Regionale Grundversorgung, Notaufnahmen und Geburtshilfestationen werden wir daher durch individuelle Budget-Vereinbarungen flächendeckend absichern.",
+      "seite": 61
+    },
+    {
+      "beschreibung": "Leistungsgruppen der Krankenhausreform vollständig an Universitätskliniken und deren Kooperationspartnern vorhalten",
+      "ursachen_ids": [4603],
+      "zitat": "Gleichzeitig ist es unerlässlich, dass die im Zuge der Krankenhausreform vorgesehenen Leistungsgruppen auch vollständig an den Universitätskliniken und deren Kooperationspartnern des Landes vorgehalten werden.",
+      "seite": 61
+    },
+    {
+      "beschreibung": "Regionale Spielräume für Versorgung schaffen, darunter Regionalbudgets und Aufhebung der Trennung ambulant und stationär",
+      "ursachen_ids": [],
+      "ursachen_offen": [4603],
+      "zitat": "Den verantwortlichen Akteuren vor Ort werden wir gesetzliche und finanzielle Spielräume einräumen, die regional zugeschnittene Versorgung und kreative Lösungen ermöglichen, darunter Regionalbudgets und die weitere Aufhebung der strikten Trennung von ambulanter und stationärer Versorgung.",
+      "seite": 60
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4601,
+      "seiten": [16, 60, 61, 62, 68],
+      "grund": "Kapitel Gesundheit (S. 59–64) gelesen. Keine Zusage zu Investitionen der Krankenhäuser. Investitionsförderung nur für Wirtschaft (S. 16), Praxen (S. 62) und Tourismus (S. 68); Budget-Vereinbarungen (S. 61) betreffen den Betrieb, nicht Investitionen."
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 4603, "name": "Standorte und Grundversorgung erhalten", "seite": 61 },
+    { "ursache": 4603, "name": "Leistungsgruppen ausbauen", "seite": 61 },
+    { "ursache": 4603, "name": "Sektorenübergreifende Versorgung", "seite": 60 }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 2–6); Kapitel „Gesundheitsland MV und Soziales“ vollständig (S. 57–64); Fundstellen S. 16, 59, 62, 68, 77 geprüft.
+
+Erfasst:
+- S. 61: Budget-Vereinbarungen für Grundversorgung, Notaufnahmen und Geburtshilfe. Weitere Stelle S. 61 („Das werden wir nicht zulassen“, Kliniksterben) ist nur Ablehnung ohne Handlung, deshalb nicht zitiert.
+- S. 61: Leistungsgruppen an Universitätskliniken vorhalten. Grenzfall: Formulierung als Notwendigkeit („ist unerlässlich, dass …“).
+- S. 60: Regionale Spielräume, Regionalbudgets, Aufhebung der Trennung ambulant/stationär. Grenzfall, als ursachen_offen zu 4603. Im selben Absatz: „Gemeinwohlorientierte Ansätze fördern wir, Trägervielfalt stärken wir.“ nicht erfasst, weil allgemein für Versorgungsmodelle und nicht für Krankenhausträger.
+
+Nicht erfasst:
+- S. 60–62: ambulante Versorgung (KV-Richtlinien, kommunale MVZ, Notfallpraxen, Landarztquote), nicht Krankenhausplanung.
+- S. 62, S. 16, S. 68: Investitionsförderung für Praxen, Wirtschaft und Tourismus, nicht Krankenhäuser.
+- S. 59: Leitbild und Zuständigkeit für Krankenhausplanung, ohne Handlungszusage.
+- S. 63–64 (Arzneimittel, Apotheken, Notfallreservoir): keine Ursache des Auftrags betroffen.
+- S. 77: privatisier-Treffer betrifft das Landgestüt.
+
+Richtungen ohne Maßnahme (Suchrichtungen, kein Leitfaden-Hebel): Länder Investitionsmittel (Krankenhäuser), Bund über Fonds, Krankenkassenbeiträge (4601); Planung mit dem Bund, kleine Standorte schließen, öffentliche Trägerschaft, private Träger (4603). Seiten ohne Text: keine im Kapitel.
