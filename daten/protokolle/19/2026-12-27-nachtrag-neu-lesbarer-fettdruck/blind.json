@@ -1,0 +1,405 @@
+{
+  "pruefsumme": "571d4a25b03759dce640993f15df352514d3afcae681f0a91ede30033bdb96f5",
+  "thema": {
+    "id": 19,
+    "name": "Diskriminierung im Alltag",
+    "ziel": "Betroffene können am Alltag gleichberechtigt teilnehmen, erhalten faire Zugangschancen und werden ohne herkunfts-, religions- oder identitätsbezogene Herabsetzung behandelt."
+  },
+  "ursachen": [
+    {
+      "id": 1901,
+      "beschreibung": "Bewerbungen von Frauen mit Kopftuch werden bei gleicher Qualifikation deutlich seltener beantwortet (IZA-Feldexperiment, veröffentlicht 2016)",
+      "ebene": "bund"
+    },
+    {
+      "id": 1902,
+      "beschreibung": "Rassistische Zuschreibungen sind verbreitet: 48 % meinen, gewisse Gruppen seien „von Natur aus fleißiger“ als andere (Rassismusmonitor, Befragung 2025/26)",
+      "ebene": "land"
+    },
+    {
+      "id": 1903,
+      "beschreibung": "Abwertende Einstellungen gegenüber sexueller und geschlechtlicher Vielfalt bestehen fort: Rund 20 % neigten 2016 zu Abwertung von trans*geschlechtlichen Menschen",
+      "ebene": "land"
+    },
+    {
+      "id": 1904,
+      "beschreibung": "Im öffentlichen Recht fehlt laut Rechtsgutachten (2025) ein spezifischer Rechtsschutz gegen Diskriminierung durch staatliches Handeln, etwa in Schulen und Behörden",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        1901,
+        1902,
+        1903,
+        1904
+      ],
+      "text": "Zugeordnet wird nach dem Ort der Benachteiligung: Auswahl bei Bewerbung und Einstellung zu 1901, Einstellungen und Abwertung im Alltag zu 1902 und 1903, staatliches Handeln (Schule, Behörden) zu 1904. Würde und gleiche Rechte aller Menschen sind kein Streitpunkt der Bewertung."
+    },
+    {
+      "nr": 2,
+      "text": "Gewalt und Straftaten gegen Menschen, Online-Hass, Wohnungsknappheit und allgemeine Arbeitsmarktprobleme gehören zu anderen Themen. Maßnahmen ohne Bezug zu einem Merkmal wie Herkunft, Religion oder sexueller Identität sind keine Maßnahme dieses Themas."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 8706,
+      "name": "Landesantidiskriminierungsgesetz mit Rechtsschutz gegen Diskriminierung durch Behörden einführen oder stärken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Schließt direkt die Lücke im Rechtsschutz gegen staatliche Diskriminierung; in Berlin wird die Ombudsstelle rege genutzt (166 Verfahren 2025). Eine Wirkungsevaluation, ob Diskriminierung dadurch abnimmt, fehlt bisher.",
+      "beleg_studie_url": "https://www.berlin.de/sen/asgiva/presse/pressemitteilungen/2026/pressemitteilung.1670019.php"
+    },
+    {
+      "id": 8707,
+      "name": "Landesantidiskriminierungsgesetz aufheben oder einschränken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Landesrechtlich ohne Weiteres möglich, verringert aber den Rechtsschutz gegen Diskriminierung durch Behörden, statt ihn zu stärken; die bestehende Ombudsstelle bearbeitet jährlich hunderte Anfragen.",
+      "beleg_studie_url": "https://www.berlin.de/sen/asgiva/presse/pressemitteilungen/2026/pressemitteilung.1670019.php"
+    },
+    {
+      "id": 8708,
+      "name": "Unabhängige Beschwerdestellen gegen Diskriminierung in Schulen, Hochschulen und öffentlichen Einrichtungen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Schafft niedrigschwellige Abhilfe dort, wo Beschwerden über staatliche Diskriminierung häufig sind (Schulen, Hochschulen); ohne eigene Klagerechte bleibt die Durchsetzung begrenzt, Wirkungsstudien fehlen.",
+      "beleg_studie_url": "https://www.berlin.de/sen/asgiva/presse/pressemitteilungen/2026/pressemitteilung.1670019.php"
+    },
+    {
+      "id": 8709,
+      "name": "Antidiskriminierungs-Fortbildungen für Beschäftigte in Verwaltung, Polizei, Schule und Gesundheit (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Metaanalyse: Trainings verbessern dauerhaft Wissen, Effekte auf Einstellungen und Verhalten lassen aber nach; eingebettet in Organisationsmaßnahmen wirken sie besser. Den Rechtsschutz der Betroffenen ändern sie nicht.",
+      "beleg_studie_url": "https://business.cornell.edu/news/2016/07/28/successful-lasting-diversity-training/"
+    },
+    {
+      "id": 8710,
+      "name": "Anlasslose Polizeikontrollbefugnisse einschränken und Polizeirecht gegen Racial Profiling absichern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Setzt an Befugnissen an, die diskriminierende Kontrollen ermöglichen, und ist im Landespolizeirecht regelbar; Studien zur Wirkung einer Abschaffung solcher Befugnisse fehlen, Sicherheitsfolgen sind umstritten."
+    },
+    {
+      "id": 8711,
+      "name": "Kontrollquittungen bei polizeilichen Kontrollen einführen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Dokumentation macht Kontrollen überprüfbar; in Fuenlabrada sanken Kontrollzahl und Überrepräsentation marokkanischer Personen bei höherer Trefferquote. Belege stammen aus einem Pilotort und von Befürwortern.",
+      "beleg_studie_url": "https://liberties.eu/en/news/stop-forms-ethnic-profiling-spain/16436"
+    },
+    {
+      "id": 8712,
+      "name": "Diskriminierungskritische Prüfung, Diversity-Strategien und Ansprechstellen in Verwaltung und Polizei (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann diskriminierende Abläufe in Behörden sichtbar machen und abbauen, bleibt aber oft unverbindlich und ohne Anspruch für Betroffene; die Wirkung solcher Strategien ist kaum untersucht."
+    },
+    {
+      "id": 8713,
+      "name": "Antidiskriminierungs- und Betroffenenberatung ausbauen und dauerhaft finanzieren (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Beratung ist laut Studie nicht flächendeckend und unterfinanziert; ein Ausbau hilft Betroffenen bei der Durchsetzung, ändert verbreitete Zuschreibungen aber kaum. Wirkungsmessungen fehlen.",
+      "beleg_studie_url": "https://www.antidiskriminierungsstelle.gov.de/SharedDocs/forschungsprojekte/EN/Studie_Gut_beraten_en.html"
+    },
+    {
+      "id": 8714,
+      "name": "Landesprogramme, Aktionspläne und Projektförderung gegen Rassismus, Antisemitismus und Queerfeindlichkeit (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Fördert Präventions- und Aufklärungsarbeit; eine Übersicht über 418 Experimente findet meist kurze Effekte, Hinweise auf Publikationsverzerrung und unklare Langzeitwirkung. Programme sind oft wenig spezifisch.",
+      "beleg_studie_url": "https://collaborate.princeton.edu/en/publications/prejudice-reduction-progress-and-challenges/"
+    },
+    {
+      "id": 8715,
+      "name": "Schulische Bildungs- und Präventionsprogramme gegen Rassismus, Antisemitismus und Queerfeindlichkeit (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Strukturierte Programme senken Vorurteile bei Kindern und Jugendlichen im Mittel klein bis mittel (d=0,3), am stärksten mit Kontakt und Perspektivübernahme; reine Wissensvermittlung wirkt schwächer, Langzeitbelege fehlen.",
+      "beleg_studie_url": "https://www.switchboardta.org/evidence/preventing-prejudice-and-improving-intergroup-attitudes-a-meta-analysis-of-child-and-adolescent-training-programs-3"
+    },
+    {
+      "id": 8716,
+      "name": "Begegnungs- und Dialogprogramme zwischen Gruppen fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Kontakt zwischen Gruppen senkt Vorurteile in vielen Studien; vorregistrierte Experimente finden aber kleinere, oft auf die Beteiligten begrenzte Effekte. Die Reichweite einzelner Projekte ist gering.",
+      "beleg_studie_url": "https://forrt.org/open-social-psychology/chapter12.html"
+    },
+    {
+      "id": 8717,
+      "name": "Erinnerungs- und Sichtbarkeitsprojekte wie Gedenkorte, Museen und Kulturförderung (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann Wissen und Sichtbarkeit von Minderheiten stärken, wirkt auf verbreitete Einstellungen aber nur mittelbar; die Wirkung ist kaum untersucht."
+    },
+    {
+      "id": 8718,
+      "name": "Systematische Datenerhebung und Dunkelfeldstudien zu Diskriminierung (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Verbessert die Grundlage für gezielte Maßnahmen, verändert Einstellungen oder Benachteiligung aber nicht selbst."
+    },
+    {
+      "id": 8719,
+      "name": "Landesförderung für Antidiskriminierungsprojekte, Meldestellen und politische Bildung einstellen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Haushaltsrechtlich leicht umsetzbar, schwächt aber Präventions-, Melde- und Unterstützungsangebote; ein Beitrag zum Abbau rassistischer Zuschreibungen ist nicht erkennbar."
+    },
+    {
+      "id": 8720,
+      "name": "Antidiskriminierungsbeauftragte und Diversity-Schulungen in der Landesverwaltung abschaffen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Spart Mittel und ist leicht umsetzbar, entfernt aber Anlaufstellen und Sensibilisierung gegen Diskriminierung durch Behörden; zum Ziel trägt es nicht bei."
+    },
+    {
+      "id": 8721,
+      "name": "Queere Bildungs-, Akzeptanz- und Sichtbarkeitsarbeit in Schulen und Landesförderung einschränken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Per Erlass oder Förderrichtlinie umsetzbar, reduziert aber Bildungs- und Akzeptanzarbeit, die Abwertung entgegenwirken soll; ein Beitrag zum Abbau abwertender Einstellungen ist nicht erkennbar."
+    },
+    {
+      "id": 8722,
+      "name": "Bezahlkarte für Geflüchtete abschaffen und eigenes Konto ermöglichen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Beseitigt eine staatlich gesetzte Sonderbehandlung im Alltag (Bargeld- und Händlergrenzen), berührt den Rechtsschutz gegen Diskriminierung aber nur am Rand; die Wirkung ist kaum untersucht."
+    },
+    {
+      "id": 8723,
+      "name": "Religiöse Feiertage und Praktiken im Landesrecht berücksichtigen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Baut einzelne staatliche Benachteiligungen religiöser Minderheiten ab (Feiertage, Ladenöffnung, Bestattung), betrifft aber kleine Gruppen und schafft keinen allgemeinen Rechtsschutz."
+    },
+    {
+      "id": 8724,
+      "name": "Landesförderung von Kinderwunschbehandlungen für gleichgeschlechtliche Paare und Alleinstehende öffnen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Beseitigt direkt eine Ungleichbehandlung in einer staatlichen Förderrichtlinie und ist per Richtlinie schnell umsetzbar; kostet zusätzliche Mittel, Wirkung über die Förderfälle hinaus nicht untersucht."
+    },
+    {
+      "id": 8725,
+      "name": "Queersensible Verwaltungsregeln zu Namen, Pronomen, Geschlechtsangaben und Transition (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Verringert Herabsetzungen im Umgang mit Behörden und im Landesdienst, betrifft aber Einzelaspekte und schafft keinen Rechtsschutz; die Wirkung ist kaum untersucht."
+    },
+    {
+      "id": 8726,
+      "name": "Bundesratsinitiative zur Ergänzung von Art. 3 GG um sexuelle und geschlechtliche Identität (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Stärkt den Verfassungsschutz vor staatlicher Diskriminierung, der aber durch Rechtsprechung weitgehend schon besteht; braucht Zweidrittelmehrheiten in Bundestag und Bundesrat, das Land kann nur anstoßen."
+    },
+    {
+      "id": 8727,
+      "name": "Bundesratsinitiative für eine Reform des Allgemeinen Gleichbehandlungsgesetzes (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Eine AGG-Reform könnte Schutzlücken (Wohnungsmarkt, staatliches Handeln) schließen; das Land kann sie nur über den Bundesrat anstoßen, entscheiden muss der Bund."
+    },
+    {
+      "id": 8728,
+      "name": "Allgemeines Gleichbehandlungsgesetz reformieren: längere Fristen, Verbandsklage, staatliches Handeln (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Erleichtert die Durchsetzung bei Benachteiligung in Bewerbung und Alltag, wo bisher nur wenige klagen; für Behörden der Länder fehlt dem Bund teils die Kompetenz. Die Wirkung ist kaum gemessen."
+    },
+    {
+      "id": 8729,
+      "name": "Art. 3 GG um sexuelle Identität oder Schutzklauseln erweitern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Stärkt den verfassungsrechtlichen Schutz vor staatlicher Diskriminierung, ändert aber wenig am durch Rechtsprechung schon gewährten Schutz; Zweidrittelmehrheit in Bundestag und Bundesrat nötig."
+    },
+    {
+      "id": 8730,
+      "name": "Racial Profiling bei der Bundespolizei gesetzlich verbieten und Kontrollquittungen einführen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Der Bund ist für die Bundespolizei zuständig; Quittungen senkten in Fuenlabrada die Überrepräsentation bei Kontrollen. Belege stammen aus wenigen Pilotorten, ein Verbot allein ist ohne Dokumentation schwer überprüfbar.",
+      "beleg_studie_url": "https://liberties.eu/en/news/stop-forms-ethnic-profiling-spain/16436"
+    },
+    {
+      "id": 8731,
+      "name": "Antidiskriminierungs-Fortbildungen im öffentlichen Dienst des Bundes (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Trainings verbessern dauerhaft Wissen, Effekte auf Einstellungen und Verhalten lassen nach; der Bund kann sie für eigene Beschäftigte anordnen und Angebote fördern.",
+      "beleg_studie_url": "https://business.cornell.edu/news/2016/07/28/successful-lasting-diversity-training/"
+    },
+    {
+      "id": 8732,
+      "name": "Antidiskriminierungsstelle des Bundes stärken und Beratungsangebote ausbauen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Beratung ist bundesweit lückenhaft; mehr Kapazität hilft Betroffenen bei der Durchsetzung, ändert verbreitete Zuschreibungen aber kaum. Der Bund kann die Stelle ausstatten und Programme fördern.",
+      "beleg_studie_url": "https://www.antidiskriminierungsstelle.gov.de/SharedDocs/forschungsprojekte/EN/Studie_Gut_beraten_en.html"
+    },
+    {
+      "id": 8733,
+      "name": "Bundesstrategien, Aktionspläne, Beauftragte und Förderprogramme gegen Rassismus und Queerfeindlichkeit (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Bündelt und finanziert Präventionsarbeit, die der Bund bereits fördert; Studien zum Vorurteilsabbau zeigen meist kleine, kurzfristige Effekte und Hinweise auf Publikationsverzerrung.",
+      "beleg_studie_url": "https://collaborate.princeton.edu/en/publications/prejudice-reduction-progress-and-challenges/"
+    },
+    {
+      "id": 8734,
+      "name": "Gedenkstättenbesuche von Schulklassen fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Besuche können Impulse setzen, ersetzen laut Fachpraxis aber keine kontinuierliche Bildungsarbeit; belastbare Wirkungsstudien fehlen. Schule ist Ländersache, der Bund kann nur fördern.",
+      "beleg_studie_url": "https://www.bpb.de/themen/rechtsextremismus/infopool-rechtsextremismus/569718/mit-schulklassen-an-orten-von-ns-verbrechen/"
+    },
+    {
+      "id": 8735,
+      "name": "Stellenbesetzung ausschließlich nach Qualifikation, Quoten ablehnen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Bestenauslese gilt bereits (Art. 33 GG, AGG); die Festlegung ändert nichts an der Benachteiligung bei gleicher Qualifikation, an der die Ursache ansetzt."
+    },
+    {
+      "id": 8736,
+      "name": "Staatliche Förderung von Gender- und Vielfaltsthemen in Bildung und Kultur einstellen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Der Bund kann eigene Förderung beenden; Angebote gegen die Abwertung sexueller und geschlechtlicher Vielfalt würden dadurch geschwächt statt gestärkt."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Verpflichtendes Gesellschaftsjahr, das Menschen unterschiedlicher Milieus und Religionen zusammenbringt",
+      "zitat": "Der Dienst für das Gemeinwohl bringt Menschen unterschiedlicher Milieus, Religionen und Generationen zusammen. […] Wir setzen perspektivisch auf ein verpflichtendes Gesellschaftsjahr, das wir mit der aufwachsenden Wehrpflicht zusammendenken.",
+      "ursachen_ids": [
+        1902
+      ],
+      "pruefsumme": "cbabd987669cd8cc"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Kein Bundesgeld für Organisationen, die sich nicht zur Grundordnung und gegen Antisemitismus bekennen",
+      "zitat": "Kein staatliches Geld für Antisemitismus. Zivilgesellschaftliche Organisationen, die vom Bund gefördert werden, sollen künftig ein Bekenntnis zur freiheitlich-demokratischen Grundordnung und zum Existenzrecht Israels abgeben sowie gegen Antisemitismus im Sinne der Definition der Internationalen Allianz zum Holocaustgedenken (IHRA).",
+      "ursachen_ids": [
+        1902
+      ],
+      "pruefsumme": "ff12b7bea707635a"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Pflicht zur Offenlegung der Finanzierung und Spender von Moscheevereinen und Islamverbänden",
+      "zitat": "Kein ferngesteuerter Islam. Es darf keine Einflussnahme ausländischer Regierungen über Moscheevereine und Islamverbände auf die deutschen Muslime unter dem Deckmantel der Religionsfreiheit geben. Deshalb führen wir eine Pflicht zur Offenlegung der Finanzierung und Spender ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1902
+      ],
+      "pruefsumme": "de5e11e12794d15a"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Volksverhetzung verschärfen, Leugnen des Existenzrechts Israels strafbar machen, besonders schwerer Fall antisemitischer Volksverhetzung",
+      "zitat": "Israelhass und Antisemitismus härter bestrafen. Das Existenzrecht Israels ist deutsche Staatsräson. Deshalb verschärfen wir den Volksverhetzungs-Paragrafen im Strafgesetzbuch so, dass das Leugnen des Existenzrechts künftig strafbar ist.",
+      "ursachen_ids": [
+        1902
+      ],
+      "pruefsumme": "12f71f4151a81d3b"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Stiftung zur Unterstützung von Moscheegemeinden, die der Grundordnung entsprechen, und der Imam-Ausbildung in Deutschland",
+      "zitat": "Muslime in unserer Mitte stärken. Wir dulden keine Abwertung von Muslimen. [...] Im Rahmen einer Stiftung unterstützen wir Moscheegemeinden, die diese Voraussetzungen erfüllen, und die Ausbildung von Imamen in Deutschland und in deutscher Sprache.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        1902
+      ],
+      "pruefsumme": "24c51f963a41fb82"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Selbstbestimmungsgesetz abschaffen, Schutz des Erziehungsrechts der Eltern betonen",
+      "zitat": "Wir schaffen das Selbstbestimmungsgesetz der Ampel wieder ab. Der Jugendschutz und das Erziehungsrecht der Eltern dürfen nicht untergraben werden.",
+      "ursachen_ids": [
+        1903
+      ],
+      "pruefsumme": "bb2ecb571d3b5283"
+    }
+  ]
+}

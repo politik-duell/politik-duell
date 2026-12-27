@@ -1,0 +1,512 @@
+{
+  "pruefsumme": "f1f635341098e68b4236e49c17522d6ad51e4d41819434bc746fabc265b4cb2a",
+  "thema": {
+    "id": 18,
+    "name": "Hitze und Unwetter",
+    "ziel": "Menschen bleiben bei Hitze gesund und können Schäden durch Unwetter an Wohnung und Eigentum finanziell verkraften."
+  },
+  "ursachen": [
+    {
+      "id": 1801,
+      "beschreibung": "Hitze nimmt zu: Die Zahl der Heißen Tage (mindestens 30 °C) hat sich im Mittel über Deutschland seit den 1950er-Jahren von etwa 4 auf durchschnittlich 12 pro Jahr verdreifacht",
+      "ebene": "bund"
+    },
+    {
+      "id": 1802,
+      "beschreibung": "Hitze fordert Todesopfer: Das RKI schätzt für die Sommer 2023 und 2024 jeweils rund 3.000 hitzebedingte Sterbefälle, vor allem bei Menschen über 75 Jahren",
+      "ebene": "bund"
+    },
+    {
+      "id": 1803,
+      "beschreibung": "Großstädte heizen sich auf: In heißen Sommern gab es in Berlin bis zu 20 Tropennächte (Bundesmittel 1 bis 1,5), die Innenstadt war über 11 Kelvin wärmer als das Umland",
+      "ebene": "land"
+    },
+    {
+      "id": 1804,
+      "beschreibung": "Viel Fläche ist versiegelt: Ende 2018 waren etwa 45,1 % der Siedlungs- und Verkehrsfläche versiegelt, Regenwasser versickert dort kaum und fließt über die Kanalisation direkt in die Gewässer",
+      "ebene": "land"
+    },
+    {
+      "id": 1805,
+      "beschreibung": "Auch in Überschwemmungsgebieten wird weiter gebaut: Die bebaute Fläche dort wuchs in rund 20 Jahren bis 2021 um rund 100 km² (knapp 13 %), in rund der Hälfte der Gemeinden ist dort bebaut",
+      "ebene": "land"
+    },
+    {
+      "id": 1806,
+      "beschreibung": "Viele Wohngebäude sind nicht gegen Elementarschäden versichert: 2024 hatten 57 % eine Volldeckung (vorläufig), in Mecklenburg-Vorpommern 37 %, in Sachsen-Anhalt und Berlin 52 %",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        1801,
+        1802
+      ],
+      "text": "Maßnahmen, die Treibhausgasemissionen senken, oder Zusagen, Klimaschutzinstrumente abzuschaffen, zurückzunehmen oder zu begrenzen, gehören zu 1801 und zu 1802 – in beiden Richtungen gleich, unabhängig davon, ob sie dem Ziel helfen (das entscheidet die Bewertung). Entscheidung der Betreiberin vom 4. 10. 2026: Klimaschutz zählt für beide Ursachen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        1801
+      ],
+      "text": "Hitzeanpassung, die nicht einer der Ursachen 1802 bis 1805 zuzuordnen ist (etwa eine nationale Anpassungsstrategie mit konkreter Zusage), gehört zu 1801. Ein bloßes Bekenntnis zu Klimazielen ohne Instrument ist keine Maßnahme."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        1802
+      ],
+      "text": "Zu 1802 gehören Hitzeaktionspläne, Hitzewarnung, Hitzeschutz in Pflege, Krankenhäusern und für ältere Menschen, Kühlräume und Trinkwasser als Gesundheitsschutz. Allgemeine Warnsysteme (Sirenen, Warn-Apps) ohne Hitzebezug im Zitat gehören nicht dazu."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        1803
+      ],
+      "text": "Zu 1803 gehören Stadtgrün, Straßenbäume, Verschattung, Frischluftschneisen und Hitzeschutz an Gebäuden, wenn das Zitat Stadt, Quartier oder Siedlung oder Hitze bzw. Kühlung nennt. Waldumbau, allgemeiner Wohnungsbau und Kommunalfinanzen ohne diesen Bezug gehören nicht dazu."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        1804,
+        1805
+      ],
+      "text": "Zu 1804 gehören Entsiegelung, Schwammstadt, Regenwasserbewirtschaftung, Versickerung, Begrenzung des Flächenverbrauchs und Kanal- oder Speicherausbau gegen Starkregen in Siedlungen. Wasserrückhalt in Landwirtschaft, Wald oder Mooren ohne Siedlungsbezug gehört nicht zu 1804; mit Hochwasserbezug im Zitat zu 1805."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        1803,
+        1804
+      ],
+      "text": "Eine Maßnahme gehört nur dann zu 1803 und 1804 zugleich, wenn das Zitat beide Wirkungen nennt (Kühlung und Regenwasser, etwa Gründächer zur Kühlung und zum Wasserrückhalt). Sonst nur die genannte Wirkung; im Zweifel die zweite als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        1805
+      ],
+      "text": "Zu 1805 gehören technischer und naturnaher Hochwasserschutz (Deiche, Rückhaltebecken, Polder, Deichrückverlegung, Retentionsflächen, Auen mit Hochwasserbezug) und Zusagen, Bauen in Überschwemmungsgebieten zu begrenzen – auch ohne ausdrückliches Bauverbot. Gewässerrenaturierung ohne Hochwasserbezug im Zitat gehört nicht dazu."
+    },
+    {
+      "nr": 8,
+      "ursachen": [
+        1805
+      ],
+      "text": "Ausstattung von Feuerwehr und Katastrophenschutz reagiert auf Hochwasser, setzt aber nicht an der Bebauung von Überschwemmungsgebieten an: nur als ursachen_offen [1805], wenn das Zitat Hochwasserschutz nennt, sonst nicht erfassen."
+    },
+    {
+      "nr": 9,
+      "ursachen": [
+        1806
+      ],
+      "text": "Zu 1806 gehören Pflichtversicherung, Angebotspflicht mit Abwahlmöglichkeit, staatliche Rückversicherung und Förderung oder Information zur Elementarschadenversicherung. Staatliche Hilfen nach einem Schaden ändern den Versicherungsschutz nicht: nur als ursachen_offen [1806]."
+    },
+    {
+      "nr": 10,
+      "text": "Finanzierungszusagen ohne Zweck aus einer Ursache („Kommunen stärken“, „Klimaanpassung finanzieren“) sind keine Maßnahme. Nennt das Zitat den Zweck (etwa ein Programm für Entsiegelung), gehört die Maßnahme zur Ursache dieses Zwecks."
+    }
+  ],
+  "gekoppelt": [
+    [
+      1801,
+      1802
+    ]
+  ],
+  "instrumente": [
+    {
+      "id": 7932,
+      "name": "CO2-Bepreisung bzw. Emissionshandel für Verkehr und Gebäude stärken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "CO2-Preise senken Emissionen nachweislich (Metaanalyse: im Mittel rund 10 %). Auf Hitze in Deutschland wirkt nationaler Klimaschutz aber nur als kleiner Beitrag zum globalen Klimaschutz und mit großer Verzögerung.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099057/"
+    },
+    {
+      "id": 7933,
+      "name": "Verbindliche Sektorziele und Nachsteuerungspflicht im Klimaschutzgesetz (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Verbindliche Sektorziele erhöhen den Druck zum Nachsteuern und sind per Gesetzesänderung umsetzbar; ihre eigene Wirkung ist kaum belegt, und auf die Hitze in Deutschland wirkt nationaler Klimaschutz nur langfristig und gering."
+    },
+    {
+      "id": 7934,
+      "name": "Ausbau erneuerbarer Strom- und Wärmeversorgung fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Erneuerbare vermieden 2024 laut UBA rund 259 Mio. t CO2-Äquivalente; Förderprogramme bestehen. Auf Hitzetage in Deutschland wirkt das nur als kleiner Teil des globalen Klimaschutzes und mit Verzögerung.",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/publikationen/emissionsbilanz-erneuerbarer-energietrager-2024"
+    },
+    {
+      "id": 7935,
+      "name": "Abscheidung und Speicherung von CO2 (CCS/CCU) ermöglichen und fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Seit Ende 2025 ist kommerzielles CCS rechtlich möglich; es kann schwer vermeidbare Industrieemissionen senken. Dagegen: Infrastruktur braucht 7 bis 10 Jahre, Kosten und Umfang sind unsicher; Wirkung auf Hitze gering.",
+      "beleg_studie_url": "https://www.bundesregierung.de/breg-de/aktuelles/speicherung-von-kohlendioxid-2376946"
+    },
+    {
+      "id": 7936,
+      "name": "Kohleausstieg aussetzen oder Abschaltung von Kohlekraftwerken aufschieben (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Längerer Kohlebetrieb erhöht die Emissionen gegenüber einem Ausstieg (Studien: deutliche Minderung durch Ausstieg) und hilft nicht gegen Hitze; per Gesetz änderbar, aber durch CO2-Preise im EU-Emissionshandel wirtschaftlich fraglich.",
+      "beleg_studie_url": "https://www.ewi.uni-koeln.de/en/news/neue-ewi-studie-kohleausstieg-ermoeglicht-erreichung-der-klimaziele-2030/"
+    },
+    {
+      "id": 7937,
+      "name": "Nationalen CO2-Preis abschaffen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Entfernt ein nachweislich emissionsmindernd wirkendes Instrument und hilft nicht gegen Hitze. National möglich, ab 2028 greift für Verkehr und Gebäude aber ohnehin der EU-Emissionshandel.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099057/"
+    },
+    {
+      "id": 7938,
+      "name": "CO2-Flottenvorgaben für Neuwagen (Verbrenner-Aus 2035) aufheben (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Lockert eine Emissionsvorgabe und setzt an keiner Ursache im Sinne des Ziels an. Die Vorgabe ist EU-Recht; Deutschland kann sie nicht allein aufheben, sondern nur im EU-Verfahren darauf hinwirken."
+    },
+    {
+      "id": 7939,
+      "name": "Heizungsvorgaben im Gebäudeenergiegesetz abschaffen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Lockert eine Vorgabe zur Emissionsminderung bei Heizungen und hilft nicht gegen Hitze oder Unwetterschäden. Per Bundesgesetz änderbar, EU-Gebäuderichtlinie setzt aber Grenzen."
+    },
+    {
+      "id": 7940,
+      "name": "Bundesförderung für Stadtgrün, Entsiegelung und hitzeangepasste Städte (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Parks und Bäume kühlen nachweislich (große Parks 1 bis 2 °C im Umfeld); der Bund fördert Städtebau bereits. Dagegen: Wirkung bleibt lokal und hängt von Umsetzung in den Kommunen ab.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6458494/"
+    },
+    {
+      "id": 7941,
+      "name": "Allgemeine Zusage zu Begrünung und Entsiegelung ohne konkretes Instrument (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Begrünung und Entsiegelung wirken nachweislich gegen Hitze und Abfluss; die Zusage nennt aber weder Instrument noch Mittel, daher ist kaum eine Verbesserung absehbar.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6458494/"
+    },
+    {
+      "id": 7942,
+      "name": "Bundesmittel für Hochwasserschutz: Deiche, Rückhalteräume und Auen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Rückhalteräume und Auen dämpfen Hochwasserscheitel nachweislich, der Bund fördert Hochwasserschutz bereits mit. Dagegen: Deiche verlagern Risiken teils flussabwärts und ändern das Bauen in Überschwemmungsgebieten nicht.",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/hochwasser-durch-renaturierung-entschaerfen"
+    },
+    {
+      "id": 8453,
+      "name": "Begrünungspflicht bzw. Mindestgrünanteil für Neubauten (Dach, Fassade, Freifläche) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Per Bauordnung umsetzbar; Gründächer und -fassaden senken Oberflächentemperaturen um rund 2 °C. Dagegen: Wirkung auf die Lufttemperatur auf Straßenniveau ist gering belegt und betrifft nur Neubauten, also langsam.",
+      "beleg_studie_url": "https://research.bangor.ac.uk/en/publications/how-effective-is-greening-of-urban-areas-in-reducing-human-exposu/"
+    },
+    {
+      "id": 8454,
+      "name": "Straßenbäume in großer Zahl neu pflanzen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Bäume kühlen nachweislich durch Schatten und Verdunstung (Studien: spürbar niedrigere Temperaturen bei mehr Baumbestand). Dagegen: Wirkung wächst erst über Jahre, Pflanzung und Bewässerung brauchen dauerhaft Geld und Personal.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6458494/"
+    },
+    {
+      "id": 8455,
+      "name": "Bestand an Stadtbäumen und Grünflächen schützen, bewässern und pflegen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Erhält die belegte Kühlwirkung von Bäumen und Grün und ist mit Haushaltsmitteln und Verordnungen umsetzbar. Dagegen: sichert vor allem den Bestand und schafft kaum zusätzliche Kühlung.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6458494/"
+    },
+    {
+      "id": 8456,
+      "name": "Neue Grünflächen, Stadtwald und hitzeangepasste Quartiere schaffen und fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Parks und Stadtwälder kühlen ihr Umfeld nachweislich (große Parks 1 bis 2 °C, Reichweite mehrere hundert Meter). Dagegen: Flächen in dichten Städten sind knapp, Umsetzung dauert Jahre und Wirkung bleibt lokal.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6458494/"
+    },
+    {
+      "id": 8457,
+      "name": "Allgemeine Zusage zu Klimaanpassung, Stadtgrün oder Starkregenvorsorge ohne konkretes Instrument (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Grün, Verschattung und Wasserrückhalt wirken nachweislich; die Zusage nennt aber weder Instrument noch Umfang oder Mittel, daher ist kaum eine Verbesserung absehbar.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6458494/"
+    },
+    {
+      "id": 8458,
+      "name": "Kaltluftschneisen und große Freiflächen in der Stadt von Bebauung freihalten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Kaltluft aus Freiflächen entlastet überhitzte Stadtteile in heißen Nächten, Fachrichtlinien empfehlen den Erhalt von Luftleitbahnen; planerisch umsetzbar. Dagegen: wirkt nur bei windschwachen Nächten und in begrenzter Reichweite.",
+      "beleg_studie_url": "https://www.baulinks.de/webplugin/2024/0925.php4"
+    },
+    {
+      "id": 8459,
+      "name": "Baulichen Hitzeschutz an Schulen, öffentlichen Gebäuden und Einrichtungen fördern und umsetzen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verschattung, Nachtlüftung und passive Kühlung senken Innentemperaturen in Modellstudien deutlich. Dagegen: Nachrüstung ist teuer und dauert, bei künftig stärkerer Hitze reichen passive Maßnahmen allein teils nicht.",
+      "beleg_studie_url": "https://www.cibsejournal.com/cibse-news/study-tests-overheating-strategies-in-care-homes/"
+    },
+    {
+      "id": 8460,
+      "name": "Hitzeschutzpläne und -konzepte für gefährdete Gruppen und Einrichtungen umsetzen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Hitzeschutzpläne gingen in 14 europäischen Ländern mit rund 25 % weniger hitzebedingten Todesfällen einher; Länder können sie mit geringem Aufwand ausbauen. Dagegen: kühlen die Stadt nicht, Wirkung hängt von verbindlicher Umsetzung ab.",
+      "beleg_studie_url": "https://www.santepubliquefrance.fr/en/node/37874"
+    },
+    {
+      "id": 8461,
+      "name": "Trinkbrunnen und Trinkwasserspender im öffentlichen Raum ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kostengünstig und schnell umsetzbar, erleichtert ausreichendes Trinken bei Hitze. Dagegen: lindert nur Folgen, eine gesundheitliche Wirkung öffentlicher Trinkbrunnen ist kaum untersucht."
+    },
+    {
+      "id": 8462,
+      "name": "Öffentliche Abkühlungsmöglichkeiten schaffen: Badestellen, Planschen und Brunnen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Bietet Abkühlung an heißen Tagen, besonders ohne Freibad in der Nähe. Dagegen: lindert nur Folgen, Wasserqualität und Badesicherheit erfordern Aufwand; Wirkung auf Gesundheit kaum untersucht."
+    },
+    {
+      "id": 8463,
+      "name": "Spielplätze und öffentliche Wasserflächen mit Sonnensegeln verschatten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Schatten senkt die gefühlte Temperatur vor Ort deutlich und ist günstig umsetzbar. Dagegen: wirkt nur punktuell an einzelnen Orten, Gesundheitswirkung kaum gesondert untersucht."
+    },
+    {
+      "id": 8464,
+      "name": "Verbindliches Netto-Null-Ziel oder Flächenkontingente für Neuversiegelung festlegen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verbindliche Kontingente erreichten im UBA-Modellversuch mit 87 Kommunen die Flächensparziele. Dagegen: bisher nur simuliert; nicht verbindliche Landesziele wurden meist verfehlt, Umsetzung braucht Landesplanung und Jahre.",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/en/publikationen/modellversuch-flaechenzertifikatehandel"
+    },
+    {
+      "id": 8465,
+      "name": "Vorrang für Innenentwicklung, Flächenrecycling und Freiflächenschutz ohne verbindliche Mengenvorgabe (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Brachen und Innenentwicklung bieten großes Flächenpotenzial und sind planerisch umsetzbar. Dagegen: Der Vorrang gilt schon im Baurecht, ohne verbindliche Ziele wurde der Flächenverbrauch kaum gebremst; Brachen sind oft teuer zu mobilisieren.",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/themen/boden-landwirtschaft/flaechensparen-boeden-landschaften-erhalten/flaechenrecycling-innenentwicklung"
+    },
+    {
+      "id": 8466,
+      "name": "Entsiegelung öffentlicher und privater Flächen fördern oder vorschreiben (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Unversiegelte und durchlässige Flächen verringern den Regenabfluss nachweislich und können begrünt werden; Förderung ist Landessache. Dagegen: entsiegelbare Flächen sind begrenzt, Wirkung bleibt lokal.",
+      "beleg_studie_url": "https://iieta.org/journals/ijsdp/paper/10.2495/SDP-V10-N6-806-817"
+    },
+    {
+      "id": 8467,
+      "name": "Schwammstadt: dezentrale Regenwasserbewirtschaftung, Abkopplung und Rückhalt in Siedlungen ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Versickerung, Rückhalt und Abkopplung verringern den Abfluss nachweislich und entlasten die Kanalisation bei Starkregen. Dagegen: Umbau des Bestands ist teuer und langwierig, bei extremem Starkregen bleibt die Wirkung begrenzt.",
+      "beleg_studie_url": "https://iieta.org/journals/ijsdp/paper/10.2495/SDP-V10-N6-806-817"
+    },
+    {
+      "id": 8468,
+      "name": "Landesberatungsstelle für Regenwasserbewirtschaftung besser ausstatten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Beratung und Koordination können den Umbau zur Schwammstadt beschleunigen und sind günstig umsetzbar. Dagegen: Die Stelle baut selbst kaum etwas, ihr eigener Beitrag zur Entsiegelung ist nicht untersucht."
+    },
+    {
+      "id": 8469,
+      "name": "Regenwassernutzung vorschreiben oder erleichtern (Bauordnung, Bewässerung, Regentonnen) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Per Bauordnung oder Vorgabe leicht umsetzbar, hält etwas Regenwasser vor Ort. Dagegen: Speichervolumen ist klein, bei Starkregen ist der Speicher schnell voll; Wirkung kaum untersucht."
+    },
+    {
+      "id": 8470,
+      "name": "Kein neues Baurecht für Bürogebäude, um Versiegelung zu vermeiden (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Verhindert einzelne Neuversiegelungen. Dagegen: Bürobauten sind ein kleiner Teil der Neuversiegelung, bestehendes Baurecht bleibt; die Wirkung ist nicht untersucht."
+    },
+    {
+      "id": 8471,
+      "name": "Retentionsräume, Auen und Deichrückverlegungen für den Hochwasserschutz schaffen oder sichern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Auen und Rückhalteflächen dämpfen Hochwasserscheitel nachweislich. Dagegen: Flächenerwerb und Planung dauern viele Jahre, und die Bebauung in Überschwemmungsgebieten ändert sich dadurch nicht.",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/hochwasser-durch-renaturierung-entschaerfen"
+    },
+    {
+      "id": 8472,
+      "name": "Deiche, Dünen und Hochwasserschutzanlagen sanieren und modernisieren (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Technischer Hochwasserschutz schützt bebaute Gebiete wirksam und wird von Ländern mit Bundesmitteln bereits betrieben. Dagegen: Deiche können Risiken flussabwärts verlagern und ändern das Bauen in Überschwemmungsgebieten nicht.",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/hochwasser-durch-renaturierung-entschaerfen"
+    },
+    {
+      "id": 8473,
+      "name": "Keine neuen Baugebiete und Bebauung in Überschwemmungsgebieten zulassen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Verzicht auf Bebauung in Überschwemmungsflächen gilt Fachbehörden als wirksamste Vermeidung von Hochwasserschäden. Dagegen: Rahmen setzt das Bundesrecht (Ausnahmen im WHG), Länder können nur Planung und Ausnahmepraxis verschärfen; Bestand bleibt.",
+      "beleg_studie_url": "https://www.lfu.bayern.de/wasser/hw_handlungsfelder/vermeidung/index.htm"
+    },
+    {
+      "id": 10973,
+      "name": "Kernkraft wieder ermöglichen oder nutzen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Kernkraft ist emissionsarm, eine Wirkung auf Emissionen ist in einer Wahlperiode aber nicht zu erwarten: Der Rückbau ist fortgeschritten, Betreiber lehnen eine Reaktivierung ab, und Neubauten dauern lange."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Förderung technologieoffener, emissionsarmer Wärmelösungen",
+      "zitat": "Wir fördern technologieoffen emissionsarme Wärmelösungen.",
+      "ursachen_ids": [
+        1801
+      ],
+      "pruefsumme": "724f641ed2c85959"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Ausbau von Netzen, Speichern und erneuerbaren Energien",
+      "zitat": "Wir bauen Netze, Speicher und alle Erneuerbaren aus und setzen auf Bezahlbarkeit und Versorgungssicherheit.",
+      "ursachen_ids": [
+        1801
+      ],
+      "pruefsumme": "391c7c8c91bb1c3c"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Festhalten an der Option Kernenergie mit Forschung zu neuen Reaktorgenerationen und Fusion",
+      "zitat": "Wir halten an der Option Kernenergie fest. Dabei setzen wir auf die Forschung zu Kernenergie der vierten und fünften Generation, Small Modular Reactors und Fusionskraftwerken.",
+      "ursachen_ids": [
+        1801
+      ],
+      "pruefsumme": "1dd20a2e2c82f88b"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Mehr Bauland durch Innenverdichtung, Neubaugebiete und Aufstockung",
+      "zitat": "Schnell für mehr Bauland sorgen. Für mehr Neubau braucht es auch mehr Bauland – gerade in den Metropolen und Wachstumsregionen.",
+      "ursachen_ids": [
+        1804
+      ],
+      "pruefsumme": "637342335a2287fc"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Entschlackung des Bauordnungs- und Raumordnungsrechts und Abbau von Vorschriften",
+      "zitat": "Wir machen Bauen bezahlbar. Dazu entschlacken wir das Bauordnungs- und Raumordnungsrecht grundlegend und reduzieren die Vorschriften spürbar und verantwortungsbewusst.",
+      "ursachen_ids": [
+        1804
+      ],
+      "pruefsumme": "59c553dc667f124f"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Ausbau der Wasserstoff-Infrastruktur und Planungssicherheit",
+      "zitat": "Wasserstoff zum Erfolg führen. Dazu schaffen wir Planungssicherheit und die notwendige Infrastruktur.",
+      "ursachen_ids": [
+        1801
+      ],
+      "pruefsumme": "34930cff8a40cc6b"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Schnellere steuerliche Absetzung von Investitionen in Klimatechnologien und Energieeffizienz",
+      "zitat": "Für mehr Klimaeffizienz. Investitionen in Klimatechnologien und Energieeffizienz sollen künftig steuerlich deutlich schneller und besser abgesetzt werden können.",
+      "ursachen_ids": [
+        1801
+      ],
+      "pruefsumme": "9cf06ff7d53bffbb"
+    }
+  ]
+}

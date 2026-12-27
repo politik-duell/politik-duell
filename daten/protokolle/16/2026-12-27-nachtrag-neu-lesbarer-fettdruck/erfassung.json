@@ -1,0 +1,139 @@
+{
+  "thema_id": 16,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "1602": [
+        "Regeln beibehalten, Verlässlichkeit schaffen",
+        "Vorgaben abschaffen oder lockern",
+        "Vorgaben verschärfen"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Pioniermärkte mit Quoten für Grüngas im Gasnetz und Grün-Heizöl schaffen",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            1602
+          ],
+          "zitat": "Mehr Markt, weniger Staat. Wir setzen auf Pioniermärkte, mit denen über Quoten für Grüngas im Gasnetz, Grün-Heizöl oder beispielsweise klimaneutralen Stahl ein effizienter Markthochlauf gelingen kann.",
+          "seite": 22
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 1602,
+          "seiten": [
+            4,
+            22,
+            24
+          ],
+          "grund": "Heizungsgesetz zurücknehmen und technologieoffene Wärmelösungen (S. 4, 22) sowie CO2-Bepreisung im Gebäudebereich (S. 22) sind bereits erfasst. CO2-Einnahmen und Klimabonus (S. 24) sind Entlastung und Klimapolitik (Thema 45), keine Heizungsregel. Emissionshandel (S. 23–24) ist Klimapolitik."
+        },
+        {
+          "ursache": 1602,
+          "seiten": [
+            5,
+            13,
+            18,
+            34,
+            36,
+            42,
+            53,
+            69
+          ],
+          "grund": "„Planungssicherheit“ und Verlässlichkeit in Landwirtschaft, Wirtschaft, Rente, Forschung, Verteidigung, EU-Haushalt und BAföG: kein Bezug zu Heizungsvorgaben."
+        },
+        {
+          "ursache": 1602,
+          "seiten": [
+            21,
+            23,
+            54
+          ],
+          "grund": "„Technologieoffen“ im Energie-, Forschungs- und EU-Kontext (Strom, Energieforschung, Binnenmarkt), nicht als Regel für Heizungen."
+        },
+        {
+          "ursache": 1602,
+          "seiten": [
+            75
+          ],
+          "grund": "„Technologieoffenheit“ im Verkehrskapitel (Kraftstoffe, autonomes Fahren): Thema Verkehr."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "1602": {
+      "Regeln beibehalten, Verlässlichkeit schaffen": [
+        "planungssicherheit",
+        "bestandsschutz",
+        "übergangsfrist",
+        "heizungsgesetz",
+        "gebäudeenergiegesetz",
+        "gebäudemodernisierungsgesetz"
+      ],
+      "Vorgaben abschaffen oder lockern": [
+        "technologieoffen",
+        "wahlfreiheit",
+        "65-prozent",
+        "65prozent",
+        "heizungsgesetz",
+        "gebäudeenergiegesetz",
+        "wärmepumpe"
+      ],
+      "Vorgaben verschärfen": [
+        "wärmepumpenpflicht",
+        "einbauverbot",
+        "heizungsverbot",
+        "heizungsgesetz",
+        "wärmepumpe"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "da9eb5adb488e57a561f5021e36c4c2e9ffedc82c2bd1ea99d83a4e430b6b2e7",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "1601": {},
+          "1602": {
+            "Regeln beibehalten, Verlässlichkeit schaffen": {
+              "planungssicherheit": 9,
+              "bestandsschutz": 1,
+              "übergangsfrist": 0,
+              "heizungsgesetz": 3,
+              "gebäudeenergiegesetz": 0,
+              "gebäudemodernisierungsgesetz": 0
+            },
+            "Vorgaben abschaffen oder lockern": {
+              "technologieoffen": 9,
+              "wahlfreiheit": 0,
+              "65-prozent": 0,
+              "65prozent": 0,
+              "heizungsgesetz": 3,
+              "gebäudeenergiegesetz": 0,
+              "wärmepumpe": 0
+            },
+            "Vorgaben verschärfen": {
+              "wärmepumpenpflicht": 0,
+              "einbauverbot": 0,
+              "heizungsverbot": 0,
+              "heizungsgesetz": 3,
+              "wärmepumpe": 0
+            }
+          },
+          "1603": {},
+          "1604": {}
+        }
+      }
+    ]
+  }
+}

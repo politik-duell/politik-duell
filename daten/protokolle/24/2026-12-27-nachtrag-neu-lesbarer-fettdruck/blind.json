@@ -1,0 +1,644 @@
+{
+  "pruefsumme": "93c4bd8125535dd1cb6c82c661b7e401b9e60974587370a9455c556b48fc453d",
+  "thema": {
+    "id": 24,
+    "name": "Abwanderung aus strukturschwachen Regionen",
+    "ziel": "Menschen können in ihrer Region eine passende Ausbildung und berufliche Perspektive finden und ihren Alltag mit verlässlicher Versorgung gestalten."
+  },
+  "ursachen": [
+    {
+      "id": 2401,
+      "beschreibung": "Junge Menschen von 18 bis 24 ziehen besonders häufig für Ausbildung, Studium und Berufseinstieg von ländlichen in städtische Regionen (Daten 2021)",
+      "ebene": "land"
+    },
+    {
+      "id": 2402,
+      "beschreibung": "Seit 1972 werden jedes Jahr weniger Kinder geboren als Menschen sterben; 2022 waren 22 % der Bevölkerung mindestens 65 Jahre alt (Osten 26,6 %, Westen 21,5 %)",
+      "ebene": "land"
+    },
+    {
+      "id": 2403,
+      "beschreibung": "Ausbildungsangebot und -wünsche passen regional und beruflich nicht zusammen: 2025 blieben 54.400 Stellen unbesetzt, 84.400 junge Menschen suchten noch",
+      "ebene": "bund"
+    },
+    {
+      "id": 2404,
+      "beschreibung": "44 % der Kommunen bewerteten 2026 ihre Finanzlage als mangelhaft; hinzu kommen aufwendige Genehmigungs- und Vergabeverfahren und Personalmangel in Bauverwaltungen",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        2401,
+        2402,
+        2403,
+        2404
+      ],
+      "text": "Zu 2401 gehören Maßnahmen, die junge Menschen in der Region halten oder zurückholen (Studien- und Ausbildungsstandorte, Rückkehrförderung), zu 2402 Geburten, Alterung und Zuzug, zu 2403 Ausbildungsplätze und Ausbildungsvermittlung, zu 2404 Finanzkraft und Handlungsfähigkeit der Kommunen (Finanzausgleich, Altschulden, Planungskapazitäten)."
+    },
+    {
+      "nr": 2,
+      "text": "Löhne, Arbeitsplätze und Investitionen, Bus und Bahn, Internet, Hausärzte, Schulen, Kultur und Sport gehören zu eigenen Themen. Maßnahmen für alle strukturschwachen Regionen zählen hier nur, wenn das Zitat Region, ländlichen Raum, Strukturwandel oder Abwanderung nennt."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 9575,
+      "name": "Kita- und Tagespflegeplätze ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Studien aus Deutschland zeigen, dass mehr Krippenplätze die Geburtenrate leicht erhöhen, vor allem bei zweiten und dritten Kindern. Der Effekt ist begrenzt, und es fehlen Fachkräfte.",
+      "beleg_studie_url": "https://ifo.de/publikationen/2013/working-paper/does-expanding-public-child-care-encourage-fertility-county-level"
+    },
+    {
+      "id": 9576,
+      "name": "Bestehendes Kita-Netz finanziell sichern, auch im ländlichen Raum (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Sichert vorhandene Betreuung bei sinkenden Kinderzahlen und hält Familien vor Ort. Neue Plätze entstehen nicht, deshalb ist kaum Wirkung auf die Geburten zu erwarten."
+    },
+    {
+      "id": 9577,
+      "name": "Landesförderung für Kinderwunschbehandlungen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Nach den Kürzungen der Kassenleistungen 2004 halbierten sich die Behandlungen, und es kamen weniger Kinder zur Welt. Zuschüsse wirken also, aber nur für einen kleinen Teil der Geburten.",
+      "beleg_studie_url": "https://www.aerztezeitung.de/Politik/Schmidt-widerspricht-Bundesrats-Votum-355714.html"
+    },
+    {
+      "id": 9578,
+      "name": "Einmaliges Begrüßungsgeld bei Geburt (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Studien aus Korea und Australien finden kleine positive Effekte von Geburtsprämien. Bei 2.000 bis 4.000 Euro ist aber kaum eine Änderung der Familienplanung zu erwarten, und es gibt Mitnahmeeffekte.",
+      "beleg_studie_url": "https://www.ifo.de/en/cesifo/publications/2024/working-paper/baby-bonus-fertility-and-missing-women"
+    },
+    {
+      "id": 9579,
+      "name": "Landesgeldleistungen und Entlastungen für Familien (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Finanzielle Entlastung erleichtert das Leben mit Kindern. Studien finden aber meist nur schwache Effekte von Geldleistungen auf die Geburtenzahl, und die Kosten für den Landeshaushalt sind hoch.",
+      "beleg_studie_url": "https://www.ifo.de/en/cesifo/publications/2024/working-paper/baby-bonus-fertility-and-missing-women"
+    },
+    {
+      "id": 9580,
+      "name": "Einsatz für bundesrechtliche Familienleistungen wie Familiensplitting oder Kindergrundsicherung (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Steuerliche Anreize erhöhen die Geburtenrate laut französischen Daten nur sehr schwach. Das Land kann diese Leistungen nicht selbst einführen, sondern nur über den Bundesrat werben.",
+      "beleg_studie_url": "https://journals.openedition.org/economiepublique/279"
+    },
+    {
+      "id": 9581,
+      "name": "Hilfen für Schwangere in Not- und Konfliktlagen ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Unterstützung kann Schwangeren in schwierigen Lagen helfen. Ob dadurch insgesamt mehr Kinder geboren werden, ist kaum untersucht und wohl nur ein kleiner Effekt."
+    },
+    {
+      "id": 9582,
+      "name": "Familienzentren und Familienberatung sichern und ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Stärkt die Infrastruktur für Familien vor Ort. Eine Wirkung auf die Geburtenzahl oder den Zuzug ist kaum untersucht und allenfalls indirekt."
+    },
+    {
+      "id": 9583,
+      "name": "Familiengründung in Landeskampagnen und Lehrplänen hervorheben (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kampagnen und Unterrichtsinhalte sind leicht umzusetzen. Eine Wirkung auf Kinderwunsch und Geburten ist nicht belegt, materielle Hürden bleiben bestehen."
+    },
+    {
+      "id": 9584,
+      "name": "Zuwanderung von Fachkräften erleichtern: schnellere Verfahren, Anerkennung, Anlaufstellen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Zuwanderung bremst die Alterung nachweislich, wenn auch ohne sie umzukehren. Schnellere Verfahren und Welcome Center erleichtern den Zuzug, das Aufenthaltsrecht regelt aber der Bund.",
+      "beleg_studie_url": "https://www.bpb.de/themen/soziale-lage/demografischer-wandel/576716/internationale-migration-als-chance-fuer-den-demografischen-wandel/"
+    },
+    {
+      "id": 9585,
+      "name": "Integrationsangebote für Zugewanderte, auch im ländlichen Raum (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Sprachkurse und Integrationsmittel können dazu beitragen, dass Zugewanderte bleiben. Die Wirkung auf die Bevölkerungsentwicklung ist indirekt, Integrationskurse finanziert zum Teil der Bund."
+    },
+    {
+      "id": 9586,
+      "name": "Für Zuzug ins Land und in ländliche Räume werben (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Werbung und gute Lebensbedingungen können Zuzug anstoßen. Ohne passende Arbeitsplätze ist die Wirkung von Kampagnen aber kaum belegt."
+    },
+    {
+      "id": 9587,
+      "name": "Versorgung und Orte im ländlichen Raum an den demografischen Wandel anpassen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Dorfläden, zentrale Orte, Schulstandorte und Ehrenamt sichern die Versorgung schrumpfender Orte. Sie mildern Folgen der Alterung, ändern aber Geburten und Zuzug kaum."
+    },
+    {
+      "id": 9588,
+      "name": "Wohnungsleerstand in schrumpfenden Kommunen abbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Rückbau und Hilfen bei Leerstand stabilisieren Wohnungsunternehmen und Ortsbilder. Das ist eine Reaktion auf die Schrumpfung, deren Ursache bleibt unberührt."
+    },
+    {
+      "id": 9589,
+      "name": "Bezahlbare Wohnheimplätze für Auszubildende und Studierende schaffen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Bezahlbares Wohnen erleichtert Ausbildung und Studium im Land, Befragungen zeigen hohe Wohnkostenlasten. Ob Plätze in Hochschulstädten die Abwanderung aus ländlichen Regionen senken, ist offen.",
+      "beleg_studie_url": "https://www.berlin.de/hjav/themen/azubiwerk/azubiwerk-berlin-ein-wichtiger-schritt-fuer-bessere-ausbildungsbedingungen-1635959.php"
+    },
+    {
+      "id": 9590,
+      "name": "Hochschulen allgemein besser finanzieren und sanieren (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Gut ausgestattete Hochschulen machen den Studienort attraktiver. Ohne Bezug zu ländlichen Standorten ist die Wirkung auf die Abwanderung junger Menschen aber indirekt, und die Kosten sind hoch."
+    },
+    {
+      "id": 9591,
+      "name": "Studienangebote und Hochschulstandorte im Land, auch im ländlichen Raum, ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Viele Absolventen, besonders von Fachhochschulen, bleiben in der Region ihres Studiums oder kehren zurück. Entscheidend sind aber passende Jobs vor Ort, und neue Standorte brauchen Jahre.",
+      "beleg_studie_url": "https://www.bmluk.gv.at/themen/landwirtschaft/bildung-forschung/Online-Fachzeitschrift-Laendlicher-Raum/archiv/2013/Hochqualifizierte.html"
+    },
+    {
+      "id": 9592,
+      "name": "Studienstandort durch neue Angebote, Internationalisierung und Marketing attraktiver machen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann mehr Studierende ins Land holen. Ob sie nach dem Studium bleiben, hängt von Arbeitsplätzen ab, die Wirkung auf die Abwanderung ist kaum untersucht."
+    },
+    {
+      "id": 9593,
+      "name": "Absolventen über Beratung, Vernetzung mit Betrieben und Übergangshilfen im Land halten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kontakte zu regionalen Betrieben schon im Studium fördern den Verbleib. Die Programme sind günstig, ihre Wirkung ist aber kaum evaluiert, und am Ende entscheiden passende Stellen."
+    },
+    {
+      "id": 9594,
+      "name": "Stipendien und Vergütungen mit Verbleibs- oder Rückkehrpflicht (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Die Verpflichtung bindet Geförderte direkt für einige Jahre an das Land. Es geht aber um wenige Personen, und ob sie langfristig bleiben, ist kaum untersucht."
+    },
+    {
+      "id": 9595,
+      "name": "Rückkehrprogramme für abgewanderte Fachkräfte (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Rückkehr kommt vor, vor allem aus familiären Gründen, und Rückkehrende ziehen oft aufs Land. Die Wirkung gezielter Programme und Prämien ist kaum untersucht.",
+      "beleg_studie_url": "https://www.l-iz.de/politik/kassensturz/2013/12/Abwanderer-kehren-haeufiger-nach-Ostdeutschland-zurueck-52723"
+    },
+    {
+      "id": 9596,
+      "name": "Berufsschulen und Ausbildungszentren ausstatten und fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Gute Ausstattung macht die Ausbildung im Land attraktiver. Ohne Zusage für Standorte in der Fläche hilft das gegen die Abwanderung junger Menschen nur am Rand."
+    },
+    {
+      "id": 9597,
+      "name": "Pflichtpraktika und Betriebsbesuche in der Schule zur Bindung an regionale Betriebe (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Frühe Kontakte zu Betrieben vor Ort können junge Menschen an die Region binden. Belastbare Belege zur Wirkung auf den Verbleib fehlen."
+    },
+    {
+      "id": 9598,
+      "name": "Allgemeine Regionalförderung gegen Abwanderung, etwa Stärkung von Mittelzentren und Behördenansiedlung (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Mehr Arbeitsplätze und Angebote in kleineren Zentren können Abwanderung bremsen. Die Zusagen sind meist unbestimmt, und die Wirkung ist kaum belegt."
+    },
+    {
+      "id": 9599,
+      "name": "Kommunalen Finanzausgleich aufstocken und bedarfsgerecht reformieren (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Mehr und verlässlichere Zuweisungen setzen direkt an der knappen Finanzlage an, die laut Umfragen Investitionen bremst. Das belastet aber den Landeshaushalt und hängt von der Höhe ab.",
+      "beleg_studie_url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_855680.html"
+    },
+    {
+      "id": 9600,
+      "name": "Pauschale Zuweisungen statt kleinteiliger Förderprogramme, Förderverfahren vereinfachen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Kommunen nennen aufwendige Anträge und Personalmangel als Investitionshemmnis. Pauschalen entlasten die Verwaltung und machen Geld planbar, sind ohne zusätzliche Mittel aber nur eine Umschichtung.",
+      "beleg_studie_url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_855680.html"
+    },
+    {
+      "id": 9601,
+      "name": "Dauerhaftes kommunales Investitionsprogramm (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Zusätzliche Investitionsmittel verringern den Investitionsrückstand der Kommunen. Programme sind aber oft zweckgebunden und an Personal für die Umsetzung gebunden."
+    },
+    {
+      "id": 9602,
+      "name": "Altschuldenfonds bzw. Entschuldungsprogramm für überschuldete Kommunen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Senkt Zins- und Tilgungslasten und schafft Spielraum, Erfahrungen gibt es etwa mit der Hessenkasse. Unabhängige Wirkungsstudien fehlen, und neue Schulden müssen verhindert werden."
+    },
+    {
+      "id": 9603,
+      "name": "Konnexität strikt anwenden: übertragene Aufgaben vollständig ausgleichen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Verhindert neue ungedeckte Kosten bei den Kommunen und setzt an einer Ursache ihrer Finanznot an. Ein Ausgleich bestehender Aufgaben kostet das Land viel, die Wirkung ist kaum untersucht."
+    },
+    {
+      "id": 9604,
+      "name": "Planungs- und Genehmigungsverfahren beschleunigen, mit Fristen und Genehmigungsfiktion (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kürzere Verfahren entlasten Bauämter und beschleunigen Projekte. Zur Genehmigungsfiktion fehlen Wirkungsstudien, Fachverbände befürchten Risiken, und an der Finanzlage der Kommunen ändert sich wenig."
+    },
+    {
+      "id": 9605,
+      "name": "Genehmigungs- und Verwaltungsverfahren digitalisieren (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Digitale Verfahren können Personalmangel in Verwaltungen teilweise ausgleichen. Die Umsetzung dauert erfahrungsgemäß lange, und die Wirkung ist kaum gemessen."
+    },
+    {
+      "id": 9606,
+      "name": "Bürokratie und Vorgaben für Kommunen abbauen, Entscheidungsspielräume erweitern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Weniger Vorgaben entlasten die Verwaltungen der Kommunen. Die Zusagen sind meist unbestimmt, und an der Finanzlage ändern sie wenig."
+    },
+    {
+      "id": 9607,
+      "name": "Mehr Personal und Kapazität für kommunale Bau- und Planungsverwaltungen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Unterbesetzte Bauämter gelten laut Kommunalumfragen als zentrales Hemmnis für Investitionen. Mehr Personal setzt daran an, ist auf dem Arbeitsmarkt aber schwer zu gewinnen.",
+      "beleg_studie_url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_855680.html"
+    },
+    {
+      "id": 9608,
+      "name": "Personalgewinnung in der öffentlichen Verwaltung allgemein verbessern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Kann den Personalmangel in der Verwaltung lindern. Ein Bezug zu kommunalen Bau- und Planungsaufgaben ist nur teilweise gegeben, die Wirkung ist kaum belegt."
+    },
+    {
+      "id": 9609,
+      "name": "Interkommunale Zusammenarbeit fördern und erleichtern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Gemeinsame Verwaltungseinheiten können Personal und Kosten bündeln. Große empirische Studien zu Einsparungen fehlen für Deutschland."
+    },
+    {
+      "id": 9610,
+      "name": "Vergaberecht vereinfachen und Wertgrenzen für Direktvergaben erhöhen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Höhere Wertgrenzen verkürzen Vergabeverfahren in den Kommunen. Dagegen sprechen weniger Wettbewerb und mögliche höhere Preise, die Wirkung ist kaum untersucht."
+    },
+    {
+      "id": 9611,
+      "name": "Höheren kommunalen Steueranteil und Gemeindefinanzreform auf Bundesebene einfordern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Eine höhere Steuerbeteiligung würde die Finanzbasis der Kommunen dauerhaft stärken. Das Land kann das aber nur über Bundesrat und Bund erreichen."
+    },
+    {
+      "id": 9612,
+      "name": "Kommunale Steuern umbauen, etwa Gemeindewirtschaftsteuer oder Zuschlagsmodell (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Ein Umbau kann die Einnahmen der Kommunen verbreitern oder stabilisieren. Die Gesetzgebung liegt beim Bund, und das Aufkommen hängt von der Ausgestaltung ab."
+    },
+    {
+      "id": 9613,
+      "name": "Entschuldung der Kommunen durch den Bund einfordern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Ein Schuldenschnitt würde den Kommunen große Spielräume verschaffen. Das Land kann ihn nicht allein umsetzen, die Finanzierung durch den Bund ist offen."
+    },
+    {
+      "id": 9614,
+      "name": "Ausbau der Kita-Plätze mit Bundesbeteiligung (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Mehr Krippenplätze erhöhen laut Studien die Geburtenrate leicht. Zuständig sind die Länder, der Bund kann über Investitionsprogramme beitragen, und es fehlt Personal.",
+      "beleg_studie_url": "https://ifo.de/publikationen/2013/working-paper/does-expanding-public-child-care-encourage-fertility-county-level"
+    },
+    {
+      "id": 9615,
+      "name": "Familien über Kindergeld und Steuer entlasten, etwa Familiensplitting (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Entlastet Familien finanziell. Studien zum französischen Familiensplitting finden aber nur sehr schwache Effekte auf die Geburten, und die Kosten sind hoch.",
+      "beleg_studie_url": "https://journals.openedition.org/economiepublique/279"
+    },
+    {
+      "id": 9616,
+      "name": "Elterngeld und Freistellung nach der Geburt ausweiten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Studien zum Elterngeld zeigen positive Geburteneffekte vor allem bei höheren Einkommen und Akademikerinnen, insgesamt aber kleine Effekte. Die Ausweitung kostet viel.",
+      "beleg_studie_url": "https://ideas.repec.org/a/diw/diwvjh/83-1-9.html"
+    },
+    {
+      "id": 9617,
+      "name": "Kinderwunschbehandlungen besser finanzieren, auch über die Krankenkassen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Nach den Kürzungen 2004 halbierten sich die Behandlungen, und es kamen weniger Kinder zur Welt. Bessere Finanzierung wirkt also, betrifft aber nur einen kleinen Teil der Geburten, und Kosten fallen an.",
+      "beleg_studie_url": "https://www.aerztezeitung.de/Politik/Schmidt-widerspricht-Bundesrats-Votum-355714.html"
+    },
+    {
+      "id": 9618,
+      "name": "Fachkräfteeinwanderung erleichtern und Verfahren modernisieren (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Zuwanderung bremst die Alterung nachweislich, kehrt sie aber nicht um. Ob die Fachkräfte in strukturschwache Regionen ziehen und bleiben, ist offen.",
+      "beleg_studie_url": "https://www.bpb.de/themen/soziale-lage/demografischer-wandel/576716/internationale-migration-als-chance-fuer-den-demografischen-wandel/"
+    },
+    {
+      "id": 9619,
+      "name": "Bundesförderung für Wohnheime für Studierende und Auszubildende verstetigen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Das Programm läuft bereits und senkt die Wohnkosten in Ausbildung und Studium. Ob das die Abwanderung aus ländlichen Regionen bremst, ist kaum untersucht."
+    },
+    {
+      "id": 9620,
+      "name": "Bundesbeteiligung an Hochschulbau und Hochschulfinanzierung in allen Regionen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Bessere Hochschulen stärken Studienorte auch außerhalb der Metropolen. Die Wirkung auf die Abwanderung ist indirekt, und es braucht Vereinbarungen mit den Ländern."
+    },
+    {
+      "id": 9621,
+      "name": "Führerscheinkosten für junge Menschen senken oder fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Mobilität erleichtert im ländlichen Raum den Weg zu Ausbildung und Arbeit ohne Umzug. Die Wirkung auf die Abwanderung ist nicht untersucht, es gibt Mitnahmeeffekte."
+    },
+    {
+      "id": 9622,
+      "name": "Strukturpolitik für ländliche Regionen und kleine Städte (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Investitionen außerhalb der Metropolen können Regionen attraktiver machen. Die Zusagen sind unbestimmt, und die Wirkung auf die Abwanderung junger Menschen ist kaum belegt."
+    },
+    {
+      "id": 9623,
+      "name": "Wohneigentum junger Familien in kleinen Städten und Dörfern fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann junge Familien im Ort halten und Leerstand nutzen. Die Wirkung auf die Abwanderung ist kaum untersucht, und Einheimischenmodelle müssen EU-Recht beachten."
+    },
+    {
+      "id": 9624,
+      "name": "Berufsorientierung an Schulen in Kooperation mit Betrieben stärken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Bessere Orientierung kann die Passung von Ausbildungswünschen und Stellen verbessern. Belastbare Wirkungsnachweise auf den Übergang in Ausbildung fehlen, Schulen sind Ländersache."
+    },
+    {
+      "id": 9625,
+      "name": "Jugendberufsagenturen flächendeckend einrichten und stärken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Eine zentrale Anlaufstelle setzt an der Vermittlung zwischen Bewerbern und Stellen an, Hamburg meldet mehr direkte Übergänge. Kausale Wirkungsstudien fehlen bisher.",
+      "beleg_studie_url": "https://www.bibb.de/de/177236.php"
+    },
+    {
+      "id": 9626,
+      "name": "Ausbildungsumlage bzw. Ausbildungsfonds (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "In der Pflege brachte die Umlage deutlich mehr Auszubildende. Für allgemeine Umlagen fehlen Belege, sie wirken nur bei echtem Stellenmangel, nicht bei Besetzungsproblemen.",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/3/beitrag/zur-diskussion-einer-ausbildungsumlage-fuer-die-duale-berufsausbildung.html"
+    },
+    {
+      "id": 9627,
+      "name": "Ausbildungsgarantie mit außerbetrieblichen Plätzen und Assistierter Ausbildung ausbauen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Österreich gilt mit seiner Ausbildungsgarantie als Vorbild, wenn betriebliche Plätze fehlen. Wirkungsdaten sind begrenzt, und außerbetriebliche Plätze sind teuer.",
+      "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/publikationen/publikation/did/die-ausbildungsgarantie-in-oesterreich-all"
+    },
+    {
+      "id": 9628,
+      "name": "Kommunen mehr Bundesmittel für Investitionen und Grundausstattung geben (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Zusätzliche Mittel setzen am Rekord-Investitionsrückstand der Kommunen an. Der Bund kann nur über Länder oder Sonderprogramme fördern, und die Mittel fließen wegen Personalmangel oft langsam ab.",
+      "beleg_studie_url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_855680.html"
+    },
+    {
+      "id": 9629,
+      "name": "Bundesförderprogramme vereinfachen und ohne Eigenanteil öffnen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Kommunen nennen Antragsaufwand und Eigenanteile als Hürde, finanzschwache Kommunen gehen oft leer aus. Die Vereinfachung hilft gezielt, die Mittel bleiben aber begrenzt.",
+      "beleg_studie_url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_855680.html"
+    },
+    {
+      "id": 9630,
+      "name": "Bundesweite Lösung für kommunale Altschulden (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Eine Entschuldung würde hoch verschuldeten Kommunen Spielraum verschaffen. Dafür braucht es voraussichtlich eine Grundgesetzänderung und eine Einigung mit den Ländern, die Wirkung ist kaum evaluiert."
+    },
+    {
+      "id": 9631,
+      "name": "Konnexität zwischen Bund und Kommunen konsequent einhalten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Würde neue ungedeckte Lasten verhindern. Der Bund darf Kommunen keine Aufgaben direkt übertragen, eine Ausgleichspflicht würde eine Verfassungsänderung erfordern, und die Zusage ist unbestimmt."
+    },
+    {
+      "id": 9632,
+      "name": "Planungs- und Genehmigungsverfahren beschleunigen und digitalisieren (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Schnellere Verfahren entlasten Behörden und Kommunen bei Bauprojekten. Wirkungsstudien zur Genehmigungsfiktion fehlen, und an der Finanzlage der Kommunen ändert sich wenig."
+    },
+    {
+      "id": 9633,
+      "name": "Kommunen an Erträgen von Wind- und Solaranlagen beteiligen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Verschafft Standortgemeinden zusätzliche Einnahmen. Das betrifft nur Kommunen mit Anlagen, die Beträge sind begrenzt."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Förderprogramme des Bundes für Kommunen bündeln, Antragsverfahren vereinfachen, Nachweispflichten reduzieren",
+      "zitat": "Förderungen vereinfachen. Wir machen die kommunal relevanten Förderprogramme des Bundes einfacher in der Abwicklung, indem wir sie zusammenfassen und auf einer Online-Plattform bündeln. Fristen fassen wir realitätsnah, vereinfachen Antragsverfahren und reduzieren Nachweispflichten.",
+      "ursachen_ids": [
+        2404
+      ],
+      "pruefsumme": "36cae3af5ef63757"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Verwaltungen mehr Ermessen geben, Gesetze am Regelfall ausrichten, Experimentierklauseln einführen",
+      "zitat": "Verwaltung größeren Ermessenspielraum geben. Wir richten Gesetze und andere Regelungen wieder stärker auf den grundsätzlichen Anwendungsfall aus, nicht in erster Linie auf den Ausnahmefall. Mit einer Experimentierklausel eröffnen wir unbürokratische Erprobungsräume.",
+      "ursachen_ids": [
+        2404
+      ],
+      "pruefsumme": "1e1676a6153f28b3"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Planungs- und Genehmigungsverfahren beschleunigen, unter anderem mit Genehmigungsfiktion",
+      "zitat": "Planung, Genehmigung und Umsetzung beschleunigen. Regelungen, die in einem Bereich zur Verfahrensbeschleunigung beitragen, müssen auch auf andere Bereiche wie Verkehr, Bau und digitale Infrastrukturen übertragen werden. Mit einer Genehmigungsfiktion sorgen wir dafür, dass Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "ursachen_ids": [
+        2404
+      ],
+      "pruefsumme": "02f6ee6ff0722bc2"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Konzepte wie das Freiwillige Handwerksjahr für Schulabgänger und Studienabbrecher bekannter machen",
+      "zitat": "Aufgeben ist keine Option. Innovative Konzepte für Schulabgänger, Studienabbrecher und -zweifler, wie das Freiwillige Handwerksjahr, müssen sich mehr herumsprechen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        2403
+      ],
+      "pruefsumme": "4512d51c173f9332"
+    }
+  ]
+}

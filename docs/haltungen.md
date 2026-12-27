@@ -196,6 +196,8 @@ Stand: 5. 10. 2026. Aus einer ausgewerteten Liste von Äußerungen aus einer Bef
 
 Positionen aus den sieben Bundesprogrammen (Fassungen laut `parteien.json`; das BSW-Programm lag als lokale Kopie vor), alle als **KI-Entwurf** (`ki_entwurf`, `geprueft: false`), Einordnung ohne Parteinamen, im Spiel nur in der geschlossenen Testphase sichtbar. „–“ heißt „keine Aussage“. Die Fundstellen suchten Agenten der kleineren Modellstufe, die Einordnung ein Agent ohne Parteinamen. Bei Haltung 10 hatte ein Agent das AfD-Zitat nicht wörtlich geschrieben und deshalb „keine Aussage“ gemeldet; Zitat korrigiert und neu eingeordnet.
 
+**Nachtrag 27. 12. 2026:** Fett gedruckte Zeilen im Unionsprogramm waren bis #197 nicht lesbar. Zehn Haltungen mit neuen Treffern und den Positionen „keine Aussage“ oder „teils“ wurden für die Union neu durchsucht; übernommen wurden nur Zitate aus den vorher unlesbaren Zeilen: Haltung 13 (jetzt „ja“, S. 10) und Haltung 5 (weiter „teils“, S. 4). Die erneute Einordnung ohne Parteinamen wich bei Haltung 5 für zwei unveränderte Zitate ab (Linke: keine Aussage statt nein; BSW: nein statt teils); diese Einträge blieben unverändert und sind für das Gegenlesen vorgemerkt.
+
 | ID | Frage | Union | SPD | Grüne | FDP | AfD | Linke | BSW |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | Soll Deutschland den Ausbau der Windkraft an Land weiter vorantreiben? | ja | ja | ja | teils | nein | – | – |
@@ -206,7 +208,7 @@ Positionen aus den sieben Bundesprogrammen (Fassungen laut `parteien.json`; das 
 | 10 | Soll eine Vermögensteuer eingeführt werden? | nein | teils | ja | nein | nein | ja | ja |
 | 11 | Soll es in Deutschland einen verpflichtenden Wehrdienst für junge Menschen geben? | teils | nein | nein | nein | ja | nein | nein |
 | 12 | Soll es einen gesetzlichen Mindestlohn geben? | ja | ja | ja | teils | – | ja | ja |
-| 13 | Soll die Schuldenbremse im Grundgesetz bestehen bleiben? | – | teils | teils | ja | ja | nein | teils |
+| 13 | Soll die Schuldenbremse im Grundgesetz bestehen bleiben? | ja | teils | teils | ja | ja | nein | teils |
 | 14 | Soll das gesetzliche Renteneintrittsalter über 67 Jahre hinaus angehoben werden? | nein | nein | teils | teils | nein | nein | nein |
 | 15 | Soll es eine Steuer auf stark gezuckerte Getränke geben? | – | ja | – | – | nein | teils | – |
 | 16 | Soll Deutschland Mitglied der NATO bleiben? | ja | ja | ja | ja | teils | teils | teils |

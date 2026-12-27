@@ -1,0 +1,230 @@
+{
+  "pruefsumme": "7d8a94c7a748982b3f58c0b6da882dc730b6369d4dbd81ca781af812781c8dfd",
+  "thema": {
+    "id": 39,
+    "name": "Wohneigentum",
+    "ziel": "Menschen können eine eigene Wohnung oder ein eigenes Haus finden, finanzieren und dauerhaft tragen."
+  },
+  "ursachen": [
+    {
+      "id": 3901,
+      "beschreibung": "Bebaubare Flächen werden zu wenig genutzt: Kommunen melden mindestens 99.000 Hektar baureifes Land, rund zwei Drittel für Wohnungsbau vorgesehen (IÖR/BBSR 2022)",
+      "ebene": "bund"
+    },
+    {
+      "id": 3902,
+      "beschreibung": "Die Kosten für Bau und Ausstattung neuer Wohngebäude sind stark gestiegen: Der Baupreisindex für Wohngebäude im Neubau lag 2025 um 89 % über 2010.",
+      "ebene": "bund"
+    },
+    {
+      "id": 3903,
+      "beschreibung": "Der Eigenkapitalbedarf beim Kauf ist gestiegen: 3,2 Jahreseinkommen für eine Eigentumswohnung (2024) statt 1,7 bis 1,8 bis etwa 2008; die Sparzeit hat sich auf 13,9 Jahre verdoppelt",
+      "ebene": "bund"
+    },
+    {
+      "id": 3904,
+      "beschreibung": "Beim Kauf fallen Nebenkosten an, die mit dem Kaufpreis steigen: Die Sparzeit allein für die Erwerbsnebenkosten liegt im Median der Kreise bei 1,46 Jahren, in Frankfurt am Main bei 3,41 Jahren.",
+      "ebene": "land"
+    },
+    {
+      "id": 3905,
+      "beschreibung": "Die laufende Kreditrate aus Zinsen und Tilgung ist im Verhältnis zum Einkommen hoch: Die Hypothekenbelastung lag 2024 bei rund 25 % des verfügbaren Einkommens, 2005 bei rund 18 %.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        3901
+      ],
+      "text": "Zu 1 gehören Ausweisung, Verfügbarkeit und Nutzung bebaubarer Flächen für Eigenheime und Eigentumswohnungen sowie Dauer der Planungs- und Genehmigungsverfahren für diese Flächen. Nicht dazu: Baukosten der Gebäude (2), Erwerbsnebenkosten (4). Grundstückspreise und Spekulation auf Grundstücke: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        3902
+      ],
+      "text": "Zu 2 gehören Kosten für Bau und Ausstattung neuer Wohngebäude, einschließlich Vorgaben aus Bauordnungen und Energierecht, soweit sie Baukosten bestimmen. Nicht dazu: Grundstückspreise (1), Eigenkapital (3). Abgrenzung zu T2-Ursache 203: Maßnahmen zu Baukosten beim Erwerb gehören hierher, Maßnahmen zu Baukosten im Mietwohnungsneubau zu T2. Grenzfall Lohn- und Materialkosten im Bau: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        3903
+      ],
+      "text": "Zu 3 gehören der Eigenkapitalbedarf beim Kauf (Anteil am Kaufpreis, Anforderungen der Banken wie der Beleihungsauslauf), die Dauer des Ansparens und Übertragungen innerhalb der Familie als Eigenkapitalquelle. Nicht dazu: Steuern und Gebühren beim Kauf (4), laufende Rate (5). Grenzfall Tragfähigkeitsprüfung der Banken: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        3904
+      ],
+      "text": "Zu 4 gehören Grunderwerbsteuer, Notar- und Grundbuchkosten sowie Maklerprovision beim Kauf. Nicht dazu: Eigenkapital zum Ansparen (3), Zinsen und Tilgung (5). Grenzfall Maklerprovision als Marktusance: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        3905
+      ],
+      "text": "Zu 5 gehören Zinsen, Tilgung und Laufzeit der Kreditrate im Verhältnis zum Einkommen. Nicht dazu: Eintrittshürde Eigenkapital (3) und Kaufpreise (1, 2). Grenzfall Kreditvergabe-Regeln der Banken: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 10615,
+      "name": "Grunderwerbsteuer-Freibetrag oder -Befreiung für (erst)selbstgenutztes Wohneigentum (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt die Erwerbsnebenkosten direkt; Studien zeigen aber, dass Preise stark auf die Steuer reagieren, ein Teil der Entlastung kann in Kaufpreise fließen. Länder dürfen nur den Satz festlegen, Freibeträge brauchen ein Bundesgesetz.",
+      "beleg_studie_url": "https://ideas.repec.org/p/ces/ceswps/_8839.html"
+    },
+    {
+      "id": 10616,
+      "name": "Grunderwerbsteuersatz allgemein senken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt die Nebenkosten für alle Käufer, Land ist zuständig; dagegen sprechen hohe Einnahmeausfälle und dass Preise teils mitsteigen (Studien zu Satzänderungen).",
+      "beleg_studie_url": "https://ideas.repec.org/p/ces/ceswps/_8839.html"
+    },
+    {
+      "id": 10617,
+      "name": "Grunderwerbsteuersatz anheben (Land)",
+      "ebene": "land",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Erhöht die Erwerbsnebenkosten statt sie zu senken; Studien zeigen zwar teilweise sinkende Preise, für Käufer bleibt aber keine Entlastung beim Eigenkapital für Nebenkosten.",
+      "beleg_studie_url": "https://ideas.repec.org/p/ces/ceswps/_8839.html"
+    },
+    {
+      "id": 10618,
+      "name": "Grunderwerbsteuer-Freibetrag oder -Befreiung für selbstgenutztes Wohneigentum (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt die Nebenkosten beim Kauf deutlich; Teil der Entlastung kann in Preise übergehen. Bund kann das Grunderwerbsteuergesetz ändern, braucht aber den Bundesrat, da das Aufkommen den Ländern zusteht.",
+      "beleg_studie_url": "https://ideas.repec.org/p/ces/ceswps/_8839.html"
+    },
+    {
+      "id": 10619,
+      "name": "Erbschaftsteuer senken, abschaffen oder Freibeträge erhöhen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Familientransfers erleichtern den Eigentumserwerb, doch die meisten Erbschaften liegen unter den Freibeträgen und große Transfers gehen an bereits Vermögende; Bundesrat muss zustimmen.",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.809938.de/erbschaften_machen_vor_allem_vermoegende_noch_reicher.html"
+    },
+    {
+      "id": 10620,
+      "name": "Wohnungsbau- bzw. Sparprämie erhöhen und dynamisieren (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Evaluation zeigt: Geförderte sparen mehr und erwerben früher Eigentum; die Beträge sind aber klein und erreichen Geringverdiener bisher kaum. Bund betreibt die Förderung bereits.",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.822044.de/s_12953.html"
+    },
+    {
+      "id": 10621,
+      "name": "Mehr Bauland ausweisen und Ausweisung vereinfachen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Restriktive Flächenregeln gehen laut OECD mit geringerem Angebot und höheren Preisen einher; die Ausweisung liegt aber bei den Kommunen, der Bund kann nur Rahmen und eigene Flächen beitragen.",
+      "beleg_studie_url": "https://oecdecoscope.blog/2021/07/02/a-recipe-for-lower-house-prices/"
+    },
+    {
+      "id": 10622,
+      "name": "Planungs- und Genehmigungsverfahren beschleunigen und digitalisieren (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Kürzere Verfahren können Flächen schneller nutzbar machen, schaffen aber kein zusätzliches Bauland; Baugenehmigungen regeln die Länder, Umweltprüfungen teils EU-Recht."
+    },
+    {
+      "id": 10623,
+      "name": "Aktive kommunale Bodenpolitik: Bodenfonds und Vorkaufsrechte stärken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Kommunaler Flächenerwerb kann Bauland mobilisieren und günstiger vergeben; Wirkung auf Eigentumserwerb kaum untersucht, Ankauf auf teuren Märkten schwierig."
+    },
+    {
+      "id": 10624,
+      "name": "Planungsbedingte Bodenwertsteigerungen abschöpfen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Kann Spekulation und Horten von Bauland weniger lohnend machen; ob dadurch mehr Flächen bebaut werden oder Kosten an Käufer weitergegeben werden, ist kaum untersucht."
+    },
+    {
+      "id": 10625,
+      "name": "Bauvorschriften und Baustandards abbauen und vereinfachen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Studien sehen Vorgaben als großen Kostentreiber im Neubau, die Größenordnung ist umstritten; Bauordnungen sind Landesrecht, der Bund kann nur Teile regeln.",
+      "beleg_studie_url": "https://www.baulinks.de/webplugin/2015/0702.php4"
+    },
+    {
+      "id": 10626,
+      "name": "Serielles und modulares Bauen fördern und Genehmigungen vereinheitlichen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Vorfertigung verkürzt Bauzeiten und senkt Kostenrisiken; belastbare Kostensenkungen sind bislang nicht unabhängig belegt und betreffen eher Mehrfamilienhäuser."
+    },
+    {
+      "id": 10627,
+      "name": "Heizungsvorgaben des Gebäudeenergiegesetzes abschaffen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Im Neubau sind Wärmepumpen ohnehin verbreitet, die Kostenersparnis ist gering; ein ersatzloses Auslaufen kollidiert mit der Umsetzung der EU-Gebäuderichtlinie."
+    },
+    {
+      "id": 10628,
+      "name": "Zinsverbilligte Förderkredite für selbstgenutztes Wohneigentum ausbauen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Senkt die laufende Rate direkt, Bund finanziert die Programme bereits; bisher geringe Nachfrage wegen enger Grenzen und Auflagen, und Subventionen können in Preise übergehen."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Dauerhaftes Bauen auch dort erlauben, wo bisher nur vereinfachtes Bauen nach Sonderregelungen galt; einfaches und innovatives Bauen setzen",
+      "zitat": "Mehr Pragmatismus. Wir erlauben dauerhaftes Bauen auch dort, wo bisher nur vereinfachtes Bauen nach Sonderregelungen erlaubt war. Zudem setzen wir auf einfaches und innovatives Bauen.",
+      "ursachen_ids": [
+        3902
+      ],
+      "pruefsumme": "47bca7980e6f05cc"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Freibetrag für Erträge aus vermögenswirksamen Leistungen einführen, Haltefrist verlängern und den Freibetrag mit zusätzlichem Sparen steigern",
+      "zitat": "Attraktivere vermögenswirksame Leistungen. Wir wollen einen Freibetrag für Erträge aus vermögenswirksamen Leistungen einführen, um sie für Arbeitnehmerinnen und Arbeitnehmer attraktiver zu machen.",
+      "ursachen_ids": [
+        3903
+      ],
+      "pruefsumme": "e8d784418ae200f5"
+    }
+  ]
+}

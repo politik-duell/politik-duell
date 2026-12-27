@@ -1,0 +1,161 @@
+{
+  "thema_id": 21,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "2101": [
+        "Grundsicherung und Regelsätze erhöhen",
+        "Leistungen begrenzen und gezielter einsetzen"
+      ],
+      "2102": [
+        "Familien- und Kinderleistungen ausbauen"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Bürgergeld abschaffen und durch eine Neue Grundsicherung ersetzen",
+          "ursachen_ids": [
+            2101
+          ],
+          "zitat": "Wir schaffen das sogenannte „Bürgergeld“ ab und ersetzen es durch eine Neue Grundsicherung.",
+          "seite": 5
+        },
+        {
+          "beschreibung": "Jährliche Anpassung der Grundsicherung modernisieren, damit Erhöhungen für Beschäftigte mit niedrigen Löhnen nachvollziehbar bleiben",
+          "ursachen_ids": [
+            2101
+          ],
+          "zitat": "Jährliche Anpassung der Grundsicherung modernisieren. Viele Arbeitnehmerinnen und Arbeitnehmer konnten die überproportionale Erhöhung des sogenannten „Bürgergelds“ nicht nachvollziehen. Denn ihre Löhne sind nicht im selben Maße gestiegen. Solche Fälle wollen wir in Zukunft verhindern.",
+          "seite": 32
+        },
+        {
+          "beschreibung": "Vorrang von Sachleistungen vor Geldleistungen und flächendeckende, restriktive Bezahlkarte",
+          "ursachen_ids": [
+            2101
+          ],
+          "zitat": "Vorrang von Sachleistungen. Ganz generell sollen Sachleistungen, wo immer möglich, Vorrang vor Geldleistungen haben. Die Bezahlkarte soll flächendeckend und restriktiv in allen Bundesländern eingeführt werden.",
+          "seite": 43
+        },
+        {
+          "beschreibung": "Datenaustausch zwischen Sozial-, Finanz-, Sicherheits- und Ausländerbehörden und stärkere Finanzkontrolle Schwarzarbeit gegen Sozialleistungsmissbrauch",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            2101
+          ],
+          "zitat": "Sozialleistungsmissbrauch bekämpfen. Großangelegter Sozialleistungsmissbrauch, im Inland und von im Ausland lebenden Menschen, muss beendet werden. Dazu wollen wir einen vollständigen Datenaustausch zwischen den Sozial-, Finanz-, Sicherheits- und Ausländerbehörden.",
+          "seite": 32
+        },
+        {
+          "beschreibung": "Elterngeld und Elternzeit verbessern, um Familien mehr Zeit zu geben",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            2102
+          ],
+          "zitat": "Wir verbessern Elternzeit und Elterngeld. Sie geben Familien mehr Zeit und unterstützen den Wunsch nach Aufgabenteilung.",
+          "seite": 8
+        },
+        {
+          "beschreibung": "Frühstart-Rente: 10 Euro monatlich für jedes Kind von 6 bis 18 Jahren in ein individuelles Altersvorsorgedepot",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            2102
+          ],
+          "zitat": "Altersvorsorge von Kindesbeinen an – Frühstart-Rente einführen. Junge Menschen sollen möglichst früh selbst kapitalgedeckt vorsorgen. […] Deshalb werden wir für jedes Kind vom 6. bis zum 18. Lebensjahr pro Monat 10 Euro in ein individuelles, kapitalgedecktes und privatwirtschaftlich organisiertes Altersvorsorgedepot einzahlen.",
+          "seite": 35
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 2102,
+          "seiten": [
+            8,
+            63
+          ],
+          "grund": "Kindergeld-Erhöhung und automatische Auszahlung sowie Entlastungsbetrag für Alleinerziehende schon erfasst (S. 63). Kindergeld für im EU-Ausland lebende Kinder nur als Möglichkeit ('kann', S. 63). Kinderfreibetrag 'perspektivisch' entwickeln (S. 8) ist Prüfauftrag und mit dem Kindergeld schon erfasst. Familienleistungen bündeln (S. 63) gehört zu Zugang (2103), nicht im Auftrag."
+        }
+      ],
+      "neue_buendel": []
+    }
+  ],
+  "suchbegriffe": {
+    "2101": {
+      "Grundsicherung und Regelsätze erhöhen": [
+        "regelsatz",
+        "regelbedarf",
+        "existenzminimum",
+        "bürgergeld erhöhen",
+        "grundsicherung erhöhen",
+        "mindestsicherung",
+        "armutsfest",
+        "teilhabe"
+      ],
+      "Leistungen begrenzen und gezielter einsetzen": [
+        "sachleistung",
+        "gezielt",
+        "bürgergeld begrenzen",
+        "neue grundsicherung",
+        "grundsicherung reform",
+        "bezahlkarte"
+      ]
+    },
+    "2102": {
+      "Familien- und Kinderleistungen ausbauen": [
+        "kindergrundsicherung",
+        "kindergeld",
+        "kinderzuschlag",
+        "kinderarmut",
+        "unterhaltsvorschuss",
+        "alleinerziehend",
+        "kinderfreibetrag"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "eb0b08779c224c6627f6a240c265aa454ba07970752a7c6275b21b36d8aae674",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "2101": {
+            "Grundsicherung und Regelsätze erhöhen": {
+              "regelsatz": 0,
+              "regelbedarf": 0,
+              "existenzminimum": 0,
+              "bürgergeld erhöhen": 0,
+              "grundsicherung erhöhen": 0,
+              "mindestsicherung": 0,
+              "armutsfest": 0,
+              "teilhabe": 7
+            },
+            "Leistungen begrenzen und gezielter einsetzen": {
+              "sachleistung": 2,
+              "gezielt": 12,
+              "bürgergeld begrenzen": 0,
+              "neue grundsicherung": 3,
+              "grundsicherung reform": 0,
+              "bezahlkarte": 2
+            }
+          },
+          "2102": {
+            "Familien- und Kinderleistungen ausbauen": {
+              "kindergrundsicherung": 0,
+              "kindergeld": 3,
+              "kinderzuschlag": 0,
+              "kinderarmut": 0,
+              "unterhaltsvorschuss": 0,
+              "alleinerziehend": 2,
+              "kinderfreibetrag": 2
+            }
+          },
+          "2103": {}
+        }
+      }
+    ]
+  }
+}

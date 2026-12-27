@@ -1,0 +1,84 @@
+{
+  "blind_pruefsumme": "6b670fd60c251e14f773410a2b95f8d3b6f865d6fbad99dec53471dd7b58a9f6",
+  "neue_instrumente": [],
+  "zuordnung": [
+    {
+      "kennung": "M01",
+      "einzeln": {
+        "wirksamkeit": 1,
+        "umsetzbarkeit": 2,
+        "begruendung": "Kürzere Fristen beschleunigen Verfahren nur für Antragsteller aus eingestuften Ländern, selten aus Hauptherkunftsländern. Rückführungen nach Syrien und Afghanistan gelingen bisher in kleiner Zahl und hängen von den dortigen Machthabern ab. Einstufung per Gesetz möglich.",
+        "evidenz": "gemischt",
+        "beleg_studie_url": "https://www.bpb.de/themen/migration-integration/kurzdossiers/233264/das-konzept-sichere-herkunftsstaaten/"
+      },
+      "ursachen": [602, 604]
+    },
+    { "kennung": "M02", "ursachen": [] },
+    {
+      "kennung": "M03",
+      "einzeln": {
+        "wirksamkeit": 1,
+        "umsetzbarkeit": 3,
+        "begruendung": "Intensive Vermittlung wirkt: Der Job-Turbo erhöhte die Arbeitsaufnahme von Ukrainern deutlich, oft aber in Helferstellen; Fachkräfte sehen Hürden. Die Maßnahme nennt kein Mittel, arbeiten dürfen Ukrainer schon seit 2022. Über die Arbeitsverwaltung des Bundes umsetzbar.",
+        "evidenz": "gemischt",
+        "beleg_studie_url": "https://iab.de/?p=209508"
+      },
+      "ursachen": [603]
+    },
+    {
+      "kennung": "M04",
+      "einzeln": {
+        "wirksamkeit": 1,
+        "umsetzbarkeit": 2,
+        "begruendung": "Mehr Personal kann Asylklagen verkürzen, in Nordrhein-Westfalen zusammen mit spezialisierten Kammern. Der Pakt gilt aber allen Gerichten, nur ein Teil käme bei Asylverfahren an. Der Bund kann mitfinanzieren, die Stellen schaffen die Länder.",
+        "evidenz": "gemischt",
+        "beleg_studie_url": "https://www.justiz.nrw/presse/2025-09-30-0"
+      },
+      "ursachen": [602]
+    },
+    { "kennung": "M05", "ursachen": [] },
+    { "kennung": "M06", "instrument": 6107, "ursachen": [603] },
+    {
+      "kennung": "M07",
+      "einzeln": {
+        "wirksamkeit": 1,
+        "umsetzbarkeit": 2,
+        "begruendung": "Eine zentrale Stelle für Visa und Aufenthaltstitel kann Ausländerbehörden Aufgaben abnehmen, aber nur bei Erwerbszuwanderung; wie stark, ist kaum untersucht und hängt von der Bündelung ab. Aufbau, IT und Abstimmung mit den Ländern brauchen Jahre.",
+        "evidenz": "offen"
+      },
+      "ursachen": [601]
+    },
+    {
+      "kennung": "M08",
+      "einzeln": {
+        "wirksamkeit": 1,
+        "umsetzbarkeit": 2,
+        "begruendung": "Ein Gesetz kann den Vollzug erleichtern, sein Inhalt bleibt hier offen. Frühere Verschärfungen seit 2015 hatten laut Auswertung keinen erkennbaren Effekt auf die Zahl der Abschiebungen; oft fehlen Papiere. Der Bund regelt das Recht, den Vollzug leisten vor allem die Länder.",
+        "evidenz": "gemischt",
+        "beleg_studie_url": "https://www.asyl.net/view/mediendienst-integration-gesetzesverschaerfungen-ohne-auswirkung-auf-zahl-der-abschiebungen"
+      },
+      "ursachen": [604]
+    },
+    { "kennung": "M09", "ursachen": [] },
+    { "kennung": "M10", "ursachen": [] }
+  ]
+}
+
+Nicht bestätigte vorgeschlagene Ursachen: keine; alle Vorschläge aus ursachen_ids sind übernommen (M01, M03, M06, M08).
+
+Offene Ursachen:
+- M04 / 602 bestätigt: Personal der Gerichte und schnellere Verfahren schließen Verwaltungsgerichte ein. Wegen der fehlenden Ausrichtung auf Asylverfahren nur Wirksamkeit 1 und nicht Instrument 6112.
+- M07 / 601 bestätigt: Laut Zitat übernimmt die Agentur Aufgaben bis zum Aufenthaltstitel, also Aufgaben der Ausländerbehörden (Regel 1). An Unterkünften ändert sie nichts.
+
+Ohne Ursache:
+- M02: Das Kontingent begrenzt nur diesen einen Aufnahmeweg, nicht die Gesamtzahl der Neuankommenden; Plätze oder Personal vor Ort entstehen nicht. Grenzfall, weil das Kontingent an ein Drittstaatenkonzept anknüpft, das hier selbst nicht zugesagt wird.
+- M05 und M10: Regel 5 erfasst Regeln und Kontrollen innerhalb der EU und an den Binnengrenzen. Schutz der Außengrenzen und Frontex ändern nichts an Dublin-Zuständigkeit oder Überstellungen. Beide gleich behandelt.
+- M09: Die Maßnahme schafft einen neuen Grund für den Verlust des Schutzes nach einer Straftat; sie hilft nicht dabei, bereits Ausreisepflichtige zurückzuführen (Regel 4: Straftaten gehören zum Thema Sicherheit).
+
+Schwierige Einstufungen:
+- M03: Nähe zu Instrument 6102 (Job-Turbo). Einzeln bewertet, weil der Text weder Sprachkurs noch ein anderes Mittel nennt. Wer den Text als Fortführung des Job-Turbos liest, käme auf Wirksamkeit 2. Als Quelle diente die Zusammenfassung der Studie beim IAB, nicht der Volltext; die skeptische Sicht der Vermittlungsfachkräfte stammt aus dem Wirtschaftsdienst 4/2026.
+- M01: Bündel aus zwei Wegen. Instrument 6103 deckt nur die Herkunftsstaaten ab, deshalb Einzelbewertung. Zu Syrien nannte das Bundesinnenministerium laut Presse im Dezember 2026 acht Abschiebungen seit 2025; andere Angaben in den Suchtreffern weichen ab.
+- M04: Der Beleg aus Nordrhein-Westfalen ist eine Selbstauskunft des Justizministeriums, und spätere Quartalswerte stiegen laut Suchtreffer wieder, was das Land mit dem Abbau von Altfällen erklärt. Deshalb „gemischt“.
+- M06: Instrument 6107 ohne hinterlegte Quelle. Geprüft an https://immigrationlab.org/project/preparing-for-the-next-crisis-lessons-from-germanys-language-programs-for-refugees: Reguläre Integrationskurse erhöhten die Beschäftigung nach einem Jahr um 4,4 Prozentpunkte, kurzfristige Einstiegskurse wirkten nicht. Das stützt „belegt“ für reguläre Kurse. Das Zitat spricht von einem „breiten Angebot“, nicht ausdrücklich von einem Ausbau.
+- M07: Zur Entlastung der Ausländerbehörden fand sich keine Wirkungsstudie, nur Einschätzungen wie die des Normenkontrollrats (über einen Pressebericht). Deshalb „offen“ ohne Quelle.
+- M08: Ohne Inhalt des Gesetzes ist nur der allgemeine Weg „Rechtsverschärfung“ bewertbar.

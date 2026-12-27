@@ -1,0 +1,138 @@
+{
+  "thema_id": 24,
+  "nachtrag": {
+    "forderung": "Neu lesbarer Fettdruck",
+    "richtungen": {
+      "2403": [
+        "Orientierung, Vermittlung und Mobilität"
+      ],
+      "2404": [
+        "Verfahren und Verwaltung vereinfachen"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Konzepte wie das Freiwillige Handwerksjahr für Schulabgänger und Studienabbrecher bekannter machen",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            2403
+          ],
+          "zitat": "Aufgeben ist keine Option. Innovative Konzepte für Schulabgänger, Studienabbrecher und -zweifler, wie das Freiwillige Handwerksjahr, müssen sich mehr herumsprechen.",
+          "seite": 67
+        },
+        {
+          "beschreibung": "Planungs- und Genehmigungsverfahren beschleunigen, unter anderem mit Genehmigungsfiktion",
+          "ursachen_ids": [
+            2404
+          ],
+          "buendel": "Verfahren und Verwaltung vereinfachen",
+          "zitat": "Planung, Genehmigung und Umsetzung beschleunigen. Regelungen, die in einem Bereich zur Verfahrensbeschleunigung beitragen, müssen auch auf andere Bereiche wie Verkehr, Bau und digitale Infrastrukturen übertragen werden. Mit einer Genehmigungsfiktion sorgen wir dafür, dass Anträge bei Ämtern und Behörden schneller beschieden werden.",
+          "seite": 80
+        },
+        {
+          "beschreibung": "Förderprogramme des Bundes für Kommunen bündeln, Antragsverfahren vereinfachen, Nachweispflichten reduzieren",
+          "ursachen_ids": [
+            2404
+          ],
+          "zitat": "Förderungen vereinfachen. Wir machen die kommunal relevanten Förderprogramme des Bundes einfacher in der Abwicklung, indem wir sie zusammenfassen und auf einer Online-Plattform bündeln. Fristen fassen wir realitätsnah, vereinfachen Antragsverfahren und reduzieren Nachweispflichten.",
+          "seite": 77
+        },
+        {
+          "beschreibung": "Verwaltungen mehr Ermessen geben, Gesetze am Regelfall ausrichten, Experimentierklauseln einführen",
+          "ursachen_ids": [
+            2404
+          ],
+          "zitat": "Verwaltung größeren Ermessenspielraum geben. Wir richten Gesetze und andere Regelungen wieder stärker auf den grundsätzlichen Anwendungsfall aus, nicht in erster Linie auf den Ausnahmefall. Mit einer Experimentierklausel eröffnen wir unbürokratische Erprobungsräume.",
+          "seite": 79
+        }
+      ],
+      "neue_buendel": [
+        {
+          "ursache": 2403,
+          "name": "Bekanntmachung von Orientierungskonzepten für Schulabgänger",
+          "seite": 67
+        },
+        {
+          "ursache": 2404,
+          "name": "Förderverfahren vereinfachen",
+          "seite": 77
+        },
+        {
+          "ursache": 2404,
+          "name": "Verwaltungsermessen und Experimentierklauseln",
+          "seite": 79
+        }
+      ],
+      "nicht_erfasst": [
+        {
+          "ursache": 2403,
+          "seiten": [
+            66,
+            67
+          ],
+          "grund": "Duale Ausbildung und Berufsschulen (S. 66) betreffen Ausbildungsplätze, nicht Orientierung oder Vermittlung; Gleichwertigkeit beruflicher und akademischer Bildung (S. 67) ist eine Statusregel."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "2403": {
+      "Orientierung, Vermittlung und Mobilität": [
+        "berufsorientierung",
+        "ausbildungsvermittlung",
+        "azubi-ticket",
+        "mobilitätshilfe",
+        "wohnheim für auszubildende",
+        "passungsproblem",
+        "unbesetzte ausbildungsstellen"
+      ]
+    },
+    "2404": {
+      "Verfahren und Verwaltung vereinfachen": [
+        "genehmigungsverfahren",
+        "vergabe vereinfachen",
+        "planungsbeschleunigung",
+        "bauverwaltung",
+        "interkommunale zusammenarbeit"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "7d90431477aed1b6480288aae4f7dae639c3aaac1354ff5f633c7f78f7b2f786",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "2401": {},
+          "2402": {},
+          "2403": {
+            "Orientierung, Vermittlung und Mobilität": {
+              "berufsorientierung": 3,
+              "ausbildungsvermittlung": 0,
+              "azubi-ticket": 0,
+              "mobilitätshilfe": 0,
+              "wohnheim für auszubildende": 0,
+              "passungsproblem": 0,
+              "unbesetzte ausbildungsstellen": 0
+            }
+          },
+          "2404": {
+            "Verfahren und Verwaltung vereinfachen": {
+              "genehmigungsverfahren": 2,
+              "vergabe vereinfachen": 0,
+              "planungsbeschleunigung": 0,
+              "bauverwaltung": 0,
+              "interkommunale zusammenarbeit": 0
+            }
+          }
+        }
+      }
+    ]
+  }
+}

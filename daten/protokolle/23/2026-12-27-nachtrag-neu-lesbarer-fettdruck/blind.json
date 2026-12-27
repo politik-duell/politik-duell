@@ -1,0 +1,307 @@
+{
+  "pruefsumme": "a3e28071bb6c95f9a258a93c25dc877b1b72a727df10f2b4422b5a7aafea0234",
+  "thema": {
+    "id": 23,
+    "name": "Mobbing und Druck in der Schule",
+    "ziel": "Schülerinnen und Schüler können ohne Mobbing und Ausgrenzung zur Schule gehen und schulische Anforderungen ohne gesundheitlich belastenden Druck bewältigen."
+  },
+  "ursachen": [
+    {
+      "id": 2301,
+      "beschreibung": "Abwertende Klassennormen und die Rechtfertigung von Übergriffen begünstigen Mobbing (Längsschnittstudie 2019 mit 1.250 Kindern in 98 Klassen)",
+      "ebene": "land"
+    },
+    {
+      "id": 2302,
+      "beschreibung": "Greifen Lehrkräfte bei Mobbing nicht ein und unterstützen Betroffene nicht, kann sich das Verhalten verfestigen (Studie mit 609 Kindern in 34 Klassen, 2017)",
+      "ebene": "land"
+    },
+    {
+      "id": 2303,
+      "beschreibung": "Digitale Angriffe erreichen ein größeres Publikum als Mobbing in der Schule; 2022 wurden 3,0 % der Jugendlichen in Deutschland ausschließlich online gemobbt (HBSC-Studie, 2024)",
+      "ebene": "bund"
+    },
+    {
+      "id": 2304,
+      "beschreibung": "Belastender Leistungs- und Prüfungsdruck hängt mit Angst und depressiven Beschwerden zusammen (systematischer Review 2023, 52 Studien)",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        2301,
+        2302,
+        2303,
+        2304
+      ],
+      "text": "Zu 2301 gehören Klassenklima, soziales Lernen und Prävention von Ausgrenzung, zu 2302 Handeln und Qualifikation von Lehrkräften und Beschwerdewege an Schulen, zu 2303 Cybermobbing mit Schulbezug und Plattformschutz für Kinder, zu 2304 Leistungs- und Prüfungsdruck sowie Entlastung."
+    },
+    {
+      "nr": 2,
+      "text": "Lehrkräftemangel, Unterrichtsausfall, Lernrückstände und Sanierung gehören zu Schule, allgemeine Anfeindungen im Netz zu Hass im Internet, Mediennutzung von Kindern zu eigenem Thema. Schulsozialarbeit und Schulpsychologie zählen zu 2301 und 2302, wenn das Zitat Mobbing, Gewalt oder Konflikte nennt."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 10112,
+      "name": "Präventionsprogramme gegen Mobbing, Gewalt und Ausgrenzung an Schulen fördern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Schulische Anti-Mobbing-Programme senken Mobbing und Viktimisierung nachweislich, wenn auch moderat; die Zusagen bleiben unbestimmt (fördern, stärken) und legen weder Reichweite noch Programmstandard fest.",
+      "beleg_studie_url": "https://doi.org/10.1002/cl2.1143"
+    },
+    {
+      "id": 10113,
+      "name": "Flächendeckende, verbindliche Präventions- und Anti-Gewaltprogramme an allen Schulen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Setzt direkt an Klassennormen an; Meta-Analysen zeigen eine Senkung von Mobbing um rund ein Fünftel. Flächendeckende Einführung braucht Fortbildung, Unterrichtszeit und Qualitätssicherung über Jahre.",
+      "beleg_studie_url": "https://doi.org/10.1002/cl2.1143"
+    },
+    {
+      "id": 10114,
+      "name": "Soziales Lernen, Empathie und Konfliktlösung als Unterrichtsinhalt stärken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Programme zum sozial-emotionalen Lernen verbessern belegt Sozialverhalten und Klassenklima; Wirkung auf Mobbing selbst ist schwächer belegt und hängt von Umsetzung und Programmqualität ab.",
+      "beleg_studie_url": "https://doi.org/10.1111/j.1467-8624.2010.01564.x"
+    },
+    {
+      "id": 10115,
+      "name": "Aufklärung gegen Diskriminierung und queerfeindliche Haltungen in der Schule (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Zielt auf abwertende Haltungen, die Ausgrenzung begünstigen; Programme zur Vorurteilsreduktion zeigen aber oft nur kleine, kurzlebige Effekte, eine Wirkung auf Mobbing ist kaum nachgewiesen."
+    },
+    {
+      "id": 10116,
+      "name": "Klassengemeinschaft stärken: Klassenrat, Klassenleiterstunde, gemeinsame Aktivitäten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann Zusammenhalt und Klassennormen positiv beeinflussen und Konflikte früh sichtbar machen; eigenständige Wirkung auf Mobbing ist kaum untersucht."
+    },
+    {
+      "id": 10117,
+      "name": "Zusätzliche Lernzeit mit sozialem Lernen in Vorschule und Ganztag (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Soziales Lernen ist nur ein Nebenziel von Vorschule und Ganztag; ein Effekt auf Mobbing in der Schule ist kaum untersucht. Ausbau braucht Personal und Räume."
+    },
+    {
+      "id": 10118,
+      "name": "Verpflichtende Schutzkonzepte gegen Gewalt und Diskriminierung an Schulen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Schutzkonzepte schaffen Interventionspläne, Beschwerdewege und Prävention; Länder können sie vorschreiben. Wirkung auf Mobbing unter Schülern ist kaum evaluiert, Qualität hängt von der Umsetzung ab."
+    },
+    {
+      "id": 10119,
+      "name": "Schutzkonzepte in Einrichtungen für Kinder fördern oder vorschreiben (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Bund kann über Kinder- und Jugendhilfe und Anreize beitragen, für Schulen sind aber die Länder zuständig; Wirkung auf Mobbing unter Schülern ist kaum untersucht."
+    },
+    {
+      "id": 10120,
+      "name": "Klare Schulregeln zu Gewalt und Mobbing mit verbindlichen, abgestuften Reaktionen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Klare Regeln und verlässliche Reaktionen gelten als wirksame Bestandteile von Anti-Mobbing-Programmen; rein strafende Ahndung ohne Prävention zeigt dagegen wenig Wirkung auf das Schulklima."
+    },
+    {
+      "id": 10121,
+      "name": "Schulverweise und alternative Beschulung bei Gewalt erleichtern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Schützt Mitschüler kurzfristig vor gewalttätigen Einzelnen; Studien zu Ausschlüssen finden aber keine Verbesserung von Schulklima und Verhalten, teils mehr Folgeprobleme bei den Ausgeschlossenen."
+    },
+    {
+      "id": 10122,
+      "name": "Schulsozialarbeit und Schulpsychologie an jeder Schule ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Fachkräfte vor Ort können Konflikte und Mobbingfälle früh bearbeiten und Lehrkräfte unterstützen; belastbare Wirkungsstudien fehlen weitgehend, und Fachkräfte sind knapp."
+    },
+    {
+      "id": 10123,
+      "name": "Psychologische und psychosoziale Unterstützung für Schüler an Schulen ausbauen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Hilft Belasteten, lindert aber Folgen statt den Leistungsdruck selbst; gezielte Hilfen wirken, universelle Programme (etwa Achtsamkeit) zeigten in großen Studien keinen Effekt.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9340028/"
+    },
+    {
+      "id": 10124,
+      "name": "Psychosoziale Fachkräfte und Mental-Health-Angebote an Schulen fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Bund kann mit Programmen beitragen, dauerhaftes Personal an Schulen liegt bei den Ländern; lindert Folgen von Druck, universelle Angebote zeigen gemischte Ergebnisse.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9340028/"
+    },
+    {
+      "id": 10125,
+      "name": "Fortbildung von Lehrkräften zu Mobbing, Gewalt, Konflikten und Klassenführung (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Aktives Eingreifen von Lehrkräften hängt mit weniger Viktimisierung zusammen; eine kontrollierte Studie zu einem kurzen Lehrkräftetraining fand aber keine Änderung von Verhalten und Mobbing.",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10603241/"
+    },
+    {
+      "id": 10126,
+      "name": "Lehrkräfteaus- und -fortbildung allgemein praxisnäher und verbindlicher gestalten (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Mehr Praxis und Fortbildung können die Handlungssicherheit im Klassenraum stärken; Mobbing und Konflikte sind nicht genannt, ein Effekt auf das Eingreifen ist kaum untersucht."
+    },
+    {
+      "id": 10127,
+      "name": "Fortbildungen für pädagogische Fachkräfte zu Diskriminierung (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Kann Lehrkräfte für Ausgrenzung sensibilisieren; ob Diskriminierungsfortbildungen das Eingreifen bei Mobbing verändern, ist kaum untersucht."
+    },
+    {
+      "id": 10128,
+      "name": "Unabhängige Beschwerdestellen für Schülerinnen, Schüler und Eltern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Bietet Betroffenen einen Weg, wenn die Schule nicht handelt; wirkt aber nachgelagert im Einzelfall, Effekte auf Mobbing sind kaum untersucht."
+    },
+    {
+      "id": 10129,
+      "name": "Lehrpläne und Stundentafel entschlacken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Weniger Stoff und Fächer können Lernlast senken; ob der Leistungsdruck dadurch spürbar sinkt, hängt von Prüfungen und Bewertung ab und ist kaum untersucht."
+    },
+    {
+      "id": 10130,
+      "name": "Längeres gemeinsames Lernen und weniger Selektionsdruck beim Übergang (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Verbindliche Übergangsentscheidungen erhöhen nachweislich Noten- und Zukunftsangst in Klasse 4; zugleich steigen dort die Leistungen. Strukturreformen brauchen mehrere Jahre.",
+      "beleg_studie_url": "https://www.zew.de/en/press/latest-press-releases/binding-teachers-recommendation-for-secondary-school-track-increases-pupils-achievement-but-also-their-stress-levels"
+    },
+    {
+      "id": 10131,
+      "name": "Hausaufgaben in die betreute Schulzeit verlagern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Mehr Hausaufgabenzeit geht mit mehr Lernangst einher (Querschnittsdaten); der Nutzen von Hausaufgaben ist uneinheitlich belegt. Betreute Lernzeit braucht Personal.",
+      "beleg_studie_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1130274/full"
+    },
+    {
+      "id": 10132,
+      "name": "Jugendschutz auf Plattformen durchsetzen, etwa durch Altersverifikation (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Plattformpflichten können Kinder vor Angriffen schützen; Wirkung auf Cybermobbing ist nicht belegt, Altersprüfungen werden umgangen, und vieles hängt vom EU-Rahmen (DSA) ab."
+    },
+    {
+      "id": 10320,
+      "name": "Pflichtweises Sitzenbleiben abschaffen, Wiederholen nur noch freiwillig (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Nimmt die Drohung der Nichtversetzung, und Sitzenbleiben verbessert Leistungen laut Forschung nicht; zum Wohlbefinden sind Befunde uneinheitlich (teils Belastung, teils positive Effekte), betroffen ist ein kleiner Teil.",
+      "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/publikationen/publikation/did/klassenwiederholungen-teuer-und-unwirksam"
+    },
+    {
+      "id": 10321,
+      "name": "Ziffernnoten weitgehend durch schriftliche oder dialogische Rückmeldungen ersetzen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Benotete Stunden gehen in Studien mit mehr Angst und weniger Motivation einher; in Langzeitvergleichen ohne Noten zeigte sich aber kaum besseres Wohlbefinden, Druck kann sich auf spätere Abschlüsse verlagern.",
+      "beleg_studie_url": "https://publinova.nl/product/performance-grading-and-motivational-functioning-and-fear-in-physical-education"
+    },
+    {
+      "id": 10322,
+      "name": "Mentale Gesundheit, Resilienz und Stressbewältigung im Unterricht verankern (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Schulische Präventionsprogramme senken Angst und Depressivität nur schwach, universelle Angebote weniger als gezielte; lindert Folgen, statt den Leistungsdruck selbst zu senken. Curricula sind Landessache.",
+      "beleg_studie_url": "https://openresearch-repository.anu.edu.au/items/f894e732-2981-4864-b78f-eafbf446aba1"
+    },
+    {
+      "id": 10323,
+      "name": "Ruhe- und Rückzugsräume ohne Bewertung und Pausengestaltung an Schulen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Kann Erholung im Schulalltag ermöglichen; berührt den Leistungsdruck nur am Rand, Wirkung kaum untersucht, und Räume fehlen an vielen Schulen."
+    },
+    {
+      "id": 10324,
+      "name": "Selektionshürden beim Übergang zur weiterführenden Schule abbauen (Empfehlung, Probeunterricht) (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Verbindliche Übergangsentscheidungen erhöhen nachweislich Sorgen in Klasse 4, zugleich steigen dort die Leistungen; die Maßnahmen lockern nur einzelne Hürden, Druck kann sich auf später verlagern.",
+      "beleg_studie_url": "https://www.zew.de/en/press/latest-press-releases/binding-teachers-recommendation-for-secondary-school-track-increases-pupils-achievement-but-also-their-stress-levels"
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Bundesweit vergleichbares Abitur mit gleichbleibend hohen Anforderungen",
+      "zitat": "Wir wollen ein bundesweit vergleichbares Abitur auf hohem Niveau. Bei den Anforderungen darf es keine Abstriche geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        2304
+      ],
+      "pruefsumme": "f23b67434a000a5f"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "pruefsumme": "ed0eb3729adbc8626d43b93005eeca57d4a16eef83f707e92b95eac02cda97bb",
+  "thema": {
+    "id": 21,
+    "name": "Armut und Kinderarmut",
+    "ziel": "Menschen und ihre Kinder können ihren notwendigen Lebensunterhalt dauerhaft sichern und am gesellschaftlichen Leben teilnehmen."
+  },
+  "ursachen": [
+    {
+      "id": 2101,
+      "beschreibung": "Auch mit Grundsicherung bleibt bei manchen Haushalten eine Versorgungslücke: Rund drei Viertel der Tafelbesuchenden lebten 2020 in Haushalten mit Grundsicherungsbezug",
+      "ebene": "bund"
+    },
+    {
+      "id": 2102,
+      "beschreibung": "Familienressourcen sichern den Lebensunterhalt von Kindern nicht immer: 2022 waren etwa 31 % der Alleinerziehenden armutsgefährdet (2018: rund 37 %)",
+      "ebene": "bund"
+    },
+    {
+      "id": 2103,
+      "beschreibung": "Ein Teil der Anspruchsberechtigten nimmt Grundsicherung nicht in Anspruch; laut IAB-Studie (2012) sind Höhe des Anspruchs und erwartete Bezugsdauer die entscheidenden Einflussfaktoren",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        2101,
+        2102,
+        2103
+      ],
+      "text": "Zu 2101 gehören Höhe und Bemessung der Grundsicherung (Regelsatz, Existenzminimum), zu 2102 Familienleistungen und Kindersicherung (Kindergeld, Kinderzuschlag, Kindergrundsicherung, Unterhaltsvorschuss, Alleinerziehende), zu 2103 Zugang und Beantragung (Information, automatische Auszahlung, Vereinfachung). Dieselbe Maßnahme zählt nur dort, wo das Zitat die Wirkung nennt."
+    },
+    {
+      "nr": 2,
+      "text": "Löhne und Arbeitsmarkt (Mindestlohn, Niedriglohn, Hinzuverdienst), Wohnen, Energie, Kita, Schule und Rente gehören zu eigenen Themen. Sanktionen und Kürzungen der Grundsicherung gehören zur Haltung, nicht zu diesem Thema."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 8613,
+      "name": "Sozialleistungen automatisch bzw. antragslos auszahlen, Datenaustausch zwischen Behörden (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "belegt",
+      "begruendung": "Automatische Gewährung erhöht die Inanspruchnahme laut Forschung deutlich, Verwaltungshürden senken sie. Dagegen: Datenaustausch und IT brauchen mehrere Jahre, bei bereits hoch genutzten Leistungen wie Kindergeld ist der Zugewinn klein.",
+      "beleg_studie_url": "https://www.nber.org/papers/w10488"
+    },
+    {
+      "id": 8614,
+      "name": "Aktiv über Ansprüche informieren und beim Antrag helfen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Experimente zeigen: Information erhöht die Inanspruchnahme, mit Antragshilfe noch stärker. Dagegen: Effekte bleiben begrenzt und erreichen die Bedürftigsten schlechter.",
+      "beleg_studie_url": "https://www.nber.org/papers/w24652"
+    },
+    {
+      "id": 8615,
+      "name": "Regelsätze regelmäßig an die Preisentwicklung anpassen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Sichert die Kaufkraft und verhindert, dass Regelsätze hinter der Inflation zurückbleiben. Dagegen: Eine Fortschreibung besteht bereits; die Lücke durch die Bemessung selbst bleibt unberührt."
+    },
+    {
+      "id": 8616,
+      "name": "Steuerliche Entlastung für Alleinerziehende ausbauen oder als Abzug von der Steuerschuld gestalten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Entlastet erwerbstätige Alleinerziehende, als Abzug von der Steuerschuld stärker bei kleinen Einkommen. Dagegen: Wer kaum Steuern zahlt, etwa im Grundsicherungsbezug, profitiert ohne Auszahlung kaum."
+    },
+    {
+      "id": 8617,
+      "name": "Elterngeld-Mindestbetrag und Ersatzrate für geringe Einkommen anheben (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Erhöht das Einkommen von Familien mit kleinen Einkommen im ersten Lebensjahr. Dagegen: zeitlich begrenzt und bei Grundsicherungsbezug weitgehend angerechnet."
+    },
+    {
+      "id": 8618,
+      "name": "Kindergeld an die Entwicklung des Kinderfreibetrags koppeln bzw. angleichen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Höheres Kindergeld erreicht alle Familien. Dagegen: Es wird auf die Grundsicherung angerechnet und senkt Armutsrisiken laut Evaluationen daher nur wenig; teuer bei geringer Zielgenauigkeit."
+    },
+    {
+      "id": 8619,
+      "name": "Unterhaltsvorschuss: Kindergeld nur teilweise anrechnen, Bezugsdauer ausweiten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Erhöht die Leistung für Alleinerziehende ohne Unterhalt. Dagegen: Im Grundsicherungsbezug wird der Unterhaltsvorschuss angerechnet, der Zugewinn kommt nur Haushalten oberhalb davon zugute."
+    },
+    {
+      "id": 8620,
+      "name": "Existenzminimum und Umgangsmehrbedarf von Kindern in Trennungsfamilien absichern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Deckt Mehrkosten, wenn Kinder in zwei Haushalten leben, und schließt so eine Lücke für Trennungsfamilien. Dagegen: betrifft eine begrenzte Gruppe, Ausgestaltung offen."
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Frühstart-Rente: 10 Euro monatlich für jedes Kind von 6 bis 18 Jahren in ein individuelles Altersvorsorgedepot",
+      "zitat": "Altersvorsorge von Kindesbeinen an – Frühstart-Rente einführen. Junge Menschen sollen möglichst früh selbst kapitalgedeckt vorsorgen. […] Deshalb werden wir für jedes Kind vom 6. bis zum 18. Lebensjahr pro Monat 10 Euro in ein individuelles, kapitalgedecktes und privatwirtschaftlich organisiertes Altersvorsorgedepot einzahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        2102
+      ],
+      "pruefsumme": "084576c2fe4a3584"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Vorrang von Sachleistungen vor Geldleistungen und flächendeckende, restriktive Bezahlkarte",
+      "zitat": "Vorrang von Sachleistungen. Ganz generell sollen Sachleistungen, wo immer möglich, Vorrang vor Geldleistungen haben. Die Bezahlkarte soll flächendeckend und restriktiv in allen Bundesländern eingeführt werden.",
+      "ursachen_ids": [
+        2101
+      ],
+      "pruefsumme": "9629f557a9b6a545"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Jährliche Anpassung der Grundsicherung modernisieren, damit Erhöhungen für Beschäftigte mit niedrigen Löhnen nachvollziehbar bleiben",
+      "zitat": "Jährliche Anpassung der Grundsicherung modernisieren. Viele Arbeitnehmerinnen und Arbeitnehmer konnten die überproportionale Erhöhung des sogenannten „Bürgergelds“ nicht nachvollziehen. Denn ihre Löhne sind nicht im selben Maße gestiegen. Solche Fälle wollen wir in Zukunft verhindern.",
+      "ursachen_ids": [
+        2101
+      ],
+      "pruefsumme": "bc794256607eb319"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Elterngeld und Elternzeit verbessern, um Familien mehr Zeit zu geben",
+      "zitat": "Wir verbessern Elternzeit und Elterngeld. Sie geben Familien mehr Zeit und unterstützen den Wunsch nach Aufgabenteilung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        2102
+      ],
+      "pruefsumme": "40eba9898040c22a"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld abschaffen und durch eine Neue Grundsicherung ersetzen",
+      "zitat": "Wir schaffen das sogenannte „Bürgergeld“ ab und ersetzen es durch eine Neue Grundsicherung.",
+      "ursachen_ids": [
+        2101
+      ],
+      "pruefsumme": "630a836be9995068"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Datenaustausch zwischen Sozial-, Finanz-, Sicherheits- und Ausländerbehörden und stärkere Finanzkontrolle Schwarzarbeit gegen Sozialleistungsmissbrauch",
+      "zitat": "Sozialleistungsmissbrauch bekämpfen. Großangelegter Sozialleistungsmissbrauch, im Inland und von im Ausland lebenden Menschen, muss beendet werden. Dazu wollen wir einen vollständigen Datenaustausch zwischen den Sozial-, Finanz-, Sicherheits- und Ausländerbehörden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        2101
+      ],
+      "pruefsumme": "f41ec23d8116c0a9"
+    }
+  ]
+}
