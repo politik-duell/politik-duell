@@ -1,0 +1,114 @@
+{
+  "id": 71,
+  "name": "Ausbildungsplatz und Berufswahl",
+  "beschreibung": "Junge Menschen finden keinen passenden Ausbildungsplatz, wissen nicht, welcher Beruf zu ihnen passt, oder brechen die Ausbildung ab.",
+  "ziel": "Junge Menschen finden einen Beruf, der zu ihnen passt, bekommen einen erreichbaren Ausbildungsplatz und können ihre Ausbildung erfolgreich abschließen.",
+  "schlagwoerter": [
+    "ausbildung",
+    "ausbildungsplatz",
+    "lehrstelle",
+    "azubi",
+    "berufswahl",
+    "bewerbung ausbildung",
+    "berufsorientierung",
+    "ausbildungsabbruch"
+  ],
+  "ursachen": [
+    {
+      "id": 7101,
+      "beschreibung": "Betriebe bieten weniger Ausbildungsplätze an: 2026 sank ihr Angebot um 4,9 Prozent, und 16,8 Prozent der Nachfragenden suchten Ende September noch.",
+      "alltag": "Betriebe bieten immer weniger Ausbildungsplätze an, und auf meine vielen Bewerbungen kommen Absagen",
+      "quelle_url": "https://www.bibb.de/de/pressemitteilung_231959.php",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "absagen",
+        "keine lehrstelle",
+        "zu wenige ausbildungsplaetze",
+        "betriebe bilden nicht aus"
+      ]
+    },
+    {
+      "id": 7102,
+      "beschreibung": "Ausbildungsangebote sind regional ungleich verteilt. Ein Umzug scheitert oft an Bindungen ans Umfeld und hohen Wohnkosten; nur 47 Prozent halten ihn für denkbar (Befragung 2024).",
+      "alltag": "Einen passenden Ausbildungsplatz gibt es nur weit weg, und ein Umzug ist mir zu teuer oder zu schwer",
+      "quelle_url": "https://iab-forum.de/https-iab-forum-de-knapp-die-haelfte-der-ausbildungsinteressierten-jugendlichen-koennte-sich-einen-umzug-vorstellen/",
+      "ebene": "land",
+      "schlagwoerter": [
+        "weit weg",
+        "umzug",
+        "pendeln",
+        "azubiwohnung",
+        "land ohne ausbildungsplaetze"
+      ]
+    },
+    {
+      "id": 7103,
+      "beschreibung": "Unbesetzte Plätze häufen sich in bestimmten Berufen, während Bewerber für andere Berufe erfolglos bleiben (BIBB, Daten bis 2020).",
+      "alltag": "In meinem Wunschberuf finde ich keinen Platz, obwohl in anderen Berufen noch Ausbildungsplätze frei sind",
+      "quelle_url": "https://www.bibb.de/de/33214.php",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "wunschberuf",
+        "traumberuf",
+        "handwerk",
+        "unbesetzte lehrstellen"
+      ]
+    },
+    {
+      "id": 7104,
+      "beschreibung": "Betriebe stellen oft Mindestanforderungen an den Schulabschluss. Jugendliche mit Erstem Schulabschluss (Hauptschulabschluss) haben Schwierigkeiten, einen Platz zu finden.",
+      "alltag": "Betriebe nehmen mich nicht, weil mein Schulabschluss nicht reicht",
+      "quelle_url": "https://www.bibb.de/de/pressemitteilung_209794.php",
+      "ebene": "land",
+      "schlagwoerter": [
+        "hauptschulabschluss",
+        "ohne abschluss",
+        "schulabschluss reicht nicht"
+      ]
+    },
+    {
+      "id": 7105,
+      "beschreibung": "Die meisten Jugendlichen in Abschlussklassen haben ein Berufsziel, 16 Prozent aber noch keines (Befragung ab 2024).",
+      "alltag": "Ich weiß nach der Schule nicht, was ich beruflich machen soll",
+      "quelle_url": "https://iab-forum.de/berufsziele-junger-menschen-die-mehrheit-hat-einen-oder-mehrere-berufe-im-blick/",
+      "ebene": "land",
+      "schlagwoerter": [
+        "berufswahl",
+        "orientierungslos",
+        "berufsberatung",
+        "praktikum",
+        "nach der schule"
+      ]
+    },
+    {
+      "id": 7106,
+      "beschreibung": "Ausbildungsverträge werden oft vorzeitig gelöst (2022: 29,5 Prozent). Auszubildende nennen vor allem Konflikte, mangelhafte Ausbildungsqualität und ungünstige Arbeitsbedingungen.",
+      "alltag": "In meiner Ausbildung gibt es Streit, schlechte Bedingungen oder ich lerne zu wenig, sodass ich ans Aufhören denke",
+      "gilt_fuer": "Wer bereits in einer Ausbildung ist oder sie abgebrochen hat",
+      "quelle_url": "https://www.ueberaus.de/wws/vorzeitige-vertragsloesungen-in-der-dualen-berufsausbildung.php",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "ausbildungsabbruch",
+        "ausbildung abbrechen",
+        "chef",
+        "ueberstunden",
+        "lehre schmeissen"
+      ]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Ich bewerbe mich oft und bekomme trotzdem keinen Ausbildungsplatz",
+      "ursachen_ids": [
+        7101,
+        7103
+      ],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  }
+}
