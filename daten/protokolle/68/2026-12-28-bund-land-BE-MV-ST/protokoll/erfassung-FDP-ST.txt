@@ -1,0 +1,32 @@
+{
+  "partei_id": 14,
+  "land": "ST",
+  "massnahmen": [
+    { "beschreibung": "Kommunen stärker an Einkommen- und Umsatzsteuer beteiligen; Gewerbesteuer als kommunale Einnahmequelle sichern.", "ursachen_ids": [6802], "zitat": "Gleichzeitig setzen wir uns dafür ein, die Einnahmebasis der Kommunen strukturell zu stärken. Kommunen müssen stärker an der Einkommensteuer und Umsatzsteuer beteiligt werden, zugleich muss die Gewerbesteuer als zentrale kommunale Einnahmequelle gesichert und weiterentwickelt werden.", "seite": 50 },
+    { "beschreibung": "Echte Konnexität: Kommunen bei übertragenen Aufgaben die tatsächlichen Kosten über eine Spitzabrechnung ausgleichen.", "ursachen_ids": [6802], "zitat": "Außerdem fordern wir echte Konnexität in Form einer Spitzabrechnung für kommunale Leistungen.", "seite": 50 },
+    { "beschreibung": "Einwohnerzahlen für Finanzzuweisungen stärker an den Melderegistern ausrichten.", "ursachen_ids": [6802], "zitat": "Darüber hinaus setzen wir uns dafür ein, dass die für Finanzzuweisungen und kommunale Lastenverteilung maßgeblichen Einwohnerzahlen künftig stärker an den Melderegistern ausgerichtet werden.", "seite": 50 },
+    { "beschreibung": "Fördermittel für Kommunen möglichst in pauschalierte investive Zuweisungen überführen.", "ursachen_ids": [6802], "zitat": "Fördermittel sollen, wo immer möglich, ganz oder teilweise in pauschalierte investive Zuweisungen überführt werden, insbesondere in die Investitionspauschale.", "seite": 50 },
+    { "beschreibung": "Landeseigener, befristeter Altschuldenfonds für kommunale Wohnungsunternehmen und Genossenschaften.", "ursachen_ids": [], "ursachen_offen": [6802], "zitat": "Wir wollen einen landeseigenen, befristeten Altschuldenfonds auflegen, der kommunale Wohnungsunternehmen und Genossenschaften gleichbehandelt und verbliebene Altlasten schrittweise abbaut.", "seite": 12 },
+    { "beschreibung": "Durchgängige digitale Genehmigungskette vom Bauantrag bis zum Bescheid.", "ursachen_ids": [], "ursachen_offen": [6806], "zitat": "Weil hier in Sachsen-Anhalt schon viel umgesetzt ist, geht es jetzt um die nächste Stufe: eine durchgängige, verlässliche digitale Genehmigungskette von Antrag über Beteiligungen und Nachforderungen bis zum Bescheid.", "seite": 12 },
+    { "beschreibung": "Gemeinsame Landeseinrichtung, die kommunale Verwaltungsarbeiten zentral für alle interessierten Kommunen erledigt.", "ursachen_ids": [], "ursachen_offen": [6806], "zitat": "Wir bieten den Kommunen deshalb an, gemeinsam mit dem Land kommunale Dienstleistungen zu realisieren. Dafür soll eine gemeinsame Einrichtung geschaffen werden, in der diese Arbeiten zentral für alle Kommunen, die dies wollen, geleistet werden.", "seite": 51 },
+    { "beschreibung": "Verzicht auf Planfeststellungsverfahren für Infrastrukturmaßnahmen mit festgestelltem überragendem Landesinteresse.", "ursachen_ids": [], "ursachen_offen": [6807], "buendel": "Ausnahmen von der Genehmigungspflicht", "zitat": "Wir wollen die Voraussetzungen schaffen, auf Planfeststellungsverfahren zu verzichten, wenn der Landtag für Infrastrukturmaßnahmen das überragende landesbedeutsame Interesse festgestellt hat.", "seite": 66 },
+    { "beschreibung": "Verbindliche Entscheidungsfristen für zentrale Genehmigungen und Online-Verfolgung der Verfahren.", "ursachen_ids": [], "ursachen_offen": [6807], "zitat": "Wer investiert, braucht Fristen, Verlässlichkeit und digitale Nachvollziehbarkeit. Für zentrale Genehmigungen gelten verbindliche Entscheidungsfristen", "seite": 43 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6801, "seiten": [11, 12, 49, 50, 53, 54, 55], "grund": "Kapitel Wohnen und Bauen, Kommunales und Finanzen gelesen. Grundsteuer, Messzahlen, Grundsteuerwerte, Modell und Hebesätze kommen im Programm nicht vor; Wohneigentum und Grunderwerbsteuer (S. 11) sind kein Bezug zur Grundsteuer." }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 2); Kapitel Wirtschaft mit Wohnen und Bauen (S. 10–12), Verwaltung und Digitalisierung (S. 43–45), Justiz (S. 45–46, nur Verwaltungsbezug), Sicherheit (S. 47–48, Brand- und Katastrophenschutz), Kommunales (S. 49–51), Sport (S. 51–52, nur Auflagen für Vereine), Finanzen (S. 53–55), Landesentwicklung und Verkehr (S. 56–58, 65–69), Soziales (S. 35–36, Barrierefreiheit), Gesundheit und Rettungswesen (S. 59–63, nur Bezug Bauverwaltung: keiner).
+
+Ursache 6802: Die Einnahme-, Konnexitäts- und Zuweisungsaussagen (S. 50) sind Finanzausstattung. Der Altschuldenfonds (S. 12) betrifft Wohnungsunternehmen, nicht die Gemeindehaushalte; Grenzfall, daher ursachen_offen. Hebesätze und Grenzen für Hebesätze kommen nicht vor.
+
+Ursache 6806: Stellen für Bauverwaltungen oder Fachpersonal in Bautechnik sind nicht genannt; Personalmangel nur als Problem beschrieben (S. 50). Digitale Genehmigungskette (S. 12) und gemeinsame Einrichtung (S. 51) sind Entlastung der Verwaltung, nicht eindeutig auf Bauverwaltungen bezogen; daher ursachen_offen.
+
+Ursache 6807: Bündel „Ausnahmen von der Genehmigungspflicht“ mit dem Verzicht auf Planfeststellung (S. 66). Die Plangenehmigung für Ersatzneubauten (S. 66) ist ein Verkehrsprojekt und nach Leitfaden ursachen_offen; sie ist nicht gesondert erfasst, weil sie denselben Hebel (Verfahrensvereinfachung im Verkehr) betrifft und das Bündel nur eine Maßnahme aufnimmt. Entscheidungsfristen (S. 43–44) ohne Genehmigungsfiktion: Grenzfall, daher ursachen_offen. Die Aussage zu Barrierefreiheit im Wohnungsbau (S. 36) betrifft Erleichterung der Schaffung und Steuern, nicht Bauvorschriften; nicht erfasst. Jahresabschlüsse der Kommunen (S. 49–50) sind Haushaltsrecht, nicht Bauverwaltung; nicht erfasst. Digitaler Verwaltungsabbau ohne Bezug zu Bauverwaltungen (S. 43–45) nicht erfasst.
+
+Richtungen ohne Fund: Grundsteuer-Modell, Messzahlen, Hebesatzgrenzen (6801, 6802) sind nicht im Programm; Entlastung durch Personal im Bau (6806) nicht.
+
+Seiten ohne Text: keine relevante.

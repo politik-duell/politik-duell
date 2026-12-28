@@ -1,0 +1,3898 @@
+{
+  "pruefsumme": "f0b23d37e7faacbaab0634e37b5c2ddbdfd67229588e4b4c817653909c7a9086",
+  "thema": {
+    "id": 68,
+    "name": "Grundsteuer, Steuererklärung, Bauamt und Steuergeld",
+    "ziel": "Ich zahle nachvollziehbare Abgaben, erledige Steuer und Bauantrag verständlich und in angemessener Zeit und kann darauf vertrauen, dass Steuergeld sinnvoll eingesetzt wird."
+  },
+  "ursachen": [
+    {
+      "id": 6801,
+      "beschreibung": "Die Neubewertung zur Grundsteuerreform verschiebt Lasten: In vielen, aber nicht allen Kommunen werden Wohngebäude stärker und Gewerbeimmobilien deutlich weniger belastet.",
+      "ebene": "land"
+    },
+    {
+      "id": 6802,
+      "beschreibung": "Die angespannte Haushaltslage vieler Gemeinden hat in den vergangenen Jahren zu steigenden Hebesätzen geführt, in finanzschwachen kleinen Kommunen vor allem bei der Grundsteuer B.",
+      "ebene": "land"
+    },
+    {
+      "id": 6803,
+      "beschreibung": "Viele einzeln gewünschte Steuervergünstigungen können das Steuerrecht als ungewollte Folge kompliziert machen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6804,
+      "beschreibung": "Die Formulare der Steuererklärung sind schwer verständlich: In der amtlichen Befragung 2023 lag ihre Verständlichkeit mit 0,1 klar unter dem Vergleichswert.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6805,
+      "beschreibung": "Der Bund sichert bei Ausgaben teils nicht ausreichend, dass sie wirtschaftlich sind und wirken. Der Rechnungshof zeigt das 2026 etwa an einem Schienenprojekt und der Heizungsförderung.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6806,
+      "beschreibung": "Den Bauverwaltungen fehlt Fachpersonal in höher qualifizierten bautechnischen Berufen, das sie für Planungs-, Genehmigungs- und Vergabeverfahren brauchen.",
+      "ebene": "land"
+    },
+    {
+      "id": 6807,
+      "beschreibung": "Vorschriften und Prozesse sind so aufwendig, dass die Bauverwaltungen ohne deutliche Vereinfachung ihre Aufgaben kaum bewältigen können.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6801
+      ],
+      "text": "Zu 1 gehören Bewertungsmodell, Messzahlen, Grundsteuerwerte und getrennte Hebesätze, die Wohnen und Gewerbe verschieden belasten. Nicht dazu: Höhe des Hebesatzes insgesamt (2). Abschaffung der Grundsteuer oder der Umlage auf Mieter ohne Bezug zur Bewertung: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6802
+      ],
+      "text": "Zu 2 gehören Finanzausstattung der Kommunen, Altschulden, Aufgaben nur mit Gegenfinanzierung und Grenzen für Hebesätze. Nicht dazu: Gewerbesteuerreform ohne Bezug zur Finanzlage, Staatsschulden des Bundes. Getrennte Hebesätze für Wohnen und Gewerbe gehören zu 1."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6803
+      ],
+      "text": "Zu 3 gehören Ausnahmen, Abzüge, Pauschalen und Vereinfachung des Steuerrechts. Nicht dazu: Formulare, Software und automatische Erklärung (4). Reine Tarifsenkungen oder Umverteilung ohne Vereinfachung gehören zum Thema Steuern und Abgaben."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6804
+      ],
+      "text": "Zu 4 gehören Verständlichkeit, Vorausfüllung, automatische Veranlagung, digitale Abgabe und Hilfe durch das Finanzamt. Nicht dazu: Änderungen der Abzugsregeln (3). Pauschalen, die Angaben überflüssig machen: zu 3. Allgemeine Verwaltungsdigitalisierung ohne Steuerbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6805
+      ],
+      "text": "Zu 5 gehören Wirtschaftlichkeitsprüfung, Erfolgskontrolle, Rechnungshof, Ausgaben- und Subventionsprüfung, Beschaffung. Nicht dazu: Höhe von Steuern oder Schulden. Streichen eines einzelnen Programms aus politischen Gründen ohne Bezug zu Wirkung oder Kosten: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6806
+      ],
+      "text": "Zu 6 gehören Stellen, Bezahlung, Ausbildung, Zusammenarbeit und Technik, die Bauverwaltungen entlasten. Nicht dazu: weniger Vorschriften (7). Digitaler Bauantrag: zu 6, wenn Entlastung des Amts gemeint ist. Allgemeiner Personalaufbau im öffentlichen Dienst: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        6807
+      ],
+      "text": "Zu 7 gehören Vereinfachung der Landesbauordnungen, genehmigungsfreie Vorhaben, Fristen mit Genehmigungsfiktion, weniger Standards und Prüfschritte. Nicht dazu: Personal (6). Planungsrecht nur für Großprojekte oder Verkehr: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "bund",
+      "beschreibung": "Vorschriften reduzieren, die der Kreislaufwirtschaft im Gebäudesektor im Weg stehen",
+      "zitat": "Wir reduzieren Vorschriften, die der Kreislaufwirtschaft im Gebäudesektor im Weg stehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "770a3a3e9ba41e3a"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Grunderwerbsteuer-Freibetrag von 500.000 Euro für die erste selbst genutzte Immobilie, je Kind 100.000 Euro mehr.",
+      "zitat": "Mit einem Grunderwerbsteuerfreibetrag von 500.000 EUR für die erste selbst genutzte Immobilie von natürlichen Personen erleichtern wir den Zugang zu Eigentum. Für Familien erhöht sich dieser Freibetrag für jedes Kind um 100.000 Euro.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "a3ea40f0f4018af7"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Kommunalfinanzausgleich stärken und eigene Investitionsprogramme des Landes auflegen.",
+      "zitat": "Das Land [Land] muss dazu eigene Investitionsprogramme auflegen, den Kommunalfinanzausgleich stärken, landeseigene Gesellschaften gezielt einsetzen und die Planungs- und Umsetzungskapazitäten in Verwaltung und Kommunen dauerhaft ausbauen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "5e01a98dcf9d5c76"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Investitionsoffensive, um die Sanierung öffentlicher und sozialer Infrastruktur spürbar auszuweiten.",
+      "zitat": "Wir werden eine Investitionsoffensive für [Land] starten, um die öffentlichen Investitionen in die Erreichung der Klimaneutralität sowie die Sanierung öffentlicher und sozialer Infrastruktur spürbar auszuweiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "421ba011c0d3908e"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Förderprogramme für Kommunen zugunsten der Grundfinanzierung reduzieren",
+      "zitat": "Förderprogramme für die Kommunen werden wir daher zugunsten der Grundfinanzierung der Städte und Gemeinden reduzieren",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "78eda459c11a2806"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Digitale Plausibilitätsprüfungen sollen formale Blockaden bei Planungs- und Genehmigungsverfahren ersetzen.",
+      "zitat": "Digitale Plausibilitätsprüfungen ersetzen formale Blockaden.",
+      "ursachen_ids": [
+        6806
+      ],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "0eb632667aa61ca8"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Steuerfinanzierte Öffentlichkeitsarbeit der Regierung auf wichtige Informationen beschränken.",
+      "zitat": "Wir fordern deshalb eine Beschränkung der regierungsseitigen steuerfinanzierten Öffentlichkeitsarbeit auf wichtige Informationen, die nicht bereits durch Medien oder auf sonstige Weise zu beziehen sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6805
+      ],
+      "pruefsumme": "49ba59619daf690b"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Bauen im Innenbereich nach § 34 BauGB großzügig auslegen.",
+      "zitat": "Wir werden auf die Bezirke einwirken, „Art und Maß des Einfügens in die Umgebungsbebauung“ nach § 34 (1) BauGB großzügig zu interpretieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "77b0c27b6b530437"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Planungs- und Genehmigungsverfahren für Infrastruktur vereinfachen, um Neuinvestitionen zu beschleunigen.",
+      "zitat": "Die deutsche Infrastruktur modernisieren wir durch: […] Beschleunigung notwendiger Neuinvestitionen durch Vereinfachung von Planungs- und Genehmigungsverfahren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "fdcb9dfa89706673"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Beschäftigtenwohnungen bauen, um Personal für die Verwaltung zu gewinnen",
+      "zitat": "Wohnraummangel erschwert die Personalgewinnung. Deshalb treiben wir den Bau von Beschäftigtenwohnungen voran.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "4839aac9183981d3"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "bund",
+      "beschreibung": "Behörden sollen Daten nur einmal abfragen müssen",
+      "zitat": "Die Behörden sollen Datentools vorhalten, bei denen Bürger*innen und Unternehmen ihre Daten nur einmal einpflegen müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "119f0c9363bb4073"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung vereinfachen, Vorschriften auf Nutzen prüfen, technische Standards und Stellplatzpflicht reduzieren, Bauen im Bestand erleichtern.",
+      "zitat": "Dafür vereinfachen wir die Landesbauordnung, überprüfen technische Standards konsequent auf ihre Sinnhaftigkeit und Wirtschaftlichkeit. Wir reduzieren Vorgaben wie z. B. die Stellplatzpflicht dort, wo sie den Wohnungsbau unnötig verteuern.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "28071ee1e1ed9b8a"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "bund",
+      "beschreibung": "Gesetzliche Rente bis 2000 Euro im Monat von der Steuer befreien, wenn keine anderen Einkommen bestehen.",
+      "zitat": "Bei Abwesenheit anderer Einkommen sollte die gesetzliche Rente bis 2000 Euro im Monat von der Steuer befreit werden.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "f6572038e7fee613"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "Ersatzneubauten von Infrastruktur generell genehmigungsfrei stellen.",
+      "zitat": "Schritt wollen wir Ersatzneubauten von Infrastruktur generell genehmigungsfrei stellen, auch wenn diese erweitert und an den wachsenden Bedarf angepasst werden müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "7a82ceeaa6e331b0"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Kreditspielräume nutzen und Tilgungszeiträume strecken, um die Haushaltslage zu entlasten.",
+      "zitat": "Dafür wollen wir Kreditspielräume nutzen, die Konjunkturkomponente rechtlich neu definieren und nach dem Vorbild anderer Bundesländer Tilgungszeiträume strecken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "b4e5a57bd4a8554a"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Wirksamkeit der Investitionsprämie jährlich evaluieren",
+      "zitat": "Die Wirksamkeit dieser Prämie evaluieren wir durch ein jährliches Monitoring.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "1cc6e718196484d7"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Höherer Anteil der Kommunen an der Umsatzsteuer und Reform der Gewerbesteuer zugunsten ostdeutscher Kommunen.",
+      "zitat": "Wir werden die kommunalen Einnahmestrukturen verbessern, indem wir uns für einen höheren Anteil der Kommunen an der Umsatzsteuer einsetzen, einschließlich einer Reform der Gewerbesteuer zugunsten ostdeutscher Kommunen",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "9fbe61a65428070f"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Altschulden kommunaler Wohnungsunternehmen konsequent abbauen.",
+      "zitat": "Altschulden von kommunalen Wohnungsunternehmen konsequent abbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "5303faa8ad5fbe97"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Vor der Digitalisierung der Verwaltung Untersuchungen durchführen, überflüssige Aufgaben streichen und komplizierte Verfahren vereinfachen.",
+      "zitat": "Wir wollen Untersuchungen in allen Verwaltungsbereichen durchführen, bevor digitalisiert wird. Überflüssige Aufgaben werden gestrichen, komplizierte und widersprüchliche Verfahren vereinfacht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "b5d9cae24355c10a"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Planungs- und Genehmigungsverfahren verkürzen; Umwelt-, Arten- und Denkmalschutz auf das zwingend erforderliche Maß zurückführen.",
+      "zitat": "Planungs- und Genehmigungsverfahren werden wir weiter verkürzen und bürokratische Hürden abbauen. […] Auch angrenzende Rechtsbereiche wie Umwelt-, Arten- und Denkmalschutz werden wir konsequent auf das zwingend erforderliche Maß nach Bundes- und Europarecht zurückführen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "f589deda04837c53"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "bund",
+      "beschreibung": "Pendlerpauschale erhöhen.",
+      "zitat": "Wir erhöhen die Pendlerpauschale. So stärken wir unsere Leistungsträger im ländlichen Raum.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "8e3415e9cf598662"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Interkommunale Zusammenarbeit soll erleichtert und gefördert werden, wo sie Ressourcen bündelt.",
+      "zitat": "Interkommunale Zusammenarbeit wird erleichtert und gefördert, wo sie Ressourcen bündelt, Kosten senkt und Qualität sichert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "e9a33e2d60e3c313"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Attraktivität der Verwaltungen als Arbeitgeber erhöhen (Arbeitszeitmodelle, Führung, Förderung).",
+      "zitat": "Die Attraktivität der Verwaltungen als Arbeitgeber wollen wir durch flexible Arbeitszeitmodelle, kompetente und schlanke Führungsstrukturen sowie die frühzeitige Förderung von Leistungsträgern erhöhen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "82a4978120f9a163"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Gemeinsame Landeseinrichtung, die kommunale Verwaltungsarbeiten zentral für alle interessierten Kommunen erledigt.",
+      "zitat": "Wir bieten den Kommunen deshalb an, gemeinsam mit dem Land kommunale Dienstleistungen zu realisieren. Dafür soll eine gemeinsame Einrichtung geschaffen werden, in der diese Arbeiten zentral für alle Kommunen, die dies wollen, geleistet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "04b21e185ed8a216"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "bund",
+      "beschreibung": "Aufbewahrungsfrist für Buchungsbelege von acht auf fünf Jahre verkürzen.",
+      "zitat": "Die Aufbewahrungsfrist für Buchungsbelege im Handels- und Steuerrecht verkürzen wir einheitlich von acht auf fünf Jahre.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6803
+      ],
+      "pruefsumme": "9e91c3e1fec23d8a"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Ressortübergreifende Zusammenarbeit und Beteiligung aller betroffenen Fachämter bei jeder Quartiersentwicklung.",
+      "zitat": "Mit uns wird die ressortübergreifende Zusammenarbeit und die Beteiligung aller betroffenen Fachämter bei jeder Quartiersentwicklung von Anfang an verpflichtend.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "82fa6ba0da36f099"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Überzogene Bau-Auflagen abbauen; Mindeststandards bei Energie, Brand- und Gesundheitsschutz sowie Statik reduzieren.",
+      "zitat": "Wir werden überzogene Bau-Auflagen abbauen und auf sinnvolle Mindeststandards bei Gebäudeenergie, Brand- und Gesundheitsschutz sowie Statik reduzieren.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "54fb68cb2748def0"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Beim Bund für gesetzliche Fristen für Planungs- und Genehmigungsbehörden und eine Genehmigungsfiktion einsetzen.",
+      "zitat": "Wir werden uns daher gegenüber dem Bund für eine Reform des Verbandsklagerechts mit klarer Ausrichtung auf tatsächliche Betroffenheit einsetzen, ebenso wie für gesetzliche Fristen für Planungs- und Genehmigungsbehörden sowie für die Einführung einer verbindlichen Genehmigungsfiktion bei Fristüberschreitungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "8e6cc7e41952e1db"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Kommunen finanziell stärken: Aufgaben vollständig finanzieren und Finanzausgleich novellieren.",
+      "zitat": "Wir stehen dafür ein, dass Aufgabenübertragungen an die Kommunen zukünftig vollständig finanziert werden. […] Mit einer Novellierung des Finanzausgleichsgesetzes werden wir die kommunale Finanzausstattung strukturell und dauerhaft stärken.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "503d6cfb8f43e370"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Landesverwaltung durch konsequente Aufgabenkritik und Abbau von Doppelstrukturen effizienter machen.",
+      "zitat": "Im Mittelpunkt steht für uns der konsequente Abbau von Doppelstrukturen und unnötiger Bürokratie.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "a036b025c6b67b35"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Genehmigungs- und Entscheidungszeiten verkürzen, unter anderem durch Genehmigungsfiktionen.",
+      "zitat": "Genehmigungs- und Entscheidungszeiten in der [Land] Verwaltung werden wir spürbar verkürzen, unter anderem durch die konsequente Nutzung von Genehmigungsfiktionen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "1ba246b283e86503"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Mehrkosten und Steuerausfälle der Kommunen durch Bundesgesetze vollständig ausgleichen (Konnexität).",
+      "zitat": "Dass Steuerausfälle oder Mehrkosten des Landes und seiner Kommunen durch Bundesgesetze auch durch die Bundesebene vollständig ausgeglichen werden (Konnexitätsprinzip).",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "e9fe9c5d73cfec9e"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Umlagefähigkeit der Grundsteuer begrenzen und Mieterinnen und Mieter bei der Grundsteuer entlasten",
+      "zitat": "Mieterinnen und Mieter wollen wir bei der Grundsteuer entlasten. Die Umlagefähigkeit der Grundsteuer darf deshalb nicht so weit gehen, dass der Eigentümer sämtliche Lasten auf die Mietparteien umlegen darf.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "cdd3058efa36003f"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Einwohnerzahlen für Finanzzuweisungen stärker an den Melderegistern ausrichten.",
+      "zitat": "Darüber hinaus setzen wir uns dafür ein, dass die für Finanzzuweisungen und kommunale Lastenverteilung maßgeblichen Einwohnerzahlen künftig stärker an den Melderegistern ausgerichtet werden.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "5b33e9940a1afaec"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Klare rechtliche Rahmenbedingungen und weniger Bürokratie bei Genehmigungen für Agri-Photovoltaik und PV-Anlagen auf Dächern.",
+      "zitat": "Dafür fordern wir klare rechtliche Rahmenbedingungen und eine Reduzierung der Bürokratie bei Genehmigungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "779035a3b85022d1"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Landesseitige Berichts- und Dokumentationspflichten zu Lasten der Wirtschaft sollen grundsätzlich entfallen.",
+      "zitat": "Wir folgen dem Vorbild [Land] und werden zu einem Stichtag alle landesseitigen Berichts- und Dokumentationspflichten, die zu Lasten der Wirtschaft gehen, grundsätzlich abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "d49bdc59831cafc1"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Mischfinanzierungen abbauen und Geldflüsse vom Bund an Länder und Kommunen transparent machen.",
+      "zitat": "Mischfinanzierungen abbauen. Die Menschen müssen nachvollziehen können, wohin das Geld fließt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "cc8b84c38abaaf83"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Steuerfestsetzung vereinfachen, digitaler Datenaustausch und Ziel einer vollautomatisierten Veranlagung.",
+      "zitat": "Steuerfestsetzung vereinfachen. Wir treiben die Selbstveranlagung und den digitalen Datenaustausch mit der Finanzverwaltung voran. Unser Ziel ist eine vollautomatisierte Veranlagung.",
+      "ursachen_ids": [
+        6804
+      ],
+      "pruefsumme": "d71b07f4c1191521"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung und Brandschutzverordnung überarbeiten und Überregulierung beenden.",
+      "zitat": "Auch die Brandschutzverordnung und die Landesbauordnung werden wir überarbeiten und dabei Experten sach- und fachgerecht beteiligen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "5b906aa038f610f5"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Regulierungsmoratorium: nicht zwingend notwendige Berichts- und Dokumentationspflichten aussetzen und bestehende auf ein Minimum reduzieren.",
+      "zitat": "Wir werden: […] ein sofortiges Regulierungs- und Bürokratiemoratorium einführen. Nicht zwingend notwendige Berichts-und Dokumentationspflichten werden auf Landesebene ausgesetzt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "77f28e300f54f052"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Auch duale Studiengänge in der Verwaltung sollen stärker ausgebaut werden, um Fachkräfte zu gewinnen.",
+      "zitat": "Auch duale Studiengänge in der Verwaltung sollen stärker ausgebaut werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "e409c183a0d436d7"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung der Behörden und KI dort einsetzen, wo es sinnvoll ist, auch für Bauämter.",
+      "zitat": "Wir setzen auf Digitalisierung der Behörden und den intelligenten Einsatz von Künstlicher Intelligenz (KI) dort, wo es sinnvoll ist, und als Angebot an die Bürger.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "b49a961b0ab9c424"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Once-only-Garantie und Rechtsanspruch auf digitale Verwaltungsleistungen einführen.",
+      "zitat": "Wir fordern die Einführung einer Once-only-Garantie und eines Rechtsanspruchs auf digitale Verwaltungsleistungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "b21c618cd4b3c5af"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Absetzbarkeit von Betreuungskosten erhöhen.",
+      "zitat": "Zudem erhöhen wir die steuerliche Absetzbarkeit von Betreuungskosten.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "e2565ee363354062"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "bund",
+      "beschreibung": "Effizienz stärker in den Mittelpunkt finanzieller Förderung stellen",
+      "zitat": "Die Effizienz steht zukünftig stärker im Mittelpunkt einer finanziellen Förderung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6805
+      ],
+      "pruefsumme": "31d8dbdd12d421b2"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Bau- und Vergabeverfahren für Dienststellen der Polizei und Feuerwehr beschleunigen.",
+      "zitat": "Deshalb setzen wir auf eine prioritäre Sanierung und den Neubau von Dienststellen und Trainingszentren, beschleunigen Bau- und Vergabeverfahren und schaffen eine verlässliche, langfristige Investitionsplanung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "d03d78e4f27d551f"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Keine neuen belastenden Bau- und Verwaltungsauflagen erlassen.",
+      "zitat": "Außerdem sollen zukünftig keine neuen belastenden Bau- und Verwaltungsauflagen erlassen werden.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "aa91f4f836305f62"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Einen Schuldenschnitt für kommunale Schulden auf Bundesebene.",
+      "zitat": "Wir setzen uns ein für: […] einen Schuldenschnitt auf Bundesebene für mehr „Beinfreiheit“ in den Kommunen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "68422caed5448996"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "bund",
+      "beschreibung": "Subventionsprogramme künftig zeitlich befristen, degressiv gestalten und extern evaluieren.",
+      "zitat": "Bestehende und neue Subventionsprogramme müssen künftig konsequent zeitlich befristet, degressiv ausgestaltet und extern evaluiert werden.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "2c46f4bb9c90a421"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Grundsteuerrecht mit der Grundstücksfläche im Mittelpunkt schaffen und Belastungsverschiebungen abmildern.",
+      "zitat": "Starke Belastungsverschiebungen wollen wir abmildern. Wir fordern ein einfaches und gerechtes Grundsteuerrecht, das die Grundstücksfläche in den Mittelpunkt stellt. Das komplizierte dreistufige Verfahren verschiedener Behörden mit sachfremden Bewertungsmaßstäben wollen wir ersetzen.",
+      "ursachen_ids": [
+        6801
+      ],
+      "pruefsumme": "20d3159e630aa23a"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "bund",
+      "beschreibung": "Überstundenzuschläge bei Vollzeitarbeit steuerfrei stellen.",
+      "zitat": "Wir stellen Überstundenzuschläge bei Vollzeitarbeit steuerfrei.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "86a6ad3b01c9af2c"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "bund",
+      "beschreibung": "Keine neuen Baustandards ohne Mehrwert; Digitalisierung und schnellere Bau- und Baugenehmigungsverfahren.",
+      "zitat": "Mit uns gibt es keine neuen Standards, die Baukosten ohne nennenswerten Mehrwert erhöhen. Planungs- und Nebenkosten senken wir durch Digitalisierung und Beschleunigung von Bauleit- und Baugenehmigungsverfahren.",
+      "ursachen_ids": [
+        6807
+      ],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "d2a9943407d6e4f8"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "bund",
+      "beschreibung": "Klima- und umweltschädliche Subventionen schrittweise abbauen",
+      "zitat": "Derzeit subventioniert der Staat klima- und umweltschädliches Verhalten. Das werden wir schrittweise abbauen",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "930ffbd459acdb6c"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Ständige Grundfinanzierung des Landes für Investitionen in die Daseinsvorsorge, auch für verschuldete Kommunen.",
+      "zitat": "Daher muss das Land eine ständige Grundfinanzierung für Investitionen in die Daseinsvorsorge mit dem Ziel gleichwertiger Lebensverhältnisse in [Land] vorhalten. Dies gilt auch für verschuldete Kommunen und solcher in Haushaltskonsolidierung.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "70d366e2db26a21d"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "bund",
+      "beschreibung": "Beschaffungswesen der Bundeswehr neu aufstellen und die Prozesse straffen.",
+      "zitat": "Mehr Geschwindigkeit bei Material und Ausrüstung. Wir stellen das Beschaffungswesen neu auf und straffen die Prozesse spürbar.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "c054375c17785089"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Neue Aufgaben sollen Kommunen nur übertragen werden, wenn sie vollständig finanziert sind.",
+      "zitat": "Neue Aufgaben dürfen Kommunen nur übertragen werden, wenn sie vollständig finanziert sind. Das Prinzip „Wer bestellt, bezahlt“ gilt uneingeschränkt.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "6b62112d08c680ac"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Vereinheitlichung von Formularen und Verfahren, um den Aufwand für Verwaltungen zu verringern.",
+      "zitat": "Vereinheitlichung von Formularen und Verfahren, um Aufwand für Bürger, Unternehmen und Verwaltungen zu reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "5ae40fb9c1e1f2fd"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Bundesratsinitiative zur Wiedereinführung der Vermögenssteuer; die Einnahmen sollen Städten und Gemeinden zugutekommen.",
+      "zitat": "Eine Bundesratsinitiative zur Wiedereinführung der Vermögenssteuer – Große Vermögen müssen endlich wieder ihren gerechten Beitrag zur Finanzierung öffentlicher Aufgaben leisten. […] Geld, das unseren Städten, Gemeinden und der sozialen Infrastruktur zugutekommt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "d4fc40b495f9894b"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Überflüssige Bauvorschriften abschaffen und eine landesweite Regelung statt eines Flickenteppichs schaffen.",
+      "zitat": "Auch der Bauturbo zündet nicht, weil die Kommunen zusätzliche Einschränkungen vornehmen. Wir brauchen deshalb eine landesweite Regelung statt eines Flickenteppichs. Wir werden überflüssige Bauvorschriften abschaffen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "37f843cd697ceb57"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Zuschläge für Mehrarbeit über die tarifliche Vollzeit hinaus steuerfrei stellen",
+      "zitat": "Damit sich Mehrarbeit auszahlt, werden Zuschläge für Mehrarbeit, die über die tariflich vereinbarte Vollzeitarbeit hinausgehen, steuerfrei gestellt.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "88ab93ae419672a7"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "bund",
+      "beschreibung": "Ehegattensplitting durch eine Individualbesteuerung ersetzen.",
+      "zitat": "Das Ehegattensplitting wollen wir durch eine Individualbesteuerung ersetzen",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "0e80196ef1bccadf"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Personelle und finanzielle Ressourcen der Planungsämter auf wohnungsreiche Gebiete konzentrieren.",
+      "zitat": "Wir werden die personellen und finanziellen Ressourcen der Planungsämter auf Gebiete und Areale fokussieren, deren Planumsetzung viele Wohnungsneubauten verspricht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "056502d133b211d3"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Pauschale Zuweisungen an Kommunen erhöhen, etwa Infrastrukturpauschale und Regionalbudgets.",
+      "zitat": "Eine Erhöhung der pauschalen Zuweisungen an Kommunen, z. B. der Infrastrukturpauschale oder der Regionalbudgets.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "f469734557de2c3f"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Mindestabstände für Solaranlagen auf Dächern abschaffen; Bau von Solaranlagen erleichtern.",
+      "zitat": "…Mindestabstände für Photovoltaik-(PV-)Anlagen auf Dächern abschaffen. Den Bau von Solaranlagen an sowie die Begrünung von Fassaden von Wohn- und Gewerbegebäuden wollen wir erleichtern.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "9fcdd71899004ca0"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "bund",
+      "beschreibung": "Kosten der Zuwanderung als eigene Position im Bundeshaushalt ausweisen.",
+      "zitat": "Wir fordern eine differenzierte und transparente Aufstellung in der Weise, dass die Kosten der Zuwanderung im Bundeshaushalt als eigene Position ausgewiesen werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6805
+      ],
+      "pruefsumme": "74d56e6e54566289"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "bund",
+      "beschreibung": "Einkommensteuer mit wenigen Stufen vereinfachen; im Gegenzug Abschreibungsmöglichkeiten für Steuersparmodelle abbauen.",
+      "zitat": "[Partei] wird das Steuerrecht durch einen geänderten Einkommensteuertarif mit wenigen Stufen vereinfachen. Die Steuersätze werden wir senken, im Gegenzug ebenso die Abschreibungsmöglichkeiten für „Steuersparmodelle”.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "c3e4d4b152e07e81"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Grundsatz „Wer bestellt, bezahlt“ konsequent durchsetzen: Aufgaben nur mit Finanzierung übertragen.",
+      "zitat": "Das Prinzip „Wer bestellt, bezahlt“ muss konsequent durchgesetzt werden.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "20df1340524701f2"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Kommunen über den Finanzausgleich statt über kleinteilige Förderprogramme mit Investitionsmitteln ausstatten.",
+      "zitat": "Wir werden: […] Kommunen stärker entlasten, indem Investitionsmittel über den kommunalen Finanzausgleich ohne kleinteilige Förderprogramme ausgereicht werden.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "e58ebab8ce0e379f"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Kommunen globale Minderausgaben bis 1,5 Prozent als Haushaltstechnik ermöglichen.",
+      "zitat": "Zusätzlich sollen den Kommunen globale Minderausgaben bis zu 1,5 Prozent als Haushaltstechnik ermöglicht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "82ad9b1f21c3107a"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Übertriebene bauliche Standards auf ein sinnvolles Maß zurückführen",
+      "zitat": "Übertriebene Anforderungen an bauliche Standards werden wir auf ein sinnvolles Maß zurückführen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "29ee3d7d580229d8"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Berichtsmoratorium: Berichtspflichten neu begründen und befristen",
+      "zitat": "Wir greifen diese Sorge auf und werden ein umfassendes Berichtsmoratorium in Angriff nehmen. Jede Berichtspflicht wird zukünftig einer erneuten Begründung bedürfen und zeitlich befristet sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "05552e6196f0a9e7"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Bürokratie und unsinnige Bauvorschriften für Handwerker und Bauunternehmen abbauen.",
+      "zitat": "[…] sowie den Abbau von Bürokratie und unsinnigen Bauvorschriften für Handwerker und Bauunternehmen massiv vorantreiben.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "c940f12adfa56d2b"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Lösung der kommunalen Altschulden und systematische Verbesserung der Kommunalfinanzen",
+      "zitat": "Es bedarf endlich einer Lösung des spezifischen Problems der kommunalen Altschulden. […] Wir wollen eine systematische Verbesserung der Kommunalfinanzen erreichen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "4e0e5263eac87669"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "bund",
+      "beschreibung": "Prüfung der staatlichen Förderung von Organisationen, um aus Sicht des Programms unnötige oder weltanschaulich begründete Ausgaben einzusparen.",
+      "zitat": "Im Rahmen der Haushaltskonsolidierung fordern wir eine detaillierte Prüfung dieser Organisationen und deren Projekte, mit dem Ziel, unnötige und ideologiebasierte Ausgaben einzusparen.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "33dd2c6912c323f6"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "bund",
+      "beschreibung": "Altschuldenfonds von Bund und Ländern einrichten",
+      "zitat": "Um ihnen wieder eine Perspektive zu geben, setzen wir uns für einen von Bund und Ländern finanzierten Altschuldenfonds ein.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "98eaeec3374d559f"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung aller behördlichen Zugänge, analoge Strukturen werden ersetzt.",
+      "zitat": "Die Digitalisierung aller behördlichen Zugänge erleichtert Bürgern und Unternehmen den Kontakt mit der Verwaltung und ersetzt kostenintensive analoge Strukturen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "2a5ed81b48d850f8"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Verkürzung der Planfeststellungsverfahren durch Straffung der Verwaltung.",
+      "zitat": "Ebenso werden wir durch Straffung der Verwaltung für eine drastische Verkürzung der Planfeststellungsverfahren sorgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "d5a0d2d0f4cf2b3e"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Interkommunale Zusammenarbeit ausbauen, etwa im Personalbereich.",
+      "zitat": "Wir werden erweiterte Formen der interkommunalen Zusammenarbeit unterstützen, etwa im Personalbereich oder bei IT-Sicherheitsaufgaben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "6f94e9145795d7b8"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Klare und verlässliche Bearbeitungsfristen in Verwaltungen und bei Förderprogrammen.",
+      "zitat": "Klare und verlässliche Bearbeitungsfristen in Verwaltungen und bei Förderprogrammen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "3618092b82666297"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Grundsteuer soll nicht mehr auf die Miete umgelegt werden können (Forderung an den Bund)",
+      "zitat": "Die Grundsteuer soll nicht mehr auf die Miete umgelegt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "89332760e9afc603"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Interkommunale Lösungen und digitale Plattformen für Verwaltungen vor Ort",
+      "zitat": "Durch interkommunale Lösungen und digitale Plattformen beschleunigen wir Vergabeverfahren und schaffen praxisnahe […] Entlastung. Standardisierung spart Kosten, verbessert den Service und entlastet die Verwaltungen vor Ort.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "0b925d3fae8cde3b"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Weiterentwicklung der Gewerbesteuer zur Gemeindewirtschaftssteuer auf Bundesebene, mit Freibetrag für Kleinselbstständige.",
+      "zitat": "Wir setzen uns ein für: […] die Einführung einer Gemeindewirtschaftssteuer auf Bundesebene,",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "2c781828962ccd3a"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Schneller-Bauen-Gesetz in Anlehnung an kostengünstigere Bauweisen weiterentwickeln.",
+      "zitat": "Das [Land] Schneller-Bauen-Gesetz entwickeln wir weiter in Anlehnung an kostengünstigere Bauweisen wie zum Beispiel den „[Land] Standard“.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "8a151b77be5c530b"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Bund-Initiative über den Bundesrat für eine vollständige Abschaffung der Grundsteuer, mit Ausgleich für die Kommunen.",
+      "zitat": "Zur dauerhaften Entlastung von Eigentümern und Mietern fordern wir, dass sich das Land [Land] im Bundesrat für eine vollständige Abschaffung der Grundsteuer und einen Ausgleich des finanziellen Ausfalls bei den Kommunen durch den Bund einsetzt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "c9babeb04154a76b"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Genehmigungsfiktion einführen: Hat die Verwaltung nach Ablauf der Frist nicht entschieden, gilt die Genehmigung als erteilt.",
+      "zitat": "Alle geeigneten Verfahren wollen wir durch sogenannte Genehmigungsfiktionen beschleunigen. Hat die Verwaltung nach Ablauf der Frist keinen Bescheid erteilt, gilt die Genehmigung automatisch als erteilt.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "8b759a54e44899d5"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht auf Bundesebene abschaffen",
+      "zitat": "Zugleich wollen wir auf Bundesebene das diesbezügliche Verbandsklagerecht abschaffen, um oft rein ideologisch motivierte Investitionsblockaden zukünftig auszuschließen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "d095468ffa559b33"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Präventive Kommunalaufsicht, die schon vor finanziellen Notlagen beratend unterstützt.",
+      "zitat": "Wir werden: […] eine präventive Kommunalaufsicht einfordern, die nicht erst bei finanziellen Notlagen aktiv wird, sondern beratend unterstützt und Auswege aufzeigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "c61d9948028d547f"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung weiterentwickeln mit weniger Bürokratie und mehr Spielräumen für bezahlbares Bauen.",
+      "zitat": "Die Landesbauordnung weiterentwickeln – weniger Bürokratie, mehr Nachhaltigkeit, mehr Spielräume für bezahlbares Bauen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "9665218c91700c8b"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Kommunalen Finanzausgleich weiterentwickeln, Finanzschwäche ausgleichen",
+      "zitat": "Wir sichern eine verlässliche und faire kommunale Finanzausstattung und entwickeln den kommunalen Finanzausgleich weiter. Ab 2027 setzen wir die Ergebnisse des durch uns initiierten Gutachtens zur gerechten Verteilung der Mittel auf die kommunalen Ebenen in einem neuen Finanzausgleichsgesetz um.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "60b8aa9361bc0bcc"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsprozesse für Wärmenetze optimieren",
+      "zitat": "Genehmigungsprozesse optimieren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "5aee4364cc6754bc"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Standardisiertes [Land] Mehrfamilienhaus mit vereinfachten, zügigen Genehmigungen; Typengenehmigungen aus anderen Ländern anerkennen.",
+      "zitat": "Durch klare Typenbauweisen und serielle Fertigung werden wir Baukosten senken und Planungs- und Genehmigungsprozesse erheblich beschleunigen. […] Typengenehmigungen aus anderen Bundesländern sind direkt anzuerkennen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "9296c5cb81b25207"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Sofortabschreibungsgrenze für geringwertige Wirtschaftsgüter erhöhen und die Sammelabschreibung erweitern.",
+      "zitat": "Wir erhöhen die Sofortabschreibungsgrenze für geringwertige Wirtschaftsgüter und erweitern die Sammelabschreibung für Wirtschaftsgüter, deren Wert über der Sofortabschreibungsgrenze liegt.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "2ab8d5adae5eeb98"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Personalmangel in den Bezirken beseitigen und Prozesse digitalisieren, um Planung und Bau zu beschleunigen.",
+      "zitat": "Planung und Bau von Wohnraum und dazugehörigen Infrastrukturen beschleunigen wir, indem wir den Personalmangel in den Bezirken beseitigen, Prozesse digitalisieren […]",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "09ff79611c491fc9"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Zuschläge für Überstunden bei Vollzeitarbeit von der Lohnsteuer befreien.",
+      "zitat": "Um zusätzliche Arbeitsanreize zu schaffen, wollen wir Zuschläge für Überstunden bei Vollzeitarbeit von der Lohnsteuer befreien.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "d5114d460ad13216"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Bezirke mit eigenen Einnahmequellen und eigenem Klagerecht stärken.",
+      "zitat": "Darüber hinaus setzten wir uns für eine Stärkung der Rechtsstellung der Bezirke etwa durch eigene Einnahmequellen und ein eigenes Klagerecht ein.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "6ed7a0cc7baed44a"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "bund",
+      "beschreibung": "Kosten, die Bund oder Länder verursachen, sollen auch von dort finanziert werden.",
+      "zitat": "Kosten, die von Bund oder Ländern verursacht werden, müssen auch von dort finanziert werden («Konnexität»)",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "766867c8c4720174"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Genehmigungsverfahren für Clubs vereinfachen.",
+      "zitat": "Auf Landesebene wollen wir eine Spielstättenförderung einführen, […] und Genehmigungsverfahren vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "ce1a03f61b8f33b0"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Vereinfachte Baustandards wie den Gebäudetyp E weiterentwickeln",
+      "zitat": "Vereinfachte Baustandards wie der Gebäudetyp E müssen weiterentwickelt werden.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "821a407a61f9395d"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Artenschutzgutachten mit festen, kurzen Fristen; Langfristbeobachtungen nur bei Großbauten.",
+      "zitat": "Im Naturschutz wollen wir die Erbringung erforderlicher Artenschutzgutachten mit festen, kurzen Fristen versehen, um Baumaßnahmen nicht zu lange aufzuhalten. Langfristbeobachtungen soll es nur bei Großbauten geben.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "7a52ac9f649f0e73"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "bund",
+      "beschreibung": "Kassensturz zu Beginn der Wahlperiode: alle Ausgaben, insbesondere Subventionen, hinterfragen; wirkungslose Ausgaben entfallen lassen.",
+      "zitat": "Unmittelbar zu Beginn der neuen Wahlperiode machen wir einen ehrlichen Kassensturz und hinterfragen alle Ausgaben, insbesondere die Subventionen. […] Ausgaben, die ihr Ziel verfehlen, müssen entfallen.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "ae173dad19c853ea"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Genehmigungsverfahren verstärkt in Anzeigeverfahren umwandeln.",
+      "zitat": "Wir wollen Genehmigungsverfahren verstärkt in Anzeigeverfahren umwandeln.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "c3a30197a591cd7d"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Typenbaugenehmigung für gleichartige bauliche Anlagen an mehreren Stellen.",
+      "zitat": "Mit der Einführung einer Typenbaugenehmigung wird eine Verwaltungsvereinfachung für bauliche Anlagen geschaffen, die in derselben Ausführung an mehreren Stellen errichtet werden können.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "4772ae95cec7956f"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Kommunen stärker an Einkommen- und Umsatzsteuer beteiligen; Gewerbesteuer als kommunale Einnahmequelle sichern.",
+      "zitat": "Gleichzeitig setzen wir uns dafür ein, die Einnahmebasis der Kommunen strukturell zu stärken. Kommunen müssen stärker an der Einkommensteuer und Umsatzsteuer beteiligt werden, zugleich muss die Gewerbesteuer als zentrale kommunale Einnahmequelle gesichert und weiterentwickelt werden.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "06efe839cb07fba8"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Bundesreform der Bodenrichtwert-Ermittlung, um die Bodenrichtwerte zu senken und ihre Steigerung zu begrenzen.",
+      "zitat": "Wir setzen uns im Bund dafür ein, die bislang stark von Immobilienmarktinteressen bestimmte Bodenrichtwert- und Verkehrswertermittlung zu reformieren, um die Bodenrichtwerte zu senken und ihre Steigerung zu begrenzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "d7819b041652c621"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "bund",
+      "beschreibung": "Dienstwagenprivileg so reformieren, dass es Anreize für klimaneutrale Mobilität setzt",
+      "zitat": "Als ersten Schritt werden wir das Dienstwagenprivileg so reformieren, damit es Anreize für klimaneutrale Mobilität setzt",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6805
+      ],
+      "pruefsumme": "f3c6db72f0bebbed"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Eigenes Vergabegesetz [Land] aufgeben.",
+      "zitat": "Der [Land] Sonderweg eines eigenen Vergabegesetzes ist aufzugeben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "161951b85e5b3b0b"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Planungs- und Bauverfahren beschleunigen: schlankere Bebauungsplanverfahren, schneller zugelassene standardisierte Gebäudetypen und serielle Bauweisen.",
+      "zitat": "Dafür beschleunigen wir Planungs- und Bauverfahren durch schlankere Bebauungsplanverfahren […]. Standardisierte Gebäudetypen und serielle Bauweisen sollen einfacher und schneller zugelassen werden.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "829b4e918709e0ee"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Bund soll die Aufgaben finanzieren, die er den Ländern vorgibt (Konnexität, Forderung an den Bund)",
+      "zitat": "Gemeinsam mit anderen Ländern setzen wir uns dafür ein, dass der Bund seine finanzielle Verantwortung umfassender wahrnimmt. Das Konnexitätsprinzip muss gelten: Wer Aufgaben bestellt, finanziert sie vollständig.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "89b7f69d0c60d44c"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Entbehrliche Gesetze und Verordnungen zur Streichung anmelden, Bürokratieabbau über einen Sonderausschuss.",
+      "zitat": "Die Verwaltung ist aufgefordert, entbehrliche Gesetze und Verordnungen zur Streichung anzumelden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "8148f36474b7355b"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Gute Arbeitsbedingungen und Qualifizierung für Verwaltungsbeschäftigte.",
+      "zitat": "Gute Arbeitsbedingungen und Qualifizierung für Verwaltungsbeschäftigte als Voraussetzung für bürgernahes Verwaltungshandeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "8dcd5991677aaf9d"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "bund",
+      "beschreibung": "Maßnahmen evaluieren und zurücknehmen, was nicht wirksam ist (Fehlerkultur).",
+      "zitat": "Mit einer neuen Fehlerkultur evaluieren wir beschlossene Maßnahmen, nehmen zurück, was nicht effektiv ist, und passen die Maßnahmen kontinuierlich an.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "9d4065f691754acb"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Gemeinsames Vorgehen mit [Land] beim Gewerbesteuerhebesatz",
+      "zitat": "Wir wollen ein gemeinsames Vorgehen beim Gewerbesteuerhebesatz, einheitliche Tariftreueregelungen und Local-Content-Regeln sowie eine gemeinsame Standortpolitik mit [Land].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "ea76b95a53497a92"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Planungs- und Bauprozesse für zentrale Straßen- und Schienenprojekte sollen gestrafft werden.",
+      "zitat": "Planungs- und Bauprozesse wollen wir straffen, ohne Bürgerbeteiligung auszuschließen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "e7f8dd7bcee49410"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Kommunen mehr Pauschalzahlungen für die Mittelverwendung geben",
+      "zitat": "Dazu gehört eine Vereinfachung von Förderverfahren, die Stärkung der Mittelverwendung durch mehr Pauschalzahlungen",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "8fd7c5522d832674"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Urbane Luftmobilität planungsrechtlich vorbereiten.",
+      "zitat": "Urbane Luftmobilität planungsrechtlich vorzubereiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "b620bef6e3c546ad"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Gemeindefinanzreform mit voller Anrechnung der Finanzkraft im Länderfinanzausgleich und Altschuldenfonds für Kommunen.",
+      "zitat": "Um die Kommunen zu unterstützen, brauchen wir eine Gemeindefinanzreform, die 100-prozentige Anrechnung der kommunalen Finanzkraft im Länderfinanzausgleich und einen Altschuldenfonds für überschuldete Kommunen",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "ef0a2d36bc8d807f"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Digitale Systeme und Services sollen vom Land zentral entwickelt werden, um Kommunen bei der Umsetzung zu entlasten.",
+      "zitat": "Digitale Systeme und Services sollen vom Land nach dem Once-Only-Principle idealerweise zentral entwickelt und bereitgestellt werden, um Kommunen bei der Umsetzung zu entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "14fa3d2e20a719a9"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Zeitliche Begrenzung für Planungs- und Genehmigungsverfahren",
+      "zitat": "Planung und Genehmigungsprozesse werden wir wirksam beschleunigen, Gesetze überprüfen und eine zeitliche Begrenzung für die Bearbeitung einführen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "47bd44be283fa36b"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Konnexitätsprinzip: Kommunen werden die Kosten neuer Pflichten oder Standards vollständig ausgeglichen.",
+      "zitat": "Wer Aufgaben bestellt, muss sie auch bezahlen. Das ist das Konnexitätsprinzip, und wir nehmen es ernst. Überträgt das Land oder der Bund den Kommunen neue Pflichten oder höhere Standards, gleicht es die entstehenden Kosten vollständig aus.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "db99c9bb6ae7ccc0"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Bezirken mehr Personal und Mittel für die Erstellung von Bebauungsplänen geben.",
+      "zitat": "Den Bezirken werden mehr Personal und finanzielle Ressourcen für die Erstellung von Bebauungsplänen zur Verfügung gestellt.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "286e29bc9320abd3"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Finanzausgleichsgesetz reformieren: Finanzausgleichsmasse anheben und automatischen Konnexitätsausgleich verankern.",
+      "zitat": "Die Finanzausgleichsmasse wird über das geltende Mindestniveau hinaus angehoben und stärker als bisher über allgemeine Schlüsselzuweisungen statt über kleinteilige Fördertöpfe verteilt. Dabei verankern wir einen automatischen Konnexitätsausgleich, der neue oder erweiterte Aufgaben der Kommunen vollständig und dauerhaft kompensiert.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "a79f022d9bb0957f"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "land",
+      "beschreibung": "Gewinnung und Bindung von Fachkräften in der Landesverwaltung weiter verbessern.",
+      "zitat": "Der mit dem Personalentwicklungsprogramm 2030 eingeschlagene Weg zur besseren Gewinnung und Bindung von Fachkräften wird von uns konsequent fortgeführt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "ead32ef892c2651a"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsfiktion einführen: Anträge gelten als genehmigt, wenn die Behörde nicht fristgerecht reagiert",
+      "zitat": "Wir führen eine Genehmigungsfiktion ein, bei der Anträge automatisch genehmigt sind, wenn die Behörde nicht innerhalb einer gesetzten Frist reagiert.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "d200c0e5db179ea9"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Bund soll bei übertragenen Aufgaben die vollständigen Kosten übernehmen; dafür sollen klare gesetzliche Vorgaben gelten.",
+      "zitat": "Um [Land] Handlungsfähigkeit wieder herzustellen, fordern wir klare gesetzliche Vorgaben zur vollständigen Kostenübernahme bei Aufgabenübertragungen durch den Bund.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "56470fa26ffc23fd"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "bund",
+      "beschreibung": "Arbeitnehmerpauschbetrag auf mindestens 1.500 Euro anheben",
+      "zitat": "Um die Erwerbstätigen bürokratisch und finanziell zu entlasten, werden wir die Arbeitnehmerpauschbeträge in der Einkommensteuererklärung anheben. Wir wollen eine Anhebung auf mindestens 1.500 Euro.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "6c0e9868e31d7fd8"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Wirtschaftsbezogene Genehmigungen beschleunigen: klare Zuständigkeiten, verbindliche Zeitpläne, weniger Doppelprüfungen",
+      "zitat": "Wirtschaftsbezogene Planungs - und Genehmigungsprozesse werden wir deshalb auch mit Hilfe der Digitalisierung deutlich beschleunigen. Dem dienen klare Zuständigkeiten, verbindliche Zeitpläne, Vermeidung von Doppelprüfungen, standardisierte Unterlagen und transparente Verfahrensstände.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "8ae5325754c05ff6"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Klimafonds für Kommunen bis 300.000 Euro, auch wo eine angespannte Haushaltslage Eigenmittel verhindert.",
+      "zitat": "Damit gute Projekte nicht am fehlenden Startkapital scheitern, richten wir einen Klimafonds ein. Kommunen sollen daraus bis zu 300.000 Euro für Machbarkeitsstudien, Wärmeplanung oder Effizienzmaßnahmen erhalten können. Besonders dort, wo klassische Förderprogramme noch nicht greifen oder eine angespannte Haushaltslage die Aufbringung von Eigenmitteln verhindert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "e5d433d8a179a0f8"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Musterbauten sollen mit Genehmigungsfiktion ermöglicht werden; Planungs- und Genehmigungsverfahren sollen beschleunigt werden.",
+      "zitat": "Planungs- und Genehmigungsverfahren werden beschleunigt. […] Musterbauten mit Genehmigungsfiktion ermöglicht.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "eda5ab82fd88c72a"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Planungs- und Genehmigungsverfahren beschleunigen und überflüssige Vorschriften im Verwaltungsalltag beseitigen.",
+      "zitat": "Planungs- und Genehmigungsverfahren für Schulen, Kitas, Feuerwehr, Straßen, Verwaltungsgebäude und digitale Infrastruktur werden beschleunigt. Überflüssige Vorschriften im Verwaltungsalltag werden wir beseitigen",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "8d9763022c85edfb"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Kommunen bei Altschulden und Projektbürokratie entlasten.",
+      "zitat": "Kommunen bei Projektbürokratie und Altschulden entlasten.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "8df224c9dd9e7496"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "bund",
+      "beschreibung": "Steuerverschwendung vermeiden, sinnlose Ausgaben abbauen und Prestigeprojekte im Ausland beenden.",
+      "zitat": "Deshalb fordern wir, Steuerverschwendung zu vermeiden. […] sowie die Beendigung der Finanzierung von überflüssigen Prestigeprojekten, insbesondere im Ausland.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "eee1294268541a50"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "bund",
+      "beschreibung": "Auskömmlichere Finanzierung der Kommunen und den Deutschlandfonds für Investitionen nutzen",
+      "zitat": "Durch eine auskömmlichere Finanzierung der Kommunen und den Deutschlandfonds geben wir Kommunen endlich die Möglichkeit, diese dringend notwendigen Investitionen zu finanzieren.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "a24d556e9749375b"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "bund",
+      "beschreibung": "Betreuungskosten und haushaltsnahe Dienstleistungen umfangreicher von der Steuer absetzbar machen",
+      "zitat": "Betreuungskosten sowie Kosten für Haushaltshilfen und haushaltsnahe Dienstleistungen sollten umfangreicher von der Steuer absetzbar sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6803
+      ],
+      "pruefsumme": "cbb81ec6163757c0"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "bund",
+      "beschreibung": "Zentrales Online-Portal für alle behördlichen Dienstleistungen mit Einmaleingabe der Daten.",
+      "zitat": "Mit einem zentralen Online-Portal für Bürger und Unternehmen als „ One-Stop-Shop“ für alle behördlichen Dienstleistungen, in dem Daten nur einmal eingegeben werden müssen („Once-Only-Prinzip“) wollen wir das Leben für die Menschen vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "0e71069ed292bdec"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Vollständige Entschuldung der Kommunen durch Bund und Land.",
+      "zitat": "Notwendig ist daher eine vollständige Entschuldung der Kommunen durch Bund und Land […]",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "1ecf4b8104241b11"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "bund",
+      "beschreibung": "Neue Gesetze und bestehende Gesetze auf Wirksamkeit und Praxistauglichkeit testen und überprüfen",
+      "zitat": "Wir werden alle neuen Gesetze und größeren Novellierungen vor Verabschiedung auf Wirksamkeit, Bürgernähe, Praxistauglichkeit und Digitaltauglichkeit testen und bestehende Gesetze schrittweise entsprechend überprüfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6805
+      ],
+      "pruefsumme": "009d6768087d08b2"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsverfahren beschleunigen und überflüssige Umweltgutachten abschaffen.",
+      "zitat": "Wir beschleunigen Genehmigungsverfahren, schaffen überflüssige Umweltgutachten ab und geben dem Wohnungsbau Vorrang.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "f87e7d11083131d1"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Entscheidungsfristen für zentrale Genehmigungen und Online-Verfolgung der Verfahren.",
+      "zitat": "Wer investiert, braucht Fristen, Verlässlichkeit und digitale Nachvollziehbarkeit. Für zentrale Genehmigungen gelten verbindliche Entscheidungsfristen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "ae932d75eaa2c69f"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Moratorium für neue Bauvorschriften und Entschlackung der Normen.",
+      "zitat": "Ein Moratorium für immer neue Bauvorschriften und eine Entschlackung der Normen ist ebenso notwendig wie Typengenehmigungen für serielles und modulares Bauen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "2b4deb02ec3cdd73"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "bund",
+      "beschreibung": "Erneuerbare Anlagen müssen ihren wirtschaftlichen Nutzen ohne Vorrangeinspeisung und Subventionen nachweisen.",
+      "zitat": "Zukünftig müssen Anlagen zur Erzeugung „Erneuerbarer Energien“ ihre uneingeschränkte Umweltverträglichkeit sowie ihren ökonomischen Nutzen durch den Verzicht auf Vorrangeinspeisung und Subvention nachweisen.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "aa1baaee5649eb02"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Initiativen für kostengünstigen Neubau nach dem [Land]-Standard unterstützen.",
+      "zitat": "Initiativen und Lösungen für kostengünstigen Neubau im Sinne des [Land]-Standards unterstützen wir.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "ab3b520d06615a8e"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Hebesatzerhöhungen von Kommunen ohne strukturelle Haushaltskonsolidierung vermeiden.",
+      "zitat": "Unternehmen brauchen Planungssicherheit und internationale Wettbewerbsfähigkeit. Dazu gehören: […] die Vermeidung reflexartiger Hebesatzerhöhungen von Kommunen ohne strukturelle Konsolidierung ihrer Haushalte.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "4fa02b3f0d27f607"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Wo möglich, Genehmigungsverfahren durch einfache Anzeigen ersetzen.",
+      "zitat": "Wo möglich, ersetzen wir Genehmigungsverfahren durch einfache Anzeigen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "8fe37f0c28078dfd"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "bund",
+      "beschreibung": "Bund-Kommunen-Aufgaben: Wer eine Leistung veranlasst, muss für ihre Finanzierung aufkommen (Konnexität).",
+      "zitat": "Wer bestellt, bezahlt. Wir orientieren uns am Grundsatz der Konnexität. Für uns ist klar: Wer eine Leistung veranlasst oder ausweitet, muss für ihre Finanzierung aufkommen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "ea6893104bcaa891"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Bau-Beschleunigungsgesetz mit klaren Fristen und Standardverfahren für Genehmigungen.",
+      "zitat": "Bauen muss schneller, einfacher und günstiger werden – ohne Abstriche bei Qualität und Sicherheit. [Partei] unterstützt daher ein Bau-Beschleunigungsgesetz mit klaren Fristen und Standardverfahren […]",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "56e72e4af730d4be"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Landesrechtliche Vorgaben über Bundes- und EU-Standards hinaus deutlich zurückfahren.",
+      "zitat": "Landesrechtliche Vorgaben, die über Bundes- oder EU-Standards hinausgehen und zusätzliche Bürokratie verursachen, werden wir deutlich zurückfahren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "b8377095e8da6d94"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Einfach-Bauen-Gesetz umsetzen und mit dem Standard Gebäudetyp E Bauvorschriften vereinfachen",
+      "zitat": "Dazu setzen wir das Einfach-Bauen-Gesetz konsequent um und entwickeln es bedarfsgerecht weiter. Zudem werden wir verstärkt Projekte in Modulbauweise und nach dem neuen Standard „Gebäudetyp E” anschieben.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "e1a01a3edb62b037"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "bund",
+      "beschreibung": "Mehr Raum für fachliche Exzellenz im öffentlichen Dienst, besonders in technischen Disziplinen.",
+      "zitat": "Wir wollen mehr Raum für fachliche Exzellenz schaffen, besonders in technischen Disziplinen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "afba0c89be00a152"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Digitales Konnexitätsprinzip: Wer digitale Aufgaben bestellt, zahlt auch dafür.",
+      "zitat": "Neu eingeführt wird ein „digitales Konnexitätsprinzip“, um sicherzustellen, dass auch bei der Zuweisung digitaler Aufgaben derjenige zahlt, der bestellt.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "dbdaf699c5a9f893"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Energetische Baustandards bei der Gebäudedämmung auf das Niveau der frühen 2000er-Jahre zurücksetzen.",
+      "zitat": "Darüber hinaus werden wir uns dafür einsetzen, die aktuellen energetischen Baustandards bei der Gebäudedämmung auf das Niveau der frühen 2000er-Jahre zurückzusetzen, da die damit verbundenen Kosten sowie der bürokratische Aufwand in keinem Verhältnis zu dem damit erzielbaren energetischen Effizienzgewinn stehen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "fb78fdfe31d35940"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "bund",
+      "beschreibung": "Rentner*innen von der Steuererklärungspflicht befreien, Einkommensteuer automatisch einbehalten",
+      "zitat": "Zudem befreien wir Millionen Rentner*innen von der Steuererklärungspflicht, indem wir deren anfallende Einkommensteuer automatisch durch die Versorgungsträger einbehalten lassen.",
+      "ursachen_ids": [
+        6804
+      ],
+      "pruefsumme": "a052e8c93192ab56"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "land",
+      "beschreibung": "Ein kommunaler Steuerschwankungsfonds soll Einnahmeeinbrüche in Krisen ausgleichen.",
+      "zitat": "Um Einnahmeschwankungen abzufedern, setzt sich [Partei] [Land] für einen kommunalen Steuerschwankungsfonds ein.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "9f5ce7282e73c29f"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "Beantragte Genehmigungen sollen nach Ablauf einer festgelegten Frist als erteilt gelten, wenn die Behörde keinen Einspruch erhoben hat.",
+      "zitat": "Häufig werden beantragte Genehmigungen nicht zeitnah von den zuständigen Behörden bearbeitet. Das [Land] [Partei] setzt sich für einen stärkeren Gebrauch der Genehmigungsfiktion ein: Eine beantragte Genehmigung gilt nach Ablauf einer festgelegten Frist als erteilt, sofern die Behörde bis dahin keinen Einspruch erhoben hat.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "5fd7ba2defa14e6b"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "land",
+      "beschreibung": "Drei-Monate-Genehmigungsfiktion mit klaren Stichtagsregelungen für Investitionsverfahren einführen.",
+      "zitat": "Um Investitionen verlässlicher zu gestalten, werden wir eine konsequente Drei-Monate-Genehmigungsfiktion mit klaren Stichtagsregelungen einführen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "09db7e34e4ea4825"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "bund",
+      "beschreibung": "„Easy Tax“: vorausgefüllte Steuererklärung, Ziel ist eine vollautomatisierte Einkommensteuerveranlagung.",
+      "zitat": "Wir wollen unser Konzept einer „Easy Tax“, eine vorausgefüllte Steuererklärung für viele Steuerzahlerinnen und Steuerzahler, weiterverfolgen hin zu einer vollautomatisierten Einkommensteuerveranlagung.",
+      "ursachen_ids": [
+        6804
+      ],
+      "pruefsumme": "1077fc539ada33ee"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Genehmigungsbehörden für Baustellen digital ausstatten und die Genehmigung beschleunigen.",
+      "zitat": "Die Genehmigung von Baustellen im Straßenland werden wir insbesondere bei notwendigen Maßnahmen der Infrastruktur der Daseinsvorsorge durch Digitalisierung und Ausstattung der Genehmigungsbehörden beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "59736c3b066299f5"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Papierakten sollen durch digital geführte Akten ersetzt werden, um Dienstleistungen der Verwaltung zu beschleunigen.",
+      "zitat": "Papierakten sollen der Vergangenheit angehören und durch digital geführte Akten ersetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "da8ae444e9608dc0"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "bund",
+      "beschreibung": "Privilegierung großer Betriebsvermögen bei der Erbschaftsteuer durch eine Mindestbesteuerung abbauen",
+      "zitat": "Die Erbschaft- und Schenkungsteuer in ihrer heutigen Form ist nicht gerecht, denn die übermäßige Privilegierung großer Unternehmensvermögen führt dazu, dass bei der Übertragung solcher Multimillionen- oder Milliardenvermögen oftmals nur sehr wenig oder gar keine Steuern gezahlt werden. Diese Ungerechtigkeit wollen wir abschaffen. Innerhalb des bestehenden progressiven Steuertarifs führen wir eine effektive Mindestbesteuerung für große Betriebsvermögen ein",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "316c944ae55d6d42"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "bund",
+      "beschreibung": "Alle Leistungsausweitungen der letzten zehn Jahre in der GKV auf Evidenz, Effizienz und Wirtschaftlichkeit prüfen.",
+      "zitat": "Zusätzlich werden wir alle Leistungsausweitungen der letzten zehn Jahre einem Evidenz-, Effizienz- und Wirtschaftlichkeitscheck unterziehen.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "0741095efb7506a4"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "land",
+      "beschreibung": "[Land] Bauordnung entschlacken und vereinfachen, etwa Abrissgenehmigung bei genehmigtem Neubau entfallen lassen.",
+      "zitat": "Damit Bauen in [Land] wieder schneller geht, werden wir die umfangreichen Regelungen der [Land] Bauordnung entschlacken und weiter vereinfachen. So kann etwa im Falle eines genehmigten Neubaus auf die Abrissgenehmigung für die Vorbebauung verzichtet werden.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "936c632a0cb751dc"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Härtefallregelung schützt Kleingewerbe, Clubs und soziale Einrichtungen vor unverhältnismäßigen Grundsteuer-Steigerungen.",
+      "zitat": "Damit diese [Land] Mischung erhalten bleibt, werden wir eine wirksame Härtefallregelung schaffen, die […] vor unverhältnismäßigen Steigerungen der Grundsteuer schützt.",
+      "ursachen_ids": [
+        6801
+      ],
+      "pruefsumme": "dc2e3c30a74213e1"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "land",
+      "beschreibung": "Grundsteuer auf selbstgenutztes Wohneigentum für junge Familien vollständig abschaffen oder dauerhaft erlassen.",
+      "zitat": "Für junge Familien wollen wir darüber hinaus die Grundsteuer auf selbstgenutztes Wohneigentum vollständig abschaffen bzw. dauerhaft erlassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "f60b7bada55f5a7e"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "bund",
+      "beschreibung": "Katalog der Umsätze zum ermäßigten Umsatzsteuersatz vereinfachen und entbürokratisieren.",
+      "zitat": "Wir wollen den Katalog der Umsätze zum ermäßigten Steuersatz vereinfachen und entbürokratisieren.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "f469c430c4eb63d6"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Fachkräfteschub im Bauwesen durch Ausbildungsprämien, Stärkung der Meisterqualifikation und Zuwanderung von Fachkräften.",
+      "zitat": "Notwendig ist zudem ein Fachkräfteschub im Bauwesen durch Ausbildungsprämien, die Stärkung der Meisterqualifikation, erleichterte Anerkennung und Zuwanderung von Fachkräften […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "b62272fd03832777"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "bund",
+      "beschreibung": "Planungs- und Genehmigungsverfahren beschleunigen, um den Wohnungsbau zu erleichtern",
+      "zitat": "Wir wollen den akuten Wohnraummangel mit einer Investitions-, Steuer- und Entbürokratisierungsoffensive überwinden und Planungs- und Genehmigungsverfahren beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "5b80eade9dbaa181"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "bund",
+      "beschreibung": "Steuererklärung über die Deutschland-App abgeben können",
+      "zitat": "Ziel ist das Angebot, die Steuererklärung über die Deutschland-App abzugeben.",
+      "ursachen_ids": [
+        6804
+      ],
+      "pruefsumme": "bcb152b38c4c13a8"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Konnexität strikt einhalten und den kommunalen Finanzausgleich transparenter und aufgabengerechter machen.",
+      "zitat": "Die Konnexität, also die Verantwortung des Auftraggebers für die Finanzierung, muss strikt eingehalten werden. Wir entflechten die Finanzströme zwischen Land und Kommunen und richten den kommunalen Finanzausgleich transparenter, einfacher und stärker an den tatsächlichen Aufgaben und Belastungen aus.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "fe6a95d3c22bc51c"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "bund",
+      "beschreibung": "Verwaltungsdigitalisierung vorantreiben.",
+      "zitat": "Die deutsche Infrastruktur modernisieren wir durch: […] Vorantreiben der Digitalisierung der Verwaltung",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "236ce4280255fc6b"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "land",
+      "beschreibung": "Gewerbesteuerbefreiung vermögensverwaltender Immobiliengesellschaften abschaffen, Förderung stattdessen gezielt einsetzen.",
+      "zitat": "Deshalb soll sich [Land] in einer Bundesratsinitiative dafür einsetzen, dass die Befreiung vermögensverwaltender Immobiliengesellschaften von der Gewerbesteuer abgeschafft und durch gezielte Fördermaßnahmen ersetzt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "d62fd94a183626da"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "land",
+      "beschreibung": "Grundsteuer C auf unbebaute Grundstücke und strenge Baugebote gegen Spekulation einführen.",
+      "zitat": "Dafür werden wir die Grundsteuer C sowie strenge Baugebote einführen, damit Spekulant*innen ihrer Pflicht zur Bebauung nachkommen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "b8019c21292cebed"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "land",
+      "beschreibung": "Genehmigungen für Zwischennutzungen vereinfachen",
+      "zitat": "Zwischennutzungen fördern wir gezielt und vereinfachen Genehmigungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "bda6390db77060d8"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Überzogene Wartungs- und Prüfpflichten wegfallen lassen.",
+      "zitat": "Wir fordern den Wegfall überzogener Wartungs- und Prüfpflichten, Technologieoffenheit statt starrer Vorgaben sowie die Abschaffung der verpflichtenden monatlichen Verbrauchsinformation, um unnötige Nebenkosten wirksam zu senken.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "3cdb7bd47022c967"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "land",
+      "beschreibung": "Verzicht auf verpflichtende kommunale Eigenanteile bei Förderprogrammen, wo diese nicht leistbar sind.",
+      "zitat": "Verzicht auf verpflichtende kommunale Eigenanteile, wo diese faktisch nicht leistbar sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "550b213896b4b2f9"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung von Anträgen und Entscheidungen sowie effizientere Abläufe in den Bezirksämtern.",
+      "zitat": "Im Fokus stehen dabei die Digitalisierung von Anträgen und Entscheidungen sowie effizientere Abläufe in den Bezirksämtern.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "bd1060cf9a9451b0"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "bund",
+      "beschreibung": "Langfristige Finanzierungsvereinbarungen zwischen Bund, Ländern und Kommunen für Infrastruktur und Aufgaben",
+      "zitat": "Darüber hinaus setzen wir uns für langfristige Unterstützungs- und Finanzierungsvereinbarungen zwischen den staatlichen Ebenen, vor allem für die Bereiche Bildung, Verkehrs- und Versorgungsinfrastruktur, Städtebau, Wärmeplanung und Energieeffizienz ein.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "b965c5abbb619ef9"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "land",
+      "beschreibung": "Freiwillige interkommunale Zusammenarbeit fördern, etwa durch gemeinsame Verwaltungseinheiten.",
+      "zitat": "Wir werden: […] freiwillige interkommunale Zusammenarbeit fördern, z. B. durch gemeinsame Verwaltungseinheiten oder gemeinsame Beauftragte für Datenschutz oder Gleichstellung.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "12f54a1cded8bf30"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "land",
+      "beschreibung": "Fördermittel für Kommunen möglichst in pauschalierte investive Zuweisungen überführen.",
+      "zitat": "Fördermittel sollen, wo immer möglich, ganz oder teilweise in pauschalierte investive Zuweisungen überführt werden, insbesondere in die Investitionspauschale.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "d8bf2793c5a0759f"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "bund",
+      "beschreibung": "KI-Bürgerassistent einführen, der bei digitalen Behördengängen unterstützt.",
+      "zitat": "Außerdem wollen wir einen KI-Bürgerassistenten einführen, der Bürgerinnen und Bürger bei digitalen Behördengängen unterstützt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "72db79525d86fcb5"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "bund",
+      "beschreibung": "Unnötige Stellen in Ministerien abbauen und dort aufbauen, wo Bürger und Wirtschaft Service brauchen.",
+      "zitat": "Um den Teufelskreislauf zu durchbrechen, wollen wir unnötige Stellen in Ministerien abbauen und dafür dort aufbauen, wo Bürger und Wirtschaft mehr Service und Unterstützung brauchen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "284e7ba6829ced79"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "bund",
+      "beschreibung": "Staat als Arbeitgeber attraktiver machen, mit Homeoffice, Job-Sharing und Teilzeitmodellen",
+      "zitat": "Wir wollen den Staat als Arbeitgeber attraktiver machen – mit flächendeckendem Homeoffice, Job-Sharing und Teilzeitmodellen im öffentlichen Dienst.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "b058496a85375a5c"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "land",
+      "beschreibung": "Öffentlicher Dienst soll für Stadtplaner und Ingenieure attraktiver werden, Ausbildungen sollen gefördert werden.",
+      "zitat": "Stadtplaner, Gärtner, Ingenieure – all diese Professionen sind Mangelware in der öffentlichen Verwaltung. Die Leitlinie [Partei] ist es, den öffentlichen Dienst für diese Berufsgruppen attraktiver zu machen, Ausbildungen zu fördern und die Konkurrenzen zur freien Wirtschaft und der Bundeswehr zu reduzieren.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "9c03affd76f347e2"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "land",
+      "beschreibung": "Beschleunigung von Planungs- und Genehmigungsverfahren ohne Abstriche bei Rechtssicherheit und Beteiligung.",
+      "zitat": "Beschleunigung von Planungs- und Genehmigungsverfahren, ohne Abstriche bei Rechtssicherheit und Beteiligung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "6bd46126d13dd27a"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "bund",
+      "beschreibung": "Steuerfreiheit für Wertzuwächse bei Immobilien auf selbstgenutzten Wohnraum begrenzen.",
+      "zitat": "Ein weiteres dringend zu schließendes Schlupfloch für Vermögende liegt in der Steuerfreiheit von Wertzuwächsen bei Immobilien ab einer Haltedauer von zehn Jahren. Wir wollen, dass dieses Privileg auf selbstgenutzten Wohnraum begrenzt wird.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "89be0594e82c84cc"
+    },
+    {
+      "kennung": "M184",
+      "ebene": "land",
+      "beschreibung": "Verzicht auf Planfeststellungsverfahren für Infrastrukturmaßnahmen mit festgestelltem überragendem Landesinteresse.",
+      "zitat": "Wir wollen die Voraussetzungen schaffen, auf Planfeststellungsverfahren zu verzichten, wenn der Landtag für Infrastrukturmaßnahmen das überragende landesbedeutsame Interesse festgestellt hat.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "0e8b9b542c29e3c2"
+    },
+    {
+      "kennung": "M185",
+      "ebene": "bund",
+      "beschreibung": "Entlastungsbetrag für Alleinerziehende in einen Abzug von der Steuerschuld umwandeln",
+      "zitat": "Für Alleinerziehende wollen wir den Entlastungsbetrag in einen Abzug von der Steuerschuld umwandeln.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "03bd38de9ae0da48"
+    },
+    {
+      "kennung": "M186",
+      "ebene": "bund",
+      "beschreibung": "Grundlegende, vereinfachende Reformen für mehr Verständlichkeit des Steuer- und Sozialsystems.",
+      "zitat": "Diese Ziele wollen wir verwirklichen durch: […] grundlegende, vereinfachende Reformen zur besseren Verständlichkeit des Steuer- und Sozialsystems",
+      "ursachen_ids": [
+        6804
+      ],
+      "ursachen_offen": [
+        6803
+      ],
+      "pruefsumme": "d550940b55a5c323"
+    },
+    {
+      "kennung": "M187",
+      "ebene": "land",
+      "beschreibung": "Kommunale Pauschalförderung mit klar definierten objektiven Kriterien statt vieler Fördertöpfe.",
+      "zitat": "Wir wollen eine kommunale Pauschalförderung mit klar definierten objektiven Kriterien.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "2c9f221944a8e987"
+    },
+    {
+      "kennung": "M188",
+      "ebene": "bund",
+      "beschreibung": "Für Neuehen individuelle Besteuerung mit übertragbarem Grundfreibetrag statt Ehegattensplitting einführen",
+      "zitat": "Deshalb wollen wir es grundlegend geschlechtergerecht reformieren, indem wir für Neuehen eine individuelle Besteuerung mit übertragbarem Grundfreibetrag einführen.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "523f21b1ad880161"
+    },
+    {
+      "kennung": "M189",
+      "ebene": "land",
+      "beschreibung": "Schlanke Förderrichtlinien, damit auch finanzschwache Kommunen Mittel umsetzen können",
+      "zitat": "Wir wollen die Umsetzung mit möglichst schlanken Förderrichtlinien verknüpfen und damit insbesondere auch finanzschwachen Kommunen die Umsetzung und den Mitteleinsatz ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "ca7a0372a6f829e1"
+    },
+    {
+      "kennung": "M190",
+      "ebene": "bund",
+      "beschreibung": "Finanzierung der Genderforschung einstellen.",
+      "zitat": "Die Finanzierung der unwissenschaftlichen Genderforschung ist einzustellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6805
+      ],
+      "pruefsumme": "c1392d9d117d056b"
+    },
+    {
+      "kennung": "M191",
+      "ebene": "bund",
+      "beschreibung": "Erweiterte Kürzung für Grundstücksunternehmen bei der Gewerbesteuer streichen",
+      "zitat": "Die erweiterte Kürzung für Grundstücksunternehmen im Gewerbesteuerrecht streichen wir.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "13832e69b9c7d11f"
+    },
+    {
+      "kennung": "M192",
+      "ebene": "bund",
+      "beschreibung": "Schienensanierung der Hauptverkehrsadern überprüfen und bei nachgewiesenem Erfolg fortsetzen.",
+      "zitat": "Die ambitionierte Sanierung der hauptverkehrsadern im Schienennetz werden wir überprüfen und bei nachgewiesenem Erfolg fortsetzen.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "a743f1606853985f"
+    },
+    {
+      "kennung": "M193",
+      "ebene": "land",
+      "beschreibung": "Unterstützung der Kommunen bei Entschuldung und Konsolidierung fortsetzen",
+      "zitat": "Eine Überprüfung der kommunalen Aufgabenverteilung gehört ebenso zur sozialdemokratischen DNA kommunaler Politik wie die Fortsetzung der Unterstützung bei Entschuldung und Konsolidierung.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "88d1d0c7b7b3868e"
+    },
+    {
+      "kennung": "M194",
+      "ebene": "land",
+      "beschreibung": "Senatsplanungseinheit für Baurecht und Planungsverfahren aufbauen.",
+      "zitat": "Um das kommunale Bauprogramm umzusetzen, wollen wir bei der [Land] für Stadtentwicklung, Bauen und Wohnen eine Steuerungs- und Planungseinheit aufbauen, die […] sich auf die Schaffung von Baurecht für öffentliche Grundstücke konzentriert sowie Planungsverfahren und die verkehrliche Anbindung bis zur Baureife beschleunigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "176e3947f3181a56"
+    },
+    {
+      "kennung": "M195",
+      "ebene": "land",
+      "beschreibung": "Genehmigung für private Kläranlagen radikal vereinfachen.",
+      "zitat": "Wir werden dafür Sorge tragen, dass niemand gezwungen wird, vollbiologische Kläranlagen einzubauen, werden aber gleichzeitig die Genehmigung solcher Anlagen für den, der sie aus freien Stücken einbaut, radikal vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "040879bb77d198e7"
+    },
+    {
+      "kennung": "M196",
+      "ebene": "land",
+      "beschreibung": "Ein dauerhaftes kommunales Infrastruktur- und Investitionsprogramm soll Investitionen in Schulen, Kitas und Straßen ermöglichen.",
+      "zitat": "Darüber hinaus fordern wir ein dauerhaftes kommunales Infrastruktur- und Investitionsprogramm.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "f75b7a6c36f3f5a8"
+    },
+    {
+      "kennung": "M197",
+      "ebene": "land",
+      "beschreibung": "Befreiungen erleichtern und Bebauungspläne im vereinfachten Verfahren ändern, für Einheimische.",
+      "zitat": "Hierzu sollen insbesondere Ausnahmen und Befreiungen nach § 31 BauGB Abs. 1 und 2 erleichtert sowie die Änderung von Bebauungsplänen im vereinfachten Verfahren nach § 13 BauGB ermöglicht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "db7e378a780ef5a6"
+    },
+    {
+      "kennung": "M198",
+      "ebene": "bund",
+      "beschreibung": "Höherer Mindesthebesatz für Kommunen, um Steuerdumping zu vermeiden.",
+      "zitat": "Es soll einen höheren Mindesthebesatz für die Kommunen geben (350 Prozent)",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "1c946e4bb54e28bf"
+    },
+    {
+      "kennung": "M199",
+      "ebene": "bund",
+      "beschreibung": "Sparerpauschbetrag auf 6.672 Euro erhöhen und an die Geringfügigkeitsgrenze koppeln.",
+      "zitat": "[Partei] will den Sparerpauschbetrag auf 6.672 Euro erhöhen und an die Geringfügigkeitsgrenze koppeln",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "227913bd52d632ec"
+    },
+    {
+      "kennung": "M200",
+      "ebene": "land",
+      "beschreibung": "Mehr Personalstellen bei den Ämtern für Denkmalschutz.",
+      "zitat": "In Übereinstimmung mit den Empfehlungen des Landesdenkmalrats fordert [Partei] deshalb eine Erhöhung der Personalstellen im Denkmalschutz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "9a0953fd506e1a7a"
+    },
+    {
+      "kennung": "M201",
+      "ebene": "bund",
+      "beschreibung": "Gerechte Altschuldenlösung für die Kommunen.",
+      "zitat": "Wir setzen uns dafür ein, dass die kommunale Selbstverwaltung wieder gestärkt wird. Ein wichtiger Hebel wäre eine gerechte Altschuldenlösung für die Kommunen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "7c1da1c50005f4e5"
+    },
+    {
+      "kennung": "M202",
+      "ebene": "bund",
+      "beschreibung": "Vereinfachtes Genehmigungsverfahren und vereinfachtes serielles Bauen für Bauvorhaben, insbesondere sozialen Wohnungsbau.",
+      "zitat": "Notwendig ist auch die Beschleunigung von Bauvorhaben, etwa durch die Vereinfachung von seriellem Bauen und die Einführung eines vereinfachten Genehmigungsverfahrens für sozialen Wohnungsbau.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "6d2444d9b7c7a219"
+    },
+    {
+      "kennung": "M203",
+      "ebene": "land",
+      "beschreibung": "Modernisierungen wie automatische Türen und innenliegende Fahrstühle nicht mehr durch den Denkmalschutz verhindern.",
+      "zitat": "Modernisierungen wie etwa automatische Türen und innenliegende Fahrstühle, die auch zur Barrierefreiheit beitragen, dürfen grundsätzlich nicht mehr verhindert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "657234b28a9b0d27"
+    },
+    {
+      "kennung": "M204",
+      "ebene": "land",
+      "beschreibung": "Typengenehmigungen für serielles und modulares Bauen einführen.",
+      "zitat": "Ein Moratorium für immer neue Bauvorschriften […] Typengenehmigungen für serielles und modulares Bauen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "c85adab056b43fc4"
+    },
+    {
+      "kennung": "M205",
+      "ebene": "bund",
+      "beschreibung": "Ausweitung des Ehegattensplittings auf ein Familiensplitting.",
+      "zitat": "Als eine der wichtigsten Maßnahmen in Anlehnung an den Wortlaut des Grundgesetzes fordern wir eine Ausweitung des Ehegattensplittings auf das Familiensplitting.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6803
+      ],
+      "pruefsumme": "f34761f06c040cb1"
+    },
+    {
+      "kennung": "M206",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung modernisieren, damit serielles Bauen erleichtert und Umbauen im Bestand vereinfacht wird.",
+      "zitat": "Mit einer modernen und zeitgemäßen Bauordnung fördern wir das serielle und klimagerechte Bauen, vereinfachen das Umbauen im Bestand und senken damit zugleich die Baukosten.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "f69f8382be710e12"
+    },
+    {
+      "kennung": "M207",
+      "ebene": "land",
+      "beschreibung": "Konnexitätsprinzip strikt einhalten: Wer Aufgaben an Kommunen überträgt, muss auch die Finanzierung sicherstellen.",
+      "zitat": "Das Konnexitätsprinzip ist strikt einzuhalten: Wer Aufgaben an die Kommunen überträgt, muss dementsprechend auch die Finanzierung sicherstellen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "3899a5b302ada3cc"
+    },
+    {
+      "kennung": "M208",
+      "ebene": "land",
+      "beschreibung": "Bezirke auskömmlich und verlässlich finanzieren; Konnexität auch im Verhältnis zum Bund verankern.",
+      "zitat": "Wir setzen uns für eine auskömmliche, transparente und verlässliche Finanzierung der Bezirke ein, die ihre Handlungsfähigkeit und Eigenverantwortlichkeit dauerhaft stärkt. Das Konnexitätsausführungsgesetz ist hierfür die Grundlage. Wir setzen uns dafür ein, dass eine solche Konnexitätsregelung auch im Verhältnis zur Bundesebene verankert wird.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "960aa483870fe43f"
+    },
+    {
+      "kennung": "M209",
+      "ebene": "land",
+      "beschreibung": "Bezirksfinanzierung neu ordnen: Globalsumme bedarfsgerecht und transparent ermitteln.",
+      "zitat": "In einem neuen Bezirksfinanzierungssystem muss die in der Verfassung vorgesehene Globalsumme bedarfsgerecht und auf transparente Weise ermittelt werden.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "c24ebce8d94fd012"
+    },
+    {
+      "kennung": "M210",
+      "ebene": "land",
+      "beschreibung": "Typengenehmigungen und eine digitale Genehmigungsplattform für Bauanträge einführen, um Genehmigungsverfahren zu beschleunigen.",
+      "zitat": "Durch Typengenehmigungen und eine digitalisierte Genehmigungsplattform für Bauanträge beschleunigen wir zugleich die Genehmigungsverfahren.",
+      "ursachen_ids": [
+        6807
+      ],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "a49cc090e617b7e9"
+    },
+    {
+      "kennung": "M211",
+      "ebene": "bund",
+      "beschreibung": "Pendlerpauschale durch ein Mobilitätsgeld ersetzen.",
+      "zitat": "Die Pendlerpauschale wollen wir durch ein Mobilitätsgeld ersetzen",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "ffc3a37185247399"
+    },
+    {
+      "kennung": "M212",
+      "ebene": "land",
+      "beschreibung": "Leistungswettbewerb in der Verwaltung mit Leistungsprämien; Kennzahlen könnten etwa die Bearbeitungsdauer für Baugenehmigungen sein.",
+      "zitat": "Dazu werden wir einen neuartigen Leistungswettbewerb für die Verwaltung starten. […] Die Leiter der ausgezeichneten Bereiche und deren Teams sollen außerdem eine persönliche Leistungsprämie erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "e97fb72567ce160e"
+    },
+    {
+      "kennung": "M213",
+      "ebene": "land",
+      "beschreibung": "Land unterstützt Kommunen bei der Nutzung des Bau-Turbos des Bundes für weniger Bürokratie beim Wohnungsbau",
+      "zitat": "Das Land unterstützt Kommunen bei der Nutzung des Bau - Turbo des Bundes, um mit wesentlich weniger […] bürokratischem Aufwand Wohnraumschaffung in Städten, Gemeinden und im ländlichen Raum zu ermöglichen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "8c6e8d0c939a3396"
+    },
+    {
+      "kennung": "M214",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsverfahren für Solaranlagen auf Gewerbedächern vereinfachen.",
+      "zitat": "Hierfür wollen wir die Förderung ausbauen und Genehmigungsverfahren vereinfachen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "9c4b4013befb0f9b"
+    },
+    {
+      "kennung": "M215",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Wohnungsunternehmen sollen Genehmigungsprozesse für Balkonsolaranlagen vereinfachen.",
+      "zitat": "Deshalb vereinfachen und vereinheitlichen wir die Genehmigungsprozesse für Balkonsolaranlagen in den Landeseigenen Wohnungsunternehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "587e9d003c1b2df7"
+    },
+    {
+      "kennung": "M216",
+      "ebene": "land",
+      "beschreibung": "Bauverwaltungsprozesse beschleunigen und Planungs- und Genehmigungsprozesse vollständig digitalisieren.",
+      "zitat": "Wir wollen die für das Bauen notwendigen Verwaltungsprozesse deutlich beschleunigen und eine vollständige Digitalisierung aller Planungs- und Genehmigungsprozesse erreichen.",
+      "ursachen_ids": [
+        6806
+      ],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "0eca6ec042d3bf33"
+    },
+    {
+      "kennung": "M217",
+      "ebene": "land",
+      "beschreibung": "Digitale Entlastungsplattform, auf der Unternehmen und Verwaltung unnötige Regelungen und Prozesse melden können.",
+      "zitat": "Wir werden: […] eine digitale Entlastungsplattform einrichten, auf der Unternehmen und Verwaltungsmitarbeiter unnötige, ineffiziente oder hinderliche Regelungen und Prozesse direkt melden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "803a14c44fa8c4a0"
+    },
+    {
+      "kennung": "M218",
+      "ebene": "land",
+      "beschreibung": "Einführung eines digitalen Bauantrags.",
+      "zitat": "[Partei] unterstützt daher ein Bau-Beschleunigungsgesetz mit klaren Fristen und Standardverfahren, die Einführung eines digitalen Bauantrags […]",
+      "ursachen_ids": [
+        6807
+      ],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "d51492e24c072067"
+    },
+    {
+      "kennung": "M219",
+      "ebene": "land",
+      "beschreibung": "Unterstützungsfonds für kleinere Kommunen in Haushaltskonsolidierung",
+      "zitat": "Für kleinere Kommunen in Haushaltskonsolidierung soll über einen Unterstützungsfonds die Möglichkeit geschaffen werden, finanzielle Unterstützung für kleinere Investitionsmaßnahmen zu erhalten.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "8298c6c80a5e0b7b"
+    },
+    {
+      "kennung": "M220",
+      "ebene": "land",
+      "beschreibung": "Künstliche Intelligenz für die Vorprüfung von Genehmigungen",
+      "zitat": "Zudem werden wir diesbezüglich künstliche Intelligenz für die Vorprüfung nutzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "87e733eba4ddebdd"
+    },
+    {
+      "kennung": "M221",
+      "ebene": "land",
+      "beschreibung": "Schwellenwerte für freihändige und vereinfachte Auftragsvergabe deutlich erhöhen.",
+      "zitat": "Die Schwellenwerte für die freihändige und vereinfachte Auftragsvergabe werden wir deutlich erhöhen, damit der Mittelstand wieder eine echte Chance auf öffentliche Aufträge bekommt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "cfafdedc2c9c30d8"
+    },
+    {
+      "kennung": "M222",
+      "ebene": "bund",
+      "beschreibung": "Grundsteuer ganz abschaffen; die Kommunen sollen über einen Zuschlag auf Einkommen- und Körperschaftsteuer entschädigt werden.",
+      "zitat": "Das Bundesmodell berechnet sich nach den Bodenrichtwerten, die oft veraltet, ungenau oder willkürlich sind. Die Grundsteuer verletzt zudem den Gleichheitsgrundsatz, da sie nicht die individuellen Merkmale der Grundstücke berücksichtigt. Deshalb wird sie gänzlich abgeschafft.",
+      "ursachen_ids": [
+        6801
+      ],
+      "pruefsumme": "fec832826f26811c"
+    },
+    {
+      "kennung": "M223",
+      "ebene": "bund",
+      "beschreibung": "Weniger Geld für Rüstung und klimaschädliche Subventionen; Subventionen prüfen und abbauen.",
+      "zitat": "Dafür braucht es auch ein Umdenken in der Investitionspolitik: mehr Geld für Bildung, Soziales und öffentlichen Wohnungsbau, weniger für Rüstung […] Subventionen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6805
+      ],
+      "pruefsumme": "9448005805f6c934"
+    },
+    {
+      "kennung": "M224",
+      "ebene": "land",
+      "beschreibung": "Abrisse durch Änderung der Bauordnung genehmigungspflichtig machen.",
+      "zitat": "Abrisse wollen wir durch Änderung der Bauordnung unter strengsten Kriterien genehmigungspflichtig machen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "6862fadb3dd573d6"
+    },
+    {
+      "kennung": "M225",
+      "ebene": "land",
+      "beschreibung": "Gemeindeabgaben wie Vergnügungs- und Zweitwohnungssteuer abschaffen, Kommunen sollen dies übernehmen.",
+      "zitat": "Wir werden Bagatellsteuern abschaffen, weil sie einen hohen bürokratischen Aufwand verursachen und kaum Ertrag bringen. So werden wir auf Landesebene beispielsweise die Biersteuer streichen und den Kommunen empfehlen, Vergnügungssteuer, Zweitwohnungssteuer und ähnliche Abgaben abzuschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "037bfbae01819872"
+    },
+    {
+      "kennung": "M226",
+      "ebene": "land",
+      "beschreibung": "Bei öffentlichen Ausschreibungen Digitalisierung und Building Information Modeling verstärkt nutzen, um die Bauverwaltung zu entlasten.",
+      "zitat": "Bei öffentlichen Ausschreibungen sollen Daten und Digitalisierung (z. B. Building Information Modeling, digitale Zwillinge wie der HAL-Plan) verstärkt genutzt werden, […] die Bauverwaltung zu entlasten.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "c6c54835c82527e2"
+    },
+    {
+      "kennung": "M227",
+      "ebene": "land",
+      "beschreibung": "Landeseinheitliche Softwarelösungen und Abbau von Bürokratie in der Kommunalverwaltung.",
+      "zitat": "Wir fordern landeseinheitliche Softwarelösungen, den Abbau von Bürokratie sowie eine stärkere Serviceorientierung des Landesverwaltungsamtes gegenüber den Kommunen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "31595d5608179a11"
+    },
+    {
+      "kennung": "M228",
+      "ebene": "land",
+      "beschreibung": "Doppelprüfungen in der Verwaltung sollen abgebaut werden.",
+      "zitat": "Doppelprüfungen werden abgebaut, Förderverfahren vereinfacht und, wo sinnvoll, Experimentierklauseln eingeführt",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "2bab01c3c43f9dc5"
+    },
+    {
+      "kennung": "M229",
+      "ebene": "bund",
+      "beschreibung": "Grundsteuer-Reform: Bemessung am Verkehrswert des Grundstücks; keine Umlage auf Mieter.",
+      "zitat": "Wir fordern eine Reform der Grundsteuer, die sich am Verkehrswert des Grundstücks orientiert und nicht auf die Mieter*innen umgelegt werden darf",
+      "ursachen_ids": [
+        6801
+      ],
+      "pruefsumme": "9e5ae93aa6bd3d8e"
+    },
+    {
+      "kennung": "M230",
+      "ebene": "land",
+      "beschreibung": "Kurze Entscheidungsfristen mit Genehmigungsfiktion, wenn die Verwaltung bei verbleibenden Genehmigungen untätig bleibt.",
+      "zitat": "Wo Genehmigungen weiterhin erforderlich bleiben, gelten kurze Entscheidungsfristen mit verbindlicher Genehmigungsfiktion bei Untätigkeit der Verwaltung.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "959872d8ff2f1127"
+    },
+    {
+      "kennung": "M231",
+      "ebene": "bund",
+      "beschreibung": "Pflichtaufgaben der Kommunen von Bund und Ländern übernehmen und Finanzausstattung erhöhen",
+      "zitat": "An die Kommunen übertragene Aufgaben wie die Bereitstellung von Rettungsdiensten, die Unterbringung und Integration von Geflüchteten oder beispielsweise die Jugendsozialarbeit müssen vollständig von Bund und Ländern übernommen werden – mit steigenden Kosten für solche Pflichtaufgaben der öffentlichen Daseinsvorsorge muss folglich auch die Finanzausstattung für die Kommunen steigen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "ca3f86adad99f3e5"
+    },
+    {
+      "kennung": "M232",
+      "ebene": "bund",
+      "beschreibung": "Verwaltung offen für antragslose Verfahren machen",
+      "zitat": "Dafür fördern wir eine Innovationskultur in der Verwaltung, die offen ist für antragslose Verfahren […].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "104232f6bc04ec00"
+    },
+    {
+      "kennung": "M233",
+      "ebene": "bund",
+      "beschreibung": "Wertgrenze für Direktaufträge im Vergaberecht auf 100.000 Euro anheben.",
+      "zitat": "Wir fordern, die Wertgrenze für Direktaufträge auf 100.000 Euro anzuheben.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "6d02384ca579e4ee"
+    },
+    {
+      "kennung": "M234",
+      "ebene": "bund",
+      "beschreibung": "Befristete Sonderregelung für Wohnungsbau in angespannten Märkten mit Ausnahmen vom geltenden Planungsrecht.",
+      "zitat": "Mit einer befristeten Sonderregelung für angespannte Wohnungsmärkte erlauben wir bei Wohnungsbauvorhaben Ausnahmen vom geltenden Planungsrecht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "59ce6cac80a25599"
+    },
+    {
+      "kennung": "M235",
+      "ebene": "bund",
+      "beschreibung": "Subventionen und Steuerermäßigungen zurückfahren, bis sie zur wirtschaftlichen Wertschöpfung passen.",
+      "zitat": "Wir wollen Subventionen zurückfahren, damit Finanzhilfen und Steuerermäßigungen auf ein angemessenes Verhältnis zur wirtschaftlichen Wertschöpfung gebracht werden.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "da52155fe7a9ed32"
+    },
+    {
+      "kennung": "M236",
+      "ebene": "land",
+      "beschreibung": "Bund und Länder bei der Reduzierung von Planungs- und Genehmigungshemmnissen unterstützen",
+      "zitat": "Wir werden die Bemühungen der Länder und des Bundes zur weiteren Reduzierung bürokratischer Planungs- und Genehmigungshemmnisse aktiv unterstützen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "2462827b9fd50cce"
+    },
+    {
+      "kennung": "M237",
+      "ebene": "land",
+      "beschreibung": "Umfassendes Bürokratieentlastungsgesetz mit Abbau überflüssiger Vorgaben und Verfahrensvereinfachung.",
+      "zitat": "Wir fordern ein umfassendes Bürokratieentlastungsgesetz für [Land].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "60f2829ff33d0b24"
+    },
+    {
+      "kennung": "M238",
+      "ebene": "bund",
+      "beschreibung": "Bauordnungs- und Raumordnungsrecht entschlacken und Bauvorschriften spürbar reduzieren.",
+      "zitat": "Bauen und Wohnen wieder bezahlbar machen. Dazu entschlacken wir das Bauordnungs- und Raumordnungsrecht grundlegend und reduzieren die Vorschriften spürbar und verantwortungsbewusst.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "f76f12eeeb885186"
+    },
+    {
+      "kennung": "M239",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Absetzbarkeit von Betreuungskosten und gesetzlichen Unterhaltsleistungen verbessern.",
+      "zitat": "Um Familien und Alleinerziehende stärker zu entlasten, wollen wir die steuerliche Absetzbarkeit von Betreuungskosten und gesetzlichen Unterhaltsleistungen verbessern.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "d2525475d241008f"
+    },
+    {
+      "kennung": "M240",
+      "ebene": "land",
+      "beschreibung": "Straßenbauverwaltung des Landes finanziell, personell und organisatorisch stärken.",
+      "zitat": "Um moderne Infrastruktur und Mobilität flächendeckend zu garantieren, werden wir die Straßenbauverwaltung des Landes finanziell, personell und organisatorisch so stärken, dass sie ihren Aufgaben bei Planung, Bau und Unterhaltung der Bundes-, Landes- und Kreisstraßen wieder vollumfänglich nachkommen kann.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "0b57c62ff3f62a43"
+    },
+    {
+      "kennung": "M241",
+      "ebene": "bund",
+      "beschreibung": "Gewerbesteuer-Dumping von Kommunen entgegentreten",
+      "zitat": "Gewerbesteuerdumping von Kommunen werden wir durch wirksame Maßnahmen entgegentreten, unter Berücksichtigung des Hebesatzrechts der Kommunen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "58e71600bceeae34"
+    },
+    {
+      "kennung": "M242",
+      "ebene": "land",
+      "beschreibung": "Vom Land unmittelbar beeinflussbare Steuern sollen nicht erhöht werden.",
+      "zitat": "Die durch das Land [Land] unmittelbar beeinflussbaren Steuern werden wir nicht erhöhen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "0ee04aa540336833"
+    },
+    {
+      "kennung": "M243",
+      "ebene": "bund",
+      "beschreibung": "Konnexitätsprinzip strikt einhalten: wer eine Aufgabe bestellt, zahlt auch dafür.",
+      "zitat": "Das Konnexitätsprinzip wird im Artikel 104a des Grundgesetzes geregelt. […] Wir fordern die strikte Einhaltung des verfassungsrechtlich geregelten Prinzips.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "6c74f994286aa9f0"
+    },
+    {
+      "kennung": "M244",
+      "ebene": "land",
+      "beschreibung": "Baumscheiben sollen ohne Genehmigung bepflanzt werden können.",
+      "zitat": "Wir wollen die Bürger*innen bei ihrem vielfältigen Engagement für das Stadtgrün unterstützen: Baumscheiben sollen ohne Genehmigung bepflanzt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "4193fb373670f8c8"
+    },
+    {
+      "kennung": "M245",
+      "ebene": "bund",
+      "beschreibung": "Erleichterungen in den Landesbauordnungen nach dem Vorbild des Gebäudetyps E schaffen.",
+      "zitat": "Denn das Bauordnungsrecht wird im Wesentlichen durch die Landesbauordnungen geregelt. Hier müssen Erleichterungen nach dem Vorbild des Gebäudetyps E geschaffen werden.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "c8179ce69595a8b7"
+    },
+    {
+      "kennung": "M246",
+      "ebene": "land",
+      "beschreibung": "Echte Konnexität: Kommunen bei übertragenen Aufgaben die tatsächlichen Kosten über eine Spitzabrechnung ausgleichen.",
+      "zitat": "Außerdem fordern wir echte Konnexität in Form einer Spitzabrechnung für kommunale Leistungen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "25585ce7b96df354"
+    },
+    {
+      "kennung": "M247",
+      "ebene": "land",
+      "beschreibung": "Städtebauliche Verträge abschaffen.",
+      "zitat": "Städtebauliche Verträge als „ausgehandeltes Bauordnungsrecht durch die Hintertür“ wollen wir abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "eac42d376fdc35ff"
+    },
+    {
+      "kennung": "M248",
+      "ebene": "bund",
+      "beschreibung": "Hinzurechnungstatbestände im Unternehmenssteuerrecht konsequent abschaffen.",
+      "zitat": "Wir wollen künftig Reingewinne statt Scheingewinne besteuern, indem wir Hinzurechnungstatbestände konsequent abschaffen.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "dcccac5dc7524cfb"
+    },
+    {
+      "kennung": "M249",
+      "ebene": "land",
+      "beschreibung": "Sanierungsförderungen vereinfachen und für einkommensschwache Haushalte zugänglich machen.",
+      "zitat": "Sanierungsförderungen werden vereinfacht und für einkommensschwache Haushalte zugänglich gemacht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "8e448ca1e23dbf94"
+    },
+    {
+      "kennung": "M250",
+      "ebene": "bund",
+      "beschreibung": "Barrierefreiheit umfassend herstellen und auch die Privatwirtschaft dazu verpflichten.",
+      "zitat": "Wir wollen Barrierefreiheit umfassend herstellen und (auch) die Privatwirtschaft dazu verpflichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "5da179f57a388c1e"
+    },
+    {
+      "kennung": "M251",
+      "ebene": "bund",
+      "beschreibung": "Quellenabzug für Rentner und Pensionäre, damit im Regelfall keine Steuererklärung mehr nötig ist.",
+      "zitat": "Steuererklärungspflichten für Rentner und Pensionäre vereinfachen. Wir führen einen Quellenabzug ein, damit im Regelfall keine Steuererklärung mehr abgegeben werden muss.",
+      "ursachen_ids": [
+        6804
+      ],
+      "pruefsumme": "c7a4e573250772f5"
+    },
+    {
+      "kennung": "M252",
+      "ebene": "land",
+      "beschreibung": "Überflüssige Regeln im Land konsequent streichen.",
+      "zitat": "Wir werden: […] überflüssige Regeln im Land konsequent streichen und uns auch im Bundesrat dafür einsetzen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "15cd7e99bf548745"
+    },
+    {
+      "kennung": "M253",
+      "ebene": "land",
+      "beschreibung": "Durchgängige digitale Genehmigungskette vom Bauantrag bis zum Bescheid.",
+      "zitat": "Weil hier in [Land] schon viel umgesetzt ist, geht es jetzt um die nächste Stufe: eine durchgängige, verlässliche digitale Genehmigungskette von Antrag über Beteiligungen und Nachforderungen bis zum Bescheid.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "dfa4b2586e153054"
+    },
+    {
+      "kennung": "M254",
+      "ebene": "bund",
+      "beschreibung": "Ein digitales Portal für alle Familienleistungen schaffen, damit Leistungen einfacher beantragt werden können.",
+      "zitat": "Überblick für Familienleistungen schaffen. Wir wollen ein übergreifendes digitales Portal für alle Familienleistungen, damit Familien die ihnen zustehenden Leistungen einfach und unbürokratisch erhalten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "202a311aaa4cfdd0"
+    },
+    {
+      "kennung": "M255",
+      "ebene": "land",
+      "beschreibung": "Landesbeschleunigungsgesetz mit klaren Fristen und verbindlichen Bearbeitungszeiten für Planungs- und Genehmigungsverfahren.",
+      "zitat": "Mit einem Landesbeschleunigungsgesetz werden wir Bürokratie reduzieren und Planungs- und Genehmigungsverfahren beschleunigen. Für alle Verfahren werden wir klare Fristen und verbindliche Bearbeitungszeiten einführen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "7064945ee24e6f61"
+    },
+    {
+      "kennung": "M256",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsfiktion, damit Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "zitat": "Mit einer Genehmigungsfiktion sorgen wir dafür, dass Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "20a9ebe43f81efdb"
+    },
+    {
+      "kennung": "M257",
+      "ebene": "bund",
+      "beschreibung": "Belastungsmoratorium für Eigenheimbesitzer und Mieter bei der Grundsteuer-Reform.",
+      "zitat": "Die Grundsteuer-Reform, die aufkommensneutral sein sollte, führt aktuell zu erheblichen Mehrkosten für Millionen Bürger. Wir fordern ein Belastungsmoratorium für normale Eigenheimbesitzer und Mieter.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "65b22bce2ff73dc8"
+    },
+    {
+      "kennung": "M258",
+      "ebene": "land",
+      "beschreibung": "Landeseigener, befristeter Altschuldenfonds für kommunale Wohnungsunternehmen und Genossenschaften.",
+      "zitat": "Wir wollen einen landeseigenen, befristeten Altschuldenfonds auflegen, der kommunale Wohnungsunternehmen und Genossenschaften gleichbehandelt und verbliebene Altlasten schrittweise abbaut.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "b7b98f1376c04653"
+    },
+    {
+      "kennung": "M259",
+      "ebene": "bund",
+      "beschreibung": "Vergaberecht modernisieren, um nachhaltige Beschaffung zu vereinfachen",
+      "zitat": "Um die Vergabestellen gerade der Kommunen und die Wirtschaft um Verwaltungskosten von über einer Milliarde Euro zu entlasten, modernisieren wir das Vergaberecht umfassend, um nachhaltige Beschaffung zu vereinfachen und zur Regel zu machen.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "114e07940b6a4ce9"
+    },
+    {
+      "kennung": "M260",
+      "ebene": "land",
+      "beschreibung": "Kommunale Finanzausstattung stärken und stabilisieren; Gewerbesteuer zu einer konjunkturunabhängigeren Gemeindewirtschaftssteuer weiterentwickeln.",
+      "zitat": "Die kommunale Finanzausstattung stärken und stabilisieren und uns auf Bundesebene für eine Weiterentwicklung der Gewerbesteuer hin zu einer konjunkturunabhängigeren Gemeindewirtschaftssteuer einsetzen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "831840eed921e91c"
+    },
+    {
+      "kennung": "M261",
+      "ebene": "land",
+      "beschreibung": "Bauvorschriften für öffentliche Gebäude um eine Pflicht zur anerkannten Bautradition ergänzen.",
+      "zitat": "Wir werden dem ein Ende bereiten, indem wir der Bauordnung des Landes [Land] (BauO [Land]) eine Richtlinie einfügen, die vorschreibt, dass jedes Bauobjekt, bei dem das Land oder eine Kommune Träger ist und das einem öffentlichen Zweck dient, eine anerkannte Bautradition aufzugreifen hat.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "bbb90c9d2ee837a1"
+    },
+    {
+      "kennung": "M262",
+      "ebene": "land",
+      "beschreibung": "[Land] Mobilitätsgesetz in ein funktionales Infrastrukturgesetz umwandeln.",
+      "zitat": "Die Umwandlung des Gesetzes in ein funktionales Infrastrukturgesetz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "c75de6f4ce1a14de"
+    },
+    {
+      "kennung": "M263",
+      "ebene": "bund",
+      "beschreibung": "Für kleine und mittlere Unternehmen Ist-Besteuerung bei der Umsatzsteuer und vereinfachte Gewinnermittlung ermöglichen.",
+      "zitat": "So sollen mehr Unternehmen als bisher die Möglichkeit zur Ist-Besteuerung bei der Umsatzsteuer und zur vereinfachten Gewinnermittlung erhalten.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "fe13c4193ba4c3fb"
+    },
+    {
+      "kennung": "M264",
+      "ebene": "bund",
+      "beschreibung": "Once-Only-Prinzip in der Steuerverwaltung umsetzen: Informationen nur einmal bereitstellen müssen.",
+      "zitat": "Wir setzen uns dafür ein, dass Once-Only-Prinzip konsequent in der Steuerverwaltung umgesetzt wird. Bürger und Unternehmen sollen bestimmte Informationen der Verwaltung nur einmal bereitstellen müssen.",
+      "ursachen_ids": [
+        6804
+      ],
+      "pruefsumme": "ebd977113c384cc7"
+    },
+    {
+      "kennung": "M265",
+      "ebene": "land",
+      "beschreibung": "Transparente Verfahren für die Kreisumlage einführen und den Landkreisen eine eigene, unabhängige Einnahmebasis schaffen.",
+      "zitat": "Schließlich wollen wir transparente Verfahren für die Kreisumlage einführen und den Landkreisen eine eigene, unabhängige Einnahmebasis schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "66bb68dfecefd928"
+    },
+    {
+      "kennung": "M266",
+      "ebene": "bund",
+      "beschreibung": "Bürokratieabbau fortsetzen und einen Digitalisierungsschub für die Bauverwaltung",
+      "zitat": "Unser Ziel: Der Bürokratieabbau muss fortgesetzt werden und die Bauverwaltung einen Digitalisierungsschub erhalten.",
+      "ursachen_ids": [
+        6806
+      ],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "8cca68dc50273e34"
+    },
+    {
+      "kennung": "M267",
+      "ebene": "land",
+      "beschreibung": "Das Vergaberecht soll vereinfacht werden.",
+      "zitat": "Planfeststellungen werden reduziert, Vergaberecht vereinfacht",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "a5359e8c8d25e8ba"
+    },
+    {
+      "kennung": "M268",
+      "ebene": "bund",
+      "beschreibung": "Strategisches Personalmanagement für die Modernisierung der Verwaltung",
+      "zitat": "Mit einem strategischen Personalmanagement treiben wir die Modernisierung der Verwaltung voran.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "7e530d76687a26ee"
+    },
+    {
+      "kennung": "M269",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung weiter entschlacken und mittelfristig bundesweit vereinheitlichen.",
+      "zitat": "Wir werden die Landesbauordnung weiter entschlacken und mittelfristig bundesweit vereinheitlichen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "6dc3eb6b43a39af7"
+    },
+    {
+      "kennung": "M270",
+      "ebene": "land",
+      "beschreibung": "Ein unabhängiges Normenkontrollgremium prüft Gesetze und Verordnungen vor Beschluss auf Bürokratie und Folgekosten.",
+      "zitat": "Wir wollen ein unabhängiges Normenkontrollgremium schaffen, das Gesetze und Verordnungen vor Beschluss auf Folgekosten, Bürokratie und Belastungen für Kommunen, Wirtschaft und Bürger prüft – und die Ergebnisse verpflichtend veröffentlicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "bbf5f602f705b768"
+    },
+    {
+      "kennung": "M271",
+      "ebene": "land",
+      "beschreibung": "KI-basierte Verwaltungssoftware, die Verwaltungsmitarbeitende von Routineaufgaben entlastet.",
+      "zitat": "Aufgrund des absehbar nicht auflösbaren Personalmangels in der [Land] Verwaltung werden wir eine KI-basierte Verwaltungssoftware zur Anwendung bringen, die in einem ersten Schritt Vorschläge zur Auflösung von Gesetzeskonflikten erarbeitet und daraus resultierend die Verwaltungsmitarbeiterinnen und -mitarbeiter von Routineaufgaben befreit […]",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "dbd45ccb76f29fbc"
+    },
+    {
+      "kennung": "M272",
+      "ebene": "bund",
+      "beschreibung": "Kindergrundsicherung einführen und Antragsverfahren automatisieren",
+      "zitat": "Deshalb wollen wir schnellstmöglich eine Kindergrundsicherung einführen. Mit ihr wollen wir Antragsverfahren weiter verschlanken und stetig automatisieren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "d096aa02dfcb3649"
+    },
+    {
+      "kennung": "M273",
+      "ebene": "bund",
+      "beschreibung": "Aufgabenänderungen zwischen Bund und Ländern nur mit geänderten Finanzierungsströmen, also mit Gegenfinanzierung.",
+      "zitat": "Werden Aufgaben zwischen Bund und Ländern verändert, muss dies auch durch eine Änderung der Finanzierungsströme unterlegt sein.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "e4f07c5031cc6b7a"
+    },
+    {
+      "kennung": "M274",
+      "ebene": "land",
+      "beschreibung": "Grund- und Gewerbesteuer langfristig durch einen kommunalen Zuschlag mit eigenem Hebesatzrecht ersetzen.",
+      "zitat": "Langfristig wollen wir die Grund- und Gewerbesteuer abschaffen und durch einen kommunalen Zuschlag mit eigenem Hebesatzrecht auf die Körperschaftsteuer und auf die Einkommensteuer sowie ggf. einen höheren Anteil der Kommunen an der Umsatzsteuer ersetzen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "90741367388298cb"
+    },
+    {
+      "kennung": "M275",
+      "ebene": "land",
+      "beschreibung": "Planung und Genehmigung von Straßenbauvorhaben deutlich vereinfachen.",
+      "zitat": "Ebenfalls müssen die Planung und Genehmigung von Straßenbauvorhaben deutlich vereinfacht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "12ea90f22a6354cf"
+    },
+    {
+      "kennung": "M276",
+      "ebene": "bund",
+      "beschreibung": "Vorausgefüllte Einkommensteuererklärung zum Standard machen, Erstattungen automatisch",
+      "zitat": "Wir wollen Steuerbürokratie abbauen: Die vorausgefüllte Einkommensteuererklärung soll zum Standard werden.",
+      "ursachen_ids": [
+        6804
+      ],
+      "pruefsumme": "8323b271bdad6f27"
+    },
+    {
+      "kennung": "M277",
+      "ebene": "land",
+      "beschreibung": "Kommunen erhalten die nötigen Mittel, wenn Bund oder Land ihnen zusätzliche Aufgaben übertragen",
+      "zitat": "Der Grundsatz „Wer bestellt, bezahlt“ bleibt Leitlinie: Wenn Bund oder Land Kommunen zusätzliche Aufgaben übertragen, müssen sie die dafür die nötigen Mittel bereitstellen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "ab139fe0996d2251"
+    },
+    {
+      "kennung": "M278",
+      "ebene": "land",
+      "beschreibung": "Landesangebote mit KI und digitalen Lösungen für Kommunen schaffen, um Abläufe zu straffen.",
+      "zitat": "Wir werden: […] koordinierte Landesangebote schaffen, bei denen Künstliche Intelligenz (KI) Prozesse in Kommunen optimiert, Abläufe gestrafft und Insellösungen vermieden werden, die Zusammenarbeit erschweren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "76af208b94e98aa7"
+    },
+    {
+      "kennung": "M279",
+      "ebene": "land",
+      "beschreibung": "Barrierefreiheit mit Augenmaß und am tatsächlichen Bedarf ausbauen.",
+      "zitat": "Deshalb fordern wir den Ausbau der Barrierefreiheit mit Augenmaß und mit Orientierung am tatsächlichen Bedarf.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "f1082e68c79c7bf7"
+    },
+    {
+      "kennung": "M280",
+      "ebene": "land",
+      "beschreibung": "Investitionen auf hohem Niveau fortsetzen und das strukturelle Defizit des Landeshaushalts verringern",
+      "zitat": "Investitionen in die Zukunft der Stadt wollen wir insgesamt auf einem hohen Niveau fortsetzen und gleichzeitig das bestehende strukturelle Defizit deutlich verringern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "de039f44e556dbd6"
+    },
+    {
+      "kennung": "M281",
+      "ebene": "land",
+      "beschreibung": "Konnexität umsetzen: Wer Aufgaben bestellt, muss zwischen Land und Kommunen auch bezahlen.",
+      "zitat": "Wir sorgen dafür, dass unsere Kommunen funktionieren, indem wir: […] eine echte Umsetzung von Konnexität zwischen Land und den Kommunen fördern: Wer bestellt, muss auch bezahlen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "bc2c1ada539c3e22"
+    },
+    {
+      "kennung": "M282",
+      "ebene": "land",
+      "beschreibung": "Bauämter mit moderner IT unterstützen, damit Vorgänge schneller und fehlerfrei laufen.",
+      "zitat": "Feuerwehr, Polizei und Bauämter unterstützen wir mit moderner IT, damit Vorgänge schneller und fehlerfrei laufen.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "e349c87d867fc6e6"
+    },
+    {
+      "kennung": "M283",
+      "ebene": "land",
+      "beschreibung": "Aufgabengerechte Finanzausstattung der Kommunen durch Bund und Land, damit übertragene und Pflichtaufgaben finanziert werden können.",
+      "zitat": "Dafür braucht es: eine aufgabengerechte Finanzausstattung der Kommunen durch Bund und Land, damit Pflicht- und übertragene Aufgaben zuverlässig finanziert werden können.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "ffc5191c4cff73ed"
+    },
+    {
+      "kennung": "M284",
+      "ebene": "bund",
+      "beschreibung": "Steuergesetze verständlicher machen: Gesetzessprache vereinfachen und veraltete Vorschriften streichen.",
+      "zitat": "Steuergesetze lesen und verstehen. Sie müssen für Bürger, Unternehmen und Verwaltung verständlicher werden. Dazu vereinfachen wir vor allem die Gesetzessprache und streichen veraltete Vorschriften, die nicht mehr angewendet werden.",
+      "ursachen_ids": [
+        6804
+      ],
+      "pruefsumme": "fa5814caed187c68"
+    },
+    {
+      "kennung": "M285",
+      "ebene": "land",
+      "beschreibung": "Die Partei spricht sich für eine Grundsteuer C aus, mit der baureife Grundstücke höher belastet werden.",
+      "zitat": "Um diese Anreize zukünftig noch gezielter setzen zu können, sprechen wir uns außerdem für die Einführung einer Grundsteuer C aus, mit der nur baureife Grundstücke besonders hoch belastet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "e1ca68db75ffb06a"
+    },
+    {
+      "kennung": "M286",
+      "ebene": "land",
+      "beschreibung": "Klimaschutz als Pflichtaufgabe der Kommunen dauerhaft über den Finanzausgleich finanzieren.",
+      "zitat": "Wir wollen: […] Klimaschutz zur Pflichtaufgabe der Kommunen machen und über das Finanzausgleichsgesetz dauerhaft finanzieren,",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "1fc60ddc68afe56f"
+    },
+    {
+      "kennung": "M287",
+      "ebene": "bund",
+      "beschreibung": "Befristete, unbürokratische Investitionsprämie von 10 Prozent für Unternehmen einführen",
+      "zitat": "Dazu führen wir eine auf fünf Jahre befristete, unbürokratische Investitionsprämie von 10 Prozent für alle Unternehmen und alle Investitionen mit Ausnahme der Gebäudeinvestitionen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6803
+      ],
+      "pruefsumme": "87ee8f0b39909ccd"
+    },
+    {
+      "kennung": "M288",
+      "ebene": "land",
+      "beschreibung": "Die KI-gestützte Digitalisierung in den Bauämtern vorantreiben",
+      "zitat": "Dazu treiben wir die die KI unterstützte Digitalisierung in den Bauämtern voran.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "2825b8af454af9d6"
+    },
+    {
+      "kennung": "M289",
+      "ebene": "land",
+      "beschreibung": "Reform der Kommunalfinanzierung mit Flächenfaktor, kommunaler Grundsicherung und verlässlicher Finanzausstattung; Steuerkraftzahl künftig nach dem Mittel der letzten drei Jahre.",
+      "zitat": "Wir fordern eine Reform der Kommunalfinanzierung, die einen Flächenfaktor, eine kommunale Grundsicherung und verlässliche Finanzausstattung umfasst, damit Städte und Gemeinden ihre Aufgaben zuverlässig erfüllen können.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "b7f114d2ebddad9e"
+    },
+    {
+      "kennung": "M290",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsprozesse für den Glasfaser- und 5G-Ausbau beschleunigen",
+      "zitat": "Wir werden bessere Rahmenbedingungen für den Ausbau von Glasfaser und 5G-Mobilfunk schaffen, indem wir Genehmigungsprozesse beschleunigen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "fe621d2fc2ab557e"
+    },
+    {
+      "kennung": "M291",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Absetzbarkeit haushaltsnaher Dienstleistungen verbessern.",
+      "zitat": "Haushaltsnahe Dienstleistungen stärken. Wir verbessern die steuerliche Absetzbarkeit haushaltsnaher Dienstleistungen.",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "3f2218ea9e40e7e4"
+    },
+    {
+      "kennung": "M292",
+      "ebene": "land",
+      "beschreibung": "Vereinfachte Genehmigungsverfahren für Clubs, kleine Musikspielstätten und Open-Air-Formate.",
+      "zitat": "Neben dem von uns eingeführten Schallschutzfonds und der Unterstützung der Arbeit der Clubcommission nutzen wir sämtliche Instrumente, um Clubs, kleine Musikspielstätten und Open-Air-Formate langfristig zu sichern: von einer besseren Absicherung durch planungsrechtliche Vorgaben und Auflagen durch Land und Bezirke über vereinfachte Genehmigungsverfahren […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "b9fca700179046dc"
+    },
+    {
+      "kennung": "M293",
+      "ebene": "land",
+      "beschreibung": "Konnexität für alle Bereiche: Wer Aufgaben bestellt, bezahlt auch.",
+      "zitat": "Dabei muss «Konnexität» für alle Bereiche gelten: Wer bestellt, bezahlt.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "1ed2d375e6b6ebe9"
+    },
+    {
+      "kennung": "M294",
+      "ebene": "bund",
+      "beschreibung": "Baurecht vereinfachen, Verfahren digitalisieren und bundesweit angleichen",
+      "zitat": "Dazu werden wir das Baurecht vereinfachen, Verfahren digitalisieren und bundesweit angleichen – davon profitieren alle Formen des Bauens.",
+      "ursachen_ids": [
+        6807
+      ],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "510ada60f468abed"
+    },
+    {
+      "kennung": "M295",
+      "ebene": "land",
+      "beschreibung": "Bezirken einen größeren Anteil aus dem Sondervermögen des Bundes geben.",
+      "zitat": "Die Bezirke erhalten von uns einen größeren Anteil aus dem Sondervermögen des Bundes.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "63c5b71243c061ac"
+    },
+    {
+      "kennung": "M296",
+      "ebene": "land",
+      "beschreibung": "Keine zusätzlichen Aufgaben an die Kommunen übertragen, bestehende Aufgaben kritisch hinterfragen.",
+      "zitat": "Wir werden keine zusätzlichen Aufgaben an die Kommunen übertragen, sondern bestehende Aufgaben kritisch hinterfragen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "6550552f7131e31a"
+    },
+    {
+      "kennung": "M297",
+      "ebene": "land",
+      "beschreibung": "Genehmigungsfiktion einführen, Kontrollen stärker auf Stichproben umstellen",
+      "zitat": "Wir digitalisieren Genehmigungs- und Vergabeverfahren vollständig, führen eine Genehmigungsfiktion ein und setzen bei Kontrollen stärker auf Stichproben statt auf Verwendungsnachweisprüfung.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "4d2f67f05a55df91"
+    },
+    {
+      "kennung": "M298",
+      "ebene": "land",
+      "beschreibung": "Systematische Aufgaben- und Ausgabenprüfung über alle Ressorts, mit Kosten-Nutzen-Abwägung.",
+      "zitat": "Eine systematische Aufgaben- und Ausgabenprüfung (Spending Review) über alle Ressorts hinweg;",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "8a3fe94a68fadd16"
+    },
+    {
+      "kennung": "M299",
+      "ebene": "land",
+      "beschreibung": "Rechtliche Rahmenbedingungen für Fernwärme-Genehmigungen sollen angepasst werden, damit Verfahren schneller werden.",
+      "zitat": "[Partei] fordert Vorrang für derartige Projekte. Dazu sind auch die rechtlichen Rahmenbedingungen anzupassen, um die Genehmigungsverfahren zu vereinfachen und beschleunigen zu können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "8aa4a36d38835c95"
+    },
+    {
+      "kennung": "M300",
+      "ebene": "bund",
+      "beschreibung": "Gewerbesteuerumlage der Gemeinden abschaffen, damit Städte und Gemeinden finanziell entlastet werden.",
+      "zitat": "Die Gewerbesteuerumlage wird abgeschafft, was Städte und Gemeinden finanziell entlastet",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "fad4891f00ce136b"
+    },
+    {
+      "kennung": "M301",
+      "ebene": "land",
+      "beschreibung": "Land unterstützt Kommunen mit gutem Personal, moderner Technik, Daten und Schulungen.",
+      "zitat": "Ressourcen sichern: Kommunen brauchen gutes Personal, moderne Technik, Zugang zu Daten und Schulungen. Das Land unterstützt sie und lässt sie bei dieser Aufgabe nicht allein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "72dd87426eb370c3"
+    },
+    {
+      "kennung": "M302",
+      "ebene": "bund",
+      "beschreibung": "Rechtlichen Rahmen für durchgehend digitale Planung schaffen und digitale Systeme in Behörden stärken.",
+      "zitat": "Wir werden den rechtlichen Rahmen für durchgehend digitale Planung schaffen und den Einsatz entsprechender Systeme in Behörden stärken.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "c6348fe75538d3a2"
+    },
+    {
+      "kennung": "M303",
+      "ebene": "land",
+      "beschreibung": "Entschuldungsprogramme für hoch verschuldete Kommunen fortführen und weiterentwickeln.",
+      "zitat": "Für hoch verschuldete Kommunen werden wir nachhaltige Entschuldungsprogramme fortführen und weiterentwickeln.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "bd41ed5a777197b9"
+    },
+    {
+      "kennung": "M304",
+      "ebene": "land",
+      "beschreibung": "Landeshaushalt durch Prüfung aller Aufgaben und Ausgaben entlasten.",
+      "zitat": "Dazu stellen wir in einer strukturierten Analyse die gesamte Aufgabenwahrnehmung des Landes und alle Ausgaben auf den Prüfstand, um den Haushalt strukturell zu entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "84cf9232f0cda9f4"
+    },
+    {
+      "kennung": "M305",
+      "ebene": "land",
+      "beschreibung": "Kommunalen Finanzausgleich neu gewichten, damit jede Kommune ihre Pflichtaufgaben erfüllen kann.",
+      "zitat": "Gleichzeitig werden wir den kommunalen Finanzausgleich neu gewichten, damit jede Kommune – ob Dorf oder Stadt – ihre Pflichtaufgaben erfüllen kann.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "815b9d9582f7b679"
+    },
+    {
+      "kennung": "M306",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung vereinfacht: mehr Bauvorhaben genehmigungsfrei oder im vereinfachten Verfahren",
+      "zitat": "Wir haben außerdem zum Kosten- und Bürokratieabbau die Landesbauordnung umfassend überarbeitet, um das Schaffen von Wohnraum günstiger und schneller zu ermöglichen und die Verfahren zu vereinfachen, vor allem viel mehr Bauprojekte genehmigungsfrei oder im vereinfachten Baugenehmigungsverfahren zuzulassen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "1f8ff698983b34f6"
+    },
+    {
+      "kennung": "M307",
+      "ebene": "land",
+      "beschreibung": "Gewerbesteuer-Hebesatz in [Land] dem Niveau anderer Großstädte anpassen, höchstens 460 Prozent, für mehr kommunale Einnahmen.",
+      "zitat": "[Partei] setzt sich daher dafür ein, den Gewerbesteuer-Hebesatz in [Land] dem Niveau der anderen Großstädte anzupassen, allerdings höchstens auf 460 Prozent festzulegen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "0469a91bc04b660f"
+    },
+    {
+      "kennung": "M308",
+      "ebene": "land",
+      "beschreibung": "Bezahlung und Arbeitsausstattung in den Bezirken angleichen, damit Stellen besetzt werden können.",
+      "zitat": "Damit die Bezirke ihre Stellen auch gut besetzen können, müssen die schlechtere Arbeitsplatzausstattung und schlechtere Bezahlung aufgrund der Bewertungen beendet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "13260150240c098c"
+    },
+    {
+      "kennung": "M309",
+      "ebene": "land",
+      "beschreibung": "Gewerbesteuer-Hebesatz absenken, soweit finanzielle Spielräume bestehen.",
+      "zitat": "Wir werden mögliche finanzielle Spielräume für eine Absenkung des Gewerbesteuer-Hebesatzes nutzen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "495cf20573f1fffc"
+    },
+    {
+      "kennung": "M310",
+      "ebene": "land",
+      "beschreibung": "Verwaltung durch Entbürokratisierung und Verwaltungsvereinfachung effizienter machen",
+      "zitat": "Durch Entbürokratisierung, Verwaltungsvereinfachung und beschleunigte Verfahren machen wir die Verwaltung effizienter und bürgernäher.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "33656704c4678034"
+    },
+    {
+      "kennung": "M311",
+      "ebene": "land",
+      "beschreibung": "Kommunale Entscheidungsspielräume stärken, um unnötige bürokratische Anforderungen abzusenken.",
+      "zitat": "Stärkung kommunaler Entscheidungsspielräume, insbesondere beim Absehen von oder der Absenkung unnötiger bürokratischer Anforderungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "83328810ef31b93a"
+    },
+    {
+      "kennung": "M312",
+      "ebene": "land",
+      "beschreibung": "Grundsteuer nicht mehr auf Mieterinnen und Mieter umlegen.",
+      "zitat": "Wir wollen: […] dass die Grundsteuer nicht mehr auf die Mieter:innen umgelegt wird;",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "ee167f58ca70cf05"
+    },
+    {
+      "kennung": "M313",
+      "ebene": "land",
+      "beschreibung": "Fachkräftesicherung in Bauberufen durch Ausbildungsinitiativen, Imagekampagnen und Qualifizierung.",
+      "zitat": "Mit Maßnahmen zur Fachkräftesicherung in Bauberufen wie Ausbildungsinitiativen, Imagekampagnen oder praxisnahen Qualifizierungsangeboten wollen wir den Nachwuchs sichern",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "7c1647f91e9b2c32"
+    },
+    {
+      "kennung": "M314",
+      "ebene": "land",
+      "beschreibung": "Bauverwaltung des Landes digitalisieren und mit KI effizienter machen; Kommunen mit Vorlagen für Bauprojekte unterstützen.",
+      "zitat": "Darum werden wir die Prozesse der Staatlichen Bau- und Liegenschaftsverwaltung konsequent und zügig optimieren und digitalisieren und sie durch den Einsatz Künstlicher Intelligenz effizienter machen. Um die Kommunen angesichts der demographischen Entwicklung fachlich zu unterstützen, werden wir Vorlagen für die standardisierte Umsetzung von Bauprojekten zur Verfügung stellen.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "19617d825f7813e8"
+    },
+    {
+      "kennung": "M315",
+      "ebene": "land",
+      "beschreibung": "Umfassende Aufgabenkritik in Landesministerien und Behörden; Doppelstrukturen und überflüssige Beauftragtenposten werden gestrichen.",
+      "zitat": "Wir werden eine umfassende Aufgabenkritik in allen Ministerien und nachgeordneten Behörden durchführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "b16b563f9871376b"
+    },
+    {
+      "kennung": "M316",
+      "ebene": "land",
+      "beschreibung": "Ausreichende Personalkapazitäten in den Bauämtern sicherstellen.",
+      "zitat": "Für mehr Tempo bei der Schaffung von Wohnraum wollen wir: […] ausreichende Personalkapazitäten in den Bauämtern sicherstellen.",
+      "ursachen_ids": [
+        6806
+      ],
+      "pruefsumme": "07d3e524e7ab304c"
+    },
+    {
+      "kennung": "M317",
+      "ebene": "land",
+      "beschreibung": "Bezirkliche Bauplanungsämter stärken.",
+      "zitat": "Die bezirklichen Bauplanungsämter werden wir stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "7f01ba52026a7296"
+    },
+    {
+      "kennung": "M318",
+      "ebene": "bund",
+      "beschreibung": "Bauantrag gilt als genehmigt, wenn die Behörde nicht fristgerecht reagiert.",
+      "zitat": "Reagiert die Behörde nicht fristgerecht, gilt der Bauantrag als genehmigt.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "500592df25e845ad"
+    },
+    {
+      "kennung": "M319",
+      "ebene": "bund",
+      "beschreibung": "Barrierefreiheit als Standard stärker in der Förderung verankern",
+      "zitat": "Barrierefreiheit soll als Standard stärker in der Fördersystematik verankert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "311ec0b11a43f4e4"
+    },
+    {
+      "kennung": "M320",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Anwendung von UVgO und VOB/A für kommunale Auftraggeber weitgehend abschaffen.",
+      "zitat": "Die verbindliche Anwendung der Unterschwellenvergabeordnung (UVgO) sowie der VOB/A für kommunale Auftraggeber wird weitgehend abgeschafft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "fb640a494629d443"
+    },
+    {
+      "kennung": "M321",
+      "ebene": "bund",
+      "beschreibung": "Rüstungsindustrie vertraglich zur Haftung für Kostensteigerungen und Verzögerungen verpflichten.",
+      "zitat": "Die Bundesregierung muss die Rüstungsindustrie vertraglich verpflichten, für Kostensteigerungen und Verzögerungen bei Rüstungsprojekten zu haften.",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "a5f4fa04e47db5e6"
+    },
+    {
+      "kennung": "M322",
+      "ebene": "land",
+      "beschreibung": "Bauordnung zu einer Umbauordnung weiterentwickeln und mit den Landesbauordnungen anderer Bundesländer harmonisieren.",
+      "zitat": "Wir setzen uns dafür ein, die Bauordnung zu einer Umbauordnung weiterzuentwickeln und sie mit den Landesbauordnungen anderer Bundesländer zu harmonisieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "7797102d1547752d"
+    },
+    {
+      "kennung": "M323",
+      "ebene": "land",
+      "beschreibung": "Finanzierungsmodell der Bezirke reformieren und das Konnexitätsprinzip umsetzen",
+      "zitat": "Dafür reformieren wir das Finanzierungsmodell der Bezirke, setzen das Konnexitätsprinzip konsequent um und streben ein Budgetierungssystem an, das einer wachsenden Stadt gerecht wird.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "2e729f79cb3bbf14"
+    },
+    {
+      "kennung": "M324",
+      "ebene": "land",
+      "beschreibung": "Regelungen für Umbauten, Aufstockungen und bauliche Nebenanlagen vereinfachen; mehr Vorhaben genehmigungs- oder verfahrensfrei stellen.",
+      "zitat": "Zudem werden wir Regelungen für Umbauten, Aufstockungen und bauliche Nebenanlagen vereinfachen und die Landesbauordnung weiter an den Bedürfnissen unserer Bürgerinnen und Bürger und Unternehmen ausrichten",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "950598cccdea8bf0"
+    },
+    {
+      "kennung": "M325",
+      "ebene": "land",
+      "beschreibung": "Die Bund-Länder-Finanzbeziehungen sollen so neu geordnet werden, dass die kommunale Ebene gestärkt wird.",
+      "zitat": "Kommunen erhalten bislang einen zu geringen Anteil an den öffentlichen Einnahmen. [Partei] [Land] setzt sich deshalb für eine Neuordnung der Bund-Länder-Finanzbeziehungen ein, die die kommunale Ebene stärkt.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "be99d8afff60546b"
+    },
+    {
+      "kennung": "M326",
+      "ebene": "land",
+      "beschreibung": "Mindestumfang freiwilliger kommunaler Leistungen im Finanzausgleichsgesetz festschreiben.",
+      "zitat": "Wir werden: […] einen Mindestumfang an freiwilligen Leistungen der Kommune im Finanzausgleichsgesetz festschreiben, damit Vereine, Kultur, Sport und Spielplätze auch in schwierigen Zeiten gesichert sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "a73fc465a7adf942"
+    },
+    {
+      "kennung": "M327",
+      "ebene": "land",
+      "beschreibung": "Ausreichende und verlässliche Finanzierung kommunaler Aufgaben statt eines bürokratischen Förderwesens.",
+      "zitat": "Ausreichende und verlässliche Finanzierung kommunaler Aufgaben statt eines immer weiter ausufernden, bürokratischen Förderwesens.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "0599c1bb40f2d8c6"
+    },
+    {
+      "kennung": "M328",
+      "ebene": "bund",
+      "beschreibung": "Steuergutschriften für niedrige Einkommen und Alleinerziehende einführen",
+      "zitat": "Um insbesondere niedrige Einkommen, Alleinerziehende und auch Menschen, die mit Bürgergeld aufstocken müssen, zielgenau und unbürokratisch zu entlasten, führen wir Steuergutschriften ein.",
+      "ursachen_ids": [
+        6803
+      ],
+      "ursachen_offen": [
+        6804
+      ],
+      "pruefsumme": "e03433d29a2f30c5"
+    },
+    {
+      "kennung": "M329",
+      "ebene": "land",
+      "beschreibung": "Digitale Bauanträge im ganzen Land einführen",
+      "zitat": "Wir streben ein schnellstmögliches Ausrollen digitaler Bauanträge im ganzen Land an.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "94e8f20e7aa59727"
+    },
+    {
+      "kennung": "M330",
+      "ebene": "bund",
+      "beschreibung": "Software der öffentlichen Verwaltung möglichst quelloffen beschaffen, damit Programme ohne Zusatzkosten weitergenutzt werden.",
+      "zitat": "Software, die öffentliche Verwaltungen einkaufen oder entwickeln lassen, darf nur noch in Ausnahmefällen proprietär sein Einmal entwickelte Programme können in anderen Verwaltungen und Kommunen ohne größere Zusatzkosten genutzt werden",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "a9fce1f23086f8c8"
+    },
+    {
+      "kennung": "M331",
+      "ebene": "bund",
+      "beschreibung": "Gebäudetyp E für kostengünstigeres, aber sicheres Bauen schaffen.",
+      "zitat": "Mit dem Gebäudetyp E – wie „Einfach“ – schaffen wir die Voraussetzungen für kostengünstigeres, aber sicheres Bauen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "003ab749a3f3505f"
+    },
+    {
+      "kennung": "M332",
+      "ebene": "land",
+      "beschreibung": "Kommunen durch mehr direkte Zuweisungen statt komplizierter Förderprogramme finanziell stärken.",
+      "zitat": "Wir sorgen dafür, dass unsere Kommunen funktionieren, indem wir: die finanzielle Handlungsfähigkeit der Kommunen stärken. Durch mehr direkte Zuweisungen statt komplizierte Förderprogramme.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "de0b203eb7478f2f"
+    },
+    {
+      "kennung": "M333",
+      "ebene": "land",
+      "beschreibung": "Neue Regeln mit einem Ablaufdatum versehen, damit ihre Wirksamkeit überprüft wird.",
+      "zitat": "Wir werden: […] jede neue Regel mit einem Ablaufdatum versehen, damit ihre Wirksamkeit überprüft werden kann und sie entweder aktiv verlängert werden muss oder automatisch ausläuft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "0dd62c432efe5149"
+    },
+    {
+      "kennung": "M334",
+      "ebene": "bund",
+      "beschreibung": "EEG-Umlage, CO₂-Steuer und Gebäudeenergiegesetz abschaffen.",
+      "zitat": "Ideologiegetriebene Kosten wie EEG-Umlage, CO₂-Steuer und das Gebäudeenergiegesetz (GEG) werden wir abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "3d9537ead27e3596"
+    },
+    {
+      "kennung": "M335",
+      "ebene": "land",
+      "beschreibung": "Konnexitätsgesetz: Wer Aufgaben bestellt, bezahlt auch; Finanzierung der Bezirke wird damit gesichert.",
+      "zitat": "Um dieses Ziel zu erreichen, werden wir das in der [Land] Verfassung verankerte Konnexitätsgesetz im Rahmen der Finanzierung der Bezirke etablieren.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "3cf72b443297bef8"
+    },
+    {
+      "kennung": "M336",
+      "ebene": "land",
+      "beschreibung": "Echte Umverteilung zugunsten der Städte und Gemeinden, auch über den kommunalen Finanzausgleich.",
+      "zitat": "Wir setzen uns ein für: eine echte Umverteilung zugunsten der Städte und Gemeinden,",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "7bcd0974136c51c3"
+    },
+    {
+      "kennung": "M337",
+      "ebene": "land",
+      "beschreibung": "Strategische Personalbedarfsplanung, um den Personalbestand der Verwaltung zu stabilisieren.",
+      "zitat": "Unser Ziel ist, den […] aufgebauten Personalbestand im Land [Land] zu stabilisieren. Dies wollen wir mit Hilfe einer strategischen Personalbedarfsplanung erreichen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "c7eb7dfab5d83222"
+    },
+    {
+      "kennung": "M338",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Mindestfinanzausstattung für jede Kommune und Sonderprogramm zum Abbau alter Kassenkredite.",
+      "zitat": "Wir fordern deshalb eine verbindliche Mindestfinanzausstattung für jede Kommune sowie ein Sonderprogramm zum Abbau alter Kassenkredite.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "0ed599d3738b9c85"
+    },
+    {
+      "kennung": "M339",
+      "ebene": "bund",
+      "beschreibung": "Bürokratische Hürden und technische Normen für Menschen mit Behinderung abbauen",
+      "zitat": "Bürokratische Hürden und technische Normen, die Menschen mit Behinderung an ihrer Teilhabe hindern, wollen wir abbauen […].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "28026cbb4d40ef19"
+    },
+    {
+      "kennung": "M340",
+      "ebene": "land",
+      "beschreibung": "Verfahrensfrist von zwei Jahren für Bebauungspläne im Rahmen des Bau-Turbos",
+      "zitat": "Den Wohnungsbau insgesamt kurbeln wir mit dem „Bau-Turbo“ an. Wir setzen ein 2-Jahres-Ziel bei Bebauungsplänen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "8564c680449ba618"
+    },
+    {
+      "kennung": "M341",
+      "ebene": "land",
+      "beschreibung": "Altschuldenfonds einrichten, um strukturell überschuldete Kommunen zu entlasten.",
+      "zitat": "Zur Entlastung strukturell überschuldeter Kommunen wollen wir einen Altschuldenfonds einrichten.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "55240d1e3c85ce87"
+    },
+    {
+      "kennung": "M342",
+      "ebene": "land",
+      "beschreibung": "Genehmigung gilt als erteilt, wenn die Behörde die Entscheidungsfrist überschreitet.",
+      "zitat": "Wir führen eine Genehmigungsfiktion ein: Wenn eine Behörde die vorgeschriebene Entscheidungsfrist überschreitet, gilt der Antrag automatisch als genehmigt.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "b47527f2ac961a9f"
+    },
+    {
+      "kennung": "M343",
+      "ebene": "land",
+      "beschreibung": "Milieuschutz-Regeln ändern, damit bauliche Veränderungen und Neubau leichter möglich sind.",
+      "zitat": "Wir streben eine Gesetzesänderung an, so dass bauliche Veränderungen und Neubautätigkeit leichter durchgeführt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "7fb14741c5b898c8"
+    },
+    {
+      "kennung": "M344",
+      "ebene": "land",
+      "beschreibung": "Abbau überflüssiger Landesverordnungen und Gebühren.",
+      "zitat": "Durch den entschlossenen Abbau überflüssiger Landesverordnungen und Gebühren schaffen wir neue Freiräume für Wirtschaft und Innovation.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "077cec0f0ab37d1e"
+    },
+    {
+      "kennung": "M345",
+      "ebene": "land",
+      "beschreibung": "Genehmigungs- und Verwaltungsverfahren sollen Ende-zu-Ende digitalisiert werden, vom Antrag bis zum Bescheid.",
+      "zitat": "Genehmigungs- und Verwaltungsverfahren werden deshalb konsequent Ende-zu-Ende digitalisiert – vom Antrag bis zum Bescheid.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "b870249f5f03a3ef"
+    },
+    {
+      "kennung": "M346",
+      "ebene": "land",
+      "beschreibung": "Künftige steuerpolitische Entscheidungen an Aufkommensneutralität binden.",
+      "zitat": "Künftige steuerpolitische Entscheidungen müssen dem Anspruch der Aufkommensneutralität gerecht werden und dürfen nicht zu verdeckten Mehrbelastungen führen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6801
+      ],
+      "pruefsumme": "3eb2aca6a1035700"
+    },
+    {
+      "kennung": "M347",
+      "ebene": "land",
+      "beschreibung": "Ein bedarfsgerechter kommunaler Finanzausgleich soll die tatsächlichen Aufgaben der Gemeinden abbilden.",
+      "zitat": "[Partei] [Land] fordert einen bedarfsgerechten kommunalen Finanzausgleich (FAG), der die tatsächlichen Aufgaben der Gemeinden abbildet.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "a870d7a4daa3059d"
+    },
+    {
+      "kennung": "M348",
+      "ebene": "land",
+      "beschreibung": "Heizungsnormen praktikabler anpassen, damit Gebäude nicht unnötig überdimensioniert werden.",
+      "zitat": "Wir werden Heizungsnormen praktikabel anpassen, damit es nicht mehr zu unnötigen Überdimensionierungen kommt, die Projekte unrentabel machen.",
+      "ursachen_ids": [
+        6807
+      ],
+      "pruefsumme": "d99cec7896de5a84"
+    },
+    {
+      "kennung": "M349",
+      "ebene": "bund",
+      "beschreibung": "Tonnagesteuer-Privileg der großen Reeder abschaffen; Gewinne normal besteuern.",
+      "zitat": "Wir wollen das Tonnagesteuer-Privileg der großen Reeder abschaffen und deren Gewinne der ordentlichen Gewinnbesteuerung unterwerfen",
+      "ursachen_ids": [
+        6803
+      ],
+      "pruefsumme": "f3128c53e126e5bc"
+    },
+    {
+      "kennung": "M350",
+      "ebene": "land",
+      "beschreibung": "Baugenehmigungen vereinfachen und beschleunigen, Kommunen beim digitalen Bauamt unterstützen",
+      "zitat": "Wir werden […] Wir vereinfachen und beschleunigen Baugenehmigungen und unterstützen die Kommunen bei der Schaffung eines durchgängig digitalen Bauamtes, für weniger Bürokratie und mehr Tempo beim Wohnungsbau.",
+      "ursachen_ids": [
+        6806,
+        6807
+      ],
+      "pruefsumme": "9d7a27032b14bdfe"
+    },
+    {
+      "kennung": "M351",
+      "ebene": "land",
+      "beschreibung": "Reform der Finanzbeziehungen zwischen Bund, Land und Kommunen und höherer kommunaler Anteil an den Steuereinnahmen.",
+      "zitat": "Dazu braucht es eine Reform der Finanzbeziehungen zwischen Bund, Land und Kommunen sowie eine Erhöhung des kommunalen Anteils an den Steuereinnahmen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "f08261d43b0f8c66"
+    },
+    {
+      "kennung": "M352",
+      "ebene": "bund",
+      "beschreibung": "Gender Budgeting als Instrument der Haushaltssteuerung einführen",
+      "zitat": "Wir setzen uns für die Einführung moderner Instrumente zur Haushaltssteuerung wie Gender Budgeting ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6805
+      ],
+      "pruefsumme": "fab90109931fc148"
+    },
+    {
+      "kennung": "M353",
+      "ebene": "land",
+      "beschreibung": "Digitalen Bauantrag flächendeckend und zügig einführen.",
+      "zitat": "Für mehr Tempo bei der Schaffung von Wohnraum wollen wir: den digitalen Bauantrag flächendeckend und zügig einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6806
+      ],
+      "pruefsumme": "66c984071c6c2b47"
+    },
+    {
+      "kennung": "M354",
+      "ebene": "land",
+      "beschreibung": "Kommunen erhalten Finanzmittel vorrangig über den allgemeinen kommunalen Finanzausgleich, u. a. die Infrastrukturpauschale.",
+      "zitat": "Deshalb stellen wir Finanzmittel vorrangig über den allgemeinen kommunalen Finanzausgleich, insbesondere die Infrastrukturpauschale, bereit.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "b984b2024491062c"
+    },
+    {
+      "kennung": "M355",
+      "ebene": "bund",
+      "beschreibung": "Volle Transparenz über alle Militärausgaben und Schluss mit teuren, sinnlosen Beraterverträgen.",
+      "zitat": "Volle Transparenz über alle Militärausgaben, Schluss mit teuren und sinnlosen Beraterverträgen",
+      "ursachen_ids": [
+        6805
+      ],
+      "pruefsumme": "9310c13d8e26a3bc"
+    },
+    {
+      "kennung": "M356",
+      "ebene": "bund",
+      "beschreibung": "Baurecht aus dem Erstellungszeitraum bleibt bei Bauvorschriften-Änderungen anwendbar.",
+      "zitat": "Zum Schutz von Eigentum und Bestand vor veränderten Bauvorschriften muss immer das Baurecht aus dem Erstellungszeitraum anwendbar bleiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "cf494a3c7455bfd6"
+    },
+    {
+      "kennung": "M357",
+      "ebene": "land",
+      "beschreibung": "Neue Aufgaben nur an Kommunen übertragen, wenn sie vollständig gegenfinanziert sind (Konnexitätsprinzip).",
+      "zitat": "Solide Finanzierung statt Verschiebebahnhöfe: Neue Aufgaben dürfen Kommunen nur übertragen werden, wenn sie vollständig gegenfinanziert sind. Das Konnexitätsprinzip („Wer bestellt, bezahlt.“) muss konsequent gelten.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "f444ed96170d2eb7"
+    },
+    {
+      "kennung": "M358",
+      "ebene": "land",
+      "beschreibung": "Möglichkeiten für eigenwirtschaftliche Tätigkeiten von Kommunen verbessern.",
+      "zitat": "Die Möglichkeiten für eigenwirtschaftliche Tätigkeiten und Beteiligungsmöglichkeiten von Kommunen verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "427eaf1d0d7b19cd"
+    },
+    {
+      "kennung": "M359",
+      "ebene": "land",
+      "beschreibung": "In Mischgebieten soll die Umwandlung geeigneter Gewerbeflächen zu Wohnraum grundsätzlich zulässig sein.",
+      "zitat": "In Mischgebieten soll die Umwandlung geeigneter Gewerbeflächen zu Wohnraum grundsätzlich zulässig sein, solange nicht-störende Gewerbe erhalten bleiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6807
+      ],
+      "pruefsumme": "bfa706c490abb245"
+    },
+    {
+      "kennung": "M360",
+      "ebene": "land",
+      "beschreibung": "Kulturpauschale im ländlichen Raum für soziokulturelle Angebote in Kommunen unter 25.000 Einwohnern, auch in Haushaltskonsolidierung.",
+      "zitat": "Wir wollen: […] eine Kulturpauschale im ländlichen Raum installieren, die als Landespauschale für soziokulturelle Einrichtungen im ländlichen Raum, die Kommunen (Städte unter 25.000 Einwohnern) über die Allgemeinen Kommunalfinanzen zusätzlich erhalten, um sicherzustellen, dass Kommunen, die sich in der Haushaltskonsolidierung befinden, niedrigschwellige soziokulturelle Angebote und Vereine vor Ort etc. unterstützen können,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6802
+      ],
+      "pruefsumme": "2f8700a7c32da01a"
+    },
+    {
+      "kennung": "M361",
+      "ebene": "land",
+      "beschreibung": "Bund soll die Kosten übertragener Aufgaben tragen (Konnexität).",
+      "zitat": "Das Ende der Entmündigung heißt für uns: Wenn [Land] neue Aufgaben verteilt, muss es auch die Kosten dafür tragen.",
+      "ursachen_ids": [
+        6802
+      ],
+      "pruefsumme": "787aea31df4a9ab1"
+    }
+  ]
+}
