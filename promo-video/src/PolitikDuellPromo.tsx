@@ -10,11 +10,10 @@ import { Scene5OutroCta } from './scenes/Scene5OutroCta';
 import { Studio3DStage } from './three/Studio3DStage';
 
 export type PolitikDuellPromoProps = {
-  /**
-   * Aktiviert die Wiedergabe der haptischen SFX-Dateien aus `public/audio/sfx/`.
-   * Standardmäßig `false`, solange nur die Platzhalter-Cues genutzt werden.
-   */
+  /** Aktiviert die gemasterten CC0-Foley-SFX aus `public/audio/sfx/`. */
   readonly enableSfxAudio: boolean;
+  /** Aktiviert das Editorial-Musikbett (`public/audio/bgm-editorial.mp3`). */
+  readonly bgm: boolean;
 };
 
 /**
@@ -24,9 +23,9 @@ export type PolitikDuellPromoProps = {
  * 1. Bright Editorial Paper Backdrop (#eef1f5 + tactile grain)
  * 2. Continuous React Three Fiber Studio Stage (3D smartphone, daylight softboxes, contact shadows)
  * 3. Modular Scene Overlays on a clean Remotion Studio Track (0–4 / 4–9 / 9–14 / 14–18 / 18–22 s)
- * 4. Beat-synced Haptic SFX Placeholder Track (120 BPM)
+ * 4. Studio Audio Mix: Editorial BGM + Peak-Aligned CC0 Haptic Foley SFX
  */
-export const PolitikDuellPromo: React.FC<PolitikDuellPromoProps> = ({ enableSfxAudio }) => {
+export const PolitikDuellPromo: React.FC<PolitikDuellPromoProps> = ({ enableSfxAudio, bgm }) => {
   const { fps } = useVideoConfig();
 
   return (
@@ -56,8 +55,8 @@ export const PolitikDuellPromo: React.FC<PolitikDuellPromoProps> = ({ enableSfxA
         </Sequence>
       </Track>
 
-      {/* Layer 4: Beat-Synced Haptic SFX Placeholders */}
-      <SfxPlaceholderTrack enableSfxAudio={enableSfxAudio} />
+      {/* Layer 4: Studio Audio Mix (Editorial BGM + Peak-Aligned CC0 Foley SFX) */}
+      <SfxPlaceholderTrack enableSfxAudio={enableSfxAudio} bgm={bgm} />
     </AbsoluteFill>
   );
 };

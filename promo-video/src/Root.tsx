@@ -13,7 +13,8 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{
-          enableSfxAudio: false,
+          enableSfxAudio: true,
+          bgm: true,
         }}
       />
     </>
