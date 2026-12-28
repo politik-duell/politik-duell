@@ -1,0 +1,386 @@
+{
+  "pruefsumme": "cb9c9e665d0ff9f370a6233288f360262e205f852a443d9d44e88f4654c57b31",
+  "thema": {
+    "id": 55,
+    "name": "Tiere und Landwirtschaft",
+    "ziel": "Tiere werden gut gehalten, Höfe können von ihrer Arbeit leben und fortbestehen, und wer Tiere hält, kann sie schützen und bezahlbar versorgen."
+  },
+  "ursachen": [
+    {
+      "id": 5501,
+      "beschreibung": "In Ställen wird Tierschutzrecht oft verletzt: 2024 gab es in knapp jedem vierten kontrollierten Betrieb Verstöße, kontrolliert wurde nur rund jeder fünfte.",
+      "ebene": "land"
+    },
+    {
+      "id": 5502,
+      "beschreibung": "Tiergerechtere Haltung kostet deutlich mehr (Agrarbeirat 2015: 13 bis 23 %, 3 bis 5 Mrd. Euro im Jahr). Kleine Mengen solcher Ware verteuern Schlachtung, Verarbeitung und Handel.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5503,
+      "beschreibung": "Erzeugerpreise für Milch hängen am Weltmarkt und schwanken stark (Okt. 2026: 13,7 % unter Vorjahr). Milchhöfe haben langfristig wenig gewonnen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5504,
+      "beschreibung": "Lieferverträge binden Milchhöfe lange und ausschließlich an eine Molkerei; der Preis steht oft erst nach der Lieferung fest (Bundeskartellamt 2017).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5505,
+      "beschreibung": "Vor allem kleinere Höfe haben oft keine Nachfolge: In Niedersachsen war sie 2020 unter 100 Hektar nur bei knapp einem Drittel geregelt (Inhaber ab 55).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5506,
+      "beschreibung": "Immer mehr Agrarfläche bewirtschaften Unternehmensgruppen (2024: 13 %, 2020: 11 %), meist im Osten und oft mit Spitze von außerhalb der Landwirtschaft.",
+      "ebene": "land"
+    },
+    {
+      "id": 5507,
+      "beschreibung": "Wölfe reißen Weidetiere (2025: 990 Übergriffe). Ungeschützte Herden sind leichte Beute, und auch ein Mindestschutz hält Wölfe nicht immer ab.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5508,
+      "beschreibung": "Tierärztliche Leistungen wurden sprunghaft teurer: im August 2023 um 27,2 % gegenüber dem Vorjahr, eine Folge der angepassten Gebührenordnung von 2022.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5501,
+        5502
+      ],
+      "text": "1: Einhaltung geltenden Rechts (Kontrollen, Veterinärämter, Strafen, Videoaufsicht). 2: Kosten und Absatz besserer Haltung (Stallumbau, Förderung, Abgaben, Label, Genehmigungen, Kostenschutz). Strengere Standards oder Verbote ohne Aussage zu Kontrolle oder Kosten: nur als ursachen_offen. Nicht dazu: Kennzeichnung allein zur Verbraucherinfo, Ammoniak."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5503,
+        5504
+      ],
+      "text": "3: Preisniveau und Schwankung der Milch (Markt, Mengen, Absicherung, Export). 4: Vertragsbeziehung zur Molkerei (Vertragspflicht, Laufzeit, Kündigung, Preisfestlegung, Erzeugerorganisationen). Allgemein „faire Erzeugerpreise“ ohne Weg: nur 3. Ladenpreise für die Kundschaft gehören zu Preise und Löhne."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5505
+      ],
+      "text": "Zu 5: Hofübergabe, Junglandwirte, Existenzgründung, Einkommen und Auflagen kleiner Betriebe, Erbschaftsteuer beim Hof. Nicht dazu: allgemeiner Bürokratieabbau ohne Bezug zur Landwirtschaft. Agrardiesel und Direktzahlungen ohne Bezug zu Nachfolge oder kleinen Höfen: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5506
+      ],
+      "text": "Zu 6: Bodenerwerb durch Investoren, Anteilskäufe, Grundstücksverkehrs- und Agrarstrukturrecht, Vorkaufsrechte, Verpachtung öffentlicher Flächen. Flächenverbrauch durch Bau oder Solaranlagen: nur als ursachen_offen. Wohnbauland gehört nicht dazu."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5507
+      ],
+      "text": "Zu 7: Wolfsabschuss, Jagdrecht, Schutzstatus, Bestandsregulierung, Herdenschutz, Ausgleich für Risse. Nicht dazu: allgemeiner Artenschutz ohne Wolf (Thema Natur). Wolfsmonitoring allein: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5508
+      ],
+      "text": "Zu 8: Gebührenordnung für Tierärzte, Umsatzsteuer auf Behandlungen, Zuschüsse oder Versicherung für Tierhalter. Nicht dazu: Tierheimförderung, Kastrationspflicht, Humanmedizin. Versorgungsengpässe bei Tierärzten ohne Kostenbezug: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 12749,
+      "name": "Tierschutzkontrollen ausbauen und Veterinärämter stärken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Routinekontrollen sind selten, viele Mängel bleiben unentdeckt. Dagegen: In Schweden kehren manche Verstöße trotz Kontrollen jährlich wieder. Der Vollzug liegt bei den Ländern, Amtstierärzte und Geld müssen aber erst gewonnen werden.",
+      "beleg_studie_url": "https://www.topagrar.com/rind/news/studie-vergehen-gegen-das-tierschutzgesetz-unter-der-lupe-20986.html"
+    },
+    {
+      "id": 12750,
+      "name": "Tierschutzrecht konsequenter anwenden und ahnden, ohne genannte Mittel (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Verstöße enden oft mit einer Belehrung statt einer Anzeige. Dagegen: Ohne mehr Kontrollen oder Personal bleibt offen, wie sich der Vollzug ändert. Rechtlich ist das Aufgabe der Länder.",
+      "beleg_studie_url": "https://www.topagrar.com/rind/news/studie-vergehen-gegen-das-tierschutzgesetz-unter-der-lupe-20986.html"
+    },
+    {
+      "id": 12751,
+      "name": "Häufigere Tierschutzkontrollen und härtere Strafen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Kontrollen sind selten, Verfahren enden oft ohne Folgen. Dagegen: Schwedische Daten zeigen wiederkehrende Verstöße trotz Kontrollen. Strafen kann der Bund ändern, Kontrollen und Personal liegen bei den Ländern.",
+      "beleg_studie_url": "https://www.topagrar.com/rind/news/studie-vergehen-gegen-das-tierschutzgesetz-unter-der-lupe-20986.html"
+    },
+    {
+      "id": 12752,
+      "name": "Verbandsklagerecht für Tierschutzorganisationen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Gerichte können Behördenentscheidungen prüfen, Präzedenzfälle wirken über den Einzelfall hinaus. Dagegen: In Nordrhein-Westfalen gab es in fünf Jahren nur sieben Klagen, die meisten blieben unentschieden. Mehrere Länder haben es eingeführt.",
+      "beleg_studie_url": "https://www.topagrar.com/management-und-politik/news/nrw-beschliesst-abschaffung-des-verbandsklagerechts-10127729.html"
+    },
+    {
+      "id": 12753,
+      "name": "Tiertransporte strenger kontrollieren und begrenzen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Eine Studie für das EU-Parlament sieht große Mängel im Vollzug und rät zu härteren Strafen. Dagegen: Die Haltung in den Ställen bleibt unberührt. Kontrollen sind Ländersache, Transportzeiten regelt vor allem EU-Recht.",
+      "beleg_studie_url": "https://www.topagrar.com/rind/news/studie-zeigt-mangelhafte-umsetzung-der-eu-tiertransportverordnung-20013493.html"
+    },
+    {
+      "id": 12754,
+      "name": "Tierschutzprüfungen anders organisieren, ohne mehr Kontrollen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Gebündelte oder gezieltere Prüfungen und mehr Austausch können knappe Amtszeit freisetzen. Dagegen: Ohne mehr Kontrollen bleibt offen, ob mehr Verstöße entdeckt werden. Die Länder können den Ablauf selbst regeln."
+    },
+    {
+      "id": 12755,
+      "name": "Veterinärämter für Kontrolle von Tierhandel und Qualzucht stärken (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Stärkere Ämter können geltendes Recht besser durchsetzen. Dagegen: Der Schwerpunkt liegt auf Handel und Zucht, Ställe profitieren höchstens mittelbar. Fachpersonal und Mittel müssen erst gewonnen werden."
+    },
+    {
+      "id": 12756,
+      "name": "Umbau zu tiergerechteren Ställen fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Die Förderung gleicht Mehrkosten von oft 10 bis 16 % teilweise aus. Dagegen: Laut Thünen-Institut braucht es dafür vollen Ausgleich, das Bundesprogramm wurde anfangs wenig genutzt. Der Bund darf fördern, der Bedarf geht in die Milliarden.",
+      "beleg_studie_url": "https://www.topagrar.com/management-und-politik/aus-dem-heft/borchert-und-die-folgen-12577643.html"
+    },
+    {
+      "id": 12757,
+      "name": "Fleischsteuer ausschließen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Fleisch wird nicht durch eine Abgabe teurer. Dagegen: Die Mehrkosten besserer Haltung bleiben, und eine mögliche Finanzierung des Umbaus entfällt. Der Verzicht ist jederzeit möglich."
+    },
+    {
+      "id": 12758,
+      "name": "Gebot kostendeckender Preise in der Lebensmittelkette (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Erzeuger bekämen eine stärkere Stellung bei Preisverhandlungen. Dagegen: In Spanien, Frankreich und Italien sahen Fachleute bisher keine Wirkung auf Erzeugerpreise. Rechtsrisiken und hoher Aufwand erschweren die Umsetzung.",
+      "beleg_studie_url": "https://www.topagrar.com/rind/news/milchpreise-kostendeckung-per-verordnung-13505452.html"
+    },
+    {
+      "id": 12759,
+      "name": "Gesetzliche Mindesterzeugerpreise (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Eine wirksame Untergrenze würde Preistiefs direkt abfangen. Dagegen: Verwandte Regeln in Nachbarländern zeigten kaum Wirkung, Überschüsse sind möglich. EU-Marktrecht setzt nationalen Mindestpreisen enge Grenzen.",
+      "beleg_studie_url": "https://www.topagrar.com/rind/news/milchpreise-kostendeckung-per-verordnung-13505452.html"
+    },
+    {
+      "id": 12760,
+      "name": "Kartellrecht gegen Marktmacht in der Lebensmittelkette (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Mehr Wettbewerb unter Abnehmern kann die Stellung der Höfe verbessern. Dagegen: Milchpreise hängen stark am Weltmarkt, Verfahren dauern lange. Der Bund ist zuständig, Eingriffe in Konzerne haben hohe Hürden."
+    },
+    {
+      "id": 12761,
+      "name": "Bürokratie in der Landwirtschaft abbauen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Pflichten kosten Höfe viel Zeit, weniger davon macht die Übernahme etwas attraktiver. Dagegen: Einkommen und Kapitalbedarf bleiben, eine Wirkung auf die Nachfolge ist kaum untersucht. Viele Pflichten stammen aus EU-Recht.",
+      "beleg_studie_url": "https://www.destatis.de/DE/Methoden/WISTA-Wirtschaft-und-Statistik/2022/02/hofarbeit-statt-schreibtischzeit-022022.html"
+    },
+    {
+      "id": 12762,
+      "name": "Junglandwirte und Hofnachfolge gezielt fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Niederlassungshilfen setzen bei Kapital und Landzugang an. Dagegen: Der EU-Rechnungshof fand keinen klaren Zusammenhang mit der Zahl junger Landwirte. Der Bund kann die Hilfen im Rahmen der EU-Agrarpolitik ausgestalten.",
+      "beleg_studie_url": "https://op.europa.eu/webpub/eca/special-reports/young-farmers-10-2017/en/"
+    },
+    {
+      "id": 12763,
+      "name": "Zusätzliche Einnahmequellen für Höfe ausbauen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Ein zweites Standbein kann Höfe stabiler und für Nachfolger attraktiver machen. Dagegen: Nicht jeder kleine Hof hat Kapital oder Lage dafür, die Übergabe selbst wird nicht leichter. Der Bund kann den Rahmen setzen."
+    },
+    {
+      "id": 12764,
+      "name": "Wölfe allgemein bejagen, Bestand regulieren (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Weniger Wölfe können regional weniger Risse bedeuten. Dagegen: Die meisten Studien zu Raubtieren fanden durch Abschüsse keine geringeren Verluste, wenige schon. Der Bund kann das Jagdrecht ändern, muss aber EU-Artenschutz einhalten.",
+      "beleg_studie_url": "https://www.nationalgeographic.com/animals/article/wildlife-lethal-nonlethal-predator-control-hunting-evidence"
+    },
+    {
+      "id": 12765,
+      "name": "Agrarstrukturrecht gegen Bodenkonzentration und Spekulation (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Genehmigungspflichten erfassen auch Anteilskäufe, in Frankreich steigt die Transparenz. Dagegen: Dort wird fast alles genehmigt, die Wirkung ist wenig untersucht. Länder sind zuständig, die Reichweite ist rechtlich umstritten.",
+      "beleg_studie_url": "https://www.topagrar.com/betriebsleitung/news/anteilskaeufe-was-koennen-wir-aus-frankreich-lernen-20006075.html"
+    },
+    {
+      "id": 12766,
+      "name": "Bodenerwerb durch außerlandwirtschaftliche Investoren beschränken (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Dafür: Regeln für Boden- und Anteilskäufe setzen direkt am Zugang von Investoren an. Dagegen: In Frankreich wird fast alles genehmigt. Das Recht des Grundstücksverkehrs liegt seit 2006 bei den Ländern, der Bund kann wenig regeln.",
+      "beleg_studie_url": "https://www.topagrar.com/betriebsleitung/news/anteilskaeufe-was-koennen-wir-aus-frankreich-lernen-20006075.html"
+    },
+    {
+      "id": 12767,
+      "name": "Steuerlücke bei Share Deals schließen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Anteilskäufe verlieren einen Steuervorteil gegenüber dem direkten Kauf. Dagegen: Sie bleiben ohne Genehmigung erlaubt, der Vorteil ist für große Investoren begrenzt. Der Bund kann das Grunderwerbsteuerrecht ändern."
+    },
+    {
+      "id": 12768,
+      "name": "Steuerlücke bei Share Deals schließen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Anteilskäufe verlieren einen Steuervorteil gegenüber dem direkten Kauf. Dagegen: Sie bleiben ohne Genehmigung erlaubt. Ein Land bestimmt nur den Steuersatz, die Besteuerung von Anteilskäufen regelt der Bund."
+    },
+    {
+      "id": 12769,
+      "name": "Verbot von Share Deals (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Ein Verbot würde einen wichtigen Weg in den Bodenmarkt schließen; im Osten wechselt so viel Land den Besitzer. Dagegen: Die Wirkung ist nicht erprobt. Es greift stark in Eigentumsrechte ein, die Zuständigkeit ist strittig.",
+      "beleg_studie_url": "https://www.topagrar.com/betriebsleitung/news/share-deals-unterlaufen-im-osten-immer-ofter-das-grundstucksverkehrsgesetz-20018315.html"
+    },
+    {
+      "id": 12770,
+      "name": "Öffentliche Agrarflächen halten und an ortsansässige Betriebe vergeben (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Örtliche und junge Betriebe kommen leichter an Land, Investoren bleiben dort außen vor. Dagegen: Es betrifft nur den Bestand der öffentlichen Hand, nicht den übrigen Markt. Das Land entscheidet selbst über seine Flächen."
+    },
+    {
+      "id": 12771,
+      "name": "Flächen über Bodenfonds oder Landgesellschaft kaufen und bereitstellen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Das Land kann Flächen Investoren entziehen und Höfen geben, ähnlich der französischen Bodenagentur. Dagegen: Deren Wirkung ist kaum gemessen, der Umfang hängt vom Geld ab. Rechtlich möglich, Ankäufe sind teuer.",
+      "beleg_studie_url": "https://www.landcommission.gov.scot/news/learning-from-france-safers-long-term-success-in-regulating-land-transfers"
+    },
+    {
+      "id": 12772,
+      "name": "BVVG-Flächen in öffentlicher Hand halten oder ans Land übertragen (Land)",
+      "ebene": "land",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "offen",
+      "begruendung": "Dafür: Die Flächen fallen nicht an Meistbietende und können an örtliche Höfe verpachtet werden. Dagegen: Es geht nur um die verbliebenen Bundesflächen im Osten. Über sie entscheidet der Bund, das Land kann nur verhandeln.",
+      "beleg_studie_url": "https://www.bpb.de/themen/umwelt/landwirtschaft/327407/der-preis-des-bodens/"
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Flächengebundene Tierhaltung mit höchstens 1,5 Großvieheinheiten pro Hektar statt Megaställen",
+      "zitat": "Statt Megaställen wollen wir für das Wohl von Menschen und Tieren eine flächengebundene Tierhaltung (maximal 1,5 Großvieheinheiten pro Hektar) und damit die Reduzierung der Viehbestände in der Bundesrepublik.",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "7506ab265639212d"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Übererfüllung von EU-Standards bei der Umsetzung in nationales Recht ablehnen.",
+      "zitat": "Ein großer Teil der bürokratischen Lasten hat in den letzten Jahren ihren Ursprung im EU-Recht. Wir lehnen die Übererfüllung von EU-Standards bei der Umsetzung in nationales Recht ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "9d7267665a500066"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Europäische Vorgaben national eins zu eins umsetzen, ohne über das EU-Mindestmaß hinauszugehen.",
+      "zitat": "Europarechtliche Vorgaben setzen wir national grundsätzlich eins zu eins um und gehen nicht über das vorhergesehene Mindestmaß an Regulierung hinaus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "c10add18cb97aef2"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Kombihaltung mit Weidegang darf bei staatlichen Vorgaben nicht gegenüber Laufställen benachteiligt werden.",
+      "zitat": "Die in Süddeutschland überwiegend bei kleineren Betrieben verbreitete Kombihaltung mit einem Weidegang der Tiere im Sommer darf gegenüber Laufställen mit im Verhältnis relativ kleinen Ausläufen nicht benachteiligt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "d6838c7a5663e452"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Europäisches Recht nur 1:1 in deutsches Recht umsetzen, also keine strengeren nationalen Vorgaben",
+      "zitat": "Deshalb muss es ein striktes Gold Plating-Verbot geben, das heißt: Europäische Richtlinien dürfen nur 1:1 in deutsches Recht umgesetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "8dc94f2666d55230"
+    }
+  ]
+}

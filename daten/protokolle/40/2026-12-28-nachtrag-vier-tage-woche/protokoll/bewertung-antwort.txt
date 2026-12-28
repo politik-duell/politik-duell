@@ -1,0 +1,56 @@
+{
+  "blind_pruefsumme": "5736302108d00e0dff4a024b16d8b891f61c828c202ead0d7d2902bac83e907e",
+  "neue_instrumente": [
+    {
+      "kennung": "I1",
+      "name": "Gewerkschaften bei kürzeren und flexibleren Arbeitszeiten politisch unterstützen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Wo Tarifverträge die Wahl lassen, nehmen rund 60 % mehr Zeit statt Geld; kürzere Arbeitszeit senkte in einem Pilotprojekt Stress. Die Zusage bleibt aber bei Unterstützung ohne konkretes Mittel, entscheiden müssen die Tarifparteien.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.boeckler.de/de/pressemitteilungen-2675-rund-60-prozent-der-beschaeftigten-entscheiden-sich-fuer-mehr-zeit-74541.htm"
+    },
+    {
+      "kennung": "I2",
+      "name": "Hinzuverdienst bei Grundsicherung und Wohngeld weniger stark anrechnen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Macht mehr Stunden für Beziehende ergänzender Leistungen lohnender; Simulationen reichen von -59.000 bis +219.000 Vollzeitstellen, weil andere Haushalte Stunden senken. Erreicht nur einen kleinen Teil der Beschäftigten.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2022/heft/2/beitrag/neuregelung-der-hinzuverdienstmoeglichkeiten-fuer-transferbeziehende-keine-leichte-aufgabe.html"
+    }
+  ],
+  "zuordnung": [
+    {
+      "kennung": "M01",
+      "einzeln": {
+        "wirksamkeit": 1,
+        "umsetzbarkeit": 1,
+        "begruendung": "Niedrigere Grenzsteuersätze machen zusätzliche Stunden lohnender, andere Hürden für den gewünschten Umfang bleiben; die Wirkung darauf ist kaum untersucht. Eine Studie erwartet massive Steuerausfälle und kaum realistische Gegenfinanzierung.",
+        "evidenz": "offen",
+        "beleg_studie_url": "https://www.diw.de/de/diw_01.c.777880.de/s_9742.html"
+      },
+      "ursachen": [4002]
+    },
+    { "kennung": "M02", "instrument": "I1", "ursachen": [4002] },
+    { "kennung": "M03", "ursachen": [] },
+    { "kennung": "M04", "instrument": "I2", "ursachen": [4002] },
+    { "kennung": "M05", "instrument": "I2", "ursachen": [4002] },
+    { "kennung": "M06", "ursachen": [] },
+    { "kennung": "M07", "instrument": "I1", "ursachen": [4002] },
+    { "kennung": "M08", "ursachen": [] }
+  ]
+}
+
+Nicht bestätigte Ursachen
+- M03 (4002 vorgeschlagen): nennt nur das Ziel „weniger Teilzeitarbeit“, kein Mittel; erleichtert niemandem, den gewünschten Umfang zu erreichen. Setzt an keiner Ursache an.
+
+Offene Ursachen
+- M04 (4002): bestätigt. Gleicher Lösungsweg wie M05 (Erwerbseinkommen neben Leistungen soll sich mehr lohnen), daher gleiche Ursache und gleiches Instrument, obwohl nur M05 den Stundenumfang ausdrücklich nennt.
+- M06 und M08 (4002): nicht bestätigt. Es geht um den Zeitpunkt des Ruhestands bzw. längeres Arbeiten im Alter, nicht um den Stundenumfang im laufenden Arbeitsverhältnis. Beide gleich behandelt; setzen an keiner Ursache an.
+
+Schwierige Einstufungen
+- M01: Grenzfall der Zuordnung. Das Zitat nennt keine Stunden; bestätigt, weil der Mechanismus (Belastung von zusätzlichem Verdienst) derselbe ist wie bei M04/M05. Wer allgemeine Steuerentlastungen nicht zu 4002 zählt, müsste M01 streichen. Umsetzbarkeit 1 wegen ungeklärter Finanzierung (Studien von 2016: rund 11 bis 31 Mrd. Euro jährlich je nach Variante); „stufenweise“ spräche eher für 2.
+- M01, Forschungsstand: Von der verlinkten Studie (Pestel u. a. 2016) war nur die Zusammenfassung lesbar; sie belegt die Finanzierungsaussage, nennt aber keine Größe der Beschäftigungseffekte. Eine zweite geöffnete Studie (Wirtschaftsdienst 2016) rechnet ausdrücklich ohne Verhaltensänderungen. Laut Suchtreffer, im Original nicht geprüft, sind die Beschäftigungsanreize vergleichsweise gering. Prüfende sollten den Volltext ansehen (docs.iza.org/sp86.pdf); danach könnte „gemischt“ passender sein.
+- M02/M07: Kürzere Arbeitszeit selbst wäre eher Wirksamkeit 2 (Pilotprojekt Universität Münster, sechs Monate, freiwillige Betriebe). Zugesagt ist aber nur Unterstützung der Gewerkschaften, daher 1. M02 nennt mit Vier-Tage-Woche und vollem Lohn ein genaueres Ziel, der Lösungsweg ist derselbe. Umsetzbarkeit 2: Unterstützung ist möglich, das Ergebnis liegt bei den Tarifparteien.
+- M04/M05: Umsetzbarkeit 2 statt 3, weil mehrere Leistungen aufeinander abgestimmt werden müssen und die Kosten von der Ausgestaltung abhängen.

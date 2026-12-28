@@ -1,0 +1,357 @@
+{
+  "thema_id": 40,
+  "nachtrag": {
+    "forderung": "Vier-Tage-Woche",
+    "richtungen": {
+      "4002": [
+        "Vier-Tage-Woche oder kürzere Vollzeit",
+        "Längere Arbeitszeiten anregen"
+      ]
+    }
+  },
+  "programme": [
+    {
+      "partei_id": 11,
+      "land": null,
+      "massnahmen": [],
+      "keine_massnahme": "Kapitel Wirtschaft und Arbeit (S. 14–16) und Familie (S. 62) gelesen; keine konkrete Maßnahme für kürzere Vollzeit, Vier-Tage-Woche oder mehr Arbeitsstunden außer den bereits erfassten Punkten.",
+      "nicht_erfasst": [
+        {
+          "ursache": 4002,
+          "seiten": [
+            3,
+            14,
+            15,
+            62
+          ],
+          "grund": "Überstundenzuschläge, Arbeitszeitgesetz und Homeoffice bereits erfasst oder ohne Bezug zum Arbeitsumfang; S. 15 „Hürden aus dem Weg räumen“ nur Ziel („Es braucht bessere Rahmenbedingungen für Vollzeitarbeit oder vollzeitnahe Arbeit“)."
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Unterstützung der Gewerkschaften bei flexibleren Arbeitszeiten, Arbeitszeitverkürzung und mehr Wahloptionen.",
+          "ursachen_ids": [
+            4002
+          ],
+          "zitat": "Wir unterstützen die Gewerkschaften in dem gemeinsamen Ziel, dem gesteigerten Bedürfnis der Beschäftigten nach flexibleren Arbeitszeiten, Arbeitszeitverkürzung oder mehr Wahloptionen und einer damit einhergehenden besseren Vereinbarkeit von Arbeit und Freizeit Rechnung zu tragen.",
+          "seite": 26
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Anreize, damit sich die Erhöhung des Stundenumfangs für Menschen mit ergänzenden Leistungen lohnt",
+          "ursachen_ids": [
+            4002
+          ],
+          "buendel": "Stunden aufstocken und Rückkehr in Vollzeit",
+          "zitat": "Wenn Menschen trotz Arbeit auf zusätzliche Unterstützung angewiesen sind, soll es sich für sie noch mehr als bisher lohnen, ihren Stundenumfang zu erhöhen.",
+          "seite": 100
+        },
+        {
+          "beschreibung": "Anreize für längeres Arbeiten im Alter auch über die Regelaltersgrenze hinaus",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            4002
+          ],
+          "zitat": "Wir halten an der Rente mit 67 fest. Aber wir schaffen Anreize und machen es den Menschen leichter, länger zu arbeiten, wenn sie dies wollen, auch über die Regelaltersgrenze hinaus.",
+          "seite": 98
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Einkommensteuer stufenweise mit einem linear-progressiven Chancentarif reformieren, der den Mittelstandsbauch beseitigt, um zusätzliche Arbeit attraktiver zu machen",
+          "ursachen_ids": [
+            4002
+          ],
+          "zitat": "Wir müssen Arbeit deshalb wieder attraktiver machen. Dazu wollen wir stufenweise einen linear-progressiven Chancentarif in der Einkommensteuer einführen, der den Mittelstandsbauch vollständig beseitigt.",
+          "seite": 14
+        },
+        {
+          "beschreibung": "Hinzuverdienstregeln in Grundsicherung und Wohngeld so verbessern, dass sich Arbeit spürbar mehr lohnt",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            4002
+          ],
+          "zitat": "Wir wollen die Hinzuverdienstregeln in der Grundsicherung und im Wohngeld so verbessern, dass sich Arbeit und Leistung spürbar immer mehr lohnen.",
+          "seite": 20
+        },
+        {
+          "beschreibung": "Renteneintritt flexibel wählen; wer später in Rente geht, bekommt eine höhere Rente",
+          "ursachen_ids": [],
+          "ursachen_offen": [
+            4002
+          ],
+          "zitat": "Die Menschen sollen nach schwedischem Vorbild künftig selbst entscheiden, wann der Ruhestand beginnt, sofern dann keine Sozialleistungen beantragt werden müssen. Je später jemand in Rente geht, desto höher die Rente - wer früher geht, bekommt eine niedrigere Rente.",
+          "seite": 21
+        }
+      ],
+      "neue_buendel": [
+        {
+          "ursache": 4002,
+          "name": "Einkommensteuertarif (Chancentarif)",
+          "seite": 14
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Weniger Teilzeitarbeit, damit Beschäftigte früher einsteigen und einen höheren Lebensverdienst erreichen können.",
+          "ursachen_ids": [
+            4002
+          ],
+          "buendel": "Stunden aufstocken und Rückkehr in Vollzeit",
+          "zitat": "Ermöglichung eines höheren Lebensverdienstes durch früheren Berufseintritt und weniger Teilzeitarbeit",
+          "seite": 21
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": null,
+      "massnahmen": [
+        {
+          "beschreibung": "Unterstützung der Gewerkschaften für kürzere Arbeitszeiten, etwa eine Vier-Tage-Woche, bei vollem Lohn",
+          "ursachen_ids": [
+            4002
+          ],
+          "buendel": "Kürzere Arbeitszeit für alle",
+          "zitat": "Wir unterstützen die Gewerkschaften im Kampf um kürzere Arbeitszeiten bei vollem Lohn- und notwendigem Personalausgleich in allen Branchen. Eine geringere Wochenarbeitszeit zum Beispiel in Form einer Vier-Tage-Woche ermöglicht mehr Erholung und eine bessere Vereinbarkeit von Familie und Beruf.",
+          "seite": 27
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": null,
+      "massnahmen": [],
+      "keine_massnahme": "Richtungen kürzere Vollzeit und längere Arbeitszeiten: Kapitel Arbeit (S. 20–23) und Stellen S. 16 und 33 gelesen. Nichts zu Vier-Tage-Woche, Arbeitszeitverkürzung oder Mehrarbeit; flexible Arbeitszeitmodelle (S. 16) sind bereits erfasst.",
+      "nicht_erfasst": [
+        {
+          "ursache": 4002,
+          "seiten": [
+            16,
+            20,
+            21,
+            22,
+            33
+          ],
+          "grund": "Teilzeit und Ferienbetreuung (S. 33) betreffen Vereinbarkeit, keine Arbeitszeitverkürzung; Mindestlohn, Tarif und Bürgergeld (S. 20–22) nennen keinen Arbeitsumfang."
+        }
+      ]
+    }
+  ],
+  "suchbegriffe": {
+    "4002": {
+      "Vier-Tage-Woche oder kürzere Vollzeit": [
+        "vier-tage-woche",
+        "4-tage-woche",
+        "viertagewoche",
+        "32-stunden",
+        "kürzere vollzeit",
+        "arbeitszeitverkürzung"
+      ],
+      "Längere Arbeitszeiten anregen": [
+        "mehrarbeit",
+        "mehr arbeiten",
+        "40-stunden",
+        "längere arbeitszeit",
+        "arbeitsvolumen"
+      ]
+    }
+  },
+  "treffer": {
+    "begriffe_pruefsumme": "7f6a981bdb94484ad2852b042cc6df1d8a9503c47ddb5ffcfeb69b4c0f930cce",
+    "programme": [
+      {
+        "partei_id": 11,
+        "land": null,
+        "ursachen": {
+          "4001": {},
+          "4002": {
+            "Vier-Tage-Woche oder kürzere Vollzeit": {
+              "vier-tage-woche": 0,
+              "4-tage-woche": 0,
+              "viertagewoche": 0,
+              "32-stunden": 0,
+              "kürzere vollzeit": 0,
+              "arbeitszeitverkürzung": 0
+            },
+            "Längere Arbeitszeiten anregen": {
+              "mehrarbeit": 5,
+              "mehr arbeiten": 2,
+              "40-stunden": 0,
+              "längere arbeitszeit": 0,
+              "arbeitsvolumen": 0
+            }
+          },
+          "4003": {}
+        }
+      },
+      {
+        "partei_id": 12,
+        "land": null,
+        "ursachen": {
+          "4001": {},
+          "4002": {
+            "Vier-Tage-Woche oder kürzere Vollzeit": {
+              "vier-tage-woche": 0,
+              "4-tage-woche": 0,
+              "viertagewoche": 0,
+              "32-stunden": 0,
+              "kürzere vollzeit": 0,
+              "arbeitszeitverkürzung": 1
+            },
+            "Längere Arbeitszeiten anregen": {
+              "mehrarbeit": 2,
+              "mehr arbeiten": 0,
+              "40-stunden": 0,
+              "längere arbeitszeit": 0,
+              "arbeitsvolumen": 0
+            }
+          },
+          "4003": {}
+        }
+      },
+      {
+        "partei_id": 13,
+        "land": null,
+        "ursachen": {
+          "4001": {},
+          "4002": {
+            "Vier-Tage-Woche oder kürzere Vollzeit": {
+              "vier-tage-woche": 0,
+              "4-tage-woche": 0,
+              "viertagewoche": 0,
+              "32-stunden": 0,
+              "kürzere vollzeit": 0,
+              "arbeitszeitverkürzung": 0
+            },
+            "Längere Arbeitszeiten anregen": {
+              "mehrarbeit": 3,
+              "mehr arbeiten": 0,
+              "40-stunden": 0,
+              "längere arbeitszeit": 0,
+              "arbeitsvolumen": 0
+            }
+          },
+          "4003": {}
+        }
+      },
+      {
+        "partei_id": 14,
+        "land": null,
+        "ursachen": {
+          "4001": {},
+          "4002": {
+            "Vier-Tage-Woche oder kürzere Vollzeit": {
+              "vier-tage-woche": 1,
+              "4-tage-woche": 0,
+              "viertagewoche": 0,
+              "32-stunden": 0,
+              "kürzere vollzeit": 0,
+              "arbeitszeitverkürzung": 0
+            },
+            "Längere Arbeitszeiten anregen": {
+              "mehrarbeit": 2,
+              "mehr arbeiten": 2,
+              "40-stunden": 0,
+              "längere arbeitszeit": 0,
+              "arbeitsvolumen": 1
+            }
+          },
+          "4003": {}
+        }
+      },
+      {
+        "partei_id": 15,
+        "land": null,
+        "ursachen": {
+          "4001": {},
+          "4002": {
+            "Vier-Tage-Woche oder kürzere Vollzeit": {
+              "vier-tage-woche": 0,
+              "4-tage-woche": 0,
+              "viertagewoche": 0,
+              "32-stunden": 0,
+              "kürzere vollzeit": 0,
+              "arbeitszeitverkürzung": 0
+            },
+            "Längere Arbeitszeiten anregen": {
+              "mehrarbeit": 0,
+              "mehr arbeiten": 0,
+              "40-stunden": 0,
+              "längere arbeitszeit": 0,
+              "arbeitsvolumen": 0
+            }
+          },
+          "4003": {}
+        }
+      },
+      {
+        "partei_id": 16,
+        "land": null,
+        "ursachen": {
+          "4001": {},
+          "4002": {
+            "Vier-Tage-Woche oder kürzere Vollzeit": {
+              "vier-tage-woche": 3,
+              "4-tage-woche": 0,
+              "viertagewoche": 0,
+              "32-stunden": 0,
+              "kürzere vollzeit": 0,
+              "arbeitszeitverkürzung": 2
+            },
+            "Längere Arbeitszeiten anregen": {
+              "mehrarbeit": 0,
+              "mehr arbeiten": 0,
+              "40-stunden": 0,
+              "längere arbeitszeit": 1,
+              "arbeitsvolumen": 0
+            }
+          },
+          "4003": {}
+        }
+      },
+      {
+        "partei_id": 17,
+        "land": null,
+        "ursachen": {
+          "4001": {},
+          "4002": {
+            "Vier-Tage-Woche oder kürzere Vollzeit": {
+              "vier-tage-woche": 0,
+              "4-tage-woche": 0,
+              "viertagewoche": 0,
+              "32-stunden": 0,
+              "kürzere vollzeit": 0,
+              "arbeitszeitverkürzung": 0
+            },
+            "Längere Arbeitszeiten anregen": {
+              "mehrarbeit": 0,
+              "mehr arbeiten": 0,
+              "40-stunden": 0,
+              "längere arbeitszeit": 0,
+              "arbeitsvolumen": 0
+            }
+          },
+          "4003": {}
+        }
+      }
+    ]
+  }
+}
