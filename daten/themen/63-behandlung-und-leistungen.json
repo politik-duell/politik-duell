@@ -80,5 +80,291 @@
   "freigabe": {
     "datum": "2026-12-28",
     "art": "ki"
-  }
+  },
+  "instrumente": [
+    {
+      "id": 13472,
+      "name": "Zahnersatz und Sehhilfen als volle Kassenleistung für Erwachsene (Bund)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 1,
+      "begruendung": "Beseitigt die Eigenanteile direkt; in Frankreich stieg nach besserer Erstattung die Nutzung von Zahnersatz und Brillen um 17 %. Dagegen: hohe dauerhafte Mehrausgaben der Kassen, deren Finanzierung nicht geklärt ist.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://drees.solidarites-sante.gouv.fr/publications-en-anglais/250603_ER_100-sante-reform-france-expected-effects-premiums-private-complementary",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13473,
+      "name": "Antragsverfahren und Zugang bei Reha und Hilfsmitteln vereinfachen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Weniger Hürden beim Antrag; ein gemeinsamer Reha-Antrag wurde als Prototyp erprobt. Dagegen: Ob dadurch weniger falsch abgelehnt wird, ist kaum untersucht; Prüfung und Begründung der Bescheide bleiben unverändert.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.gegen-hartz.de/news/krankenkasse-oder-rentenversicherung-reha-antrag-soll-damit-kuenftig-leichter-werden",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13474,
+      "name": "Geschlechtersensible Medizin und Forschung allgemein stärken (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Kann Wissenslücken verkleinern; Lehrangebote verbesserten in mehreren Studien das Wissen. Dagegen: Regelschmerzen und späte Diagnosen werden nur am Rand berührt, hochwertige Wirkungsstudien fehlen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.mdpi.com/2075-4426/12/4/612",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13475,
+      "name": "Geschlechtersensible Inhalte in Ausbildung und Schulung der Gesundheitsberufe (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt beim Fachwissen an; Schulungen verbesserten in mehreren Studien Wissen und Haltung. Dagegen: Die Haltung änderte sich nicht immer, frühere Diagnosen sind nicht belegt; Länder und Kammern müssen mitwirken.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.mdpi.com/2075-4426/12/4/612",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [6301, 6302, 6303, 6304, 6305, 6306, 6307, 6308],
+      "massnahmen": [
+        {
+          "id": 13476,
+          "instrument": 13473,
+          "beschreibung": "Einheitliches Antragsverfahren für Reha einführen, medizinische und berufliche Reha besser verzahnen.",
+          "ursachen_ids": [6303],
+          "zitat": "Reha-Verfahren vereinfachen. Wir setzen uns für ein einheitliches Antragsverfahren ein.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13477,
+          "instrument": 13473,
+          "beschreibung": "Aufwändige Antragsprozesse für Hilfsmittel vereinfachen, besonders für Kinder mit Behinderungen.",
+          "ursachen_ids": [6303],
+          "zitat": "Aufwändige Antragsprozesse für Hilfsmittel, insbesondere für Kinder mit Behinderungen, werden wir vereinfachen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=62",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13478,
+          "instrument": 13474,
+          "beschreibung": "Geschlechtsspezifische Medizin als eigenständiges Aufgabenfeld vorantreiben, mit Konzepten für Gesundheitsbildung und Versorgung.",
+          "ursachen_ids": [6308],
+          "zitat": "Wir wollen geschlechtsspezifische Medizin stärker als bisher als eigenständiges Aufgabenfeld vorantreiben. Dazu braucht es Konzepte und Maßnahmen, die Frauen in Gesundheitsbildung, -förderung und -versorgung besser erreichen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [6301, 6302, 6303, 6304, 6305, 6306, 6307, 6308],
+      "massnahmen": [
+        {
+          "id": 13479,
+          "instrument": 13473,
+          "beschreibung": "Reha und Prävention ausbauen und die Zugänge zur Reha vereinfachen und verbessern",
+          "ursachen_ids": [6303],
+          "zitat": "Deswegen werden wir […] Reha und Prävention ausbauen und Zugänge vereinfachen und verbessern.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13480,
+          "beschreibung": "Effektive Lösungen für eine bessere Versorgung bei Endometriose sowie bei Geburt und Wechseljahren entwickeln",
+          "ursachen_ids": [6308],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Nennt Endometriose ausdrücklich, aber keinen konkreten Weg. Eine Übersichtsarbeit empfiehlt Aufklärung, Schulung und klare Überweisungswege; deren Wirkung auf die Zeit bis zur Diagnose ist kaum geprüft.",
+          "zitat": "Für Erkrankungen wie Endometriose und Themen rund um Geburt und Wechseljahre werden wir effektive Lösungen für eine bessere Versorgung entwickeln.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=30",
+          "beleg_studie_url": "https://www.frontiersin.org/articles/10.3389/fmed.2025.1576490/full",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13481,
+          "instrument": 13474,
+          "beschreibung": "Geschlechter- und diversitätssensible Forschung fördern, um Unwissen in Diagnostik, Therapie und Prävention zu überwinden",
+          "ursachen_ids": [6308],
+          "zitat": "Darüber hinaus wollen wir […] die geschlechter- und diversitätssensible Forschung gezielt fördern, um Unwissenheit in Diagnostik, Therapie, Prävention und Rehabilitation zu überwinden.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13482,
+          "instrument": 13475,
+          "beschreibung": "Gesundheitsfachkräfte in geschlechts- und diversitätssensibler Versorgung und Kommunikation schulen",
+          "ursachen_ids": [6308],
+          "zitat": "Gesundheitsfachkräfte sollen in geschlechts- und diversitätssensibler Versorgung und Kommunikation geschult werden.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [6301, 6302, 6303, 6304, 6305, 6306, 6307, 6308],
+      "massnahmen": [
+        {
+          "id": 13483,
+          "beschreibung": "Ausbau von Fachambulanzen und Umsetzung der Long-Covid-Behandlungsangebote",
+          "ursachen_ids": [6306],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verbessert die Versorgung; in einer Schweizer Sprechstunde fühlten sich 48 von 50 Befragten gut betreut. Dagegen: Kontrollierte Belege für bessere Gesundheit fehlen, Fachpersonal ist knapp, Wartezeiten waren lang.",
+          "zitat": "Die in der Long-Covid-Richtlinie geschaffenen Behandlungsangebote wollen wir umsetzen und den Ausbau von Fachambulanzen vorantreiben.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=96",
+          "beleg_studie_url": "https://smw.ch/index.php/smw/article/view/3622",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13484,
+          "beschreibung": "Patientenrechtegesetz weiterentwickeln, um Patient*innen nach Behandlungsfehlern zu stärken",
+          "ursachen_ids": [6307],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt am Gesetz an, das die Beweisregeln bei Behandlungsfehlern enthält. Dagegen: Welche Rechte gestärkt werden, bleibt offen; die praktische Bedeutung des bisherigen Gesetzes war laut IGES-Studie eher begrenzt.",
+          "zitat": "Das Patientenrechtegesetz entwickeln wir weiter, um Patient*innen nach Behandlungsfehlern zu stärken und das Personal vor Organisationsfehlern besser zu schützen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=89",
+          "beleg_studie_url": "https://www.aerzteblatt.de/news/krankenkassen-informieren-patienten-nicht-ausreichend-ueber-leistungsansprueche-aa035b9e-280e-41fd-9d72-da874b12f4f5",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13485,
+          "instrument": 13475,
+          "beschreibung": "Geschlechtsspezifische Aspekte in Ausbildung und Praxis verpflichtend berücksichtigen, auch zur Frauengesundheit",
+          "ursachen_ids": [6308],
+          "zitat": "Ausbildung und medizinische Praxis müssen geschlechtsspezifische Aspekte zur Verbesserung der Frauengesundheit, einschließlich der Versorgung rund um die Geburt, zwingend berücksichtigen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=121",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [6301, 6302, 6303, 6304, 6305, 6306, 6307, 6308],
+      "massnahmen": [
+        {
+          "id": 13486,
+          "beschreibung": "Kostenerstattungsverfahren bei Psychotherapie unbürokratischer und stärker standardisiert machen, bis die Wartezeiten sinken.",
+          "ursachen_ids": [6303],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Einheitliche Regeln setzen an uneinheitlichen Entscheidungen an; laut Kammerbefragung sank die Bewilligungsquote von 81 % (2016) auf 47 % (2018). Dagegen: Die Wirkung einer Standardisierung ist kaum untersucht.",
+          "zitat": "Bis zur Verkürzung der Wartezeiten wollen wir das Kostenerstattungsverfahren unbürokratischer machen und stärker standardisieren.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=34",
+          "beleg_studie_url": "https://www.aerzteblatt.de/nachrichten/98547/Kr",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13487,
+          "beschreibung": "Mehr Forschung zu Endometriose, PCOS und Lipödem, um Frauengesundheit durch optimale Diagnosen zu verbessern.",
+          "ursachen_ids": [6308],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Forschung kann die Diagnose verbessern; eine Übersichtsarbeit sieht Bedarf etwa bei Tests ohne Eingriff. Dagegen: Verzögerungen entstehen auch durch verharmloste Schmerzen und Fehldeutungen, der Nutzen kommt erst später.",
+          "zitat": "Wir möchten durch eine geschlechtsspezifische Versorgung und optimale Diagnosen die Frauengesundheit verbessern. So setzen wir uns für eine intensivere Erforschung von Krankheiten wie Endometriose, PCOS, Lipödem, Brustkrebs sowie geschlechtsspezifischer Unterschiede zwischen Männern und Frauen bei Herz-Kreislauf-Erkrankungen sein.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=29",
+          "beleg_studie_url": "https://www.frontiersin.org/articles/10.3389/fmed.2025.1576490/full",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [6301, 6302, 6303, 6304, 6305, 6306, 6307, 6308],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 33, 31) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 8,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [6301, 6302, 6303, 6304, 6305, 6306, 6307, 6308],
+      "massnahmen": [
+        {
+          "id": 13488,
+          "instrument": 13472,
+          "beschreibung": "Gesetzliche Krankenversicherung soll alle medizinisch sinnvollen Leistungen abdecken, ausdrücklich Zahnersatz und Brillen; Wettbewerb zwischen den Kassen soll entfallen.",
+          "ursachen_ids": [6301, 6302],
+          "zitat": "Unsere solidarische Gesundheitsversicherung soll evidenzbasiert alle medizinisch sinnvollen Leistungen wie Zahnersatz, Brillen und Ibuprofen abdecken – erwiesenermaßen nutzlose Leistungen können wir uns hingegen sparen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=18",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13489,
+          "beschreibung": "Forschungsförderung zu ME/CFS und Long Covid soll der Schwere und dem Forschungsrückstand angemessen sein und die Verfügbarkeit von Behandlungen zum Ziel haben.",
+          "ursachen_ids": [6306],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt direkt am fehlenden Wissen an; das IQWiG fordert mehr Forschung zu Ursache, Behandlung und Versorgung. Dagegen: Ob und wann daraus wirksame Therapien entstehen, ist ungewiss.",
+          "zitat": "Wir setzen uns ein für eine Forschungsförderung, die der Schwere, der Häufigkeit und dem Forschungsrückstand bei ME/CFS und Long Covid angemessen ist und die die Verfügbarkeit von Behandlungen zum Ziel hat",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=19",
+          "beleg_studie_url": "https://www.iqwig.de/en/presse/press-releases/press-releases-detailpage_93184.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [6301, 6302, 6303, 6304, 6305, 6306, 6307, 6308],
+      "massnahmen": [
+        {
+          "id": 13490,
+          "instrument": 13472,
+          "beschreibung": "Zahnersatz und Sehhilfen wieder vollständig in die gesetzliche Krankenversicherung aufnehmen.",
+          "ursachen_ids": [6301, 6302],
+          "zitat": "Wir wollen notwendigen Zahnersatz und Sehhilfen vollständig in den Leistungskatalog der gesetzlichen Gesundheitsabsicherung zurückholen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=27",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
 }

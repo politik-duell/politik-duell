@@ -1,0 +1,226 @@
+{
+  "blind_pruefsumme": "cc5cddd3f01f5b675e16cdb803abdf39c1ed618ae941b3f47fa3e8e827e55d75",
+  "neue_instrumente": [
+    {
+      "kennung": "I1",
+      "name": "Zahnersatz und Sehhilfen als volle Kassenleistung für Erwachsene (Bund)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 1,
+      "begruendung": "Beseitigt die Eigenanteile direkt; in Frankreich stieg nach besserer Erstattung die Nutzung von Zahnersatz und Brillen um 17 %. Dagegen: hohe dauerhafte Mehrausgaben der Kassen, deren Finanzierung nicht geklärt ist.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://drees.solidarites-sante.gouv.fr/publications-en-anglais/250603_ER_100-sante-reform-france-expected-effects-premiums-private-complementary"
+    },
+    {
+      "kennung": "I2",
+      "name": "Antragsverfahren und Zugang bei Reha und Hilfsmitteln vereinfachen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Weniger Hürden beim Antrag; ein gemeinsamer Reha-Antrag wurde als Prototyp erprobt. Dagegen: Ob dadurch weniger falsch abgelehnt wird, ist kaum untersucht; Prüfung und Begründung der Bescheide bleiben unverändert.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.gegen-hartz.de/news/krankenkasse-oder-rentenversicherung-reha-antrag-soll-damit-kuenftig-leichter-werden"
+    },
+    {
+      "kennung": "I3",
+      "name": "Geschlechtersensible Medizin und Forschung allgemein stärken (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Kann Wissenslücken verkleinern; Lehrangebote verbesserten in mehreren Studien das Wissen. Dagegen: Regelschmerzen und späte Diagnosen werden nur am Rand berührt, hochwertige Wirkungsstudien fehlen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.mdpi.com/2075-4426/12/4/612"
+    },
+    {
+      "kennung": "I4",
+      "name": "Geschlechtersensible Inhalte in Ausbildung und Schulung der Gesundheitsberufe (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt beim Fachwissen an; Schulungen verbesserten in mehreren Studien Wissen und Haltung. Dagegen: Die Haltung änderte sich nicht immer, frühere Diagnosen sind nicht belegt; Länder und Kammern müssen mitwirken.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.mdpi.com/2075-4426/12/4/612"
+    }
+  ],
+  "zuordnung": [
+    {
+      "kennung": "M01",
+      "instrument": "I3",
+      "ursachen": [
+        6308
+      ]
+    },
+    {
+      "kennung": "M02",
+      "einzeln": {
+        "wirksamkeit": 2,
+        "umsetzbarkeit": 3,
+        "begruendung": "Setzt direkt am fehlenden Wissen an; das IQWiG fordert mehr Forschung zu Ursache, Behandlung und Versorgung. Dagegen: Ob und wann daraus wirksame Therapien entstehen, ist ungewiss.",
+        "evidenz": "gemischt",
+        "beleg_studie_url": "https://www.iqwig.de/en/presse/press-releases/press-releases-detailpage_93184.html"
+      },
+      "ursachen": [
+        6306
+      ]
+    },
+    {
+      "kennung": "M03",
+      "instrument": "I2",
+      "ursachen": [
+        6303
+      ]
+    },
+    {
+      "kennung": "M04",
+      "ursachen": []
+    },
+    {
+      "kennung": "M05",
+      "ursachen": []
+    },
+    {
+      "kennung": "M06",
+      "einzeln": {
+        "wirksamkeit": 2,
+        "umsetzbarkeit": 2,
+        "begruendung": "Verbessert die Versorgung; in einer Schweizer Sprechstunde fühlten sich 48 von 50 Befragten gut betreut. Dagegen: Kontrollierte Belege für bessere Gesundheit fehlen, Fachpersonal ist knapp, Wartezeiten waren lang.",
+        "evidenz": "gemischt",
+        "beleg_studie_url": "https://smw.ch/index.php/smw/article/view/3622"
+      },
+      "ursachen": [
+        6306
+      ]
+    },
+    {
+      "kennung": "M07",
+      "ursachen": []
+    },
+    {
+      "kennung": "M08",
+      "einzeln": {
+        "wirksamkeit": 2,
+        "umsetzbarkeit": 3,
+        "begruendung": "Einheitliche Regeln setzen an uneinheitlichen Entscheidungen an; laut Kammerbefragung sank die Bewilligungsquote von 81 % (2016) auf 47 % (2018). Dagegen: Die Wirkung einer Standardisierung ist kaum untersucht.",
+        "evidenz": "offen",
+        "beleg_studie_url": "https://www.aerzteblatt.de/nachrichten/98547/Kr"
+      },
+      "ursachen": [
+        6303
+      ]
+    },
+    {
+      "kennung": "M09",
+      "instrument": "I2",
+      "ursachen": [
+        6303
+      ]
+    },
+    {
+      "kennung": "M10",
+      "instrument": "I1",
+      "ursachen": [
+        6301,
+        6302
+      ]
+    },
+    {
+      "kennung": "M11",
+      "einzeln": {
+        "wirksamkeit": 1,
+        "umsetzbarkeit": 2,
+        "begruendung": "Nennt Endometriose ausdrücklich, aber keinen konkreten Weg. Eine Übersichtsarbeit empfiehlt Aufklärung, Schulung und klare Überweisungswege; deren Wirkung auf die Zeit bis zur Diagnose ist kaum geprüft.",
+        "evidenz": "offen",
+        "beleg_studie_url": "https://www.frontiersin.org/articles/10.3389/fmed.2025.1576490/full"
+      },
+      "ursachen": [
+        6308
+      ]
+    },
+    {
+      "kennung": "M12",
+      "ursachen": []
+    },
+    {
+      "kennung": "M13",
+      "instrument": "I3",
+      "ursachen": [
+        6308
+      ]
+    },
+    {
+      "kennung": "M14",
+      "ursachen": []
+    },
+    {
+      "kennung": "M15",
+      "ursachen": []
+    },
+    {
+      "kennung": "M16",
+      "einzeln": {
+        "wirksamkeit": 2,
+        "umsetzbarkeit": 3,
+        "begruendung": "Forschung kann die Diagnose verbessern; eine Übersichtsarbeit sieht Bedarf etwa bei Tests ohne Eingriff. Dagegen: Verzögerungen entstehen auch durch verharmloste Schmerzen und Fehldeutungen, der Nutzen kommt erst später.",
+        "evidenz": "gemischt",
+        "beleg_studie_url": "https://www.frontiersin.org/articles/10.3389/fmed.2025.1576490/full"
+      },
+      "ursachen": [
+        6308
+      ]
+    },
+    {
+      "kennung": "M17",
+      "ursachen": []
+    },
+    {
+      "kennung": "M18",
+      "instrument": "I4",
+      "ursachen": [
+        6308
+      ]
+    },
+    {
+      "kennung": "M19",
+      "ursachen": []
+    },
+    {
+      "kennung": "M20",
+      "einzeln": {
+        "wirksamkeit": 2,
+        "umsetzbarkeit": 3,
+        "begruendung": "Setzt am Gesetz an, das die Beweisregeln bei Behandlungsfehlern enthält. Dagegen: Welche Rechte gestärkt werden, bleibt offen; die praktische Bedeutung des bisherigen Gesetzes war laut IGES-Studie eher begrenzt.",
+        "evidenz": "gemischt",
+        "beleg_studie_url": "https://www.aerzteblatt.de/news/krankenkassen-informieren-patienten-nicht-ausreichend-ueber-leistungsansprueche-aa035b9e-280e-41fd-9d72-da874b12f4f5"
+      },
+      "ursachen": [
+        6307
+      ]
+    },
+    {
+      "kennung": "M21",
+      "instrument": "I2",
+      "ursachen": [
+        6303
+      ]
+    },
+    {
+      "kennung": "M22",
+      "ursachen": []
+    },
+    {
+      "kennung": "M23",
+      "ursachen": []
+    },
+    {
+      "kennung": "M24",
+      "instrument": "I1",
+      "ursachen": [
+        6301,
+        6302
+      ]
+    },
+    {
+      "kennung": "M25",
+      "instrument": "I4",
+      "ursachen": [
+        6308
+      ]
+    }
+  ]
+}
