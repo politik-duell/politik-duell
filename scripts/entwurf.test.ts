@@ -324,6 +324,13 @@ describe('Erfassung und Bewertung prüfen', () => {
     expect(fehler).toMatch(/nicht bewertet/)
   })
 
+  it('verlangt https bei Studienlinks', () => {
+    const e = erfassung()
+    const b = bewertung(e)
+    b.neue_instrumente[0].beleg_studie_url = 'http://example.org/studie'
+    expect(pruefeBewertung(katalog(), e, b).join('\n')).toMatch(/muss mit https/)
+  })
+
   it('lehnt eine Bewertung ab, wenn sich die Blindliste danach geändert hat', () => {
     const e = erfassung()
     const b = bewertung(e)

@@ -827,6 +827,7 @@ function pruefeEinzel(was: string, b: Einzelbewertung): string[] {
   if (!EVIDENZ.has(b.evidenz)) f.push(`${was}: evidenz muss belegt, gemischt oder offen sein`)
   if (b.wirksamkeit === 3 && b.evidenz !== 'belegt') f.push(`${was}: Wirksamkeit 3 nur mit evidenz „belegt“`)
   if (b.wirksamkeit === 3 && !b.beleg_studie_url) f.push(`${was}: Wirksamkeit 3 nur mit beleg_studie_url (geöffnete Studie, die die Wirkung belegt)`)
+  if (b.beleg_studie_url && !b.beleg_studie_url.startsWith('https://')) f.push(`${was}: beleg_studie_url muss mit https:// beginnen`)
   if (b.begruendung && b.begruendung.length > 300) f.push(`${was}: begruendung ist länger als 300 Zeichen`)
   return f
 }
