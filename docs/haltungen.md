@@ -356,15 +356,15 @@ Ergebnis (KI-Entwurf, Einordnung ohne Parteinamen, 28. 12. 2026; Seite im Bundes
 
 | ID | ja | teils | nein | keine Aussage |
 | --- | --- | --- | --- | --- |
-| 53 | Grüne, Linke | CDU/CSU, SPD | FDP, AfD, BSW | – |
-| 54 | CDU/CSU, SPD, Grüne, Linke, BSW | AfD | FDP | – |
-| 55 | – | – | Grüne, FDP, Linke, BSW | CDU/CSU, SPD, AfD |
-| 56 | Grüne | CDU/CSU, SPD, FDP, BSW | AfD | Linke |
-| 58 | – | – | CDU/CSU, Linke | SPD, Grüne, FDP, AfD, BSW |
-| 59 | Linke | AfD | – | CDU/CSU, SPD, Grüne, FDP, BSW |
-| 60 | CDU/CSU, Grüne | – | Linke, BSW | SPD, FDP, AfD |
-| 61 | Linke, BSW | – | AfD | CDU/CSU, SPD, Grüne, FDP |
-| 62 | Grüne | SPD, Linke | – | CDU/CSU, FDP, AfD, BSW |
+| 53 | Grüne (38), Linke (32) | CDU/CSU (23), SPD (33) | FDP (40), AfD (80), BSW (10) | – |
+| 54 | CDU/CSU (27), SPD (6), Grüne (24), Linke (30), BSW (13) | AfD (165) | FDP (36) | – |
+| 55 | – | – | Grüne (115), FDP (24), Linke (49), BSW (43) | CDU/CSU, SPD, AfD |
+| 56 | Grüne (146) | CDU/CSU (20), SPD (61), FDP (49), BSW (13) | AfD (94) | Linke |
+| 58 | – | – | CDU/CSU (59), Linke (50) | SPD, Grüne, FDP, AfD, BSW |
+| 59 | Linke (50) | AfD (126) | – | CDU/CSU, SPD, Grüne, FDP, BSW |
+| 60 | CDU/CSU (52), Grüne (153) | – | Linke (23), BSW (6) | SPD, FDP, AfD |
+| 61 | Linke (39), BSW (24) | – | AfD (159) | CDU/CSU, SPD, Grüne, FDP |
+| 62 | Grüne (54) | SPD (43), Linke (35) | – | CDU/CSU, FDP, AfD, BSW |
 
 Zurückgestellt: 57 (Grundeinkommen) – nur die SPD äußert sich erkennbar (nein, S. 14), nötig sind zwei Programme.
 
