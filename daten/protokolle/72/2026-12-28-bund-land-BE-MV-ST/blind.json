@@ -1,0 +1,2649 @@
+{
+  "pruefsumme": "545ad1f349aa71f4668e5f77246622968e08f30304e5ad367da93e3689641e40",
+  "thema": {
+    "id": 72,
+    "name": "Hürden bei Ämtern und Online-Diensten",
+    "ziel": "Alle können ihr Anliegen bei Ämtern und Diensten mit vertretbarem Aufwand erledigen, verstehen, was gilt, und werden richtig und respektvoll behandelt."
+  },
+  "ursachen": [
+    {
+      "id": 7201,
+      "beschreibung": "Viele Angebote von Ämtern und Diensten setzen Internet und Übung voraus. Beides fehlt einem Teil der Menschen, vor allem Älteren: 2025 waren 10 % der 65- bis 74-Jährigen offline.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7202,
+      "beschreibung": "Termine und Ansprechpersonen bei Behörden sind oft schwer zu bekommen. 2025 hatte mehr als die Hälfte (58 %) Mühe, für den letzten Behördenbesuch überhaupt einen Termin zu bekommen.",
+      "ebene": "land"
+    },
+    {
+      "id": 7203,
+      "beschreibung": "Verständlichkeit ist eine Schwachstelle: 2023 bewerteten Privatpersonen bei Ämtern die Verständlichkeit des Rechts schlechter als alle anderen Punkte (0,5 auf einer Skala von -2 bis +2).",
+      "ebene": "bund"
+    },
+    {
+      "id": 7204,
+      "beschreibung": "Amtssprache ist Deutsch, Übersetzung fehlt oft. 2023 hatte fast jedes dritte befragte Jobcenter keinen oder nur teilweisen Zugang zu Dolmetschdiensten.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7205,
+      "beschreibung": "Im Jobcenter hängt Geld an Pflichten und Terminen. Konflikte drehen sich um erlebten Druck wie um versäumte Pflichten. 2023 hatten 67 % der befragten Beziehenden Angst vor Kürzungen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7206,
+      "beschreibung": "Jobcenter-Bescheide sind teils falsch. 2025 entschieden die Jobcenter 476.728 Widersprüche; in 42.303 Fällen lag eine fehlerhafte Rechtsanwendung vor.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        7201
+      ],
+      "text": "Zu 1: Zugang ohne Internet, Hilfe bei Online-Wegen, digitale Kompetenz, einfachere Bedienung, auch ‚Digital only‘. Nicht: bloßer Ausbau digitaler Verwaltung (Thema Behördengänge), Netzausbau, Barrierefreiheit speziell für Behinderte. Allgemeine Digitalbildung an Schulen: nicht; für Erwachsene ohne Amtsbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        7202
+      ],
+      "text": "Zu 2: Termine, telefonische und persönliche Erreichbarkeit, Öffnungszeiten, feste Ansprechpersonen, Zeit je Fall. Nicht: Verfahrensdauer allgemein oder Digitalisierung interner Abläufe (Thema Behördengänge). Allgemeiner Personalaufbau oder -abbau im öffentlichen Dienst ohne Bezug zum Bürgerkontakt: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        7203,
+        7206
+      ],
+      "text": "Zu 3: verständliche Sprache, Formulare, Erklärung und Beratung. Zu 6: Fehler in Bescheiden, Widerspruch, Klage, Rechtsprüfung. Rechtsvereinfachung oder Pauschalen bei Sozialleistungen: 3, wenn es ums Verstehen geht; 6, wenn um Fehler oder Streit; ohne Angabe nur als ursachen_offen. Zusammenlegen von Leistungen allein: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        7204
+      ],
+      "text": "Zu 4: Dolmetschen, mehrsprachige Angebote, Festhalten an Deutsch als Amtssprache, Deutschlernen ausdrücklich für den Behördenkontakt. Nicht: Sprach- und Integrationskurse allgemein (Zuwanderung, Zusammenleben im Viertel). Leichte Sprache: 3, nicht 4. Kurspflichten ohne Amtsbezug: nicht."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        7205
+      ],
+      "text": "Zu 5: Beratung im Jobcenter, Kooperation, Pflichten, Termine, Betreuungsschlüssel. Änderungen an Kürzungen oder Mitwirkungspflichten gehören dazu, in beide Richtungen, wenn sie den Umgang zwischen Jobcenter und Beziehenden betreffen. Reine Regelsatzhöhe: nicht. Kürzung bei Arbeitsablehnung ohne Bezug zum Umgang: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        7206
+      ],
+      "text": "Zu 6: Fehlerkontrolle, Widerspruchs- und Klagerechte (auch Einschränkungen), Kosten im Widerspruch, Schulung der Leistungssachbearbeitung, Ombudsstellen zur Prüfung von Bescheiden. Nicht: Leistungsmissbrauch; Antidiskriminierungsstellen (Thema Diskriminierung im Alltag). Fehler anderer Behörden (Rente, Wohngeld, Finanzamt): nur als ursachen_offen, weil nur für Jobcenter belegt."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Den Polizeibeauftragten als unabhängige Anlaufstelle für Bürger bei Beschwerden stärken.",
+      "zitat": "Wir werden: […] die Funktion des Polizeibeauftragten stärken: als unabhängige Anlaufstelle für Bürger bei Beschwerden sowie für Polizeibeschäftigte bei internen Konflikten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "1cd1b8d5fcb11e28"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Familienservicebüros erweitern, Leistungen für Familien an einer Stelle bündeln, damit Beratung und Unterstützung aus einer Hand erfolgen.",
+      "zitat": "Außerdem setzen wir uns dafür ein, die Familienservicebüros in ihrem Leistungsumfang zu erweitern. Alle Leistungen, die Familien in unserer Stadt zustehen, sollen hier gebündelt beantragt werden können, damit Beratung und Unterstützung aus einer Hand erfolgen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "41bfa59386ade3dc"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Den Ausbau mobiler Verwaltungsangebote für den ländlichen Raum voranbringen",
+      "zitat": "Wir wollen: […] den Ausbau mobiler Verwaltungsangebote für den ländlichen Raum.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "04c35dd891bb3677"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Ein QR-Code und Termine bei einem Familienservicebüro sollen den Zugang zur Kitaplatzvermittlung erleichtern.",
+      "zitat": "Ein beiliegender QR-Code zu wohnortnahen Kitas sowie Termine bei einem Familienservicebüro in der Nähe zur Kitaplatzvermittlung und Beratung unterstützen darüber hinaus dabei, den Zugang zu guter frühkindlicher Bildung für alle Familien in [Land] zu vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "c07bdb5faedd65f2"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Deutsch als Staats- und Amtssprache im Grundgesetz festschreiben",
+      "zitat": "Wir fordern, dass die deutsche Sprache im Grundgesetz als Staats- und Amtssprache festgeschrieben und damit ihrer Bedeutung für die Einheit der Deutschen Ausdruck verliehen wird.",
+      "ursachen_ids": [
+        7204
+      ],
+      "pruefsumme": "d5115c7036d5736a"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Anspruch auf Patientenlotsen für die Orientierung im Gesundheitssystem.",
+      "zitat": "Wir wollen die Orientierung der Patient*innen im Gesundheitssystem verbessern und dafür einen Anspruch auf Patientenlotsen sowie einen besseren Zugang zu laufenden Forschungs- und Studienprogrammen schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "e45dd779d30757a3"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Wohnortnahe Gerichte und bürgernahe Justizzentren erhalten und stärken",
+      "zitat": "Wir wollen: […] den Erhalt und die Stärkung bürgerfreundlicher Standorte durch wohnortnahe Gerichte, bürgernahe Justizzentren,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "9f84cdab053b9088"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Recht auf analoges Leben außerhalb digitalisierter Verwaltungsabläufe als allgemeines Bürgerrecht anerkennen",
+      "zitat": "Darum setzt sich [Partei] für die Anerkennung des Rechts der Bürger auf ein analoges Leben außerhalb der digitalisierten Verwaltungs- und Alltagsabläufe als allgemeines Bürgerrecht ein",
+      "ursachen_ids": [
+        7201
+      ],
+      "pruefsumme": "4fa7706a34ca2bca"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Antragstellung für Fördermittel vereinfachen und digitalisieren, vor allem für Landwirt*innen.",
+      "zitat": "Wir wollen die Beantragung von Fördermitteln EU-weit vereinfachen und digitalisieren, damit Landwirt*innen weniger Zeit am Schreibtisch verbringen müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "57528c739044c00a"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Digitale Büroassistenten vereinfachen die Kommunikation zwischen Bürgerinnen und Bürgern und Behörden",
+      "zitat": "Wir setzen „digitale Büroassistenten“ ein, die die Kommunikation zwischen Bürgerinnen und Bürgern und Behörden vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "b43bc211a77aa1c3"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Zugang zu Leistungen der [Land] Ämter durch personelle Entlastung und einfachere Verfahren erleichtern",
+      "zitat": "Den Zugang zu Leistungen und Hilfen durch die [Land] Ämter wollen wir durch personelle Entlastung und zeitgemäße Verfahren für die Menschen vor und hinter dem Schalter vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "8d9e6a403754f824"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Jobcenter und Sozialämter besser erreichbar machen, auch mobil und digital.",
+      "zitat": "Eine bessere Erreichbarkeit von Jobcentern und Sozialämtern, auch mobil und digital.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "24bbf7ebd52752b8"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Qualifizierung und bessere Arbeitsbedingungen für Verwaltungsbeschäftigte, für bürgernahes Verwaltungshandeln.",
+      "zitat": "Gute Arbeitsbedingungen und Qualifizierung für Verwaltungsbeschäftigte als Voraussetzung für bürgernahes Verwaltungshandeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "ba20705e386a00ef"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "Die Zahl der Behörden und Einrichtungen spürbar reduzieren und die Behördenlandschaft verschlanken.",
+      "zitat": "Die Zahl der Behörden und Einrichtungen wollen wir spürbar reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "d53df5b160284259"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "bund",
+      "beschreibung": "Digitales Bürgerkonto mit sicherer digitaler Identität und eigenem Postfach für Behördengänge umsetzen.",
+      "zitat": "Digitales Bürgerkonto umsetzen. Wir wollen für alle Bürgerinnen und Bürger eine sichere digitale Identität mit eigenem Postfach insbesondere für Behördengänge. Die sogenannte BundID werden wir zu einer einheitlichen DeutschlandID weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7201
+      ],
+      "pruefsumme": "c223894eceaed35f"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld durch eine Neue Grundsicherung ersetzen, Vermittlungsvorrang einführen und Leistungen bei fehlender Arbeitsbereitschaft streichen.",
+      "zitat": "„Bürgergeld“ abschaffen. Das sogenannte „Bürgergeld“ in der jetzigen Form schaffen wir ab und ersetzen es durch eine Neue Grundsicherung. Den Vermittlungsvorrang führen wir wieder ein. Wenn jemand grundsätzlich nicht bereit ist, Arbeit anzunehmen, muss der Staat davon ausgehen, dass er nicht bedürftig ist. Dann muss die Grundsicherung komplett gestrichen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "4b2f8c877681b09d"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Berlinpass-Beantragung über die Bürgerämter wieder einführen",
+      "zitat": "Außerdem werden wir eine digitale Option zum Nachweis der Berechtigung für das [Land]-Ticket S etablieren und das alte Verfahren für die Beantragung des Berlinpasses über die Bürgerämter wieder einführen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "42dd7d7dd3a53679"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "bund",
+      "beschreibung": "Wohngeld-Antragsverfahren stark vereinfachen und von unnötigen Kriterien befreien.",
+      "zitat": "Das Antragsverfahren für das Wohngeld ist so kompliziert, dass nur etwa ein Drittel der Anspruchsberechtigten es tatsächlich erhalten. Wir wollen das Verfahren daher stark vereinfachen und von unnötigen Kriterien befreien.",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "541a25eff3a1e43e"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Die Grundlagen schaffen, damit Verwaltungen eigene Kompetenzen für Digitalisierungsprojekte aufbauen.",
+      "zitat": "Wir werden: […] die Grundlagen dafür schaffen, dass öffentliche Verwaltungen eigene Kompetenzen für Digitalisierungsprozesse aufbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "7f30cf1032ff2860"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Stellen in allen [Land] um mindestens 2 Prozent pro Jahr reduzieren.",
+      "zitat": "Wir streben an, die Stellen in allen [Land] um mindestens 2 Prozent pro Jahr zu reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e23609edc49e9296"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Bearbeitungszeiten verkürzen und Sozialbehörden personell stärken.",
+      "zitat": "Unsere Ziele: […] Bearbeitungszeiten verkürzen und Sozialbehörden personell stärken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "3458caf01a55ba11"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "bund",
+      "beschreibung": "Bundesförderprogramme für Kommunen zusammenfassen, online bündeln und Antragsverfahren sowie Nachweispflichten vereinfachen.",
+      "zitat": "Förderungen vereinfachen. Wir machen die kommunal relevanten Förderprogramme des Bundes einfacher in der Abwicklung, indem wir sie zusammenfassen und auf einer Online-Plattform bündeln. Fristen fassen wir realitätsnah, vereinfachen Antragsverfahren und reduzieren Nachweispflichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "98fb7d38be3b678a"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Erhalt analoger Zugänge zu Verwaltungsleistungen und praktische Unterstützung bei digitalen Anwendungen.",
+      "zitat": "Erhalt analoger Zugänge und praktische Unterstützung bei digitalen Anwendungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "5181424af89a5199"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Bürgerämter sollen bei der Wohnsitzanmeldung über Mieterrechte und Beratungsstellen informieren.",
+      "zitat": "Die Bürgerämter sollen daher bereits bei der Anmeldung eines neuen Wohnsitzes über Regelungen wie die Mietpreisbremse, die Angebote der Mietpreisprüfstelle sowie über wohnortnahe Beratungsstellen informieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "9df804d5fc5c806b"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Öffentlichen Gesundheitsdienst auf erfüllbare Aufgaben konzentrieren.",
+      "zitat": "Es muss eine Fokussierung auf erfüllbare Aufgaben erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "a5479fc0a49acdfd"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "One-Stop-Shops für Gründungen mit Begleitung und Beratung aus einer Hand.",
+      "zitat": "Wir werden Gründungen erleichtern durch rechtliche Vereinfachungen, eine Digitalisierung und Automatisierung von Gründungsprozessen und indem wir Gründer*innen in One-Stop-Shops Begleitung und Beratung aus einer Hand anbieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "3cdfd4c66270478a"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Beräumung der Geh- und Fahrradwege bei der BSR als zentraler Zuständigkeit bündeln",
+      "zitat": "Das Glatteischaos im vergangenen Winter war von einem Zuständigkeits-Ping-Pong geprägt. Der Verweis der Behörden auf die Zuständigkeit von Hausbesitzern hat jedoch keinen Gehweg beräumt und zahlreiche Unfälle nicht verhindert. Wir fordern, dass die BSR die zentrale Zuständigkeit für die Beräumung der Geh- und Fahrradwege übernimmt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "596ff63f8d7b1912"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsleistungen persönlich erreichbar halten, wo Beratung notwendig ist.",
+      "zitat": "Verwaltungsleistungen sollen dort digital angeboten werden, wo es sinnvoll ist, und persönlich erreichbar bleiben, wo Beratung notwendig ist.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "278e2359111c5284"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Peer-Beratung der unabhängigen Teilhabeberatung (EUTB) in allen Regionen weiterentwickeln.",
+      "zitat": "Die Peer-Beratung der Ergänzenden unabhängigen Teilhabeberatung (EUTB) wollen wir in allen Regionen weiterentwickeln.",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "046635c536428ce2"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Öffentliche Hand soll verstärkt Ausbildungsbetriebe ansprechen, um Bewerber für die Verwaltung zu finden",
+      "zitat": "Die Verwaltung leidet unter Fachkräftemangel. Um diesen zu beheben, soll die öffentliche Hand verstärkt an alle relevanten Ausbildungsbetriebe herantreten, um geeignete Bewerber zu finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "228fd5b9429d01c5"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Veterinärämter der Bezirke personell aufstocken.",
+      "zitat": "Die Personalaufstockung der Veterinärämter.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "2c3b61302c72d87c"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Zuständigkeiten sollen möglichst in einer Behörde gebündelt werden",
+      "zitat": "Zuständigkeiten sollen mit verbindlichen Fristen möglichst in einer Behörde gebündelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "d570d4612ec5881e"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld zu einer sanktionsfreien individuellen Mindestsicherung umbauen.",
+      "zitat": "Wir wollen das Bürgergeld zu einer «sanktionsfrei»en individuellen Mindestsicherung umbauen.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "f8d803826cf65912"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Daseinsvorsorge an Erreichbarkeit statt Verwaltungsgrenzen ausrichten, mit mobilen, digitalen und kooperativen Lösungen.",
+      "zitat": "Daseinsvorsorge an Erreichbarkeit statt Verwaltungsgrenzen ausrichten, inklusive mobiler, digitaler und kooperativer Lösungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "9015d556e512c479"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Landesbehörden und Verwaltungseinheiten in Mittelzentren und ländlichen Regionen ansiedeln, um die Erreichbarkeit öffentlicher Dienstleistungen zu verbessern.",
+      "zitat": "Die Ansiedlung von Landesbehörden und Verwaltungseinheiten in Mittelzentren und ländlichen Regionen stärkt regionale Wirtschaftskreisläufe, schafft Arbeitsplätze und verbessert die Erreichbarkeit öffentlicher Dienstleistungen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "b20be2d1ac58210c"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Digitale Prozesse in Sozial-, Jugend- und Wohnungsämtern sollen Anträge erleichtern und Wartezeiten verkürzen.",
+      "zitat": "Digitale Prozesse sollen Anträge erleichtern, Wartezeiten verkürzen und Bürokratie abbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "6f4755e6aae21396"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Jugendberufsagenturen als zentrale Anlaufstellen fördern und weiterentwickeln, Beratung aus einer Hand.",
+      "zitat": "Jugendberufsagenturen haben sich als zentrale Anlaufstellen bewährt. Ihre Förderung und Weiterentwicklung sichern Beratung, Ausbildung und Unterstützung aus einer Hand.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "c7807a7710cce8d0"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Stellenorientierte, passgenauere Matching-Verfahren für Arbeitssuchende einführen",
+      "zitat": "Dazu wollen wir […] stellenorientierte, passgenauere „Matching“-Verfahren für Arbeitssuchende einführen,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "2a1f1b2618b5b8d2"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Zentrale Hilfehotline für soziale Problemlagen mit Weitervermittlung an passende Hilfen",
+      "zitat": "Daher wollen wir eine zentrale Hilfehotline für soziale Problemlagen schaffen, an die sich Hilfesuchende wenden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "4cbfa172ddec8964"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter sollen Geflüchtete früher bei der Integration in den Arbeitsmarkt unterstützen.",
+      "zitat": "Wir wollen, dass die Jobcenter Geflüchteten frühzeitiger Unterstützung bei der Integration in den Arbeitsmarkt geben.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "c005d8b7ab67efe5"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Eingliederungshilfe verbessern und vereinfachen, damit Betroffene niedrigschwellig, digital und aus einer Hand Zugang zu Leistungen erhalten.",
+      "zitat": "Die Eingliederungshilfe wollen wir verbessern und vereinfachen, damit Betroffene niedrigschwellig, möglichst digital, schnell und aus einer Hand Zugang zu Leistungen erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "66b07bdac92a5d27"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Mobile Dienste ausbauen, u. a. für Terminvereinbarungen bei Behörden.",
+      "zitat": "Zur Entlastung von Bürgern und Verwaltung wollen wir mobile Dienste ausbauen, etwa für Kfz-An- und Abmeldungen, Terminvereinbarungen oder andere häufig genutzte Verwaltungsleistungen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "df3a4727732fc8b8"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Verwaltung verständlich, barrierefrei und bürgernah gestalten, online wie persönlich vor Ort.",
+      "zitat": "Für ein souveränes, gut vernetztes [Land] fordern wir: […] das „Einfach-Amt“ für Alle. Wir wollen eine öffentliche Verwaltung, die verständlich, barrierefrei und bürgernah ist – ob beim Online-Antrag oder persönlich vor Ort.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "9e1b4a8a25acb2eb"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Kontinuierliche Aufgaben- und Effizienzkritik in der Verwaltung einführen.",
+      "zitat": "Kontinuierliche Aufgaben- und Effizienzkritik soll eingeführt und über einen Open-Data-Haushalt öffentlich nachvollziehbar gemacht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "3f886c99769a6da6"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Wirtschaftsförderung durch feste Ansprechpersonen in der Kommunalverwaltung unterstützen.",
+      "zitat": "Wir werden den Bereich der Wirtschaftsförderung aktiv unterstützen, z. B. auch durch «Ansprechpartner» in der Kommunalverwaltung.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "be077ac4be900ee4"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Landesweit über Angebote der Kinder- und Jugendhilfe informieren, um die Jugendämter zu entlasten.",
+      "zitat": "Zur Entlastung der Jugendämter wird landesweit über Angebote der Kinder- und Jugendhilfe informiert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "902d2b50c791a5c8"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "bund",
+      "beschreibung": "Unnötige Stellen in Ministerien abbauen und dort aufbauen, wo Bürger mehr Service und Unterstützung brauchen.",
+      "zitat": "Um den Teufelskreislauf zu durchbrechen, wollen wir unnötige Stellen in Ministerien abbauen und dafür dort aufbauen, wo Bürger und Wirtschaft mehr Service und Unterstützung brauchen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "939ffb3f792c40fa"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Betreute Anlaufstellen in kommunalen Einrichtungen, an denen ältere Menschen digitale Verwaltungsangebote mit Unterstützung nutzen können.",
+      "zitat": "Um älteren Menschen den Zugang zu digitalen Dienstleistungen zu erleichtern, wollen wir in kommunalen Einrichtungen betreute Anlaufstellen schaffen, an denen digitale Angebote wie Verwaltungsportale, Online-Banking oder Postdienste mit Unterstützung von geschulten und zur Vertraulichkeit verpflichteten Helfern sicher genutzt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "23596145e9e8cf57"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Fachkräfteservicezentrale mit zentraler Zuständigkeit fortsetzen.",
+      "zitat": "Als Bundesland reagierten wir mit dem Aufbau der Fachkräfteservicezentrale in Kooperation mit den Wirtschaftskammern darauf, um auch im Land eine zentrale Zuständigkeit bei Fragen der Anerkennung, der Anwerbung und des Zuzugs von Fachkräften aus dem Ausland zu haben. Wir setzen diese gemeinsame Anstrengung zur Sicherung von Fach- und Arbeitskräften engagiert fort.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "62f119a0496e6733"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Den Polizeibeauftragten zur Anlaufstelle für alle machen.",
+      "zitat": "Den Polizeibeauftragten zu einer Anlaufstelle für „alle“ machen […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "0f2c63d8431f24c3"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "bund",
+      "beschreibung": "Antragsverfahren vereinfachen und Leistungen aufeinander abstimmen, damit niemand von einer Stelle zur nächsten verwiesen wird.",
+      "zitat": "Indem wir Antragsverfahren vereinfachen, Leistungen zusammenfassen und aufeinander abstimmen, wollen wir verhindern, dass man von einer Stelle zur nächsten verwiesen wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "bc95b2e8f385f734"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "bund",
+      "beschreibung": "Zahl der Beauftragten reduzieren und Personal in Ministerial- und Bundestagsverwaltung senken.",
+      "zitat": "Staat sofort begrenzen. Die exorbitant gestiegene Zahl der Beauftragten reduzieren wir um mindestens 50 Prozent und kommen in der Ministerialverwaltung und der Bundestagsverwaltung mit mindestens zehn Prozent weniger Personal aus. Wir wollen mit weniger Personal bessere Arbeit machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "6f7d9279bfd1a15e"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Personaldurchlässigkeit zwischen den Verwaltungsebenen stärken, damit Beschäftigte dort eingesetzt werden, wo sie gebraucht werden.",
+      "zitat": "Personaldurchlässigkeit zwischen den Ebenen wird gestärkt, damit Beschäftigte dort eingesetzt werden können, wo sie gebraucht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "ef311f47af526b24"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Die Justiz personell und organisatorisch stärken, damit sie in Belastungslagen handlungsfähig bleibt.",
+      "zitat": "Die Justiz personell und organisatorisch so stärken, dass sie auch in Krisen- und Belastungslagen handlungsfähig bleibt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "985f5c90da3488ed"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Mobile Bürokratie-Lotsen sollen Familien bei behördlichen Anträgen unterstützen",
+      "zitat": "Bürokratie für Familien senken mit Unterstützung von mobilen „Bürokratie-Lotsen“.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "c87fefea0529bf5d"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Bezirkspolizei bei den Ordnungsämtern einführen; bestimmte Verwaltungsakte vom Anfang bis zum Ende aus einer Hand bearbeiten.",
+      "zitat": "Durch die Schaffung einer Bezirkspolizei wird die Landespolizei stark entlastet und bestimmte Verwaltungsakte können somit vom Anfang bis zum Ende aus einer Hand (Bezirkspolizei/Ordnungsamt) durchgeführt […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "556be43f698b2835"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Ombudspersonen in den Jugendämtern der Kreise und kreisfreien Städte einsetzen.",
+      "zitat": "Wir werden: […] uns für den Einsatz von Ombudspersonen in den Jugendämtern der Kreise und kreisfreien Städte einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "2e41d85f2b39bfa0"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "bund",
+      "beschreibung": "Leistungskürzungen für Asylbewerber, wenn Arbeitsgelegenheiten abgelehnt werden",
+      "zitat": "[Partei] fordert daher zur Senkung von Anreizen und zur Wahrung der sozialen Gerechtigkeit: […] Leistungskürzungen für Asylbewerber bei Ablehnung von Arbeitsgelegenheiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "0909f862e8a6d412"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Beratung und Rechtsschutz sollen einfach erreichbar sein, ohne Hürden und Kostenangst",
+      "zitat": "Wir werden dafür sorgen, dass Beratung und Rechtsschutz einfach erreichbar sind – ohne Hürden, ohne Angst vor Kosten, ohne bürokratische Abschreckung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "9e5dc621499c3a32"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Staatliche Stellen dürfen die Bargeld-Annahmepflicht nicht aufheben",
+      "zitat": "Staatliche Stellen dürfen die Annahmepflicht von Bargeld nicht abbedingen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7201
+      ],
+      "pruefsumme": "e2b02442f8e1b24a"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsreform mit Verschlankung der Landesverwaltung und Aufgabenkritik (Personalziele)",
+      "zitat": "Mittelbehörden auf den Prüfstand stellen: [Partei] wird zur Umsetzung vereinbarter Personalziele und für eine Verschlankung der Landesverwaltung nach einer vorgelagerten Aufgabenkritik eine tiefgreifende Verwaltungsreform.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "180d1acbafd63f76"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Mehr Mitwirkungspflichten bei Qualifizierungsangeboten im Jobcenter, mit Konsequenzen bei ungerechtfertigter Ablehnung.",
+      "zitat": "Mitwirkungspflichten bei Qualifizierungsangeboten sind notwendig, um Perspektiven zu schaffen. Wer Maßnahmen ohne triftige Gründe ablehnt, muss mit Konsequenzen rechnen.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "b5444f3862bfbaca"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Alle bestehenden Angebote sollen digital und analog ohne finanziellen Aufschlag angeboten werden.",
+      "zitat": "Alle vorhandenen Angebote sollen sowohl digital als auch «analog» ohne finanziellen Aufschlag zur Verfügung gestellt werden.",
+      "ursachen_ids": [
+        7201
+      ],
+      "pruefsumme": "619aab6c69a9141a"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "bund",
+      "beschreibung": "Sozialstaat einfacher, unbürokratischer und transparenter machen; Leistungen so pauschal wie möglich.",
+      "zitat": "Damit sich die Menschen in unserem Sozialstaat zurechtfinden und ihn wieder als gerecht empfinden, muss er einfacher, unbürokratischer und transparenter werden. Die Leistungen sollen so pauschal wie möglich und so individuell wie nötig sein.",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "ca7d92e46cf01df0"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Alle behördlichen Zugänge digitalisieren, um den Kontakt mit der Verwaltung zu erleichtern.",
+      "zitat": "Die Digitalisierung aller behördlichen Zugänge erleichtert Bürgern und Unternehmen den Kontakt mit der Verwaltung und ersetzt kostenintensive analoge Strukturen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e8a078e849de9f5a"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "bund",
+      "beschreibung": "Sprachmittlung als Bestandteil des Sozialgesetzbuchs V verankern, auch mit digitalen Anwendungen.",
+      "zitat": "Um den Zugang zur Gesundheitsversorgung für alle zu verbessern, setzen wir uns dafür ein, dass Sprachmittlung, auch mithilfe digitaler Anwendungen, Bestandteil des Fünften Sozialgesetzbuches (SGB V) wird.",
+      "ursachen_ids": [
+        7204
+      ],
+      "pruefsumme": "a4c732aefbb989cd"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Behördenmitarbeitende sollen Deutsche Gebärdensprache und Braille lernen, um Beratung ohne Begleitung zu ermöglichen.",
+      "zitat": "An der Fachhochschule für öffentliche Verwaltung zukünftigen Behördenmitarbeitenden die Möglichkeit geben, DGS und Braille zu erlernen, um […] Beratung in Anspruch nehmen zu können",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "6184c33da55a9de3"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "bund",
+      "beschreibung": "Digitale Kfz-Anmeldung bundesweit einheitlich und unkompliziert gestalten, damit Wartezeiten bei der Zulassung entfallen.",
+      "zitat": "Schlangestehen fürs Kennzeichen beenden. Die digitale Kraftfahrzeug-Anmeldung wollen wir zum Standard machen, indem wir sie bundesweit einheitlich und unkompliziert gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202,
+        7201
+      ],
+      "pruefsumme": "a3c706923280b8e0"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Fast-Track-Programm für internationale Fachkräfte mit zentralen Ansprechpersonen und mehrsprachigen Services.",
+      "zitat": "Mit dem „[Land] Creative Tech Programm für Start-ups“ werden wir ein Fast-Track-Programm für internationale Gründer und Fachkräfte aus dem Tech-Bereich etablieren. Im Fokus stehen dabei beschleunigte Visa-Verfahren, mehrsprachige Services und zentrale Ansprechpartner.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "406981bd7f91ac42"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Umfassende Aufgabenkritik der gesamten Landesverwaltung.",
+      "zitat": "Zudem werden wir die gesamte Landesverwaltung einer umfassenden und tiefgehenden Aufgabenkritik unterziehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "3b316c0b65d6fc8a"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Zentrale Anlaufstelle für Gründer und Investoren mit Komplettservice aus einer Hand ausbauen.",
+      "zitat": "„Partner für [Land]“ soll zu einem zentralen, digitalen Dienstleister für Unternehmensgründungen und Investoren ausgebaut werden – mit Mentoringprogramm und Komplettservice aus einer Hand.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "2ff431edb3269de7"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Flexiblen, temporären Personaleinsatz über Behörden hinweg ermöglichen, um Bereiche besser zu besetzen.",
+      "zitat": "Wir werden die Voraussetzungen für einen flexiblen, temporären Personaleinsatz über Behörden hinweg schaffen, um diese Bereiche möglichst gut besetzen und auf besondere Belastungssituationen reagieren zu können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "0e01384d914215eb"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "land",
+      "beschreibung": "Übersetzungsangebote und neue Technologien sollen Sprachbarrieren in der Verwaltung abbauen.",
+      "zitat": "Die Kommunikation zwischen Verwaltung und Bürgern wollen wir weiter verbessern. […] Moderne Übersetzungsangebote und der Einsatz neuer Technologien wie Künstlicher Intelligenz sollen helfen, Sprachbarrieren abzubauen und Verwaltungsverfahren schneller zu machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "c8107bd6ac2be23a"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Digitale Bürgerdienste von Land und Kommunen beschleunigen und flächendeckend online verfügbar machen.",
+      "zitat": "Wir beschleunigen die Bereitstellung digitaler Bürgerdienste, damit Leistungen von Land und Kommunen schneller und flächendeckend online verfügbar sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "88874ae756f3e324"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Klassische Behördengänge weiterhin ermöglichen.",
+      "zitat": "Gleichzeitig bleibt der Staat verpflichtet, klassische Behördengänge weiterhin zu ermöglichen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "f0795084fc10c806"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Die Ämterstrukturen für Menschen mit Behinderungen sollen neu gedacht werden.",
+      "zitat": "Wir denken Ämterstrukturen für Menschen mit Behinderungen neu.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "4edd7ce4f84b64c3"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "bund",
+      "beschreibung": "Die Digitalisierung von Gerichten und Verfahrensrecht vorantreiben, etwa durch Online-Gerichtsverfahren.",
+      "zitat": "Wir setzen uns darüber hinaus für eine weitere Digitalisierung von Gerichten und Verfahrensrecht ein, etwa durch Online-Gerichtsverfahren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7206
+      ],
+      "pruefsumme": "82ba5415a33ef4f2"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Arbeitslast in den Behörden durch Prozessoptimierung, Bürokratieabbau, Digitalisierung und KI deutlich senken",
+      "zitat": "Stattdessen muss die Arbeitslast in den Behörden durch Prozessoptimierung, Bürokratieabbau, Digitalisierung und Nutzung von KI um ebenfalls mindestens 30 Prozent reduziert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "825bb4a2bbe98743"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Fachkräfte mit Arbeitsvertrag sollen vom Termingesuch bei der Auslandsvertretung bis zur Arbeitserlaubnis schnell nach [Land] kommen",
+      "zitat": "Bewerbende mit einem Arbeitsvertrag sollen vom Termingesuch bei der deutschen Auslandsvertretung bis zur Erteilung der Arbeitserlaubnis innerhalb von maximal sechs Wochen nach [Land] umziehen und ihre Arbeit aufnehmen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e3926a46da524012"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Anwendungen sollen die Verwaltung erreichbarer, schneller und ansprechbarer machen.",
+      "zitat": "Wir koordinieren die vielen Baustellen und entwickeln Anwendungen, die Verwaltung erreichbarer, schneller, produktiver und ansprechbarer machen sollen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "fa5e2c641704466d"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Einbürgerung nur mit guten Deutschkenntnissen; Express-Einbürgerung und doppelte Staatsbürgerschaft rückgängig machen.",
+      "zitat": "Integration ist keine Hauruckaktion. Die Einbürgerung steht immer am Ende einer erfolgreichen Integration. Deshalb lehnen wir die Express-Einbürgerung der Ampel nach nur drei Jahren Aufenthalt genauso entschieden ab wie die generelle Möglichkeit der doppelten Staatsbürgerschaft. Wir machen sie rückgängig. Für uns sind gute Deutschkenntnisse, die dauerhafte Integration in den Arbeitsmarkt und Straffreiheit unabdingbare Voraussetzungen für die Einbürgerung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7204
+      ],
+      "pruefsumme": "80f6ad7442239b03"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Erhalt der bestehenden Gerichtsstandorte für eine gut erreichbare Justiz",
+      "zitat": "Eine moderne, leistungsfähige und gut erreichbare Justiz ist das Aushängeschild unseres demokratischen Rechtsstaates. Deshalb setzen wir uns für die Erhaltung der vorhandenen Gerichtsstandorte in [Land] ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "07095954b5ca6103"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Die Terminvergabe im Landesamt für Einwanderung soll verbessert und verlässlicher werden.",
+      "zitat": "Die Terminvergabe werden wir weiter verbessern und verlässlicher gestalten.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "b34ea298a4a87111"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Sozialberatung vor Ort ausbauen.",
+      "zitat": "[Partei] setzt sich für eine flächendeckende unabhängige Sozialberatung vor Ort, eine hieran angebundene zentralisierte Antragsbearbeitung sowie eine Reduzierung der einzureichenden Formulare ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "1e9583fc1fc15449"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Kundenzentren mit festen Öffnungszeiten und 48-Stunden-Garantie für Terminvergaben bei landeseigenen Wohnungsunternehmen",
+      "zitat": "In allen größeren Beständen der LWU werden Kundenzentren mit festen Öffnungszeiten eingerichtet. Es gilt eine 48-Stunden-Garantie für Terminvergaben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "93a8464055210f76"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "bund",
+      "beschreibung": "Steuergutschriften für niedrige Einkommen, Alleinerziehende und Bürgergeld-Aufstocker, damit Antragsverfahren entfallen.",
+      "zitat": "Um insbesondere niedrige Einkommen, Alleinerziehende und auch Menschen, die mit Bürgergeld aufstocken müssen, zielgenau und unbürokratisch zu entlasten, führen wir Steuergutschriften ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "7dffd1aa3ef1e605"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Datenschutzaufsicht erhalten, damit Bürgerinnen und Bürger eine Anlaufstelle vor Ort haben.",
+      "zitat": "Um Datenschutz und digitale Souveränität zu gewährleisten, werden wir: […] die eigenständige landeseigene Datenschutzaufsicht erhalten und einer Zentralisierung auf Bundesebene entgegentreten, damit praxisnaher Datenschutz gewährleistet bleibt und Bürger*innen, Unternehmen sowie Verwaltungen weiterhin eine kompetente Anlaufstelle vor Ort haben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "9d61696e81cbce14"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "bund",
+      "beschreibung": "Steuerfinanzierte Sozialleistungen in einer Leistung und an einer staatlichen Stelle zusammenfassen.",
+      "zitat": "Wir wollen das bürokratische Wirr-Warr der verschiedenen Sozialleistungen reduzieren, indem wir die steuerfinanzierten Sozialleistungen – wie das Bürgergeld und das Wohngeld – in einer Leistung und an einer staatlichen Stelle zusammenfassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202,
+        7203
+      ],
+      "pruefsumme": "daf23f8ceba5f8f6"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Deutschland-App als einfache Bedienungsoberfläche für Verwaltungsangebote.",
+      "zitat": "Deshalb werden wir gemeinsam mit den Ländern und Kommunen eine plattformunabhängige Deutschland-App auf Open-Source-Basis einführen. Darin sollen schrittweise alle staatlichen Verwaltungsangebote und Leistungen sicher, unkompliziert, barrierefrei und anwendungsfreundlich zur Verfügung stehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7201
+      ],
+      "pruefsumme": "c3a00d080ee0ea42"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Schulen durch verlässliche Ansprechpartner bei Polizei, Feuerwehr und Rettungsdiensten unterstützen.",
+      "zitat": "Wir werden: […] Schulen bei Prävention, Notfallvorsorge und altersgerechter Rechtsaufklärung durch verlässliche Ansprechpartner bei Polizei, Feuerwehr und Rettungsdiensten unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "876b812d3256848c"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Beratungsfunktion der Ausländerbehörden stärken.",
+      "zitat": "Ausländerbehörden sollen neben der rechtssicheren Umsetzung des Aufenthaltsrechts ihre Beratungsfunktion stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "010b60f65477ceee"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Weniger Fehlentscheidungen bei Inobhutnahmen durch einheitliche Kriterien und geprüfte Gutachten",
+      "zitat": "Es muss mehr getan werden, um Fehlentscheidungen zu verhindern […] Die Anforderungen an Gutachten und Gutachter müssen klar und einheitlich definiert und durch ein Zulassungsverfahren sichergestellt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7206
+      ],
+      "pruefsumme": "79abcc9c142c92eb"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Beratungsangebote für Familien bündeln und zu Familienberatungszentren weiterentwickeln, um Hilfe aus einer Hand zu ermöglichen.",
+      "zitat": "Beratungsangebote sollen gebündelt und zu Familienberatungszentren weiterentwickelt werden, um Hilfe aus einer Hand zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "b9d9d769ae9fac50"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Bis 2030 nahezu alle Behördengänge digital ermöglichen; zentrales digitales Bürgerportal einführen.",
+      "zitat": "Bis 2030 sollen nahezu alle Behördengänge vollständig digital, barrierefrei und nutzerorientiert möglich sein – nach dem Once-Only-Prinzip. Ein zentrales digitales Bürger*innenportal für Kommunen, Landkreise und Landesebene soll zudem eingeführt werden, um das Onlinezugangsgesetz konsequent umzusetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "99fd85eb5cd1cb24"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Einen Bürgerbeauftragten einführen als direkte Schnittstelle zwischen Bevölkerung und Verwaltung, der Beschwerden über Behörden entgegennimmt und bearbeitet",
+      "zitat": "Um den Bedürfnissen und Anliegen unserer Bürger:innen noch effektiver gerecht zu werden, planen wir neben dem Petitionsausschuss die Einführung eines Bürgerbeauftragten. Diese Position wird geschaffen, um eine direkte Schnittstelle zwischen der Bevölkerung und der Verwaltung herzustellen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "e4bc201411a7e202"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "bund",
+      "beschreibung": "Mehr Pauschalierungen und Typisierungen im Einkommensteuerrecht, damit nicht mehr jeder Beleg nötig ist.",
+      "zitat": "Pauschalbeträge statt Belege. Mit mehr Pauschalierungen und Typisierungen vereinfachen wir insbesondere das Einkommensteuerrecht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203,
+        7206
+      ],
+      "pruefsumme": "738fc3501f002fab"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Gerichtsstandorte sichern und anwaltliche Versorgung im ländlichen Raum stärken",
+      "zitat": "Gleicher Zugang zum Recht überall: Recht muss für jeden leicht zugänglich und verständlich sein. Gerichtsstandorte sichern und anwaltliche Versorgung im ländlichen Raum stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e9d68d84d714de67"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Analoge Alternativen bei allen Behördengängen beibehalten",
+      "zitat": "Wir wollen: […] Beibehaltung analoger Alternativen bei allen Behördengängen,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "eda53d89a526444c"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Verwaltung effizienter machen, mit Zielgröße für Verwaltungspersonal je 1.000 Einwohner und Personalentwicklungsplan.",
+      "zitat": "Die Effizienzsteigerung in Verwaltungen soll fortgesetzt werden, mit einer Zielgröße von 18,7 Vollzeitäquivalenten pro 1.000 Einwohner*innen und einem landesweiten Personalentwicklungsplan 2035.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "c9cdc6613734f5ab"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "bund",
+      "beschreibung": "Rentner*innen von der Steuererklärungspflicht befreien, indem die Einkommensteuer automatisch einbehalten wird.",
+      "zitat": "Zudem befreien wir Millionen Rentner*innen von der Steuererklärungspflicht, indem wir deren anfallende Einkommensteuer automatisch durch die Versorgungsträger einbehalten lassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7201
+      ],
+      "pruefsumme": "588281980e613b6a"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Einheitliches Antragsverfahren für Reha-Verfahren einführen.",
+      "zitat": "Reha-Verfahren vereinfachen. Wir setzen uns für ein einheitliches Antragsverfahren ein.",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "0c7f4152dbeea037"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Behörden familienfreundlicher gestalten mit priorisierten Zugängen für Familien und angepassten Öffnungszeiten.",
+      "zitat": "Behörden wollen wir familienfreundlicher gestalten – mit priorisierten Zugängen („Überholspuren“) für Familien, angepassten Öffnungszeiten und kinderfreundlichen Angeboten wie Spielecken vor Ort.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "cf3746651479467c"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "bund",
+      "beschreibung": "Mitwirkungspflichten von Grundsicherungsbeziehenden konsequenter einfordern und sanktionieren; Karenzzeit abschaffen.",
+      "zitat": "Mitwirkungspflicht stärken, Karenzzeit abschaffen. Persönliche Gespräche mit den Arbeitsvermittlern sind essenziell für die Beratung, Qualifizierung und Vermittlung. Wir […] werden die Mitwirkungspflichten der Grundsicherungsbezieher konsequenter einfordern und sanktionieren.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "e407305b2702251f"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Die Zahl der Richter, Staatsanwälte und der Beschäftigten in den Justizbehörden bedarfsgerecht erhöhen.",
+      "zitat": "Wir werden: die Zahl der Richter, Staatsanwälte sowie der Mitarbeitenden in den Justizbehörden unverzüglich bedarfsgerecht erhöhen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e288de6f631a11c4"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Verwaltung am Bürger ausrichten und erreichbar und serviceorientiert machen, digital wie vor Ort",
+      "zitat": "Wir werden […] Verwaltung konsequent am Bürger ausrichten: Wir machen die Verwaltung in [Land] verständlich, erreichbar und serviceorientiert.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "2f5c01f6e40b56c9"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Ein Meldeportal wird eingerichtet.",
+      "zitat": "Es wird ein Meldeportal eingerichtet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "c80066afe42220d6"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Eine nutzerorientierte Verwaltung mit klaren Zuständigkeiten soll das Behörden-Pingpong beenden.",
+      "zitat": "Wir wollen eine konsequent nutzer*innenorientierte Verwaltung etablieren, in der klare Zuständigkeiten existieren, damit „Behörden-Pingpong“ der Vergangenheit angehört.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "0dcaf01d4e17ddfb"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Das Einbürgerungszentrum soll interkulturell und bürgernah aufgestellt werden.",
+      "zitat": "Dafür stellen wir das Einbürgerungszentrum interkulturell und bürgernah auf.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "53fbcec81d510065"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Entlastung durch künstliche Intelligenz bei standardisierten Aufgaben in Bezirken und nachgeordneten Bereichen.",
+      "zitat": "Auch in den nachgeordneten Bereichen und den Bezirken setzen wir gezielt auf Verwaltungsvereinfachungen und Entlastung durch künstliche Intelligenz bei standardisierten Aufgaben, um Freiraum für wichtigere Aufgaben zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "19991cdf322d0a47"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Die bezirklichen Ordnungsämter sollen gestärkt werden.",
+      "zitat": "Die bezirklichen Ordnungsämter wollen wir stärken, damit sie ihren Aufgaben im Bereich der Gefahrenabwehr endlich gerecht werden können und diese nicht regelmäßig von der Polizei aufgefangen werden müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "7c61198d8d34db8a"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "bund",
+      "beschreibung": "Asylverfahren vor den Verwaltungsgerichten straffen",
+      "zitat": "Die Asylverfahren vor den Verwaltungsgerichten werden wir im Rahmen rechtsstaatlicher Möglichkeiten straffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7206
+      ],
+      "pruefsumme": "7af415b5097a3841"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "bund",
+      "beschreibung": "Sozialleistungen integriert planen, sodass für Bürgerinnen und Bürger nicht mehr wichtig ist, wie viele Träger zuständig sind.",
+      "zitat": "Leistungen aus einer Hand. Unser Ziel ist es, eine integrierte Leistungsplanung einzuführen. Für den Bürger soll es keine Rolle mehr spielen, wie viele Sozialleistungsträger gerade für ihn zuständig sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "f32be76563eb54af"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "bund",
+      "beschreibung": "Unabhängige Asylverfahrensberatung durch Wohlfahrtsverbände und Vereine.",
+      "zitat": "In Deutschland muss es eine unabhängige Asylverfahrensberatung durch Wohlfahrtsverbände und Vereine geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7206
+      ],
+      "pruefsumme": "fca349ad32e9aedf"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Eine zentrale digitale Agentur als einziger Ansprechpartner für Vorhaben der Gesundheitsinfrastruktur einrichten.",
+      "zitat": "Wir werden: eine zentrale, digitale One-Stop-Agency für Gesundheitsinvestitionen einrichten. Diese Agentur fungiert als einziger Ansprechpartner für alle Vorhaben, die die Gesundheitsinfrastruktur in [Land] stärken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "b97c765cd0864f45"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Die Ombudsstelle soll zu einer Schlichtungsstelle mit wohnortnahen Ansprechpersonen und verlässlichen Sprechzeiten werden.",
+      "zitat": "Die Ombudsstelle entwickeln wir zu einer echten Schlichtungsstelle weiter und sorgen für wohnortnahe Ansprechpartner*innen mit verlässlichen Sprechzeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "b99dfa3f0821d9c2"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Steuerrecht durch wenige Einkommensteuerstufen vereinfachen und übersichtlicher machen",
+      "zitat": "[Partei] wird das Steuerrecht durch einen geänderten Einkommensteuertarif mit wenigen Stufen vereinfachen. […] Durch diese Maßnahmen werden die Steuern übersichtlicher, die Erhebung der Steuern wird einfacher, zeitsparend und kostengünstig.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "40d24c441c84cd71"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "bund",
+      "beschreibung": "Durchsetzung sozialrechtlicher Ansprüche bei Behörden und Gerichten beschleunigen.",
+      "zitat": "Dazu gehört es auch, die Durchsetzung sozialrechtlicher Ansprüche auf Teilhabe bei Behörden und Gerichten zu beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7206
+      ],
+      "pruefsumme": "2f957efcf8b313ea"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "bund",
+      "beschreibung": "Auf Gendersprache in der Verwaltung verzichten.",
+      "zitat": "Deutsch ohne Beipackzettel und Bevormundung. Wir stehen zur geschlechtergerechten Sprache. Den Gender-Zwang aus ideologischen Gründen aber lehnen wir ab, weil er Barrieren errichtet, Menschen ausgrenzt und bevormunden will. Wir setzen uns dafür ein, dass im öffentlichen Raum – an Schulen und Universitäten, im Rundfunk und der Verwaltung – auf die Gendersprache verzichtet wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "5c427168edb75c17"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "bund",
+      "beschreibung": "Ein digitales Portal für alle Familienleistungen schaffen, damit Familien Leistungen einfach und unbürokratisch erhalten.",
+      "zitat": "Überblick für Familienleistungen schaffen. Wir wollen ein übergreifendes digitales Portal für alle Familienleistungen, damit Familien die ihnen zustehenden Leistungen einfach und unbürokratisch erhalten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "79ce7c4f16044ebb"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Stelle des Ansprechpartners zu Antisemitismus des Landes personell und finanziell besser ausstatten",
+      "zitat": "Die Stelle des Ansprechpartners des Landes [Land] zu Antisemitismus muss personell und finanziell besser ausgestattet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "7f0b2b7a757ac2bc"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Mobile Bürgerdienste und digitale Verwaltungsangebote fördern, damit Verwaltung in der Fläche erreichbar bleibt.",
+      "zitat": "Wir werden digitale Verwaltungsangebote und mobile Bürgerdienste fördern und die interkommunale Zusammenarbeit ausbauen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "4c55bfc777c0d04a"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Ausländerbehörden sollen sich vorrangig auf noch nicht integrierte Personen konzentrieren.",
+      "zitat": "Ausländerbehörden und Gerichte sollen sich vorrangig auf diejenigen konzentrieren, die noch nicht integriert sind oder sich gar nicht integrieren wollen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "7deab27a052e3d52"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Polizeirevierstandorte dauerhaft erhalten; bürgernahe Polizei vor Ort.",
+      "zitat": "Die Landespolizei bleibt auch in Zukunft eine moderne Bürgerpolizei, die sich an den Sicherheitsbedürfnissen der Menschen in [Land] - [Land] ausrichtet und an den bisherigen Revierstandorten dauerhaft vertreten bleibt.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "75cf35962f327e83"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche Stellen stellen Geräte und Fachpersonal bereit, die vor Ort beim Ausfüllen von Online-Anträgen helfen.",
+      "zitat": "Öffentliche Stellen müssen Geräte und fachkundiges Personal bereitstellen, um vor Ort beim Ausfüllen von Onlineanträgen zu helfen.",
+      "ursachen_ids": [
+        7201
+      ],
+      "pruefsumme": "a80bfc32ae39c2c6"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter personell und finanziell so ausstatten, dass sie individuelle und engmaschige Beratung leisten können.",
+      "zitat": "Wir wollen die Jobcenter dafür personell und finanziell so ausstatten, dass sie eine individuelle und engmaschige Beratung sicherstellen können.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "6752b4f77f6e1eb3"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Bezirke als zentrale Anlaufstellen für Wohnungsfragen stärken und wohnortnahe Mieterberatungsstellen schaffen.",
+      "zitat": "Die Bezirke wollen wir als zentrale Anlaufstellen für Wohnungsfragen stärken und ihre Kompetenzen gezielt ausbauen. Dazu wollen wir flächendeckend gut ausgestattete, wohnortnahe Mieterberatungsstellen schaffen, die insbesondere Haushalte mit geringem Einkommen und ältere Menschen rechtlich und sozial kompetent unterstützen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "a4dc29a8c04411ec"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Spezialisierte Ansprechpersonen in jeder Polizeibehörde und jedem Landkreis gegen Hasskriminalität einsetzen",
+      "zitat": "Hasskriminalität wird durch spezialisierte Ansprechpartner:innen in jeder Polizeibehörde und jedem Landkreis bekämpft – damit Opfer von Hass und Hetze ernst genommen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "1745a881374ac76c"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "bund",
+      "beschreibung": "Flächendeckende Nutzung der elektronischen Identität (eID) für den digitalen Ausweis bei Behördendiensten.",
+      "zitat": "Wir setzen auf die flächendeckende Nutzung der eID, der elektronischen Identität, die es Bürgerinnen und Bürgern ermöglicht, sich sicher digital auszuweisen und digital zu signieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7201
+      ],
+      "pruefsumme": "c810d48b183f227f"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Eine erreichbare erste Anlaufstelle für Jugendhilfe und Kinderschutz (Telefon, online, vor Ort) mit klaren Fristen sichern",
+      "zitat": "Wir wollen: Erstkontakt und Rückmeldung sichern – eine erreichbare erste Anlaufstelle (Telefon, online, vor Ort) mit klaren Fristen,",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "9008d6bb5093f0fd"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Der Personalbestand der Landesverwaltung soll mit strategischer Personalbedarfsplanung stabilisiert werden.",
+      "zitat": "Unser Ziel ist, den durch die rot-grün-rote Regierung bis 2023 aufgebauten Personalbestand im Land [Land] zu stabilisieren. Dies wollen wir mit Hilfe einer strategischen Personalbedarfsplanung erreichen, die sich am konkreten Bedarf für die Bereitstellung der öffentlichen Dienstleistungen ausrichtet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "7ea2bbd2a400bd47"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Die Ombudsstelle im Landesamt für Einwanderung soll wieder eingerichtet und weiterentwickelt werden.",
+      "zitat": "Zudem werden wir die Ombudsstelle im LEA wieder einrichten und zu einer mitwirkungsberechtigten Ombudsstelle weiterentwickeln, um Transparenz, Rechtsschutz und Vertrauen zu stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "667f8ee0de5a24a7"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Landesweites Unternehmensportal aufbauen, mit klaren Ansprechpartnern auf Landesebene.",
+      "zitat": "Für Unternehmen wollen wir ein landesweites Unternehmensportal mit einem einheitlichen Zugang für alle relevanten Verwaltungsleistungen medienbruchfrei aufbauen. […] Eine englischsprachige Version sowie klare Ansprechpartner auf Landesebene erleichtern insbesondere internationalen Unternehmen die Orientierung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e44d6eb8490b6118"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "bund",
+      "beschreibung": "Kürzung des Instanzenwegs auf zwei Instanzen, wo möglich, für schnellere Rechtssicherheit.",
+      "zitat": "Klagemöglichkeiten und Instanzen reduzieren, Blockaden abbauen. […] Wo möglich und sinnvoll, sehen wir im Sinne schnellerer Rechtssicherheit eine Kürzung des Instanzenwegs auf zwei Instanzen vor.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7206
+      ],
+      "pruefsumme": "e29be8b2697dd9be"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "land",
+      "beschreibung": "Willkommensmanager als zentrale Ansprechpersonen für Fachkräfte und ihre Familien im [Land] Willkommenszentrum.",
+      "zitat": "Das [Land] Willkommenszentrum werden wir weiterentwickeln und durch Willkommensmanager ergänzen, die Fachkräfte und ihre Familien als zentrale Ansprechpartner begleiten, Verfahren beschleunigen und die Integration in Arbeit und Gesellschaft erleichtern sollen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "a35b0b0e562a17ff"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "bund",
+      "beschreibung": "Bürokratische Hürden im Jobcenter abbauen, damit Hilfe ankommt.",
+      "zitat": "Bürokratische Hürden sind abzubauen, damit Hilfe auch ankommt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "5cc81504e83bc7ab"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "Sozialämter mit mehr Personal ausstatten und digitale Prozesse für schnellere Hilfe gestalten",
+      "zitat": "Wir wollen die Sozialämter daher mit mehr Personal ausstatten und digitale Prozesse so gestalten, dass sie zu einer schnellen Hilfe für Bürger*innen und einer Entlastung der Beschäftigten führen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "4c2282e80d6b523f"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Betreuungsvereine stärken, damit es ausreichend wohnortnahe Anlaufstellen für rechtliche Betreuung gibt.",
+      "zitat": "Wir werden die rechtliche Betreuung und die Betreuungsvereine stärken und absichern, damit es für Menschen mit einem Rechtsanspruch auf diese Unterstützung ausreichend wohnortnahe Anlaufstellen gibt und soziale Härten vermieden werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "42435916d4df01e8"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Wohnungsbaugesellschaften sollen ihre Kundenzentren wieder öffnen, mit persönlichen Ansprechpersonen vor Ort.",
+      "zitat": "Wir werden unsere landeseigenen Wohnungsbaugesellschaften verpflichten, ihre Kundenzentren wiederzueröffnen, damit Mieter wieder persönliche Ansprechpartner vor Ort haben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "86fcd03f1ff9cd08"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal in Bürgerbüros und Beratungsstellen, damit der persönliche Kontakt zur Verwaltung erhalten bleibt",
+      "zitat": "Wir verbinden Digitalisierung mit einer Personalgarantie. Wir stärken die Service-Orientierung der Verwaltung durch mehr Personal in Bürgerbüros und Beratungsstellen und stellen damit sicher, dass der menschliche Kontakt zur Verwaltung und zum Staat nicht verlorengeht.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "f1d963e25045b46a"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "bund",
+      "beschreibung": "Bei neuen Gesetzen Stammgesetze modernisieren und Leistungen pauschalisieren.",
+      "zitat": "Bei neuen Gesetzgebungsvorhaben ist das zugrunde liegende Stammgesetz zu modernisieren, sind Leistungen zu pauschalisieren sowie Experimentierräume und Reallabore vorzusehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "e9ee607417be06dc"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Vorgaben für Antwortzeiten und hilfsbereite Beratung in Ämtern, deren Einhaltung regelmäßig kontrolliert wird.",
+      "zitat": "Ämter sollen die Menschen freundlich, schnell und unbürokratisch bedienen. Klare Vorgaben wie zügige Antwortzeiten, transparente Verfahren und hilfsbereite Beratung werden festgeschrieben und deren Einhaltung regelmäßig kontrolliert.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "dbe4122736d1e516"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "bund",
+      "beschreibung": "KI-gestützte Verwaltung, die Serviceleistungen rund um die Uhr niederschwellig und nutzerfreundlich anbieten soll.",
+      "zitat": "Mit KI schneller verwalten. Mit dem Einsatz von KI bauen wir in Deutschland eine effiziente, vollständig digitalisierte Verwaltung für Bürger und Unternehmen auf, die rund um […] die Uhr an sieben Tagen die Woche niederschwellig und nutzerfreundlich Serviceleistungen erbringen kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7201,
+        7202
+      ],
+      "pruefsumme": "75f01eb3a9001312"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "bund",
+      "beschreibung": "Strukturen schaffen, die älteren Menschen digitale Kenntnisse vermitteln oder erneuern; Pförtner- und Lotsendienste.",
+      "zitat": "Damit auch ältere Menschen die vielfältigen Möglichkeiten der digitalen Welt nutzen können, arbeiten wir an Strukturen, die digitale Kenntnisse vermitteln oder erneuern können. […] Dafür setzen wir uns auch für Pförtner- und Lotsendienste ein.",
+      "ursachen_ids": [
+        7201
+      ],
+      "pruefsumme": "3bd239baae1e7b4f"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "land",
+      "beschreibung": "Landesverwaltung soll Unternehmen bei Produktionsaufbau einen zentralen Ansprechpartner bieten",
+      "zitat": "Die Arbeit der Landesverwaltung und der nachgeordneten Behörden werden wir so ausrichten, dass Unternehmen, die ihren Produktionsaufbau und ihre Produktionserweiterung in [Land] umsetzen, hier einen zentralen Ansprechpartner zur Umsetzung ihrer Projekte finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "0fe5cfb5d84886af"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "bund",
+      "beschreibung": "Menschen mit Minderheitensprachen sollen ihre Sprachen auch auf Ämtern sprechen dürfen.",
+      "zitat": "Sie alle müssen das Recht haben, ihre Sprachen (auch auf Ämtern und vor Gericht) zu sprechen.",
+      "ursachen_ids": [
+        7204
+      ],
+      "pruefsumme": "fdd2f1497bdb6cbc"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Beratungshilfe an Amtsgerichten bedarfsgerecht ausbauen, besonders im ländlichen Raum.",
+      "zitat": "Beratungsangebote wie die Beratungshilfe an den Amtsgerichten sind für Menschen mit geringem Einkommen unverzichtbar, werden jedoch zu wenig genutzt oder sind regional schwer erreichbar. Wir setzen uns für den bedarfsgerechten Ausbau dieser Angebote ein, insbesondere im ländlichen Raum",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "d67cfc3e276597d0"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld durch eine Arbeitslosenversicherung und eine Grundsicherung ersetzen.",
+      "zitat": "Das Bürgergeld wollen wir durch eine leistungsstarke und leistungsgerechte Arbeitslosenversicherung und eine faire Grundsicherung ersetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "8484d07c0882a630"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "bund",
+      "beschreibung": "Zumutbarkeitsregeln ändern, sodass längere Pendelstrecken und Umzüge für Personen ohne Kinder und ohne pflegebedürftige Angehörige zumutbar sind.",
+      "zitat": "Wir wollen die Zumutbarkeitsregeln dahingehend anpassen, dass auch längere Pendelstrecken und Umzüge für Personen ohne Kinder und ohne pflegebedürftige Angehörige zumutbar sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "6b690d4743402452"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "bund",
+      "beschreibung": "BAföG-Anträge einfacher und vollständig digital stellen und bearbeiten, damit schneller beschieden wird.",
+      "zitat": "Wir sorgen dafür, dass BAföG-Anträge künftig einfacher und vollständig digital gestellt, bearbeitet und damit schneller beschieden werden können.",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "31fc373452b1652f"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "bund",
+      "beschreibung": "Einen KI-Bürgerassistenten einführen, der bei digitalen Behördengängen unterstützt.",
+      "zitat": "Außerdem wollen wir einen KI-Bürgerassistenten einführen, der Bürgerinnen und Bürger bei digitalen Behördengängen unterstützt.",
+      "ursachen_ids": [
+        7201
+      ],
+      "pruefsumme": "de22af4d8471f3cd"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "bund",
+      "beschreibung": "KI in den Ämtern einsetzen, um individuelle Beratung gezielt zu unterstützen und zeitliche Freiräume zu schaffen.",
+      "zitat": "Einsatz von KI stärken. KI in den Ämtern ist sinnvoll, weil sie die individuelle Beratung gezielt unterstützt und zeitliche Freiräume schafft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "457c0e71ecad0d82"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Patient*innenbeauftragte in jedem Landkreis und jeder kreisfreien Stadt, angebunden an die Gesundheitsämter.",
+      "zitat": "Um Menschen jeden Alters und in jeder Lebenslage Zugang zum Gesundheitssystem zu ermöglichen, werden wir: […] unabhängige Patient*innenbeauftragte in jedem Landkreis und jeder kreisfreien Stadt etablieren, angebunden an die Gesundheitsämter.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "01db4574cab4095d"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "KI-System optimiert Terminslots beim Bürgeramt und anderen Behörden; freiwerdende Termine gehen über eine digitale Warteliste",
+      "zitat": "Für Termine beim Bürgeramt und anderen Behörden führen wir ein KI-System ein, das Terminslots in Echtzeit optimiert. Stornierte Termine werden sofort erkannt und proaktiv an Bürgerinnen und Bürger auf einer digitalen Warteliste via Pushnachricht vergeben.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "d0f572055a4c87fb"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "land",
+      "beschreibung": "Digital-Points mit Geräten und fachkundiger Beratung in Bürgerämtern und kleinen Orten einrichten",
+      "zitat": "In allen Kommunen richten wir an zentralen Stellen wie etwa in Bürgerämtern oder in kleineren Orten im Tante-Emma-Laden Digital-Points mit Geräten, WLAN und fachkundiger Beratung ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "51bbdf1caf93d8aa"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "bund",
+      "beschreibung": "Verwaltung soll Anliegen wohlwollend, schnell und fachkompetent bearbeiten.",
+      "zitat": "Wir wollen in der täglichen Verwaltungspraxis eine wohlwollende, schnelle und fachkompetente Bearbeitung aller Anliegen gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "9b549a19411fee12"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "bund",
+      "beschreibung": "Nicht erwerbsfähige Bürgergeld-Beziehende an Sozialämter übergeben, damit Jobcenter entlastet werden",
+      "zitat": "Dazu wollen wir […] die tatsächlich nicht erwerbsfähigen Bürgergeld-Bezieher aus den Jobcentern in die personengerechte Betreuung durch die Sozialämter überstellen bei gleichbleibender finanzieller Unterstützung, um die Jobcenter zu entlasten,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "dd9026f0a39c6b4f"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Pflegestützpunkte als zentrale Anlaufstellen ausbauen, die informieren, begleiten und bei der Organisation von Pflege unterstützen.",
+      "zitat": "Dazu werden wir Beratungs- und Unterstützungsangebote in den Bezirken stärken und weiterentwickeln. Pflegestützpunkte sollen als zentrale Anlaufstellen ausgebaut werden, die umfassend informieren, begleiten und bei der Organisation von Pflege unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "24472363cf7b4c4a"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter personell und finanziell besser ausstatten, damit Beratung und Unterstützung wirksam sind.",
+      "zitat": "Die Jobcenter müssen personell und finanziell besser ausgestattet werden, um eine effektive Beratung und Unterstützung sicherzustellen.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "81a15aad505cd4a7"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "land",
+      "beschreibung": "Einen Rechtsanspruch auf digitale, barrierefreie Verwaltungsleistungen einführen, mit gleichwertiger Alternative ohne digitalen Zugang.",
+      "zitat": "Wir werden: […] einen Rechtsanspruch auf digitale, barrierefreie Verwaltungsleistungen einführen – mit gleichwertiger Alternative für Menschen ohne digitalen Zugang.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "ec9512acc60351b3"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "land",
+      "beschreibung": "Die kommunale Verwaltung soll für alle Bürger erreichbar bleiben, auch durch mobile Dienste und digitale Angebote.",
+      "zitat": "Wir werden: […] sicherstellen, dass die kommunale Verwaltung schlank, effizient und für alle Bürger erreichbar bleibt – auch durch mobile Dienste und digitale Angebote.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "17a3fb718a7b4b58"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Bürokratische Hürden bei Behördengängen für Angehörige, die Aufgaben für Verwandte übernehmen, sollen abgebaut werden.",
+      "zitat": "Wir werden es Angehörigen erleichtern, Aufgaben für Verwandte zu übernehmen, und dafür etwa bürokratische Hürden abbauen, sei es bei der Erledigung von Behördengängen oder bei der Organisation einer Pflegeheimstelle.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "27f415c6eef12896"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "bund",
+      "beschreibung": "Berufs- und Bildungsabschlüsse leichter anerkennen; Anrechnung von Berufserfahrung entbürokratisieren und vereinfachen.",
+      "zitat": "Darauf wollen wir weiter aufbauen, indem wir mehr Berufs- und Bildungsabschlüsse noch leichter anerkennen sowie die Anrechnung von Berufserfahrung entbürokratisieren und vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "02c49d67e30212e2"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "land",
+      "beschreibung": "Landesweit einheitliche Rufnummer für alle Fragen rund um die Pflege, mit spezieller Fallberatung.",
+      "zitat": "Wir verbessern Erreichbarkeit und Orientierung in der Pflege. Dafür soll eine landesweit einheitliche Rufnummer aufgebaut werden, die alle Fragen rund um die Pflege bündelt und spezielle Fallberatungen ermöglicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "f53742c8ee99dec6"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "bund",
+      "beschreibung": "Gesetzlich geschütztes Recht auf nichtdigitale Teilhabe am öffentlichen Leben, damit Ämter nicht nur digital erreichbar sind.",
+      "zitat": "Wir treten für ein gesetzlich geschütztes Recht auf nichtdigitale Teilhabe am öffentlichen Leben ein.",
+      "ursachen_ids": [
+        7201
+      ],
+      "pruefsumme": "60f07230863fc651"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Zentrale staatliche Integrationszentren in allen Bezirken, in denen Sprachkurse und Beratung gebündelt werden.",
+      "zitat": "Wir wollen daher in allen Bezirken zentrale staatliche Integrationszentren schaffen, in denen Sprachkurse, Beratungsangebote und Unterstützungsleistungen gebündelt und koordiniert werden. So verkürzen wir Wege, beschleunigen Verfahren und entlasten ehrenamtliche Helferinnen und Helfer.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "189b8c09e36911a5"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "bund",
+      "beschreibung": "Zentrale, wohnortnahe Anlaufstellen für den Sozialstaat schaffen, die mehrsprachig und auch digital erreichbar sind.",
+      "zitat": "Wir arbeiten auf zentrale Anlaufstellen hin, die für alle wohnortnah, sozialräumlich, niedrigschwellig, mehrsprachig, barrierefrei und auch digital erreichbar sind.",
+      "ursachen_ids": [
+        7202,
+        7204
+      ],
+      "pruefsumme": "3e13f140943b37e4"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter auf intensive und qualifizierende Unterstützung der Hilfeempfangenden ausrichten.",
+      "zitat": "Vermitteln, vermitteln, vermitteln. Viele Menschen sind seit vielen Jahren auf Unterstützung angewiesen. Wir legen den Fokus der Jobcenter auf eine intensive und qualifizierende Unterstützung der Hilfeempfänger.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "b2c9b588212c23a6"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "land",
+      "beschreibung": "Die Arbeit des Ansprechpartners für jüdisches Leben wird zur Funktion eines Antisemitismusbeauftragten weiterentwickelt.",
+      "zitat": "Die Arbeit des Ansprechpartners für jüdisches Leben in [Land] und gegen Antisemitismus wird zur Funktion eines Antisemitismusbeauftragten weiterentwickelt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "1bc439f1e47e6f86"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "land",
+      "beschreibung": "Alle Behörden werden überprüft und überflüssige Tätigkeiten gestrichen; freiwerdende Stellen werden nur noch im Ausnahmefall nachbesetzt.",
+      "zitat": "Wir werden alle Behörden einer Soll-Ist-Überprüfung unterziehen, eine strenge Aufgabenkritik üben und überflüssige Tätigkeiten sowie Doppelzuständigkeiten ersatzlos streichen. […] Freiwerdende Stellen werden nur noch im Ausnahmefall nachbesetzt, sodass der Personalbestand durch natürliche Fluktuation schrittweise sinkt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "c6eb0d5fa9e6a5cd"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "bund",
+      "beschreibung": "Analoge Verwaltungsprozesse konsequent abschaffen und durch digitale Lösungen ersetzen.",
+      "zitat": "Wir wollen keine analog-digitalen Doppelstrukturen. Wir wollen analoge Prozesse konsequent abschaffen und durch moderne, effizientere digitale Lösungen ersetzen.",
+      "ursachen_ids": [
+        7201
+      ],
+      "pruefsumme": "c30693fef5256009"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "bund",
+      "beschreibung": "Digitale Bundesagentur für Einwanderung einrichten, die Fachkräften Service aus einer Hand bietet.",
+      "zitat": "Schnellere und digitale Prozesse für Erwerbszuwanderer. Dazu richten wir eine digitale Bundesagentur für Einwanderung („Work-and-Stay-Agentur“) ein. Fachkräfte erhalten so Service aus einer Hand: von der Anwerbung und Arbeitsplatzvermittlung über die Prüfung der Einreisevoraussetzungen und Visavergabe bis hin zum Aufenthaltstitel.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "edd683e62f3e2ff7"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Kommunale oder regionale Ankommenszentren schaffen, in denen Beratung und Behördenangebote gebündelt sind.",
+      "zitat": "Wir wollen flächendeckende kommunale oder regionale Ankommenszentren schaffen, in denen alle wichtigen Unterstützungsangebote gebündelt sind: Beratung, Ausländerbehörde, Jobcenter, Sprachkursberatung, Ehrenamtsvermittlung, psychosoziale Unterstützung, Kinderbetreuung und Rechtsberatung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "a131ebcaae63c578"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "bund",
+      "beschreibung": "Sozialleistungen bei fehlender Initiative schrittweise kürzen und die Sanktionen wirksamer gestalten.",
+      "zitat": "Bei fehlender Initiative sollen die Sozialleistungen Stück für Stück reduziert werden. Dazu wollen wir die Sanktionen wirksamer gestalten.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "1faf8bb8d0ea47b2"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "bund",
+      "beschreibung": "Bundeskompetenzzentrum für Leichte Sprache einrichten.",
+      "zitat": "Wir wollen die Deutsche Gebärdensprache bundesweit fördern und möglichst viele Menschen beim Erlernen dieser Sprache unterstützen – ob sie darauf angewiesen sind oder nicht. Auf Bundesebene werden wir dazu ein Bundeskompetenzzentrum für Leichte Sprache und Gebärdensprache einrichten.",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "acee6814e5abeac4"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "bund",
+      "beschreibung": "Erwerbsfähige Bürgergeld-Beziehende nach sechs Monaten zu gemeinnütziger Arbeit heranziehen",
+      "zitat": "Dabei gehen wir vom Grundsatz aus, dass jeder, der arbeiten kann, auch arbeiten soll […] Dazu wollen wir erwerbsfähige Bürgergeldempfänger, die nach 6 Monaten noch immer im Leistungsbezug sind, zu gemeinnütziger Arbeit heranziehen,",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "82329e60147077fc"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "land",
+      "beschreibung": "Soziale Infrastruktur mobil und digital ausbauen, damit sie überall erreichbar ist.",
+      "zitat": "Mobile und digitale Angebote ausbauen, damit die soziale Infrastruktur überall erreichbar ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "223a18a68a6d9678"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "bund",
+      "beschreibung": "Kurze Fristen: arbeitsbezogene Genehmigungen für Geflüchtete gelten als erteilt, wenn die Ausländerbehörde nicht widerspricht.",
+      "zitat": "Deswegen werden wir kurze Fristen einführen, nach denen arbeitsbezogene Genehmigungen als erteilt gelten, wenn durch die Ausländerbehörde nicht aktiv Widerspruch eingelegt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "97556ea261b333e6"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter berufsfeldorientiert organisieren und mit branchenerfahrenen Vermittlern besetzen",
+      "zitat": "Arbeitsagenturen und Jobcenter berufsfeldorientiert organisieren und vorrangig mit branchenerfahrenen Vermittlern besetzen,",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "6f91762090792199"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "bund",
+      "beschreibung": "Einfache Terminals vor Ort in Behörden und menschliche Digitallotsen für Menschen, die digitale Wege nicht allein nutzen können.",
+      "zitat": "Wir setzen auf einfache Lösungen vor Ort: Zum Beispiel einfach zu bedienende Terminals vor Ort in den Behörden und Unterstützung durch menschliche Digitallotsen, damit niemand ausgeschlossen wird.",
+      "ursachen_ids": [
+        7201
+      ],
+      "pruefsumme": "3b61dd1577df90e3"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "land",
+      "beschreibung": "Bürgerämter sollen Menschen ohne Smartphone oder Computer einbeziehen; analoge Angebote bleiben gleichwertig zugänglich",
+      "zitat": "Über Bürgerämter und Bürgerdienste sollen gezielt Möglichkeiten geschaffen werden, […] Analoge Angebote müssen gleichwertig zugänglich bleiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "18faa9c8012aaabb"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "land",
+      "beschreibung": "Behördengänge rund um die Uhr digital über ein einheitliches digitales Rathaus erledigen",
+      "zitat": "Alle Behördengänge sollen rund um die Uhr digital von zu Hause aus über ein einheitliches „digitales Rathaus“ erledigt werden können, in dem auch sämtliche Informationsangebote gebündelt werden.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "1090bb4ed45f1776"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "bund",
+      "beschreibung": "Steuergesetze verständlicher machen: Gesetzessprache vereinfachen und veraltete Vorschriften streichen.",
+      "zitat": "Steuergesetze lesen und verstehen. Sie müssen für Bürger, Unternehmen und Verwaltung verständlicher werden. Dazu vereinfachen wir vor allem die Gesetzessprache und streichen veraltete Vorschriften, die nicht mehr angewendet werden.",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "d3144e38df0c9d3a"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "land",
+      "beschreibung": "Das Landesförderinstitut durch eine zentrale, digitalisierte Landesförderbank ersetzen, die Förderungen aus einer Hand bearbeitet.",
+      "zitat": "Wir ersetzen es durch eine zentrale, digitalisierte Landesförderbank, die Darlehen, Zuschüsse, Bürgschaften, Beteiligungen, Unternehmensgründungen und Nachfolgeplanungen aus einer Hand bearbeitet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "59cb8f97db34cf78"
+    },
+    {
+      "kennung": "M184",
+      "ebene": "land",
+      "beschreibung": "Das Willkommenszentrum [Land] soll zur zentralen, mehrsprachigen Anlaufstelle mit digitalen und bezirklichen Angeboten ausgebaut werden.",
+      "zitat": "Wir bauen das Willkommenszentrum [Land] aus. Es wird zur zentralen, mehrsprachigen Anlaufstelle mit digitalen und bezirklichen Angeboten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e53d1f7a63965d67"
+    },
+    {
+      "kennung": "M185",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal im Streifen- und Ermittlungsdienst, um Präsenz vor Ort zu stärken.",
+      "zitat": "Mehr Personal im Streifen- und Ermittlungsdienst, um Präsenz in Problem- und Brennpunktbereichen zu stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e63b0c9203fd0698"
+    },
+    {
+      "kennung": "M186",
+      "ebene": "land",
+      "beschreibung": "Ausländerbehörden im Land besser ausstatten und zu Migrationszentren weiterentwickeln.",
+      "zitat": "Wir werden die Ausländerbehörden im Land besser ausstatten und zu Migrationszentren konzeptionell weiterentwickeln.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "1d0009e7c3fb569e"
+    },
+    {
+      "kennung": "M187",
+      "ebene": "land",
+      "beschreibung": "Leistungen der Eingliederungshilfe sollen wie aus einer Hand erbracht werden.",
+      "zitat": "Wir wollen, dass alle Leistungen der Eingliederungshilfe wie „aus einer Hand“ geleistet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e30406b52d1baf5a"
+    },
+    {
+      "kennung": "M188",
+      "ebene": "land",
+      "beschreibung": "In allen Bezirken Koordinations- und Beratungsstellen für Schwerbehinderte einrichten",
+      "zitat": "In allen [Land] Bezirken soll es Koordinations- und Beratungsstellen für Schwerbehinderte und von Behinderung Bedrohte geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "01db1cdb1a0fbb7f"
+    },
+    {
+      "kennung": "M189",
+      "ebene": "land",
+      "beschreibung": "Kommunen sollen modernen Online-Zugang zur Verwaltung erhalten; Bürgerdienste per Web und App werden ausgebaut, mit der Möglichkeit eines menschlichen Ansprechpartners.",
+      "zitat": "Jede Kommune wird modernen E-Verwaltungszugang erhalten, Bürgerdienste per Web und App werden ausgebaut, wobei wir die Möglichkeit eines menschlichen Ansprechpartners erhalten.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "8edfd8f6dfb64608"
+    },
+    {
+      "kennung": "M190",
+      "ebene": "land",
+      "beschreibung": "Feste Ansprechpersonen in Staatsanwaltschaften für Fälle häuslicher Gewalt einrichten",
+      "zitat": "Wir wollen: […] feste Ansprechpartner:innen in Staatsanwaltschaften speziell für Fälle häuslicher Gewalt.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "31295dfedbd5313a"
+    },
+    {
+      "kennung": "M191",
+      "ebene": "land",
+      "beschreibung": "Antwortpflicht der politisch verantwortlichen Dezernenten gegenüber Bürgern im Bezirksverwaltungsgesetz festlegen",
+      "zitat": "Zu oft werden direkte Anliegen der Menschen als lästig abgetan und nicht beantwortet, weil sie missliebig sind. Wir wollen eine Antwortpflicht von politisch verantwortlichen Dezernenten gegenüber den Bürgern rechtlich im Bezirksverwaltungsgesetz festlegen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "35964cef30ada9c6"
+    },
+    {
+      "kennung": "M192",
+      "ebene": "land",
+      "beschreibung": "Pilotprojekt an einem [Land] Gericht: Eingaben auch per einfacher E-Mail ermöglichen",
+      "zitat": "Da Digitalisierung oft mit hohen Kosten verbunden ist, schlagen wir ein Pilotprojekt an einem [Land] Gericht vor, inspiriert vom Verwaltungsgericht Wien. Dort sind seit Jahren alle Eingaben in Schriftform auch per einfacher E-Mail möglich, ohne dass es bisher zu Manipulationsversuchen gekommen ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "bae647ead31e970a"
+    },
+    {
+      "kennung": "M193",
+      "ebene": "land",
+      "beschreibung": "Eine ständig erreichbare Beratungshotline für pflegende Angehörige einführen, zusammen mit einem Online-Register für Kurzzeitpflegeplätze.",
+      "zitat": "Wir werden: […] ein Online-Register für freie Kurzzeitpflegeplätze und eine ständig erreichbare Beratungshotline einführen, um pflegende Angehörige zu entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "6e728bf1cdb60774"
+    },
+    {
+      "kennung": "M194",
+      "ebene": "land",
+      "beschreibung": "Anlaufstellen für junge Menschen in Krisen auf weitere Standorte ausweiten, berlinweit erreichbar.",
+      "zitat": "Erfolgreiche Projekte wie Soulspace wollen wir auf weitere Standorte ausweiten, um berlinweit erreichbare Anlaufstellen für junge Menschen in Krisensituationen und mit psychischen Problemen zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "99e157cbef159e6e"
+    },
+    {
+      "kennung": "M195",
+      "ebene": "land",
+      "beschreibung": "Bürokratische Vorgaben bei Stellenbesetzungen im öffentlichen Dienst auf ein Minimum reduzieren",
+      "zitat": "Grund für die langen Stellenbesetzungsverfahren sind bürokratische Regularien und Beteiligungsvorgaben. Diese wollen wir gesetzlich auf ein Minimum reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "b3f075937baa7d7f"
+    },
+    {
+      "kennung": "M196",
+      "ebene": "land",
+      "beschreibung": "Niedrigschwellige Unterstützung vor Ort, unter anderem in mobilen Bürgerämtern, soll geschaffen werden.",
+      "zitat": "Parallel dazu schaffen wir niedrigschwellige Unterstützungsangebote vor Ort: in Stadtteilzentren, Pflegestützpunkten, mobilen Bürger*innenämtern und durch direkte Unterstützung bei der Antragstellung.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "8cad0bc61bc6c670"
+    },
+    {
+      "kennung": "M197",
+      "ebene": "land",
+      "beschreibung": "Zeit-Ticket-System an Recyclinghöfen gegen Wartezeiten, zusätzlich zur Abgabe ohne Termin",
+      "zitat": "Um Wartezeiten vor Recyclinghöfen zu minimieren, soll zusätzlich zur regulären Abgabe ohne Terminvereinbarung ein onlinebasiertes und kostenpflichtiges Zeit-Ticket-System („Fast Lane“) angeboten werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "de4ef2fc309d1c02"
+    },
+    {
+      "kennung": "M198",
+      "ebene": "land",
+      "beschreibung": "Ungeordneten Stellenabbau und -aufbau in der Verwaltung stoppen",
+      "zitat": "Wir werden im Rahmen der Geschäftsprozessoptimierung eine gezielte Organisationsentwicklung und Personalentwicklungsplanung aufsetzen und den ungeordneten Stellenabbau und -aufbau stoppen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "10da774eb1616d0e"
+    },
+    {
+      "kennung": "M199",
+      "ebene": "bund",
+      "beschreibung": "Ausländerbehörden stärken und One-Stop-Verfahren einführen, um Verfahren zu beschleunigen.",
+      "zitat": "Wir werden durch mehr Zentralisierung, Digitalisierung und Entbürokratisierung die Ankunftsstrukturen optimieren, um Verfahren zu beschleunigen und klare Perspektiven zu schaffen. Dazu stärken wir die Ausländerbehörden, verbessern den Datenaustausch und etablieren One-Stop-Government-Verfahren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "81edd68c69e1a86c"
+    },
+    {
+      "kennung": "M200",
+      "ebene": "land",
+      "beschreibung": "Für jedes Verfahren eine federführende Stelle mit Gesamtverantwortung als feste Ansprechstelle bestimmen",
+      "zitat": "Für jedes Verfahren wird eine federführende Stelle mit klarer Gesamtverantwortung bestimmt („one face to the customer“).",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "e6dea191c285d575"
+    },
+    {
+      "kennung": "M201",
+      "ebene": "land",
+      "beschreibung": "Erhalt aller bestehenden Gerichtsstandorte, besonders im ländlichen Raum.",
+      "zitat": "Erhalt aller bestehenden Gerichtsstandorte und Prüfung der Wiederaufwertung von Zweigstellen zu vollwertigen Gerichten, insbesondere im ländlichen Raum;",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "95ee8bf9f69792b2"
+    },
+    {
+      "kennung": "M202",
+      "ebene": "land",
+      "beschreibung": "Ausreichende Personalkapazitäten in den Bauämtern sicherstellen.",
+      "zitat": "Für mehr Tempo bei der Schaffung von Wohnraum wollen wir: […] ausreichende Personalkapazitäten in den Bauämtern sicherstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "a219b7c5d2fcd09c"
+    },
+    {
+      "kennung": "M203",
+      "ebene": "bund",
+      "beschreibung": "Sperrzeiten bei Arbeitslosengeld abschaffen.",
+      "zitat": "Sperrzeiten werden abgeschafft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "7368ffd6407ae6f8"
+    },
+    {
+      "kennung": "M204",
+      "ebene": "land",
+      "beschreibung": "Springerpools (Flex:Units) sollen ausgebaut werden, damit bürgernahe Leistungen in den Bezirksämtern zeitnah bearbeitet werden.",
+      "zitat": "Zur Sicherung der zeitnahen Bearbeitung bürger*innennaher Dienstleistungen in den Bezirksämtern wollen wir das Konzept der Springer*innenpools (Flex:Units) ausbauen.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "de302d085141dbff"
+    },
+    {
+      "kennung": "M205",
+      "ebene": "land",
+      "beschreibung": "Keine Kürzungen und keine Stellenstreichungen bei Hochschulen und Forschung.",
+      "zitat": "Keine Kürzungen bei Hochschulen und Forschung und keine versteckten Einsparungen durch Stellenabbau.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "7b47671cc15c6ded"
+    },
+    {
+      "kennung": "M206",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsangelegenheiten auch persönlich, telefonisch oder schriftlich erledigen können, mit Assistent*innen in den Bürgerämtern",
+      "zitat": "Wir setzen uns deshalb dafür ein, dass es auch für Menschen, die digitale Medien nicht nutzen können oder wollen, zuverlässige und ausreichend Möglichkeiten geben muss, z. B. ihre Verwaltungsangelegenheiten auf anderen Zugangswegen zu erledigen: durch persönliche Vorsprache, auf telefonischem oder schriftlichem Weg oder durch die Etablierung von Assistent*innen in den Bürgerämtern.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "ec1618662bd1bc99"
+    },
+    {
+      "kennung": "M207",
+      "ebene": "bund",
+      "beschreibung": "Leistungen wie das Kindergeld automatisch gewähren; die Verwaltung prüft die Ansprüche selbst.",
+      "zitat": "Leistungen wie das Kindergeld sollen automatisch gewährt werden. Die Verwaltung prüft eigenständig, welche Ansprüche bestehen, und leitet diese ohne zusätzliche Anträge ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7201
+      ],
+      "pruefsumme": "320e72a9c478ca69"
+    },
+    {
+      "kennung": "M208",
+      "ebene": "land",
+      "beschreibung": "Leistungsfähige Ausländerbehörden dauerhaft absichern und weiterentwickeln",
+      "zitat": "Leistungsfähige Ausländerbehörden, beschleunigte Verfahren, eine zentrale Erstaufnahme und wirksame Instrumente wie die Bezahlkarte sichern wir dauerhaft ab und entwickeln sie gezielt weiter.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "adaeaf014bd8bb63"
+    },
+    {
+      "kennung": "M209",
+      "ebene": "land",
+      "beschreibung": "Arbeitsschutzbehörden mit Personal ausstatten.",
+      "zitat": "Arbeitsschutzbehörden aufgabengerecht mit Personal ausstatten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "21e7b4a52f0286c1"
+    },
+    {
+      "kennung": "M210",
+      "ebene": "land",
+      "beschreibung": "Mobile Bürgerämter für Dienstleistungen vor Ort einsetzen",
+      "zitat": "Mobile Bürgerämter ergänzen diese Struktur, indem sie Dienstleistungen vor Ort anbieten und so räumliche Hürden abbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "9398b4a72b11491a"
+    },
+    {
+      "kennung": "M211",
+      "ebene": "land",
+      "beschreibung": "KI unterstützt Verwaltungsmitarbeitende bei Routineaufgaben, damit mehr Zeit für individuelle Beratung bleibt",
+      "zitat": "Ein intelligenter Einsatz von KI unterstützt die Verwaltungsmitarbeiterinnen und -mitarbeiter bei Routineaufgaben und Standardvorgängen, damit ihnen mehr Zeit für die individuelle Beratung bleibt.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "ad3c8bbcafa4683b"
+    },
+    {
+      "kennung": "M212",
+      "ebene": "land",
+      "beschreibung": "Polizei im Alltag als feste Ansprechpersonen vor Ort stärken.",
+      "zitat": "Gleichzeitig stärken wir die Präsenz von Polizist*innen im Alltag als Ansprechpartner*innen, die im direkten Austausch mit den Anwohner*innen stehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "d2e44135883c4f14"
+    },
+    {
+      "kennung": "M213",
+      "ebene": "land",
+      "beschreibung": "Analoge Behördenzugänge als verlässliche Alternative zur Digitalisierung sichern.",
+      "zitat": "Die Sicherung analoger Behörden- und Lebenszugänge als verlässliche Alternative zur Digitalisierung.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "353321cd631ce84e"
+    },
+    {
+      "kennung": "M214",
+      "ebene": "land",
+      "beschreibung": "Präventionsketten verbindlich machen, mit festen Ansprechstellen und klaren Zuständigkeiten, damit weniger Hin und Her entsteht",
+      "zitat": "Wir wollen: […] Präventionsketten verbindlich machen – Zuständigkeiten, Fristen, feste Ansprechstellen, spürbar weniger Hin-und-Her.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "163dd8de7698cfdc"
+    },
+    {
+      "kennung": "M215",
+      "ebene": "land",
+      "beschreibung": "Ausländerbehörden personell und organisatorisch stärken, damit Verfahren schneller abgeschlossen werden können.",
+      "zitat": "Wir werden: […] Ausländerbehörden personell und organisatorisch stärken, damit Verfahren schneller abgeschlossen werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "e86731c1b6bf9997"
+    },
+    {
+      "kennung": "M216",
+      "ebene": "land",
+      "beschreibung": "Ergänzend zum Serviceportal sollen die Kommunen Anlaufstellen für persönliche Hilfe erhalten.",
+      "zitat": "Wir werden: […] das [Land]-Serviceportal zum echten One-Stop-Shop ausbauen – mit Ende-zu-Ende-Verfahren, Status-Tracking und verbindlichen Fristen. Ergänzend schaffen wir in den Kommunen Anlaufstellen für persönliche Hilfe.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "4939f5f3ee5e735f"
+    },
+    {
+      "kennung": "M217",
+      "ebene": "land",
+      "beschreibung": "Umfassende Aufgabenkritik in Ministerien und Behörden; jede Verwaltungseinheit muss ihren Nutzen für Bürger belegen.",
+      "zitat": "Wir werden eine umfassende Aufgabenkritik in allen Ministerien und nachgeordneten Behörden durchführen. Jede Verwaltungseinheit muss einen konkreten Nutzen für die Bürger nachweisen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "f9fd226d9de43384"
+    },
+    {
+      "kennung": "M218",
+      "ebene": "land",
+      "beschreibung": "Ein digitales Bürgeramt mit Videoberatung und Echtzeit-Statusanzeigen für Anträge soll geschaffen werden.",
+      "zitat": "Wir schaffen Services, die sich an den Bedürfnissen der Menschen orientieren. Unser Ziel ist ein digitales Bürger*innenamt mit Videoberatung, Einfacher Sprache, digitalen Assistenzen, barrierefreier mobiler Nutzung und Echtzeit-Statusanzeigen für Anträge.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "0266fe2cee439ec3"
+    },
+    {
+      "kennung": "M219",
+      "ebene": "land",
+      "beschreibung": "Gemeinsame Einrichtung von Land und Kommunen für kommunale Verwaltungsleistungen, Ansprechpartner bleiben vor Ort",
+      "zitat": "Wir bieten den Kommunen deshalb an, gemeinsam mit dem Land kommunale Dienstleistungen zu realisieren. Dafür soll eine gemeinsame Einrichtung geschaffen werden, in der diese Arbeiten zentral für alle Kommunen, die dies wollen, geleistet werden. Ansprechpartner und Absender der entsprechenden Verwaltungsleistungen für den Bürger bleiben die Kommunen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "6ecd6e2c19d9ad5a"
+    },
+    {
+      "kennung": "M220",
+      "ebene": "land",
+      "beschreibung": "Neben digitalen Angeboten bleiben persönliche Beratung und Hilfe bei Anträgen möglich; mobile Angebote in den Kiezen sollen ausgebaut werden.",
+      "zitat": "Neben digitalen Services bleibt persönliche Beratung und Hilfe bei der Antragsstellung möglich. Mobile Angebote in den Kiezen bauen wir aus, um Bürger*innen zu entlasten.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "93b636001559a6e8"
+    },
+    {
+      "kennung": "M221",
+      "ebene": "bund",
+      "beschreibung": "Aufwändige Antragsprozesse für Hilfsmittel, besonders für Kinder mit Behinderungen, vereinfachen.",
+      "zitat": "Aufwändige Antragsprozesse für Hilfsmittel, insbesondere für Kinder mit Behinderungen, werden wir vereinfachen.",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "8b6d0845b590e73c"
+    },
+    {
+      "kennung": "M222",
+      "ebene": "bund",
+      "beschreibung": "In den ersten zwölf Monaten des Leistungsbezugs eine Intensivphase mit besonders hoher Kontaktdichte zum Jobcenter einführen.",
+      "zitat": "Intensivphase zu Beginn des Leistungsbezugs einführen, sodass in den ersten 12 Monaten die Kontaktdichte zum Jobcenter besonders hoch ist.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "93dd95bd6a65fda8"
+    },
+    {
+      "kennung": "M223",
+      "ebene": "bund",
+      "beschreibung": "Grundlegende, vereinfachende Reformen für eine bessere Verständlichkeit des Steuer- und Sozialsystems",
+      "zitat": "Diese Ziele wollen wir verwirklichen durch: […] grundlegende, vereinfachende Reformen zur besseren Verständlichkeit des Steuer- und Sozialsystems,",
+      "ursachen_ids": [
+        7203
+      ],
+      "pruefsumme": "918cd05f95f4d541"
+    },
+    {
+      "kennung": "M224",
+      "ebene": "land",
+      "beschreibung": "Die Ansprechbarkeit der Polizei für Gewerbetreibende und Anwohnende soll verbessert werden.",
+      "zitat": "Durch Präsenz auf Augenhöhe wollen wir die Ansprechbarkeit der Polizei für Gewerbetreibende und Anwohnende weiter verbessern.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "20a3d11ac3c71e33"
+    },
+    {
+      "kennung": "M225",
+      "ebene": "land",
+      "beschreibung": "Bei Streit zwischen Behörden soll das übergeordnete Interesse der Stadt vorrangig sein",
+      "zitat": "Ein Grund, warum vieles in [Land] nicht anläuft, sind Kompetenzstreitigkeiten zwischen unterschiedlichen Behörden. Mit dem neuen Landesorganisationsgesetz wurde eine gute Grundlage geschaffen, allerdings muss bei Streitfällen das übergeordnete Interesse der Stadt vorrangig sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "d3e2ca2d7a356b4a"
+    },
+    {
+      "kennung": "M226",
+      "ebene": "bund",
+      "beschreibung": "Arbeitsgelegenheiten für sogenannte Totalverweigerer einführen.",
+      "zitat": "Zusätzlich wollen wir Arbeitsgelegenheiten für Totalverweigerer einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "fb69282f83a77b98"
+    },
+    {
+      "kennung": "M227",
+      "ebene": "land",
+      "beschreibung": "Verwaltungslotsen und andere niedrigschwellige Angebote sollen bei der Nutzung digitaler Services unterstützen.",
+      "zitat": "Digitale Teilhabe darf kein Privileg sein. Wir bieten Unterstützung bei der Nutzung von digitalen Services durch Verwaltungslotsen, Chatbots und andere niedrigschwellige Angebote.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "4e270a26d1c52fb4"
+    },
+    {
+      "kennung": "M228",
+      "ebene": "bund",
+      "beschreibung": "Digital- und Praxischecks ausbauen; einheitliche Rechtsbegriffe und Verfahren in der Gesetzgebung nutzen.",
+      "zitat": "Die Digital- und Praxischecks wollen wir dafür ausbauen und ressortübergreifend einheitliche Rechtsbegriffe und Verfahren nutzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "12925d3ec135f4ab"
+    },
+    {
+      "kennung": "M229",
+      "ebene": "land",
+      "beschreibung": "Genehmigungen aus einer Hand über eine Anlaufstelle ermöglichen",
+      "zitat": "Wir werden […] Genehmigungen aus einer Hand („One Stop Shop“) ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "91a9d73c449621c6"
+    },
+    {
+      "kennung": "M230",
+      "ebene": "land",
+      "beschreibung": "Anspruch auf Information und Beratung durch eine reale Person in der Verwaltung gewährleisten",
+      "zitat": "Bei Verwaltungsleistungen gewährleisten wir den Anspruch auf Information und Beratung durch eine reale Person in der Verwaltung.",
+      "ursachen_ids": [
+        7202
+      ],
+      "pruefsumme": "5f9344c347992f7d"
+    },
+    {
+      "kennung": "M231",
+      "ebene": "bund",
+      "beschreibung": "Grundlegende Reform des Bürgergeldes angekündigt",
+      "zitat": "Wir werden diesen Fehlentwicklungen durch eine grundlegende Reform des Bürgergeldes resolut entgegenwirken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7205
+      ],
+      "pruefsumme": "a6108598b89f3596"
+    },
+    {
+      "kennung": "M232",
+      "ebene": "land",
+      "beschreibung": "Freiwerdende Verwaltungsstellen nicht nachbesetzen und dadurch den Staat verschlanken.",
+      "zitat": "Durch die Nicht-Nachbesetzung freiwerdender Verwaltungsstellen und den Abbau bürokratischer Überregulierung schaffen wir einen schlanken dienstleistungsorientierten Staat",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "ed04e31aeb42489a"
+    },
+    {
+      "kennung": "M233",
+      "ebene": "bund",
+      "beschreibung": "Nationaler Tag der Entrümpelung, an dem Behörden nicht mehr benötigte Regeln und Verfahren prüfen und vereinfachen.",
+      "zitat": "Wir werden einen nationalen Tag der Entrümpelung einführen, der zweimal im Jahr stattfindet. In Behörden sollen Führungskräfte und Mitarbeiter an diesem Tag den Fokus darauf richten, welche Regeln und Richtlinien nicht mehr gebraucht werden und wie Verfahren und Prozesse vereinfacht und beschleunigt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7203
+      ],
+      "pruefsumme": "d3939bed9c7b4d4a"
+    },
+    {
+      "kennung": "M234",
+      "ebene": "land",
+      "beschreibung": "Bürgernähe der Justiz sichern: erreichbare Standorte und verlässliche Öffnungszeiten.",
+      "zitat": "Bürgernähe sichern und ausbauen: durch erreichbare Standorte, verlässliche Öffnungszeiten, digitale und analoge Zugänge […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "272716018ef61365"
+    },
+    {
+      "kennung": "M235",
+      "ebene": "bund",
+      "beschreibung": "Eine Digitaloffensive für Seniorinnen und Senioren.",
+      "zitat": "Wir fordern die Einführung des „Lebenschancen-BaföG“ […] sowie einer Digitaloffensive für Seniorinnen und Senioren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7201
+      ],
+      "pruefsumme": "47a73edf8d43d04e"
+    },
+    {
+      "kennung": "M236",
+      "ebene": "land",
+      "beschreibung": "Erhalt von Polizeirevieren, besonders im ländlichen Raum, für kurze Reaktionszeiten.",
+      "zitat": "Erhalt von Polizeirevieren, insbesondere in ländlichen Regionen, zur Sicherung kurzer Reaktionszeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "85d632068d9de756"
+    },
+    {
+      "kennung": "M237",
+      "ebene": "bund",
+      "beschreibung": "Ein einheitliches Bewertungssystem schaffen und Performance-Indikatoren im öffentlichen Dienst einführen.",
+      "zitat": "Dafür wollen wir ein einheitliches Bewertungssystem schaffen und Performance-Indikatoren im öffentlichen Dienst einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7202
+      ],
+      "pruefsumme": "10682c8e073c6ce7"
+    },
+    {
+      "kennung": "M238",
+      "ebene": "bund",
+      "beschreibung": "Erwerbsfähige Arbeitslose zu einer aktiven Bringschuld und Eigeninitiative mit Beweislast verpflichten.",
+      "zitat": "Hierzu wollen wir erwerbsfähige Arbeitslose zu einer aktiven Bringschuld und Eigeninitiative inklusive Beweislast verpflichten.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "05d4becc380516c7"
+    },
+    {
+      "kennung": "M239",
+      "ebene": "bund",
+      "beschreibung": "Angebote der Jobcenter weiterentwickeln: individuelles Coaching, Arbeitsgelegenheiten und geförderte Beschäftigung.",
+      "zitat": "Es gibt individuelles Coaching, Arbeitsgelegenheiten und geförderte Beschäftigung durch den sozialen Arbeitsmarkt. Diese Angebote der Jobcenter wollen wir weiterentwickeln.",
+      "ursachen_ids": [
+        7205
+      ],
+      "pruefsumme": "d1181748a484575a"
+    }
+  ]
+}
