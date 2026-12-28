@@ -29,6 +29,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 | --- | --- | --- | --- | --- | --- |
 | 27. 12. 2026 (Ausgang) | 137 von 311 (44 %) | 52 % | 41 % | 70 % | 38 % |
 | 27. 12. 2026 (Haltungen 17, 22, 23, 36, 38–52) | 156 von 311 (50 %) | 57 % | 41 % | 70 % | 80 % |
+| 28. 12. 2026 (Themen 47–59, 61, 62) | 233 von 311 (75 %) | 80 % | 73 % | 78 % | 80 % |
 
 **Grenzen der Messung:** Eingaben, Häufigkeit (1–3) und Zuordnung stammen von der KI (`docs/abdeckung/eingaben.json`); der Katalog war ihr beim Schreiben in Umrissen schon bekannt. Ob die Spiel-KI jede Eingabe wirklich so zuordnet, zeigt erst die Stichprobe mit `ki:testset`.
 
