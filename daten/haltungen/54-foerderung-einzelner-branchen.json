@@ -2,11 +2,7 @@
   "id": 54,
   "frage": "Soll der Staat ausgewählte Branchen oder Unternehmen gezielt mit Fördergeld unterstützen?",
   "beschreibung": "Ob der Staat bestimmte Branchen oder Unternehmen mit Zuschüssen oder Steuervorteilen fördern soll oder ob er sich darauf beschränken soll, die Bedingungen für alle Unternehmen zu verbessern.",
-  "verwandte_themen": [
-    5,
-    24,
-    42
-  ],
+  "verwandte_themen": [5, 24, 42],
   "zielkonflikte": [
     {
       "seite": "ja",
@@ -24,26 +20,82 @@
     "teils": "Das Programm will gezielte Förderung nur in Ausnahmen oder unter engen Bedingungen, oder es will manche Branchen fördern und zugleich Subventionen grundsätzlich zurückfahren.",
     "nein": "Das Programm lehnt gezielte Förderung einzelner Branchen oder Unternehmen ab und setzt auf Subventionsabbau und gleiche Bedingungen für alle."
   },
-  "suchbegriffe": [
-    "subvention",
-    "industriepolitik",
-    "schlüsselindustrie",
-    "schlüsseltechnolog",
-    "leitmärkt",
-    "ansiedlung",
-    "beihilfe",
-    "halbleiter",
-    "stahlindustrie"
-  ],
-  "schlagwoerter": [
-    "subventionen",
-    "industriepolitik",
-    "staat und wirtschaft",
-    "foerdergeld",
-    "staat raushalten"
-  ],
+  "suchbegriffe": ["subvention", "industriepolitik", "schlüsselindustrie", "schlüsseltechnolog", "leitmärkt", "ansiedlung", "beihilfe", "halbleiter", "stahlindustrie"],
+  "schlagwoerter": ["subventionen", "industriepolitik", "staat und wirtschaft", "foerdergeld", "staat raushalten"],
   "freigabe": {
     "datum": "2026-12-28",
     "art": "ki"
-  }
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "ja",
+      "kurzfassung": "Will europäische Förderprogramme für wichtige gemeinsame Projekte und für Chips in Deutschland möglichst wirkungsvoll einsetzen.",
+      "zitat": "Die Projekte der EU „Important Project of Common European Interest“ (IPCEI) oder der „European Chips Act“ dienen der Wettbewerbsfähigkeit der gesamten EU und damit auch Deutschlands. Wir bekennen uns zu diesen wichtigen Förderinstrumenten und deren möglichst wirkungsvollen Einsatz in Deutschland.",
+      "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=27",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "ja",
+      "kurzfassung": "Will Energiepreise senken und zentrale Erfolgsbranchen strategisch fördern.",
+      "zitat": "Wir wollen Energiepreise senken und zentrale Erfolgsbranchen strategisch fördern.",
+      "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=6",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "ja",
+      "kurzfassung": "Will die klimaneutrale Modernisierung der Industrie mit CO₂-Preis, gezielter Unterstützung vor allem bei Investitionen und unbürokratischen Regeln voranbringen.",
+      "zitat": "Damit die klimaneutrale Modernisierung der Industrie gelingen kann, setzen wir auf einen effizienten Mix aus marktwirtschaftlichen Instrumenten wie dem CO₂-Preis als zentralem Anreiz zur CO₂-Einsparung, gezielter Unterstützung vor allem bei Investitionen und unbürokratischem Ordnungsrecht.",
+      "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=24",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "nein",
+      "kurzfassung": "Will Subventionen für einzelne Branchen und Unternehmen zurückfahren und hält das Geld etwa in der Bildung für besser angelegt.",
+      "zitat": "Wir Freie Demokraten wollen Subventionen zurückfahren, damit Finanzhilfen und Steuerermäßigungen auf ein angemessenes Verhältnis zur wirtschaftlichen Wertschöpfung gebracht werden. Denn die vielen Milliarden Euro staatlicher Gelder an einzelne Branchen und Unternehmen sind zum Beispiel in der Bildung langfristig besser investiert.",
+      "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=36",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "teils",
+      "kurzfassung": "Lehnt Subventionen für Techniken ab, will aber Techniken für die strategische Unabhängigkeit direkt vom Staat finanzieren lassen.",
+      "zitat": "Die AfD lehnt Subvention von Techniken ab. [...] Techniken, welche der strategischen Unabhängigkeit dienen, sollen vom Staat direkt finanziert werden.",
+      "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=165",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "ja",
+      "kurzfassung": "Will Unternehmen mit einem Fonds von 200 Milliarden Euro beim klimagerechten Umbau unterstützen, über Kredite oder gegen Gesellschaftsanteile.",
+      "zitat": "Wir fordern 200 Milliarden Euro für den Industrieumbau: Das Geld fließt in einen Investitionsfonds, aus dem Unternehmen entweder mit langfristigen Krediten oder im Austausch für Gesellschaftsanteile beim klimagerechten Umbau unterstützt werden.",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=30",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "ja",
+      "kurzfassung": "Will über einen Industriefonds in Zukunftsbranchen und Schlüsselindustrien investieren und Start-ups mit langfristigem Kapital unterstützen.",
+      "zitat": "Wir wollen über einen Industriefonds in relevante Zukunftsbranchen und Schlüsselindustrien investieren und innovativen Start-ups mit “geduldigem” Kapital, das keine schnellen Renditen erwartet, zum Erfolg verhelfen.",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=13",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
 }

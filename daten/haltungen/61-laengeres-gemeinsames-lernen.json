@@ -2,10 +2,7 @@
   "id": 61,
   "frage": "Sollen Kinder länger als bis zur vierten Klasse gemeinsam lernen, bevor sie auf verschiedene Schulformen aufgeteilt werden?",
   "beschreibung": "Ob Kinder erst später auf verschiedene Schulformen wechseln sollen, etwa durch eine längere Grundschule oder eine gemeinsame Schule, oder ob die Aufteilung in der Regel nach der vierten Klasse bleiben soll.",
-  "verwandte_themen": [
-    4,
-    52
-  ],
+  "verwandte_themen": [4, 52],
   "zielkonflikte": [
     {
       "seite": "ja",
@@ -33,30 +30,74 @@
     "teils": "Das Programm will längeres gemeinsames Lernen nur als zusätzliches Angebot oder auf Wunsch vor Ort ausbauen, etwa Gemeinschafts- oder Gesamtschulen neben dem Gymnasium.",
     "nein": "Das Programm will das gegliederte Schulsystem mit Aufteilung nach der vierten Klasse erhalten oder lehnt längeres gemeinsames Lernen ab, ohne es auszubauen."
   },
-  "suchbegriffe": [
-    "gemeinsam lernen",
-    "gemeinsames lernen",
-    "gemeinschaftsschul",
-    "gesamtschul",
-    "einheitsschul",
-    "gegliedert",
-    "mehrgliedrig",
-    "gymnasi",
-    "schulform",
-    "grundschulzeit"
-  ],
-  "schlagwoerter": [
-    "laengeres gemeinsames lernen",
-    "gemeinschaftsschule",
-    "gesamtschule",
-    "gymnasium",
-    "gegliedertes schulsystem",
-    "schulformen",
-    "fruehe trennung",
-    "sechsjaehrige grundschule"
-  ],
+  "suchbegriffe": ["gemeinsam lernen", "gemeinsames lernen", "gemeinschaftsschul", "gesamtschul", "einheitsschul", "gegliedert", "mehrgliedrig", "gymnasi", "schulform", "grundschulzeit"],
+  "schlagwoerter": ["laengeres gemeinsames lernen", "gemeinschaftsschule", "gesamtschule", "gymnasium", "gegliedertes schulsystem", "schulformen", "fruehe trennung", "sechsjaehrige grundschule"],
   "freigabe": {
     "datum": "2026-12-28",
     "art": "ki"
-  }
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "keine_aussage",
+      "begruendung": "Bildungskapitel (S. 64–67) und Kurzprogramm (S. 9) gelesen, Suche nach gemeinsames Lernen, Gesamt-/Gemeinschaftsschule, gegliedert, Gymnasium, Schulform, Grundschule: nichts zur Aufteilung nach der vierten Klasse.",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel 4 Bildung (S. 15–16) und Familien (S. 25–26) gelesen, Suche nach gemeinsam lernen, Gemeinschaftsschule, Gesamtschule, Gymnasium, Schulform, gegliedert, Grundschule: nichts zur Dauer gemeinsamen Lernens.",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel Bildung/Schulen (S. 76–78) gelesen, Suche nach gemeinsames Lernen, Gemeinschaftsschule, Gesamtschule, gegliedert, Gymnasium, Schulform, Grundschule: nichts zur Aufteilung auf Schulformen.",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "keine_aussage",
+      "begruendung": "Bildungskapitel Schule (S. 8–9) gelesen, Suche nach Grundschule, gemeinsam lernen, Gymnasium, Gesamtschule, Schulart: nichts zum Zeitpunkt der Aufteilung auf Schulformen.",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "nein",
+      "kurzfassung": "Will ein nach Begabungen gegliedertes Schulsystem, das dem unterschiedlichen Leistungsvermögen gerecht wird.",
+      "zitat": "Die AfD befürwortet ein nach Begabungen differenziertes Schulsystem, das dem unterschiedlichen Leistungsvermögen der Schüler gerecht wird.",
+      "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=159",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "ja",
+      "kurzfassung": "Will eine ganztägige, inklusive Schule für alle, die sämtliche Schulabschlüsse anbietet.",
+      "zitat": "Wir setzen dagegen auf eine Schule für alle. Sie ist ganztägig organisiert und bietet alle Schulabschlüsse an. Unser Ziel: eine inklusive Schule, in der alle Kinder unabhängig von Herkunft, Förderbedarf oder sozialen Umständen gemeinsam lernen und wachsen können",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=39",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "ja",
+      "kurzfassung": "Will längeres gemeinsames Lernen statt der frühen Entscheidung in der 4. Klasse, hält unterschiedliche Schulformen danach aber für sinnvoll.",
+      "zitat": "Unterschiedliche Schultypen als Voraussetzung für unterschiedliche spätere Ausbildungswege sind grundsätzlich sinnvoll, soziale Selektion nach dem Elternhaus ist es nicht. Die frühe Entscheidung in den meisten Bundesländern bereits in der 4. Klasse ist einer der Gründe, dass Elternwünsche und -erwartungen oft mehr Einfluss auf den Bildungsweg der Kinder haben als deren Talente und Begabungen. […] Wir setzen uns für ein längeres gemeinsames Lernen ein.",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=24",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
 }

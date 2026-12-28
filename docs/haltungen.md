@@ -351,3 +351,21 @@ Phase A als KI-Entwurf, KI-Freigabe 28. 12. 2026. Die Kernzahlen zu 53–57 und 
 | 60 | Sollen in Deutschland weiterhin Atomwaffen der USA stationiert sein? | [swp-berlin.org](https://www.swp-berlin.org/10.18449/2020A48/), [blog.prif.org](https://blog.prif.org/2020/07/08/mitgehangen-mitgefangen-argumente-aus-der-nuklearen-teilhabe-auszusteigen/) |
 | 61 | Sollen Kinder länger als bis zur vierten Klasse gemeinsam lernen, bevor sie auf verschiedene Schulformen aufgeteilt werden? | [ifo.de](https://www.ifo.de/en/press-release/2024-05-13/educational-opportunities-differ-markedly-between-germanys-federal-states), [researchonline.lse.ac.uk](https://researchonline.lse.ac.uk/id/eprint/108478), [fachportal-paedagogik.de](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=3356323), [iab.de](https://iab.de/publication/?id=6655295) |
 | 62 | Soll privates Silvesterfeuerwerk verboten werden? | [dog.org](https://dog.org/pressemeldungen/zehn-jahres-statistik-zu-augenverletzungen-an-silvester), [umweltbundesamt.de](https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk), [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1133806), [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC12192314/) |
+
+Ergebnis (KI-Entwurf, Einordnung ohne Parteinamen, 28. 12. 2026; Seite im Bundesprogramm in Klammern):
+
+| ID | ja | teils | nein | keine Aussage |
+| --- | --- | --- | --- | --- |
+| 53 | Grüne, Linke | CDU/CSU, SPD | FDP, AfD, BSW | – |
+| 54 | CDU/CSU, SPD, Grüne, Linke, BSW | AfD | FDP | – |
+| 55 | – | – | Grüne, FDP, Linke, BSW | CDU/CSU, SPD, AfD |
+| 56 | Grüne | CDU/CSU, SPD, FDP, BSW | AfD | Linke |
+| 58 | – | – | CDU/CSU, Linke | SPD, Grüne, FDP, AfD, BSW |
+| 59 | Linke | AfD | – | CDU/CSU, SPD, Grüne, FDP, BSW |
+| 60 | CDU/CSU, Grüne | – | Linke, BSW | SPD, FDP, AfD |
+| 61 | Linke, BSW | – | AfD | CDU/CSU, SPD, Grüne, FDP |
+| 62 | Grüne | SPD, Linke | – | CDU/CSU, FDP, AfD, BSW |
+
+Zurückgestellt: 57 (Grundeinkommen) – nur die SPD äußert sich erkennbar (nein, S. 14), nötig sind zwei Programme.
+
+Hinweise: Bei 53 nennt das SPD-Programm kein Zieljahr (ganzer Text geprüft), daher „teils“. Bei 59 fordert die AfD nur ein Kopftuchverbot, andere religiöse Zeichen nennt sie nicht, daher „teils“. Für die Einordnung sichtbar blieben „Ampel“ (55) und „christlichen“ (58).
