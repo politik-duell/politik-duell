@@ -1,7 +1,7 @@
 {
   "thema_id": 8,
   "stand": "2026-12-23",
-  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt. Nachtrag 28. 12. 2026 zur Forderung „Kostenloser Nahverkehr und Bahn in staatlicher Hand“ (/forderung-erfassen): Richtung und Gegenrichtung ergänzt, vor der Suche in den Programmen geschrieben.",
   "regeln": [
     { "nr": 1, "ursachen": [801], "text": "Zu 801 gehört, wie viel Bus- und Bahnangebot in der Fläche besteht: Linien, Takt, Strecken, Rufbusse, Bedarfsverkehr, Mindestangebot, Zuständigkeit für das Angebot und die Kosten des Angebots. Nicht dazu: Zustand von Gleisen und Anlagen (802), Fahrpersonal (803), Ticketpreise (804), Straßen und Autoverkehr (12, 15). Abgrenzung zu 24: Daseinsvorsorge im ländlichen Raum allgemein gehört zu 24, nur der Fahrplan zu 801. Klimaschutz als Begründung zählt zu 45." },
     { "nr": 2, "ursachen": [801, 803], "text": "Autonome oder fahrerlose Fahrzeuge zählen zu 801, wenn sie das Angebot erweitern (Linien, Rufbus), und zu 803, wenn sie Fahrpersonal ersetzen sollen. Nennt eine Maßnahme beides, gelten beide IDs. Reine Technikförderung ohne Bezug zu Angebot oder Personal wird nicht zugeordnet." },
@@ -29,7 +29,9 @@
       "Netz und Betrieb zusammenführen": ["schienennetz", "schieneninfrastruktur", "konzernintegr", "trennung aufheb"],
       "Stärkere Steuerung des Schienennetzes durch den Bund": ["schienennetz", "schieneninfrastruktur", "leistungsvereinbar", "zielvereinbar", "steuerung des bundes"],
       "Mehr Spielraum für Betreiber des Schienennetzes": ["schienennetz", "schieneninfrastruktur", "mehr spielraum", "unternehmerisch"],
-      "Trassenpreise senken": ["schienennetz", "schieneninfrastruktur", "trassenpreissenk", "trassenentgelt"]
+      "Trassenpreise senken": ["schienennetz", "schieneninfrastruktur", "trassenpreissenk", "trassenentgelt"],
+      "Bahn vollständig in staatlicher oder gemeinnütziger Hand": ["bundesbahn", "staatsbahn", "gemeinnützige bahn", "bürgerbahn", "bahn in öffentlich", "privatisierung der bahn"],
+      "Bahn privatisieren oder mehr Wettbewerb auf der Schiene": ["bahnprivatisier", "privatisierung der bahn", "wettbewerb auf der schiene", "börsengang"]
     },
     "803": {
       "Bezahlung verbessern (Tariftreue, Lohnerhöhung)": ["busfahrer", "fahrpersonal", "tariftreu", "lohnerhöh", "gehaltserhöh"],
@@ -51,7 +53,9 @@
       "Ticketpreis erhöhen oder an Kosten koppeln": ["deutschlandticket", "deutschland-ticket", "ticketerhöh", "preisindex", "preisanpass"],
       "Ticketpreis einfrieren": ["deutschlandticket", "deutschland-ticket", "preiseinfrier", "preisstopp"],
       "Zuschüsse kürzen": ["deutschlandticket", "deutschland-ticket", "zuschusskürz", "zuschüsse kürz"],
-      "Ticket abschaffen oder ersetzen": ["deutschlandticket", "deutschland-ticket", "ticketabschaff"]
+      "Ticket abschaffen oder ersetzen": ["deutschlandticket", "deutschland-ticket", "ticketabschaff"],
+      "Nahverkehr für alle kostenlos": ["kostenloser nahverkehr", "kostenlosen nahverkehr", "kostenfreier nahverkehr", "kostenfreien nahverkehr", "nulltarif", "ticketfrei", "fahrscheinfrei", "kostenloser öpnv", "kostenlosen öpnv", "kostenfreien öpnv"],
+      "Nahverkehr weiter über Fahrpreise finanzieren": ["nutzerfinanzier", "fahrgeldeinnahm", "nulltarif"]
     }
   }
 }
