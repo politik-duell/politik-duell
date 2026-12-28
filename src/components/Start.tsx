@@ -1,5 +1,6 @@
-import { useId } from 'react'
+import { useId, useState } from 'react'
 import type { SpielModus } from '../spiel'
+import { ErklaerVideoDialog } from './ErklaerVideoDialog'
 import { Kreuzfeld } from './Kreuz'
 import { Logo } from './Logo'
 
@@ -42,6 +43,7 @@ export function Start({
   onStart: (modus: SpielModus) => void
 }) {
   const id = useId()
+  const [videoOffen, setVideoOffen] = useState(false)
   return (
     <main className="start">
       <div className="start-inhalt stimmzettel">
@@ -81,9 +83,17 @@ export function Start({
           Zu zweit am selben Gerät: Spielt ein einzelnes Thema oder so viele ihr wollt. Jede Runde bekommt die Partei
           mit der wirksameren und umsetzbaren Lösung – am Ende zählt, wer öfter vorne lag.
         </p>
-        <p className="start-themen">
-          <a href="#/themen">Welche Themen das Spiel schon kennt</a>
-        </p>
+        <div className="start-aktionen">
+          <button type="button" className="start-video-knopf" onClick={() => setVideoOffen(true)}>
+            <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <path d="M6.5 4.5l9 5.5-9 5.5z" />
+            </svg>
+            <span>In 22 Sek. erklärt</span>
+          </button>
+          <a className="start-themen-link" href="#/themen">
+            Welche Themen das Spiel schon kennt
+          </a>
+        </div>
         {ladeFehler ? (
           <div className="ladefehler" role="alert">
             <p>Die Spieldaten konnten nicht geladen werden ({ladeFehler}).</p>
@@ -145,6 +155,7 @@ export function Start({
           <a href="#/datenschutz">Datenschutzerklärung</a>
         </details>
       </div>
+      <ErklaerVideoDialog offen={videoOffen} onSchliessen={() => setVideoOffen(false)} />
     </main>
   )
 }

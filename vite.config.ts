@@ -21,10 +21,10 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,webmanifest}'],
         // Themendaten (nur Prüfseite und Admin) werden je Thema live geladen, nicht vorab.
-        // Die Partnerseite (public/partner/, statische Pitch-Präsentation) gehört nicht zur App.
-        globIgnores: ['assets/daten/**', 'partner/**'],
+        // Die Partnerseite (public/partner/) und das Erklärvideo (public/video/) werden nicht vorab gecacht.
+        globIgnores: ['assets/daten/**', 'partner/**', 'video/**'],
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/partner(\/|$)/],
+        navigateFallbackDenylist: [/^\/partner(\/|$)/, /^\/video(\/|$)/],
         cleanupOutdatedCaches: true,
         runtimeCaching: [],
       },
