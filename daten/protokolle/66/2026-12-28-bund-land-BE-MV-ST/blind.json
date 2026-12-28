@@ -1,0 +1,2456 @@
+{
+  "pruefsumme": "9e0da823080aad7cddfea030e408ec2f67b708e7c64aad3057cf0652f230df52",
+  "thema": {
+    "id": 66,
+    "name": "Leben mit Behinderung: Wohnen, Unterstützung und Arbeit",
+    "ziel": "Menschen mit Behinderung und ihre Familien wohnen passend, bekommen nötige Unterstützung rechtzeitig, haben von ihrer Arbeit ein Auskommen und können digitale Angebote selbst nutzen."
+  },
+  "ursachen": [
+    {
+      "id": 6601,
+      "beschreibung": "Es gibt viel zu wenige barrierearme Wohnungen: 2022 rund 1,2 Millionen, während gut drei Millionen Haushalte mobilitätseingeschränkte Menschen hatten.",
+      "ebene": "land"
+    },
+    {
+      "id": 6602,
+      "beschreibung": "In Mecklenburg-Vorpommern verneinten laut Landesrechnungshof 2026 sieben von acht Trägern der Eingliederungshilfe, ausreichend Personal zu haben.",
+      "ebene": "land"
+    },
+    {
+      "id": 6603,
+      "beschreibung": "Den Bedarf festzustellen ist aufwendig, und die Träger sind sehr verschieden schnell: 2025 dauerte eine Bewilligung in der Eingliederungshilfe im Schnitt 98,7 Tage.",
+      "ebene": "land"
+    },
+    {
+      "id": 6604,
+      "beschreibung": "Bei Hilfen für junge Menschen mit Behinderung ist die richtige Behörde oft schwer zu finden, und Regeln bei strittiger Zuständigkeit sind oft schwer nachzuvollziehen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6605,
+      "beschreibung": "Für Assistenz, Betreuung und Schulbegleitung fehlt Personal: In NRW sahen sich laut Studie von 2026 bei allen zentralen Angeboten mehr als 80 Prozent betroffen.",
+      "ebene": "land"
+    },
+    {
+      "id": 6606,
+      "beschreibung": "Werkstätten zahlen das Entgelt aus dem, was sie selbst erwirtschaften; 2021 lag es im Schnitt bei 226 Euro im Monat.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6607,
+      "beschreibung": "Der Wechsel aus der Werkstatt auf den allgemeinen Arbeitsmarkt gelingt sehr selten (2019: 0,35 Prozent), weil die Hürden dort hoch sind, etwa Anforderungen und Vorurteile.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6608,
+      "beschreibung": "Öffentlichen Stellen fehlen oft Wissen und Strukturen für barrierefreie Webseiten und Apps; im Monitoring 2022–2024 erreichte keine die vollständige Barrierefreiheit.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6601
+      ],
+      "text": "Zu 1: Bau, Umbau, Förderung und Bauvorgaben für barrierefreie oder rollstuhlgerechte Wohnungen. Nicht dazu: Wohnungsbau und Mieten allgemein, Barrieren im Verkehr und in öffentlichen Gebäuden. Allgemeines Senken von Baustandards ohne Bezug zur Barrierefreiheit: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6602,
+        6603
+      ],
+      "text": "Zu 2: Personal und Qualifikation in den Ämtern der Eingliederungshilfe. Zu 3: Bedarfsfeststellung, Verfahren, Fristen, Vereinheitlichung, Digitalisierung, Pauschalen. Mehr Verwaltungspersonal allgemein oder Kürzen der Eingliederungshilfe ohne Verfahrensbezug: nur als ursachen_offen. „Entbürokratisierung“ ohne Bezug zur Eingliederungshilfe zählt nicht."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6604,
+        6605
+      ],
+      "text": "Zu 4: Zuständigkeit und Lotsen bei Hilfen für Kinder mit Behinderung, auch Gesamtzuständigkeit, sowie Anspruch, Antrag und Pooling der Schulbegleitung. Zu 5: Gewinnen, Ausbilden und Bezahlen der Kräfte. „Schulbegleitung sichern“ ohne Weg: nur als ursachen_offen. Lehrkräfte, Förderschulen und Inklusion im Unterricht gehören zum Thema Schulalltag."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6605
+      ],
+      "text": "Zu 5: Fach- und Hilfskräfte für Assistenz, Betreuung, Wohnangebote und Schulbegleitung von Menschen mit Behinderung. Nicht dazu: Pflegekräfte in der Altenpflege. Allgemeine Fachkräftezuwanderung ohne Bezug zu sozialen Berufen: nicht zuordnen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6606,
+        6607
+      ],
+      "text": "Zu 6: Höhe, Berechnung und Aufstockung des Werkstattentgelts, Arbeitnehmerstatus, Mindestlohn in Werkstätten. Zu 7: Wechsel auf den allgemeinen Arbeitsmarkt. „Werkstätten erhalten oder reformieren“ ohne Angabe: nur als ursachen_offen. Allgemeiner Mindestlohn zählt nicht."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6607
+      ],
+      "text": "Zu 7: Budget für Arbeit und Ausbildung, unterstützte Beschäftigung, Rückkehrrecht, Rentenfragen beim Wechsel. Ausgleichsabgabe und Beschäftigungsquote nur, wenn Werkstattbeschäftigte oder Übergänge genannt sind, sonst zum Thema Barrieren (Arbeitsmarkt)."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        6608
+      ],
+      "text": "Zu 8: Barrierefreiheit von Webseiten, Apps und digitalen Behördendiensten, auch Schulung, Überwachung und Durchsetzung. Nur auf Unternehmen bezogene Pflichten (Barrierefreiheitsstärkungsgesetz): nur als ursachen_offen. Digitalisierung ohne Bezug zur Barrierefreiheit zählt nicht."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Qualifikation der Integrationshilfen an Schulen verbessern und vereinheitlichen",
+      "zitat": "Die Qualifikation von Integrationshilfen soll verbessert und standardisiert werden.",
+      "ursachen_ids": [
+        6605
+      ],
+      "pruefsumme": "4401b3931f6ade95"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Bezirke bei der Besetzung der Koordinierungsstellen „Inklusion“ unterstützen.",
+      "zitat": "Wir wollen die Bezirke dabei unterstützen, ihre Koordinierungsstellen „Inklusion“ zu besetzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "96e8f12361c1bfba"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Stellen für kommunale Behindertenbeauftragte bei Landkreisen und kreisfreien Städten schaffen.",
+      "zitat": "Wir setzen uns dafür ein, dass Stellen für kommunale Behindertenbeauftragte bei den Landkreisen und kreisfreien Städten geschaffen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "86d12efa985e367c"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Amtliche Verlautbarungen im Zwei-Sinne-Prinzip, damit auch Blinde und Gehörlose sie erreichen.",
+      "zitat": "Alle amtlichen Verlautbarungen sollen im Zwei-Sinne-Prinzip erfolgen, um auch Blinde und Gehörlose zu erreichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "d46ef131164ebf8f"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Ambulant betreute Wohnformen praxisnah unterstützen und Bürokratie abbauen",
+      "zitat": "Wir werden: […] uns einsetzen, dass ambulant betreute Wohnformen und Pflege-Wohnungsgenossenschaften praxisnah unterstützt werden, Bürokratie abgebaut wird und zusätzliche Interpretationsspielräume innerhalb der Landkreise durch klare Vorgaben des Kreistags eingegrenzt werden, damit Menschen wirklich selbstbestimmt wohnen und teilhaben können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "ac4dd8b008427e97"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "EU-Mittel nicht für Arbeitsformen, die der UN-Behindertenrechtskonvention widersprechen",
+      "zitat": "EU-Mittel sollen nicht in Arbeitsformen fließen, die Artikel 27 der UN-Behindertenrechtskonvention entgegenstehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6606
+      ],
+      "pruefsumme": "3bffe076bf221646"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Genehmigungsfiktion stärker nutzen: beantragte Genehmigung gilt nach Fristablauf als erteilt, sofern kein Einspruch",
+      "zitat": "Das [Land] [Partei] setzt sich für einen stärkeren Gebrauch der Genehmigungsfiktion ein: Eine beantragte Genehmigung gilt nach Ablauf einer festgelegten Frist als erteilt, sofern die Behörde bis dahin keinen Einspruch erhoben hat.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "1638b347d1767e72"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Fonds für Gute Arbeit, aus dem Träger öffentlicher Aufgaben Maßnahmen zur Fachkräftesicherung refinanzieren können",
+      "zitat": "Wir wollen daher einen Fonds für Gute Arbeit einrichten. Über den Fonds können Träger, die öffentliche Aufgaben wahrnehmen, Maßnahmen, die der Fachkräftesicherung oder -gewinnung dienen, refinanzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "6d3bfeae99053a36"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Der Nachweis einer dauerhaften Behinderung soll nur noch einmalig erbracht werden müssen.",
+      "zitat": "Der Nachweis einer dauerhaften Behinderung muss künftig nur noch einmalig erbracht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "4c346c20e1d03df0"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "[Land] Bauordnung entschlacken und vereinfachen.",
+      "zitat": "Damit Bauen in [Land] wieder schneller geht, werden wir die umfangreichen Regelungen der [Land] Bauordnung entschlacken und weiter vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "c3093ee17fe26724"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Vereinheitlichung von Formularen und Verfahren in der Verwaltung",
+      "zitat": "Vereinheitlichung von Formularen und Verfahren, um Aufwand für Bürger, Unternehmen und Verwaltungen zu reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "07ecd636ccd131b4"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Förderprogramme des Bundes für altersgerechten, barrierefreien und energieeffizienten Umbau von Wohnraum mitfinanzieren.",
+      "zitat": "Städtebau- und Wohnraumförderung konsequent fortsetzen: Wir kofinanzieren weiterhin alle Städtebau- und Wohnraumförderprogramme des Bundes, insbesondere für altersgerechten, barrierefreien und energieeffizienten Umbau von Wohnraum.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "d4abdfc38daef64e"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Umsetzung des Bundesteilhabegesetzes über digitale Zugänge und einheitliche Antragsverfahren vereinfachen",
+      "zitat": "Wir werden: die Umsetzung des Bundesteilhabegesetzes pragmatischer ausrichten, zum Beispiel durch digitale Zugänge und einheitliche Antragsverfahren, denn die notwendigen Leistungen zur bedarfsgerechten Teilhabe sollen bei den Menschen mit Behinderungen ankommen.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "0a1d70c9dd2805ed"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "Barrierefreiheit soll umfassend hergestellt werden, auch die Privatwirtschaft soll dazu verpflichtet werden.",
+      "zitat": "Wir wollen Barrierefreiheit umfassend herstellen und (auch) die Privatwirtschaft dazu verpflichten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "9e4eb256da251ce1"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Analoge und barrierefreie Zugänge neben digitalen Angeboten der Justiz gewährleisten.",
+      "zitat": "Immer analoge und barrierefreie Zugänge neben digitalen Angeboten gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "9ce6cbc2b77ac4fc"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Digitale Verwaltungsangebote barrierefrei, mehrsprachig und analogen Alternativen gleichgestellt.",
+      "zitat": "Digitalisierung darf nicht zu neuen Ausschlüssen führen. Sie soll den Zugang zu Verwaltungsleistungen erleichtern und Wartezeiten reduzieren. Damit das gelingt, müssen digitale Angebote barrierefrei, mehrsprachig und analogen Alternativen gleichgestellt sein.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "9d506eeae90c27ac"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Moratorium für neue Bauvorschriften, Normenabbau und Typengenehmigungen für serielles Bauen",
+      "zitat": "Ein Moratorium für immer neue Bauvorschriften und eine Entschlackung der Normen ist ebenso notwendig wie Typengenehmigungen für serielles und modulares Bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "29918d956e79f5b2"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Anteil rollstuhlgerechter Kältehilfeeinrichtungen deutlich ausbauen",
+      "zitat": "Der Anteil von rollstuhlgerechten Kältehilfeeinrichtungen wollen wir deutlich ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "655f8c5e16f50ea5"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Wohnraumanpassungen im Alter fördern, damit Menschen länger in ihrem Umfeld wohnen bleiben können.",
+      "zitat": "Gleichzeitig fördern wir Wohnraumanpassungen im Alter, damit Menschen im Alter möglichst lange in ihrem vertrauten Umfeld wohnen bleiben können.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "6dc4b1e8ec3ebf04"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Die Eingliederungshilfe-Reform wird fortgesetzt; Vereinbarungen im Landesrahmenvertrag werden regelmäßig überprüft.",
+      "zitat": "Die Reform der Eingliederungshilfe wird weiter verstetigt. Vereinbarungen im Landesrahmenvertrag werden regelmäßig überprüft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "693fc31ed16490d7"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Schulassistenz in Grundschulen sichern.",
+      "zitat": "Multiprofessionelle Teams, Schulassistenz sowie ergänzende Förderung und Betreuung in Grundschulen sichern gleiche Bildungschancen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "260d86070fa2c2ed"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Leistungsgewährung über das persönliche Budget stärken",
+      "zitat": "Wir werden: […] eine Leistungsgewährung über das persönliche Budget stärken und gleichzeitig die missbräuchliche Verschiebung von Leistungen aus der Krankenversicherung in diese besondere Form der pflegerischen Leistungsgewährung zukünftig verhindern.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "f0ca4620dc8f4981"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Verordnung über Unterstützungsangebote für Menschen mit Behinderungen großzügiger gestalten",
+      "zitat": "Wir werden: […] die Verordnung über Unterstützungsangebote für Menschen mit Behinderungen großzügiger gestalten und die Einbeziehung professioneller Unterstützungsleistungen nach Wunsch und Bedarf prüfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "c97bb0c9e6f7020f"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Barrierefreiheit im Wohnungsbau, bei Mobilität, im Digitalen und in der Gesundheit zu einem Schwerpunkt machen",
+      "zitat": "Darüber hinaus werden wir die Barrierefreiheit im Wohnungsbau, bei der Mobilität, im Digitalen und in der Gesundheit zu einem Schwerpunkt machen.",
+      "ursachen_ids": [
+        6601,
+        6608
+      ],
+      "pruefsumme": "4728a20c3088fb08"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "bund",
+      "beschreibung": "Praxisnahe Förderung und Arbeitsvermittlung sollen die Chancen von Menschen mit Behinderung auf dem ersten Arbeitsmarkt verbessern.",
+      "zitat": "Durch praxisnahe Förderung und Arbeitsvermittlung verbessern wir die Chancen auf dem ersten Arbeitsmarkt.",
+      "ursachen_ids": [
+        6607
+      ],
+      "pruefsumme": "56bf1d37c9520ad9"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Eingliederungshilfe verbessern und vereinfachen: niedrigschwellig, digital, schnell",
+      "zitat": "Die Eingliederungshilfe wollen wir verbessern und vereinfachen, damit Betroffene niedrigschwellig, möglichst digital, schnell und aus einer Hand Zugang zu Leistungen erhalten.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "999335e9f1f533dc"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Behörden verpflichten, ihre Informationen barrierefrei bereitzustellen.",
+      "zitat": "Wir verpflichten Behörden, ihre Informationen proaktiv, kostenfrei und barrierefrei bereitzustellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "cc741345026fdc60"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Fortführung der Gewinnung und Bindung von Fachkräften in der Landesverwaltung",
+      "zitat": "Der mit dem Personalentwicklungsprogramm 2030 eingeschlagene Weg zur besseren Gewinnung und Bindung von Fachkräften wird von uns konsequent fortgeführt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "34fbd9e5334695fb"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Weiterentwicklung der Werkstätten für behinderte Menschen zügig umsetzen",
+      "zitat": "Dazu werden wir […] die Weiterentwicklung der Werkstätten für behinderte Menschen zügig umsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6606
+      ],
+      "pruefsumme": "029b9d2e01a7958b"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Gesetzliche Schlupflöcher schließen und die Ausgleichsabgabe anpassen",
+      "zitat": "Damit Arbeitgeber*innen ihrer Beschäftigungspflicht nachkommen, schließen wir gesetzliche Schlupflöcher und passen die Ausgleichsabgabe an.",
+      "ursachen_ids": [
+        6607
+      ],
+      "pruefsumme": "8240e06a79e891c3"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Digitale, barrierefreie Plattform zur Beantragung zentraler Familien- und Sozialleistungen, perspektivisch.",
+      "zitat": "Perspektivisch gehört dazu eine digitale, barrierefreie Plattform zur Beantragung zentraler Familien- und Sozialleistungen.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "c73f472fe78625e2"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Abbau von Stellen in den [Land] um einen jährlichen Mindestanteil",
+      "zitat": "Wir streben an, die Stellen in allen [Land] um mindestens 2 Prozent pro Jahr zu reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "bf57f60f1260f38f"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Kreditvergabe für altersgerechte Sanierungen und Umbauten unterstützen.",
+      "zitat": "Die Kreditvergabe für altersgerechte Sanierungen und Umbauten unterstützen wir",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "5314f314c5dcb70e"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "bund",
+      "beschreibung": "Anteil barrierefreier Neubaumietwohnungen im sozialen Wohnungsbau deutlich beschleunigen",
+      "zitat": "Wir wollen den Trend zu einem steigenden Anteil von barrierefreien Neubaumietwohnungen im sozialen Wohnungsbau deutlich beschleunigen […].",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "1b3ef2a569a56c33"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Mehr Plätze in Frauenhäusern schaffen und barrierefreie Schutzorte ausbauen.",
+      "zitat": "Mehr Plätze in Frauenhäusern schaffen und barrierefreie Schutzorte ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "197c0c6ad6d82497"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Barrierefreie und gemeinschaftliche Wohnformen stärken.",
+      "zitat": "Barrierefreie, generationenübergreifende und gemeinschaftliche Wohnformen stärken.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "7689ca5f3e7d31f9"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsfiktion: Reagiert eine Behörde nicht fristgerecht auf einen Antrag, gilt er als genehmigt.",
+      "zitat": "Wenn eine Behörde nicht innerhalb eines bestimmten Zeitraums auf einen Antrag reagiert, muss der Regelfall künftig die automatische Genehmigung sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "c943e380e766ea56"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Finanzierung und Budgetierung der Bezirke, auch für Sozialämter.",
+      "zitat": "Jugend- und Sozialämter, saubere Straßen, Schulen und soziale Einrichtungen sichern den Alltag in den Kiezen. Wir stehen für eine verlässliche Finanzierung dieser Aufgaben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "6ab689ff0ca40cae"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Antragsverfahren des Landesamts innerhalb von höchstens drei Monaten, mit digitaler Unterstützung der Sachbearbeitung.",
+      "zitat": "Informationen an Betroffene über Antragsverfahren dürfen nicht länger von individuellen Sachbearbeiter*innen abhängen. Diese müssen entlastet werden und mittels digitaler Unterstützung dazu in der Lage sein, Antragsverfahren innerhalb von maximal drei Monaten durchzuführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "e6ad3cbfcf5750e6"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Zentrale Anlaufstelle für Barrierefreiheit in der Landesverwaltung einrichten",
+      "zitat": "Wir richten eine zentrale Anlaufstelle für Barrierefreiheit in der Landesverwaltung ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "12107592811262c9"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Alle öffentlichen digitalen Angebote barrierefrei machen.",
+      "zitat": "Wir wollen: […] alle öffentlichen digitalen Angebote barrierefrei machen.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "1b7122f6582a86fc"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Deckelung der Stunden für schulische Inklusionsassistenz aufheben",
+      "zitat": "Die Deckelung der Stunden für schulische Inklusionsassistenz wollen wir aufheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "3186909b585fded2"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Bei Modernisierungen des Bestands inklusive Maßnahmen mitdenken.",
+      "zitat": "Bei Modernisierungen und Weiterentwicklung des Bestands denken wir gendergerechte und inklusive Maßnahmen mit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "3fea9fc78f9cc08c"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Die Bezeichnung Heilerziehungspflege in Inklusionspädagogik ändern.",
+      "zitat": "Wir wollen die Bezeichnung „Heilerziehungspfleger:in in „Inklusionspädagogin“ ändern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "a15b324a11f508d4"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Pilotprojekt für einen überörtlichen Sozialhilfeträger und ein Tool zur Platzvergabe in der Eingliederungshilfe",
+      "zitat": "[Partei] fordert ein Pilotprojekt zur Schaffung eines überörtlichen Sozialhilfeträgers und eines Tools für Wohnheimplätze in der Eingliederungshilfe und Pflegeheimplätze sowie für Hilfen im häuslichen Bereich.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "0fc6cc99e6613590"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Bauten nach den Bauvorschriften anderer Länder oder Staaten genehmigen.",
+      "zitat": "Häuser und Planungen, die den Bauvorschriften anderer Bundesländer oder anderer mitteleuropäischer Länder entsprechen, sind auch in [Land] zu genehmigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "ab46ddb018fd04ae"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Abschaffung überflüssiger Bauvorschriften.",
+      "zitat": "Wir werden überflüssige Bauvorschriften abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "74bbbfe6a7f31e47"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Bürokratie für Menschen mit Behinderungen abbauen.",
+      "zitat": "Wir führen Träger- bzw. Flexibudgets ein und bauen Bürokratie für Menschen mit Behinderungen ab.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "d14483d0a5b59ebf"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "bund",
+      "beschreibung": "Der altersgerechte Umbau von Wohnungen soll vorrangig mit staatlichen Mitteln unterstützt werden.",
+      "zitat": "Der altersgerechte Umbau von Wohnungen durch kommunale und genossenschaftliche Wohnungsunternehmen ist vorrangig mit staatlichen Mitteln zu unterstützen",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "f660fc27ae3dd7af"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Erwerbsminderungsrente durchlässiger gestalten",
+      "zitat": "Die Erwerbsminderungsrente wollen wir durchlässiger gestalten und hierbei Fehlanreize beseitigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6607
+      ],
+      "pruefsumme": "3988cf99f8c685c7"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Bei Befreiungen vom Baurecht (Dispens) barrierefreien Wohnraum verbindlich einfordern.",
+      "zitat": "Überall dort, wo Bauherren Befreiungen vom Baurecht brauchen (Dispensverträge), fordern wir bezahlbaren und barrierefreien Wohnraum verbindlich ein.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "eac3cb1cb3ef1f49"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "KI-basierte Verwaltungssoftware nimmt Verwaltungsbeschäftigten Routineaufgaben ab, wegen Personalmangels.",
+      "zitat": "Aufgrund des absehbar nicht auflösbaren Personalmangels in der [Land] Verwaltung werden wir eine KI-basierte Verwaltungssoftware zur Anwendung bringen, die in einem ersten Schritt Vorschläge zur Auflösung von Gesetzeskonflikten erarbeitet und daraus resultierend die Verwaltungsmitarbeiterinnen und -mitarbeiter von Routineaufgaben befreit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "4672b16437f4eac4"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Anerkennung und Refinanzierung des Tarifvertrags für Assistenz im Arbeitgeber*innenmodell.",
+      "zitat": "Zudem setzen wir uns für die Anerkennung und Refinanzierung des Tarifvertrags für Assistenz im Arbeitgeber*innenmodell ein",
+      "ursachen_ids": [
+        6605
+      ],
+      "pruefsumme": "e2a5da05035c7c8a"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Aufnahme einer Arbeit auf dem allgemeinen Arbeitsmarkt verstärkt fördern",
+      "zitat": "Dazu werden wir die Aufnahme einer Arbeit auf dem allgemeinen Arbeitsmarkt verstärkt fördern.",
+      "ursachen_ids": [
+        6607
+      ],
+      "pruefsumme": "f33c3d2098ea176c"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Landesrahmenvertrag für Träger der Betreuung geistig beeinträchtigter Menschen, der Kosten einschließt und Bürokratie mindert.",
+      "zitat": "Einrichtungen bzw. Träger, welche mit geistig beeinträchtigten Menschen arbeiten, brauchen einen Landesrahmenvertrag […] Bürokratie bzw. Verwaltungsaufwand minimiert",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "767f67d78b1a4019"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "bund",
+      "beschreibung": "Gleichberechtigter Zugang von Menschen mit Behinderung zum ersten Arbeitsmarkt",
+      "zitat": "Wir wollen, dass Menschen mit Behinderung ihre Potenziale gleichberechtigt auch auf dem ersten Arbeitsmarkt einbringen und ihren Lebensunterhalt selbst verdienen können.",
+      "ursachen_ids": [
+        6607
+      ],
+      "pruefsumme": "0a5d6805de166d4a"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Gute Arbeitsbedingungen und Qualifizierung für Verwaltungsbeschäftigte",
+      "zitat": "Gute Arbeitsbedingungen und Qualifizierung für Verwaltungsbeschäftigte als Voraussetzung für bürgernahes Verwaltungshandeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "e6ef52cf58db1750"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Digitale Angebote des Landes barrierefrei und mehrsprachig gestalten",
+      "zitat": "Digitale Angebote des Landes werden wir barrierefrei und mehrsprachig gestalten, um allen Bevölkerungsgruppen den Zugang zu ermöglichen.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "d99a3a4f91c81055"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Inklusionsbetriebe sollen besser öffentlich finanziert werden, als Brücke in den allgemeinen Arbeitsmarkt.",
+      "zitat": "Inklusionsbetriebe besser fördern, denn diese leisten einen wesentlichen Beitrag zur Inklusion in den allgemeinen Arbeitsmarkt Sie brauchen eine bessere öffentliche Finanzierung",
+      "ursachen_ids": [
+        6607
+      ],
+      "pruefsumme": "f296db36f6bfd99c"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Digitale Lösungen von Verwaltung und Justiz sollen barrierefrei sein.",
+      "zitat": "Digitale Lösungen müssen barrierefrei, sicher und verständlich sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "a74ca432627ea977"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsvereinfachung und Entlastung durch künstliche Intelligenz bei standardisierten Aufgaben in Bezirken und nachgeordneten Bereichen",
+      "zitat": "Auch in den nachgeordneten Bereichen und den Bezirken setzen wir gezielt auf Verwaltungsvereinfachungen und Entlastung durch künstliche Intelligenz bei standardisierten Aufgaben, um Freiraum für wichtigere Aufgaben zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602,
+        6603
+      ],
+      "pruefsumme": "45d4c715dbab635f"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Rechtsanspruch auf digitale Verwaltungsleistungen und Once-only-Garantie.",
+      "zitat": "Bürgerinnen, Bürger und Unternehmen sollen künftig das Recht haben, dass alle Verwaltungsleistungen digital bereitgestellt und online abgewickelt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "f90d727c8b2c2419"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Vereinfachte Baustandards wie den Gebäudetyp E weiterentwickeln",
+      "zitat": "Vereinfachte Baustandards wie der Gebäudetyp E müssen weiterentwickelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "804ffc7120742d78"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Landeskompetenzzentrum Bedarfsermittlung mit Beirat gründen, das einheitliche Standards für die Eingliederungshilfe sicherstellt.",
+      "zitat": "Für eine barrierefreie Gesellschaft werden wir: […] ein „Landeskompetenzzentrum Bedarfsermittlung“ samt Beirat gründen, das die Schaffung einheitlicher Standards für die kommunale Eingliederungshilfe und gleiche Teilhabe für alle Menschen mit Behinderungen sicherstellt.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "071b0377d2860a0d"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Behördenmitarbeitende sollen Deutsche Gebärdensprache und Braille lernen können, um das Bundesteilhabegesetz umzusetzen.",
+      "zitat": "An der Fachhochschule für öffentliche Verwaltung zukünftigen Behördenmitarbeitenden die Möglichkeit geben, DGS und Braille zu erlernen, um die Anforderungen des BTHG für Anspruchsberechtigte, ohne Begleitung Beratung in Anspruch nehmen zu können, vollumfänglich umzusetzen.",
+      "ursachen_ids": [
+        6602
+      ],
+      "pruefsumme": "c282b5f79fc689e6"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Digitale Vermittlung im Kulturbereich barrierefrei fördern",
+      "zitat": "Die Digitalisierung des Kulturbereichs braucht eine eigenständige Strategie: Langzeitarchivierung, barrierefreie digitale Vermittlung und digitale Co-Creation müssen gefördert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "97f7551051986efb"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Effizientere Strukturen und mehr Datentransparenz in der Eingliederungshilfe, um Verwaltungsausgaben zu senken",
+      "zitat": "Wir wollen durch effizientere Strukturen und mehr Datentransparenz die Verwaltungsausgaben in der Eingliederungshilfe senken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "554246369063b9ea"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsleistungen und Beratungsangebote sollen grundsätzlich barrierefrei und inklusiv zugänglich sein.",
+      "zitat": "Verwaltungsleistungen und staatliche angebotene Beratungsangebote sollen grundsätzlich barrierefrei und inklusiv zugänglich sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "472a9d72666c5f07"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Bürokratie und Doppelprüfungen abbauen; Digitalisierungsfonds, der auch die Eingliederungshilfe einschließt.",
+      "zitat": "Bürokratie und Doppelprüfungen abbauen und gleichzeitig die Digitalisierung vorantreiben. Hierzu wollen wir einen Innovations- und Digitalisierungsfond auflegen, der auch die Pflege und Eingliederungshilfe einschließt.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "a274b5fd693505ec"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Alle Leistungen der Eingliederungshilfe wie aus einer Hand erbringen.",
+      "zitat": "Wir wollen, dass alle Leistungen der Eingliederungshilfe wie aus einer Hand geleistet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "f4a9ae6d1e2f1b06"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Teilhabefachdienste: Personal besser qualifizieren und die Dienste nach dem Prinzip One-Stop-Agency ausbauen.",
+      "zitat": "Gemeinsam mit den Bezirken soll der [Land] Zielvereinbarungen für die Teilhabefachdienste entwickeln, das Personal besser qualifizieren und die Dienste nach dem Prinzip einer „One-Stop-Agency“ ausbauen.",
+      "ursachen_ids": [
+        6602
+      ],
+      "pruefsumme": "5ddca39dc9fede16"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Modellprojekte der Sozialraumorientierten Eingliederungshilfe etablieren",
+      "zitat": "Dazu werden wir Modellprojekte der Sozialraumorientierten Eingliederungshilfe etablieren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "cf0bb48f0409c94c"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Mittelumschichtung, damit Werkstattbeschäftigte den Mindestlohn erhalten.",
+      "zitat": "Behinderten in Werkstätten möchten wir durch Mittelumschichtung den Erhalt des Mindestlohns […]",
+      "ursachen_ids": [
+        6606
+      ],
+      "pruefsumme": "2ca7c402636dbb5f"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Wohnberatung für ältere Menschen zu Maßnahmen der Barrierereduzierung im Bestand.",
+      "zitat": "Dies betrifft vor allem ältere Menschen – ihnen soll im Rahmen einer sozial-ökologischen Wohnberatung Unterstützung angeboten werden bei Maßnahmen zur Barrierereduzierung.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "7b04bd24f47b7ac3"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Verwaltung proaktiv machen und Daten nur einmal erfassen (Once-Only).",
+      "zitat": "Daten sollen nur einmal erfasst und bedarfsgerecht weitergegeben werden – nach dem Once-Only-Prinzip.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "86cfe31fa600c93e"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Strukturen der Eingliederungshilfe überarbeiten.",
+      "zitat": "Die Strukturen der Eingliederungshilfe in [Land] müssen überarbeitet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "3ca216b34de59790"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "bund",
+      "beschreibung": "Anbieter öffentlich zugänglicher Angebote zur Barrierefreiheit verpflichten, mit Barrierefreiheitstool unterstützen",
+      "zitat": "Auch Anbieter*innen öffentlich zugänglicher Angebote und Dienstleistungen müssen konsequent Vorkehrungen zur Barrierefreiheit treffen, wobei wir sie mit einer Überforderungsklausel schützen und sie mit einem […] digitalen Barrierefreiheitstool unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "26539854d3ee15b9"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsverfahren digitalisieren und eine Genehmigungsfiktion einführen.",
+      "zitat": "Wir digitalisieren Genehmigungs- und Vergabeverfahren vollständig, führen eine Genehmigungsfiktion ein und setzen bei Kontrollen stärker auf Stichproben statt auf Verwendungsnachweisprüfung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "c452d3bb0946080b"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Unterstützungsleistungen unabhängig von Einkommen und Vermögen einfach und schnell bereitstellen",
+      "zitat": "Unter[…]stützungsleistungen müssen unabhängig von Einkommen und Vermögen einfach und schnell zur Verfügung gestellt werden.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "2b980e58969d48bb"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Kürzere behördliche Entscheidungszeiten bei Mietschuldenübernahmen",
+      "zitat": "Deshalb wollen wir Schuldner- und Sozialberatungen ausbauen, Prävention ermöglichen, behördliche Entscheidungszeiten bei Mietschuldenübernahmen verkürzen […].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "ac0eb83668d9c5a0"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsangebote technisch barrierefrei programmieren (Navigation, Formulare, verständliche Sprache, Screenreader)",
+      "zitat": "Verwaltungsangebote müssen als eine zentrale Anforderung technisch barrierefrei programmiert werden: Dazu gehören klare Navigations- und Formularstrukturen, verständliche Sprache und alternative Darstellungen von Inhalten z. B. für Screenreader.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "1e2fc8b8d5576676"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Büro für Leichte Sprache als Service für die gesamte Landesverwaltung einrichten.",
+      "zitat": "Wir wollen ein Büro für Leichte Sprache in dem für Inklusion zuständigen Ministerium etablieren, das als Service für die gesamte Landesregierung /Landesverwaltung zur Verfügung steht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "6f2eccd71bfd56b7"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Schaffung barrierefreier Wohnungen im Neubau und im Bestand erleichtern",
+      "zitat": "Selbstbestimmung im Alter setzt zudem komfortable und barrierefreie Wohnbedingungen voraus. Deshalb wollen wir deren Schaffung erleichtern, sowohl im Neubau als auch im Bestand.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "2096f8db173cf2c4"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Teilhabegesellschaft gründen, die Leistungen rekommunalisiert.",
+      "zitat": "Deshalb gründen wir eine landeseigene Teilhabegesellschaft. Sie arbeitet als Inklusionsbetrieb und rekommunalisiert Leistungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "6afd9cbef064518d"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Aufzugsprogramm zu einem Programm für barrierefreien Umbau und energetische Sanierung ausbauen und aufstocken.",
+      "zitat": "Wir wollen: […] das Aufzugsprogramm in ein umfassendes Programm zum barrierefreien Umbau und energetischen Sanierung umwandeln und aufstocken.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "0ecc57cecc186385"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Koordinations- und Beratungsstellen für Schwerbehinderte in allen Bezirken einrichten",
+      "zitat": "In allen [Land] Bezirken soll es Koordinations- und Beratungsstellen für Schwerbehinderte und von Behinderung Bedrohte geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "a87096fa2c3711b6"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für den Umbau von Büros in Wohnraum, mit barrierefreien, kleinen und bezahlbaren Wohnungen im Bestand.",
+      "zitat": "Wir werden den Umbau von Büros in Wohnraum durch ein Förderprogramm ankurbeln. Dazu gehört […] die Schaffung barrierefreier, bezahlbarer, kleiner Wohnungen innerhalb bestehender Siedlungen und Quartiere, um altersgerechte Alternativen im Kiez zu ermöglichen.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "1975886d8ea03070"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Alle Kitas mit heil-, sozial- und inklusionspädagogischen Fachkräften ausstatten",
+      "zitat": "Hierfür braucht es ausreichend barrierefreie Kitaplätze in Wohnortnähe, eine Anerkennung individueller Förderbedarfe jenseits starrer Förderkategorien sowie die konsequente Ausstattung aller Kitas mit heil-, sozial- und inklusionspädagogischen Fachkräften.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "bc3e5f7b9bf359a7"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Genehmigungsfiktion einführen: Überschreitet eine Behörde die Entscheidungsfrist, gilt der Antrag als genehmigt.",
+      "zitat": "Wir führen eine Genehmigungsfiktion ein: Wenn eine Behörde die vorgeschriebene Entscheidungsfrist überschreitet, gilt der Antrag automatisch als genehmigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "9dab513733cf4350"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Standardisiertes [Land] Mehrfamilienhaus mit barrierearmer Ausgestaltung, auf kostengünstige Bauweise ausgerichtet",
+      "zitat": "Es verbindet wirtschaftliche Bauweise mit praxisgerechten Standards, etwa durch ein energetisches Niveau auf Basis EH 55 und eine barrierearme Ausgestaltung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "371cb6294870f64e"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Umbau von Bestandsgebäuden und Neubau für Seniorenwohnformen in zentralen Ortslagen fördern.",
+      "zitat": "Wir fördern bezahlbares Wohnen, indem wir: […] den Umbau von Bestandsgebäuden und den Neubau für innovative Seniorenwohnformen in zentralen Ortslagen fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "c9395c3a5f0e5578"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Barrierefreie, klimaangepasste Pflegeeinrichtungen fördern.",
+      "zitat": "Mobile Pflegedienste sollen klimafreundlich umgestellt und barrierefreie, klimaangepasste Pflegeeinrichtungen gefördert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "e6186d2929febf06"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Barrierefreiheit als Vergabekriterium für öffentliche Investitionen einführen.",
+      "zitat": "Barrierefreiheit als Vergabekriterium für öffentliche Investitionen einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "7c09de1b5d302827"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Staatliche Verwaltungsangebote in einer Deutschland-App barrierefrei zur Verfügung stellen",
+      "zitat": "Darin sollen schrittweise alle staatlichen Verwaltungsangebote und Leistungen sicher, unkompliziert, barrierefrei und anwendungsfreundlich zur Verfügung stehen.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "2804e4a7c5332b26"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Förderung barrierefreier Umbauten und Neubauten von Mietwohnungen, mehr rollstuhlgerechter Wohnraum",
+      "zitat": "Förderung des barrierefreien Umbaus von Mietwohnungen und des barrierefreien Wohnungsneubaus, insbesondere durch Wohnungsbauunternehmen der öffentlichen Hand.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "ff3bc40b8f349831"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "bund",
+      "beschreibung": "Antragsverfahren vereinfachen und Leistungen aufeinander abstimmen, damit niemand von Stelle zu Stelle verwiesen wird",
+      "zitat": "Indem wir Antragsverfahren vereinfachen, Leistungen zusammenfassen und aufeinander abstimmen, wollen wir verhindern, dass man von einer Stelle zur nächsten verwiesen wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603,
+        6604
+      ],
+      "pruefsumme": "9bff066bf9a7add9"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Barrierefreiheit als verbindliches Vergabekriterium verankern; ab 2028 nur vollständig barrierefreie Landessoftware zulassen.",
+      "zitat": "Für eine Digitalisierung, von der alle etwas haben, wollen wir: […] Barrierefreiheit als verbindliches Kriterium bei allen Vergaben verankern, Fortschritte regelmäßig überprüfen und transparent machen sowie ab 2028 ausschließlich vollständig barrierefreie Neu- und Weiterentwicklungen von Landessoftware zulassen.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "eb2f7f3a7c19a958"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Bau und Sanierung barrierefreier Wohnheime über das Programm 'Junges Wohnen' verstetigen und fördern",
+      "zitat": "Für mehr bezahlbaren, inklusiven und barrierefreien Wohnraum möchten wir den Bau sowie die Sanierung von Wohnheimen über das von uns in der laufenden Wahlperiode aufgelegte Programm „Junges Wohnen“ verstetigen und weiter fördern.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "92997df279d2ffa2"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Barrierefreiheit in die Aus- und Weiterbildung planender Berufe aufnehmen.",
+      "zitat": "Barrierefreiheit verbindlich in die Aus- und Weiterbildung planender Berufe aufnehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "4a301761f2ce96f0"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Standards für die digitale Barrierefreiheit in der Verwaltung setzen.",
+      "zitat": "Wir wollen das Digitalgesetz für [Land] vollenden. Damit schaffen wir die Grundlage für die weitere Digitalisierung der [Land] Verwaltung. Dabei setzen wir auf verbindliche Standards für die digitale Barrierefreiheit […]",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "f25df016bab3ded5"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Aufgabenkritik in allen Ministerien und nachgeordneten Behörden, mit Abbau freiwerdender Verwaltungsstellen.",
+      "zitat": "Wir werden eine umfassende Aufgabenkritik in allen Ministerien und nachgeordneten Behörden durchführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "cbb950fd39e7ff40"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Bauen mit vereinfachten technischen Standards erleichtern.",
+      "zitat": "Um Baukosten zu senken, wollen wir: […] das Bauen mit vereinfachten technischen Standards erleichtern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "83f295ce0f2764c1"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Umfassende Fachkräfteoffensive für Heilerziehungspflege, um die Ausbildung strukturell aufzuwerten.",
+      "zitat": "Wir setzen uns […] für eine umfassende Fachkräfteoffensive für Heilerziehungspflegerinnen und Heilerziehungspfleger ein, um die Ausbildung in der Heilerziehungspflege strukturell aufzuwerten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "ab33558555ab3561"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Einsatz der Integrationshilfen an Schulen neu strukturieren",
+      "zitat": "Der Einsatz der Integrationshilfen ist neu zu strukturieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "32b995db851637d5"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Ausbau von Angeboten für Menschen mit komplexem Unterstützungsbedarf, auch spezialisierte Wohnformen",
+      "zitat": "Ausbau von Angeboten für Menschen mit komplexem Unterstützungsbedarf, einschließlich spezialisierter Wohnformen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "60b1e05bda436aa8"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Fachkraftquote in der Pflege flexibel an die Bedingungen anpassen",
+      "zitat": "Wir werden: […] die Fachkraftquote in der Pflege an die aktuellen Bedingungen und Herausforderungen flexibel anpassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "1742fb68996bc84d"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Kommunale inklusive Wohnangebote und Mehrgenerationenhäuser fördern.",
+      "zitat": "Kommunale inklusive Wohnangebote und Mehrgenerationenhäuser fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "dfe53bc8f0d849d5"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Förderung von Bau und Sanierung barrierefreier, bezahlbarer Wohnungen im ländlichen Raum",
+      "zitat": "Wir werden auch weiterhin gezielt den Bau und die Sanierung bezahlbarer, barrierefreier Wohnungen im ländlichen Raum fördern.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "cd6f45eddaf30677"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Rechtsanspruch auf digitale, barrierefreie Verwaltungsleistungen mit Alternative ohne digitalen Zugang",
+      "zitat": "Wir werden: einen Rechtsanspruch auf digitale, barrierefreie Verwaltungsleistungen einführen – mit gleichwertiger Alternative für Menschen ohne digitalen Zugang.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "21a8c5defcdf3fad"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "bund",
+      "beschreibung": "Einheitliche Gesamtzuständigkeit: integrierte Leistungsplanung einführen, damit es für Betroffene keine Rolle spielt, wie viele Leistungsträger zuständig sind.",
+      "zitat": "Leistungen aus einer Hand. Unser Ziel ist es, eine integrierte Leistungsplanung einzuführen. Für den Bürger soll es keine Rolle mehr spielen, wie viele Sozialleistungsträger gerade für ihn zuständig sind.",
+      "ursachen_ids": [
+        6604
+      ],
+      "pruefsumme": "6f2fe449728ce778"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Senioren stärker in die Entwicklung digitaler Angebote einbeziehen, um diese barrierefrei zu gestalten",
+      "zitat": "Darüber hinaus werden wir Senioren stärker in die Entwicklung digitaler Angebote einbeziehen, um diese barrierefrei zu gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "ebb4d6d1e4546814"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Kommunen bei Leistungen nach dem Bundesteilhabegesetz vollständig refinanzieren",
+      "zitat": "Wir werden: die Kommunen bei den Leistungen nach dem Bundesteilhabegesetz vollständig und verlässlich refinanzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "b51e8fd6aaab5fa9"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Regelung zur Vorabbewilligung mit Antragstellung bei Hilfe zur Pflege",
+      "zitat": "Erforderlich ist die Einführung einer Regelung zur Vorabbewilligung mit Antragstellung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "bac55d3e837f0a37"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Strategie für barrierefreie digitale Teilhabe entwickeln.",
+      "zitat": "Wir wollen: die Entwicklung einer Strategie für barrierefreie digitale Teilhabe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "0d0f226eeb0ce0a8"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Digitale Angebote des Landes durchgehend barrierefrei gestalten.",
+      "zitat": "Wir werden dafür Sorge tragen, dass digitale Angebote des Landes durchgehend barrierefrei gestaltet werden.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "f645fbd09623698f"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung von Verwaltungsdienstleistungen barrierefrei umsetzen, soweit sinnvoll.",
+      "zitat": "Die Digitalisierung von Verwaltungsdienstleistungen ist, soweit sinnvoll, barrierefrei umzusetzen.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "871f7c3924d93432"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Rückbauverpflichtung nach einem Auszug abschaffen, damit altersgerechte Umbauten erhalten bleiben.",
+      "zitat": "Deshalb machen wir die Beratung zur altersgerechten Wohnraumanpassung bekannter […] und schaffen die Rückbauverpflichtung nach einem Auszug ab.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "1820e8b0afde8480"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Hilfestellungen in Leichter Sprache für den Umgang mit Behörden anbieten.",
+      "zitat": "Für eine barrierefreie Gesellschaft werden wir: […] für den Umgang mit Behörden Hilfestellungen in leichter Sprache anbieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "839c1a012733115b"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Aufzugsprogramm reaktivieren, um barrierefreies Wohnen zu sichern.",
+      "zitat": "Wir wollen Durchmischung fördern, Tauschprogramme unterstützen und Gentrifizierung entgegenwirken, um Wohnraum für Familien, barrierefreies Wohnen und Senior*innen zu sichern. Hierzu gehört auch die Reaktivierung des Aufzugsprogramms.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "7ee0883fbe9741cc"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "bund",
+      "beschreibung": "Häusliche Betreuung durch Angehörige besser honorieren und bürokratische Auflagen abschaffen.",
+      "zitat": "Die häusliche Betreuung Behinderter durch Angehörige wollen wir besser honorieren und bürokratische Auflagen abschaffen, wie zum Beispiel die eingeschränkte Nutzung des Behinderten-PKW durch pflegende Angehörige.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "61663aeaa0105e58"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Digitale Verwaltungsprozesse von Bürgerportalen bis zur Automatisierung standardisierter Verfahren verpflichtend einführen.",
+      "zitat": "[…] von Bürgerportalen bis zur Automatisierung standardisierter Verfahren – werden verpflichtend eingeführt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "c77a4697e063d1df"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Bildungssystem inklusiv ausgestalten, Kosten für notwendige Unterstützung übernehmen",
+      "zitat": "Das Bildungssystem ist von Anfang an inklusiv auszugestalten. Die Kosten für dafür notwendige Unterstützung müssen übernommen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6604
+      ],
+      "pruefsumme": "1c327839819754b9"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter personell und finanziell besser ausstatten.",
+      "zitat": "Die Jobcenter müssen personell und finanziell besser ausgestattet werden, um eine effektive Beratung und Unterstützung sicherzustellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "217bd3eeeb619137"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Ausstellung des Schwerbehindertenausweises vereinfachen und beschleunigen.",
+      "zitat": "Die Ausstellung des Schwerbehindertenausweises wollen wir vereinfachen und beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "3a79ba163bb83345"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Wohnungstausch: bisherige Wohnungen gegen kleinere, barrierefreie Modelle tauschen.",
+      "zitat": "Wir wollen: […] Wohnungstausch (aktuelle Wohnungen gegen kleinere, barrierefreie Modelle tauschen).",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "178a3bcbac2b8c25"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Förderung barrierefreier und altersgerechter Wohnungen.",
+      "zitat": "Barrierefreie und altersgerechte Wohnungen […] werden wir selbstverständlich fördern.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "407ba86d48eb2c3a"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Projekte in Modulbauweise und nach dem Standard Gebäudetyp E anschieben.",
+      "zitat": "Zudem werden wir verstärkt Projekte in Modulbauweise und nach dem neuen Standard „Gebäudetyp E” anschieben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "c09ef39106759455"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Ausgleichsabgabe für Assistenz, Qualifizierung und barrierefreie Arbeitsplätze einsetzen",
+      "zitat": "Wir werden nicht dulden, dass die Ausgleichsabgabe von öffentlichen Arbeitgebern in [Land] länger als bequemer Ersatz für echte Inklusion genutzt wird. Stattdessen soll sie gezielt für barrierefreie Arbeitsplätze, Qualifizierung und Assistenz eingesetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "61fd7839e402707a"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "bund",
+      "beschreibung": "Persönliches Budget als Instrument der Selbstbestimmung stärken",
+      "zitat": "Wir stärken das persönliche Budget als wichtiges Instrument der Selbstbestimmung.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "f8b23223257256c2"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Digitale Bestellung beim Schulessen barrierefrei gestalten",
+      "zitat": "Die Essensausgabe sowie die digitale Bestellung muss barrierefrei gestaltet sein, sodass tatsächlich alle Kinder, die das wünschen, eine qualitativ hochwertige warme Mahlzeit erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "f3676c43992c507b"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "bund",
+      "beschreibung": "Passgenaue Impulse für den inklusiven Arbeitsmarkt: Vermittlung auf den ersten Arbeitsmarkt stärken, Inklusionsbetriebe und Werkstätten stärken.",
+      "zitat": "Wir erleichtern Menschen mit Behinderungen den Zugang zu Ausbildung und Arbeit mit passgenauen Impulsen für einen inklusiven Arbeitsmarkt. Dafür stärken wir sowohl die Vermittlung auf den ersten Arbeitsmarkt als auch Inklusionsbetriebe und Werkstätten.",
+      "ursachen_ids": [
+        6607
+      ],
+      "ursachen_offen": [
+        6606
+      ],
+      "pruefsumme": "f52181b6407eb71d"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "bund",
+      "beschreibung": "Einkommen der Beschäftigten in Werkstätten für behinderte Menschen verbessern",
+      "zitat": "Dabei werden wir auch die Einkommenssituation der Werkstattbeschäftigten verbessern.",
+      "ursachen_ids": [
+        6606
+      ],
+      "pruefsumme": "4005f115c9b27a34"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Landesverwaltung nach einer Aufgabenkritik verschlanken und vereinbarte Personalziele umsetzen.",
+      "zitat": "[Partei] wird zur Umsetzung vereinbarter Personalziele und für eine Verschlankung der Landesverwaltung nach einer vorgelagerten Aufgabenkritik eine tiefgreifende Verwaltungsreform.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "f9a10f45b1afc2ac"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "land",
+      "beschreibung": "Feste Entscheidungsfristen mit Genehmigungsfiktion für Anträge bei den Ämtern",
+      "zitat": "Wir werden: […] die Bearbeitung der Anträge beschleunigen, indem langsames Handeln Konsequenzen hat: Bürgerinnen und Bürger sind an Fristen gebunden, deren Nichteinhaltung Konsequenzen haben. Gleiches muss auch für unsere Ämter gelten. Alle geeigneten Verfahren wollen wir durch sogenannte Genehmigungsfiktionen beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "94d7c903743b7b1b"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Der soziale Wohnungsbau wird gestärkt, insbesondere für altersgerechte und barrierefreie Wohnungen.",
+      "zitat": "Der soziale Wohnungsbau wird gestärkt, insbesondere für altersgerechte und barrierefreie Wohnungen, Wohnraum für Familien in Oberzentren sowie junges Wohnen für Studierende und Auszubildende.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "d8eb580960f72c0c"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "Arbeitsbedingungen für Beschäftigte in den Gesundheits- und sozialen Diensten deutlich verbessern.",
+      "zitat": "Wir stellen die kinder- und patientenorientierte Arbeit in den Mittelpunkt und wollen die Arbeitsbedingungen für alle Beschäftigten in den Gesundheits- und sozialen Diensten deutlich verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "4fec21689f051fd3"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Kontaktstelle für Barrierefreiheit zu einem Kompetenzzentrum Barrierefreiheit weiterentwickeln.",
+      "zitat": "Die derzeit beim Bürgerbeauftragten angesiedelte Kontaktstelle für Barrierefreiheit zu einem „Kompetenzzentrum Barrierefreiheit“ weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "c4a135890d508b8f"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "bund",
+      "beschreibung": "Eine Quote für altersgerechte und barrierefreie Wohnungsangebote soll eingeführt werden.",
+      "zitat": "Wir wollen eine Quote für altersgerechte und barrierefreie Wohnungsangebote",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "51fca0e3c39389d5"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "bund",
+      "beschreibung": "Hürden bei Eintritt und Rückkehr ins Berufsleben sowie bei der Qualifizierung beseitigen",
+      "zitat": "Hürden bei Eintritt und Rückkehr ins Berufsleben sowie bei der Qualifizierung beseitigen wir.",
+      "ursachen_ids": [
+        6607
+      ],
+      "pruefsumme": "7898588995d98211"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung der Ämter für Soziales, um Verfahren zu beschleunigen und den Zugang zu Leistungen zu verbessern",
+      "zitat": "Wir werden die Digitalisierung der Ämter für Soziales konsequent vorantreiben, um Abläufe zu vereinfachen, Verfahren zu beschleunigen und den Zugang zu Leistungen deutlich zu verbessern.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "8d30742ba7fdb1c0"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Jobcenter und Sozialämter stärken, damit sie überhöhte Mieten bei den Kosten der Unterkunft kontrollieren können.",
+      "zitat": "Wir stärken die Jobcenter bzw. Sozialämter, damit sie überhöhte Mieten bei den Kosten der Unterkunft kontrollieren und ahnden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "aeb7e3844aabf81f"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Attraktive Arbeit im öffentlichen Dienst: transparente Einstellungsverfahren und moderne Arbeitsbedingungen.",
+      "zitat": "Wir sorgen für transparente, diskriminierungsfreie Einstellungsverfahren und moderne Arbeitsbedingungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "d98730e77a4fba9a"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Digitale Angebote für alle zugänglich machen: Anwendungen müssen verbindliche Barrierefreiheitsstandards erfüllen und mit unterschiedlichen Nutzergruppen getestet werden.",
+      "zitat": "Für eine Digitalisierung, von der alle etwas haben, wollen wir: […] sicherstellen, dass digitale Angebote für alle Menschen unabhängig von Behinderung und Alter zugänglich sind, indem Anwendungen verbindliche Barrierefreiheitsstandards erfüllen und unter Einbeziehung unterschiedlicher Nutzergruppen entwickelt und getestet werden.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "411325bdcbb97e90"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "land",
+      "beschreibung": "Ausbau von betreutem Wohnen zur Sicherung des Wohnens",
+      "zitat": "Wohnen, Teilhabe und Arbeit sollen durch den Ausbau von betreutem Wohnen und psychiatrischer Einzelfallhilfe gesichert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "91349b2c88177444"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung der Sozial-, Jugend- und Wohnungsämter, um Anträge zu erleichtern und Wartezeiten zu verkürzen.",
+      "zitat": "Dafür treiben wir die Digitalisierung der Sozial-, Jugend- und Wohnungsämter voran. Digitale Prozesse sollen Anträge erleichtern, Wartezeiten verkürzen und Bürokratie abbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "6bbe95197187d0eb"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "bund",
+      "beschreibung": "Ausbau inklusiver Wohnformen vorantreiben und fördern",
+      "zitat": "Wir wollen den Ausbau inklusiver Wohnformen vorantreiben und fördern und die Beratung dazu verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "b1e33ab78b58076c"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Wohnungsbaugesellschaften und Genossenschaften schaffen gezielt barrierefreie, bezahlbare Wohnangebote, auch für Menschen mit Behinderungen.",
+      "zitat": "Gemeinsam mit landeseigenen Wohnungsbaugesellschaften und Genossenschaften schaffen wir gezielt barrierefreie bezahlbare Wohnangebote für Alleinerziehende, Menschen mit Behinderungen und auch für Wohngemeinschaften […] inklusive und generationenübergreifende Wohngruppen für Menschen mit und ohne Behinderungen.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "4385157c53254389"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "land",
+      "beschreibung": "Träger- bzw. Flexibudgets für Menschen mit Behinderungen einführen (Teilhabe über Budget statt Einzelverfahren).",
+      "zitat": "Mit einem Fonds Soziales [Land] stärken wir Teilhabe. Wir führen Träger- bzw. Flexibudgets ein.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "710abda0bdd1b4a9"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Verkürzung von Genehmigungs- und Entscheidungszeiten in der Verwaltung durch Genehmigungsfiktionen",
+      "zitat": "Verfahren werden wir straffen, digitalisieren und deutlich beschleunigen. Genehmigungs- und Entscheidungszeiten in der [Land] Verwaltung werden wir spürbar verkürzen, unter anderem durch die konsequente Nutzung von Genehmigungsfiktionen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "6daf83fa950425d0"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Faire, verlässliche Vergütungsvereinbarungen zwischen Leistungsträgern und Leistungserbringern",
+      "zitat": "Faire und verlässliche Leistungs- und Vergütungsvereinbarungen zwischen Leistungsträgern und Leistungserbringern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "cb87cd8cb4fe2e2b"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "bund",
+      "beschreibung": "Überzogene Bau-Auflagen abbauen und Mindeststandards reduzieren; Gebäudetyp E als Vorbild für Erleichterungen auch in den Landesbauordnungen.",
+      "zitat": "Wir werden überzogene Bau-Auflagen abbauen und auf sinnvolle Mindeststandards bei Gebäudeenergie, Brand- und Gesundheitsschutz sowie Statik reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "674364ca7d5b2b81"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "land",
+      "beschreibung": "Landesweite Datenbank für barrierefreie, bezahlbare Wohnungen aufbauen, um sie besser zu vermitteln.",
+      "zitat": "Barrierefreier Wohnraum ist bislang zu knapp und oft teuer. Deshalb fordern wir den weiteren Ausbau und die bessere Vermittlung barrierefreier, bezahlbarer Wohnungen durch den Aufbau einer landesweiten Datenbank.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "1d91e1e3947c483c"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "Energetische Baustandards bei der Gebäudedämmung zurücksetzen.",
+      "zitat": "Darüber hinaus werden wir uns dafür einsetzen, die aktuellen energetischen Baustandards bei der Gebäudedämmung auf das Niveau der frühen 2000er-Jahre zurückzusetzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "a830d9f50c55aeb9"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "land",
+      "beschreibung": "Anteil barrierefreier und barrierearmer Wohnungen durch eine Investitionsoffensive für gemeinwohlorientierten Wohnungsbau ausbauen, der von Beginn an barrierefrei baut",
+      "zitat": "Deshalb wollen wir den Anteil barrierefreier und barrierearmer Wohnungen in [Land] deutlich ausbauen. Dazu setzen wir auf eine Investitionsoffensive für sozialen und gemeinwohlorientierten Wohnungsbau, der von Beginn an barrierefreie und inklusive Wohnangebote schafft.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "acbd46950f150efd"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "bund",
+      "beschreibung": "Werkstättensystem schrittweise zu Inklusionsunternehmen mit mindestens Mindestlohn und Rentenansprüchen weiterentwickeln",
+      "zitat": "Das heutige ausgrenzende Werkstättensystem wollen wir schrittweise in Richtung Inklusionsunternehmen weiterentwickeln, in denen Menschen mit und ohne Behinderung gemeinsam arbeiten, mindestens nach Mindestlohn entlohnt werden und existenzsichernde Rentenansprüche erwerben können.",
+      "ursachen_ids": [
+        6606
+      ],
+      "pruefsumme": "f4a42ed478aa43d6"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Freie Wohlfahrtsträger unterstützen, transparente Finanzierung und faire Entlohnung der Beschäftigten schaffen.",
+      "zitat": "Freie Wohlfahrtsträger unterstützen, transparente Finanzierung und faire Entlohnung von Beschäftigten schaffen.",
+      "ursachen_ids": [
+        6605
+      ],
+      "pruefsumme": "29443aa55b9a701d"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Aufzugsprogramm der Investitionsbank fortführen und Anreize für barrierereduzierte Wohnungen schaffen.",
+      "zitat": "Zudem soll das Aufzugsprogramm der Investitionsbank fortgeführt werden. Überdies sollen weitere Anreize zur Herstellung von barrierereduziertem/-freien Wohnungen geschaffen werden.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "43deb4adee0b8b06"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Barrierefreien, bezahlbaren Wohnraum für Studierende ausbauen und die Quote an Studierendenwohnungen verdoppeln.",
+      "zitat": "Bezahlbaren und barrierefreien Wohnraum für Studierende bauen wir aus und verdoppeln die Quote an Studierendenwohnungen.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "8de49be6218b7d7b"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn auch in Werkstätten für Menschen mit Behinderung, mit unverzüglicher Umsetzung der EU-Richtlinie.",
+      "zitat": "Mindestlohn auch in den Werkstätten: Die Europäische Mindestlohnrichtlinie schreibt vor, dass auch in Werkstätten für Menschen mit Behinderung der Mindestlohn gezahlt werden muss Auch in Deutschland muss diese Richtlinie unverzüglich umgesetzt werden!",
+      "ursachen_ids": [
+        6606
+      ],
+      "pruefsumme": "7ef45a24fc31f3b5"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für Barrierefreiheit in Frauenhäusern, damit Frauen und Mädchen mit Behinderung Zugang finden.",
+      "zitat": "Mit einem gezielten Förderprogramm wollen wir Maßnahmen zur Barrierefreiheit in Frauenhäusern voranbringen […] und so den Zugang für Frauen und Mädchen mit Behinderung verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "4839d696b25658a2"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "bund",
+      "beschreibung": "Barrierefreiheit im Analogen wie im Digitalen in nationales Recht umsetzen und durchsetzbar machen",
+      "zitat": "Barrierefreiheit soll endlich in allen Bereichen, im Analogen wie im Digitalen, in nationales Recht umgesetzt sowie einfacher und tatsächlich durchsetzbar werden.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "7524b66c182fdc0f"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsfiktion, damit Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "zitat": "Mit einer Genehmigungsfiktion sorgen wir dafür, dass Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "0c3167201d6ee874"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "land",
+      "beschreibung": "Verwaltung-Nachwuchs gewinnen: Ausbildungsbetriebe ansprechen, duale Studiengänge und Quereinstieg ausbauen",
+      "zitat": "Die Verwaltung leidet unter Fachkräftemangel. Um diesen zu beheben, soll die öffentliche Hand verstärkt an alle relevanten Ausbildungsbetriebe herantreten, um geeignete Bewerber zu finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "a41914d06b98dce3"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Sozialen und barrierefreien Wohnungsbau stärken, mit höheren Sozialwohnungsquoten und Förderung von Genossenschaften.",
+      "zitat": "Parallel dazu stärken wir den sozialen und barrierefreien Wohnungsbau mit höheren Sozialwohnungsquoten, der Entfristung der Sozialbindung und gezielter Förderung von Genossenschaften und anderen sozial-innovativen Wohnformen.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "c0f7b2c411eb1904"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Arbeitsbedingungen und Bezahlung in Wohnheimen für behinderte Menschen so gestalten, dass der Beruf attraktiv wird",
+      "zitat": "In Pflegeheimen wie auch in Wohnheimen für behinderte Menschen sind die Arbeitsbedingungen und die Bezahlung so zu gestalten, dass diese Tätigkeit auch für junge Menschen attraktiv wird.",
+      "ursachen_ids": [
+        6605
+      ],
+      "pruefsumme": "fd6b93255942cb04"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "land",
+      "beschreibung": "Pflegediensten innerhalb eines Monats eine Zu- oder Absage zur Kostenübernahme geben; Sozialämter dafür ertüchtigen.",
+      "zitat": "Pflegediensten ist zukünftig spätestens innerhalb eines Monats nach Beantragung einer Hilfe zur Pflege bei den Sozialämtern für Anspruchsberechtigte eine Zu- oder Absage der Kostenübernahme zu übermitteln. Die Sozialämter sind dafür zu ertüchtigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602,
+        6603
+      ],
+      "pruefsumme": "350bf85a448947e7"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Zentrale Stelle zur Vermittlung von barrierefreiem Wohnraum schaffen",
+      "zitat": "Wir wollen eine zentrale Stelle zur Vermittlung von barrierefreiem Wohnraum schaffen, damit der bestehende barrierefreie Wohnraum an die Menschen vermittelt wird, die auch tatsächlich einen Bedarf haben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "db38d7adf15072c5"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "bund",
+      "beschreibung": "Sicherstellen, dass digitale Angebote für ältere Menschen barrierefrei zugänglich sind",
+      "zitat": "Damit auch ältere Menschen die vielfältigen Möglichkeiten der digitalen Welt nutzen können, […] stellen sicher, dass digitale Angebote barrierefrei zugänglich sind.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "01550c80a2129218"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "land",
+      "beschreibung": "In Frauenhäusern und Schutzwohnungen barrierefreie Plätze vorhalten.",
+      "zitat": "Frauenhäuser und Schutzwohnungen sollen barrierefreie Plätze vorhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "8e728339ac2bc5cc"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsdigitalisierung nach dem Once-Only-Prinzip",
+      "zitat": "Verwaltungsdigitalisierung nach dem Once-Only-Prinzip: Daten nur einmal angeben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "6c878218ffc50e18"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "land",
+      "beschreibung": "Sozialbehörden personell stärken, um Bearbeitungszeiten zu verkürzen",
+      "zitat": "Bearbeitungszeiten verkürzen und Sozialbehörden personell stärken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "00f95c419cae61ae"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Innovative Ansätze wie Ambient Assisted Living unterstützen, die mit alltagsnaher Technik mehr Sicherheit und Komfort im eigenen Zuhause bieten",
+      "zitat": "Zugleich unterstützen wir innovative Ansätze wie Ambient Assisted Living (AAL), die mithilfe alltagsnaher Technik – etwa über mobile Endgeräte – mehr Sicherheit und Komfort im eigenen Zuhause ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "4b7951eadc1ed568"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "bund",
+      "beschreibung": "Modellprojekte zur beruflichen Integration in den Bundesverwaltungen",
+      "zitat": "Zusätzlich setzen wir uns dafür ein, dass in den Bundesverwaltungen Modellprojekte für die berufliche Integration von Menschen mit Behinderungen über die gesetzlichen Vorgaben hinaus geschaffen werden.",
+      "ursachen_ids": [
+        6607
+      ],
+      "pruefsumme": "760b91fe6442d735"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Regelungen für Umbauten, Aufstockungen und Nebenanlagen vereinfachen; Landesbauordnung stärker an Bürgerbedürfnisse ausrichten",
+      "zitat": "Zudem werden wir Regelungen für Umbauten, Aufstockungen und bauliche Nebenanlagen vereinfachen und die Landesbauordnung weiter an den Bedürfnissen unserer Bürgerinnen und Bürger und Unternehmen ausrichten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "4936755543581984"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "land",
+      "beschreibung": "Bei Neubauten und grundlegenden Sanierungen mehr rollstuhlgeeignete Wohnungen als vorgeschrieben errichten.",
+      "zitat": "Wir werden bei der Wohnungsvergabe vulnerable und einkommensarme Gruppen besser berücksichtigen, indem wir unter anderem […] und erwarten, dass bei Neubauten und grundlegenden Sanierungen mehr für Rollstuhlnutzer*innen geeignete Wohnungen errichtet werden als vorgeschrieben.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "95c9a48549731ef9"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "bund",
+      "beschreibung": "Rechtliche Grundlage für eine verbesserte Kooperationsstruktur für Schule, Jugendhilfe und Eingliederungshilfe schaffen.",
+      "zitat": "Zusammenarbeit klar strukturieren. Wir schaffen die rechtlichen Voraussetzungen für eine verbesserte Kooperationsstruktur für Schule, Jugendhilfe und Eingliederungshilfe.",
+      "ursachen_ids": [
+        6604
+      ],
+      "pruefsumme": "c1d12a06cffa59a7"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "land",
+      "beschreibung": "Feststellung der Schwerbehinderung vereinfachen und das Verfahren straffen",
+      "zitat": "Die Feststellung und Anerkennung einer Schwerbehinderung ist in [Land] kompliziert und langwierig, eine Straffung und Vereinfachung des Verfahrens ist unbedingt erforderlich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "e9d7550a3a565eb3"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "land",
+      "beschreibung": "Alle Behörden einer Soll-Ist-Überprüfung und Aufgabenkritik unterziehen; freiwerdende Stellen nur im Ausnahmefall nachbesetzen.",
+      "zitat": "Wir werden alle Behörden einer Soll-Ist-Überprüfung unterziehen, eine strenge Aufgabenkritik üben und überflüssige Tätigkeiten sowie Doppelzuständigkeiten ersatzlos streichen. […] Freiwerdende Stellen werden nur noch im Ausnahmefall nachbesetzt, sodass der Personalbestand durch natürliche Fluktuation schrittweise sinkt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "5b948ef4cce82a0b"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "land",
+      "beschreibung": "Strukturen, Diagnostik und Förderketten für Kinder mit Behinderung in Kitas klarer und effizienter gestalten.",
+      "zitat": "Vielfalt und Inklusion in der Kita stärken: Wir wollen, dass Kinder mit Behinderung oder besonderem Förderbedarf gleichberechtigt teilhaben können. Dafür werden wir Strukturen, Diagnostik und Förderketten klarer und effizienter gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "b406bb5db3a9ecd0"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "land",
+      "beschreibung": "Landesbeteiligungsportal für Gesetzesentwürfe als barrierefreies Online-Portal einrichten",
+      "zitat": "Wir werden: […] frühzeitige, digitale Beteiligungsverfahren einführen. Bürgerinnen und Bürger als auch Fachverbände erhalten über ein barrierefreies Online-Portal rechtzeitig Einblick in Gesetzesentwürfe und können ihre Expertise einbringen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "3fed9f4022d85e6b"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "land",
+      "beschreibung": "Bundesratsinitiative für eine dauerhafte Modernisierungs-Abschreibung, damit Maßnahmen im Bestand, die Barrieren reduzieren, schneller abgeschrieben werden",
+      "zitat": "[Land] wird eine Bundesratsinitiative für eine dauerhafte Modernisierungs-Abschreibung starten, damit energetische Sanierungen und Maßnahmen im Bestand, die Barrieren reduzieren, beschleunigt abgeschrieben werden können.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "5c77884bd8b73318"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "bund",
+      "beschreibung": "Baurecht aus dem Erstellungszeitraum bei Bestandsgebäuden weiter anwendbar lassen.",
+      "zitat": "Zum Schutz von Eigentum und Bestand vor veränderten Bauvorschriften muss immer das Baurecht aus dem Erstellungszeitraum anwendbar bleiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "14536783945764ad"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "land",
+      "beschreibung": "Persönliche Assistenz im Arbeitgeber*innenmodell erhalten und Assistenzkräfte wie bei Assistenzdiensten bezahlen",
+      "zitat": "Wir wollen die persönliche Assistenz im Arbeitgeber*innenmodell auf Basis des abgeschlossenen Tarifvertrags daher erhalten, erleichtern und perspektivisch sogar ausbauen. Dafür müssen die Assistent*innen genauso gut bezahlt werden wie ihre Kolleg*innen, die bei Assistenzdiensten angestellt sind.",
+      "ursachen_ids": [
+        6605
+      ],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "76e5e516811abbef"
+    },
+    {
+      "kennung": "M184",
+      "ebene": "bund",
+      "beschreibung": "Schwerbehindertenvertretungen in den Betrieben und politische Selbstvertretung stärken",
+      "zitat": "Zudem wollen wir neben besseren Chancen für Menschen mit Behinderungen auf dem Arbeitsmarkt auch die Schwerbehindertenvertretungen in den Betrieben sowie die politische Selbstvertretung stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6607
+      ],
+      "pruefsumme": "85340bb75ac1bc3d"
+    },
+    {
+      "kennung": "M185",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Antwortzeiten in Ämtern festschreiben und regelmäßig kontrollieren.",
+      "zitat": "Klare Vorgaben wie zügige Antwortzeiten, transparente Verfahren und hilfsbereite Beratung werden festgeschrieben und deren Einhaltung regelmäßig kontrolliert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "30b0368ef24cb1e7"
+    },
+    {
+      "kennung": "M186",
+      "ebene": "land",
+      "beschreibung": "Bestehende Strukturen für die Rechte von Menschen mit Behinderungen personell ausreichend finanzieren.",
+      "zitat": "Darüber hinaus stärken wir ihre Rechte, indem wir die bestehenden Strukturen personell ausreichend finanzieren und die Umsetzung der UN-Behindertenrechtskonvention konsequent vorantreiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602,
+        6605
+      ],
+      "pruefsumme": "462141be4eddcce3"
+    },
+    {
+      "kennung": "M187",
+      "ebene": "land",
+      "beschreibung": "Stellenbesetzungsverfahren in der Verwaltung durch Abbau von Regularien und Beteiligungsvorgaben verkürzen",
+      "zitat": "Grund für die langen Stellenbesetzungsverfahren sind bürokratische Regularien und Beteiligungsvorgaben. Diese wollen wir gesetzlich auf ein Minimum reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "acc378a3f77e06cd"
+    },
+    {
+      "kennung": "M188",
+      "ebene": "land",
+      "beschreibung": "Das Aufzugsprogramm wird fortgeführt, mit Bundesmitteln im Städtebau und im sozialen Wohnungsbau.",
+      "zitat": "Das Aufzugsprogramm wird fortgeführt, alle Bundesmittel im Städtebau und im sozialen Wohnungsbau werden genutzt und nach Möglichkeit vom Land kofinanziert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "9701514990b75218"
+    },
+    {
+      "kennung": "M189",
+      "ebene": "land",
+      "beschreibung": "Trägerbudgets als Finanzierungsform aktiv fördern, die auf Vertrauen und Verwaltungsvereinfachung setzt.",
+      "zitat": "Die Öffnungsklausel zur Schaffung von Trägerbudgets begrüßen wir und wollen diese Finanzierungsform, die auf Vertrauen, Kooperation und Verwaltungsvereinfachung setzt, aktiv fördern.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "09a3a4bc50de743e"
+    },
+    {
+      "kennung": "M190",
+      "ebene": "land",
+      "beschreibung": "Bauvorschriften für Handwerker und Bauunternehmen abbauen; Sanierung von Altbau über Sonderkonditionen für Kredite erleichtern.",
+      "zitat": "[…] den Abbau von Bürokratie und unsinnigen Bauvorschriften für Handwerker und Bauunternehmen massiv vorantreiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "5a5ee425269f4716"
+    },
+    {
+      "kennung": "M191",
+      "ebene": "land",
+      "beschreibung": "Schulbegleitung durch qualifizierte Kräfte für Schüler mit Förderbedarf, den gesamten Schultag.",
+      "zitat": "Schüler*innen, die aufgrund eines Förderbedarfs auf Unterstützung angewiesen sind, sollen diese durch qualifizierte Schulbegleiter*innen erhalten. Diese müssen den gesamten Schultag des Kindes begleiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "4be0433f9fdf632e"
+    },
+    {
+      "kennung": "M192",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für seniorengerechten Umbau von Wohnraum mit Mietpreis- und Belegungsbindung",
+      "zitat": "Durch ein neues Förderprogramm wollen wir den Senior*innen-gerechten Umbau von Wohnraum sozial ausgestalten und dessen Bezahlbarkeit durch die Schaffung von Mietpreis- und Belegungsbindungen sicherstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "4677cd61dcc9ec0c"
+    },
+    {
+      "kennung": "M193",
+      "ebene": "land",
+      "beschreibung": "Förderung von barrierefreiem Wohnen.",
+      "zitat": "Digitale Technik und barrierefreies Wohnen fördern Selbstständigkeit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "0dedc726541e38b4"
+    },
+    {
+      "kennung": "M194",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal in den Sozialämtern der Bezirke",
+      "zitat": "Wir wollen die Sozialämter daher mit mehr Personal ausstatten und digitale Prozesse so gestalten, dass sie zu einer schnellen Hilfe für Bürger*innen und einer Entlastung der Beschäftigten führen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6602
+      ],
+      "pruefsumme": "a52c5b1c9d566c6a"
+    },
+    {
+      "kennung": "M195",
+      "ebene": "land",
+      "beschreibung": "Fairer, leistungsfähiger Landesrahmenvertrag für die Eingliederungshilfe",
+      "zitat": "Ein fairer und leistungsfähiger Landesrahmenvertrag für die Eingliederungshilfe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "72c57faf8d86c130"
+    },
+    {
+      "kennung": "M196",
+      "ebene": "land",
+      "beschreibung": "Gedenktafeln und Straßennamen mit QR-Codes ergänzen; Texte für Menschen mit Sehbehinderung als Audio.",
+      "zitat": "Wir wollen Denkmäler und Gedenktafeln, die lediglich in deutscher Sprache gehalten sind, und Straßennamen durch kleine Tafeln mit QR-Codes u. Ä. ergänzen. […] Für Menschen mit Sehbehinderungen sollen diese Texte außerdem im Audioformat vorhanden sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "b339d55d2afa0704"
+    },
+    {
+      "kennung": "M197",
+      "ebene": "bund",
+      "beschreibung": "Gebäudetyp E: kostengünstigeres, aber sicheres Bauen durch reduzierte Vorschriften ermöglichen.",
+      "zitat": "Mit dem Gebäudetyp E – wie „Einfach“ – schaffen wir die Voraussetzungen für kostengünstigeres, aber sicheres Bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "df290dc339838043"
+    },
+    {
+      "kennung": "M198",
+      "ebene": "land",
+      "beschreibung": "Gezielter Ausbau altersgerechten und bezahlbaren Wohnraums.",
+      "zitat": "Wir setzen uns für Würde, Teilhabe und Sicherheit im Alter ein und fordern: Den gezielten Ausbau altersgerechten und bezahlbaren Wohnraums.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "35ea37c1907ee646"
+    },
+    {
+      "kennung": "M199",
+      "ebene": "bund",
+      "beschreibung": "Private Anbieter von Waren und Dienstleistungen verpflichten, Barrieren abzubauen oder angemessene Vorkehrungen zu treffen",
+      "zitat": "Wir werden private Anbieter von Waren und Dienstleistungen verpflichten, Barrieren abzubauen oder – wo dies nicht möglich ist – angemessene Vorkehrungen zu ergreifen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "1ee29329b84a197e"
+    },
+    {
+      "kennung": "M200",
+      "ebene": "land",
+      "beschreibung": "Denkmalschutz nicht mehr gegen Modernisierungen verhindern, die zur Barrierefreiheit beitragen.",
+      "zitat": "Modernisierungen wie etwa automatische Türen und innenliegende Fahrstühle, die auch zur Barrierefreiheit beitragen, dürfen grundsätzlich nicht mehr verhindert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "b37da3e4ff789039"
+    },
+    {
+      "kennung": "M201",
+      "ebene": "land",
+      "beschreibung": "Campusmanagementsystem der Hochschulen nutzerfreundlich, barrierearm und mobil nutzbar einführen.",
+      "zitat": "Wir setzen in der Hochschulverwaltung konsequent auf quelloffene Software, um Abhängigkeiten zu reduzieren, und führen ein zentrales, einheitliches Campusmanagementsystem ein, das konsequent nutzerfreundlich, barrierearm und mobil nutzbar ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "ad68785fcf336066"
+    },
+    {
+      "kennung": "M202",
+      "ebene": "bund",
+      "beschreibung": "Hürden für das Wunsch- und Wahlrecht von Menschen mit Behinderung abbauen",
+      "zitat": "Hürden, die das Wunsch- und Wahlrecht von Menschen mit Behinderung einschränken, wollen wir abbauen.",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "d20eb7f7d93eebb0"
+    },
+    {
+      "kennung": "M203",
+      "ebene": "land",
+      "beschreibung": "Hochschulen verpflichten, bauliche Barrierefreiheit und digitale Zugänglichkeit sicherzustellen.",
+      "zitat": "Hochschulen müssen für alle zugänglich sein. Wir verpflichten sie deshalb, bauliche Barrierefreiheit und digitale Zugänglichkeit sicherzustellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "4229574d02a3a129"
+    },
+    {
+      "kennung": "M204",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung weiterentwickeln: weniger Bürokratie, mehr Spielräume für bezahlbares Bauen.",
+      "zitat": "Die Landesbauordnung weiterentwickeln – weniger Bürokratie, mehr Nachhaltigkeit, mehr Spielräume für bezahlbares Bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "9b1a6a8b626f086d"
+    },
+    {
+      "kennung": "M205",
+      "ebene": "land",
+      "beschreibung": "Online-Angebote der Verwaltung barrierefrei gestalten",
+      "zitat": "Online ‑ Angebote gestalten wir nutzerfreundlich, barrierefrei und nach dem Once ‑ Only ‑ Prinzip: Daten werden nur einmal erfasst und dann behördenübergreifend genutzt.",
+      "ursachen_ids": [
+        6608
+      ],
+      "pruefsumme": "7efc8c87deea5514"
+    },
+    {
+      "kennung": "M206",
+      "ebene": "bund",
+      "beschreibung": "Die Beschäftigungspflicht für Menschen mit Behinderungen soll wieder auf sechs Prozent angehoben werden.",
+      "zitat": "Die Beschäftigungspflicht von Menschen mit Behinderungen muss wieder auf sechs Prozent angehoben werden Die Betriebe dürfen sich daraus nicht rauskaufen können",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6607
+      ],
+      "pruefsumme": "246b87c577397009"
+    },
+    {
+      "kennung": "M207",
+      "ebene": "land",
+      "beschreibung": "Barrierefreiheit im Milieuschutz zulassen, wo sinnvoll.",
+      "zitat": "[Land] braucht mehr barrierefreien Wohnraum. Wir wollen Barrierefreiheit im Milieuschutz zulassen, wo es sinnvoll ist.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "958d1fa4c973c580"
+    },
+    {
+      "kennung": "M208",
+      "ebene": "bund",
+      "beschreibung": "Barrierefreiheit als Standard stärker in der Förderung von Wohnungsbau verankern",
+      "zitat": "Barrierefreiheit soll als Standard stärker in der Fördersystematik verankert werden.",
+      "ursachen_ids": [
+        6601
+      ],
+      "pruefsumme": "59c561681753c027"
+    },
+    {
+      "kennung": "M209",
+      "ebene": "land",
+      "beschreibung": "Landeskontaktstelle für Barrierefreiheit begleiten und bei Bedarf ausbauen",
+      "zitat": "Die Arbeit der Landeskontaktstelle für Barrierefreiheit werden wir begleiten und bei Bedarf weiter ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6608
+      ],
+      "pruefsumme": "df2c81843d00938e"
+    },
+    {
+      "kennung": "M210",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Kooperationsvereinbarungen der Sozialbehörden mit klaren Zuständigkeiten und standardisierten Abläufen",
+      "zitat": "Verbindliche Kooperationsvereinbarungen zwischen den Sozialbehörden schaffen klare Zuständigkeiten, standardisierte Abläufe und geregelten Informationsaustausch.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "d63f5bf36a9720d0"
+    },
+    {
+      "kennung": "M211",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung entschlacken und mittelfristig bundesweit vereinheitlichen.",
+      "zitat": "Wir werden die Landesbauordnung weiter entschlacken und mittelfristig bundesweit vereinheitlichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "3394512f367ea6f9"
+    },
+    {
+      "kennung": "M212",
+      "ebene": "land",
+      "beschreibung": "Verwaltungsdigitalisierung: Papierakten durch digital geführte Akten ersetzen, Verwaltung beschleunigen",
+      "zitat": "Verwaltung bedeutet auch Dienstleistung. Damit diese beschleunigt wird, braucht es eine konsequentere Digitalisierung: Papierakten sollen der Vergangenheit angehören und durch digital geführte Akten ersetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "41b8b80ba11bfa62"
+    },
+    {
+      "kennung": "M213",
+      "ebene": "land",
+      "beschreibung": "Schulbegleitungen und Integrationshilfen vor dem ersten Einsatz qualifizieren",
+      "zitat": "Wir werden: […] die Möglichkeit einer schnellen, pragmatischen Qualifizierung für alle Schulbegleitungen / Integrationshilfen vor ihrem ersten Einsatz schaffen.",
+      "ursachen_ids": [
+        6605
+      ],
+      "pruefsumme": "99a9db09ac6a2d16"
+    },
+    {
+      "kennung": "M214",
+      "ebene": "land",
+      "beschreibung": "Zentralisierte Antragsbearbeitung und weniger einzureichende Formulare in der Sozialverwaltung",
+      "zitat": "[Partei] setzt sich für […] eine hieran angebundene zentralisierte Antragsbearbeitung sowie eine Reduzierung der einzureichenden Formulare ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "7bd7eb734ea3dd24"
+    },
+    {
+      "kennung": "M215",
+      "ebene": "land",
+      "beschreibung": "Landeseigener, befristeter Altschuldenfonds für kommunale Wohnungsunternehmen und Genossenschaften, mit Wirkung unter anderem für Barrierefreiheit",
+      "zitat": "Wir wollen einen landeseigenen, befristeten Altschuldenfonds auflegen, der kommunale Wohnungsunternehmen und Genossenschaften gleichbehandelt und verbliebene Altlasten schrittweise abbaut. Die Wirkung ist klar: bessere Eigenkapitalquoten, höhere Bonität und mehr investive Freiheit für energetische Sanierung, Barrierefreiheit und Quartiersentwicklung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "cd26ee073709c3ed"
+    },
+    {
+      "kennung": "M216",
+      "ebene": "land",
+      "beschreibung": "Wohnangebote unter anderem für Menschen mit Behinderungen in angespannten Wohnungsmärkten ausbauen.",
+      "zitat": "Auch Wohnangebote für Studierende und Auszubildende, Senior*innen, Menschen mit Behinderungen und betreute Wohngruppen bauen wir in angespannten Wohnungsmärkten aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6601
+      ],
+      "pruefsumme": "39be0b869ccd4e09"
+    },
+    {
+      "kennung": "M217",
+      "ebene": "land",
+      "beschreibung": "Verfahren der Sozialverwaltung sollen vereinfacht, Anträge schneller bearbeitet und digital unterstützt werden.",
+      "zitat": "Mit der Neuordnung der Gesundheits- und Sozialverwaltung werden wir das Verwaltungshandeln deutlich vereinfachen und die Antragsbearbeitung verkürzen. Wir stellen ausreichend finanzielle Mittel für die Digitalisierung der Sozialverwaltung zur Verfügung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6603
+      ],
+      "pruefsumme": "d4beb8e2516872a0"
+    },
+    {
+      "kennung": "M218",
+      "ebene": "bund",
+      "beschreibung": "Durchsetzung sozialrechtlicher Teilhabeansprüche bei Behörden und Gerichten beschleunigen",
+      "zitat": "Dazu gehört es auch, die Durchsetzung sozialrechtlicher Ansprüche auf Teilhabe bei Behörden und Gerichten zu beschleunigen […].",
+      "ursachen_ids": [
+        6603
+      ],
+      "pruefsumme": "50c13a650b9fdf2b"
+    },
+    {
+      "kennung": "M219",
+      "ebene": "land",
+      "beschreibung": "Entlastende Dienste für Familien mit einem behinderten Angehörigen bereitstellen und auskömmlich finanzieren.",
+      "zitat": "Für Familien mit einem behinderten Angehörigen wollen wir entlastende Dienste bereitstellen und auskömmlich finanzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "d31d5592e11e27fe"
+    },
+    {
+      "kennung": "M220",
+      "ebene": "bund",
+      "beschreibung": "Sozial- und Erzieherberufe aufwerten.",
+      "zitat": "Zudem wollen wir die Sozial- und Erzieherberufe aufwerten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6605
+      ],
+      "pruefsumme": "2c0d41aa4b52a5f4"
+    }
+  ]
+}

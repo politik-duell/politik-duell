@@ -1,0 +1,40 @@
+{
+  "partei_id": 14,
+  "land": "BE",
+  "massnahmen": [
+    { "beschreibung": "Denkmalschutz nicht mehr gegen Modernisierungen verhindern, die zur Barrierefreiheit beitragen.", "ursachen_ids": [], "ursachen_offen": [6601], "zitat": "Modernisierungen wie etwa automatische Türen und innenliegende Fahrstühle, die auch zur Barrierefreiheit beitragen, dürfen grundsätzlich nicht mehr verhindert werden.", "seite": 41 },
+    { "beschreibung": "Landesbauordnung entschlacken und mittelfristig bundesweit vereinheitlichen.", "ursachen_ids": [], "ursachen_offen": [6601], "zitat": "Wir werden die Landesbauordnung weiter entschlacken und mittelfristig bundesweit vereinheitlichen.", "seite": 44 },
+    { "beschreibung": "Bauten nach den Bauvorschriften anderer Länder oder Staaten genehmigen.", "ursachen_ids": [], "ursachen_offen": [6601], "zitat": "Häuser und Planungen, die den Bauvorschriften anderer Bundesländer oder anderer mitteleuropäischer Länder entsprechen, sind auch in Berlin zu genehmigen.", "seite": 45 },
+    { "beschreibung": "KI-basierte Verwaltungssoftware nimmt Verwaltungsbeschäftigten Routineaufgaben ab, wegen Personalmangels.", "ursachen_ids": [], "ursachen_offen": [6602], "zitat": "Aufgrund des absehbar nicht auflösbaren Personalmangels in der Berliner Verwaltung werden wir eine KI-basierte Verwaltungssoftware zur Anwendung bringen, die in einem ersten Schritt Vorschläge zur Auflösung von Gesetzeskonflikten erarbeitet und daraus resultierend die Verwaltungsmitarbeiterinnen und -mitarbeiter von Routineaufgaben befreit.", "seite": 45 },
+    { "beschreibung": "Arbeitsbedingungen für Beschäftigte in den Gesundheits- und sozialen Diensten deutlich verbessern.", "ursachen_ids": [], "ursachen_offen": [6605], "zitat": "Wir stellen die kinder- und patientenorientierte Arbeit in den Mittelpunkt und wollen die Arbeitsbedingungen für alle Beschäftigten in den Gesundheits- und sozialen Diensten deutlich verbessern.", "seite": 112 },
+    { "beschreibung": "Digitalisierung von Verwaltungsdienstleistungen barrierefrei umsetzen, soweit sinnvoll.", "ursachen_ids": [6608], "zitat": "Die Digitalisierung von Verwaltungsdienstleistungen ist, soweit sinnvoll, barrierefrei umzusetzen.", "seite": 120 },
+    { "beschreibung": "Amtliche Verlautbarungen im Zwei-Sinne-Prinzip, damit auch Blinde und Gehörlose sie erreichen.", "ursachen_ids": [], "ursachen_offen": [6608], "zitat": "Alle amtlichen Verlautbarungen sollen im Zwei-Sinne-Prinzip erfolgen, um auch Blinde und Gehörlose zu erreichen.", "seite": 120 },
+    { "beschreibung": "Gedenktafeln und Straßennamen mit QR-Codes ergänzen; Texte für Menschen mit Sehbehinderung als Audio.", "ursachen_ids": [], "ursachen_offen": [6608], "zitat": "Wir wollen Denkmäler und Gedenktafeln, die lediglich in deutscher Sprache gehalten sind, und Straßennamen durch kleine Tafeln mit QR-Codes u. Ä. ergänzen. […] Für Menschen mit Sehbehinderungen sollen diese Texte außerdem im Audioformat vorhanden sein.", "seite": 29 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6603, "seiten": [21, 92, 121], "grund": "Genehmigungsfiktion (S. 21) gilt für Genehmigungen allgemein, nicht für die Eingliederungshilfe; KI-Antragsprüfung (S. 92) betrifft Parkausweise und Wohngeld; Budget für Arbeit (S. 121) ist ein Arbeitsmarktinstrument ohne Zusage zu Bedarfsfeststellung oder Bewilligungsdauer." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Zwei-Sinne-Prinzip", "ursache": 6608, "richtung": "Schulen und beraten" },
+    { "begriff": "Arbeitsbedingungen", "ursache": 6605, "richtung": "Ausbilden und bezahlen" }
+  ]
+}
+
+Protokoll
+
+Gelesen: Inhaltsverzeichnis (S. 3–5); Kapitel Wirtschaft und Bürokratieabbau sowie Digitale Verwaltung (S. 28–34); Stadtentwicklung und Wohnen mit Eigentum und Bauen (S. 35–47); Sport (S. 83, Sanierung mit Barrierefreiheit geprüft: Sportstätten, kein Wohnungsbezug); Digitalisierung (S. 90–92, ohne Treffer); Soziales vollständig (S. 110–121, inkl. Familie, Gesundheit, Sucht, Potenziale des Alters, Barrierefreiheit). Bildung (S. 6–12) nur auf Inklusionsstellen hin überflogen, Schulalltag laut Leitfaden nicht zu diesem Thema.
+
+Grenzfälle: Denkmalschutz-Modernisierung mit Barrierefreiheitsbezug (S. 41), Bauvorschriften allgemein (S. 44, 45), KI-Entlastung der Verwaltung (S. 45), Zwei-Sinne-Verlautbarungen (S. 120), QR-Tafeln mit Audio (S. 29), Arbeitsbedingungen allgemein in sozialen Diensten (S. 112).
+
+Nicht erfasst:
+- S. 22 Sonderwirtschaftszone „Bauvorschriften maximal entschlacken“: Sonderzone, allgemeines Bauvorschriften-Senken ohne Barrierefreiheitsbezug; nicht aufgenommen, da die Zone nicht Wohnen für Menschen mit Behinderung betrifft.
+- S. 120 Staatlicher Neubau rollstuhlgerecht, S. 119–120 Barrierefreiheit im ÖPNV, Sonderfahrdienst, Ampeln, Stadien und Theater: öffentliche Gebäude, Verkehr und Kultur, nach Leitfaden nicht 6601.
+- S. 120 Leichte Sprache in amtlichen Leitfäden: nicht digital, daher nicht 6608.
+- S. 30–31 Digitales Rathaus, eID, Open Source: Digitalisierung ohne Bezug zur Barrierefreiheit.
+- S. 30–32 Verwaltungspersonal, zentrale Personalstelle, Besoldung, Stellenabbau-Ziel (30 %, S. 33): allgemeine Verwaltung, nicht Eingliederungshilfe; Arbeitslastziel ohne Handlungszusage.
+- S. 112–116 Pflegekräfte, Pflegeroboter, Hebammen, Gesundheitsfachberufe, ambulante Pflege: nach Leitfaden nicht zu 6605 (Altenpflege) bzw. nicht Assistenz oder Betreuung für Menschen mit Behinderung.
+- S. 116–118 Sucht, Housing First, Obdachlose, Familien (Kita- und Schulanmeldung): keine Ursache dieses Themas.
+
+Richtungen ohne Maßnahme: 6603 (Verfahren und Fristen in der Eingliederungshilfe), siehe nicht_erfasst. 6602 nur Grenzfall (offen).
+
+Seiten ohne Text: 1, 94, 100, 105 nicht betroffen.
