@@ -1,0 +1,40 @@
+{
+  "partei_id": 16,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Beratungs- und Unterstützungsangebote für Betroffene digitaler Gewalt (etwa Stalking) ausbauen.", "ursachen_ids": [6901], "zitat": "Beratungs- und Unterstützungsangebote für Betroffene digitaler Gewalt ausbauen und stärken.", "seite": 14 },
+    { "beschreibung": "Polizei und Justiz für digitale Gewalt sensibilisieren und fortbilden.", "ursachen_ids": [6901], "zitat": "Polizei und Justiz stärker für digitale Gewalt sensibilisieren und entsprechend fortbilden.", "seite": 14 },
+    { "beschreibung": "Opferambulanzen dauerhaft absichern und personell wie sachlich stärken.", "ursachen_ids": [], "ursachen_offen": [6901], "zitat": "Opferambulanzen dauerhaft absichern und personell wie sachlich stärken.", "seite": 25 },
+    { "beschreibung": "Housing First aus dem Rostocker Modellprojekt nutzen, um Wohnungs- und Obdachlosigkeit zu bekämpfen.", "ursachen_ids": [6904], "zitat": "Die Rostocker Erkenntnisse aus dem Modellprojekt „Housing First“ nutzen und engagiert gegen Wohnungs- und Obdachlosigkeit angehen.", "seite": 11 },
+    { "beschreibung": "Wohnraumsicherung und Übergangsmanagement für Haftentlassene ausbauen.", "ursachen_ids": [], "ursachen_offen": [6904], "zitat": "Entlassungsvorbereitung, Wohnraumsicherung und Übergangsmanagement ausbauen, um Rückfallrisiken zu verringern.", "seite": 25 },
+    { "beschreibung": "Schulsozialarbeit stärken, mindestens eine Fachkraft pro Schule über ein Landesprogramm.", "ursachen_ids": [], "ursachen_offen": [6906], "zitat": "Schulsozialarbeit stärken: mindestens eine:r Schulsozialarbeiter:in pro Schule, dauerhaft gesichert durch ein Landesprogramm.", "seite": 11 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6906, "seiten": [5, 11], "grund": "Kapitel Kinder- und Jugendpolitik (S. 5, S. 11) gelesen; keine Frühintervention, keine Zuweisung durch Justiz, Polizei oder Schule und keine aufsuchende Jugendsuchtberatung. Schulsozialarbeit steht als offen (allgemein)." },
+    { "ursache": 6908, "seiten": [7, 19, 20], "grund": "Kapitel Rechtsstaat (S. 7), Inneres (S. 19–20) und Gesundheit (S. 18) gelesen; kein Alkohol-Bezug, keine Deeskalation, keine Schutzausrüstung und keine Polizeibegleitung für Einsatzkräfte. Schutz von Justizbeschäftigten (S. 7) und allgemeine Polizeiausstattung (S. 20) ohne Alkoholbezug." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "digitale gewalt", "ursache": 6901, "richtung": "Beratung und Opferschutz" }
+  ]
+}
+
+Protokoll:
+Gelesene Seiten: S. 1–3 (Titel, Impressum, Inhalt), S. 5 (Kapitel 1 Bildung, Schulsozialarbeit), S. 7 (Kapitel 3 Demokratie und Rechtsstaat, Justiz und Angriffe), S. 11 (Kapitel 6–7 Kinder- und Jugendpolitik, Psychische Gesundheit, Schulsozialarbeit; Armut und Housing First), S. 14 (Kapitel 8 Gleichstellung: Gewalt gegen Frauen, digitale Gewalt, Anlaufstellen), S. 18 (Kapitel 10 Gesundheit, Prävention, Ernährung), S. 19–20 (Kapitel 11 Inneres, Polizei), S. 24–25 (Kapitel 15 Justiz, Opferschutz, Entlassungsvorbereitung).
+Kapitel für Thema 69: 8 Gleichstellung (Gewaltschutz, digitale Gewalt), 7 Soziales (Armut, Wohnungslosigkeit), 15 Justiz, 11 Inneres, 10 Gesundheit, 6 Kinder und Jugend.
+
+Zuordnung:
+- Die Opferschutz-Anlaufstellen (S. 14, „Neben dem Gewalthilfesystem … Anlaufstellen für Gewalthilfe und Opferschutz“) gehören zum selben Hebel wie die Opferambulanzen (S. 25). Erfasst ist die konkretere Stelle (Opferambulanzen), als ursachen_offen 6901, weil die Zusage allgemein gegen Gewalt gerichtet ist.
+- Gefährdungsmanagement bei häuslicher Gewalt (S. 14) und Schulung der Justizbeschäftigten zu sexualisierter, häuslicher und geschlechtsspezifischer Gewalt (S. 25): häusliche Gewalt ohne Bezug zu Nachstellung nach R1 nicht erfasst.
+- Keine Stelle zu Cannabis, Drogen, Kiffen oder Alkohol im gesamten Programm (Stichwortsuche und Lesen der Kapitel).
+
+Nicht erfasst:
+- S. 14: Hochrisikomanagement und Gefährdungseinschätzung bei häuslicher Gewalt – nicht nachstellungsbezogen.
+- S. 7 und S. 24–25: Schutz von Richter:innen und Justizvollzug vor Bedrohungen – keine Anzeige-, Stalking- oder Alkohol-Bezug.
+- S. 18: gesunde Ernährung, Zuckerkonsum – nicht Drogen oder Sucht.
+- S. 11: Hilfsangebote, Psychotherapeut:innen, Schulpsycholog:innen – allgemeine psychische Gesundheit, keine Suchthilfe.
+- S. 20: Polizeiausstattung und Beschwerdestelle – kein Anzeige- oder Alkohol-Bezug.
+
+Richtungen ohne Maßnahme: 6908 (Alkohol bei Angriffen auf Rettungskräfte), 6906 (keine Frühintervention oder Zuweisung).
+Seiten ohne Text: 1, 30 (Titel- und Rückseite), ohne Bedeutung.
+Grenzfälle: Opferambulanzen (S. 25) als ursachen_offen 6901; Wohnraumsicherung für Haftentlassene (S. 25) als ursachen_offen 6904; Schulsozialarbeit (S. 11) als ursachen_offen 6906.
+Stand im PDF: Beschluss 30. Mai 2026, wie im Auftrag.
