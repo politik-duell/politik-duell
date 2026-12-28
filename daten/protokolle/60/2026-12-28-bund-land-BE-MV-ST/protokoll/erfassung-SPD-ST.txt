@@ -1,0 +1,51 @@
+{
+  "partei_id": 12,
+  "land": "ST",
+  "massnahmen": [
+    { "beschreibung": "Umsetzung der EU-Wiederherstellungsverordnung kooperativ mit Landwirtschaft, Verbänden und Kommunen", "ursachen_ids": [6002], "zitat": "Die Umsetzung europäischer Vorgaben erfolgt kooperativ gemeinsam mit Landwirtschaft, Naturschutzverbänden und Kommunen. Dabei steht insbesondere die Umsetzung der EU-Wiederherstellungsverordnung im Fokus.", "seite": 23 },
+    { "beschreibung": "Förderung von Biotopverbünden, Blühstreifen und naturnahen Flächen, wo sie Wirkung entfalten", "ursachen_ids": [6002], "zitat": "Biotopverbünde, Blühstreifen, Streuobstwiesen, Feldgehölze und naturnahe Flächen werden dort gefördert, wo sie Wirkung entfalten.", "seite": 23 },
+    { "beschreibung": "Gemeinwohlleistungen der Landwirtschaft für Biodiversität sollen einkommenswirksam honoriert werden", "ursachen_ids": [], "ursachen_offen": [6002], "zitat": "Gemeinwohlleistungen der Landwirtschaft – etwa für Umwelt, Klima, Tierwohl und Biodiversität – müssen einkommenswirksam honoriert werden.", "seite": 46 },
+    { "beschreibung": "Umsetzung der europäischen Wasserrahmenrichtlinie wird beschleunigt und organisatorisch abgesichert", "ursachen_ids": [], "ursachen_offen": [6002], "zitat": "Die Umsetzung der europäischen Wasserrahmenrichtlinie wird beschleunigt und organisatorisch abgesichert.", "seite": 23 },
+    { "beschreibung": "Retentionsräume und Rückhalteflächen werden geschaffen oder reaktiviert", "ursachen_ids": [], "ursachen_offen": [6002], "zitat": "Retentionsräume und Rückhalteflächen werden geschaffen oder reaktiviert.", "seite": 23 },
+    { "beschreibung": "Gezielter Abbau von Leerstand im ländlichen Raum durch Abrissprogramme", "ursachen_ids": [6003], "buendel": "Innenentwicklung und Brachen", "zitat": "Leerstand im ländlichen Raum wird durch gezielte Abrissprogramme reduziert, um kommunale und genossenschaftliche Wohnungsunternehmen zu stabilisieren.", "seite": 44 },
+    { "beschreibung": "Klimagründungsgeld soll zukunftstaugliche Branchen ins Land holen", "ursachen_ids": [], "ursachen_offen": [6003], "zitat": "Ein Klimagründungsgeld holt zukunftstaugliche Branchen ins Land.", "seite": 5 },
+    { "beschreibung": "Beschleunigung von Planungs- und Genehmigungsverfahren beim Bauen", "ursachen_ids": [], "ursachen_offen": [6003], "zitat": "Planungs- und Genehmigungsverfahren werden beschleunigt. Planfeststellungen werden reduziert, Vergaberecht vereinfacht, Musterbauten mit Genehmigungsfiktion ermöglicht.", "seite": 44 },
+    { "beschreibung": "Umbau der Wälder zu klimaresilienten Dauerwäldern wird vorangetrieben", "ursachen_ids": [6006], "zitat": "Der Umbau zu klimaresilienten Dauerwäldern wird vorangetrieben.", "seite": 48 },
+    { "beschreibung": "Der Landesforstbetrieb wird personell und fachlich gestärkt", "ursachen_ids": [6006], "zitat": "Der Landesforstbetrieb wird personell und fachlich gestärkt.", "seite": 48 },
+    { "beschreibung": "Ökosystemleistungen des Waldes sollen honoriert und Kleinstwaldbesitzer unterstützt werden", "ursachen_ids": [6006], "zitat": "Die Ökosystemleistungen der Wälder werden anerkannt und honoriert. Kleinstwaldbesitzerinnen und -waldbesitzer werden für eine effektive Waldbewirtschaftung unterstützt.", "seite": 48 },
+    { "beschreibung": "Wildbestände so regulieren, dass Waldumbau möglich bleibt; Landesjagdgesetz weiterentwickeln", "ursachen_ids": [6006], "zitat": "Wildbestände müssen so reguliert werden, dass Waldumbau möglich bleibt. Ein wildökologisches Gesamtkonzept bildet die Grundlage. Das Landesjagdgesetz wird im Dialog mit Forst, Jagd, Landwirtschaft und Naturschutz weiterentwickelt.", "seite": 48 },
+    { "beschreibung": "Waldbrandprävention, Notfallfonds und Einsatzstrukturen für den Wald werden eingerichtet bzw. ausgebaut", "ursachen_ids": [], "ursachen_offen": [6006], "zitat": "Waldbrandprävention, Notfallfonds und abgestimmte Einsatzstrukturen gewinnen angesichts des Klimawandels an Bedeutung und werden von uns eingerichtet bzw. ausgebaut.", "seite": 48 }
+  ],
+  "hebel_nicht_gefunden": [
+    { "ursache": 6003, "hebel": "Flächensparziel festlegen oder aufheben", "seiten": [24, 44], "grund": "Kein Flächenziel in Hektar oder Prozent genannt; S. 24 nur Vorrang für Flächenrecycling vor Versiegelung, S. 44 Leerstandsabbau (erfasst unter Innenentwicklung)." },
+    { "ursache": 6003, "hebel": "Gemeindefinanzen und Flächenausweisung", "seiten": [44, 49], "grund": "Kommunalfinanzen (S. 49) und Städtebaumittel (S. 44) ohne Bezug zur Ausweisung von Flächen." },
+    { "ursache": 6003, "hebel": "Baurecht im Außenbereich", "seiten": [44], "grund": "Keine Aussage zu Außenbereichsregeln; die Verfahrensbeschleunigung (S. 44) ist als ursachen_offen erfasst." },
+    { "ursache": 6003, "hebel": "Ausweisung von Bauland und Gewerbeflächen", "seiten": [5, 44], "grund": "Keine Ausweisung von Bauland oder Gewerbeflächen; Klimagründungsgeld (S. 5) ohne Flächenbezug und Verfahrensbeschleunigung (S. 44) als ursachen_offen erfasst." }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6006, "seiten": [23], "grund": "Wiederaufforstung nur als Rückblick und Bekenntnis (‚Diese Ziele wollen wir weiterhin verfolgen‘), ohne konkrete Handlungszusage." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Dauerwald", "ursache": 6006, "richtung": "Wald anpassen" },
+    { "begriff": "Abrissprogramm", "ursache": 6003, "richtung": "Flächenverbrauch senken" }
+  ]
+}
+
+Protokoll (Thema 60 „Natur, Wald und Wasser“, SPD Sachsen-Anhalt)
+
+Gelesen: Einleitung S. 2–6 (Überblick, Gewerbe, Energie, Gleichwertige Lebensverhältnisse); Kapitel „Natur, Klima, Verantwortung für morgen“ S. 22–25; Kapitel „Ernährung und Landwirtschaft“ S. 44–48 (Wohnen S. 44, Landwirtschaft S. 45–47, Forst und Jagd S. 48); Kommunales S. 49. Fundstellen S. 23, 24, 44, 45, 46, 48 gelesen.
+
+Nicht erfasst:
+- S. 23: Wiederaufforstung und Auenrenaturierung nur als Rückblick und Bekenntnis; Moore nur Klimaschutz (nicht hier).
+- S. 23: Lokale Pflanzaktionen und bürgerschaftliches Engagement („wollen wir weiterhin gezielt unterstützen“), kein Schutzgebiets- oder Waldbezug.
+- S. 23: „Naturschutz gelingt dauerhaft nur im Dialog“ – Bekenntnis.
+- S. 23: Schutz vor Verunreinigungen und Grundwasser-Vorrang (S. 23) – Bekenntnis ohne Handlung.
+- S. 46: Förderung Wasserrückhalt und Erosionsschutz in der Landwirtschaft, Dauergrünland, Ökolandbau, Agroforst – kein Schutzgebiet, kein Waldbezug; nicht zu 6002 oder 6006.
+- S. 24: Flächenrecycling hat Vorrang vor Versiegelung – gleiches Instrument wie der Abbau von Leerstand (Bündel „Innenentwicklung und Brachen“, dort die konkretere Stelle S. 44); weitere Fundstelle.
+- S. 6: Stadt- und Ortszentren werden durch Initiativen von Kommunen und Wirtschaft gestärkt – gleiches Bündel „Innenentwicklung und Brachen“, nur allgemein; nicht erfasst.
+- S. 44: Städtebauförderung, Quartiers- und Dorfmanagement – Förderung ohne Flächenbezug, nicht erfasst.
+- S. 48: Ökosystemleistungen und Kleinstwaldbesitzer sind erfasst; Landesforstbetrieb erfasst.
+
+Richtungen ohne Maßnahme: 6003 „Bauland und Gewerbe ausweiten“ – nur Grenzfälle (ursachen_offen). 6006 „Nutzung begrenzen“ und „Kahlschlag“ – keine Treffer und keine Aussage.
+
+Seiten ohne Text: keine Rolle gespielt.

@@ -1,0 +1,50 @@
+{
+  "partei_id": 15,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Leerstände durch Förderung von Sanierung und Umbau nutzbar machen, statt neue Flächen zu belegen.", "ursachen_ids": [6003], "buendel": "Innenentwicklung und Brachen", "zitat": "Leerstände machen wir durch Förderung von Sanierungen und Umbauten nutzbar, so entsteht neuer Wohnraum ohne zusätzlichen Flächenfraß.", "seite": 90 },
+    { "beschreibung": "Vorrang für Dachflächen-Photovoltaik und Nutzung bereits versiegelter Flächen statt Freiflächen.", "ursachen_ids": [6003], "zitat": "Unser Ansatz setzt auf Priorität für Dachflächen-PV auf privaten, gewerblichen und öffentlichen Gebäuden sowie auf die Nutzung bereits versiegelter oder vorbelasteter Flächen wie Konversionsflächen, Parkplätze und Gewerbeflächen - ohne dauerhaftes Subventionsmodell.", "seite": 84 },
+    { "beschreibung": "Ablehnung eines massiven Ausbaus von Freiflächen-PV auf Ackerland, um Ackerflächen zu erhalten.", "ursachen_ids": [], "ursachen_offen": [6003], "zitat": "Einen massiven Ausbau von Freiflächen-PV auf landwirtschaftlichen Flächen lehnen wir deshalb ab. Hochwertige Ackerflächen dürfen dem Nahrungsmittelanbau nicht entzogen werden.", "seite": 84 },
+    { "beschreibung": "Umwandlung geeigneter Gewerbeflächen in Mischgebieten zu Wohnraum grundsätzlich zulassen.", "ursachen_ids": [], "ursachen_offen": [6003], "zitat": "In Mischgebieten soll die Umwandlung geeigneter Gewerbeflächen zu Wohnraum grundsätzlich zulässig sein, solange nicht-störende Gewerbe erhalten bleiben.", "seite": 89 },
+    { "beschreibung": "Überflüssige Bauvorschriften abschaffen; Waldgesetz so reformieren, dass Wildwuchs nicht vorschnell als Wald gilt.", "ursachen_ids": [], "ursachen_offen": [6003], "zitat": "Wir werden überflüssige Bauvorschriften abschaffen. So werden wir das Waldgesetz grundlegend reformieren, damit Wildwuchs auf Grundstücken nicht vorschnell zu Wald deklariert wird.", "seite": 89 },
+    { "beschreibung": "Abschussplanung mit Grundbesitzern abstimmen, möglichst auf Basis von Verbissgutachten.", "ursachen_ids": [6006], "zitat": "Bei der Festlegung der Abschusspläne setzen wir auf eine enge Abstimmung zwischen Grundbesitzern und Jägern – nach Möglichkeit auf Basis wissenschaftlicher Erkenntnisse, etwa durch Verbissgutachten und die Bewertung von Schälschäden.", "seite": 79 },
+    { "beschreibung": "Artenschutzgutachten für Bauvorhaben mit festen, kurzen Fristen versehen.", "ursachen_ids": [], "ursachen_offen": [6002], "zitat": "Im Naturschutz wollen wir die Erbringung erforderlicher Artenschutzgutachten mit festen, kurzen Fristen versehen, um Baumaßnahmen nicht zu lange aufzuhalten.", "seite": 89 },
+    { "beschreibung": "Umweltverträglichkeitsprüfungen bei Windkraftprojekten deutlich verschärfen.", "ursachen_ids": [], "ursachen_offen": [6002], "zitat": "Ergänzend werden wir die Umweltverträglichkeitsprüfungen deutlich verschärfen, damit die tatsächlichen ökologischen Folgen von Windkraftprojekten nicht länger im Genehmigungsverfahren marginalisiert werden.", "seite": 83 },
+    { "beschreibung": "Renaturierungsmaßnahmen sollen die touristische und sportliche Nutzung von Wasserwegen nicht behindern.", "ursachen_ids": [], "ursachen_offen": [6002], "zitat": "Geplante Renaturierungsmaßnahmen dürfen der touristischen und sportlichen Nutzung der Wasserwege dabei nicht im Wege stehen.", "seite": 72 }
+  ],
+  "neue_buendel": [
+    { "ursache": 6003, "name": "Vorrang für Dachflächen-PV und versiegelte Flächen", "seite": 84 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Leerstände", "ursache": 6003, "richtung": "Innenentwicklung und Brachen" },
+    { "begriff": "Konversionsfläche", "ursache": 6003, "richtung": "Innenentwicklung und Brachen" },
+    { "begriff": "Verbissgutachten", "ursache": 6006, "richtung": "Wild und Jagd" }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6002, "seiten": [67, 72, 78, 81, 82, 84, 89], "grund": "Keine Ausweisungs-, Pflege-, Personal- oder Geldzusage für Schutzgebiete; Nationalparks nur aufgezählt (S. 67). Renaturierung, Artenschutzgutachten und UVP nur als Grenzfälle erfasst. Stellnetzfischerei (S. 78) als Bekenntnis zu Bestehendem; Windenergieflächenbedarfsgesetz (S. 82) ohne Schutzgebietsbezug; LNG (S. 84) Energiethema." }
+  ],
+  "hebel_nicht_gefunden": [
+    { "ursache": 6003, "hebel": "Flächensparziel festlegen oder aufheben", "seiten": [84, 88, 89, 90], "grund": "Kein Flächensparziel und keine Aufhebung eines solchen genannt; Flächenschutz nur bei PV (S. 84) und Leerstand (S. 90)." },
+    { "ursache": 6003, "hebel": "Gemeindefinanzen und Flächenausweisung", "seiten": [57], "grund": "Kommunalfinanzierung über die Infrastrukturpauschale, ohne Bezug zur Flächenausweisung." },
+    { "ursache": 6003, "hebel": "Baurecht im Außenbereich", "seiten": [88, 89], "grund": "Baurecht vereinfachen (S. 89) allgemein; keine Regel für den Außenbereich genannt." },
+    { "ursache": 6003, "hebel": "Ausweisung von Bauland und Gewerbeflächen", "seiten": [84, 89, 90], "grund": "Keine neue Bauland- oder Gewerbefläche genannt; Umwandlung im Bestand (S. 89) ist keine Ausweisung." }
+  ]
+}
+
+Protokoll
+
+Gelesen: Präambel-Inhaltsverzeichnis S. 2–9 (Kapitel-Zuordnung); Familien- und Bildungsbezug ohne Relevanz; Gesundheit und Sozialsicherung S. 57–66 nur zur Abgrenzung; Flächenland und Tourismus S. 67–72; Naturland S. 72–79 vollständig; Energieland und Windkraft S. 79–84 vollständig; Heimatland, Bauen und Wohnen S. 87–90; Kleingärten S. 92–93.
+
+Nicht erfasst (gelesen, nicht aufgenommen):
+- S. 78: Forstwirtschaft „wieder mehr Bedeutung beizumessen“ – Ziel ohne Handlung.
+- S. 77: „Der Schutz von Wäldern hat absoluten Vorrang“ – Leitbild.
+- S. 79: Wolf (Bestandsbegrenzung, Wildschadensausgleich) – kein Bezug zu Verbiss oder Forstverjüngung.
+- S. 79–80: Wasserqualität, Grundwasser, Messnetze – keine Ursache dieses Themas.
+- S. 74: Nitrat-Messstellennetz – Wasser, keine Ursache dieses Themas.
+- S. 81–82: Windenergieflächenbedarfsgesetz stoppen – Energiepolitik, kein Schutzgebietsbezug.
+- S. 84: LNG-Terminal „Naturschutz hat Vorrang“ – Energieprojekt.
+- S. 92–93: Kleingärten dürfen nicht dem Flächenhunger „geopfert“ werden; Interessen „verbindlich zu berücksichtigen“ – Grenzfall, als Planungsbelang nicht erfasst.
+- S. 84: Ausbau von Freiflächen-PV wird unter Ursache 6003 als ursachen_offen geführt, da keine Siedlungsfläche betroffen.
+
+Seiten ohne Text: nur S. 1 (Titelseite), keine Rolle.
+Stand im PDF: kein abweichendes Beschlussdatum gefunden.
