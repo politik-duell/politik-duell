@@ -20,7 +20,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 - [x] 2 Spiel: Rest besser auffangen (verwandte Themen, Haltungen 17, 22, 23, 36) – Deploy der Edge Function und Seed stehen aus (Freigabe nötig)
 - [ ] 3 Löcher in vorhandenen Themen
 - [ ] 4 Neue Themen – Themen 47–70 in allen Programmen erfasst (28. 12. 2026); Folgen über das Thema hinaus offen (`/nebenwirkungen-erfassen`)
-- [ ] 5 Neue Haltungen und Forderungen – Block 1 (Haltungen 38–52) und Block 2 (53–62, ohne 57) erledigt; Forderungen offen
+- [ ] 5 Neue Haltungen und Forderungen – Block 1 (Haltungen 38–52) und Block 2 (53–62, ohne 57) erledigt; Forderungen nachgetragen (28. 12. 2026)
 - [ ] 6 Nachmessen
 
 ### Trefferquote
@@ -33,17 +33,20 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 | 28. 12. 2026 (Themen 47–66) | 258 von 311 (83 %) | 86 % | 85 % | 78 % | 80 % |
 | 28. 12. 2026 (Themen 47–70) | 276 von 311 (89 %) | 91 % | 92 % | 78 % | 80 % |
 | 28. 12. 2026 (Haltungen 53–62) | 285 von 311 (92 %) | 93 % | 92 % | 80 % | 98 % |
+| 28. 12. 2026 (Forderungen nachgetragen) | 286 von 311 (92 %) | 93 % | 92 % | 82 % | 98 % |
 
 **Frische Probe (28. 12. 2026):** 25 von 30 neu geschriebenen Eingaben mit Ergebnis (83 %, `docs/abdeckung/frisch-2026-12-28.json`). Die Messliste überschätzt die Abdeckung also vermutlich, weil der Katalog an ihr entlang gewachsen ist; 30 Eingaben sind aber wenig. Ohne Ergebnis: Kündigung nach der Elternzeit, kein Ausbildungsplatz, Versicherung zahlt nicht, Sprachhürden im Amt, Spritpreisdeckel.
 
 **Grenzen der Messung:** Eingaben, Häufigkeit (1–3) und Zuordnung stammen von der KI (`docs/abdeckung/eingaben.json`); der Katalog war ihr beim Schreiben in Umrissen schon bekannt. Ob die Spiel-KI jede Eingabe wirklich so zuordnet, zeigt erst die Stichprobe mit `ki:testset`.
 
-### Lückenliste (Stand 28. 12. 2026, 26 Eingaben ohne Ergebnis)
+### Lückenliste (Stand 28. 12. 2026, 25 Eingaben ohne Ergebnis)
 
 - **Ursache oder Thema fehlt:** Baulärm · digitale Hürden im Alter · Berufsorientierung · Ladesäulen · Balkonkraftwerk zur Miete · Anmeldung von Solaranlagen · volle Tierheime · Umgang im Jobcenter · Kreditablehnung durch Computer · Angst vor Krieg · Belastung durch Krisennachrichten
 - **Ursache da, aber in keinem Programm eine Maßnahme:** Paketzustellung · Brieflaufzeiten · Tierarztkosten · abgelehnter Pflegegrad · Videoüberwachung
 - **Fehlende Haltungen:** Grundeinkommen (zurückgestellt, nur ein Programm äußert sich) · Organspende (als Problem geschildert)
-- **Forderungen ohne Lösungsweg:** Wohnungskonzerne enteignen · Grenzkontrollen · Social Media ab 16 · kostenloser Nahverkehr · Bahn in staatlicher Hand · Vier-Tage-Woche · Rauchverbot auf Spielplätzen · Verbot der Massentierhaltung
+- **Forderungen ohne gemeinsamen Lösungsweg**, in allen Programmen gesucht (28. 12. 2026): Wohnungskonzerne enteignen (nur ein Programm) · kostenloser Nahverkehr für alle (vier Vorschläge, unterschiedlich bewertet, daher einzeln) · Bahn in staatlicher Hand (einzelne, verschiedene Wege) · Verbot der Massentierhaltung (Bestandsobergrenze passt zu keiner erfassten Ursache) · Social Media ab 16 und Spritpreisdeckel (keine Forderung danach gefunden)
+- **Forderung mit nahem Lösungsweg, nicht als Treffer gezählt:** Grenzkontrollen („Asylsuchende an den Binnengrenzen zurückweisen“ und „Dauerhafte Binnengrenzkontrollen und Zurückweisungen ablehnen“)
+- **Forderung ohne passende Ursache:** Rauchverbot auf Spielplätzen
 
 ## Arbeitspakete (nacheinander, je Paket eigener Zweig und Pull Request)
 
