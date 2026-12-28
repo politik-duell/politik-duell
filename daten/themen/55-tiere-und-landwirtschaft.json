@@ -1,0 +1,136 @@
+{
+  "id": 55,
+  "name": "Tiere und Landwirtschaft",
+  "beschreibung": "Sorgen um Tiere im Stall, auf der Weide und zu Hause und um die Zukunft der Höfe.",
+  "ziel": "Tiere werden gut gehalten, Höfe können von ihrer Arbeit leben und fortbestehen, und wer Tiere hält, kann sie schützen und bezahlbar versorgen.",
+  "schlagwoerter": [
+    "tierschutz",
+    "tierwohl",
+    "massentierhaltung",
+    "maststall",
+    "landwirtschaft",
+    "bauern",
+    "milchpreis",
+    "hofnachfolge",
+    "ackerland",
+    "wolf",
+    "tierarzt",
+    "haustier"
+  ],
+  "ursachen": [
+    {
+      "id": 5501,
+      "beschreibung": "In Ställen wird Tierschutzrecht oft verletzt: 2024 gab es in knapp jedem vierten kontrollierten Betrieb Verstöße, kontrolliert wurde nur rund jeder fünfte.",
+      "alltag": "In Ställen werden Tierschutzregeln verletzt, und kontrolliert wird nur ein kleiner Teil der Betriebe",
+      "quelle_url": "https://www.landwirtschaft.de/tier-und-pflanze/tier/nutztiere-allgemein/wie-oft-werden-tierhaltende-betriebe-kontrolliert",
+      "ebene": "land",
+      "schlagwoerter": [
+        "tierschutzkontrolle",
+        "veterinaeramt",
+        "stall",
+        "tierquaelerei",
+        "mast"
+      ]
+    },
+    {
+      "id": 5502,
+      "beschreibung": "Tiergerechtere Haltung kostet deutlich mehr (Agrarbeirat 2015: 13 bis 23 %, 3 bis 5 Mrd. Euro im Jahr). Kleine Mengen solcher Ware verteuern Schlachtung, Verarbeitung und Handel.",
+      "alltag": "Tiere besser zu halten kostet deutlich mehr, und solange nur wenig Tierwohl-Ware verkauft wird, bleibt sie besonders teuer",
+      "quelle_url": "https://www.bmleh.de/SharedDocs/Downloads/DE/_Ministerium/Beiraete/agrarpolitik/GutachtenNutztierhaltung-Kurzfassung.pdf?__blob=publicationFile&v=2",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "tierwohl",
+        "stallumbau",
+        "massentierhaltung",
+        "maststall",
+        "fleischpreis"
+      ]
+    },
+    {
+      "id": 5503,
+      "beschreibung": "Erzeugerpreise für Milch hängen am Weltmarkt und schwanken stark (Okt. 2026: 13,7 % unter Vorjahr). Milchhöfe haben langfristig wenig gewonnen.",
+      "alltag": "Der Milchpreis richtet sich nach dem Weltmarkt und bricht immer wieder ein, davon kann mein Hof schlecht leben",
+      "gilt_fuer": "Milchviehbetriebe",
+      "quelle_url": "https://www.monopolkommission.de/en/publications/further-topics/food/press/food-retailers-under-pressure-consolidation-is-on-the-rise-competition-is-waning",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "milchpreis",
+        "weltmarkt",
+        "milchbauer"
+      ]
+    },
+    {
+      "id": 5504,
+      "beschreibung": "Lieferverträge binden Milchhöfe lange und ausschließlich an eine Molkerei; der Preis steht oft erst nach der Lieferung fest (Bundeskartellamt 2017).",
+      "alltag": "Ich bin lange an meine Molkerei gebunden und erfahre den Milchpreis erst, nachdem ich geliefert habe",
+      "gilt_fuer": "Milchviehbetriebe mit Liefervertrag bei einer Molkerei",
+      "quelle_url": "https://bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2017/13_03_2017_Milch.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "molkerei",
+        "liefervertrag",
+        "milchpreis"
+      ]
+    },
+    {
+      "id": 5505,
+      "beschreibung": "Vor allem kleinere Höfe haben oft keine Nachfolge: In Niedersachsen war sie 2020 unter 100 Hektar nur bei knapp einem Drittel geregelt (Inhaber ab 55).",
+      "alltag": "Unser eher kleiner Hof findet niemanden, der ihn übernimmt",
+      "gilt_fuer": "Familienbetriebe, vor allem kleinere",
+      "quelle_url": "https://www.statistik.niedersachsen.de/presse/endgultige-ergebnisse-der-landwirtschaftszahlung-2020-landwirtschaft-als-lebengrundlage-in-niedersachsen-204217.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "hofnachfolge",
+        "nachfolger",
+        "hofaufgabe",
+        "hofsterben"
+      ]
+    },
+    {
+      "id": 5506,
+      "beschreibung": "Immer mehr Agrarfläche bewirtschaften Unternehmensgruppen (2024: 13 %, 2020: 11 %), meist im Osten und oft mit Spitze von außerhalb der Landwirtschaft.",
+      "alltag": "Immer mehr Land wird von Unternehmensgruppen bewirtschaftet, hinter denen oft Geldgeber von außerhalb der Landwirtschaft stehen",
+      "gilt_fuer": "Agrarflächen, vor allem in Ostdeutschland",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_135_41.html",
+      "ebene": "land",
+      "schlagwoerter": [
+        "investoren",
+        "ackerland",
+        "bodenpreise",
+        "pacht"
+      ]
+    },
+    {
+      "id": 5507,
+      "beschreibung": "Wölfe reißen Weidetiere (2025: 990 Übergriffe). Ungeschützte Herden sind leichte Beute, und auch ein Mindestschutz hält Wölfe nicht immer ab.",
+      "alltag": "Wölfe reißen unsere Weidetiere, und die Herde sicher zu schützen ist schwer",
+      "gilt_fuer": "Weidetierhaltung in Wolfsgebieten",
+      "quelle_url": "https://www.dbb-wolf.de/wolfsmanagement/herdenschutz/schadensstatistik",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "wolf",
+        "schafe",
+        "wolfsriss",
+        "herdenschutz",
+        "weidetiere"
+      ]
+    },
+    {
+      "id": 5508,
+      "beschreibung": "Tierärztliche Leistungen wurden sprunghaft teurer: im August 2023 um 27,2 % gegenüber dem Vorjahr, eine Folge der angepassten Gebührenordnung von 2022.",
+      "alltag": "Seit der neuen Gebührenordnung kann ich den Tierarzt für mein Tier kaum noch bezahlen",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2023/PD23_40_p002.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "tierarzt",
+        "tierarztkosten",
+        "got",
+        "haustier"
+      ]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  }
+}

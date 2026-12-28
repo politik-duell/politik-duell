@@ -1,0 +1,122 @@
+{
+  "id": 57,
+  "name": "Politik, Einfluss und verlässliche Nachrichten",
+  "beschreibung": "Menschen fühlen sich von der Politik wenig gehört, sehen ungleichen Einfluss und wissen nicht, welchen Nachrichten sie glauben können.",
+  "ziel": "Menschen erleben, dass ihre Anliegen politisch zählen, sehen, wer Gesetze beeinflusst, und finden auch vor Ort Nachrichten, denen sie begründet vertrauen können.",
+  "schlagwoerter": [
+    "politiker hoeren nicht zu",
+    "lobbyismus",
+    "parteispenden",
+    "konzerne",
+    "nachrichten",
+    "fake news",
+    "medienvertrauen",
+    "lokalzeitung"
+  ],
+  "ursachen": [
+    {
+      "id": 5701,
+      "beschreibung": "Bundestagsentscheidungen folgten 1998–2013 eher den Ansichten Besserverdienender, bei Ärmeren ohne Zusammenhang. Forschende sehen die soziale Herkunft der Abgeordneten als einen Grund.",
+      "alltag": "Politik hört eher auf Gutverdienende als auf Leute wie mich, auch wegen der sozialen Herkunft der Abgeordneten",
+      "gilt_fuer": "Bundespolitik; Menschen mit wenig Einkommen",
+      "quelle_url": "https://blogs.lse.ac.uk/europpblog/2020/10/02/why-mps-do-not-represent-everyone-equally-well/",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "politiker hoeren nicht zu",
+        "einfache leute",
+        "abgehoben",
+        "abgeordnete",
+        "nicht vertreten"
+      ]
+    },
+    {
+      "id": 5702,
+      "beschreibung": "Wirtschaftsverbände und Unternehmen hatten weit häufiger Hausausweise für den Bundestag als andere Interessengruppen. Der informelle Zugang war ungleich verteilt (Studie von 2021).",
+      "alltag": "Unternehmen und Wirtschaftsverbände kommen viel leichter an Abgeordnete heran als andere Gruppen",
+      "gilt_fuer": "Bundestag",
+      "quelle_url": "https://news.rub.de/wissenschaft/2021-04-27-politikwissenschaft-auf-offener-buehne-und-hinter-verschlossenen-tueren",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "lobby",
+        "lobbyisten",
+        "konzerne",
+        "wirtschaftsverbaende",
+        "einfluss auf gesetze"
+      ]
+    },
+    {
+      "id": 5703,
+      "beschreibung": "Treffen und Kontakte der Regierung mit Lobbyisten sind nicht ausreichend offengelegt (GRECO 2025). Parteispenden sind nicht gedeckelt und erst über 10.000 Euro im Jahr namentlich genannt.",
+      "alltag": "Ich erfahre zu wenig darüber, welche Lobbyisten die Regierung trifft, und an Parteien darf ohne Obergrenze gespendet werden",
+      "quelle_url": "https://www.bmjv.de/SharedDocs/Downloads/DE/Themen/Nav_Themen/Greco_Second_Compliance_Report_2025.pdf?__blob=publicationFile&v=1",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "lobbyregister",
+        "lobbytreffen",
+        "parteispenden",
+        "grossspenden",
+        "gekaufte politik",
+        "transparenz"
+      ]
+    },
+    {
+      "id": 5704,
+      "beschreibung": "Ein Teil der Bevölkerung zweifelt an der Unabhängigkeit der Medien: 2024 meinten 24 %, sie manipulierten Hand in Hand mit der Politik die Meinung. 20 % misstrauten etablierten Medien.",
+      "alltag": "Ich habe den Eindruck, dass Medien und Politik Hand in Hand arbeiten, und traue den Berichten deshalb nicht",
+      "quelle_url": "https://medienvertrauen.uni-mainz.de/forschungsergebnisse-der-welle-2024/",
+      "ebene": "land",
+      "schlagwoerter": [
+        "medien nicht glauben",
+        "einseitige nachrichten",
+        "luegenpresse",
+        "medienvertrauen",
+        "unabhaengige medien"
+      ]
+    },
+    {
+      "id": 5705,
+      "beschreibung": "Die gedruckte Auflage der Tageszeitungen sinkt weiter (Ende 2025: minus 5,7 % zum Vorjahr). Schon 2023 hatte fast jeder zweite Kreis nur noch eine unabhängige lokale Tageszeitung.",
+      "alltag": "Gedruckte Zeitungen verkaufen sich immer schlechter, und bei mir vor Ort bleibt höchstens eine unabhängige Lokalzeitung",
+      "gilt_fuer": "Orte mit höchstens einer unabhängigen lokalen Tageszeitung",
+      "quelle_url": "https://www.wuestenradar.de/news/karte-zeigt-zeitungsschwund/",
+      "ebene": "land",
+      "schlagwoerter": [
+        "lokalzeitung",
+        "zeitungssterben",
+        "lokalnachrichten",
+        "lokaljournalismus",
+        "keine zeitung mehr"
+      ]
+    },
+    {
+      "id": 5706,
+      "beschreibung": "Nachricht, Werbung und Falschmeldung sind schwer zu trennen: 2026 sorgte sich knapp die Hälfte, Fakten online nicht zu erkennen. Im Test 2020 erkannten nur 23 % eine getarnte Anzeige.",
+      "alltag": "Ich kann online oft nicht sicher erkennen, was Nachricht, Werbung oder Falschmeldung ist",
+      "gilt_fuer": "Nachrichten und Inhalte im Internet",
+      "quelle_url": "https://leibniz-hbi.de/hbi-news/presseinfo/nachrichtennutzung-ueber-soziale-medien-steigt/",
+      "ebene": "land",
+      "schlagwoerter": [
+        "fake news",
+        "falschmeldungen",
+        "desinformation",
+        "werbung erkennen",
+        "was ist wahr"
+      ]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Ich weiß nicht mehr, welchen Nachrichten ich glauben kann",
+      "ursachen_ids": [
+        5704,
+        5706
+      ],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  }
+}

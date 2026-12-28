@@ -1,0 +1,147 @@
+{
+  "id": 61,
+  "name": "Müll, Verpackung und Verschwendung",
+  "beschreibung": "Müll liegt herum, vieles ist aufwendig verpackt, die Müllgebühren steigen und gutes Essen landet in der Tonne.",
+  "ziel": "Menschen leben in sauberen Orten, wenig Verpackung und gutes Essen landen im Müll, und die Müllgebühren bleiben tragbar.",
+  "schlagwoerter": [
+    "muell",
+    "abfall",
+    "verpackung",
+    "plastik",
+    "muellgebuehren",
+    "muelltonne",
+    "lebensmittelverschwendung",
+    "containern",
+    "vermuellung"
+  ],
+  "ursachen": [
+    {
+      "id": 6101,
+      "beschreibung": "Herstellung und Vertrieb erzeugen viel Einwegverpackung: kleine Portionen, Zusatzfunktionen, Essen außer Haus, Versandhandel. 2023 fielen 17,9 Mio. Tonnen Verpackungsabfall an.",
+      "alltag": "Was ich kaufe, steckt oft in viel Einwegverpackung: kleine Portionen, Essen zum Mitnehmen, Pakete aus dem Versandhandel",
+      "quelle_url": "https://www.umweltbundesamt.de/daten/ressourcen-abfall/verwertung-entsorgung-ausgewaehlter-abfallarten/verpackungsabfaelle",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "verpackung",
+        "plastik",
+        "einweg",
+        "dreifach verpackt",
+        "versandkarton",
+        "to go"
+      ]
+    },
+    {
+      "id": 6102,
+      "beschreibung": "Abfall bleibt draußen liegen: aus Gleichgültigkeit und Bequemlichkeit, bei fehlenden Behältern, Kontrollen oder Strafen. Mehr Aufenthalt draußen und Essen für unterwegs verstärken das.",
+      "alltag": "Draußen bleibt Müll liegen, weil er vielen egal ist, Mülleimer und Kontrollen fehlen und viel unterwegs gegessen wird",
+      "quelle_url": "https://www.abfallratgeber.bayern.de/haushalte/vermuellung_der_landschaft/index.htm",
+      "ebene": "land",
+      "schlagwoerter": [
+        "muell auf der strasse",
+        "vermuellung",
+        "littering",
+        "dreck",
+        "muelleimer",
+        "kippen",
+        "park"
+      ]
+    },
+    {
+      "id": 6103,
+      "beschreibung": "Abfuhr und Entsorgung werden teurer, etwa durch Tarifabschlüsse, Kraftstoffpreise, Brandschutz und den CO₂-Preis, der seit 2024 auch für die Müllverbrennung gilt.",
+      "alltag": "Ich zahle mehr für den Müll, weil Abfuhr und Verbrennung teurer werden, etwa durch Löhne, Kraftstoff und den CO₂-Preis",
+      "quelle_url": "https://www.rsag.de/news/abfallgebuehren-2026",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "muellgebuehren",
+        "co2 preis",
+        "muellverbrennung",
+        "muellabfuhr teurer",
+        "nebenkosten"
+      ]
+    },
+    {
+      "id": 6104,
+      "beschreibung": "Viele Kosten der Abfallwirtschaft sind fest. Sinken Müllmenge oder Einwohnerzahl, sinken sie nicht mit, und die Gebührensätze steigen.",
+      "alltag": "Auch wenn weniger Müll anfällt, wird es für mich nicht billiger, weil feste Kosten bleiben und sich auf weniger Menge verteilen",
+      "quelle_url": "https://www.lra-sm.de/abfallgebuehren-werden-ab-2027-angepasst-kreistag-beschliesst-neue-abfall-und-abfallgebuehrensatzung/",
+      "ebene": "land",
+      "schlagwoerter": [
+        "grundgebuehr",
+        "tonne seltener geleert",
+        "leerung",
+        "fixkosten",
+        "muellgebuehren"
+      ]
+    },
+    {
+      "id": 6105,
+      "beschreibung": "In Haushalten verdirbt Essen oder bleibt übrig. In einer Studie von 2022 nannten 36 % zu viel Gekochtes, 33 % zu große Packungen und 32 % geänderte Pläne.",
+      "alltag": "Bei mir zu Hause verdirbt Essen oder bleibt übrig, weil Packungen zu groß sind, ich zu viel koche oder sich Pläne ändern",
+      "quelle_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9657712/",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "essen wegwerfen",
+        "lebensmittel verdorben",
+        "packung zu gross",
+        "reste"
+      ]
+    },
+    {
+      "id": 6106,
+      "beschreibung": "Vorgaben des Handels an Aussehen und Qualität, oft strenger als das Gesetz, führen dazu, dass genießbares Obst und Gemüse nicht verkauft wird und verloren gehen kann.",
+      "alltag": "Einwandfreies Obst und Gemüse kommt oft nicht in den Verkauf, weil der Handel hohe Anforderungen an Aussehen und Qualität stellt",
+      "quelle_url": "https://www.mdpi.com/2304-8158/12/10/1984",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "krummes gemuese",
+        "handelsnormen",
+        "supermarkt wirft weg",
+        "obst aussortiert"
+      ]
+    },
+    {
+      "id": 6107,
+      "beschreibung": "Weggeworfene Lebensmittel sind rechtlich nicht frei verfügbar: Wer sie ungefragt aus Abfallbehältern mitnimmt, kann wegen Diebstahls verurteilt werden.",
+      "alltag": "Noch gute Lebensmittel aus der Tonne darf ich nicht mitnehmen, ohne eine Strafe wegen Diebstahls zu riskieren",
+      "quelle_url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/08/rk20200805_2bvr198519.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "containern",
+        "essen retten",
+        "diebstahl",
+        "supermarkt tonne",
+        "strafbar"
+      ]
+    },
+    {
+      "id": 6108,
+      "beschreibung": "Spenden unverkaufter Lebensmittel scheitern auch an Vorgaben, etwa zur Rückverfolgbarkeit, und an Haftungssorgen. Ein Rechtsgutachten sieht dafür keine relevanten Erleichterungen.",
+      "alltag": "Übrige Lebensmittel zu spenden ist schwer, weil strenge Vorgaben und Haftungssorgen Betriebe und Tafeln abschrecken können",
+      "quelle_url": "https://www.uni-marburg.de/de/fb01/forschung-1/forschungszentrum-und-projekte-1/forschungsstellen/lebensmittelrecht-marburg/forschung/rechtsgutachten-lebensmittelverschwendung.pdf",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "lebensmittelspende",
+        "tafel",
+        "essen spenden",
+        "haftung",
+        "unverkauftes essen"
+      ]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Meine Müllgebühren steigen",
+      "ursachen_ids": [
+        6103,
+        6104
+      ],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  }
+}

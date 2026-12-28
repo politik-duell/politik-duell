@@ -1,0 +1,142 @@
+{
+  "thema_id": 56,
+  "stand": "2026-12-28",
+  "herkunft": "Perspektivenprüfung 28. 12. 2026",
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5601,
+        5605
+      ],
+      "text": "Zu 1: Folgen von Lebenseinschnitten für Zahlungsfähigkeit und Schulden. Zu 5: Folgen für die Wohnung. Zusagen ohne Bezug zu Schulden oder Wohnen zählen bei keiner. Trennung oder Krankheit allgemein ohne diesen Bezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5601
+      ],
+      "text": "Zu 1: Absicherung bei Jobverlust, Krankheit, Unfall, Trennung, Tod, gescheiterter Selbstständigkeit und Entschuldung danach. Nicht: Suchtprävention ohne Bezug zu Schulden (Thema Sucht). Insolvenzregeln oder Schuldnerberatung ohne genannten Auslöser: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5602
+      ],
+      "text": "Zu 2: Zusagen, die niedriges Einkommen ausdrücklich mit Schulden oder unbezahlbaren Rechnungen verbinden, sowie Pfändungsfreigrenzen. Allgemeine Lohn-, Steuer- oder Grundsicherungspolitik: nur als ursachen_offen (Thema Armut)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5603
+      ],
+      "text": "Zu 3: Regeln für Kredite, Ratenkauf, Später-Bezahlen, Kreditwürdigkeitsprüfung, Finanzbildung. Nicht: Abofallen und Verträge (Thema Verbraucherschutz). Inkassokosten: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5604
+      ],
+      "text": "Zu 4: Mietschuldenübernahme, Schonfrist, Räumungsschutz bei Zahlungsrückstand, Direktzahlung der Miete, Fachstellen. Nicht: Eigenbedarf und Nebenkostenstreit (Thema Mietverhältnis), Energiepreise. Kündigungsschutz ohne Bezug zu Zahlungsrückstand: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5605
+      ],
+      "text": "Zu 5: Hilfen, damit Trennung, Haft, Krankheit oder Jobende nicht zum Wohnungsverlust führen: Übergang aus der Haft, Schutz bei Werkswohnungen, Beratung bei Trennung mit Wohnbezug. Gewaltschutz ohne Wohnbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5606
+      ],
+      "text": "Zu 6: Wohnungen gezielt für Wohnungslose (Housing First, Belegungsrechte), Schutz vor Diskriminierung bei der Vergabe, Wege von der Straße in Wohnraum. Neubau, Mietpreise, Sozialwohnungen, Zuzug ohne Bezug zu Wohnungslosen: Thema Miete, hier nur als ursachen_offen."
+    }
+  ],
+  "suchbegriffe": {
+    "5601": {
+      "Absicherung ausbauen": [
+        "erwerbsminderung",
+        "arbeitslosengeld",
+        "krankengeld"
+      ],
+      "Rückkehr in Arbeit": [
+        "wiedereinstieg in arbeit",
+        "zurück in arbeit"
+      ],
+      "Entschuldung und Neustart": [
+        "restschuldbefreiung",
+        "entschuldung",
+        "privatinsolvenz",
+        "zweite chance"
+      ]
+    },
+    "5602": {
+      "Einkommen schützen": [
+        "pfändungsfreigrenz",
+        "pfändungsschutz",
+        "überschuldung"
+      ],
+      "Arbeit lohnend machen": [
+        "schuldenfalle",
+        "mehr netto"
+      ]
+    },
+    "5603": {
+      "Kredite stärker regeln": [
+        "ratenkauf",
+        "wucher",
+        "dispozins",
+        "kreditwürdigkeit",
+        "später bezahlen"
+      ],
+      "Wissen und Eigenverantwortung": [
+        "finanzbildung",
+        "finanzielle bildung",
+        "eigenverantwortung"
+      ]
+    },
+    "5604": {
+      "Mieter schützen": [
+        "mietschuld",
+        "schonfrist",
+        "räumung"
+      ],
+      "Vermieter absichern": [
+        "direktzahlung der miete",
+        "mietausfall",
+        "mietnomad"
+      ]
+    },
+    "5605": {
+      "Übergänge begleiten": [
+        "übergangsmanagement",
+        "haftentlass",
+        "werkswohnung",
+        "wohnungsverlust"
+      ],
+      "Eigene Vorsorge und Familie": [
+        "trennungsberatung",
+        "familienberatung"
+      ]
+    },
+    "5606": {
+      "Wohnraum für Wohnungslose": [
+        "housing first",
+        "wohnungslos",
+        "obdachlos",
+        "belegungsrecht"
+      ],
+      "Diskriminierung abbauen": [
+        "diskriminierung bei der wohnungs",
+        "gleichbehandlungsgesetz"
+      ],
+      "Ordnung im öffentlichen Raum": [
+        "platzverw",
+        "campieren",
+        "lagern im öffentlichen"
+      ]
+    }
+  }
+}

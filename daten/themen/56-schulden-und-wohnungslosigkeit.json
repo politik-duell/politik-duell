@@ -1,0 +1,132 @@
+{
+  "id": 56,
+  "name": "Schulden und Wohnungslosigkeit",
+  "beschreibung": "Menschen kommen mit Schulden nicht mehr zurecht, verlieren ihre Wohnung oder finden keine neue.",
+  "ziel": "Menschen können ihre Rechnungen dauerhaft bezahlen oder ihre Schulden wieder abbauen und haben eine eigene, sichere Wohnung.",
+  "schlagwoerter": [
+    "schulden",
+    "ueberschuldung",
+    "inkasso",
+    "pleite",
+    "privatinsolvenz",
+    "mietschulden",
+    "wohnungslos",
+    "obdachlos",
+    "auf der strasse",
+    "wohnung verloren"
+  ],
+  "ursachen": [
+    {
+      "id": 5601,
+      "beschreibung": "Jobverlust, Krankheit, Sucht, Unfall, Trennung, Todesfall oder gescheiterte Selbstständigkeit führen dazu, dass Verpflichtungen nicht mehr bezahlbar sind.",
+      "alltag": "Jobverlust, Krankheit, Sucht, Unfall, Trennung, ein Todesfall oder eine gescheiterte Selbstständigkeit haben mich in Schulden gebracht",
+      "quelle_url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "arbeitslos",
+        "job verloren",
+        "krank",
+        "unfall",
+        "trennung",
+        "scheidung",
+        "selbststaendigkeit"
+      ]
+    },
+    {
+      "id": 5602,
+      "beschreibung": "Das Einkommen ist über längere Zeit so niedrig, dass laufende Verpflichtungen nicht gedeckt werden und Schulden entstehen.",
+      "alltag": "Mein Einkommen ist seit Langem so niedrig, dass ich Rechnungen nicht bezahlen kann und Schulden mache",
+      "quelle_url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "geld reicht nicht",
+        "niedriges einkommen",
+        "dispo",
+        "rechnungen"
+      ]
+    },
+    {
+      "id": 5603,
+      "beschreibung": "Ausgaben und Zahlungsverpflichtungen passen über längere Zeit nicht zum Einkommen (amtlich: unwirtschaftliche Haushaltsführung).",
+      "alltag": "Ich habe länger mehr ausgegeben, als mein Geld hergibt, und sitze deshalb auf Schulden",
+      "quelle_url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "ratenkauf",
+        "kredit",
+        "ueber die verhaeltnisse",
+        "zu viel ausgegeben"
+      ]
+    },
+    {
+      "id": 5604,
+      "beschreibung": "Mietschulden führen zum Verlust der Wohnung. 2024 hatten 37 % der befragten Wohnungslosen ihre Wohnung deswegen verloren.",
+      "alltag": "Ich habe wegen Mietschulden meine Wohnung verloren",
+      "quelle_url": "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "mietschulden",
+        "raeumung",
+        "zwangsraeumung",
+        "kuendigung",
+        "wohnung verloren"
+      ]
+    },
+    {
+      "id": 5605,
+      "beschreibung": "Trennung, Haft, Krankheit oder das Ende eines Arbeitsverhältnisses, an das die Wohnung gebunden war, führen zum Verlust der Wohnung.",
+      "alltag": "Durch Trennung, Haft, Krankheit oder das Ende eines Jobs, an dem meine Wohnung hing, habe ich mein Zuhause verloren",
+      "quelle_url": "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1",
+      "ebene": "land",
+      "schlagwoerter": [
+        "trennung",
+        "haft",
+        "entlassen",
+        "werkswohnung",
+        "dienstwohnung",
+        "sofa bei freunden"
+      ]
+    },
+    {
+      "id": 5606,
+      "beschreibung": "Wer wohnungslos ist, kommt schwer an eine neue Wohnung: 2024 gaben 53 % an, bei der Suche wegen ihrer Wohnungslosigkeit diskriminiert zu werden.",
+      "alltag": "Ich habe keine Wohnung, und bei der Suche werde ich benachteiligt, weil ich wohnungslos bin",
+      "gilt_fuer": "Menschen ohne eigene Wohnung, nicht Wohnungssuche aus einem bestehenden Mietverhältnis",
+      "quelle_url": "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1",
+      "ebene": "land",
+      "schlagwoerter": [
+        "wohnungslos",
+        "obdachlos",
+        "keine wohnung",
+        "sofa",
+        "notunterkunft",
+        "diskriminierung"
+      ]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Ich habe Schulden und weiß nicht mehr weiter",
+      "ursachen_ids": [
+        5601,
+        5602,
+        5603
+      ],
+      "ki_entwurf": true
+    },
+    {
+      "nr": 2,
+      "alltag": "Ich habe meine Wohnung verloren",
+      "ursachen_ids": [
+        5604,
+        5605
+      ],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  }
+}

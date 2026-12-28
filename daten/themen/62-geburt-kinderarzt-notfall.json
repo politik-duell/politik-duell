@@ -1,0 +1,103 @@
+{
+  "id": 62,
+  "name": "Geburt, Kinderarzt, Notfall und Apotheke",
+  "beschreibung": "Hilfe rund um Geburt, Kinder, Notfälle und Medikamente ist nicht da oder lässt auf sich warten.",
+  "ziel": "Familien und Kranke bekommen rund um Geburt, Kindergesundheit, Notfall und Medikamente rechtzeitig die passende Hilfe in erreichbarer Nähe.",
+  "schlagwoerter": [
+    "hebamme",
+    "geburtsstation",
+    "kreisssaal",
+    "kinderarzt",
+    "notaufnahme",
+    "rettungswagen",
+    "notarzt",
+    "apotheke"
+  ],
+  "ursachen": [
+    {
+      "id": 6201,
+      "beschreibung": "Hebammen können die Nachfrage nicht decken (Bayern 2016: 71 % bekamen mehr Wochenbett-Anfragen als annehmbar). Belastung und geringes Einkommen drängen viele zum Kürzertreten.",
+      "alltag": "Hebammen sind ausgebucht: Sie können nicht alle Anfragen annehmen, und Belastung und geringes Einkommen drängen viele zum Kürzertreten",
+      "quelle_url": "https://www.iges.com/ergebnisse/projekte/2018/hebammen/index_ger.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "hebamme",
+        "wochenbett",
+        "nachsorge",
+        "schwangerschaft"
+      ]
+    },
+    {
+      "id": 6202,
+      "beschreibung": "Geburtsabteilungen werden aufgegeben, eher bei wenigen Geburten, ohne Kinderklinik und in dünn besiedelten Gebieten. Kliniken mit Entbindungen: 1991 1.186, 2024 578.",
+      "alltag": "Geburtsstationen schließen, eher bei wenigen Geburten, ohne Kinderklinik und in dünn besiedelten Gegenden",
+      "gilt_fuer": "Geburtshilfe, nicht andere Klinikabteilungen",
+      "quelle_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077609/",
+      "ebene": "land",
+      "schlagwoerter": [
+        "geburtsstation",
+        "kreisssaal",
+        "entbindung",
+        "geburtsklinik"
+      ]
+    },
+    {
+      "id": 6203,
+      "beschreibung": "2025 gab es mehr Kinderärzte (1 je 1.603 unter 18), doch die Kapazität wächst nicht im selben Maß: mehr Arbeit, womöglich mehr Teilzeit. 30 % sind ab 60; regional ungleich verteilt.",
+      "alltag": "Kinderarztpraxen nehmen nicht jedes Kind auf: mehr Arbeit je Praxis, womöglich mehr Teilzeit und regional ungleich verteilte Ärztinnen und Ärzte",
+      "gilt_fuer": "Kinder- und Jugendarztpraxen, nicht Haus- oder Facharztpraxen für Erwachsene",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N080_23.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "kinderarzt",
+        "kinderaerztin",
+        "aufnahmestopp",
+        "u-untersuchung"
+      ]
+    },
+    {
+      "id": 6204,
+      "beschreibung": "Weniger dringende Fälle landen in der Notaufnahme, weil die Praxis (vermutlich) zu ist, Akuttermine fehlen oder sie dorthin verweist. Das trägt zur Überfüllung bei.",
+      "alltag": "In der Notaufnahme sitzen auch viele weniger dringende Fälle, weil Praxen zu sind, Akuttermine fehlen oder die Praxis selbst dorthin schickt",
+      "quelle_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11877155/",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "notaufnahme",
+        "wartezeit",
+        "bereitschaftsdienst",
+        "116117"
+      ]
+    },
+    {
+      "id": 6205,
+      "beschreibung": "Der Rettungsdienst wird zunehmend bei wenig dringenden Beschwerden gerufen. Das verringert die Verfügbarkeit von Rettungswagen für zeitkritische Notfälle.",
+      "alltag": "Der Rettungsdienst wird immer öfter bei weniger dringenden Beschwerden gerufen, dann fehlt der Wagen für echte Notfälle",
+      "quelle_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849939/",
+      "ebene": "land",
+      "schlagwoerter": [
+        "rettungswagen",
+        "rettungsdienst",
+        "notarzt",
+        "notruf",
+        "112"
+      ]
+    },
+    {
+      "id": 6206,
+      "beschreibung": "Apotheken geben auf (2021: 18.461, 2024: 17.041): Bei niedrigem Umsatz und starker Konkurrenz, auch durch Versand, trägt sich der Betrieb schwer; Nachfolge und Nachwuchs fehlen.",
+      "alltag": "Apotheken geben auf: zu wenig Umsatz, Konkurrenz auch durch Versandhandel, keine Nachfolge und zu wenig Nachwuchs",
+      "quelle_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887101/",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "apotheke",
+        "apothekensterben",
+        "versandapotheke",
+        "notdienst"
+      ]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  }
+}
