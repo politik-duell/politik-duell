@@ -3,16 +3,7 @@
   "name": "Einbürgerung, Familiennachzug und Zusammenleben im Viertel",
   "beschreibung": "Menschen warten lange auf Einbürgerung oder Familiennachzug oder können sich in ihrem Viertel schwer verständigen.",
   "ziel": "Menschen erfahren in absehbarer Zeit, ob sie eingebürgert werden oder ihre Familie nachkommen kann, und können sich mit ihren Nachbarn verständigen.",
-  "schlagwoerter": [
-    "einbuergerung",
-    "deutscher pass",
-    "familiennachzug",
-    "visum",
-    "botschaft",
-    "ehepartner nachholen",
-    "deutsch im viertel",
-    "nachbarschaft"
-  ],
+  "schlagwoerter": ["einbuergerung", "deutscher pass", "familiennachzug", "visum", "botschaft", "ehepartner nachholen", "deutsch im viertel", "nachbarschaft"],
   "ursachen": [
     {
       "id": 6701,
@@ -20,12 +11,7 @@
       "alltag": "Die Einbürgerungsbehörde kommt mit den vielen Anträgen nicht hinterher, und ich warte und warte",
       "quelle_url": "https://mediendienst-integration.de/news/weniger-antraege-doch-bearbeitungsstau-waechst/",
       "ebene": "land",
-      "schlagwoerter": [
-        "einbuergerung",
-        "wartezeit",
-        "behoerde",
-        "personal"
-      ]
+      "schlagwoerter": ["einbuergerung", "wartezeit", "behoerde", "personal"]
     },
     {
       "id": 6702,
@@ -33,12 +19,7 @@
       "alltag": "Die Regeln für die Einbürgerung sind so kompliziert, dass die Prüfung meines Antrags lange dauert",
       "quelle_url": "https://www.svr-migration.de/en/press/annual-report-2025/",
       "ebene": "bund",
-      "schlagwoerter": [
-        "einbuergerung",
-        "unterlagen",
-        "pruefung",
-        "regeln"
-      ]
+      "schlagwoerter": ["einbuergerung", "unterlagen", "pruefung", "regeln"]
     },
     {
       "id": 6703,
@@ -46,13 +27,7 @@
       "alltag": "Für den Familiennachzug gibt es viele Anträge und viel zu prüfen, deshalb wartet meine Familie lange auf das Visum",
       "quelle_url": "https://dserver.bundestag.de/btd/21/078/2107837.pdf",
       "ebene": "bund",
-      "schlagwoerter": [
-        "visum",
-        "botschaft",
-        "wartezeit",
-        "pruefung",
-        "familiennachzug"
-      ]
+      "schlagwoerter": ["visum", "botschaft", "wartezeit", "pruefung", "familiennachzug"]
     },
     {
       "id": 6704,
@@ -61,11 +36,7 @@
       "gilt_fuer": "Subsidiär Schutzberechtigte",
       "quelle_url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw23-de-familiennachzug-1083664",
       "ebene": "bund",
-      "schlagwoerter": [
-        "subsidiaerer schutz",
-        "familiennachzug",
-        "aussetzung"
-      ]
+      "schlagwoerter": ["subsidiaerer schutz", "familiennachzug", "aussetzung"]
     },
     {
       "id": 6705,
@@ -74,11 +45,7 @@
       "gilt_fuer": "Ehegattennachzug; Ausnahmen etwa bei Krankheit, Behinderung oder visumfreier Staatsangehörigkeit",
       "quelle_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html",
       "ebene": "bund",
-      "schlagwoerter": [
-        "sprachnachweis",
-        "deutschtest",
-        "ehegattennachzug"
-      ]
+      "schlagwoerter": ["sprachnachweis", "deutschtest", "ehegattennachzug"]
     },
     {
       "id": 6706,
@@ -87,12 +54,7 @@
       "gilt_fuer": "Städte vor allem in Ost- und Norddeutschland und im Ruhrgebiet",
       "quelle_url": "https://www.wzb.eu/de/pressemitteilung/trennung-von-arm-und-reich-staedte-im-osten-und-im-ruhrgebiet-besonders-betroffen",
       "ebene": "land",
-      "schlagwoerter": [
-        "viertel",
-        "arme stadtteile",
-        "wohnen",
-        "segregation"
-      ]
+      "schlagwoerter": ["viertel", "arme stadtteile", "wohnen", "segregation"]
     },
     {
       "id": 6707,
@@ -101,11 +63,7 @@
       "gilt_fuer": "Zugewanderte ohne Kursanspruch, etwa Asylsuchende und Geduldete",
       "quelle_url": "https://mediendienst-integration.de/bildung/sprache/wie-viele-personen-nehmen-an-integrationskursen-teil/",
       "ebene": "bund",
-      "schlagwoerter": [
-        "deutschkurs",
-        "integrationskurs",
-        "sprache"
-      ]
+      "schlagwoerter": ["deutschkurs", "integrationskurs", "sprache"]
     },
     {
       "id": 6708,
@@ -113,21 +71,14 @@
       "alltag": "In wenigen Jahren sind sehr viele Menschen neu gekommen, und viele müssen erst noch Deutsch lernen",
       "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_128_125.html",
       "ebene": "bund",
-      "schlagwoerter": [
-        "zuwanderung",
-        "deutsch",
-        "neuzugezogene"
-      ]
+      "schlagwoerter": ["zuwanderung", "deutsch", "neuzugezogene"]
     }
   ],
   "symptome": [
     {
       "nr": 1,
       "alltag": "Ich warte seit Jahren auf meine Einbürgerung",
-      "ursachen_ids": [
-        6701,
-        6702
-      ],
+      "ursachen_ids": [6701, 6702],
       "ki_entwurf": true
     }
   ],

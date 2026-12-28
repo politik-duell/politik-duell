@@ -3,19 +3,7 @@
   "name": "Ehrenamt, Vereine und Leben vor Ort",
   "beschreibung": "Vereine und Feuerwehr suchen Leute, Feste sind mühsam, und im Ort fehlen Läden, heile Spielplätze oder bezahlbare Kultur.",
   "ziel": "Ich kann vor Ort mitmachen, mich im Notfall auf Hilfe verlassen und Einkauf, öffentliche Orte und Kultur erreichen und bezahlen.",
-  "schlagwoerter": [
-    "ehrenamt",
-    "verein",
-    "vereinsfest",
-    "feuerwehr",
-    "dorfladen",
-    "spielplatz",
-    "theater",
-    "konzert",
-    "vorstand",
-    "dorfleben",
-    "keine zeit"
-  ],
+  "schlagwoerter": ["ehrenamt", "verein", "vereinsfest", "feuerwehr", "dorfladen", "spielplatz", "theater", "konzert", "vorstand", "dorfleben", "keine zeit"],
   "ursachen": [
     {
       "id": 7001,
@@ -23,13 +11,7 @@
       "alltag": "Für Vorstand oder feste Aufgaben findet unser Verein kaum jemanden, weil sich viele nicht mehr auf Dauer binden wollen",
       "quelle_url": "https://www.ziviz.de/publikationen/ziviz-survey-2023-hauptbericht",
       "ebene": "bund",
-      "schlagwoerter": [
-        "vorstand",
-        "nachwuchs",
-        "mitmachen",
-        "binden",
-        "verein"
-      ]
+      "schlagwoerter": ["vorstand", "nachwuchs", "mitmachen", "binden", "verein"]
     },
     {
       "id": 7002,
@@ -37,13 +19,7 @@
       "alltag": "Die Verwaltungsarbeit im Verein frisst so viel Zeit, dass kaum jemand ein Amt übernehmen will",
       "quelle_url": "https://www.ziviz.de/publikationen/ziviz-survey-2023-hauptbericht",
       "ebene": "bund",
-      "schlagwoerter": [
-        "buerokratie",
-        "papierkram",
-        "steuer",
-        "datenschutz",
-        "vereinsverwaltung"
-      ]
+      "schlagwoerter": ["buerokratie", "papierkram", "steuer", "datenschutz", "vereinsverwaltung"]
     },
     {
       "id": 7003,
@@ -51,13 +27,7 @@
       "alltag": "Für unser Vereinsfest gibt es so viele Auflagen, dass die Organisation für Ehrenamtliche zur großen Last wird",
       "quelle_url": "https://www.baden-wuerttemberg.de/fileadmin/redaktion/dateien/PDF/191204_NKR_BW_Entbuerokratisierung_bei_Vereinen_und_Ehrenamt.pdf#page=25",
       "ebene": "land",
-      "schlagwoerter": [
-        "vereinsfest",
-        "genehmigung",
-        "auflagen",
-        "veranstaltung",
-        "ausschank"
-      ]
+      "schlagwoerter": ["vereinsfest", "genehmigung", "auflagen", "veranstaltung", "ausschank"]
     },
     {
       "id": 7004,
@@ -66,13 +36,7 @@
       "gilt_fuer": "Freiwillige Feuerwehr und Katastrophenschutz in ländlichen Regionen, tagsüber",
       "quelle_url": "https://www.region-gestalten.bund.de/Region/DE/vorhaben/grossraeumige_ak_mobilit%C3%A4et/grossraeumige_ak_mobilitaet.html",
       "ebene": "land",
-      "schlagwoerter": [
-        "feuerwehr",
-        "pendler",
-        "schichtarbeit",
-        "tagsueber",
-        "einsatz"
-      ]
+      "schlagwoerter": ["feuerwehr", "pendler", "schichtarbeit", "tagsueber", "einsatz"]
     },
     {
       "id": 7005,
@@ -81,13 +45,7 @@
       "gilt_fuer": "Menschen, die schon ehrenamtlich aktiv sind",
       "quelle_url": "https://www.bundestag.de/resource/blob/1127166/251213_sechster_freiwilligensurvey.pdf#page=5",
       "ebene": "bund",
-      "schlagwoerter": [
-        "keine zeit",
-        "beruf",
-        "familie",
-        "aufhoeren",
-        "ehrenamt"
-      ]
+      "schlagwoerter": ["keine zeit", "beruf", "familie", "aufhoeren", "ehrenamt"]
     },
     {
       "id": 7006,
@@ -96,13 +54,7 @@
       "gilt_fuer": "Lebensmittelläden in kleinen ländlichen Orten, nicht Gaststätten",
       "quelle_url": "https://www.econstor.eu/handle/10419/201423",
       "ebene": "land",
-      "schlagwoerter": [
-        "dorfladen",
-        "supermarkt",
-        "einkaufen",
-        "nahversorgung",
-        "dorf"
-      ]
+      "schlagwoerter": ["dorfladen", "supermarkt", "einkaufen", "nahversorgung", "dorf"]
     },
     {
       "id": 7007,
@@ -111,13 +63,7 @@
       "gilt_fuer": "Anlagen der Stadt oder Gemeinde",
       "quelle_url": "https://difu.de/presse/pressemitteilungen/2025-07-01/kfw-kommunalpanel-2025-investitionsstau-in-kommunen-weiter-angestiegen",
       "ebene": "land",
-      "schlagwoerter": [
-        "spielplatz",
-        "kaputt",
-        "gesperrt",
-        "kommune",
-        "haushalt"
-      ]
+      "schlagwoerter": ["spielplatz", "kaputt", "gesperrt", "kommune", "haushalt"]
     },
     {
       "id": 7008,
@@ -125,23 +71,14 @@
       "alltag": "Theater, Konzerte oder andere Freizeit mit Eintritt kann ich mir nicht leisten, weil das Geld nicht reicht",
       "quelle_url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes11a/default/table?lang=de",
       "ebene": "land",
-      "schlagwoerter": [
-        "theater",
-        "konzert",
-        "eintritt",
-        "zu teuer",
-        "kultur"
-      ]
+      "schlagwoerter": ["theater", "konzert", "eintritt", "zu teuer", "kultur"]
     }
   ],
   "symptome": [
     {
       "nr": 1,
       "alltag": "In unserem Verein will niemand mehr den Vorsitz oder ein anderes Amt übernehmen",
-      "ursachen_ids": [
-        7001,
-        7002
-      ],
+      "ursachen_ids": [7001, 7002],
       "ki_entwurf": true
     }
   ],

@@ -3,20 +3,7 @@
   "name": "Verbraucherschutz",
   "beschreibung": "Menschen ärgern sich über ungewollte oder schwer kündbare Verträge, teure Reparaturen, ausbleibende Erstattungen, steigende Versicherungsbeiträge und unklare Angaben beim Einkauf.",
   "ziel": "Menschen bekommen bei Verträgen, Käufen und Reisen das, was sie wollten, zu klar erkennbaren und tragbaren Bedingungen, und kommen ohne großen Aufwand zu ihrem Recht.",
-  "schlagwoerter": [
-    "verbraucherschutz",
-    "abofalle",
-    "vertrag",
-    "kuendigen",
-    "telefonwerbung",
-    "reparatur",
-    "erstattung",
-    "flug gestrichen",
-    "versicherung teurer",
-    "mogelpackung",
-    "kennzeichnung",
-    "reklamation"
-  ],
+  "schlagwoerter": ["verbraucherschutz", "abofalle", "vertrag", "kuendigen", "telefonwerbung", "reparatur", "erstattung", "flug gestrichen", "versicherung teurer", "mogelpackung", "kennzeichnung", "reklamation"],
   "ursachen": [
     {
       "id": 5101,
@@ -24,13 +11,7 @@
       "alltag": "Am Telefon oder per Klick wird mir ein Vertrag untergeschoben, den ich so gar nicht abschließen wollte",
       "quelle_url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260126_UEW.html",
       "ebene": "bund",
-      "schlagwoerter": [
-        "telefonvertrag",
-        "aufgeschwatzt",
-        "untergeschoben",
-        "werbeanruf",
-        "abofalle"
-      ]
+      "schlagwoerter": ["telefonvertrag", "aufgeschwatzt", "untergeschoben", "werbeanruf", "abofalle"]
     },
     {
       "id": 5102,
@@ -38,13 +19,7 @@
       "alltag": "Ich komme aus einem Abo schwer wieder heraus: Die Kündigung ist versteckt oder kompliziert, oder es verlängert sich unbemerkt",
       "quelle_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_24_4909",
       "ebene": "bund",
-      "schlagwoerter": [
-        "abo",
-        "kuendigung",
-        "verlaengerung",
-        "probeabo",
-        "kuendigungsbutton"
-      ]
+      "schlagwoerter": ["abo", "kuendigung", "verlaengerung", "probeabo", "kuendigungsbutton"]
     },
     {
       "id": 5103,
@@ -53,13 +28,7 @@
       "gilt_fuer": "Elektrogeräte wie Handy oder Haushaltsgeräte",
       "quelle_url": "https://www.vzbv.de/pressemitteilungen/recht-auf-reparatur-mehrheit-wuenscht-sich-politische-regelung",
       "ebene": "bund",
-      "schlagwoerter": [
-        "reparatur",
-        "ersatzteile",
-        "handy kaputt",
-        "geraet defekt",
-        "akku"
-      ]
+      "schlagwoerter": ["reparatur", "ersatzteile", "handy kaputt", "geraet defekt", "akku"]
     },
     {
       "id": 5104,
@@ -68,14 +37,7 @@
       "gilt_fuer": "Flüge und Reisen, nicht andere Käufe",
       "quelle_url": "https://op.europa.eu/webpub/eca/special-reports/passenger-rights-30-2018/de/",
       "ebene": "bund",
-      "schlagwoerter": [
-        "flug gestrichen",
-        "erstattung",
-        "fluggastrechte",
-        "gutschein",
-        "vorkasse",
-        "reise storniert"
-      ]
+      "schlagwoerter": ["flug gestrichen", "erstattung", "fluggastrechte", "gutschein", "vorkasse", "reise storniert"]
     },
     {
       "id": 5105,
@@ -84,12 +46,7 @@
       "gilt_fuer": "Sachversicherungen wie Kfz oder Wohngebäude, nicht Krankenversicherung",
       "quelle_url": "https://www.bafin.de/DE/die-bafin/publikationen-daten/jahresbericht/jahresbericht-2025/unternehmensaufsicht/versicherungsunternehmen/versicherungsunternehmen_node.html",
       "ebene": "bund",
-      "schlagwoerter": [
-        "versicherung teurer",
-        "kfz-versicherung",
-        "wohngebaeudeversicherung",
-        "beitragserhoehung"
-      ]
+      "schlagwoerter": ["versicherung teurer", "kfz-versicherung", "wohngebaeudeversicherung", "beitragserhoehung"]
     },
     {
       "id": 5106,
@@ -98,13 +55,7 @@
       "gilt_fuer": "Lebensmittel",
       "quelle_url": "https://www.eca.europa.eu/ECAHTML/SR-2024-23/en/body.html",
       "ebene": "bund",
-      "schlagwoerter": [
-        "lebensmittelkennzeichnung",
-        "etikett",
-        "herkunft",
-        "zutaten",
-        "irrefuehrung"
-      ]
+      "schlagwoerter": ["lebensmittelkennzeichnung", "etikett", "herkunft", "zutaten", "irrefuehrung"]
     },
     {
       "id": 5107,
@@ -113,22 +64,14 @@
       "gilt_fuer": "Lebensmittel und andere Waren des Alltags",
       "quelle_url": "https://www.lebensmittelklarheit.de/eigene-studien/studie-verbraucherinnen-wuenschen-klaren-hinweis-bei-versteckter-preiserhoehung",
       "ebene": "bund",
-      "schlagwoerter": [
-        "mogelpackung",
-        "shrinkflation",
-        "weniger inhalt",
-        "fuellmenge"
-      ]
+      "schlagwoerter": ["mogelpackung", "shrinkflation", "weniger inhalt", "fuellmenge"]
     }
   ],
   "symptome": [
     {
       "nr": 1,
       "alltag": "Ich soll für einen Vertrag zahlen, den ich so nicht (mehr) haben will",
-      "ursachen_ids": [
-        5101,
-        5102
-      ],
+      "ursachen_ids": [5101, 5102],
       "ki_entwurf": true
     }
   ],

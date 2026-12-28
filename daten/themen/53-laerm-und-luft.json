@@ -3,20 +3,7 @@
   "name": "Lärm und schlechte Luft",
   "beschreibung": "Menschen erleben Lärm und belastete Luft an ihrem Wohnort, etwa durch Straßen- und Flugverkehr, Öfen oder Feuerwerk.",
   "ziel": "Menschen können zu Hause ungestört schlafen und zur Ruhe kommen und atmen an ihrem Wohnort Luft, die sie nicht krank macht.",
-  "schlagwoerter": [
-    "laerm",
-    "verkehrslaerm",
-    "strassenlaerm",
-    "fluglaerm",
-    "schlafstoerung",
-    "schlechte luft",
-    "luftverschmutzung",
-    "feinstaub",
-    "abgase",
-    "lkw durch den ort",
-    "boeller",
-    "silvester"
-  ],
+  "schlagwoerter": ["laerm", "verkehrslaerm", "strassenlaerm", "fluglaerm", "schlafstoerung", "schlechte luft", "luftverschmutzung", "feinstaub", "abgase", "lkw durch den ort", "boeller", "silvester"],
   "ursachen": [
     {
       "id": 5301,
@@ -24,14 +11,7 @@
       "alltag": "Durch meine Straße oder meinen Ort fahren so viele Autos und Lkw, dass es laut ist und nach Abgasen riecht",
       "quelle_url": "https://www.umweltbundesamt.de/themen/verkehr-laerm/verkehrslaerm/strassenverkehrslaerm",
       "ebene": "bund",
-      "schlagwoerter": [
-        "verkehr",
-        "lkw",
-        "durchgangsverkehr",
-        "hauptstrasse",
-        "abgase",
-        "strassenlaerm"
-      ]
+      "schlagwoerter": ["verkehr", "lkw", "durchgangsverkehr", "hauptstrasse", "abgase", "strassenlaerm"]
     },
     {
       "id": 5302,
@@ -39,14 +19,7 @@
       "alltag": "Viele Fahrzeuge, die an mir vorbeifahren, sind unnötig laut oder stoßen mehr Abgase aus, als sie dürften",
       "quelle_url": "https://umweltbundesamt.de/themen/9-fragen-antworten-diesel",
       "ebene": "bund",
-      "schlagwoerter": [
-        "motorenlaerm",
-        "motorrad",
-        "reifen",
-        "diesel",
-        "abgaswerte",
-        "auspuff"
-      ]
+      "schlagwoerter": ["motorenlaerm", "motorrad", "reifen", "diesel", "abgaswerte", "auspuff"]
     },
     {
       "id": 5303,
@@ -55,13 +28,7 @@
       "gilt_fuer": "Lärm an bestehenden Straßen, nicht Neubau oder Umbau",
       "quelle_url": "https://www.umweltbundesamt.de/themen/verkehr-laerm/verkehrslaerm/strassenverkehrslaerm",
       "ebene": "bund",
-      "schlagwoerter": [
-        "laermschutz",
-        "laermschutzwand",
-        "tempo 30",
-        "laermsanierung",
-        "anwohner"
-      ]
+      "schlagwoerter": ["laermschutz", "laermschutzwand", "tempo 30", "laermsanierung", "anwohner"]
     },
     {
       "id": 5304,
@@ -69,12 +36,7 @@
       "alltag": "Flugzeuge wecken mich nachts oder früh am Morgen",
       "quelle_url": "https://www.bundestag.de/webarchiv/presse/hib/2018_07/564056-564056",
       "ebene": "bund",
-      "schlagwoerter": [
-        "fluglaerm",
-        "nachtflug",
-        "flughafen",
-        "einflugschneise"
-      ]
+      "schlagwoerter": ["fluglaerm", "nachtflug", "flughafen", "einflugschneise"]
     },
     {
       "id": 5305,
@@ -82,14 +44,7 @@
       "alltag": "Rauch aus Holzöfen und Kaminen oder Ausdünstungen aus der Landwirtschaft verschlechtern die Luft, die ich atme",
       "quelle_url": "https://www.umweltbundesamt.de/themen/luft/emissionen-von-luftschadstoffen/quellen-der-luftschadstoffe/holzheizungen-schlecht-fuer-gesundheit-klima",
       "ebene": "bund",
-      "schlagwoerter": [
-        "holzofen",
-        "kamin",
-        "rauch",
-        "feinstaub",
-        "guelle",
-        "ammoniak"
-      ]
+      "schlagwoerter": ["holzofen", "kamin", "rauch", "feinstaub", "guelle", "ammoniak"]
     },
     {
       "id": 5306,
@@ -97,22 +52,14 @@
       "alltag": "An Silvester machen mir Böller, erlaubte wie illegale, mit Knallen, Rauch und Verletzungsgefahr zu schaffen",
       "quelle_url": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk",
       "ebene": "bund",
-      "schlagwoerter": [
-        "boeller",
-        "feuerwerk",
-        "silvester",
-        "knallerei"
-      ]
+      "schlagwoerter": ["boeller", "feuerwerk", "silvester", "knallerei"]
     }
   ],
   "symptome": [
     {
       "nr": 1,
       "alltag": "Ich mag an meiner Straße kaum noch das Fenster öffnen",
-      "ursachen_ids": [
-        5301,
-        5302
-      ],
+      "ursachen_ids": [5301, 5302],
       "ki_entwurf": true
     }
   ],
