@@ -1,0 +1,31 @@
+{
+  "partei_id": 16,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Geflüchtete vorrangig dezentral unterbringen.", "ursachen_ids": [6706], "zitat": "Die Dezentrale Unterbringung von Geflüchteten priorisieren […]", "seite": 13 },
+    { "beschreibung": "Kommunen bei der Wohnraumversorgung Geflüchteter unterstützen.", "ursachen_ids": [6706], "zitat": "Kommunen bei der Wohnraumversorgung Geflüchteter unterstützen, Hilfe- und Selbsthilfeorganisationen von Geflüchteten stärken.", "seite": 13 },
+    { "beschreibung": "Fonds für Kommunen, die Geflüchtete freiwillig aufnehmen.", "ursachen_ids": [], "ursachen_offen": [6706], "zitat": "Einen Fonds für Willkommenskommunen einrichten, um die freiwillige Aufnahme von Geflüchteten zu unterstützen.", "seite": 13 },
+    { "beschreibung": "Förderprogramm für lokale Initiativen, die den Zusammenhalt im Quartier stärken (etwa Nachbarschaftsregale).", "ursachen_ids": [], "ursachen_offen": [6706], "zitat": "Ein Förderprogramm schaffen, mit dem wir lokale Initiativen für Nachbarschaftsregale und Plauderbänke unterstützen, um den sozialen Zusammenhalt im Quartier zu stärken.", "seite": 6 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6701, "seiten": [13, 14], "grund": "Kapitel Migration und Integration (S. 13) und Bezahlkarte (S. 14) gelesen; keine Aussage zu Kapazität, Personal, Digitalisierung oder Fristen der Einbürgerungsbehörden und nichts zu Antragszahlen." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "dezentrale unterbringung", "ursache": 6706, "richtung": "Verteilung steuern" }
+  ]
+}
+
+Protokoll:
+Gelesene Seiten: S. 1–3 (Titel, Impressum, Inhalt), S. 4 (Vorwort, Blick auf Ziele), S. 6 (Kapitel 2 Wohnen, vollständig), S. 7–8 (Kapitel 3 Demokratie und Zusammenhalt, Anfang), S. 13 (Kapitel 7 Soziales, Abschnitt Migration und Integration, vollständig), S. 14 (Anfang, Bezahlkarte).
+Kapitel für Thema 67: 2 Wohnen, 7 Soziales (Migration und Integration), 3 Demokratie (Zusammenhalt).
+
+Nicht erfasst:
+- S. 13: Integrationsmaßnahmen ohne Bezug zur Einbürgerung (Beratung, Sprachförderung, Arbeitsmarktzugang, Psychosoziale Angebote, Integrationsbeauftragte verstetigen, Bleibeperspektive) – keine Zuordnung zu 6701 oder 6706.
+- S. 13: Abschiebungen stoppen, Seenotrettung, Afghanistan-Aufnahmeprogramm, Asylrecht – nicht an den Ursachen.
+- S. 6: Mietendeckel, Mietpreisbremse, sozialer Wohnungsbau, Wohnkosten unter 30 Prozent – allgemeiner Wohnungsbau ohne Bezug zu Zuzug oder sozialer Mischung.
+- S. 6: Wohnheimplätze, Barrierefreiheit, gemeinschaftliche Wohnformen – kein Bezug zu 6706.
+- S. 7: politische Bildung, Demokratieprogramme, Rechtsstaat – kein Bezug zu Einbürgerung oder Quartier.
+
+Richtungen ohne Maßnahme: 6701 Kapazität der Einbürgerungsbehörden und Antragszahl (keine Fundstelle).
+Seiten ohne Text: 1, 30 (Titel- und Rückseite) – ohne Bedeutung für das Ergebnis.
+Grenzfälle: Nachbarschaftsregale-Förderung (S. 6) und Fonds für Willkommenskommunen (S. 13) als ursachen_offen 6706.
