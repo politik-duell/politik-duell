@@ -1,0 +1,25 @@
+{
+  "partei_id": 14,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Öffentlichen Nahverkehr durch flexible, bedarfsgerechte Angebote ergänzen, damit weniger Haushalte auf ein eigenes Auto angewiesen sind.", "ursachen_ids": [], "ursachen_offen": [6401], "zitat": "Starre Linienverkehre werden wir durch flexible, bedarfsgerechte Angebote ergänzen.", "seite": 43 },
+    { "beschreibung": "Flexible Nutzung von Seitenstreifen und digitale Echtzeiterfassung von Parkplätzen als Bausteine eines KI-gestützten Verkehrsmanagements.", "ursachen_ids": [], "ursachen_offen": [6402], "zitat": "Ein KI-gestütztes Verkehrsmanagement soll Verkehrsströme intelligent steuern und die Infrastrukturnutzung optimieren. Die flexible Nutzung von Seitenstreifen und digitale Echtzeiterfassung von Parkplätzen sind dabei wichtige Bausteine.", "seite": 44 },
+    { "beschreibung": "Emissionsvorgaben für Autos grundlegend überarbeiten, mit Blick auf den gesamten Lebenszyklus statt nur die Abgase während der Fahrt.", "ursachen_ids": [], "ursachen_offen": [6408], "zitat": "Wir möchten die Emissionsvorgaben für Autos grundlegend überarbeiten. Der Fokus soll nicht nur auf den Abgasen während der Fahrt liegen.", "seite": 42 },
+    { "beschreibung": "Umweltstandards in Deutschland und Europa zusammenführen, wobei Grenzwerte und Technikvorgaben für die Industrie neu geregelt werden sollen.", "ursachen_ids": [], "ursachen_offen": [6408], "zitat": "Wir werden die Umweltstandards in Deutschland und Europa zusammenführen und es unserer Industrie so ermöglichen, weltweit nachgefragte Produkte zu entwickeln.", "seite": 41 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6401, "seiten": [42, 43], "grund": "Zweitwagen, Carsharing und Fahrzeuggröße nicht genannt; die Aussage zur Antriebsart (S. 42) betrifft nicht die Zahl der Autos." },
+    { "ursache": 6403, "seiten": [44], "grund": "Keine Aussage zu Bewirtschaftung oder Preisen des Anwohnerparkens; die Parkplatz-Stelle (S. 44) ist Verkehrsmanagement." },
+    { "ursache": 6404, "seiten": [44], "grund": "Kein Höchstbetrag oder Gebührenrahmen für Anwohnerparken genannt." },
+    { "ursache": 6405, "seiten": [41], "grund": "Nur generelles Tempolimit auf Autobahnen abgelehnt (Tempolimit gehört zu keiner Ursache); keine Kontrolle, Bußgelder oder Verkehrsberuhigung." },
+    { "ursache": 6406, "seiten": [41], "grund": "Rückblick auf vereinfachtes Straßenverkehrsrecht betrifft Planung und Genehmigung, nicht die Tempo-Anordnung innerorts." },
+    { "ursache": 6407, "seiten": [41], "grund": "Allgemeines Leitbild ‚ausgewogene Regeln‘ für alle Verkehrsteilnehmer, keine E-Roller-Regel, Abstellfläche oder Verleiherpflicht." }
+  ]
+}
+
+Protokoll (Thema 64, Verkehr und Parken vor Ort):
+- Gelesen: gesamte Textdatei; Kapitel VI b „Bessere Infrastruktur und technologieneutrale Mobilität“ (S. 41–43), Kapitel VI c „Mehr Bauen und besseres Wohnen“ (S. 43–45, Parkplatz-Stelle S. 44). Fundstellen S. 21, 25, 34 (Altersvorsorge, Religion, Organspende) ohne Bezug zum Thema.
+- Erfasst als Grenzfälle (ursachen_offen): 6401 (flexibler ÖPNV, S. 43), 6402 (Seitenstreifen und Parkplätze, S. 44), 6408 (Emissionsvorgaben für Autos S. 42; Umweltstandards S. 41).
+- Nicht erfasst: S. 42 „EU-Flottengrenzwerte abschaffen“ (CO2-Flottenvorgaben, kein Stickoxid- oder Abgasbezug zu 6408); S. 41/42 „Technologiefreiheit“ und Verbrenner-Bezug (R6 schließt Verbrenner-Aus aus); S. 40 Emissionshandel und CO2-Preis (R6 schließt CO2-Preis aus).
+- Richtungen ohne Maßnahme: 6403, 6404 (keine Aussagen); 6405, 6406, 6407 (siehe nicht_erfasst).
+- Seiten ohne Text (1, 2) spielten keine Rolle.

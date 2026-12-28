@@ -1,0 +1,26 @@
+{
+  "partei_id": 15,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Ausbau von Zufahrtstraßen und Parkinfrastruktur, damit touristische Ziele erreichbar bleiben.", "ursachen_ids": [], "ursachen_offen": [6402], "zitat": "Wir wollen zweigleisige Bahnverbindungen aus den Metropolregionen, den Ausbau von Fährverbindungen, Zufahrtstraßen und Parkinfrastruktur sowie die Wiedererrichtung der Zecheriner Brücke.", "seite": 68 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6403, "seiten": [67, 68, 69, 70, 71, 72], "grund": "Kapitel Tourismus, Mobilität und Infrastruktur gelesen: keine Gebühren oder Bewirtschaftung von Anwohner- oder Straßenparken. Pendlerpauschale und CO₂-Steuer sind keine Parkgebühren." },
+    { "ursache": 6404, "seiten": [67, 68, 69, 70, 71, 72], "grund": "Kapitel gelesen: keine Aussage zur Höhe oder Staffelung von Parkgebühren, keine Deckelung oder kostenlose Parkregel." },
+    { "ursache": 6405, "seiten": [38, 68, 70], "grund": "Fundstellen gelesen: Distanz-Elektroimpulsgeräte betreffen die Polizei allgemein. Auf S. 70 nur Bekenntnis gegen ‚Schikanen für Autofahrer‘ ohne Kontroll-, Bußgeld- oder Tempo-Zusage." },
+    { "ursache": 6407, "seiten": [67, 68, 69, 70, 71, 72], "grund": "Kapitel gelesen: E-Roller, Sharing oder Abstellregeln nicht erwähnt. Gehwege- und Radwegeausbau gehört zu keiner der Ursachen." }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 2–9), Kapitel „Tourismus, Mobilität und Infrastruktur ausbauen“ (PDF-S. 67–72), Fundstellen S. 38, 70, 84. Seite 1 ist Titelseite (Bild).
+
+Nicht erfasst:
+- S. 70: „Autofahren muss für alle erschwinglich bleiben“ – Bekenntnis gegen CO₂-Steuer und „Schikanen“, keine Ursache des Themas.
+- S. 84: Fundstelle zu Freiflächen-Photovoltaik auf Konversions- und Parkplatzflächen – Energiethema, kein Stellplatzangebot.
+- S. 71: Straßenbau-Haushaltsmittel und vereinfachte Genehmigung – kein Bezug zu den Ursachen.
+
+Richtungen ohne Maßnahme: Gebühren (3 und 4) nicht im Text. Kontrolle und Bußgelder (5) nicht im Text. E-Roller (7) nicht im Text.
+
+Grenzfall: Parkinfrastruktur (S. 68) steht nur im Zusammenhang mit touristischer Erreichbarkeit; deshalb ursachen_offen 6402.
