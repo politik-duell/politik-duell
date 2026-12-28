@@ -1224,6 +1224,595 @@ Tragende Zitate (von der KI gelesen, noch nicht von der Betreiberin bestätigt),
 - 4604, S. 30: „NCAs analysed 83 266 shortage notifications and found that manufacturing issues represented half of all root causes“ (24 EWR-Länder, 2022 bis 2023; keine Zahl nur für Deutschland).
 - 4605, S. 8: „National medicine procurement is primarily price focused and does not reward resilient supply“.
 
+## Familie: Geld, Trennung und Unterstützung (47)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen können eine Familie gründen und ihre Kinder auch nach einer Trennung gut versorgen und begleiten, und sie bekommen verlässlich Hilfe, wenn sie sie brauchen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 4701 | Das Elterngeld verliert an Wert: Mindest- und Höchstbetrag sind seit 2007 nicht mit den Preisen gestiegen. Seine Kaufkraft sank bis 2023 um rund 38 Prozent. | Bund | [IW 2024, arbeitgebernah (B)](https://www.iwkoeln.de/studien/wido-geis-thoene-ohne-inflationsausgleich-aendert-das-elterngeld-seinen-charakter.html) | Beträge entwertet, anheben (eher Gewerkschaften, Familienverbände, auch IW); Aufteilung zwischen den Eltern und Bezugsdauer passen nicht (beide Lager); Elterngeld bevorzugt Erwerbstätige, häusliche Betreuung zählt zu wenig (eher konservativ); Haushaltslage begrenzt Leistungen, gezielter verteilen (eher wirtschaftsliberal) |
+| 4702 | Mit Kindern wird das Geld knapper: Bei mittleren Einkommen hielten Netto und Kindergeld mit den Preisen nicht Schritt, 2024 lag die Kaufkraft teils unter der von 2021. | Bund | [IMK 2024, gewerkschaftsnah (B); Destatis 2021 (A)](https://www.boeckler.de/de/pressemitteilungen-2675-kalte-progression-zwischen-2021-und-2024-ausgeglichn-kaufkraft-niveau-von-2021-62085.htm) | Geldleistungen zu niedrig (eher links); Steuern und Abgaben belasten Familien zu stark (eher bürgerlich, liberal); Sach- und Betreuungsangebote statt Geld (gegenläufig); Leistungen nicht zielgenau (eher liberal, links mit anderer Folgerung) |
+| 4703 | Unterhalt kommt oft nicht oder nur teilweise (2021: 37 % bei festem Anspruch): Der andere Elternteil kann oder will nicht zahlen, und die Durchsetzung gelingt oft nicht. | Bund | [DJI 2021 (B)](https://www.dji.de/veroeffentlichungen/pressemitteilungen/detailansicht/article/867-wenn-unterhaltspflichtige-elternteile-nicht-zahlen.html) | Pflichtige verweigern, Rückgriff zu schwach (alle Lager); Pflichtige können nicht zahlen (eher sozialpolitisch); Unterhaltslast und Selbstbehalt passen nicht zur Mitbetreuung (eher Vätervertretungen, liberal); Vorschuss sichert zu wenig ab (eher links); Vorschuss zu teuer (eher Haushaltspolitik) |
+| 4704 | Nach der Trennung lässt sich Betreuung oft nicht wie gewünscht teilen: Konflikte dauern an, Zwischenformen bildet das Unterhaltsrecht nicht ab. 2017 wollten 48 % der Väter mehr Zeit. | Bund | [Allensbach/BMFSFJ 2017 (B); DJI (B)](https://www.bmbfsfj.bund.de/bmbfsfj/gemeinsam-getrennt-erziehen-was-sich-eltern-in-und-nach-trennung-wuenschen-117770) | Recht setzt auf ein Hauptzuhause (eher liberal, Vätervertretungen); Konflikte, zu wenig Beratung (breit); Wechselmodell passt nicht bei Konflikt (eher Frauenverbände); Gewaltschutz zu schwach (eher links-grün, Frauenverbände) |
+| 4705 | Jugendämtern fehlt Personal: Stellen sind unbesetzt (2022 bei gut drei Vierteln der Ämter), Fachkräfte wechseln oft, und die Kinderschutzfälle nehmen zu. | Land | [DJI (B); Destatis 2026 (A)](https://www.dji.de/themen/psychische-gesundheit/psychisches-wohlergehen-von-jugendlichen-1.html) | Personal fehlt (eher gewerkschaftsnah, breit); Aufgaben und Fälle wachsen (breit); Ämter greifen zu stark in Familien ein (eher AfD-nahe und Elterninitiativen); Ämter greifen zu spät ein (eher Kinderschutz) |
+| 4706 | Bei Adoptionen gibt es weit mehr Bewerbungen als vorgemerkte Kinder (2025: fünf je Kind). Viele warten deshalb lange oder vergeblich. | Bund | [Destatis 2026 (A)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_232_22.html) | Zu wenige Kinder im Verhältnis zu Bewerbungen (Statistik); Verfahren und Zugang zu eng (eher liberal); mehr Freigaben statt Abbruch (eher konservativ) |
+| 4707 | Kinderwunschbehandlung ist teuer: Die gesetzliche Kasse zahlt höchstens die Hälfte und nur unter Bedingungen wie Ehe und Altersgrenzen; auf Zuschüsse gibt es keinen Anspruch. | Bund | [Demografische Forschung 2022 (B); BMBFSFJ 2023; § 27a SGB V (A)](https://www.demografische-forschung.org/artikel/2022/1/1) | Kassenleistung zu knapp (breit); Ehe als Bedingung schließt aus (eher links-grün, liberal); Förderung hängt vom Wohnland ab (breit); Ausweitung belastet Beiträge (gegenläufig) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 47](ursachen-berichte/47.md).
+
+## Rente: Eintritt, Anrechnung und Erwerbsminderung (48)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Wer lange gearbeitet hat oder nicht mehr arbeiten kann, kommt zu fairen und verständlichen Bedingungen in die Rente und kann davon auskömmlich leben.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 4801 | Viele, besonders in körperlich oder psychisch belastenden Berufen, erwarten nicht, bis zur Altersgrenze gesund durchzuhalten (2026: rund 40 Prozent). Früher gehen kostet meist dauerhaft Rente. | Bund | [DGB-Index laut Böckler Impuls (B, gewerkschaftsnah); lidA in Ageing & Society (B); Laaksonen, SJWEH (B, international)](https://www.boeckler.de/de/boeckler-impuls-viele-halten-nicht-durch-77953.htm) | Die Altersgrenze ist für belastete Berufe zu hoch oder zu starr, Weg: Ausnahmen oder früherer Zugang (eher gewerkschaftsnah, links); Arbeit macht krank, es fehlen Prävention, Arbeitsschutz und Umschulung (Gewerkschaften, Sozialverbände, IAB); abschlagsfreie Frührente nach Beitragsjahren trifft nicht die Belasteten und setzt Anreize zum Ausstieg, Weg: abschaffen oder gezielter fassen (DIW, eher liberal-konservativ); Weiterarbeit lohnt zu wenig und Übergänge sind starr, Weg: Anreize und flexible Übergänge (IAB, ifo) |
+| 4802 | Krank zu sein reicht nicht für eine Erwerbsminderungsrente: Geprüft wird meist jede Tätigkeit, nicht der erlernte Beruf. Viele Anträge scheitern (2020: rund 154.000), Verfahren dauern oft lang. | Bund | [§ 43 und § 240 SGB VI (A, Rechtslage); Ablehnungszahl laut Ärzteblatt/dpa (amtliche Antwort, aus zweiter Hand); DIW 2023 (B)](https://www.gesetze-im-internet.de/sgb_6/__43.html) | Die Hürden sind zu hoch, Berufsschutz fehlt, die Begutachtung ist schwierig (Sozialverbände, eher links); Prävention, Reha und Rückkehr in Arbeit greifen zu wenig (DIW, DRV, breit); kein Ausbaubedarf, Missbrauch und Kosten begrenzen (Arbeitgeberverband, eher liberal-konservativ; eine Haltung, keine belegte Problemdiagnose) |
+| 4803 | Wer wegen Krankheit früh ausscheidet, bekommt oft eine Rente, die nicht zum Leben reicht, teils mit Abschlägen. Das Armutsrisiko Erwerbsgeminderter lag laut Studie von 2023 bei 26 Prozent. | Bund | [DIW 2023 (B); § 77 SGB VI (A)](https://www.diw.de/de/diw_01.c.870945.de/publikationen/wochenberichte/2023_17_1/reform_der_erwerbsminderungsrente_senkt_armutsrisiko__kommt_aber_spaet.html) | Die Renten sind zu niedrig, Abschläge treffen Kranke (eher links, Sozialverbände); die gesetzliche Rente allein kann das nicht lösen, Weg: Prävention, Wiedereinstieg, private Absicherung (DIW, eher liberal) |
+| 4804 | Auch nach langem Arbeitsleben kann eine Rente bei niedrigem Verdienst kaum über der Grundsicherung liegen, die es ohne Beiträge gibt. Die Grundrente erreicht nur einen Teil. | Bund | [DIW 2020, DIW Aktuell 2024, DIW 2025 (B)](https://www.diw.de/de/diw_01.c.792217.de/publikationen/wochenberichte/2020_26_1/gesetzliche_rente_ueber_dem_grundsicherungsniveau__zahl_der_noetigen_beitragsjahre_stark_gestiegen.html) | Lebensleistung wird zu wenig anerkannt, Weg: Grundrente oder Mindestrente ausbauen (eher links, Mitte); die Grundsicherung liegt zu nah an der Rente, Weg: Abstand über Grundsicherung oder Freibeträge (eher konservativ, liberal); Wohnkosten treiben die Grundsicherung (DIW); Zuschläge ohne Beiträge schwächen das Äquivalenzprinzip (eher liberal) |
+| 4805 | Renten werden seit 2005 schrittweise stärker besteuert, Erhöhungen voll. 2022 zahlten rund 42 Prozent der Rentenbeziehenden Einkommensteuer. | Bund | [Destatis 2026 (A); BFH 2021 (Gericht)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_273_73111.html) | Steuer und Erklärung belasten Rentner, Weg: höhere Freibeträge oder Befreiung (eher rechts, links); Doppelbesteuerung (BFH, breit); Vollzug ist zu kompliziert, Weg: Abzug an der Quelle oder Vereinfachung (breit); die nachgelagerte Besteuerung ist folgerichtig (eher Fachwissenschaft; Gegenposition, keine Ursache) |
+| 4806 | Eigenes Einkommen aus Arbeit oder eigener Rente kürzt die Witwen- oder Witwerrente: Über einem Freibetrag werden 40 Prozent angerechnet (Stand 2026). Die Anrechnung ist fehleranfällig. | Bund | [§ 97 SGB VI (A); Bundesrechnungshof 2026 (amtlich, nur Titel gelesen)](https://www.gesetze-im-internet.de/sgb_6/__97.html) | Die Kürzung entwertet eigene Arbeit und Vorsorge, Weg: Freibetrag erhöhen oder Anrechnung streichen (eher konservativ, links); die Anrechnung bremst Erwerbsarbeit, Weg: Rentensplitting oder befristete Leistung (ifo, eher liberal und gleichstellungsorientiert); zu kompliziert, Weg: vereinfachen (Bundesrechnungshof) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 48](ursachen-berichte/48.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- BRH Bemerkungen 2026 Nr. 10, S. 1: "Das BMAS muss die Einkommensanrechnung bei Renten wegen Todes dringend vereinfachen." (im Original gelesen)
+
+## Arbeitsvertrag, Bewerbung und Berufswechsel (49)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen bekommen eine passende, verlässliche und fair bezahlte Stelle, können den Beruf wechseln und ihre Rechte im Betrieb wahrnehmen, und Betriebe finden passende Leute.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 4901 | Ältere finden schwer neue Arbeit: Betriebe trauen ihnen oft weniger zu oder halten Kenntnisse für veraltet. Mit 61/62 hatten nach zwei Jahren unter 15 % wieder Arbeit (IAB 2018). | Bund | [IAB-Presseinfo 2018 und IAB-Forum 2026 (B); Metaanalyse Lippens u. a. 2023 (B)](https://iab.de/presseinfo/aeltere-arbeitslose-die-haeufigsten-huerden-sind-laut-vermittlern-gesundheitliche-probleme-fehlende-edv-kenntnisse-und-vorbehalte-von-arbeitgebern/) | Vorbehalte und Diskriminierung (gewerkschaftsnah, Antidiskriminierung); veraltete Kenntnisse (arbeitgebernah, Arbeitsmarktforschung); Gesundheit und Belastbarkeit (beide); Lohnvorstellungen und Einarbeitungskosten (arbeitgebernah, wirtschaftsliberal); zu wenig Förderung (IAB, sozialpolitisch) |
+| 4902 | Viele Stellen sind zunächst befristet: zur Erprobung, als Vertretung, wegen unsicherer Planung oder befristeter Gelder. 2025 betraf das 26 % der Neueinstellungen. | Bund | [bpb mit IAB-Arbeitgeberbefragung 2018 (B); IAB 2025 und Destatis 2025/2026 (A/B); ZEW 2001 (B, alt); § 14 TzBfG](https://www.bpb.de/themen/arbeit/arbeitsmarktpolitik/317177/befristete-beschaeftigungsverhaeltnisse/) | Recht erlaubt Befristung zu weit (gewerkschaftsnah, links); Kündigungsschutz macht Unbefristetes riskant (wirtschaftsliberal, arbeitgebernah); Erprobung und unsichere Aufträge, Flexibilität wird gebraucht (arbeitgebernah); befristete Haushalts- und Drittmittel, vor allem Wissenschaft (Hochschulbeschäftigte); Vertretungsbedarf (öffentlicher Dienst) |
+| 4903 | Leiharbeitskräfte verdienen oft weniger als vergleichbare Stammkräfte; Tarifverträge dürfen von gleicher Bezahlung abweichen. 2018 lag ihr Median-Stundenlohn 24 % unter dem aller Jobs. | Bund | [Destatis 2020, Daten 2018 (A); Jahn, IAB, 2011 über Böckler Impuls (B, interessennah wiedergegeben); Jahn/Pozzoli 2013 (B); § 8 AÜG](https://www.destatis.de/DE/Presse/Pressemitteilungen/2020/12/PD20_503_623.html) | Abweichung vom Gleichbehandlungsgrundsatz (gewerkschaftsnah, links); Unterschied folgt aus Qualifikation und Tätigkeit (Verleihbranche, arbeitgebernah); Lohn steigt mit Erfahrung, Einstiegsbrücke (wirtschaftsliberal); häufige kurze Einsätze (Forschung) |
+| 4904 | Betriebe finden schwer Fachkräfte: Viele gehen in Rente, und Bewerbungen, Stellen und Bedingungen passen oft nicht zusammen. Bis 2040 erreichen 30 % der Erwerbspersonen das Rentenalter. | Bund | [Destatis 2026 (A); IAB-Forum 2026 (B); IAB-Forum 2018 zu Lohn und Vakanzen (B, Zusammenhang, keine Kausalität)](https://iab-forum.de/iab-stellenerhebung-2-2026-fast-drei-von-vier-bewerbungen-sind-aus-betrieblicher-sicht-ungeeignet/) | Demografie, mehr Erwerbsbeteiligung oder Zuwanderung nötig (arbeitgebernah, breit); Qualifikation passt nicht, mehr Aus- und Weiterbildung (breit); Löhne und Bedingungen zu unattraktiv (gewerkschaftsnah); Bewerber nicht bereit, Bedingungen zu erfüllen, mehr Anreize und Pflichten (wirtschaftsliberal, konservativ); weniger Bedarf durch Produktivität und Technik (gegenläufiger Weg) |
+| 4905 | Umschulungen scheitern oft daran, dass lange Einkommen fehlt, der Ertrag unsicher oder die Förderung unbekannt ist. 2024 kannten über 80 % ohne Berufsabschluss die Geldanreize nicht. | Bund | [IAB-Forum 2026, Befragung 2024 (B)](https://iab-forum.de/nur-eine-minderheit-der-personen-ohne-berufsabschluss-kennt-weiterbildungspraemie-und-weiterbildungsgeld/) | Einkommenslücke (gewerkschaftsnah, sozial); unsicherer Ertrag (Forschung); Förderung unbekannt (Forschung, Beratung); Arbeitsaufnahme lohnt kurzfristig mehr, Vermittlung vor Qualifizierung (wirtschaftsliberal, konservativ; als Gegenweg zu erfassen) |
+| 4906 | Manche Arbeitgeber behindern Betriebsratswahlen, etwa durch Druck auf Kandidierende oder Aufhalten der Wahl. Laut nicht repräsentativer WSI-Umfrage traf das 2020–2022 jede fünfte Erstwahl. | Bund | [WSI 2024 (B/C, interessennah, nicht repräsentativ); Jirjahn/Mohrenweiser 2013/2016, IAB-Betriebspanel (B)](https://www.boeckler.de/de/pressemitteilungen-2675-betriebsratsgruendungen-behindert-in-unternehmen-63283.htm) | Arbeitgeberwiderstand (gewerkschaftsnah, links); schwache Verfolgung, Antragsdelikt (gewerkschaftsnah); Eigentümer sehen Entscheidungsfreiheit eingeschränkt (Forschung); Einzelfälle, geltendes Recht genügt (arbeitgebernah; bekannt nur bei 1,7 % aller Wahlen laut WSI) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 49](ursachen-berichte/49.md).
+
+## Post, Bankfiliale und Bargeld (50)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen bekommen Briefe und Pakete zuverlässig und zügig, erreichen Post, Bank und Bargeld mit vertretbarem Aufwand und können bar bezahlen, wenn sie das möchten.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5001 | In der Zustellung passen Personal und Menge oft nicht zusammen: Leute fehlen oder wechseln häufig, wachsende Paketmengen und Wettbewerb erhöhen den Druck auf die Beschäftigten. | Bund | [Bundesnetzagentur, Prüfliste (A für die Ausfälle; die Gründe sind Stellungnahmen der Unternehmen); Begründung BT-Drs. 20/10283 (amtlich)](https://www.bundesnetzagentur.de/DE/Vportal/Post/AufgabenMassnahmen/start.html) | Schlechte Bedingungen und Subunternehmerketten (eher gewerkschaftsnah, links); Arbeitskräfte fehlen (eher arbeitgebernah); Mengen wachsen schneller als die Kapazität, Zustellung bündeln oder Stationen nutzen (eher Branche, ökologisch); Aufsicht greift zu schwach (eher Verbraucherschutz, Opposition) |
+| 5002 | Weil immer weniger Briefe verschickt werden und jeder einzelne mehr kostet, erlaubt das Gesetz seit 2025 längere Laufzeiten: Die meisten dürfen bis zum dritten Werktag unterwegs sein. | Bund | [Bundesnetzagentur (A); BT-Drs. 20/10283](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/Qualitaetsmonitoring/artikel.html) | Vorgaben sind zu lasch (eher Opposition, Verbraucherschutz); Universaldienst ist zu teuer und starr, weniger Zustelltage (eher wirtschaftsliberal, Monopolkommission); Nachfrage wandert ins Digitale (breit) |
+| 5003 | Die gesetzliche Mindestversorgung mit Postfilialen wird nicht überall eingehalten: 2026 gibt es vorgeschriebene Standorte ohne Filiale oder zugelassene Station, viele nur vorübergehend. | Bund | [Bundesnetzagentur (A)](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/Qualitaetsmonitoring/artikel.html) | Post spart an der Fläche, Vorgaben durchsetzen (eher links, kommunal, konservativ-ländlich); Partner im Einzelhandel fehlen, Automaten zulassen (eher Anbieter, wirtschaftsliberal) |
+| 5004 | Banken und Sparkassen schließen Filialen, weil mehr online erledigt wird, Kunden sich anders verhalten und der Kostendruck hoch ist. 2025 sank die Zahl der Zweigstellen um 6 Prozent. | Bund | [Bundesbank (A)](https://www.bundesbank.de/de/presse/pressemitteilungen/bankstellenentwicklung-im-jahr-2025-951792) | Kunden gehen online (breit); Kostendruck und Fusionen (breit); Institute vernachlässigen den Versorgungsauftrag (eher links, kommunal); Regulierung belastet kleine Institute (eher konservativ, wirtschaftsliberal; unabhängig nicht geprüft) |
+| 5005 | Geldautomaten werden gesprengt. Nach Einschätzung der Bundesbank (2025) dürfte das dazu beigetragen haben, dass es weniger Automaten gibt. | Bund | [Bundesbank (A, vorsichtig formuliert)](https://www.bundesbank.de/de/aufgaben/themen/zugang-zu-bargeld-in-deutschland-weiterhin-gewaehrleistet-953912) | Kriminalität zu wenig bekämpft (eher konservativ, rechts); Betreiber sichern Automaten zu schwach (eher Polizei, Verbraucherschutz) |
+| 5006 | Bargeld wird nicht überall angenommen: Händler dürfen die Zahlung mit Scheinen und Münzen vorab ausschließen, und 2025 war manche Behördenleistung in Testkäufen nicht bar zu bezahlen. | Bund | [Bundesbank, FAQ und Testkäufe (A)](https://www.bundesbank.de/dynamic/action/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zum-bargeld/859222/haeufig-gestellte-fragen-zum-bargeld) | Annahmepflicht fehlt (eher konservativ, rechts, Teile links, Verbraucherschutz); Vertragsfreiheit und digitales Bezahlen, Pflicht belastet Betriebe (eher wirtschaftsliberal, Handel); Selbstbedienungskassen ohne Bargeld als Risiko (Bundesbank) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 50](ursachen-berichte/50.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Paket beim Nachbarn verworfen (keine Quelle)
+
+## Verbraucherschutz (51)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen bekommen bei Verträgen, Käufen und Reisen das, was sie wollten, zu klar erkennbaren und tragbaren Bedingungen, und kommen ohne großen Aufwand zu ihrem Recht.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5101 | Am Telefon oder per Klick entstehen Verträge, die Menschen so nicht wollten. 2025 gingen 39.842 Beschwerden über unerlaubte Werbeanrufe bei der Bundesnetzagentur ein. | Bund | [BNetzA 2026 (A, nur Werbeanrufe); vzbv 2026 (C)](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260126_UEW.html) | Mündlicher Abschluss bindet zu leicht (Verbraucherverbände, verbraucherpolitisch links); unseriöse Anbieter, Recht wird zu schwach durchgesetzt (breit); zusätzliche Formpflichten treffen seriöse Anbieter, gezielte Ahndung reiche (Werbe- und Callcenterwirtschaft) |
+| 5102 | Abos und Verträge sind schwerer zu beenden als abzuschließen oder verlängern sich unbemerkt. 2024 sagten 40 Prozent in einer EU-Befragung, die Seitengestaltung habe das Kündigen sehr erschwert. | Bund | [ec.europa.eu](https://ec.europa.eu/commission/presscorner/detail/en/qanda_24_4909) | Lösungsrichtungen laut Leitfaden: Kündigen erleichtern; Geltendes Recht statt neuer Regeln |
+| 5103 | Defekte Geräte zu reparieren ist oft zu teuer oder zu umständlich. 2024 nannten 77 Prozent derer, die nicht reparieren ließen, zu hohe Kosten als Grund. | Bund | [vzbv/forsa 2025 (B); UBA 2023 (A/B)](https://www.vzbv.de/pressemitteilungen/recht-auf-reparatur-mehrheit-wuenscht-sich-politische-regelung) | Hersteller erschweren Reparaturen durch Bauweise, Ersatzteilpreise, Software (Umwelt- und Verbraucherseite); Reparatur ist im Vergleich zum Neukauf zu teuer, etwa Arbeitskosten und Abgaben (Handwerk, wirtschaftsliberal); Reparaturpflichten verteuern Neugeräte (Handel, Hersteller) |
+| 5104 | Bei Flügen und Reisen ist oft vorab bezahlt, Ansprüche muss man selbst durchsetzen. Viele kennen sie zu wenig und kommen häufig nicht zu ihrem Recht (Europäischer Rechnungshof 2018). | Bund | [op.europa.eu](https://op.europa.eu/webpub/eca/special-reports/passenger-rights-30-2018/de/) | Lösungsrichtungen laut Leitfaden: Ansprüche stärken und durchsetzen; Vorkasse und Insolvenz; Airlines entlasten |
+| 5105 | Schäden und Reparaturen sind stark teurer geworden, was auf die Versicherungsbeiträge durchschlägt. Die Kfz-Versicherung war 2024 um 43,6 Prozent teurer als 2020. | Bund | [BaFin 2026 (A); Destatis 2025 (A)](https://www.bafin.de/DE/die-bafin/publikationen-daten/jahresbericht/jahresbericht-2025/unternehmensaufsicht/versicherungsunternehmen/versicherungsunternehmen_node.html) | Reparatur- und Baukosten treiben Schäden (Versicherer, Aufsicht); Naturrisiken (Klimapolitik, Versicherer); Ersatzteilmonopol der Hersteller (Versicherer); zu wenig Wettbewerb oder zu hohe Gewinne (verbraucherpolitisch links) |
+| 5106 | Angaben auf Lebensmitteln, etwa zu Inhalt und Herkunft, sind oft verwirrend, irreführend oder unverständlich (Europäischer Rechnungshof 2024). | Bund | [www.eca.europa.eu](https://www.eca.europa.eu/ECAHTML/SR-2024-23/en/body.html) | Lösungsrichtungen laut Leitfaden: Kennzeichnung ausweiten; Vorgaben begrenzen |
+| 5107 | Preise werden verdeckt erhöht: In der Packung ist bei gleichem Preis weniger drin, ohne deutlichen Hinweis. 2024 bemerkten das nach eigenen Angaben 62 Prozent häufig oder sehr häufig. | Bund | [Lebensmittelklarheit 2024 (B, interessennah); Destatis-Methodik (A, nur Begriff)](https://www.lebensmittelklarheit.de/eigene-studien/studie-verbraucherinnen-wuenschen-klaren-hinweis-bei-versteckter-preiserhoehung) | Keine Hinweispflicht (Verbraucherverbände); Kostendruck zwingt zu kleineren Packungen (Hersteller); Grundpreis informiert ausreichend (Handel, Hersteller) |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 5102, 5104, 5106. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: „Ich soll für einen Vertrag zahlen, den ich so nicht (mehr) haben will“ (5101, 5102).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 51](ursachen-berichte/51.md).
+
+## Schulalltag: Klassen, Förderung und Lerninhalte (52)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Kinder lernen an ihrer Schule in Klassen, in denen sie gesehen werden, bekommen die nötige Förderung und brauchbare Inhalte, und sie sind dort gut versorgt und verlässlich betreut.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5201 | An weiterführenden Schulen sind Klassen teils sehr voll: Die Vorgaben erlauben große Klassen, und die Schülerzahl der Sekundarstufe I wächst voraussichtlich bis 2031 (Vorausberechnung 2026). | Land | [Bayer. Kultusministerium, eigene Statistik (A); Destatis (A); KMK-Vorausberechnung (C)](https://www.km.bayern.de/ministerium/bildungspolitische-schwerpunktthemen/unterrichtsversorgung/faq) | Zu wenige Stellen und Räume für die Schülerzahl (eher SPD-, Grünen-, Linken-nah, Gewerkschaften); Höchstgrenzen zu hoch (eher links, Gewerkschaften); Zuwanderung erhöht die Schülerzahl stärker als die Kapazität (eher konservativ, rechts); Geburtenrückgang löst das Problem regional von selbst (eher finanzpolitisch) |
+| 5202 | Lehrkräfte sind überlastet: Schwieriges Verhalten, sehr verschiedene Lernstände und Zusatzaufgaben binden sie, Hilfe fehlt oft. 2024 nannten 42 % das Verhalten als Herausforderung. | Land | [Schulbarometer, Robert Bosch Stiftung (B); Göttinger Arbeitszeitstudie im GEW-Auftrag (C, nur ergänzend)](https://deutsches-schulportal.de/bildungswesen/deutsches-schulbarometer-lehrkraefte-2025-die-wichtigsten-ergebnisse/) | Zu wenig multiprofessionelle Unterstützung (eher links-grün, Gewerkschaften); Verwaltung und Bürokratie (eher liberal, konservativ); Verhalten und fehlende Disziplin (eher konservativ, rechts); Heterogenität durch Inklusion und Zuwanderung (eher konservativ, rechts); Arbeitszeitmodell veraltet (eher Wissenschaft, liberal) |
+| 5203 | Kinder mit Lese-Rechtschreib-Störung bekommen die nötige Förderung oft nicht: Schule und Krankenkasse sichern sie nicht verlässlich, Therapie zahlen oft die Eltern (Stand 2016). | Land | [Deutsches Ärzteblatt, begutachtet (B); LMU (C)](https://www.aerzteblatt.de/archiv/diagnostik-und-foerderung-von-kindern-und-jugendlichen-mit-lese-und-oder-rechtschreibstoerung-3c42476b-8ab3-430e-b9fb-10d63b5ad52e) | Schule fördert nicht genug (quer); Kostenträger unklar (eher sozialpolitisch); Lehrkräfte nicht ausgebildet (quer, Fachverbände) |
+| 5204 | Die Länder regeln Fächer, Stunden und Lehrpläne verschieden, der Stoff kann nach einem Umzug nicht passen. Klasse 1 bis 4 hatten 2024 zusammen 92 bis 108 Wochenstunden. | Land | [iwd/IW, arbeitgebernah (C, eigene Auswertung der Landesregeln); Bundesbank (C)](https://www.iwd.de/artikel/mehr-deutschstunden-in-grundschulen-noetig-611417/) | Föderalismus verhindert Vergleichbarkeit, Gegenweg mehr Bundeseinheit (quer, eher SPD, FDP, BSW); Vielfalt ist gewollt, Abstimmung der Länder genügt (eher Union, Grüne in Ländern) |
+| 5205 | Wissen zu Wirtschaft, Geld, Steuern und Verträgen ist je nach Land und Schulform sehr unterschiedlich verankert; eine systematische Grundbildung ist nicht gesichert (Stand 2024). | Land | [Wirtschaftsdienst, IÖB-Autoren, interessennah (C); Bundesbank (C)](https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/7/beitrag/muendig-und-verantwortungsvoll-anforderungen-an-eine-zeitgemaesse-oekonomische-bildung.html) | Kein eigenes Fach (eher liberal, arbeitgebernah); Verbraucher- und Alltagsbildung zu schwach (eher verbraucherpolitisch, links-grün); Grundlagen zuerst, keine weiteren Fächer (eher konservativ, Lehrerverbände) |
+| 5206 | Schulessen verfehlt Standards oft: Speisepläne erfüllten 2023 rund 54 % der Kriterien. Die Standards sind vielerorts unverbindlich und kaum kontrolliert; meist zahlen Familien. | Land | [Public Health in Practice (B); FAO-Länderprofil (C)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12765146/) | Standards unverbindlich (eher grün, SPD); Preis zu hoch, kostenfreies Essen (eher links); Preisdruck der Ausschreibungen (Caterer); Eigenverantwortung der Eltern und Wahlfreiheit statt Vorgaben (eher liberal, konservativ) |
+| 5207 | Ganztags-, Hort- und Ferienangebote für Grundschulkinder decken den Bedarf nicht überall. 2024 fanden 16 % der Eltern mit Bedarf keine Ferienbetreuung in der besuchten Einrichtung. | Land | [DJI-Kinderbetreuungsstudie (B)](https://www.dji.de/themen/ganztagsbildung/ein-platz-allein-reicht-nicht.html) | Zu wenige Plätze und zu wenig Personal (quer); Umfang passt nicht zum Bedarf, flexible Angebote nötig (eher liberal, konservativ); Betreuung in der Familie stärken statt ausbauen (eher rechts, konservativ) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 52](ursachen-berichte/52.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Nr.4: KMK Wochenpflichtstunden 2024/2025 (A), je Land eigene Tabellen, im Original gelesen
+- Nr.5: Schuler/Brahm 2021, Zeitschrift für ökonomische Bildung 10/2021, S. 1 (B): "insgesamt geringe curriculare Verankerung ... deutliche Unterschiede zwischen den Lehrplänen"; OECD 2024 S. 54: "sehr geringe Verankerung"; https://www.zfoeb.de/2021_10/2021-10_1_63_schuler_brahm.pdf
+
+## Lärm und schlechte Luft (53)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen können zu Hause ungestört schlafen und zur Ruhe kommen und atmen an ihrem Wohnort Luft, die sie nicht krank macht.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5301 | Viel Pkw- und Lkw-Verkehr führt nah an Wohnungen vorbei, auch durch Orte, und bringt Lärm und Abgase. Die Lkw fuhren 2024 rund 60 Milliarden Kilometer. | Bund | [UBA Straßenverkehrslärm; UBA Emissionen des Verkehrs; UBA NO2-Daten (A)](https://www.umweltbundesamt.de/themen/verkehr-laerm/verkehrslaerm/strassenverkehrslaerm) | Zu viel Auto- und Lkw-Verkehr (eher Grüne, Linke, Umweltverbände); Güter fahren auf der Straße statt auf der Schiene (breit); Durchgangsverkehr läuft mangels Umfahrung durch Orte (eher Union, FDP, AfD, örtliche Initiativen); Verkehr staut und fließt schlecht (eher FDP, Union, AfD) |
+| 5302 | Viele Fahrzeuge sind im Alltag lauter oder schmutziger, als Prüfwerte erwarten lassen. Euro-5-Diesel-Pkw stießen 2018 real 968 statt 180 mg Stickoxide je Kilometer aus. | Bund | [UBA Diesel-Fragen; UBA Straßenverkehrslärm (A)](https://umweltbundesamt.de/themen/9-fragen-antworten-diesel) | Hersteller halten Werte real nicht ein, Regeln zu schwach (eher Grüne, Linke); einzelne Raser und Poser, Vollzug fehlt (eher Union, SPD, Kommunen); Flotte ist alt, Erneuerung stockt, Verbote helfen nicht (eher FDP, AfD, Union) |
+| 5303 | An bestehenden Straßen gibt es keine generelle Regelung zum Lärmschutz und keinen Rechtsanspruch auf Lärmsanierung. Grenzwerte gelten nur bei Neubau oder wesentlicher Änderung. | Bund | [UBA Straßenverkehrslärm (A, Rechtslage)](https://www.umweltbundesamt.de/themen/verkehr-laerm/verkehrslaerm/strassenverkehrslaerm) | Anwohnende haben keine Rechte, Kommunen wenig Spielraum (eher Grüne, Linke, SPD); Lärmschutz an Bestandsstrecken ist unterfinanziert (eher SPD, BSW, Kommunen); Tempolimits und Auflagen schaden dem Verkehrsfluss, Schutz besser baulich (eher FDP, Union, AfD) |
+| 5304 | Flugzeuge starten und landen auch nachts und früh morgens; ein generelles Nachtflugverbot gibt es nicht. 2017 gab es an 16 Flughäfen 215.843 Flüge von 22 bis 6 Uhr. | Bund | [Bundestag hib mit Regierungsantwort (A); UBA Fluglärm; UBA Lärmbelästigung (B)](https://www.bundestag.de/webarchiv/presse/hib/2018_07/564056-564056) | Nachtruhe ist zu schwach geschützt (eher Grüne, Linke, Initiativen); Flugverkehr wächst zu stark (eher Grüne); Standorte brauchen Betriebszeiten, Lösung sind leisere Flugzeuge und Routen (eher FDP, Union, Wirtschaft) |
+| 5305 | Holzöfen und Landwirtschaft belasten die Luft mit Feinstaub, etwa über Ammoniak aus der Tierhaltung. Holzfeuerungen in Haushalten lieferten 2020 18 Prozent des PM2,5-Ausstoßes. | Bund | [UBA Holzheizungen (A); UBA Feinstaub (A)](https://www.umweltbundesamt.de/themen/luft/emissionen-von-luftschadstoffen/quellen-der-luftschadstoffe/holzheizungen-schlecht-fuer-gesundheit-klima) | Holzöfen sind eine große Quelle (eher Grüne, Umweltverbände); Tierhaltung trägt zum Feinstaub bei (eher Grüne, Linke); Holz ist bezahlbare Heizung, Auflagen überfordern (eher AfD, Union, BSW, Forstwirtschaft) |
+| 5306 | Privates Feuerwerk ist zum Jahreswechsel erlaubt, daneben kursiert illegales. Es bringt Knalle, Rauch und Verletzungen. Pro Jahr entstehen so rund 2.170 Tonnen Feinstaub (2026). | Bund | [UBA Silvesterfeuerwerk und Feuerwerk (A); Zoll Dresden (A)](https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk) | Erlaubtes privates Feuerwerk ist das Problem, Kommunen können zu wenig beschränken (eher Grüne, Linke, Polizeigewerkschaft); Problem sind illegale Böller, Gewalt und fehlender Vollzug (eher Union, FDP, AfD) |
+
+Symptomgruppen: „Ich mag an meiner Straße kaum noch das Fenster öffnen“ (5301, 5302).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 53](ursachen-berichte/53.md).
+
+## Mietverhältnis und Wohnraumnutzung (54)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Wer zur Miete wohnt, bleibt sicher und gesund in der Wohnung, kann die Kosten nachvollziehen und tragen und sein Recht durchsetzen; vorhandener Wohnraum wird zum Wohnen genutzt.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5401 | Vermieter dürfen wegen Bedarfs für sich oder Angehörige auch vertragstreuen Mietenden kündigen. Umwandlung in Eigentumswohnungen und Verkauf erhöhen dieses Risiko. | Bund | [§ 573, § 577a BGB (Gesetzestext); Senat Berlin und Hamburg (C)](https://www.berlin.de/sen/wohnen/rechtliches/umwandlungsverordnung/) | Eigenbedarf ist zu weit gefasst oder wird vorgeschoben (Mieterverbände, links); Umwandlung treibt Verdrängung (Städte, links-grün); Eigentümer müssen eigenen Wohnbedarf durchsetzen können, Sperrfristen hemmen Selbstnutzung (Eigentümerverbände, liberal-konservativ) |
+| 5402 | Mietende zahlen Heiz- und Betriebskosten, bestimmen aber nicht über Heizung und Dämmung. Teurere Energie (2020 bis 2025: plus 46,9 %) kommt als Nachzahlung an. | Bund | [Destatis N081 (A); IW (B, zum Investor-Nutzer-Gegensatz)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N081_61_63.html) | Energie und CO2-Kosten sind zu teuer (konservativ, liberal, rechts); Mietende haben keinen Einfluss und tragen das Risiko (Mieterverbände, grün, links); Kosten sind zu undurchsichtig oder zu weit umlegbar (Mieterverbände); Abgaben und Gebühren treiben die Nebenkosten (Eigentümerverbände) |
+| 5403 | Feuchte und Schimmel (2018: 13 % der Bevölkerung): Ob Bau oder Nutzung schuld ist, kann strittig sein. Sanierungen zahlt der Vermieter, den Nutzen haben vor allem die Mietenden. | Bund | [UBA (A); Destatis 2019 (A)](https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel) | Vermieter vernachlässigen die Instandhaltung (Mieterverbände, links); falsches Lüften und Heizen (Eigentümerverbände); Sanieren lohnt sich nicht wegen Regulierung, Rendite oder Kosten (liberal, Eigentümer); Förderung und Anreize zur Sanierung fehlen (Wohnungswirtschaft, grün) |
+| 5404 | Nach einer Modernisierung darf die Jahresmiete um 8 % der Kosten steigen, begrenzt durch eine Kappung. Maßgeblich sind die Kosten, nicht die gesparten Heizkosten. | Bund | [IW-Kurzbericht 86/2025 (B); § 559 BGB (Gesetzestext)](https://www.iwkoeln.de/studien/ralph-henger-reform-des-mietrechts-zu-einer-einsparbasierten-modernisierungsumlage.html) | Die Umlage ist zu hoch oder dient der Verdrängung (Mieterverbände, links); die Umlage koppelt nicht an die Einsparung (IW, arbeitgebernah); Deckel bremsen nötige Investitionen (Eigentümer, liberal); gesetzliche Sanierungspflichten treiben die Kosten (konservativ, rechts) |
+| 5405 | Mietende müssen ihre Rechte meist selbst gegenüber dem Vermieter durchsetzen. Viele kennen sie nicht oder scheuen Streit, um Mietverhältnis und Wohnung nicht zu gefährden. | Bund | [TUM-Interview (B, eng); Forsa im Mietenreport (C)](https://asg.ed.tum.de/en/bole/home/article/mietpreisbremse-bremst-nicht-interview-mit-felicitas-sommer) | Mietende scheuen oder kennen ihre Rechte nicht (Mieterverbände, links); Kontrolle und Sanktionen fehlen (grün, links); Verfahren sind zu lang und teuer, auch für Vermieter (liberal, Eigentümer); das Mietrecht ist zu kompliziert (Eigentümer, liberal) |
+| 5406 | Wohnungen werden an Kurzzeitgäste statt dauerhaft an Mietende vermietet. Behörden fehlten lange verlässliche Angaben dazu, wer wo wie lange vermietet. | Land | [DIW 7/2021 (B); VO (EU) 2024/1028 (amtlich)](https://www.diw.de/de/diw_01.c.810832.de/publikationen/wochenberichte/2021_07_1/durch_airbnb-vermietungen_steigen_in_berlin_die_mieten.html) | Wohnraum geht dem Mietmarkt verloren (Städte, links-grün); Vollzug und Daten fehlen (Kommunen); der Anteil ist klein, die Ursache ist fehlendes Angebot, Verbote treffen Privatleute (Plattformen, liberal) |
+| 5407 | Viele leere Wohnungen helfen Suchenden nicht: 2022 waren nur 38 % binnen drei Monaten beziehbar, viele stehen lange leer oder in Gegenden mit wenig Nachfrage. | Land | [Destatis Zensus 2022 (A); BBSR 2024 (A)](https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_46.html) | Spekulation (links); Sanierungsbedarf und Kosten (Eigentümer, liberal); Abwanderung und Strukturschwäche (konservativ, regional); Vermieten ist zu riskant (Eigentümerverbände) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 54](ursachen-berichte/54.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Nr.1: Wohnungslosenbericht 2024 S. 37 (A): "Eigenbedarfskündigung ... 789 2,0" (2,0 % der Befragten; Auslöser); im Original gelesen
+- Nr.5: BT-Drs. 20/14202 S. 2 gibt Studie wieder: "entschieden sich bewusst dagegen, weil sie ihre Beziehung zu ihrem Vermieter oder ihren Mietvertrag nicht gefährden möchten"
+
+## Tiere und Landwirtschaft (55)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Tiere werden gut gehalten, Höfe können von ihrer Arbeit leben und fortbestehen, und wer Tiere hält, kann sie schützen und bezahlbar versorgen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5501 | In Ställen wird Tierschutzrecht oft verletzt: 2024 gab es in knapp jedem vierten kontrollierten Betrieb Verstöße, kontrolliert wurde nur rund jeder fünfte. | Land | [BLE-Informationsseite mit BVL-Daten (A)](https://www.landwirtschaft.de/tier-und-pflanze/tier/nutztiere-allgemein/wie-oft-werden-tierhaltende-betriebe-kontrolliert) | Zu wenig Kontrolle (Tierschutz, progressiv); Regeln zu lasch oder Haltungsform selbst das Problem (Tierschutz, ökologisch); Bürokratie und Kontrolllast treffen redliche Betriebe (Bauernverbände, konservativ, liberal) |
+| 5502 | Tiergerechtere Haltung kostet deutlich mehr (Agrarbeirat 2015: 13 bis 23 %, 3 bis 5 Mrd. Euro im Jahr). Kleine Mengen solcher Ware verteuern Schlachtung, Verarbeitung und Handel. | Bund | [www.bmleh.de](https://www.bmleh.de/SharedDocs/Downloads/DE/_Ministerium/Beiraete/agrarpolitik/GutachtenNutztierhaltung-Kurzfassung.pdf?__blob=publicationFile&v=2) | Lösungsrichtungen laut Leitfaden: Umbau öffentlich oder per Abgabe finanzieren; Markt und Kennzeichnung; Bauen und Genehmigen erleichtern; Vorgaben verschärfen oder Bestände senken; Zusatzauflagen und Kosten ablehnen |
+| 5503 | Erzeugerpreise für Milch hängen am Weltmarkt und schwanken stark (Okt. 2026: 13,7 % unter Vorjahr). Milchhöfe haben langfristig wenig gewonnen. | Bund | [Monopolkommission (B); Destatis (A)](https://www.monopolkommission.de/en/publications/further-topics/food/press/food-retailers-under-pressure-consolidation-is-on-the-rise-competition-is-waning) | Preise zu schwankend, Mengensteuerung fehlt (Milchviehhalter, links); Wettbewerbsfähigkeit und Kosten zu hoch (liberal, konservativ); Verarbeiter und Handel zu mächtig (links, grün) |
+| 5504 | Lieferverträge binden Milchhöfe lange und ausschließlich an eine Molkerei; der Preis steht oft erst nach der Lieferung fest (Bundeskartellamt 2017). | Bund | [Bundeskartellamt 2017 (A)](https://bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2017/13_03_2017_Milch.html) | Erzeuger haben schwache Position (breit); Genossenschaften regeln das selbst, Vertragsfreiheit (Molkereiwirtschaft) |
+| 5505 | Vor allem kleinere Höfe haben oft keine Nachfolge: In Niedersachsen war sie 2020 unter 100 Hektar nur bei knapp einem Drittel geregelt (Inhaber ab 55). | Bund | [Landesamt für Statistik Niedersachsen (A)](https://www.statistik.niedersachsen.de/presse/endgultige-ergebnisse-der-landwirtschaftszahlung-2020-landwirtschaft-als-lebengrundlage-in-niedersachsen-204217.html) | Betriebe zu klein und unrentabel (breit); Auflagen und Bürokratie schrecken ab (konservativ, liberal); Kapital- und Bodenkosten für Einsteiger (links, grün) |
+| 5506 | Immer mehr Agrarfläche bewirtschaften Unternehmensgruppen (2024: 13 %, 2020: 11 %), meist im Osten und oft mit Spitze von außerhalb der Landwirtschaft. | Land | [Destatis (A)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_135_41.html) | Außerlandwirtschaftliche Investoren (links, grün, Bauernverbände); Markt und Eigentumsfreiheit, Kapital wird gebraucht (liberal); Flächenverbrauch durch Bau und Energie (konservativ, rechts, ökologisch) |
+| 5507 | Wölfe reißen Weidetiere (2025: 990 Übergriffe). Ungeschützte Herden sind leichte Beute, und auch ein Mindestschutz hält Wölfe nicht immer ab. | Bund | [DBBW (A)](https://www.dbb-wolf.de/wolfsmanagement/herdenschutz/schadensstatistik) | Zu viele oder auffällige Wölfe, Schutzstatus (konservativ, rechts, liberal, Weidetierhalter); Herdenschutz zu lückenhaft (Naturschutz, grün) |
+| 5508 | Tierärztliche Leistungen wurden sprunghaft teurer: im August 2023 um 27,2 % gegenüber dem Vorjahr, eine Folge der angepassten Gebührenordnung von 2022. | Bund | [Destatis (A)](https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2023/PD23_40_p002.html) | Gebührenordnung zu hoch (Tierhalter, liberal); Praxen brauchen die Sätze wegen Kosten und Fachkräftemangel (Tierärzteschaft); Halter nicht abgesichert (Versicherer) |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 5502. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 55](ursachen-berichte/55.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tierheime verworfen (nur Tierschutzbund, C); Beiratsgutachten Nutztierhaltung 2015 Kurzfassung S. 6 und S. 24.
+
+## Schulden und Wohnungslosigkeit (56)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen können ihre Rechnungen dauerhaft bezahlen oder ihre Schulden wieder abbauen und haben eine eigene, sichere Wohnung.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5601 | Jobverlust, Krankheit, Sucht, Unfall, Trennung, Todesfall oder gescheiterte Selbstständigkeit führen dazu, dass Verpflichtungen nicht mehr bezahlbar sind. | Bund | [Destatis (A)](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html) | Absicherung reicht nicht (eher links/sozial); Weg zurück in Arbeit zu schwer (eher Union/liberal); Entschuldung und Neustart (lagerübergreifend) |
+| 5602 | Das Einkommen ist über längere Zeit so niedrig, dass laufende Verpflichtungen nicht gedeckt werden und Schulden entstehen. | Bund | [Destatis (A)](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html) | Löhne und Leistungen zu niedrig (eher links); Abgaben zu hoch, Arbeit lohnt nicht (eher liberal/konservativ) |
+| 5603 | Ausgaben und Zahlungsverpflichtungen passen über längere Zeit nicht zum Einkommen (amtlich: unwirtschaftliche Haushaltsführung). | Bund | [Destatis (A)](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html) | Kredite und Ratenkauf zu leicht (eher verbraucherschützend); Finanzwissen und Eigenverantwortung fehlen (eher liberal/konservativ) |
+| 5604 | Mietschulden führen zum Verlust der Wohnung. 2024 hatten 37 % der befragten Wohnungslosen ihre Wohnung deswegen verloren. | Bund | [www.bmwsb.bund.de](https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1) | Lösungsrichtungen laut Leitfaden: Mieter schützen; Vermieter absichern |
+| 5605 | Trennung, Haft, Krankheit oder das Ende eines Arbeitsverhältnisses, an das die Wohnung gebunden war, führen zum Verlust der Wohnung. | Land | [www.bmwsb.bund.de](https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1) | Lösungsrichtungen laut Leitfaden: Übergänge begleiten; Eigene Vorsorge und Familie |
+| 5606 | Wer wohnungslos ist, kommt schwer an eine neue Wohnung: 2024 gaben 53 % an, bei der Suche wegen ihrer Wohnungslosigkeit diskriminiert zu werden. | Land | [www.bmwsb.bund.de](https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1) | Lösungsrichtungen laut Leitfaden: Wohnraum für Wohnungslose; Diskriminierung abbauen; Ordnung im öffentlichen Raum |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 5604, 5605, 5606. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: „Ich habe Schulden und weiß nicht mehr weiter“ (5601, 5602, 5603); „Ich habe meine Wohnung verloren“ (5604, 5605).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 56](ursachen-berichte/56.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Wohnungslosenbericht 2024 S. 36, 37, 49; Inkasso, psychische Erkrankung und Zuzug verworfen (Zuzug: Thema Miete).
+
+## Politik, Einfluss und verlässliche Nachrichten (57)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen erleben, dass ihre Anliegen politisch zählen, sehen, wer Gesetze beeinflusst, und finden auch vor Ort Nachrichten, denen sie begründet vertrauen können.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5701 | Bundestagsentscheidungen folgten 1998–2013 eher den Ansichten Besserverdienender, bei Ärmeren ohne Zusammenhang. Forschende sehen die soziale Herkunft der Abgeordneten als einen Grund. | Bund | [Elsässer/Hense/Schäfer, Darstellung der Autoren bei LSE und MPG (B)](https://blogs.lse.ac.uk/europpblog/2020/10/02/why-mps-do-not-represent-everyone-equally-well/) | Parlament spiegelt die Gesellschaft nicht (links); Berufspolitiker sind vom Alltag entfernt (rechts, populismuskritisch wie populistisch); Ärmere beteiligen sich seltener (Mitte, links) |
+| 5702 | Wirtschaftsverbände und Unternehmen hatten weit häufiger Hausausweise für den Bundestag als andere Interessengruppen. Der informelle Zugang war ungleich verteilt (Studie von 2021). | Bund | [Spohr 2021, Meldung der Universität Bochum (B)](https://news.rub.de/wissenschaft/2021-04-27-politikwissenschaft-auf-offener-buehne-und-hinter-verschlossenen-tueren) | Wirtschaft hat mehr Zugang (links); auch organisierte Verbände und NGOs wirken ungleich (liberal, konservativ) |
+| 5703 | Treffen und Kontakte der Regierung mit Lobbyisten sind nicht ausreichend offengelegt (GRECO 2025). Parteispenden sind nicht gedeckelt und erst über 10.000 Euro im Jahr namentlich genannt. | Bund | [www.bmjv.de](https://www.bmjv.de/SharedDocs/Downloads/DE/Themen/Nav_Themen/Greco_Second_Compliance_Report_2025.pdf?__blob=publicationFile&v=1) | Lösungsrichtungen laut Leitfaden: Geld begrenzen; Sichtbarkeit erhöhen; Spendenfreiheit und weniger Auflagen |
+| 5704 | Ein Teil der Bevölkerung zweifelt an der Unabhängigkeit der Medien: 2024 meinten 24 %, sie manipulierten Hand in Hand mit der Politik die Meinung. 20 % misstrauten etablierten Medien. | Land | [Mainzer Langzeitstudie 2024 (B)](https://medienvertrauen.uni-mainz.de/forschungsergebnisse-der-welle-2024/) | Medien sind regierungsnah oder einseitig (rechts, BSW-nahe Kritik eingeschlossen); Medien gehören wenigen oder folgen Kommerz (links); Kampagnen gegen Medien untergraben Vertrauen (Mitte, links) |
+| 5705 | Die gedruckte Auflage der Tageszeitungen sinkt weiter (Ende 2025: minus 5,7 % zum Vorjahr). Schon 2023 hatte fast jeder zweite Kreis nur noch eine unabhängige lokale Tageszeitung. | Land | [Wüstenradar 2024 (C/B, nicht begutachtet) und Reuters Institute 2026 (B)](https://www.wuestenradar.de/news/karte-zeigt-zeitungsschwund/) | Geschäftsmodell trägt nicht, Kosten und Anzeigenverlust (Mitte, liberal); Verlagskonzentration (links); kostenlose öffentliche Angebote verdrängen Verlage (liberal, konservativ) |
+| 5706 | Nachricht, Werbung und Falschmeldung sind schwer zu trennen: 2026 sorgte sich knapp die Hälfte, Fakten online nicht zu erkennen. Im Test 2020 erkannten nur 23 % eine getarnte Anzeige. | Land | [leibniz-hbi.de](https://leibniz-hbi.de/hbi-news/presseinfo/nachrichtennutzung-ueber-soziale-medien-steigt/) | Lösungsrichtungen laut Leitfaden: Kompetenz stärken; Falschinformationen und Plattformen regulieren; Eingriffe begrenzen, Meinungsfreiheit sichern |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 5703, 5706. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: „Ich weiß nicht mehr, welchen Nachrichten ich glauben kann“ (5704, 5706).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 57](ursachen-berichte/57.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- GRECO 2025 S. 8 „no sufficient information disclosed on direct contacts and meetings“ (Register selbst zufriedenstellend); Gegendiagnosen verworfen.
+
+## Eigene Daten und eigenes Recht: Datenschutz und Gerichte (58)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen können bestimmen und darauf vertrauen, was mit ihren Daten geschieht, und ihre Rechte mit zumutbarem Aufwand und in angemessener Zeit durchsetzen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5801 | Bei marktstarken Onlinediensten haben Nutzer kaum eine echte Wahl über den Umfang der Datensammlung (Bundeskartellamt 2019 zu Facebook: über 95 % Anteil bei täglich Aktiven). | Bund | [Bundeskartellamt 2019 (A)](https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2019/07_02_2019_Facebook.html) | Marktmacht, also Konzerne begrenzen (links, grün, teils sozialdemokratisch); zu wenig Alternativen, also europäische Anbieter und Wettbewerb stärken (konservativ, liberal); Nutzer entscheiden zu wenig selbst, also Aufklärung und einfachere Einwilligung (liberal) |
+| 5802 | Die Datenschutzregeln machen viel Aufwand: Rund jede zweite befragte Firma aus Industrie und Informationswirtschaft sieht mehr Nach- als Vorteile (ZEW 2024). | Bund | [www.zew.de](https://www.zew.de/en/press/latest-press-releases/six-years-of-gdpr-companies-remain-critical) | Lösungsrichtungen laut Leitfaden: Regeln vereinfachen; Schutz beibehalten oder verschärfen |
+| 5803 | Datenschutzaufsichten fehlen oft Personal und Geld für ihre wachsenden Aufgaben; das behindert die Durchsetzung (EU-Grundrechteagentur 2024, Befragung in allen 27 Staaten). | Land | [FRA 2024 (A, amtliche EU-Agentur)](https://fra.europa.eu/en/news/2024/lack-resources-undermine-eu-data-protection-enforcement) | mehr Mittel und Befugnisse (grün, links); Aufsicht bündeln (liberal, konservativ); Regeln vereinfachen und Aufgaben verringern (liberal, konservativ, rechts) |
+| 5804 | Bei der elektronischen Patientenakte wurden Ende 2024 unbefugte Zugriffswege bekannt, und Versicherte können Zugriffe nur begrenzt fein steuern. | Bund | [BfDI (A)](https://www.bfdi.bund.de/DE/Buerger/Inhalte/GesundheitSoziales/eHealth/elektronischePatientenakte.html) | Technik härten und Zugriffe fein steuerbar machen (grün, links, liberal); Freiwilligkeit statt Widerspruchslösung (AfD-nahe und datenschutzorientierte Debatte); Nutzen sichern und Akte weiter ausbauen (Regierungslager) |
+| 5805 | Gerichtsverfahren kosten viel Zeit und dauern länger als früher (Zivilsachen am Amtsgericht im Schnitt: 2005 4,4 Monate, 2019 5,0 Monate). | Land | [www.bmjv.de](https://www.bmjv.de/SharedDocs/Downloads/DE/Fachinformationen/Abschlussbericht_Eingangszahlen_Zivilgerichte.pdf?__blob=publicationFile&v=1) | Lösungsrichtungen laut Leitfaden: Mehr Personal; Digitalisieren und spezialisieren; Verfahren straffen; Justiz entlasten |
+| 5806 | Das Kostenrisiko einer Klage kann abschrecken, besonders bei kleinen Beträgen (bis 500 Euro Streitwert rund 450 Euro Kosten bei Niederlage durch Urteil, Studie 2023). | Bund | [www.bmjv.de](https://www.bmjv.de/SharedDocs/Downloads/DE/Fachinformationen/Abschlussbericht_Eingangszahlen_Zivilgerichte.pdf?__blob=publicationFile&v=1) | Lösungsrichtungen laut Leitfaden: Kosten senken oder begrenzen; Staatliche Hilfe; Günstigere Wege |
+| 5807 | Videoüberwachung ist ein häufiger Beschwerdegrund, vor allem privat und unter Nachbarn (Bayern 2025: 20 % der Datenschutzbeschwerden). | Land | [datenschutzarchiv.org](https://datenschutzarchiv.org/fileadmin/Dokumente/2025/TB_Bayern_LDA_15_2025_de.pdf) | Lösungsrichtungen laut Leitfaden: Private Kameras begrenzen; Kameraeinsatz erleichtern |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 5802, 5805, 5806, 5807. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 58](ursachen-berichte/58.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Scoring verworfen (nur C, 2018); BMJ-Bericht Zivilgerichte S. 31 (Wiedergabe der Literatur), S. 54; BayLDA 2025 S. 13.
+
+## Selbstständig und freiberuflich arbeiten (59)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Selbstständige und Freiberufler können von ihrer Arbeit leben, sind bei Ausfällen und im Alter abgesichert und wissen verlässlich, woran sie sind.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 5901 | In der gesetzlichen Krankenkasse zahlen Selbstständige Beiträge mindestens auf 1.318,33 Euro im Monat (2026), auch wenn sie weniger verdienen, und tragen sie allein. | Bund | [§ 240 und § 250 SGB V (amtliche Rechtsnorm); Bertelsmann-Stiftung (C, älter)](https://www.gesetze-im-internet.de/sgb_5/__240.html) | Mindestbeitrag zu hoch (Verbände, Linke, Grüne); er ist für die Solidargemeinschaft nötig, Gegenweg beibehalten (Kassen, Regierung 2016); Wahlfreiheit und private Versicherung (eher wirtschaftsliberal); gemeinsame Versicherung aller (eher links) |
+| 5902 | Bei ausbleibenden Aufträgen fehlt meist ein Netz: Die Arbeitslosenversicherung steht nur manchen Selbstständigen freiwillig offen, und wenige nutzen sie (64.000 Versicherte, 2023). | Bund | [IAB-Forum, Jahn/Oberfichtner 2024 (B); § 28a SGB III](https://iab-forum.de/trotz-krisen-versichern-sich-selbststaendige-weiterhin-kaum-gegen-arbeitslosigkeit/) | Zugang und Frist zu eng (IAB, Gewerkschaften); Pflichtversicherung (eher links); eigene Vorsorge und niedrigere Abgaben statt Pflicht (eher liberal) |
+| 5903 | Künstlerische Arbeit bringt oft wenig und schwankend ein: In der Künstlersozialkasse Versicherte melden im Schnitt 21.336 Euro Jahreseinkommen (2026). | Bund | [KSK in Zahlen (A); Stiftung Kunstfonds zur Prognos-Studie (C, Auftraggeber BBK und Kunstfonds)](https://www.kuenstlersozialkasse.de/service-und-medien/ksk-in-zahlen) | Honorare zu niedrig, Mindesthonorare (Verbände, eher links/grün); Verhandlungsmacht zu schwach (EU-Leitlinien); mehr Förderung (Kulturverbände); mehr Markt und private Nachfrage, weniger Förderabhängigkeit (eher liberal/konservativ); Zugang und Abgabe der Künstlersozialkasse |
+| 5904 | Selbstständige Frauen haben anders als Angestellte keinen Anspruch auf Leistungen nach dem Mutterschutzgesetz; nur rund ein Viertel sicherte den Ausfall 2022 freiwillig ab. | Bund | [IfM Bonn 2024 (B)](https://www.ifm-bonn.org/meta/news/meldung/finanzielle-absicherung-von-selbststaendigen-muettern) | Gesetzlicher Schutz mit Umlage (eher links/grün, Verbände); Steuerfinanzierung; freiwillige Versicherung ohne neue Umlage (eher wirtschaftsnah) |
+| 5905 | Ein kleiner Teil der Selbstständigen sorgt gar nicht fürs Alter vor (knapp 7 Prozent), mehrheitlich mit höchstens 2.000 Euro netto im Monat (Befragung 2024). | Bund | [DIW Wochenbericht 12/2026 (B; Befragung im Auftrag des BMAS)](https://www.diw.de/de/diw_01.c.1003115.de/publikationen/wochenberichte/2026_12_1/nur_ein_bruchteil_der_selbststaendigen_in_deutschland_sorgt_nicht_fuer_das_alter_vor.html) | Vorsorgepflicht (DIW, eher SPD/Union); Einbeziehung in die gesetzliche Rente (eher links); Wahlfreiheit, keine Pflicht (eher liberal); Einkommen zu niedrig, also Abgaben senken |
+| 5906 | Ob ein Auftrag als selbstständig gilt, wird anhand des Einzelfalls beurteilt, und die Unterscheidung kann schwierig sein. Die Bundesregierung will die Bestimmung des Status erleichtern. | Bund | [dserver.bundestag.de](https://dserver.bundestag.de/btd/21/042/2104263.pdf) | Lösungsrichtungen laut Leitfaden: Klare Kriterien, leichter selbstständig; Strenger kontrollieren, Schutz ausweiten |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 5906. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 59](ursachen-berichte/59.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- BT-Drs. 21/4263 S. 4 (Laufzeiten Statusfeststellung 2021-2025: 80/92/104/82/56 Tage); WD 6-029/25 S. 8; IW-Zahl (C) gestrichen.
+
+## Natur, Wald und Wasser (60)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen erleben vor Ort vielfältige Natur und gesunde Wälder, können in Seen baden und sich darauf verlassen, dass ihr Trinkwasser sauber bleibt.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6001 | Höfe wirtschaften unter Preis- und Kostendruck intensiv; Vögeln und Insekten fehlen Brachen, Hecken und Nahrung, auch durch Dünger und Pflanzenschutz. Vogelindex Agrarland 2024: 79 % vom Ziel. | Bund | [BfN-Indikator, UBA (A); Hallmann 2017 (B)](https://www.bfn.de/daten-und-fakten/teilindikator-agrarland-artenvielfalt-und-landschaftsqualitaet) | Intensivierung, Pestizide, Dünger (Grüne, Linke, Umweltverbände); Agrarförderung setzt falsche Anreize (Umweltverbände, Teile Wissenschaft); Höfe können Naturschutz nicht bezahlen (Union, FDP, AfD, Bauernverbände; dafür kein Beleg gelesen) |
+| 6002 | Schutzgebiete sichern die Natur nicht verlässlich: Laut EuGH (2023) fehlten für 737 von 4606 FFH-Gebieten die nötigen Erhaltungsmaßnahmen (Stand 2020). | Land | [EuGH C-116/22 (A)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62022CJ0116) | Vollzugs- und Finanzierungsdefizit (Grüne, Linke, SPD); Auflagen ohne Kooperation mit Nutzern scheitern (Union, FDP, Landnutzer) |
+| 6003 | Neue Fläche wird für Gewerbe und Wohnen belegt, während Ortskerne teils leer stehen; Gemeinden konkurrieren um Firmen und Einwohner. 2022–2025: +48 ha Siedlung und Verkehr pro Tag. | Land | [UBA-Themenseite, Destatis (A)](https://www.umweltbundesamt.de/themen/boden-flaeche/flaechensparen-boeden-landschaften-erhalten/problem-flaechenausweisung) | Gemeindekonkurrenz, Vorrang neuer Flächen (Grüne, Umweltverbände); zu langsame Nutzung von Brachen (alle Richtungen); Bedarf an Wohnraum und Gewerbe (Union, FDP, SPD, AfD) |
+| 6004 | Dünger aus der Landwirtschaft und Abwasser tragen zu viele Nährstoffe ein: Seen veralgen (Wärme fördert Blaualgen), Nitrat belastet Grundwasser. 2021 waren nur 24,7 % der großen Seen gut. | Bund | [UBA (A)](https://www.umweltbundesamt.de/themen/wasser/gewaesser/seen/nutzung-belastungen) | Überdüngung (Grüne, Linke); veraltete Kanalisation und Kläranlagen (Kommunen, alle); Erwärmung (Grüne, SPD); Düngeregeln zu pauschal, Verursacher nicht genau gemessen (Union, FDP, AfD, BSW) |
+| 6005 | Arzneimittel, Industriechemikalien und andere Spurenstoffe gelangen ins Wasser; übliche Kläranlagen entfernen sie nicht oder nur unvollständig, manche bauen sich kaum ab. | Bund | [UBA (A)](https://www.umweltbundesamt.de/themen/niedrigwasser-verschaerft-die-belastung-durch) | Hersteller tragen Reinigungskosten nicht (Grüne, Kommunalwirtschaft); Stoffe sind unverzichtbar, Verbote gefährden Industrie und Versorgung (Union, FDP, Industrie) |
+| 6006 | Dürre, Hitze und Borkenkäfer treffen Wälder, die dafür oft schlecht gerüstet sind, etwa reine Fichtenbestände; Wildverbiss gefährdet mancherorts den Nachwuchs. Stand 2025: nicht erholt. | Land | [UBA, BMLEH (A); FVA Baden-Württemberg (Landesforschung, nicht begutachtet)](https://www.umweltbundesamt.de/en/monitoring-on-das/cluster/woodland-and-forestry/fw-I-6_fw-I-7/indicator) | Klimawandel (Grüne, SPD, Linke); falsche Baumartenwahl und Monokultur (breit); zu viel Wild (Forstbesitz, Umweltverbände); zu wenig Pflege oder Bewirtschaftung gegenüber zu viel Holznutzung (Union, FDP, AfD gegenüber Umweltverbänden) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 60](ursachen-berichte/60.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Zukunftskommission Landwirtschaft 2021 S. 3, S. 95 (Kostendruck).
+
+## Müll, Verpackung und Verschwendung (61)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen leben in sauberen Orten, wenig Verpackung und gutes Essen landen im Müll, und die Müllgebühren bleiben tragbar.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6101 | Herstellung und Vertrieb erzeugen viel Einwegverpackung: kleine Portionen, Zusatzfunktionen, Essen außer Haus, Versandhandel. 2023 fielen 17,9 Mio. Tonnen Verpackungsabfall an. | Bund | [UBA Datenseite und FAQ (A)](https://www.umweltbundesamt.de/daten/ressourcen-abfall/verwertung-entsorgung-ausgewaehlter-abfallarten/verpackungsabfaelle) | Vertrieb ist auf Einweg ausgelegt (eher Grüne, Linke, Umweltverbände); Konsumgewohnheiten und kleine Haushalte (eher liberal, Wirtschaft); Online- und To-go-Handel (lagerübergreifend) |
+| 6102 | Abfall bleibt draußen liegen: aus Gleichgültigkeit und Bequemlichkeit, bei fehlenden Behältern, Kontrollen oder Strafen. Mehr Aufenthalt draußen und Essen für unterwegs verstärken das. | Land | [LfU Bayern, UBA-Meldung 2020 (A)](https://www.abfallratgeber.bayern.de/haushalte/vermuellung_der_landschaft/index.htm) | Verhalten und fehlende Sanktionen (eher Union, AfD); zu wenig Behälter und Reinigung (eher kommunal, SPD); Einwegprodukte, Herstellerkosten (eher Grüne) |
+| 6103 | Abfuhr und Entsorgung werden teurer, etwa durch Tarifabschlüsse, Kraftstoffpreise, Brandschutz und den CO₂-Preis, der seit 2024 auch für die Müllverbrennung gilt. | Bund | [RSAG (C, kommunales Unternehmen), Bundestag (A), Stadt Köln (C, Eigenangabe)](https://www.rsag.de/news/abfallgebuehren-2026) | CO₂-Preis verteuert Müll (eher AfD, FDP, kommunale Verbände); Löhne, Energie, Verträge (neutral); CO₂-Preis soll zu weniger Verbrennung lenken (eher Grüne), Lenkungswirkung bestritten |
+| 6104 | Viele Kosten der Abfallwirtschaft sind fest. Sinken Müllmenge oder Einwohnerzahl, sinken sie nicht mit, und die Gebührensätze steigen. | Land | [Landratsamt 2026, Stadt Braunschweig (A/C, amtliche Eigenangaben)](https://www.lra-sm.de/abfallgebuehren-werden-ab-2027-angepasst-kreistag-beschliesst-neue-abfall-und-abfallgebuehrensatzung/) | Gebührenmodell passt nicht zu sinkenden Mengen (kommunal, Verbraucherseite); mehr Verursachergerechtigkeit; mehr Solidarität über Grundgebühr |
+| 6105 | In Haushalten verdirbt Essen oder bleibt übrig. In einer Studie von 2022 nannten 36 % zu viel Gekochtes, 33 % zu große Packungen und 32 % geänderte Pläne. | Bund | [Umfrage- und Tagebuchstudie (B), Herzberg u. a. (B), UBA 2026 (A)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9657712/) | Planung und Verhalten (eher liberal, Union); Packungsgrößen und Angebote (eher Grüne, Verbraucherschutz) |
+| 6106 | Vorgaben des Handels an Aussehen und Qualität, oft strenger als das Gesetz, führen dazu, dass genießbares Obst und Gemüse nicht verkauft wird und verloren gehen kann. | Bund | [Foods 2023 (B), UBA-Ratgeber (A)](https://www.mdpi.com/2304-8158/12/10/1984) | Marktmacht und Standards des Handels (eher Linke, Grüne); Verbraucher wollen makellose Ware (eher Handel) |
+| 6107 | Weggeworfene Lebensmittel sind rechtlich nicht frei verfügbar: Wer sie ungefragt aus Abfallbehältern mitnimmt, kann wegen Diebstahls verurteilt werden. | Bund | [BVerfG 2020 (A), Bundestag 2023 (A)](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2020/08/rk20200805_2bvr198519.html) | Strafrecht verhindert Rettung (eher Linke, Grüne); Eigentum und Gesundheitsschutz (eher Union, AfD); Verfahren werden meist eingestellt, das Problem ist die Weitergabe |
+| 6108 | Spenden unverkaufter Lebensmittel scheitern auch an Vorgaben, etwa zur Rückverfolgbarkeit, und an Haftungssorgen. Ein Rechtsgutachten sieht dafür keine relevanten Erleichterungen. | Bund | [www.uni-marburg.de](https://www.uni-marburg.de/de/fb01/forschung-1/forschungszentrum-und-projekte-1/forschungsstellen/lebensmittelrecht-marburg/forschung/rechtsgutachten-lebensmittelverschwendung.pdf) | Lösungsrichtungen laut Leitfaden: Weitergabe regeln; Freiwilligkeit und Schutzstandards beibehalten |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 6108. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: „Meine Müllgebühren steigen“ (6103, 6104).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 61](ursachen-berichte/61.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Rechtsgutachten Lebensmittelspenden PDF-S. 9, S. 64; UBA Texte 39/2018 enthält „Fixkosten“ nicht im lesbaren Text.
+
+## Geburt, Kinderarzt, Notfall und Apotheke (62)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Familien und Kranke bekommen rund um Geburt, Kindergesundheit, Notfall und Medikamente rechtzeitig die passende Hilfe in erreichbarer Nähe.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6201 | Hebammen können die Nachfrage nicht decken (Bayern 2016: 71 % bekamen mehr Wochenbett-Anfragen als annehmbar). Belastung und geringes Einkommen drängen viele zum Kürzertreten. | Bund | [IGES 2018, Befragung im Auftrag des bayerischen Ministeriums (B); IJNS 2024, nur Abstract (B)](https://www.iges.com/ergebnisse/projekte/2018/hebammen/index_ger.html) | Vergütung zu niedrig (Verbände; eher links/grün); Haftung und Bürokratie (Verbände; eher liberal/konservativ); Arbeitsbedingungen, Hebammenkreißsaal (Gewerkschaften); zu wenig Ausbildung (quer); Aufgaben bündeln oder delegieren |
+| 6202 | Geburtsabteilungen werden aufgegeben, eher bei wenigen Geburten, ohne Kinderklinik und in dünn besiedelten Gebieten. Kliniken mit Entbindungen: 1991 1.186, 2024 578. | Land | [BMC Health Serv Res 2023 (B); Destatis 2026 (A)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10077609/) | Fallpauschalen und Vorhaltung (eher links); Zentralisierung für Qualität (Fachgesellschaften, Kassen); Standorte erhalten (eher konservativ, rechts, links); Personalmangel (quer) |
+| 6203 | 2025 gab es mehr Kinderärzte (1 je 1.603 unter 18), doch die Kapazität wächst nicht im selben Maß: mehr Arbeit, womöglich mehr Teilzeit. 30 % sind ab 60; regional ungleich verteilt. | Bund | [Destatis 11/2026 (A); BVKJ 3/2025 (C)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N080_23.html) | Mehr Sitze, Bedarfsplanung (quer); Budget und Honorar (Ärzteverbände; eher liberal/konservativ); mehr Studienplätze; Nachfrage steuern, Primärarzt, Ausfallgebühr (eher konservativ/liberal); Praxen entlasten, MVZ |
+| 6204 | Weniger dringende Fälle landen in der Notaufnahme, weil die Praxis (vermutlich) zu ist, Akuttermine fehlen oder sie dorthin verweist. Das trägt zur Überfüllung bei. | Bund | [BMC-Verbundstudie EPICS-9 (B); BMC Emerg Med 2026 (B)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11877155/) | Steuerung, Ersteinschätzung (eher konservativ/liberal); Gebühr (eher konservativ/liberal); mehr ambulantes Angebot (eher links/grün); Integrierte Notfallzentren (quer) |
+| 6205 | Der Rettungsdienst wird zunehmend bei wenig dringenden Beschwerden gerufen. Das verringert die Verfügbarkeit von Rettungswagen für zeitkritische Notfälle. | Land | [BMC Emerg Med 2026, Fokusgruppen (B); Bundesgesundheitsblatt 2022 (B)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13849939/) | Eigenbeteiligung, Steuerung (eher liberal/konservativ); Vergütung ohne Transport (Regierungskommission, Kassen); mehr Wachen und Fahrzeuge (quer); Gemeindenotfallsanitäter (quer) |
+| 6206 | Apotheken geben auf (2021: 18.461, 2024: 17.041): Bei niedrigem Umsatz und starker Konkurrenz, auch durch Versand, trägt sich der Betrieb schwer; Nachfolge und Nachwuchs fehlen. | Bund | [Explor Res Clin Soc Pharm 2026 (B); Health Economics 2026 (B)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12887101/) | Honorar (Verbände; eher konservativ); Versandhandel begrenzen (eher konservativ/rechts); mehr Wettbewerb und Versand zulassen (eher liberal); Umverteilung zu gefährdeten Standorten (Kassen); Nachwuchs |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 62](ursachen-berichte/62.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Ursache 1 nur Bayern 2016; Ursache 3 Aufnahmestopp nur BVKJ (C) neben Destatis (A); Ursache 5 belegt keine Eintreffzeit; Ursache 6 Nachfolge/Nachwuchs aus Literaturverweis (NRW).
+
+## Behandlung und Leistungen: abgelehnt oder selbst bezahlt (63)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen bekommen die Behandlung und Leistungen, die sie brauchen, werden ernst genommen und bleiben nicht auf untragbaren Kosten oder Schäden sitzen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6301 | Die Kasse zahlt zum Zahnersatz nur einen festen Zuschuss zur Standardversorgung, laut G-BA-Beschluss ab 2027 ohne Bonus 50 statt 60 Prozent. Mehrkosten tragen Versicherte selbst. | Bund | [G-BA (A)](https://www.g-ba.de/presse/pressemitteilungen-meldungen/1369/) | Kasse deckt zu wenig (eher links, Sozialverbände); Eigenvorsorge und Zusatzversicherung sollen mehr tragen (eher liberal, konservativ) |
+| 6302 | Erwachsene haben Anspruch auf Brillengläser nur bei schwerer Sehbeeinträchtigung oder über 6 Dioptrien, bei Hornhautverkrümmung über 4. Das Gestell zahlt die Kasse nicht. | Bund | [§ 33 SGB V (A)](https://www.gesetze-im-internet.de/sgb_5/__33.html) | Sehhilfen fehlen im Leistungskatalog (eher links); Leistungskatalog begrenzen, um Beiträge zu halten (eher liberal, konservativ) |
+| 6303 | Erstentscheidungen der Kassen über Reha sind unsicher: 2015 wurde rund jeder fünfte Antrag auf Vorsorge oder Reha abgelehnt, je nach Kasse verschieden. Jeder zweite Widerspruch hatte Erfolg. | Bund | [IGES im Auftrag des Patientenbeauftragten (B)](https://www.iges.com/ergebnisse/projekte/2017/leistungsablehnung/index_ger.html) | Kassen entscheiden uneinheitlich und oft falsch (eher links, Patientenverbände); Prüfung sichert Wirtschaftlichkeit (eher Kassen, liberal) |
+| 6304 | Einen Pflegegrad gibt es erst ab einer Mindestpunktzahl nach festen Kriterien, nicht jeder Hilfebedarf reicht. Im Dezember 2026 wurde beschlossen, die Voraussetzungen leicht anzuheben. | Bund | [Bundestag (A), ergänzend § 15 SGB XI (A)](https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524) | Schwellen und Kriterien zu eng (eher Opposition, Pflegeverbände); Schwellen lagen unter der Expertenempfehlung, Ausgaben begrenzen (eher Regierungsseite, PKV) |
+| 6305 | Die Begutachtung erfasst den Bedarf nicht immer richtig: 2025 ergaben 22,7 % der Widerspruchsgutachten in der ambulanten Pflege, dass schon anfangs ein anderer Pflegegrad richtig war. | Bund | [md-bund.de](https://md-bund.de/fileadmin/dokumente/Publikationen/Richtlinien_MDS_MD_Bund/Bericht_Taetigkeit_Personalausstattung_MD_SPV_2024_2025.pdf) | Lösungsrichtungen laut Leitfaden: Begutachtung verbessern; Begutachtung vereinfachen oder verlagern |
+| 6306 | Zu ME/CFS, auch nach Corona, fehlt Wissen: Die Ursache ist ungeklärt, eindeutige Biomarker fehlen. Das IQWiG (2023) sieht Defizite auch in der Versorgung. | Bund | [IQWiG 2023 (B)](https://www.iqwig.de/presse/pressemitteilungen/pressemitteilungen-detailseite_93184.html) | Zu wenig erforscht (breit geteilt); Forschungsmittel nach allgemeinen Prioritäten vergeben (eher haushaltsorientiert) |
+| 6307 | Patientinnen und Patienten müssen einen Behandlungsfehler grundsätzlich selbst darlegen und beweisen. Bleibt der Vorwurf ungeklärt, gilt der Fehler als unbewiesen (OLG Köln 2025). | Bund | [OLG Köln 2025 (A)](https://nrwe.justiz.nrw.de/olgs/koeln/j2025/5_U_129_24_Hinweisbeschluss_20250410.html) | Beweislast benachteiligt Patienten (eher links, grün, Sozialverbände); Erleichterungen schaffen Rechtsunsicherheit, Fehlervermeidung ist wichtiger (eher Ärzteschaft, konservativ) |
+| 6308 | Viele halten Schmerzen bei der Regelblutung für normal. Oft dauert es Jahre, bis etwa eine Endometriose als Ursache der Beschwerden festgestellt wird (IQWiG, Stand 2024). | Bund | [gesundheitsinformation.de, IQWiG (B); ergänzend Hudelist 2012 (B), Samulowitz 2018 (B)](https://www.gesundheitsinformation.de/endometriose.html) | Schmerzen werden als normal abgetan, Geschlechterverzerrung (eher grün, links); kein eigener Frauen-Schwerpunkt nötig (eher rechts) |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 6305. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 63](ursachen-berichte/63.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- MD Bund Bericht 2024-2025 S. 23 Tab. 12 (ambulant 264.414 Widerspruchsgutachten, 22,7 % schon beim Vorgutachten anderer Pflegegrad), S. 24.
+
+## Verkehr und Parken vor Ort (64)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen kommen vor Ort sicher und ungehindert voran, auch zu Fuß und als Kind, und können ein benötigtes Fahrzeug zu tragbaren Kosten nutzen und abstellen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6401 | Immer mehr Autos brauchen Abstellplatz: 2026 kamen 593 Pkw auf 1.000 Einwohner, so viele wie nie. Der Platz in den Straßen wird knapp. | Bund | [Destatis (A); Difu 2020 (C)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_N050_46_85.html) | Zu viele und größere Autos (Umweltverbände, Grüne, Linke); Alternativen zum Auto fehlen, daher Zweitwagen (parteiübergreifend) |
+| 6402 | In manchen dicht bebauten Altbauvierteln kommen auf eine Straßenlänge für vier parkende Autos 30 bis 40 Wohnungen (Difu, 2020). | Land | [Difu 2020 (C); Fraunhofer ISI 2025 (B)](https://difu.de/nachrichten/bewohnerparken-in-den-staedten-wie-teuer-darf-es-sein) | Zu wenig Parkraum, mehr Angebot nötig (Autofahrerverbände, Union, FDP, AfD); Stellplatzpflicht verteuert Wohnen, Gegenrichtung (Bauwirtschaft, IW) |
+| 6403 | Anwohnerparken ist oft sehr billig. Der Preis steuert dann nicht, wer den knappen Platz belegt, und günstiges Parken erhöht laut Forschung den Autobesitz. | Land | [Difu 2020 (C); Ostermeijer u. a. 2019, RSUE (B, Niederlande)](https://difu.de/nachrichten/bewohnerparken-in-den-staedten-wie-teuer-darf-es-sein) | Preis lenkt nicht (Difu, Umweltverbände, Grüne) |
+| 6404 | Seit 2020 gilt der Höchstbetrag von 30,70 Euro im Jahr nicht mehr. Länder und Städte legen die Gebühr fest; 360 Euro hielt das Bundesverwaltungsgericht 2023 der Höhe nach für zulässig. | Land | [BVerwG 9 CN 2.22 (A)](https://www.bverwg.de/de/pm/2023/47) | Gebühr überfordert Anwohnende (ADAC, Union, SPD, FDP, AfD, BSW); Gegenrichtung: Gebühr soll Flächenwert abbilden (DUH, Grüne) |
+| 6405 | Viele fahren schneller als erlaubt: Bei Messungen der Unfallforschung der Versicherer (bis 2017) fuhr in Hamburg bei Tempo 50 fast jeder Fünfte (18 Prozent) über 55 km/h. | Land | [UDV (C, Versicherer); Destatis 2025 (A)](https://udv.de/de/strasse/stadtstrassen/geschwindigkeiten-innerortsstrassen) | Zu wenig Kontrolle und zu milde Strafen (Unfallforschung, Grüne); Straßen laden zum Schnellfahren ein (Planung); Gegenrichtung: Blitzer als Abzocke (AfD, FDP, ADAC teils) |
+| 6406 | Tempo 30 darf innerorts oft nur bei besonderer Gefahr oder in gesetzlich genannten Fällen angeordnet werden, etwa vor Schulen. Gemeinden können es nicht frei festlegen. | Bund | [§ 45 StVO (A); UBA 2016 (A)](https://www.gesetze-im-internet.de/stvo_2013/__45.html) | Kommunen fehlt Entscheidungsfreiheit (Städteinitiative, Grüne, SPD); Gegenrichtung: Tempo 50 als Regel erhalten (FDP, AfD, Union) |
+| 6407 | Für E-Roller fehlen klare Regeln und Sammelplätze, sie stehen oft im Weg. Etwa jede sechste Person zu Fuß ist schon über einen gestolpert oder gefallen (Difu, 2022). | Land | [Difu/DLR 2022 (B)](https://difu.de/presse/pressemitteilungen/2022-11-02/konfliktthema-e-tretroller-auf-geh-und-radwegen-wie-staedte-damit-umgehen-koennen) | Regeln und Abstellflächen fehlen (Kommunen, Behindertenverbände); Nutzende rücksichtslos, Vollzug schwach (parteiübergreifend); Gegenrichtung: Überregulierung bremst neue Mobilität (Anbieter, FDP) |
+| 6408 | Ältere Diesel stoßen auf der Straße viel mehr Stickoxid aus als erlaubt, Euro 5 etwa fünfmal so viel. Deshalb gibt es dort, wo die Luft Grenzwerte riss, teils Fahrverbote. | Bund | [UBA 2020 (A); BVerwG 2018 (A)](https://www.umweltbundesamt.de/themen/sieben-fragen-antworten-diesel) | Hersteller und Zulassungstests haben versagt (Verbraucherschutz, Grüne, Linke); Gegenrichtung: Grenzwerte und Messorte zu streng (AfD, FDP, Union, Autofahrerverbände) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 64](ursachen-berichte/64.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Ladesäulen nicht aufgenommen (Thema Autofahren); UDV-Messung bis 2017 nur Großstädte; Difu 2020 = Standpunkt (C) mit Zweitquelle.
+
+## Stress, Klima und Gleichbehandlung bei der Arbeit (65)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Beschäftigte bleiben bei der Arbeit gesund, werden respektvoll behandelt, für gleiche Arbeit gleich bezahlt und haben Arbeitsbedingungen, die zu ihrem Leben passen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6501 | Vielen Betrieben fehlt Personal, die Arbeit verteilt sich auf weniger Menschen. 2023 erlebten rund 6 von 10 Beschäftigten Engpässe im Umfeld; Betroffene sind häufiger gestresst. | Bund | [IW (B, arbeitgebernah); DGB-Index (B, gewerkschaftlich)](https://www.iwkoeln.de/studien/gero-kunath-lydia-malin-susanne-seyda-dirk-werner-muede-durch-mehrarbeit-folgen-von-personalengpaessen-fuer-beschaeftigte-und-handlungsbedarf-fuer-unternehmen.html) | mehr Personal und Fachkräfte gewinnen (beide Lager); Personalvorgaben (eher links, Gewerkschaften); Aufgaben und Bürokratie verringern, länger arbeiten (eher wirtschaftsliberal, konservativ) |
+| 6502 | Viele Betriebe prüfen Belastungen nicht: 2023/24 machte rund ein Drittel keine Gefährdungsbeurteilung. Von den übrigen berücksichtigten nur rund zwei Drittel die Psyche. | Bund | [DGUV/GDA (B)](https://www.dguv.de/de/mediencenter/pm/gda-befragung.jsp) | verbindlichere Regeln, Anti-Stress-Verordnung (eher Gewerkschaften, links); Beratung und weniger Dokumentation, Eigenverantwortung (eher Arbeitgeber, liberal) |
+| 6503 | Einen gesetzlichen Anspruch auf Homeoffice gibt es nicht. Arbeitgeber müssen die Ablehnung eines Wunsches nach mobiler Arbeit nicht begründen. | Bund | [BMAS (C, eigene Angabe zur Rechtslage); IAB-Forum (B)](https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Teilzeit-flexible-Arbeitszeit/homeoffice.html) | Recht auf Homeoffice oder Erörterungsanspruch (eher links, grün); Vertrag und Betriebsparteien entscheiden (eher liberal, konservativ) |
+| 6504 | Viele Arbeitgeber sehen Nachteile im Homeoffice: 2025 rund zwei Drittel der befragten Firmen bei Teamarbeit und Kommunikation, 41 Prozent bei der Innovationsfähigkeit. | Bund | [Wirtschaftsdienst, ZEW-Befragung (B)](https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/3/beitrag/gekommen-um-zu-bleiben-homeoffice-verstetigt-sich-auf-hohem-niveau.html) | Präsenz stärkt die Zusammenarbeit (eher Arbeitgeber); hybride Modelle und Führung verbessern (eher progressiv) |
+| 6505 | Mobbing-Betroffenen fehlt oft Hilfe im Betrieb: 45 Prozent verneinten eine Anlaufstelle (andere: 32), 30 Prozent ein mögliches offenes Gespräch (andere: 6). | Bund | [DGUV forum zur BMAS-Studie (B)](https://forum.dguv.de/ausgabe-7-8-2025/mobbing-am-arbeitsplatz-ergebnisse-einer-repraesentativen-studie-fuer-deutschland/) | Anlaufstellen, Schulung, Führung (alle Lager); eigenes Anti-Mobbing-Recht (eher links); Betriebe regeln selbst, bestehendes Recht reicht (eher liberal, konservativ) |
+| 6506 | Mobbing gilt als rechtlich schwer nachweisbar: In einer Studie hielt die Mehrheit von 13 befragten Fachleuten die Gesetzeslage für Betroffene für unzureichend (Einschätzung Befragter). | Bund | [www.bmas.de](https://www.bmas.de/SharedDocs/Downloads/DE/Publikationen/Forschungsberichte/fb-655-repraesentative-studie-mobbing-in-deutschland.pdf?__blob=publicationFile&v=3) | Lösungsrichtungen laut Leitfaden: Recht verschärfen; Bestehendes Recht genügt |
+| 6507 | Gehaltsunterschiede bleiben oft verborgen: Der Auskunftsanspruch gilt nur in Betrieben mit mehr als 200 Beschäftigten und wird dort in vielen Betrieben nicht genutzt. | Bund | [WSI (B, gewerkschaftsnah); Kabinettsbericht BMBFSFJ (C, Ministerium)](https://www.boeckler.de/de/pressemitteilungen-2675-entgelttransparenzgesetz-49541.htm) | mehr Auskunft und Berichtspflichten (eher links, grün); bürokratiearm umsetzen oder keine neuen Pflichten (eher liberal, konservativ, rechts) |
+| 6508 | Ohne Tarifvertrag ist der Lohnabstand größer: 2023 lag er bei Vollzeit im verarbeitenden Gewerbe bei 16 Prozent, mit Branchentarif bei 13. Ein Kausalnachweis ist das nicht. | Bund | [IAB (B)](https://iab-forum.de/graphs/in-tarifgebundenen-betrieben-ist-der-gender-pay-gap-kleiner/) | Tarifbindung stärken (eher links); freiwillige Tarifautonomie, individuelle Verhandlung (eher liberal) |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 6506. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 65](ursachen-berichte/65.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- BMAS FB 655 S. 27, 28, 232 (Mobbing-Rechtslage); Aufsicht der Länder gestrichen (nur Haufe, C).
+
+## Leben mit Behinderung: Wohnen, Unterstützung und Arbeit (66)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen mit Behinderung und ihre Familien wohnen passend, bekommen nötige Unterstützung rechtzeitig, haben von ihrer Arbeit ein Auskommen und können digitale Angebote selbst nutzen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6601 | Es gibt viel zu wenige barrierearme Wohnungen: 2022 rund 1,2 Millionen, während gut drei Millionen Haushalte mobilitätseingeschränkte Menschen hatten. | Land | [IW 2023 (B, arbeitgebernah); Antwort der Bundesregierung, hib 580/2025 (C)](https://www.iwkoeln.de/presse/pressemitteilungen/philipp-deschermeier-mindestens-zwei-millionen-wohnungen-fehlen.html) | mehr bauen und umbauen fördern (breit); Bauordnungen verschärfen (Verbände, Menschenrechtsinstitut); Standards und Kosten senken (Bauwirtschaft) |
+| 6602 | In Mecklenburg-Vorpommern verneinten laut Landesrechnungshof 2026 sieben von acht Trägern der Eingliederungshilfe, ausreichend Personal zu haben. | Land | [www.lrh-mv.de](https://www.lrh-mv.de/static/LRH/Dateien/Sonderberichte/Sonderbericht%20BTHG.pdf) | Lösungsrichtungen laut Leitfaden: Personal in den Ämtern stärken; Aufgaben der Ämter verringern |
+| 6603 | Den Bedarf festzustellen ist aufwendig, und die Träger sind sehr verschieden schnell: 2025 dauerte eine Bewilligung in der Eingliederungshilfe im Schnitt 98,7 Tage. | Land | [www.bar-frankfurt.de](https://www.bar-frankfurt.de/fileadmin/dateiliste/THVB/8_THVB_2026.pdf) | Lösungsrichtungen laut Leitfaden: Verfahren vereinfachen und digitalisieren; Fristen und Rechtsdurchsetzung; Pauschalieren und Kosten begrenzen; Anspruch und Wahlrecht sichern |
+| 6604 | Bei Hilfen für junge Menschen mit Behinderung ist die richtige Behörde oft schwer zu finden, und Regeln bei strittiger Zuständigkeit sind oft schwer nachzuvollziehen. | Bund | [www.dji.de](https://www.dji.de/fileadmin/user_upload/dasdji/publikationen/Broschueren_2025/DJI_2025_Inklusive_Gestaltung_der_Kinder-und_Jugendhilfe.pdf) | Lösungsrichtungen laut Leitfaden: Zuständigkeit bündeln; Durch das System lotsen; Bündeln als Schulangebot; Individuellen Anspruch sichern |
+| 6605 | Für Assistenz, Betreuung und Schulbegleitung fehlt Personal: In NRW sahen sich laut Studie von 2026 bei allen zentralen Angeboten mehr als 80 Prozent betroffen. | Land | [ISG 2026 (B, nur Zusammenfassung), berichtet vom MAGS NRW (C); KOFA 2024 (B)](https://www.mags.nrw/angebote-fuer-menschen-mit-behinderung-fach-und-arbeitskraeftemangel-ist-zentrale-herausforderung) | ausbilden und besser bezahlen (Gewerkschaften); Quereinstieg und Zuwanderung (Arbeitgeber); Kräfte bündeln (Kostenträger) |
+| 6606 | Werkstätten zahlen das Entgelt aus dem, was sie selbst erwirtschaften; 2021 lag es im Schnitt bei 226 Euro im Monat. | Bund | [BMAS-Studie 2023, über reha-recht (B); § 221 SGB IX](https://www.reha-recht.de/infothek/beitrag/artikel/abschlussbericht-veroeffentlicht-alternativen-zum-bestehenden-entgeltsystem-in-wfbm) | Mindestlohn und Arbeitnehmerstatus (Menschenrechtsorganisationen, Betroffeneninitiativen); steuerfinanziertes Werkstattgeld (Teile der Verbände); Werkstatt als Reha mit eigenem System erhalten (Werkstattträger) |
+| 6607 | Der Wechsel aus der Werkstatt auf den allgemeinen Arbeitsmarkt gelingt sehr selten (2019: 0,35 Prozent), weil die Hürden dort hoch sind, etwa Anforderungen und Vorurteile. | Bund | [Engels u. a. 2024, reha-recht (B)](https://www.reha-recht.de/infothek/beitrag/artikel/abschlussbericht-veroeffentlicht-alternativen-zum-bestehenden-entgeltsystem-in-wfbm) | Übergänge und Budget für Arbeit stärken (breit); Arbeitgeber stärker verpflichten (Gewerkschaften); Anreize statt Pflichten (Arbeitgeber); Werkstätten als Schutzraum erhalten (Träger, Angehörige) |
+| 6608 | Öffentlichen Stellen fehlen oft Wissen und Strukturen für barrierefreie Webseiten und Apps; im Monitoring 2022–2024 erreichte keine die vollständige Barrierefreiheit. | Land | [BFIT-Monitoring 2025, über reha-recht (A, Sekundärbericht); netzpolitik.org 2025](https://www.reha-recht.de/infothek/beitrag/artikel/keine-nennenswerte-verbesserung-bei-der-barrierefreiheit-von-webseiten-oeffentlicher-stellen) | schulen und beraten (Verwaltung); Pflichten durchsetzen und auf Private ausweiten (Verbände); Ausnahmen und Entlastung (Wirtschaft) |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 6602, 6603, 6604. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: „Mein Antrag auf Eingliederungshilfe wird seit Monaten nicht bearbeitet“ (6602, 6603).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 66](ursachen-berichte/66.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- LRH MV Sonderbericht BTHG PDF-S. 15; THVB 2026 S. 11, 70, 71 (EGH 98,7 Tage, JH 140,7); DJI 2025 S. 14/15.
+
+## Einbürgerung, Familiennachzug und Zusammenleben im Viertel (67)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen erfahren in absehbarer Zeit, ob sie eingebürgert werden oder ihre Familie nachkommen kann, und können sich mit ihren Nachbarn verständigen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6701 | Antragszahl und Kapazität der Einbürgerungsbehörden (Personal, digitale Abläufe) passen nicht zusammen. 2026 waren in großen Städten ohne Berlin mindestens 320.000 Anträge in Bearbeitung. | Land | [SVR 2025 (B); Mediendienst 2026 (C); Destatis (A)](https://mediendienst-integration.de/news/weniger-antraege-doch-bearbeitungsstau-waechst/) | Behörden zu schwach ausgestattet und zu analog (eher Grüne, SPD, Linke, FDP); zu viele Anträge durch erleichterte Einbürgerung (eher Union, AfD) |
+| 6702 | Die Rechtslage bei der Einbürgerung ist komplex. Das trägt dazu bei, dass sich Anträge bei den Behörden stauen. | Bund | [SVR 2025 (B); Mediendienst zu Verfassungsschutz-Abfragen (C)](https://www.svr-migration.de/en/press/annual-report-2025/) | Verfahren zu bürokratisch (eher FDP, Grüne); gründliche Prüfung braucht Zeit und darf nicht verkürzt werden (eher Union, AfD) |
+| 6703 | Beim Familiennachzug treffen viele Anträge auf hohen Prüfaufwand. Laut Bundesregierung (2026) wartet man deshalb an der Botschaft Dhaka länger als bei anderen Visa. | Bund | [dserver.bundestag.de](https://dserver.bundestag.de/btd/21/078/2107837.pdf) | Lösungsrichtungen laut Leitfaden: Visastellen ausbauen; Prüfung vereinfachen; Gründlich prüfen; Nachfrage senken |
+| 6704 | Für subsidiär Schutzberechtigte ist der Familiennachzug seit 2025 für zwei Jahre gesetzlich ausgesetzt. Möglich bleibt er nur in Härtefällen. | Bund | [Bundestag 2025 (A)](https://www.bundestag.de/dokumente/textarchiv/2025/kw23-de-familiennachzug-1083664) | Gesetz trennt Familien (eher Grüne, Linke); Begrenzung nötig, Systeme überlastet (eher Union, SPD-Koalition, AfD) |
+| 6705 | Beim Ehegattennachzug muss die nachziehende Person in der Regel schon vor der Einreise einfaches Deutsch können. Das ist eine Voraussetzung vor dem Visum. | Bund | [§ 30 AufenthG (A)](https://www.gesetze-im-internet.de/aufenthg_2004/__30.html) | Hürde verzögert die Familieneinheit (eher Linke, Grüne); Deutsch vor Einreise fördert Integration, Nachzug soll Bedingungen haben (eher Union, AfD) |
+| 6706 | In ost- und norddeutschen Städten und im Ruhrgebiet zog Zuwanderung ab 2013 besonders in von Armut geprägte Stadtteile (WZB 2023). | Land | [WZB 2023 (B); SVR 2026 (B)](https://www.wzb.eu/de/pressemitteilung/trennung-von-arm-und-reich-staedte-im-osten-und-im-ruhrgebiet-besonders-betroffen) | Wohnungsmarkt und Armut ballen Zuzug (eher SPD, Linke, Grüne, BSW); Zuweisung und Verteilung fehlen (eher Union, BSW, AfD) |
+| 6707 | Der Zugang zu geförderten Integrationskursen ist seit 2026 eingeschränkt. Seit August 2026 können nur manche Gruppen wieder zugelassen werden, Asylsuchende und Geduldete nicht. | Bund | [BAMF-Kurzanalyse 2025 (B); hib 193/2026 (A); Mediendienst (C)](https://mediendienst-integration.de/bildung/sprache/wie-viele-personen-nehmen-an-integrationskursen-teil/) | zu wenig Kursförderung (eher Grüne, Linke, SPD); Kurse nur bei Bleibeperspektive (eher Union, AfD) |
+| 6708 | In kurzer Zeit sind viele Menschen zugewandert, und Deutschlernen braucht Zeit. 2021 bis 2024 stieg die Zahl der Eingewanderten im Schnitt um 888.000 pro Jahr. | Bund | [Destatis 2026 (A); BAMF 2025 (B)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_128_125.html) | zu viel Zuwanderung in kurzer Zeit (eher AfD, Union, BSW); Integration hält nicht Schritt, mehr Angebot nötig (eher SPD, Grüne) |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 6703. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: „Ich warte seit Jahren auf meine Einbürgerung“ (6701, 6702).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 67](ursachen-berichte/67.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- BT-Drs. 21/7837 S. 32 (Familienzusammenführung: höheres Antragsaufkommen und Prüfaufwand); Lage „kaum Deutsch im Viertel“ als Ausmaß nicht belegt, SVR 2026 widerspricht einheitlicher Herkunft.
+
+## Grundsteuer, Steuererklärung, Bauamt und Steuergeld (68)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Ich zahle nachvollziehbare Abgaben, erledige Steuer und Bauantrag verständlich und in angemessener Zeit und kann darauf vertrauen, dass Steuergeld sinnvoll eingesetzt wird.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6801 | Die Neubewertung zur Grundsteuerreform verschiebt Lasten: In vielen, aber nicht allen Kommunen werden Wohngebäude stärker und Gewerbeimmobilien deutlich weniger belastet. | Land | [Land NRW, eigene Daten (C); FM Rheinland-Pfalz (C); IW Consult für Haus & Grund (B, interessennah)](https://www.land.nrw/pressemitteilung/land-veroeffentlicht-aufkommensneutrale-hebesaetze-fuer-die-grundsteuer) | Messzahlen oder Hebesätze zugunsten des Wohnens ändern (Eigentümer- und Mieterseite); Modell wechseln, etwa Fläche statt Wert (liberal-konservativ); Werte beibehalten, weil die alten verfassungswidrig waren (Befürworter der wertabhängigen Steuer) |
+| 6802 | Die angespannte Haushaltslage vieler Gemeinden hat in den vergangenen Jahren zu steigenden Hebesätzen geführt, in finanzschwachen kleinen Kommunen vor allem bei der Grundsteuer B. | Land | [IW-Kurzbericht 18/2026 (B, arbeitgebernah); Wirtschaftsdienst 6/2026 (B); Destatis-Defizit (A)](https://www.iwkoeln.de/studien/martin-beznoska-tobias-hentze-bjoern-kauder-eine-reform-der-gewerbesteuer-fuer-tragfaehige-kommunalfinanzen.html) | Kommunen besser ausstatten (Städtetag, links-progressiv); Kommunen sparen oder Aufgaben kürzen (liberal-konservativ); Hebesätze begrenzen (Eigentümerverbände); Umlage auf Mieter beenden (mieternah) |
+| 6803 | Viele einzeln gewünschte Steuervergünstigungen können das Steuerrecht als ungewollte Folge kompliziert machen. | Bund | [ZEW, Economica 2026 (B)](https://www.zew.de/en/publications/im-a-taxpayer-get-me-out-of-here-evidence-on-attitudes-towards-simplifying-the-tax-jungle) | Ausnahmen streichen, Tarif vereinfachen (liberal-konservativ); Pauschalen erhöhen (breit); Einzelfallgerechtigkeit erhalten oder Entlastungen ausbauen (gegenläufig) |
+| 6804 | Die Formulare der Steuererklärung sind schwer verständlich: In der amtlichen Befragung 2023 lag ihre Verständlichkeit mit 0,1 klar unter dem Vergleichswert. | Bund | [Destatis-Zufriedenheitsbefragung 2023 (A)](https://www.amtlich-einfach.de/DE/Zufriedenheitsbefragung/Ergebnisse_fuer_Privatpersonen/ergebnisse_fuer_privatpersonen_node.html) | vorausgefüllte oder automatische Erklärung (breit); Pflicht zur Abgabe verringern (breit) |
+| 6805 | Der Bund sichert bei Ausgaben teils nicht ausreichend, dass sie wirtschaftlich sind und wirken. Der Rechnungshof zeigt das 2026 etwa an einem Schienenprojekt und der Heizungsförderung. | Bund | [Bundesrechnungshof 2026 (A)](https://bundesrechnungshof.de/presse/pressemitteilungen/besser-wirtschaften-bundesrechnungshof-legt-bemerkungen-2026-vor) | Wirtschaftlichkeit prüfen und Erfolg kontrollieren (breit); Subventionen und Ausgaben kürzen (liberal-konservativ); Beschaffung und Verwaltung stärken (progressiv) |
+| 6806 | Den Bauverwaltungen fehlt Fachpersonal in höher qualifizierten bautechnischen Berufen, das sie für Planungs-, Genehmigungs- und Vergabeverfahren brauchen. | Land | [IW-Kurzbericht 41/2026 (B)](https://www.iwkoeln.de/studien/thomas-puls-kommune-sucht-bauingenieur.html) | mehr Personal und bessere Bezahlung (gewerkschaftsnah); weniger Aufgaben, KI, Zusammenarbeit der Kommunen (liberal) |
+| 6807 | Vorschriften und Prozesse sind so aufwendig, dass die Bauverwaltungen ohne deutliche Vereinfachung ihre Aufgaben kaum bewältigen können. | Land | [IW-Kurzbericht 41/2026 (B)](https://www.iwkoeln.de/studien/thomas-puls-kommune-sucht-bauingenieur.html) | Standards und Prüfungen abbauen, mehr genehmigungsfrei (liberal-konservativ); Standards erhalten, nur Verfahren ordnen (umwelt- und nachbarschaftsorientiert) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 68](ursachen-berichte/68.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- SVR Jahresgutachten 2024/25 Kap. 4 PDF-S. 26 (Hürden bei Genehmigungsverfahren) als Zweitbeleg zu 6807; Solaranmeldung und Balkonkraftwerk verworfen; Grundsteuerdaten der Finanzverwaltung NRW/RLP.
+
+## Schutz bei Stalking, Fake-Bildern, Drogen und Übergriffen (69)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Betroffene sind vor Nachstellung, Bloßstellung, Drogenfolgen und Übergriffen geschützt und bekommen rasch wirksame Hilfe.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 6901 | Stalking wird selten angezeigt: In einer Mannheimer Studie (veröffentlicht 2005) taten das nur 20,5 Prozent der Betroffenen. Polizei und Gerichte erfahren so oft nichts davon. | Land | [Ärzteblatt, Mannheimer Studie (B, alt); LeSuBiA 2026 nur allgemein (A)](https://www.aerzteblatt.de/archiv/stalking-erste-epidemiologische-studie-in-deutschland-3ec0fe58-2230-41ff-9c01-cda45cefb179) | Betroffene trauen Polizei und Justiz nichts zu (Opferverbände); Beratung und Opferschutz fehlen (eher links/grün); Taten werden nicht hart genug verfolgt (eher konservativ/rechts) |
+| 6902 | Das Strafrecht erfasst gefälschte Nacktbilder nur lückenhaft: Vorschriften wie § 201a StGB sind auf echte Aufnahmen zugeschnitten. | Bund | [KriPoZ 12/2025 und 9/2025 (B, Fachzeitschrift)](https://kripoz.de/2025/12/01/strafrechtlicher-persoenlichkeitsschutz-vor-deepfakes/) | Tatbestand fehlt (Regierung, Grüne); vorhandenes Recht reicht und muss nur angewandt werden (eher AfD, Teile der Fachwelt) |
+| 6903 | Plattformen löschen Nacktfälschungen nicht verlässlich: In einem Test auf X (2024) blieb nach Meldung als Nacktbild drei Wochen lang jedes Bild online. Nur die Urheberrechtsmeldung half. | Bund | [Audit-Studie, Preprint; laut Suche bei ACM veröffentlicht (B)](https://arxiv.org/abs/2409.12138) | Plattformen reagieren nicht (eher links/grün/SPD); Eingriffe in Plattformen gefährden die Meinungsfreiheit (eher FDP/AfD) |
+| 6904 | Viele Menschen in offenen Drogenszenen sind wohnungslos: 64 Prozent von 525 Befragten in Köln, Düsseldorf, Essen und Münster hatten keine Wohnung (veröffentlicht 2025). | Land | [Deimel u. a., Kongressbeitrag (B, schwach); Stadt Köln, 32 Prozent (C)](https://www.journals.infinite-science.de/index.php/dsk/article/view/2348) | Fehlende Wohnung und Aufenthaltsorte (eher links/grün); Szene wird geduldet, Ordnungsrecht nicht durchgesetzt (eher konservativ/rechts) |
+| 6905 | Große Mengen Kokain kommen mit legalen Warenströmen über die Seehäfen nach Europa. 2025 stellte die Polizei hier 39.414 Straftaten mit Kokain und Crack fest. | Bund | [BKA 2026 (A)](https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/260915_PM_BLB_Rauschgift_und_OK.html) | Organisierte Kriminalität, Häfen, Ermittlungsmittel (eher konservativ); Verbot schafft den Schwarzmarkt (eher links/liberal) |
+| 6906 | Kiffende Jugendliche nutzen Kurse und Beratung zur Frühintervention seit der Cannabis-Reform deutlich seltener, weil die Justiz sie nicht mehr regelhaft dorthin verweist (Bericht 2026). | Land | [EKOCAN, Mitteilung der Uni Düsseldorf (B); BMBFSFJ (C)](https://konturen.de/neue-zwischenergebnisse-zur-evaluation-des-konsumcannabisgesetzes-kcang/) | Verpflichtender Zugang ist weggefallen (eher Union); freiwillige Angebote sind zu schwach ausgebaut (eher SPD/Grüne) |
+| 6907 | Manche Jugendliche kommen sehr leicht an Cannabis: 2025 fanden 12,6 Prozent der Jungen und 9,5 Prozent der Mädchen, es sei „sehr leicht“, es binnen 24 Stunden zu beschaffen. | Bund | [BIÖG über idw (B)](https://idw-online.de/-DRnEAA) | Legalisierung erleichtert den Zugang (eher Union/AfD); Schwarzmarkt statt kontrollierter Abgabe (eher Grüne/Linke/FDP) |
+| 6908 | Bei Angriffen auf Rettungskräfte spielt oft Alkohol mit: In einer Befragung in NRW (veröffentlicht 2012) war der Täter in 55 Prozent der Fälle körperlicher Gewalt erkennbar alkoholisiert. | Land | [Unfallkasse NRW (B, nicht repräsentativ, alt); BKA 48,6 Prozent nur für Angriffe auf Polizei (A)](https://www.sicherer-rettungsdienst.de/rettungswache/taetigkeiten/studie-gewalt-gegen-einsatzkraefte) | Enthemmung durch Alkohol (quer); Respektverlust, zu milde Strafen (eher konservativ/rechts); Überlastung und Wartezeiten (eher links) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 69](ursachen-berichte/69.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- BT-Drs. 19/26515 (Evaluierung § 238) nicht verwendet, beschreibt Rechtslage vor der Reform 2021; Studie Mannheim: Ärzteblatt PP 1/2005; Kongressbeitrag 20. 9. 2025; BKA 2026 (Seehäfen nach Europa).
+
+## Ehrenamt, Vereine und Leben vor Ort (70)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Ich kann vor Ort mitmachen, mich im Notfall auf Hilfe verlassen und Einkauf, öffentliche Orte und Kultur erreichen und bezahlen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7001 | Viele Organisationen können Leitungsämter schwer besetzen. Ein Grund ist, dass Engagierte sich immer weniger binden wollen (ZiviZ-Survey 2023). | Bund | [ZiviZ (B)](https://www.ziviz.de/publikationen/ziviz-survey-2023-hauptbericht) | Anreize und Anerkennung stärken (breit, eher Union, SPD); Pflicht- oder Dienstjahr (eher Union, AfD); flexible, projektbezogene Formen (eher Grüne, FDP); Arbeitszeit und Freistellung (eher Linke, SPD) |
+| 7002 | Die Vereinsführung ist mit viel Bürokratie verbunden. Knapp drei Viertel der Organisationen nennen die Verwaltungsarbeit des Leitungsgremiums besonders zeitintensiv (ZiviZ-Survey 2023). | Bund | [ZiviZ (B); Prognos für NKR BW; DSEE (C)](https://www.ziviz.de/publikationen/ziviz-survey-2023-hauptbericht) | Pflichten streichen und Freigrenzen anheben (eher FDP, Union, AfD); Beratung und hauptamtliche Unterstützung (eher SPD, Grüne, Linke) |
+| 7003 | Auflagen bei Veranstaltungen zählen neben Datenschutz und Steuerrecht zu den besonderen Belastungen für Vereine (Studie für den Normenkontrollrat Baden-Württemberg, 2019). | Land | [www.baden-wuerttemberg.de](https://www.baden-wuerttemberg.de/fileadmin/redaktion/dateien/PDF/191204_NKR_BW_Entbuerokratisierung_bei_Vereinen_und_Ehrenamt.pdf#page=25) | Lösungsrichtungen laut Leitfaden: Vereinfachen; Schutz beibehalten |
+| 7004 | In untersuchten ländlichen Regionen sind tagsüber zu wenige freiwillige Einsatzkräfte da, vor allem wegen Schichtarbeit, Montage und fehlender Arbeit am Wohnort (BBSR-Projekt 2024–2026). | Land | [BBSR (A/B)](https://www.region-gestalten.bund.de/Region/DE/vorhaben/grossraeumige_ak_mobilit%C3%A4et/grossraeumige_ak_mobilitaet.html) | Freistellung und Arbeitgeber einbinden; Verbundalarmierung oder Zusammenlegen von Wehren; hauptamtliche Kräfte; Arbeitsplätze am Ort |
+| 7005 | Freiwillige, die ihr Engagement einschränken oder beenden könnten, nennen am häufigsten zeitliche Gründe (62 Prozent), auch Beruf und Familie (je 27 Prozent). Freiwilligensurvey 2024. | Bund | [www.bundestag.de](https://www.bundestag.de/resource/blob/1127166/251213_sechster_freiwilligensurvey.pdf#page=5) | Lösungsrichtungen laut Leitfaden: Zeit freistellen; Arbeitszeit verkürzen oder verteilen; Mehr oder flexiblere Arbeit |
+| 7006 | Der Lebensmittelhandel setzt auf weniger, größere Geschäfte, eingekauft wird meist mit dem Auto. Kleine Orte verlieren so oft die Versorgung in Fußnähe (Thünen-Institut, 2019). | Land | [Thünen (B)](https://www.econstor.eu/handle/10419/201423) | Dorfläden fördern (eher Grüne, Linke, SPD); Markt und weniger Auflagen oder Sonntagsöffnung (eher FDP); Mobilität zum Einkauf (breit); Ansiedlung großer Märkte steuern |
+| 7007 | 19 Prozent der befragten Kommunen können sich den Unterhalt ihrer Infrastruktur nur noch eingeschränkt oder gar nicht leisten (KfW-Kommunalpanel 2025). | Land | [Difu/KfW (B); Destatis (A); Landkreistag (C)](https://difu.de/presse/pressemitteilungen/2025-07-01/kfw-kommunalpanel-2025-investitionsstau-in-kommunen-weiter-angestiegen) | Mehr Mittel und Altschuldenlösung (eher SPD, Grüne, Linke); "wer bestellt, bezahlt" und Aufgaben abbauen (eher Union, AfD, FDP); Sozialausgaben begrenzen (eher Union, AfD); Vermögen- oder Gewerbesteuer (eher Linke) |
+| 7008 | 2025 konnten sich in Deutschland 11,7 Prozent der Menschen ab 16 keine regelmäßige Freizeitaktivität leisten, unter Armutsgefährdeten 28,8 Prozent (Eurostat). | Land | [Eurostat (A); IKTf Berlin (B)](https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes11a/default/table?lang=de) | Günstiger oder freier Eintritt und Kulturpass (eher SPD, Grüne, Linke); Einkommen stärken über Löhne oder Steuern (alle Richtungen); Förderung kürzen oder an Eigenfinanzierung knüpfen (eher FDP, AfD) |
+
+Nach der Prüfung durch die Koordination neu gefasst oder ersetzt: 7003, 7005. Für sie gelten die Angaben der Themendatei.
+
+Symptomgruppen: „In unserem Verein will niemand mehr den Vorsitz oder ein anderes Amt übernehmen“ (7001, 7002).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 70](ursachen-berichte/70.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Bestätigt: Freiwilligensurvey 2024 Kernaussagen S. 5 (62 % zeitliche Faktoren, je 27 % beruflich/familiär; Gründe Engagierter für mögliche Einschränkung). NKR BW 2019 S. 9, S. 24/25 (13 Arbeitsstunden, rund 6.500 Euro, Beispielverein).
+- Verworfen: Demografie Feuerwehr (nur eine Projektseite), Kneipen, Eintrittspreise als eigene Ursache, Zeit als Grund Nicht-Engagierter.
+- Eurostat-Adresse: gleicher Datensatzcode, Werte auf der Seite nicht selbst gesehen (nur Rohdaten-API durch Recherche).
+- Thema 70, 7004: BBSR-Fallstudien (5 Landkreise, 35 Interviews), Zweitbeleg Rosenkranz u. a. 2025 S. 34 (Trennung von Arbeits- und Wohnort setzt Tagesverfügbarkeit unter Druck).
+
 ## Forschungsstand: Integration, Abschiebung, Zuzug (1. 10. 2026)
 
 Stand: 1. 10. 2026 · KI-Recherche, noch nicht von der Betreiberin bestätigt. Geprüft am 1. 10. 2026: im Volltext Foged u. a., Dustmann u. a., Gehrsitz/Ungerer, ifo; im Abstract (Verlagsseite) Couttenier u. a., Pinotti, Fasani u. a., Hines/Peri, Lange/Sommerfeld, Marie/Pinotti. Miles/Cox und die Zahlen zu den Abgeschobenen nur über [EconoFact](https://econofact.org/does-deporting-immigrants-lower-crime-evidence-from-secure-communities) (Hines/Peri); die Originalseiten (SSRN) waren nicht abrufbar.
