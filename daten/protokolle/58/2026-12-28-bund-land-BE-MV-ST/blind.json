@@ -1,0 +1,1926 @@
+{
+  "pruefsumme": "f2b7766d2f66759b048385cc6e79fabbee8e34db4948a8cfb96c53acb341aa34",
+  "thema": {
+    "id": 58,
+    "name": "Eigene Daten und eigenes Recht: Datenschutz und Gerichte",
+    "ziel": "Menschen können bestimmen und darauf vertrauen, was mit ihren Daten geschieht, und ihre Rechte mit zumutbarem Aufwand und in angemessener Zeit durchsetzen."
+  },
+  "ursachen": [
+    {
+      "id": 5801,
+      "beschreibung": "Bei marktstarken Onlinediensten haben Nutzer kaum eine echte Wahl über den Umfang der Datensammlung (Bundeskartellamt 2019 zu Facebook: über 95 % Anteil bei täglich Aktiven).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5802,
+      "beschreibung": "Die Datenschutzregeln machen viel Aufwand: Rund jede zweite befragte Firma aus Industrie und Informationswirtschaft sieht mehr Nach- als Vorteile (ZEW 2024).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5803,
+      "beschreibung": "Datenschutzaufsichten fehlen oft Personal und Geld für ihre wachsenden Aufgaben; das behindert die Durchsetzung (EU-Grundrechteagentur 2024, Befragung in allen 27 Staaten).",
+      "ebene": "land"
+    },
+    {
+      "id": 5804,
+      "beschreibung": "Bei der elektronischen Patientenakte wurden Ende 2024 unbefugte Zugriffswege bekannt, und Versicherte können Zugriffe nur begrenzt fein steuern.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5805,
+      "beschreibung": "Gerichtsverfahren kosten viel Zeit und dauern länger als früher (Zivilsachen am Amtsgericht im Schnitt: 2005 4,4 Monate, 2019 5,0 Monate).",
+      "ebene": "land"
+    },
+    {
+      "id": 5806,
+      "beschreibung": "Das Kostenrisiko einer Klage kann abschrecken, besonders bei kleinen Beträgen (bis 500 Euro Streitwert rund 450 Euro Kosten bei Niederlage durch Urteil, Studie 2023).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5807,
+      "beschreibung": "Videoüberwachung ist ein häufiger Beschwerdegrund, vor allem privat und unter Nachbarn (Bayern 2025: 20 % der Datenschutzbeschwerden).",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5801
+      ],
+      "text": "Zu 1 gehören Datensammlung, Profilbildung, Tracking und Marktmacht großer Onlinedienste. Nicht: Hass, Kindermediennutzung, KI-Fälschungen. Digitale Souveränität ohne Datenbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5802
+      ],
+      "text": "Zu 2 gehören Vereinfachen, Lockern, Ausnehmen oder Verschärfen von Datenschutzpflichten und Hilfen bei ihrer Umsetzung. Nicht: allgemeiner Bürokratieabbau ohne Datenschutzbezug. Ausstattung und Aufbau der Aufsicht gehören zu 3."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5803
+      ],
+      "text": "Zu 3 gehören Personal, Geld, Befugnisse und Aufbau der Datenschutzaufsicht sowie die Durchsetzung von Datenrechten. Nicht: Inhalt und Umfang der Pflichten (2), Verbraucherverträge. Bündelung nur zur Entlastung von Firmen: 2."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5804
+      ],
+      "text": "Zu 4 gehören Sicherheit, Zugriffsrechte, Widerspruch oder Zustimmung bei der elektronischen Patientenakte. Nicht: Digitalisierung der Praxen allgemein. Forschungsnutzung von Gesundheitsdaten: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5805
+      ],
+      "text": "Zu 5 gehören Personal, Digitalisierung, Organisation, Verfahrensregeln und Entlastung der Gerichte, soweit sie die Dauer betreffen. Nicht: Strafhöhen, Polizei, Mietrecht. Kosten gehören zu 6."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5806
+      ],
+      "text": "Zu 6 gehören Anwalts- und Gerichtsgebühren, Prozesskostenhilfe, Beratungshilfe, Sammelklagen und günstige Schlichtung. Nicht: Mietrechtsschutz im Besonderen. Schlichtung nur zur Gerichtsentlastung: 5."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5807
+      ],
+      "text": "Zu 7 gehören Regeln und Kontrolle für private Kameras. Nicht: Videoüberwachung durch Polizei oder Staat und Gesichtserkennung (eigene Haltung). Pauschales 'mehr Videoüberwachung': nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal für Gerichte und Staatsanwaltschaften, damit Verfahren zügiger bearbeitet werden",
+      "zitat": "Wir setzen uns zudem für eine Stärkung der Rechtsstaatlichkeit durch eine bessere Personalausstattung der Justiz ein. Gerichte und Staatsanwaltschaften müssen personell so ausgestattet werden, dass Verfahren effizient und zügig bearbeitet werden können. Dadurch können Verfahrenslaufzeiten verkürzt werden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "448eebdd4b63d2e6"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Verbindliches Digitalisierungskonzept für die Justiz mit Transparenz über Schritte, Zuständigkeiten und Zeitpläne.",
+      "zitat": "Für die Justiz wird ein verbindliches Digitalisierungskonzept entwickelt, das Transparenz über Schritte, Zuständigkeiten und Zeitpläne schafft.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "2a58d5178aafa51f"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Künstliche Intelligenz in der Justiz zur Verfahrensbeschleunigung einsetzen.",
+      "zitat": "Die Justiz nutzt die Möglichkeiten der Künstlichen Intelligenz zur Effizienzsteigerung und Verfahrensbeschleunigung.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "7a3f6c5ea10eff7f"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Schaffung digitaler Infrastruktur, ggf. Einsatz von KI",
+      "zitat": "[Partei] fordert: […] Schaffung von digitaler Infrastruktur, ggf. die Etablierung von KI.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "758a067eecb5fd42"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Justiz als attraktiven Arbeitgeber mit flexiblen Arbeitszeiten, mobilem Arbeiten und Personalentwicklungskonzept gestalten",
+      "zitat": "Die Justiz muss in allen Bereichen ein attraktiver Arbeitgeber werden. Hierfür wollen wir […] flächendeckend flexible Arbeitszeiten und mobiles Arbeiten ermöglichen und ein Personalentwicklungskonzept einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "10d5f74cc4f1a36d"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Pakt für den Rechtsstaat neu auflegen, um die Modernisierung der Justiz mit den Ländern fortzusetzen.",
+      "zitat": "Mit einer Neuauflage des Pakts für den Rechtsstaat wollen wir gemeinsam mit den Bundesländern die Modernisierung unserer Justiz fortsetzen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "20c54b2e1ddc4179"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Familiengerichtsbarkeit spezialisieren und Beteiligte bei häuslicher Gewalt besser ausbilden",
+      "zitat": "Wir wollen die Familiengerichtsbarkeit spezialisieren und alle Beteiligte im Zusammenhang mit häuslicher Gewalt besser ausbilden (Rechtspfleger, Familienrichter, Jugendamtsmitarbeiter).",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "a30f8d44508c94c8"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Monopole digitaler Konzerne zerschlagen, das Kartellrecht stärken und personalisierte Onlinewerbung verbieten",
+      "zitat": "Um Machtmissbrauch durch digitale Monopole zu verhindern, werden wir rechtliche Spielräume zur Zerschlagung der Monopole ausschöpfen, das Kartellrecht und seine Umsetzung stärken und personalisierte Onlinewerbung verbieten",
+      "ursachen_ids": [
+        5801
+      ],
+      "pruefsumme": "6e5b5e1eb5ae0e46"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Die Datenschutzbeauftragte soll für Beratung und Rechtsdurchsetzung mehr Mittel erhalten.",
+      "zitat": "Für die Beratung und Rechtsdurchsetzung soll die Beauftragte für Datenschutz und Informationsfreiheit mehr Mittel erhalten",
+      "ursachen_ids": [
+        5803
+      ],
+      "pruefsumme": "ebdab9f112c79672"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Mobile Arbeitsrechtsberatung in Muttersprachen dauerhaft finanzieren",
+      "zitat": "Mobile Arbeitsrechtsberatung in Muttersprachen muss dauerhaft finanziert werden",
+      "ursachen_ids": [
+        5806
+      ],
+      "pruefsumme": "fef384c24e26aeac"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Justiz durch 50 zusätzliche Stellen bei den Staatsanwaltschaften und angemessene Personalausstattung der Gerichte stärken",
+      "zitat": "Daher werden wir die Justiz durch 50 zusätzliche Stellen bei den Staatsanwaltschaften ([Land]-Sicherheit) sowie eine angemessene Personalausstattung der Gerichte anhand der rechnerischen Personalbedarfe massiv stärken. Damit werden wir Gerichtsverfahren deutlich beschleunigen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "b5d84536aee23f8a"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Asylverfahren beschleunigen.",
+      "zitat": "Wir werden: […] Asylverfahren beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "99a8a7c60e165bf7"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Initiativen zur Entkriminalisierung des Schwangerschaftsabbruchs unterstützen; Rechtsanspruch auf Beratung statt Beratungspflicht.",
+      "zitat": "Wir unterstützen Initiativen zur Entkriminalisierung des Schwangerschaftsabbruchs und ersetzen die Beratungspflicht durch einen Rechtsanspruch auf Beratung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "cf76b79d6d19293a"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "Umgang mit Beschäftigtendaten im Betrieb rechtssicher regeln",
+      "zitat": "Wir werden dafür sorgen, dass in einer digitalen Arbeitswelt gute Arbeitsbedingungen gelten. Dafür werden wir einen fairen und rechtssicheren Umgang mit Daten im Betrieb regeln und Plattformbeschäftigten den Rücken stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5802
+      ],
+      "pruefsumme": "d0302d98ecdfbe9f"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "bund",
+      "beschreibung": "Asylbehörden und Gerichte mit Personal ausstatten; Verfahren auf drei Monate straffen",
+      "zitat": "Die für Asylverfahren zuständigen Behörden und Gerichte müssen vorrangig mit Personal ausgestattet und die Verfahren so gestrafft werden, dass sie im Normalfall in drei Monaten abgeschlossen werden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "c6297c1ed62cdd28"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche und genossenschaftliche Plattformen als Alternative zu Konzernplattformen fördern",
+      "zitat": "Öffentliche und genossenschaftliche Plattformen für gemeinnützige Dienstleistungen und wirklich soziale Netzwerke fördern wir als Alternative zu den profitorientierten Plattformen der Konzerngiganten",
+      "ursachen_ids": [
+        5801
+      ],
+      "pruefsumme": "a6aa18ce9d5f356f"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "bund",
+      "beschreibung": "Recht auf anonymes Bezahlen bei kleinen Beträgen gesetzlich verankern",
+      "zitat": "Bei kleinen Beträgen muss das Recht auf anonymes Bezahlen gesetzlich verankert werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "34072a13f6eb425b"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "bund",
+      "beschreibung": "Den Digital Fairness Act unterstützen und große Plattformen zur Produktverantwortung verpflichten.",
+      "zitat": "Wir unterstützen den Digital Fairness Act der EU-Kommission und setzen uns dafür ein, dass große Plattformen – genau wie der Laden um die Ecke – Produktverantwortung übernehmen müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "0132e2729412a444"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Außergerichtliche Streitbeilegung wie Schiedspersonen und Mediation gezielt stärken.",
+      "zitat": "Wir werden diese Formen der Streitbeilegung gezielt stärken",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "9ad30aa34e2e21cc"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Justizzulage auf das Niveau der Polizeizulage anheben",
+      "zitat": "Um die Rechtsdurchsetzung zu verbessern und dauerhaft motivierte und hochqualifizierte Beschäftigte für die Arbeit in der Justiz zu gewinnen, werden wir die Arbeitsbedingungen attraktiver gestalten, unter anderem durch eine wettbewerbsfähige Besoldung. Dazu werden wir die Justizzulage auf das Niveau der Polizeizulage anheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "a5ab0b2a9a5b66ca"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "bund",
+      "beschreibung": "Freiwillige Weitergabe von Gesundheitsdaten für klinische Studien durch Aufklärung fördern; elektronische Patientenakte weiter ausbauen.",
+      "zitat": "Die Potenziale der elektronischen Patientenakte, von digitalen Gesundheitsanwendungen oder des Einsatzes von KI werden wir im Einklang mit dem Datenschutz weiter ausschöpfen. Mit umfassender Aufklärung wollen wir die freiwillige Weitergabe der persönlichen Gesundheitsdaten für klinische Studienzwecke und damit die Bekämpfung von Krankheiten voranbringen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5804
+      ],
+      "pruefsumme": "206b3e87ab4d310e"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung der Justiz ausweiten, um Verfahren zu beschleunigen",
+      "zitat": "Neben zusätzlichem Personal werden wir die Digitalisierung der Justiz konsequent ausweiten, um Verfahren zu beschleunigen und die Opfer besser zu schützen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "0f89dfc53eaece6a"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Justiz digitalisieren mit bundeseinheitlichen IT-Standards und gemeinsamem Justizportal.",
+      "zitat": "Digitalisierung mit Augenmaß: bürgerfreundlich, sicher und tatsächlich entlastend; zugleich Einsatz für bundeseinheitliche IT-Standards und ein Bund-Länder-Justizportal gemeinsam mit anderen Ländern.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "c426cdf0c3e0b054"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Datenschutz-Grundverordnung alltagstauglicher machen (standardisierte Verfahren); Doppelstrukturen der Datenschutzaufsicht abbauen.",
+      "zitat": "Datenschutz ja, aber pragmatisch. Wir machen die Datenschutz-Grundverordnung alltagstauglich. Es braucht mehr standardisierte Verfahren, etwa für Werkstätten und Arztpraxen sowie beim Austausch mit und zwischen staatlichen Behörden. […] Die bestehenden Doppelstrukturen zum Datenschutz auf Bundes- und Landesebene müssen abgebaut werden.",
+      "ursachen_ids": [
+        5802
+      ],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "95c4ad471f311868"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Datenschutzaufsicht erhalten und gegen Zentralisierung auf Bundesebene eintreten",
+      "zitat": "Um Datenschutz und digitale Souveränität zu gewährleisten, werden wir: […] die eigenständige landeseigene Datenschutzaufsicht erhalten und einer Zentralisierung auf Bundesebene entgegentreten, damit praxisnaher Datenschutz gewährleistet bleibt",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "fd572e42fa4aeea5"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Mehr Richter*innen, Staatsanwält*innen und Justizbedienstete einstellen und angemessen bezahlen",
+      "zitat": "Für eine unabhängige Justiz werden wir: […] für den Ausgleich der Altersabgänge deutlich mehr Richter*innen, Staatsanwält*innen und Justizbedienstete einstellen und angemessen bezahlen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "793b90a471fcff2e"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Elektronische Patientenakte: keine Freigabe von Gesundheitsdaten für kommerzielle Akteure ohne Wissen der Versicherten; Datenschutzlücken unverzüglich schließen",
+      "zitat": "Wir wollen, dass die elektronische Patientenakte der Verbesserung der Behandlungen dient und damit nicht riesige Datenmengen ohne Wissen der Patient*innen auch für kommerzielle Player freigegeben werden",
+      "ursachen_ids": [
+        5804
+      ],
+      "pruefsumme": "441a4cf65368e068"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Befugnisse der Datenschutzbeauftragten auch gegenüber Sicherheitsbehörden; Landesdatenschutzbeauftragte für die Durchsetzung stärken, Sanktionsbefugnisse einschließen.",
+      "zitat": "Wir stellen sicher, dass die Befugnisse der [Land] Beauftragten für Datenschutz und Informationsfreiheit in Zukunft auch gegenüber den Sicherheitsbehörden gelten werden. Für die konsequente Durchsetzung von geltendem Datenschutzrecht stärken wir die Landesdatenschutzbeauftragte.",
+      "ursachen_ids": [
+        5803
+      ],
+      "pruefsumme": "19b968f1ae14b73f"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Verbraucherrechte leichter durchsetzen, etwa durch Smart Contracts mit automatischer Entschädigung.",
+      "zitat": "Zudem wollen wir die Durchsetzung von Verbraucherrechten vereinfachen, zum Beispiel durch sogenannte Smart Contracts, die eine automatische Entschädigung von Verbrauchern bei Verspätungen vorsehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5806
+      ],
+      "pruefsumme": "2e2f3edbeb9f2d03"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Mehr Richter- und Staatsanwaltsstellen schaffen.",
+      "zitat": "Für uns ist klar: es braucht deutlich mehr Richter- und Staatsanwaltsstellen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "6b979e11c1cde0ae"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Praktikablen Datenschutz sichern und ausufernde Bürokratie abbauen.",
+      "zitat": "Wir stehen für einen effektiven und zugleich praktikablen Datenschutz. Ausufernde Bürokratie werden wir abbauen.",
+      "ursachen_ids": [
+        5802
+      ],
+      "pruefsumme": "2b01de65e5f80a82"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "bund",
+      "beschreibung": "Sammelklagen: geschädigte Verbraucher*innen profitieren automatisch",
+      "zitat": "Von Sammelklagen sollen alle geschädigten Verbraucher*innen automatisch profitieren",
+      "ursachen_ids": [
+        5806
+      ],
+      "pruefsumme": "3032b2bb1359b426"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Schnellverfahren bei Messerdelikten",
+      "zitat": "[…] Schnellverfahren bei Messerdelikten, zügige Abschiebung ausländischer Messerstraftäter […]",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "084fedea502ae218"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Vernetzung aller am Gewaltschutz beteiligten Stellen bei häuslicher Gewalt, um Verfahren zu beschleunigen",
+      "zitat": "Bei häuslicher Gewalt wollen wir durch die Vernetzung aller im Gewaltschutz beteiligten Akteurinnen und Akteure eine Verfahrensbeschleunigung erreichen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "e729af08943cc65b"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Erstes juristisches Staatsexamen an der Universität [Land] ermöglichen, Nachwuchs für die Justiz sichern",
+      "zitat": "Um auch langfristig genug hochqualifizierten Nachwuchs für die Justiz auszubilden, werden wir an der Universität [Land] das erste juristische Staatsexamen ermöglichen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "0db18e7f22ce6c02"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Entkriminalisierung typischer Armutsdelikte, insbesondere des Schwarzfahrens, fordern.",
+      "zitat": "Wir fordern im Einklang mit Fachverbänden daher die Entkriminalisierung typischer Armutsdelikte, insbesondere des sogenannten „Schwarzfahrens“ (§ 265a StGB, und zwar ersatzlos statt nur einer Herabstufung zu einer Ordnungswidrigkeit, da dies häufig lediglich das Problem verlagern würde)",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "6c5d14f36a4a41a1"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Datenschutzcockpit als Transparenz- und Steuerungswerkzeug ausbauen.",
+      "zitat": "Das Datenschutzcockpit bauen wir als Transparenz- und Steuerungswerkzeug aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "c5d973e1604499cd"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung der Justiz vorantreiben, um Verfahren zu beschleunigen.",
+      "zitat": "Wir werden: […] die Digitalisierung der Justiz konsequent vorantreiben, um Verfahren zu beschleunigen und Medienbrüche zwischen Polizei, Staatsanwaltschaften und Gerichten zu beenden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "fd55726350a6104d"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Längere Verweildauer bei Spezialisierungen in der Justiz, etwa Wirtschaftsstrafrecht, fördern.",
+      "zitat": "Zudem wird eine längere Verweildauer bei Spezialisierungen wie Wirtschaftsstrafrecht gefördert und positiv bewertet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "68cd55a6ab0dbe12"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung der Justiz: einheitliche Fachverfahren, digitale Akten, videobasierte Verhandlungen, E-Akte mit Priorität",
+      "zitat": "Deshalb wollen wir die Digitalisierung konsequent vorantreiben und dafür die notwendigen finanziellen Mittel bereitstellen. Dazu gehören einheitliche Fachverfahren, sichere digitale Akten, videobasierte Verhandlungen und barrierefreie Zugänge für Bürger*innen. So sollen Verfahren beschleunigt und bürokratische Hürden abgebaut werden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "68525c111545bc45"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Das New Competition Tool der EU wiederbeleben, um heimische Unternehmen vor globalen Großunternehmen zu schützen.",
+      "zitat": "Auf europäischer Ebene wollen wir dazu das von der Kommission bereits vorgeschlagene New Competition Tool wiederbeleben, vor allem um heimische Unternehmen vor unfairen Praktiken globaler Großunternehmen zu schützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "72efc7bbfd5af14c"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Bestehende Datenschutzregeln konsequenter umsetzen und kontrollieren.",
+      "zitat": "Die bestehenden Regeln müssen konsequenter umgesetzt und kontrolliert werden.",
+      "ursachen_ids": [
+        5803
+      ],
+      "pruefsumme": "972437c470b05a52"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Diebstahlschutz an Fahrradabstellanlagen durch Video und digitale Zugangssysteme stärken",
+      "zitat": "Diebstahlprävention stärken wir durch Video, digitale und landesweit standardisierte Zugangssysteme.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5807
+      ],
+      "pruefsumme": "7e39efd7bf3b78ce"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Verfahren gegen wiederholt Beschuldigte vom gleichen Dezernenten bearbeiten lassen (Regel „Alt frisst Neu“)",
+      "zitat": "Die Wiedereinführung der Regel „Alt frisst Neu“: Verfahren gegen wiederholt Beschuldigte sollen vom gleichen Dezernenten bearbeitet werden, um eine täterorientierte Bearbeitungsweise zu ermöglichen und einer Zersplitterung der Verfahren entgegenzuwirken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "440d9c75a93b3234"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Erhalt der Personalausstattung der Justiz und attraktive Arbeitsbedingungen",
+      "zitat": "Erstens werden wir die Personalausstattung der Justiz auf hohem Niveau erhalten und die Arbeitsbedingungen attraktiv halten.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "2c97f34923ff2ded"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Beschleunigte Verfahren im Jugendstrafrecht",
+      "zitat": "Wir setzen uns für beschleunigte Verfahren im Jugendstrafrecht ein, damit jugendliche Täter rasch die Konsequenzen ihres Handelns spüren und kriminellen Karrieren vorgebeugt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "f2b1293a3fd954c2"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Schwerpunktstaatsanwaltschaft für Rechtsextremismus einrichten.",
+      "zitat": "Eine Schwerpunktstaatsanwaltschaft Rechtsextremismus stärkt die konsequente strafrechtliche Verfolgung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "2c743da98fc0a9f4"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "bund",
+      "beschreibung": "Speicherung eines Notfalldatensatzes auf der Krankenversicherungskarte",
+      "zitat": "Wir befürworten die Speicherung eines Notfalldatensatzes, einschließlich eines Medikamentenplans und einer Patientenverfügung auf der Krankenversicherungskarte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5804
+      ],
+      "pruefsumme": "b8226eed01e48905"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Vollständige elektronische Aktenführung in der Justiz einführen und die Digitalisierung der Justiz vorantreiben.",
+      "zitat": "Wir treiben die Digitalisierung innerhalb der Justiz und für Dritte konsequent voran.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "32007a4cf2c65d6d"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Verfahren bei straffälligen Jugendlichen möglichst unmittelbar nach der Tat ermöglichen ([Land] Modell) und fortsetzen",
+      "zitat": "Wir wollen, dass bei straffällig gewordenen Jugendlichen das Verfahren möglichst unmittelbar nach der Tat erfolgen kann, um jugendliche Straftäterinnen und Straftäter von einer „kriminellen Karriere“ abzubringen („[Land] Modell“). Daher werden wir Maßnahmen, die das ermöglichen, fortsetzen und verstetigen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "aa8cc991ce44da25"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Videoschutz im öffentlichen Raum ausweiten.",
+      "zitat": "Zur Aufklärung und Verhinderung von Straftaten soll der Videoschutz im öffentlichen Raum ausgeweitet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5807
+      ],
+      "pruefsumme": "aace1fc5228d5700"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Häufiger das beschleunigte Verfahren nach § 417 StPO nutzen, damit Strafen zeitnah folgen.",
+      "zitat": "Von der Möglichkeit eines beschleunigten Verfahrens nach § 417 Strafprozessordnung soll stärker Gebrauch gemacht werden, damit die Strafe als Konsequenz der Tat erfahrbar wird.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "c86537eff14c167f"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Am Verwaltungsgericht wissenschaftliche Mitarbeitende einstellen, die Erkenntnismittel für Richter*innen aufbereiten.",
+      "zitat": "Wir wollen daher wissenschaftliche Mitarbeiter*innen am Verwaltungsgericht einstellen, die vertiefte Kenntnisse zu den politischen, gesellschaftlichen, sozialen und kulturellen Verhältnissen in den Herkunftsländern einbringen und die Erkenntnismittel für die Richter*innen systematisch aufbereiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "b6257944ea310188"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Digitalisierung der Justiz mit bundesweit kompatiblen Systemen fortsetzen",
+      "zitat": "Zudem wollen wir die Strafprozessordnung auf Effektivität reformieren und die Digitalisierung der Justiz mit bundesweit kompatiblen Systemen fortsetzen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "fab873cd0c09c551"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "bund",
+      "beschreibung": "Datenschutzaufsicht vereinheitlichen und Bund-Länder-Zusammenarbeit im Datenschutz verbindlicher machen, um Firmen zu entlasten.",
+      "zitat": "Auch im Datenschutz ist Bürokratieabbau dringend notwendig. Wir wollen die Datenschutzaufsicht vereinheitlichen und so für eine einheitliche Auslegung und Anwendung des Datenschutzrechts sorgen.",
+      "ursachen_ids": [
+        5802
+      ],
+      "pruefsumme": "66d45046f88af1df"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "E-Akte, Fachverfahren und Schnittstellen zu Polizei, Anwaltschaft und Verwaltung interoperabel und zuverlässig gestalten.",
+      "zitat": "Wir wollen: […] E-Akte, Fachverfahren und Schnittstellen zu Polizei, Anwaltschaft, Sozialverwaltung und weiteren Institutionen interoperabel, zuverlässig und datenschutzkonform gestalten.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "84f0f4352f4ef583"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Jura-Studiengang mit Erstem Staatsexamen an der Universität [Land] wieder einführen, um mehr Richter*innen zu gewinnen und Verfahren zu beschleunigen",
+      "zitat": "Jura wieder an der Uni [Land] einzuführen: Weil wir dringend mehr Richter*innen, Anwält*innen usw. im Land brauchen, führen wir an der Universität [Land] wieder einen Jura-Studiengang mit dem Abschluss des Ersten Staatsexamens ein.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "e7434605194d5d78"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal in der Justiz: Richter, Staatsanwälte und Servicekräfte, mit langfristiger Personalplanung.",
+      "zitat": "Mehr Personal in der Justiz: zusätzliche Richter, Staatsanwälte sowie qualifizierte Kräfte in Servicebereichen und Wachtmeistereien; langfristige, verlässliche Personalplanung.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "b067cf045500c1e3"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Ein deutschlandweites Onlineverfahren für Zivilprozesse einführen, das medienbruchfrei von Klage bis Urteil arbeitet.",
+      "zitat": "Wir wollen ein deutschlandweites Onlineverfahren für Zivilprozesse, das medienbruchfrei von Klage bis Urteil arbeitet.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "ee6274305fb2fa58"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Landesweit Videoüberwachung ausweiten, unter anderem zur Verhinderung von Angsträumen",
+      "zitat": "Verhinderung von Angsträumen, unter anderem durch eine Ausweitung der Videoüberwachung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5807
+      ],
+      "pruefsumme": "87748175b422bf6e"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Digitale Recherchetools und Assistenzsysteme in Rechtsprechung und Strafverfolgung unterstützen, um Arbeitsabläufe zu standardisieren und Personal zu entlasten.",
+      "zitat": "In der Rechtsprechung und Strafverfolgung werden wir den Einsatz digitaler Recherchetools und Assistenzsysteme unterstützen. Hierdurch schaffen wir Effizienzgewinne und standardisieren Arbeitsabläufe, was zur Entlastung von Richter*innen, Staatsanwält*innen und Rechtspfleger*innen beiträgt.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "7ad3c9feb86d1b70"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Ablehnung einer zentralen Datenbank für Patientendaten (Telematik-Infrastruktur)",
+      "zitat": "Die Schaffung einer zentralen Datenbank mit der Anbindung von Kliniken, Praxen, Psychotherapeuten und Apotheken zur Speicherung vertraulicher Patientendaten (Telematik-Infrastruktur – TI) ist abzulehnen.",
+      "ursachen_ids": [
+        5804
+      ],
+      "pruefsumme": "9a58d28b4e49f970"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Rechtsberatung für entsandte Beschäftigte absichern.",
+      "zitat": "Die Rechtsberatung für entsandte Beschäftigte wollen wir absichern.",
+      "ursachen_ids": [
+        5806
+      ],
+      "pruefsumme": "9f8aab2493dde36c"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Einheitlichen Fast-Track für Ethik-, Datenschutz- und IT-Sicherheitsprüfungen bei kooperierenden Einrichtungen etablieren",
+      "zitat": "Damit Innovation nicht an Prozessen scheitert und Geschwindigkeit ein Standortvorteil wird, etablieren wir einen einheitlichen Fast-Track für Ethik-, Datenschutz- und IT-Sicherheitsprüfungen bei kooperierenden Einrichtungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "4fe121c9f01b17e9"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Stärkung von Kompetenzen, Aufsicht und Sensibilisierung für den Schutz der Daten bei digitalen Verwaltungsleistungen",
+      "zitat": "Wer digitale Verwaltungsleistungen nutzt, muss sich darauf verlassen können, dass seine Daten sicher sind – dafür stärken wir Kompetenzen, Aufsicht und Sensibilisierung gleichermaßen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "7b7c54143cfb223b"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "bund",
+      "beschreibung": "Digitalen Mutter- und Impfpass, Vorsorgeheft und Befunde in der elektronischen Patientenakte schnellstmöglich einführen.",
+      "zitat": "Deshalb wollen wir beispielsweise den digitalen Mutter- und Impfpass, das digitale Vorsorgeheft sowie die Bereitstellung wichtiger medizinischer Informationen wie Röntgenbilder und Laborbefunde in der elektronischen Patientenakte schnellstmöglich einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5804
+      ],
+      "pruefsumme": "f2300f3f9ee1390b"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Verbandsklagerecht für Gewerkschaften einführen, um Rechte kollektiv durchzusetzen",
+      "zitat": "Wir werden die Allgemeinverbindlicherklärung von Tarifverträgen erleichtern und ein Verbandsklagerecht für Gewerkschaften einführen.",
+      "ursachen_ids": [
+        5806
+      ],
+      "pruefsumme": "18ae8ab9f55c0b4d"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche Alternative zu den Bezahlsystemen großer Internetkonzerne",
+      "zitat": "Mit einer öffentlichen Alternative zu den Bezahlsystemen der großen Internetkonzerne können wir ihre enorme Macht beschränken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "98ce91ebb550d21e"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Verbesserung der Richter- und Staatsanwaltsbesoldung, mehr Planungssicherheit bei Einstellungen und Aufhebung des Einstellungsstopps in der Justiz.",
+      "zitat": "Wir fordern deshalb eine Verbesserung der Richter- und Staatsanwaltsbesoldung, mehr Planungssicherheit bei Einstellungen sowie die Aufhebung des faktischen Einstellungsstopps im mittleren und gehobenen Justizdienst.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "771fe5735d907005"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Künstliche Intelligenz in der Justiz als Unterstützung einsetzen, nicht als Ersatz richterlicher Entscheidungen.",
+      "zitat": "Wir wollen: […] Den Einsatz von Künstlicher Intelligenz in der Justiz strikt an rechtsstaatliche Grenzen binden: KI darf unterstützen, aber richterliche Entscheidungen nicht ersetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "261e1670942fcf64"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "bund",
+      "beschreibung": "Unabhängige Asylverfahrensberatung durch Wohlfahrtsverbände und Vereine",
+      "zitat": "In Deutschland muss es eine unabhängige Asylverfahrensberatung durch Wohlfahrtsverbände und Vereine geben",
+      "ursachen_ids": [
+        5806
+      ],
+      "pruefsumme": "beb3a8ede10b19b8"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "bund",
+      "beschreibung": "Sammeln und Speichern individueller Verhaltensdaten verbieten",
+      "zitat": "Diesen Weg in die völlige Überwachung wollen wir stoppen und das Sammeln und Speichern individueller Verhaltensdaten verbieten.",
+      "ursachen_ids": [
+        5801
+      ],
+      "pruefsumme": "aad7c86bed3d081b"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "land",
+      "beschreibung": "Arbeitsbedingungen, Ausrüstung und Gebäude der Justiz verbessern, Neubau für das Verwaltungsgericht",
+      "zitat": "Die Verbesserung der Arbeitsbedingungen und der Ausrüstung der Polizei sowie der Justiz, im Strafvollzug, bei den Finanzermittlern, einschließlich der Sanierung maroder Gebäude und eines Neubaus für das Verwaltungsgericht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "37248b844a94bc6e"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "bund",
+      "beschreibung": "Plattformunternehmen daran hindern, ihre Macht auf weitere Geschäftsbereiche auszuweiten, mit dem Wettbewerbsrecht.",
+      "zitat": "Die schon jetzt übermächtigen Plattformunternehmen wollen wir an der Ausweitung ihrer Macht auf weitere Geschäftsbereiche, etwa im Finanzmarkt, hindern und dafür das Wettbewerbsrecht in aller Härte nutzen.",
+      "ursachen_ids": [
+        5801
+      ],
+      "pruefsumme": "4e7e4607bd4d4a8a"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Beschleunigung des Strafprozesses durch mehr Richterstellen und Personal für die kriminaltechnische Auswertung.",
+      "zitat": "Der Überbelegung der Untersuchungshaft begegnen wir mit der Beschleunigung des Strafprozesses, indem wir für eine angemessene Ausstattung mit richterlichen Stellen sowie mit Personal zur kriminaltechnischen Auswertung von Beweismitteln sorgen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "887d31c1db88e5cb"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Vorübergehenden Stellenaufwuchs in der Justizverwaltung schaffen.",
+      "zitat": "[Partei] setzt sich deshalb für einen vorübergehenden Stellenaufwuchs im Bereich der Justizverwaltung ein, damit das Fach- und Erfahrungswissen der ausscheidenden Bediensteten möglichst verlustfrei an die neu eingestellten Kollegen weitergegeben werden kann.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "e4db9aae1f7d08a6"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "bund",
+      "beschreibung": "Datenschutzerklärungen und Digitalisierungspflichten für kleine Betriebe als Zwang ablehnen",
+      "zitat": "Digitalisierung kann aber auch die Bürokratielasten nach oben treiben, […] Oder auch bei seitenlangen Datenschutzerklärungen, die niemand liest, die aber abgemahnt werden können. Derartige Zwangsmaßnahmen lehnen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5802
+      ],
+      "pruefsumme": "a9724588e37815f0"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Nachwuchs für die Justiz gewinnen und die Justizberufe attraktiver machen.",
+      "zitat": "Wir werden die Nachwuchsgewinnung, auch unter Nutzung von Sozialen Medien, weiter ausbauen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "0222c0a8b7a58609"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Zahl der Richter, Staatsanwälte und Mitarbeitenden in den Justizbehörden bedarfsgerecht erhöhen.",
+      "zitat": "Wir werden: die Zahl der Richter, Staatsanwälte sowie der Mitarbeitenden in den Justizbehörden unverzüglich bedarfsgerecht erhöhen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "cff50880ac045c0c"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Bundeskartellamt-Eingriffsbefugnisse an einen Rechtsverstoß binden; Marktmacht großer Anbieter wird nicht ausdrücklich adressiert.",
+      "zitat": "„Grundgesetz der Sozialen Marktwirtschaft“ rechtssicher machen. Wir binden die wettbewerbsrechtlichen Befugnisse des Bundeskartellamts zum Markteingriff wieder an einen Rechtsverstoß.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "44ff0dd277d29cdc"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Selbstverwaltung der Justiz ermöglichen (Unabhängigkeit, Wirkung auf die Verfahrensdauer nicht genannt)",
+      "zitat": "Für eine unabhängige Justiz werden wir: […] die Selbstverwaltung der Justiz ermöglichen und damit den Einfluss der Exekutive auf die Richterschaft beseitigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "b996e7e31e9301c7"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Ersatzfreiheitsstrafen abschaffen und durch soziale Alternativen ersetzen (Entlastung der Justiz)",
+      "zitat": "Wir wollen Ersatzfreiheitsstrafen abschaffen, durch sozial sinnvolle Alternativen ersetzen und bessere Präventionsmöglichkeiten schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "801ab83919112ce4"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "bund",
+      "beschreibung": "Regeln zum Beschäftigtendatenschutz schaffen, für Rechtsklarheit und wirksamen Schutz der Persönlichkeitsrechte.",
+      "zitat": "Zudem werden wir Regelungen zum Beschäftigtendatenschutz schaffen, um Rechtsklarheit für Arbeitgeber sowie Beschäftigte zu erreichen und die Persönlichkeitsrechte effektiv zu schützen.",
+      "ursachen_ids": [
+        5802
+      ],
+      "pruefsumme": "ce66dd822462f3da"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Digitalisierung der Gerichte, etwa Online-Gerichtsverfahren, für schnellere Zivilverfahren.",
+      "zitat": "Wir setzen uns darüber hinaus für eine weitere Digitalisierung von Gerichten und Verfahrensrecht ein, etwa durch Online-Gerichtsverfahren. Auf diese Weise können Zivilrechtstreitigkeiten schneller, bürgernäher und kostengünstiger durchgeführt werden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "ursachen_offen": [
+        5806
+      ],
+      "pruefsumme": "c6aacfda563e69fb"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Längere Speicherfrist von 96 Stunden für Aufnahmen von BVG- und DB-Kameras.",
+      "zitat": "Für BVG- und DB-Kameras räume wir eine längere Speicherfrist von 96 Stunden ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5807
+      ],
+      "pruefsumme": "bfc9c3d8ba35a5e5"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Schnellere Anklage und Verhandlung von Verfahren",
+      "zitat": "Wir werden dafür sorgen, dass Taten schneller angeklagt und Verfahren rascher verhandelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "f38b928e38ddae41"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "Justiz personell und materiell besser ausstatten, gemeinsam mit den Ländern",
+      "zitat": "Mit einem erneuten Pakt für den Rechtsstaat werden wir gemeinsam mit den Ländern die Justiz personell und materiell besser ausstatten.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "0b737083125920ef"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Landesdatenschutzbeauftragte an übergeordnete Entscheidungen der Datenschutzkonferenz binden.",
+      "zitat": "Wir werden: […] uns auf Bundesebene für einheitliche Datenschutzauslegungen einsetzen. Die Landesdatenschutzbeauftragten sollen an übergeordnete Entscheidungen der Datenschutzkonferenz gebunden werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "5775f4a33b3f9605"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Personal in Gerichten, Staatsanwaltschaft und Justizvollzug verbessern und ein Programm zur Nachwuchsgewinnung auflegen",
+      "zitat": "Wir wollen die Personalsituation in den Gerichten, bei der Staatsanwaltschaft, dem Justizvollzug, der Feuerwehr und der Polizei verbessern. Dazu gehören eine angemessene Bezahlung, eine attraktive Ausgestaltung der Arbeitsplätze und eine Verbesserung der baulichen Situation. Wir wollen ein Programm zur Nachwuchsgewinnung auflegen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "81682deb889ddcdb"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Verfahrensdauer von Gerichtsprozessen deutlich verringern; Verfahren von besonderer Bedeutung bei starker Belastung der Justiz vorziehen.",
+      "zitat": "Die Verfahrensdauer von Gerichtsprozessen muss deshalb deutlich verringert werden, hier vor allem in der ordentlichen Gerichtsbarkeit und in Verwaltungsverfahren. Verfahren von besonderer Bedeutung und einer Signalwirkung für die Durchsetzung des Rechts müssen bei starker Belastung der Justiz vorgezogen werden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "37a5429af9bac864"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "bund",
+      "beschreibung": "Auskunfteien wie die SCHUFA streng regulieren; Daten nach einem Jahr löschen",
+      "zitat": "Die SCHUFA und andere private Auskunfteien wollen wir streng regulieren, damit die Rechte der Verbraucher gewahrt bleiben. […] Gespeicherte Daten müssen nach spätestens einem Jahr gelöscht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "2f59f0fd18814f07"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Strafverfahren und Vollstreckung beschleunigen.",
+      "zitat": "Schnellere Verfahren und Vollstreckung im Strafrecht, damit auf die Tat zeitnah die Strafe folgt und Verfahren nicht an Kapazitätsgrenzen scheitern.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "4cb6d7e84bdf22e9"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Zielzeiten für zentrale Gerichtsverfahrensarten definieren, um Verfahren zu beschleunigen.",
+      "zitat": "Hierfür werden wir Zielzeiten für zentrale Verfahrensarten definieren",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "1deae10ef8285a02"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Neuer Pakt für den Rechtsstaat: mehr Personal, bessere Besoldung, Digitalisierung und schnellere Gerichtsverfahren.",
+      "zitat": "Neuer „Pakt für den Rechtsstaat“. Wir brauchen eine bessere personelle Ausstattung unserer Gerichte, eine konkurrenzfähige Besoldung, einen Digitalisierungsschub und schnellere Gerichtsverfahren.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "c447cf98a95d882d"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht abschaffen, um Gerichte von Verbandsklagen zu entlasten.",
+      "zitat": "Wir werden deshalb alles daran setzen, das Verbandsklagerecht wieder abzuschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "35b82c4eea6b5761"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Justiz-Digitalisierung braucht ausreichendes Personal, Schulungen und verlässliche Technik.",
+      "zitat": "Digitalisierung braucht ausreichendes Personal, Schulungen und verlässliche Technik.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "e577da5b09e319da"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Bauliche und technische Infrastruktur der Gerichte für digitales Arbeiten ausstatten",
+      "zitat": "Die bauliche und technische Infrastruktur der Gerichte und Staatsanwaltschaften muss ein modernes und digitales Arbeiten ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "a9d357580d9c2d31"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Bessere Arbeitsbedingungen für alle justiziellen Berufsgruppen, um Nachwuchs zu gewinnen.",
+      "zitat": "Zur Stärkung der Justiz wollen wir die Arbeitsbedingungen aller justiziellen Berufsgruppen – insbesondere auch des nicht-richterlichen Dienstes – verbessern, um Nachwuchs zu gewinnen und um für Bewerber*innen attraktiv zu sein.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "20d45f9c6d9fab2b"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Besonders beschleunigte Strafverfahren zum Regelfall machen, Gerichtsverhandlungen möglichst am selben Tag oder binnen zehn Tagen.",
+      "zitat": "Besonders beschleunigte Strafverfahren werden wir deutlich ausbauen und sie insbesondere bei Delikten der Straßenkriminalität zum Regelfall machen. Gerichtsverhandlungen sollen möglichst noch am selben Tag oder innerhalb von zehn Tagen stattfinden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "203a7f35a1e160e0"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Ausweitung beschleunigter Verfahren im Jugendstrafrecht bei leichten und mittleren Delikten",
+      "zitat": "Die Ausweitung beschleunigter Verfahren im Jugendstrafrecht bei leichten und mittleren Delikten ([Land] Modell) soll forciert werden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "bf84bf5345d06d9b"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Mehr Personal in den Justizbehörden und weniger Verfahren durch Strafrechtsreformen",
+      "zitat": "Wir wollen deutlich mehr Personal in den Justizbehörden und eine Reduzierung der Verfahrenszahlen. Dies erreichen wir durch sinnvolle Reformen, besonders im Bereich des Strafrechts.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "ae83a0df226da85b"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Ausbildungskapazitäten im Juristischen Vorbereitungsdienst stärken, um dem Fachkräftemangel zu begegnen.",
+      "zitat": "Wir begegnen dem Fachkräftemangel durch eine Stärkung der Ausbildungskapazitäten im Juristischen Vorbereitungsdienst.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "b280cc279e70fa2c"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Reform der Gerichtsvollzieherausbildung mit einem eigenen Studienfach.",
+      "zitat": "Wir setzen uns angesichts der gestiegenen Anforderungen für eine grundlegende Reform der Gerichtsvollzieherausbildung ein und wollen dazu ein grundständiges Studienfach „Bachelor of Laws – Gerichtsvollzug“ in Kooperation mit der Hochschule für Wirtschaft und Recht [Land] einrichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "cf52d7537c3cf273"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Allgemeines Gleichbehandlungsgesetz reformieren und ein Verbandsklagerecht einführen.",
+      "zitat": "Wir werden das Allgemeine Gleichbehandlungsgesetz reformieren. Dazu weiten wir Fristen, Diskriminierungsgründe und den Anwendungsbereich aus, führen ein Verbandsklagerecht ein und schließen Schutzlücken.",
+      "ursachen_ids": [
+        5806
+      ],
+      "pruefsumme": "b16e7023187135a9"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "bund",
+      "beschreibung": "Bundesstrategie für digitale Souveränität",
+      "zitat": "[Partei] fordert die Erstellung einer Bundesstrategie für digitale Souveränität, um die Autonomie der Bürger im digitalen Zeitalter zu gewährleisten und staatliche Institutionen sowie kritische Infrastruktur effektiv zu schützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "96fa363be4b6aefd"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Arbeitsbedingungen für Richter und Staatsanwälte verbessern.",
+      "zitat": "Wir werden: […] die Arbeitsbedingungen für Richterinnen, Richter, Staatsanwältinnen und Staatsanwälte verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "088bdbc6ceca8256"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "bund",
+      "beschreibung": "Modernisierung der Prozessordnung",
+      "zitat": "Neben der Modernisierung der noch aus dem 19. Jahrhundert stammenden Prozessordnung fordern wir die Schaffung gesetzlicher Voraussetzungen für:",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "7caad86e3f6fb4ec"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "bund",
+      "beschreibung": "Datenschutzbehörden stärken und gegenüber staatlichen Stellen sanktionsfähig machen",
+      "zitat": "Datenschutzbehörden will [Partei] in ihrer Rolle stärken und auch gegenüber staatlichen Stellen sanktionsfähig machen, da der Staat dieselben Datenschutzregeln wie der Bürger einzuhalten hat.",
+      "ursachen_ids": [
+        5803
+      ],
+      "pruefsumme": "e25eca5e3e8bdc29"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Spezialisierung der Justiz ausbauen, Schwerpunktstaatsanwaltschaften für Cyberkriminalität schaffen",
+      "zitat": "Für eine effektive Rechtsdurchsetzung werden wir angesichts immer komplexerer und zeitintensiverer Verfahren die Spezialisierung der Justiz ausbauen und insbesondere Schwerpunktstaatsanwaltschaften für Cyberkriminalität schaffen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "99fb0d6d22810e1b"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Landesdatenschutzbehörde soll zusätzlich Beratung anbieten",
+      "zitat": "Die Landesdatenschutzbehörde soll künftig nicht nur effektive Aufsicht führen, sondern den Akteurinnen und Akteuren aus Wirtschaft und Verwaltung auch beratend beim Umgang mit der Datenverarbeitung zur Seite stehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "cb1aebe9dcda02c8"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "bund",
+      "beschreibung": "Drogenkonsum entkriminalisieren",
+      "zitat": "Wir wollen Drogenkonsum vollständig entkriminalisieren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "2f95908cd2f946fa"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Zügige, faire Asylverfahren, damit Schutzberechtigte schnell Klarheit erhalten.",
+      "zitat": "Zügige, faire Asylverfahren, damit Schutzberechtigte schnell Klarheit erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "3925662385dfebb6"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Entlastung des Justizfachpersonals durch mehr Assistenzkräfte und IT-Fachpersonal",
+      "zitat": "Wir wollen: […] eine Entlastung des Fachpersonals durch mehr Assistenzkräfte und IT-Fachpersonal",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "3b397b1c014a827e"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Einschränkung der Ortung und Geräteüberwachung, Abschaltung durch den Anwender",
+      "zitat": "Wir fordern die Einschränkung der Ortung und Geräteüberwachung auf das geringste notwendige Maß, sowie die verpflichtende Möglichkeit der Abschaltung durch den Anwender.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "1ee662a712f7a69e"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Einsatz von Videoüberwachung in sensiblen Bereichen ermöglichen, unter strikter Wahrung von Datenschutz und Arbeitnehmerrechten.",
+      "zitat": "Der Einsatz von Videoüberwachung in sensiblen Bereichen soll unter strikter Wahrung von Datenschutz und Arbeitnehmerrechten ermöglicht werden, um Missstände wirksam zu verhindern und aufzuklären.",
+      "ursachen_ids": [
+        5807
+      ],
+      "pruefsumme": "57f7928e73325489"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Staatlich finanzierte Mediationshilfe, damit Konflikte außerhalb langer Gerichtsverfahren gelöst werden",
+      "zitat": "Wir wollen: […] eine staatlich finanzierte „Mediationshilfe“, damit Bürger:innen Mediation kostenfrei oder stark vergünstigt in Anspruch nehmen können",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "5e0851ce28276c17"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Die Datenschutzbeauftragte soll echte Anordnungsbefugnisse und wirksame Instrumente zur Durchsetzung gegenüber Behörden erhalten.",
+      "zitat": "Gegenüber Behörden soll sie eine echte Anordnungsbefugnis und wirksame Instrumente zu deren Durchsetzung erhalten.",
+      "ursachen_ids": [
+        5803
+      ],
+      "pruefsumme": "11f36746d282217c"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "bund",
+      "beschreibung": "Mit einer Gruppenklage gleichartige Ansprüche gemeinsam durchsetzen können.",
+      "zitat": "Mit der Gruppenklage wollen wir ermöglichen, dass mehrere Kläger*innen gleichartige Ansprüche gemeinsam gegen eine Beklagte bzw. einen Beklagten durchsetzen können und die Zivilgerichte in Massenverfahren entlasten.",
+      "ursachen_ids": [
+        5806
+      ],
+      "pruefsumme": "0678e9ce6340fe56"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Data Stewards in den Fachverwaltungen dokumentieren Datenflüsse und vermitteln zur Datenschutzaufsicht.",
+      "zitat": "Data Stewards in den Fachverwaltungen dokumentieren Datenflüsse und fungieren als Schnittstelle zwischen Fachamt, IT-Dienstleistungszentrum [Land] (ITDZ) und Datenschutzaufsicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "0a97d0c6d7d9e673"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "bund",
+      "beschreibung": "Strafrecht modernisieren, um die Justiz zu entlasten, und geringfügige Delikte außerhalb des Strafrechts prüfen.",
+      "zitat": "Menschen sollten nicht im Gefängnis landen, weil sie geringe Geldstrafen nicht zahlen können. Wir modernisieren das Strafrecht mit dem Ziel, die Justiz zu entlasten. Hierfür wollen wir prüfen, welche geringfügigen Delikte außerhalb des Strafrechts geregelt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "a34017d2167af6c7"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Die Befugnisse der Datenschutzbeauftragten ausbauen, um Datenmissbrauch durch staatliche oder private Akteure wirksam zu schützen.",
+      "zitat": "Wir wollen: […] Datenmissbrauch wirksam schützen: durch staatliche oder private Akteure und die Befugnisse der Datenschutzbeauftragten ausbauen.",
+      "ursachen_ids": [
+        5803
+      ],
+      "pruefsumme": "e8095ed32e55d4a9"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Instanzenweg auf zwei Instanzen kürzen, wo möglich; Verbandsklagerecht bei Infrastrukturvorhaben abschaffen.",
+      "zitat": "Klagemöglichkeiten und Instanzen reduzieren, Blockaden abbauen. Wir sind für die Abschaffung des Verbandsklagerechts bei Infrastrukturvorhaben. […] Wo möglich und sinnvoll, sehen wir im Sinne schnellerer Rechtssicherheit eine Kürzung des Instanzenwegs auf zwei Instanzen vor.",
+      "ursachen_ids": [
+        5805
+      ],
+      "ursachen_offen": [
+        5806
+      ],
+      "pruefsumme": "97be51c4c483aef1"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Selbstbestimmte Festlegung durch Bürger, welche Daten zwischen Behörden geteilt werden.",
+      "zitat": "Bürger sollen selbstbestimmt festlegen können, welche Daten zwischen Behörden geteilt werden und den Vorteil spüren, im Alltag weniger Formulare ausfüllen zu müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "e544ec33243f18c9"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Gerichte und Staatsanwaltschaften personell und technisch stärken.",
+      "zitat": "Gerichte und Staatsanwaltschaften werden personell und technisch gestärkt.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "cc05d88902d987c8"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "bund",
+      "beschreibung": "Verbandsklagerecht im Allgemeinen Gleichbehandlungsgesetz einführen",
+      "zitat": "In das AGG wollen wir ein Verbandsklagerecht einführen, damit auch Antidiskriminierungsverbände ohne individuell klagewillige Betroffene gerichtliche Schritte einleiten können",
+      "ursachen_ids": [
+        5806
+      ],
+      "pruefsumme": "eef1ff53c2aec775"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "bund",
+      "beschreibung": "Asylverfahren und Asylgerichtsverfahren weiter beschleunigen.",
+      "zitat": "Asylverfahren und Asylgerichtsverfahren müssen weiter beschleunigt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "9ce3c2f7594eba85"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "bund",
+      "beschreibung": "Hohen Schutzstandard für Patientendaten in der elektronischen Patientenakte gewährleisten.",
+      "zitat": "Wir schaffen dort, wo dies medizinisch sinnvoll und möglich ist, die Voraussetzungen für eine vollständig digitalisierte Dokumentation der Behandlung. Dabei gewährleisten wir einen hohen Schutzstandard für die sensiblen Patient*innendaten und stärken ihre Handlungsautonomie.",
+      "ursachen_ids": [
+        5804
+      ],
+      "pruefsumme": "c933a632286c4a4f"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "bund",
+      "beschreibung": "Reform der Datenschutzaufsicht hin zu Einheitlichkeit und Einfachheit, etwa durch Bündelung von Zuständigkeiten.",
+      "zitat": "Eine Reform der Datenschutzaufsicht hin zu Einheitlichkeit, Verlässlichkeit und Einfachheit ist nötig, etwa durch die Bündelung von Zuständigkeiten für bestimmte Sektoren oder Forschung bei einzelnen Aufsichtsbehörden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "0f7efda6a6df1c26"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "bund",
+      "beschreibung": "Verwaltung mit Open-Source-Software unabhängig von US-IT-Konzernen machen",
+      "zitat": "Statt weitere Milliarden für die Vertiefung unserer Abhängigkeit an US-Monopolisten zu überweisen, sollte die nächste Bundesregierung die Verwaltung dabei unterstützen, Open-Source-Lösungen einzusetzen, die langfristig viel Geld sparen und bei denen unsere Daten nicht ins Eigentum amerikanischer IT-Konzerne übergehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "3ce6d29d5a2b5cee"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Videokonferenz für Gerichtsverhandlungen zur Regel machen; persönliches Erscheinen nur, wo nötig",
+      "zitat": "Das Angebot der Nutzung von Videokonferenztechnik für Gerichtsverhandlungen muss von der Ausnahme zur Regel werden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "000dabd4eec4b0fd"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal bei Polizei, Justiz und Feuerwehr; ausreichende Ausbildung des Nachwuchses",
+      "zitat": "[Partei] fordert: […] Die Erhöhung des Personals bei der Polizei, der Justiz und der Feuerwehr und die Sicherstellung einer ausreichenden Ausbildung des Nachwuchses.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "3b4ea5319db72b92"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Weitere Digitalisierung der Justiz, damit Verfahren einfacher und schneller werden",
+      "zitat": "Zweitens treiben wir die Digitalisierung der Justiz weiter voran, damit Verfahren einfacher, schneller und zugleich rechtsstaatlich sicher werden.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "d3633fda3e652a6c"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung und Innovation in der Justiz vorantreiben, unter anderem durch Wettbewerbe, ein Dialogforum und Legal Tech Center.",
+      "zitat": "Durch Wettbewerbe für innovative Ideen, ein ständiges Dialogforum mit Justiz, Verwaltung und Wirt-[…]schaft sowie die Stärkung von Einrichtungen wie dem Cyber Innovation Hub und dem Legal Tech Center wollen wir Digitalisierung und Innovation in der Justiz dauerhaft vorantreiben.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "b852a088288fb538"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "bund",
+      "beschreibung": "Digitale Plattformen und Onlinedienste im Sinne des DSA und DMA konsequent umsetzen und verbessern.",
+      "zitat": "Mit dem Digitale-Dienste-Gesetz (DSA) und dem Digitale-Märkte-Gesetz (DMA) haben wir wichtige Grundsteine für ein demokratisches Netz gelegt. Wir treten für eine konsequente, staatsferne Umsetzung und – wo nötig – für Verbesserungen in Europa und Deutschland ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "5b2d3b7914dddcc3"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Beschleunigte Verfahren bei Alltags- und Jugendkriminalität.",
+      "zitat": "Zudem sorgen wir für beschleunigte Verfahren bei Alltags- und Jugendkriminalität.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "afa79bb8fc1810d0"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "bund",
+      "beschreibung": "Mehr Schwerpunktstaatsanwaltschaften für komplexe Rechtsfelder schaffen.",
+      "zitat": "Wir wollen zusammen mit den Ländern mehr Schwerpunktstaatsanwaltschaften schaffen, die sich auf komplexe Rechtsfelder spezialisieren und den Einsatz nicht juristischer Fachleute unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "b6f7eea02ed7d8f8"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Künstliche Intelligenz in der Justiz zur effizienteren Vorbereitung von Verfahren einsetzen, nur als Hilfsmittel",
+      "zitat": "Darüber hinaus werden wir Künstliche Intelligenz in der Justiz einsetzen, um die Vorbereitung von Verfahren effizienter zu machen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "15c82019e8c6b0fd"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Entkriminalisierung von Containern, um Justiz zu entlasten",
+      "zitat": "Wir wollen auf Bundesebene anstoßen: […] bessere entlastende Maßnahmen, darunter Entkriminalisierung von „Containern“ zur Nutzung von weggeworfenen Lebensmitteln",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "0afc3d0c544ba6bb"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "bund",
+      "beschreibung": "Asylverfahren vor den Verwaltungsgerichten straffen und Personal für den Abbau von Altfällen erhöhen",
+      "zitat": "Die Asylverfahren vor den Verwaltungsgerichten werden wir im Rahmen rechtsstaatlicher Möglichkeiten straffen. Zum Abbau von Altfällen werden wir das Personal erhöhen",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "a1236688eef45231"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Datenschutzaufsicht über die Zentralisierung der Aufgaben der Datenschutzbeauftragten effizienter gestalten.",
+      "zitat": "Wir begrüßen den MPK-Beschluss vom 4. Dezember 2025 zur effizienten Gestaltung des Datenschutzrechts und die damit verbundene Zentralisierung der Aufgaben von Datenschutzbeauftragten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "b3e8babbb0051d09"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Asylverfahren möglichst an den Außengrenzen der EU durchführen.",
+      "zitat": "Asylverfahren sollen möglichst bereits an den Außengrenzen der Europäischen Union durchgeführt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "d255b6a32a4a09dd"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "bund",
+      "beschreibung": "Umsetzung des Datenschutzes vereinfachen und weniger bürokratisch machen, ohne das Schutzniveau zu senken.",
+      "zitat": "Um das große Potenzial von Datenkollaboration für Innovation und Produktivität zu heben, muss die Umsetzung des Datenschutzes stark vereinfacht und weniger bürokratisch werden, ohne das Datenschutzniveau zu senken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5802
+      ],
+      "pruefsumme": "00dcf8e307cf06b8"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Richterinnen und Richtern ermöglichen, den Ruhestand freiwillig bis zum 68. Lebensjahr hinauszuschieben.",
+      "zitat": "Wir wollen die Erfahrung der Richterinnen und Richter für die [Land] Justiz besser nutzen. Deshalb wollen wir im [Land] Richtergesetz die Möglichkeit schaffen, den Ruhestand auf Antrag freiwillig bis zum 68. Lebensjahr hinauszuschieben.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "ba6ee7f29eb7c09e"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "land",
+      "beschreibung": "Personaloffensive in der Justiz gegen Folgen der Pensionierungswelle, mit besseren Arbeitsbedingungen und Quereinstiegen.",
+      "zitat": "Angesichts der auf die Justiz zurollenden Pensionierungswelle werden wir unsere Bemühungen für eine Personaloffensive in diesem Bereich erneuern.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "d42bb444b9d5dd5f"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "bund",
+      "beschreibung": "Vertraulichkeit der Patientendaten: Digitalisierung des Gesundheitswesens hat sich an der ärztlichen Schweigepflicht zu orientieren",
+      "zitat": "Gesundheitsversorgung beruht auf menschlichem Kontakt. Die ärztliche Schweigepflicht ist daher eine Grundvoraussetzung, um Vertrauen in die Versorgung zu schaffen. Jegliche Bemühungen um eine Digitalisierung des Gesundheitswesens haben sich an diesem Grundsatz zu orientieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5804
+      ],
+      "pruefsumme": "8e91c583fbebfe3d"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "bund",
+      "beschreibung": "Plattformen verpflichten, Algorithmen und Entscheidungsprozesse der Inhaltsdarstellung offenzulegen und auf manipulative Praktiken zu prüfen",
+      "zitat": "Plattformen sollen verpflichtet werden, ihre Algorithmen und Entscheidungsprozesse zur Inhaltsdarstellung offenzulegen und auf diskriminierende oder manipulative Praktiken zu prüfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5801
+      ],
+      "pruefsumme": "3f00a1a00d1f0e83"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Eine vollständige Videoüberwachung in allen Brennpunktbereichen",
+      "zitat": "[Partei] fordert: […] Eine vollständige Videoüberwachung in allen Brennpunktbereichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5807
+      ],
+      "pruefsumme": "64be1d38166e12fb"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "land",
+      "beschreibung": "Meinungsstraftatbestände entschlacken, um die Justiz zu entlasten.",
+      "zitat": "Wir werden uns diesem Problem mit allen Möglichkeiten einer Landesregierung widmen und uns für eine Entschlackung der bestehenden Meinungsstraftatbestände einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "5b8bbec4ed0d0b0c"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Organisatorische und personelle Stärkung der Wirtschaftsabteilungen der Staatsanwaltschaft.",
+      "zitat": "Wir treten für eine organisatorische und personelle Stärkung der Wirtschaftsabteilungen der Staatsanwaltschaft ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "8bbc26e0c637ebeb"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Gerichtsnahe Mediation in zivil- und verwaltungsrechtlichen Streitigkeiten ausweiten",
+      "zitat": "Deshalb wollen wir Angebote einer gerichtsnahen Mediation in zivil- und verwaltungsrechtlichen Streitigkeiten ausweiten.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "5a8a123e1715a2a4"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "bund",
+      "beschreibung": "Datenschutzkonferenz als dauerhafte Koordinationsstelle der Aufsichtsbehörden von Bund und Ländern stärken.",
+      "zitat": "Zudem stärken wir die Datenschutzkonferenz als gemeinsame Koordinationsstelle der Datenschutzaufsichtsbehörden von Bund und Ländern und verleihen ihr eine dauerhafte Struktur.",
+      "ursachen_ids": [
+        5803
+      ],
+      "pruefsumme": "6d9e2594c124951c"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "land",
+      "beschreibung": "Landesdatenschutzverordnung, die KI-Scanning auf privaten Geräten verbietet und Sanktionen bei Verstößen vorsieht",
+      "zitat": "[Partei] fordert: […] Den Erlass einer Landesdatenschutzverordnung, die den Einsatz von KI-Scanning auf privaten Geräten verbietet und Sanktionen bei Verstößen beinhaltet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "2065e406f40c7bc9"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "Sich weiter für die Entkriminalisierung des Schwarzfahrens einsetzen",
+      "zitat": "Auf Bundesebene […] setzen wir uns weiter für die Entkriminalisierung des Schwarzfahrens ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "53de8aaf436d81ab"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "bund",
+      "beschreibung": "Tracking per Cookies unterlassen, wenn Nutzer dies in den Browser-Einstellungen festlegen; kein Cookie-Banner dafür",
+      "zitat": "Das Tracking mittels Cookies oder anderer Verfahren soll grundsätzlich unterbleiben und nicht per Cookie-Banner angefragt werden, wenn der Nutzer dies in den Browser-Einstellungen so festlegt.",
+      "ursachen_ids": [
+        5801
+      ],
+      "pruefsumme": "9fb46cb44b35a99d"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "bund",
+      "beschreibung": "Abschaffung der DSGVO und Rückkehr zu einem schlanken Bundesdatenschutzgesetz",
+      "zitat": "Daher fordert [Partei] die Abschaffung der DSGVO und Rückkehr zu einem schlanken, aber effektiven Bundesdatenschutzgesetz.",
+      "ursachen_ids": [
+        5802
+      ],
+      "pruefsumme": "2fa3f4d3c4f57423"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Ausbau unabhängiger Kontrollmechanismen für digitale Selbstbestimmung.",
+      "zitat": "Wir wollen: […] Digitale Selbstbestimmungsrechte stärken: Verschlüsselung als Standard, Ausbau unabhängiger Kontrollmechanismen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "eb7ad95290779fae"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Strafanzeigepflicht für BVG und S-Bahn bei Fahren ohne Fahrschein entfallen lassen, um die Justiz zu entlasten.",
+      "zitat": "Solange das Thema auf Bundesebene nicht entkriminalisiert ist, setzen wir uns nach dem Vorbild von [Land] dafür ein, dass BVG und S-Bahn nicht länger verpflichtet sind, Strafanzeigen zu erstatten. Es bleibt beim Bußgeld, doch wir entlasten damit die Justiz […]",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "6a42105764cc2575"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Funktionstüchtige und flächendeckende E-Akte in der Justiz",
+      "zitat": "Wir wollen: […] eine funktionstüchtige und flächendeckende E-Akte,",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "acbc2856d791b89c"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "land",
+      "beschreibung": "Arbeitsbedingungen in Gerichten, Staatsanwaltschaften und Justizvollzug verbessern, damit die Berufe attraktiv bleiben.",
+      "zitat": "Wir wollen: […] Die Arbeitsbedingungen in Gerichten, Staatsanwaltschaften und im Justizvollzug verbessern, um entsprechende Berufe dauerhaft attraktiv zu machen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "c1a2d50c635538a7"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "land",
+      "beschreibung": "Staatsanwaltschaften ermutigen, in einfach gelagerten Fällen häufiger das beschleunigte Verfahren zu nutzen.",
+      "zitat": "Wir ermutigen die Staatsanwaltschaften, in einfach gelagerten Fällen von der Möglichkeit des beschleunigten Verfahrens mehr Gebrauch zu machen. Durch die zeitliche Straffung kann der Strafzweck eher erreicht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "884a21ec1af7a257"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Schwerpunktstaatsanwaltschaften für rechtsextrem motivierte Straftaten (Grenzfall: Organisation)",
+      "zitat": "Wir wollen: […] Schwerpunktstaatsanwaltschaften einrichten, die rechtsextrem motivierte Straftaten überregional bündeln und effektiv bearbeiten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "9f54fd28b95f9703"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "land",
+      "beschreibung": "Gerichtsverfahren durch bessere Abläufe, konsequente Digitalisierung und zusätzliche Stellen verkürzen",
+      "zitat": "Lange Verfahrensdauern höhlen das Vertrauen in den Rechtsstaat aus. Deshalb verkürzen wir diese durch bessere Abläufe, konsequente Digitalisierung und zusätzliche Stellen.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "90a6fe8a6a654549"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "land",
+      "beschreibung": "Behörden sollen bei Softwareverträgen auf Anfrage Quellcodeeinsicht sicherstellen, damit Kontrolle möglich ist.",
+      "zitat": "Behörden müssen, soweit keine Open-Source-Software eingesetzt wird, Verträge mit Softwareherstellern so abschließen, dass auf Anfrage Quellcodeeinsicht gewährt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5803
+      ],
+      "pruefsumme": "2c46fc1c9eb39d42"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht als Zwischenschritt durch Fristen, Präklusion und Gerichtskonzentration begrenzen",
+      "zitat": "Als Zwischenschritt wird das Verbandsklagerecht durch klare Fristen/Präklusion und Gerichts-Konzentration auf ein rechtlich notwendiges Mindestmaß reduziert.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "e9214a0fef56a9db"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Juristennachwuchs sichern und Ausstattung der Justiz verbessern.",
+      "zitat": "Juristennachwuchs sichern: Maßnahmen gegen drohenden Juristenmangel […] bessere bauliche und organisatorische Ausstattung der Justiz und angemessene Besoldung.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "7b3688aea727adcc"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "bund",
+      "beschreibung": "Verfahren bei Asylentscheidungen beschleunigen, auch bei den Verwaltungsgerichten",
+      "zitat": "Wir setzen auf eine deutliche Beschleunigung der Asylverfahren – sowohl beim Bundesamt für Migration und Flüchtlinge wie auch bei den verwaltungsgerichtlichen Verfahren.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "06829c47d998a435"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Ausbildungskapazitäten für Juristinnen und Juristen ausbauen.",
+      "zitat": "Wir werden: […] Ausbildungskapazitäten flexibel und bedarfsgerecht ausbauen, um allen geeigneten Bewerbern gerecht zu werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "1291a1b7a61d27a5"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "bund",
+      "beschreibung": "Medizinisches Registergesetz zur Verbesserung der Datenverfügbarkeit für Forschung und Versorgung auf den Weg bringen.",
+      "zitat": "Wir haben die Nutzung von Daten für Forschung und Versorgung verbessert und werden diesen Weg fortsetzen, um die Qualität und Effizienz im Gesundheitswesen zu steigern. Dafür werden wir ein medizinisches Registergesetz zur Verbesserung der Datenverfügbarkeit und Datenqualität im Sinne des Gemeinwohls auf den Weg bringen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5804
+      ],
+      "pruefsumme": "2b679500dc1d8d9e"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "bund",
+      "beschreibung": "Weitere Länder als sichere Herkunftsländer einstufen, um Asylverfahren zu beschleunigen.",
+      "zitat": "Weitere „sichere Herkunftsländer“ ausweisen. Um Asylverfahren zu beschleunigen und Rückführungen zu erleichtern, stufen wir weitere Länder als „sichere Herkunftsländer“ ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "6ab8843e8652adae"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "land",
+      "beschreibung": "Zuständigkeiten der Staatsanwaltschaft neu ordnen; Zusammenarbeit mit der Polizei verbessern",
+      "zitat": "Die Neustrukturierung der Zuständigkeiten der [Land] Staatsanwaltschaft: Ziel ist eine flächendeckende und effiziente Zusammenarbeit zwischen Staatsanwaltschaft und Polizei auch in den allgemeinen Abteilungen […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "bd35108a3d2d5dd0"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "land",
+      "beschreibung": "Die Justiz personell und organisatorisch so stärken, dass sie auch in Krisenlagen handlungsfähig bleibt.",
+      "zitat": "Wir wollen: […] Die Justiz personell und organisatorisch so stärken, dass sie auch in Krisen- und Belastungslagen handlungsfähig bleibt.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "b42a83db973a71f9"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Elektronische Akte in der gesamten Justiz bis spätestens 2030 einführen, ohne Medienbruch bis zur Entscheidung",
+      "zitat": "Die landesweite Einführung der elektronischen Akte in allen Bereichen der Justiz muss bis spätestens 2030 abgeschlossen sein.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "dea04bee244a0178"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung der [Land] Justiz und Standardisierung der justiziellen IT-Landschaft voranbringen.",
+      "zitat": "Wir treiben die Digitalisierung der [Land] Justiz voran und setzen uns für Standardisierungen der justiziellen IT-Landschaft ein.",
+      "ursachen_ids": [
+        5805
+      ],
+      "pruefsumme": "b511eb25e883d3b0"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Verbesserung und Reform der juristischen Ausbildung und des Referendariats für den Juristennachwuchs",
+      "zitat": "Um auch in Zukunft den landesweiten Bedarf an Juristinnen und Juristen decken zu können, wollen wir die juristische Ausbildung in [Land] - [Land], insbesondere das Referendariat, verbessern und attraktiver gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5805
+      ],
+      "pruefsumme": "61d5d0652a03d7bc"
+    }
+  ]
+}
