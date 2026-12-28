@@ -65,5 +65,1563 @@
   "freigabe": {
     "datum": "2026-12-27",
     "art": "ki"
-  }
+  },
+  "instrumente": [
+    {
+      "id": 11879,
+      "name": "Umbau und Sanierung leer stehender Wohnungen fördern (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Zuschüsse machen lange leere, nicht beziehbare Wohnungen wieder nutzbar. In Wales erreichte ein ähnliches Programm aber nur rund 1 % der lange leeren Wohnungen; Baukosten und Verwaltung bremsen. Der Bund kann mitfinanzieren.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.gov.wales/empty-homes-grant-scheme-evaluation-summary-html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11880,
+      "name": "Sanierung und Umbau leer stehender Gebäude zu Wohnraum fördern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Zuschüsse machen lange leere, nicht beziehbare Wohnungen wieder nutzbar. In Wales erreichte ein ähnliches Programm aber nur rund 1 % der lange leeren Wohnungen; Baukosten und Verwaltung bremsen. Kostet laufend Landesmittel.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.gov.wales/empty-homes-grant-scheme-evaluation-summary-html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11881,
+      "name": "Dauerhaft leere Wohnungen durch Ersatzvornahme, Treuhand oder finanziellen Druck nutzbar machen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt direkt bei Eigentümern an, die Wohnungen leer stehen lassen; Einzelfälle gelangen. In Berlin gab es in über zwei Jahren aber nur zwei Treuhandfälle, weil Verfahren lange dauern und Eigentümer klagen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.berliner-mieterverein.de/magazin/online/mm1020/durchgriff-mit-gebremstem-schaum-bei-berlins-geisterhaeusern-102019/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11882,
+      "name": "Leerstand in einem Kataster systematisch erfassen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Verlässliche Daten sind Voraussetzung, um Eigentümer anzusprechen oder Verbote durchzusetzen. Die Erfassung allein bringt noch keine Wohnung zurück; Wirkungsstudien fehlen, Aufbau und Pflege binden Personal.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11883,
+      "name": "Leerstandsabbau und Leerstandsmanagement allgemein unterstützen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Beratung, Management und Hilfe für Kommunen können leere Wohnungen eher in Nutzung bringen. Konkrete Mittel, Umfang oder Pflichten sind nicht genannt; Wirkungszahlen gibt es kaum.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11884,
+      "name": "Stadtumbau: Rückbau verbunden mit Aufwertung oder Sanierung des Bestands (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Der Stadtumbau Ost baute rund 334.000 Wohnungen zurück und wertete Quartiere auf. Er verfehlte sein Rückbauziel, beteiligte Bewohner wenig und blieb Daueraufgabe. Braucht mehrjährige Mittel, auch vom Bund.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bpb.de/themen/deutschlandarchiv/286642/stadtumbau-ost-loesung-einerwohnungsfrage/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11885,
+      "name": "Kommunales Vorkaufsrecht wieder einführen oder stärken (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Kommunen können beim Verkauf Umwandlungen verhindern oder Auflagen aushandeln. Es wirkt nur in einzelnen Gebieten und Kauffällen, ist für Kommunen teuer und schützt vor Eigenbedarf nur mittelbar. Der Bund kann es im BauGB regeln.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bundestag.de/dokumente/textarchiv/2022/kw19-pa-anhoerung-bauausschuss-889680",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11886,
+      "name": "Befristete Umwandlungsbremse für Mietwohnungen verlängern oder entfristen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Der Genehmigungsvorbehalt macht Umwandlungen deutlich seltener und senkt so das Risiko späterer Eigenbedarfskündigungen. Umstritten ist, wie groß dieses Risiko ist; zugleich wird Eigentumserwerb erschwert. Die Regel war befristet.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.iwkoeln.de/studien/michael-voigtlaender-die-folgen-eines-umwandlungsverbots-fuer-den-wohnungsmarkt-in-deutschland.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11887,
+      "name": "Eigenbedarfskündigung einschränken, etwa auf enge Angehörige (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt direkt am Kündigungsgrund an. Kündigungsschutz verringerte in Kalifornien Verdrängung ärmerer Mietender, schafft aber keine Wohnungen; deutsche Wirkungsstudien fehlen. Das Eigentumsrecht setzt Grenzen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ccrl.stanford.edu/blog/housing-interventions-tenant-protections",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11888,
+      "name": "Modernisierungskosten nur warmmietenneutral umlegen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Koppelt die Mieterhöhung an gesparte Heizkosten statt an Baukosten und schützt so vor Mehrbelastung. Ohne Förderung können Sanierungen ausbleiben; zudem fehlen flächendeckend verlässliche Energieausweise.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ariadneprojekt.de/publikation/schweden-als-vorbild-zur-ueberwindung-des-vermieter-mieter-dilemmas-teil-warmmieten-oder-reform-der-modernisierungsumlage/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11889,
+      "name": "Modernisierungsumlage abschaffen, Vermieter tragen die Kosten (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Beseitigt die kostenbezogene Mieterhöhung. Fachleute sehen das theoretisch als beste Lösung, aber nur mit Mietspiegeln, die den Energiezustand abbilden; sonst drohen weniger Sanierungen. Einfaches Bundesrecht genügt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ariadneprojekt.de/publikation/schweden-als-vorbild-zur-ueberwindung-des-vermieter-mieter-dilemmas-teil-warmmieten-oder-reform-der-modernisierungsumlage/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11890,
+      "name": "Umlage der Grundsteuer auf Mietende ausschließen oder begrenzen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Senkt sofort einen Posten der Betriebskosten. Der Betrag ist meist klein, betrifft Heizkosten nicht, und laut Studie geht die Grundsteuer binnen Jahren weitgehend in die Mieten ein. Der Bund kann es im Mietrecht regeln.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.progress.org/wiki/loffler-siegloch-german-pass-through/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11891,
+      "name": "Grundsteuer abschaffen oder Belastung aussetzen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "begruendung": "Mietende zahlen die Grundsteuer meist über die Nebenkosten und würden etwas entlastet, bei Heizkosten aber nicht. Kommunen verlören eine eigene, grundgesetzlich geschützte Einnahme; der Ersatz ist ungeklärt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.progress.org/wiki/loffler-siegloch-german-pass-through/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11892,
+      "name": "Betriebskostenrecht vereinfachen und Abrechnungen transparenter machen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Bei Prüfungen waren rund zwei Drittel der eingereichten Heizkostenabrechnungen fehlerhaft oder unklar; klarere Regeln helfen beim Nachvollziehen. Höhe der Kosten und Einfluss auf Heizung und Dämmung ändern sich kaum.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.vzbv.de/pressemitteilungen/heizkosten-abrechnungen-zu-haeufig-fehlerhaft",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11893,
+      "name": "Mietende bei der Durchsetzung ihrer Rechte praktisch unterstützen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Mietende mit rechtlicher Hilfe schnitten in New York vor Gericht deutlich besser ab. Das Ergebnis ist nur teils übertragbar, und das Angebot muss bekannt sein und dauerhaft finanziert werden.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://economics.princeton.edu/?p=38066",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11894,
+      "name": "Verbot überhöhter Mieten im Wirtschaftsstrafrecht wirksamer machen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Seit rund 20 Jahren gibt es wegen hoher Beweishürden kaum Verfahren; leichterer Nachweis hilft Mietenden und Behörden. Kritiker sehen eher Vollzugsmängel und Risiken für gutgläubige Vermieter. Bundesrecht.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-990524",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11895,
+      "name": "Vermietung möblierter Wohnungen strenger regulieren (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "In Großstädten verdoppelte sich der Anteil möblierter, befristeter Inserate auf über 30 %; das BBSR sieht Hinweise auf Umgehung. Das IW nennt vor allem andere Gründe und warnt vor starren Grenzen. Mietrecht ist Bundesrecht.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.iwkoeln.de/studien/christian-oberst-michael-voigtlaender-mehr-moeblierte-wohnungen-aus-guten-gruenden.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11896,
+      "name": "Zweckentfremdung von Wohnraum verbieten und ahnden (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Das Berliner Verbot erhöhte das Mietangebot und senkte Mieten leicht, löst den Wohnungsmangel aber nicht. Für Zweckentfremdungsrecht sind seit 2006 die Länder zuständig, der Bund kann es kaum selbst regeln.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.810987.de/durch_airbnb-vermietungen_steigen_in_berlin_die_mietpreise.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11897,
+      "name": "Nutzung von Wohnraum als Ferienwohnung gesetzlich stärker begrenzen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Das Berliner Verbot erhöhte das Mietangebot und senkte Mieten leicht. Weil nur ein kleiner Teil der Wohnungen betroffen ist, bleibt die Wirkung insgesamt begrenzt. Die Länder sind zuständig, mehrere haben solche Gesetze.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.810987.de/durch_airbnb-vermietungen_steigen_in_berlin_die_mietpreise.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11898,
+      "name": "Verbot der Zweckentfremdung besser kontrollieren: Personal, Datenabgleich, Registrierung (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "In San Francisco sank das Kurzzeitangebot durch die Registrierungspflicht um 20 bis 27 %, vor allem bei gewerblichen Anbietern. Der Anteil am Wohnungsbestand ist aber klein, und Kontrollen brauchen dauerhaft Personal.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://econpapers.repec.org/RePEc:bla:reesec:v:53:y:2025:i:4:p:841-868",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [5401, 5402, 5403, 5404, 5405, 5406, 5407],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 73, 22) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 23,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11899,
+          "beschreibung": "Klare, verbindliche Regeln für die Untervermietung in angespannten Wohnungsmärkten schaffen, um Missbrauch zu verhindern.",
+          "ursachen_ids": [5406],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Klare Regeln können gewinnbringende Untervermietung an Kurzzeitgäste erschweren. Umfang und Wirkung sind kaum untersucht, und das Recht der Untervermietung regelt der Bund, das Land kann es nur anstoßen.",
+          "zitat": "Wir werden klare und verbindliche Regeln für die Untervermietung in angespannten Wohnungsmärkten schaffen, um Missbrauch wirksam zu verhindern und Transparenz zu erhöhen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=31",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11900,
+          "instrument": 11898,
+          "beschreibung": "Einsatz gegen Zweckentfremdung von Wohnraum verstärken; Bezirke durch ein zentrales Auswertungsverfahren unterstützen.",
+          "ursachen_ids": [5406],
+          "zitat": "Wir werden auch unseren Einsatz gegen die Zweckentfremdung von Wohnraum weiter stärken. Aufbauend auf den bisherigen Erfolgen sollen die Bezirke durch ein zentrales Auswertungsverfahren der zuständigen Senatsverwaltung unterstützt werden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11901,
+          "instrument": 11898,
+          "beschreibung": "Wohnungsaufsicht durch mehr Personal, klare Zuständigkeiten und verbesserte Instrumente stärken, auch gegen illegale Zweckentfremdung.",
+          "ursachen_ids": [5406],
+          "zitat": "[…] durch mehr Personal, klare Zuständigkeiten und verbesserte rechtliche Instrumente stärken, um konsequent gegen Missstände wie Verwahrlosung, Überbelegung und illegale Zweckentfremdung vorzugehen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11902,
+          "instrument": 11883,
+          "beschreibung": "Maßnahmen zur Aktivierung von Wohnungsbeständen und zur Reduzierung von Leerstand sollen gezielt ausgebaut werden.",
+          "ursachen_ids": [5407],
+          "zitat": "Neben der Förderung des Wohneigentums werden wir ein eigenständiges Programm zur Förderung des Mietwohnungsbaus auflegen. […] Gleichzeitig werden Maßnahmen zur Aktivierung von Beständen, zur Nachverdichtung und zur Reduzierung von Leerständen gezielt ausgebaut.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11903,
+          "instrument": 11883,
+          "beschreibung": "Integrierte ländliche Entwicklung soll unter anderem die Revitalisierung von Leerstand mit Wohnen und Freizeit verbinden.",
+          "ursachen_ids": [5407],
+          "zitat": "Wir fördern eine integrierte ländliche Entwicklung, die partizipative Beteiligung der Bevölkerung und regionale Kooperationen, um Wohnen, Freizeit, Naherholung und die Revitalisierung von Leerstand zu verbinden.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=122",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5406, 5407],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 31) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 40,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [5401, 5402, 5403, 5404, 5405, 5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11904,
+          "instrument": 11886,
+          "beschreibung": "Verbot der Umwandlung von Miet- in Eigentumswohnungen über 2025 hinaus verlängern.",
+          "ursachen_ids": [5401],
+          "zitat": "Die Möglichkeit zum Verbot der Umwandlung von Miet- in Eigentumswohnungen im BauGB wollen wir über 2025 hinaus verlängern.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11905,
+          "instrument": 11887,
+          "beschreibung": "Recht der Eigenbedarfskündigung reformieren und auf die Kernfamilie beschränken.",
+          "ursachen_ids": [5401],
+          "zitat": "Zugleich wollen wir das Recht der Eigenbedarfskündigung reformieren und es auf die Wohnnutzung durch die Kernfamilie beschränken.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11906,
+          "instrument": 11885,
+          "beschreibung": "Vorkaufsrecht für Kommunen stärken.",
+          "ursachen_ids": [5401],
+          "zitat": "Das Vorkaufsrecht für Kommunen muss gestärkt werden.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11907,
+          "instrument": 11892,
+          "beschreibung": "Nebenkosten für Mieterinnen und Mieter transparenter und leichter nachvollziehbar machen.",
+          "ursachen_ids": [5402],
+          "zitat": "Die Nebenkosten für Mieterinnen und Mieter sollen transparenter und einfacher nachvollziehbar sein.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11908,
+          "instrument": 11890,
+          "beschreibung": "Grundsteuer nicht vollständig auf Mietende umlegbar machen.",
+          "ursachen_ids": [5402],
+          "zitat": "Mieterinnen und Mieter wollen wir bei der Grundsteuer entlasten. Die Umlagefähigkeit der Grundsteuer darf deshalb nicht so weit gehen, dass der Eigentümer sämtliche Lasten auf die Mietparteien umlegen darf.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11909,
+          "instrument": 11893,
+          "beschreibung": "Kostenlose Onlineplattform macht Mietpreisbremse-Ansprüche für Azubis und Studierende geltend.",
+          "ursachen_ids": [5405],
+          "zitat": "Indem wir in Kooperation mit Studierenden- und Azubi-Werken eine Onlineplattform schaffen, die als Rechtsdienstleister kostenlos und unkompliziert die Ansprüche von Azubis und Studierenden aus der Mietpreisbremse geltend macht, stellen wir sicher, dass die Mietpreisbremse auch durchgesetzt wird.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11910,
+          "instrument": 11894,
+          "beschreibung": "Mietwucher durch Verschärfung des Wirtschaftsstrafrechts wirksam unterbinden.",
+          "ursachen_ids": [5405],
+          "zitat": "Mietwucher muss wirksam unterbunden werden, unter anderem durch Verschärfung des Wirtschaftsstrafrechts.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11911,
+          "instrument": 11896,
+          "beschreibung": "Zweckentfremdung und Leerstand durch Kurzzeitvermietung unterbinden.",
+          "ursachen_ids": [5406],
+          "zitat": "Zweckentfremdung und Leerstand von Wohnraum durch Kurzzeitvermietung sind zu unterbinden.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11912,
+          "instrument": 11879,
+          "beschreibung": "Förderprogramme und Anreize, damit Kommunen und Eigentümer leerstehende Immobilien im ländlichen Raum nutzen.",
+          "ursachen_ids": [5407],
+          "zitat": "Um leerstehende Gebäude im ländlichen Raum wieder nutzbar zu machen und damit die Attraktivität und Wirtschaftskraft dieser Regionen zu stärken, brauchen wir eine umfassende Leerstand-Strategie für den ländlichen Raum. Durch gezielte Förderprogramme und Anreize sollen Kommunen und private Eigentümer motiviert werden, leerstehende Immobilien in Wohn- oder Gewerberaum umzuwandeln.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=53",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11913,
+          "beschreibung": "Förderprogramm „Jung kauft Alt“ verstetigen und ausbauen.",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kaufhilfen für Altbauten können leere Häuser wieder bewohnbar machen. Das Programm erhielt im ersten Jahr nur 592 Zusagen und ist nicht an Leerstand gebunden. Es läuft bereits und wird vom Bund finanziert.",
+          "zitat": "Das Programm „Jung kauft Alt“ wollen wir verstetigen und ausbauen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=22",
+          "beleg_studie_url": "https://vdiv.de/news-details/jung-kauft-alt-bleibt-hinter-erwartungen-zurueck",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11914,
+          "instrument": 11897,
+          "beschreibung": "Zweckentfremdungsverbot verschärfen: weniger Tage im Jahr für Ferienwohnungen in Neben- und Zweitwohnungen.",
+          "ursachen_ids": [5406],
+          "zitat": "Wir verschärfen das Zweckentfremdungsverbot und reduzieren die zulässige Zahl von Tagen pro Jahr für die Nutzung von Neben- und Zweitwohnungen als Ferienwohnungen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11915,
+          "instrument": 11898,
+          "beschreibung": "Inserate ohne Registrierung auf Vermietungsplattformen konsequent unterbinden.",
+          "ursachen_ids": [5406],
+          "zitat": "Inserate ohne Registrierung auf Plattformen werden wir konsequent unterbinden.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11916,
+          "instrument": 11898,
+          "beschreibung": "Neue Spezialeinheit Wohnraumschutz beim Senat, die Bezirke bei der Durchsetzung unterstützt.",
+          "ursachen_ids": [5406],
+          "zitat": "Wir bündeln die Durchsetzung des Wohnraumschutzes in einer neuen Spezialeinheit beim Senat, die Bezirke unterstützt und Verfahren beschleunigt.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11917,
+          "beschreibung": "Leerstandsmeldepflicht für Eigentümer und progressive Leerstandssteuer.",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "In Frankreich senkte eine Leerstandssteuer die Leerstandsquote um rund 13 %, vor allem bei langem Leerstand. In Orten ohne Nachfrage hilft sie kaum. Ob das Land eine solche Steuer einführen darf, muss rechtlich geklärt werden.",
+          "zitat": "Zusätzlich führen wir eine Leerstandsmeldepflicht für Eigentümer und eine progressive Leerstandssteuer ein, um langanhaltenden und spekulativen Leerstand unattraktiv zu machen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=21",
+          "beleg_studie_url": "https://ideas.repec.org/a/eee/pubeco/v185y2020ics0047272719301409.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11918,
+          "instrument": 11882,
+          "beschreibung": "Mieten- und Wohnungskataster auf Landesebene: Transparenz über Eigentum und Leerstand.",
+          "ursachen_ids": [5407],
+          "zitat": "Wir führen ein Mieten- und Wohnungskataster auf Landesebene ein. Es schafft Transparenz über Eigentumsverhältnisse, hilft beim Erfassen von Leerstand und verbreitert die Grundlage für die ortsübliche Vergleichsmiete.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11919,
+          "beschreibung": "Zweckentfremdungssatzungen in besonders belasteten Tourismusregionen einsetzen, um Wohnraum vor Ort zu sichern und die Umwandlung in Ferienwohnungen zu begrenzen.",
+          "ursachen_ids": [5406],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verbote von Ferienwohnungen erhöhten in Berlin das Mietangebot und senkten Mieten leicht. Hier wird laut Text nur die schon mögliche Praxis kommunaler Satzungen fortgeführt, ohne sie auszuweiten oder besser zu kontrollieren.",
+          "zitat": "In besonders belasteten Tourismusregionen setzen wir weiterhin auf Zweckentfremdungssatzungen, um Wohnraum für die Menschen vor Ort zu sichern und die Umwandlung in Ferienwohnungen zu begrenzen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=54",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.810987.de/durch_airbnb-vermietungen_steigen_in_berlin_die_mietpreise.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11920,
+          "beschreibung": "Leerstand im ländlichen Raum wird durch gezielte Abrissprogramme reduziert.",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Abriss senkt die Leerstandsquote und entlastet Wohnungsunternehmen in schrumpfenden Orten. Leere Wohnungen werden dadurch aber nicht bewohnt, und beim Stadtumbau Ost blieb Leerstand trotz Rückbau eine Daueraufgabe.",
+          "zitat": "Leerstand im ländlichen Raum wird durch gezielte Abrissprogramme reduziert, um kommunale und genossenschaftliche Wohnungsunternehmen zu stabilisieren.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=44",
+          "beleg_studie_url": "https://www.bpb.de/themen/deutschlandarchiv/286642/stadtumbau-ost-loesung-einerwohnungsfrage/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [5401, 5402, 5403, 5404, 5405, 5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11921,
+          "instrument": 11887,
+          "beschreibung": "Stärkerer Schutz bei Eigenbedarfskündigungen für Mietende",
+          "ursachen_ids": [5401],
+          "zitat": "Wir wollen einen deutlich stärkeren Schutz bei Eigenbedarfskündigungen […]",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11922,
+          "instrument": 11886,
+          "beschreibung": "Umwandlungsbremse entfristen, um Umwandlungen von Mietwohnungen in Eigentum zu begrenzen",
+          "ursachen_ids": [5401],
+          "zitat": "Wir wollen einen deutlich stärkeren Schutz bei Eigenbedarfskündigungen und bei Kündigungen wegen Mietschulden sowie eine Entfristung der Umwandlungsbremse.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11923,
+          "instrument": 11890,
+          "beschreibung": "Umlagefähigkeit der Grundsteuer auf Mietende beenden",
+          "ursachen_ids": [5402],
+          "zitat": "Zudem wollen wir die Umlagefähigkeit der Grundsteuer beenden, damit diese nicht mehr auf Mieter*innen umgewälzt werden kann.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11924,
+          "beschreibung": "Preisaufsicht und Preisregulierung für Fernwärme einführen, von der vor allem Miethaushalte versorgt werden",
+          "ursachen_ids": [5402],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mietende können den Fernwärmeanbieter nicht wechseln; die Monopolkommission empfiehlt Preisgrenzen gegen überhöhte Preise. Die Branche warnt vor weniger Netzausbau. Die Aufsicht muss erst aufgebaut werden.",
+          "zitat": "Durch die kurzfristige Einführung einer Preisaufsicht und langfristig einer Preisregulierung wollen wir den Verbraucherschutz bei der Fernwärme, die vor allem von Miethaushalten bezogen wird, weiter stärken.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=44",
+          "beleg_studie_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1013332",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11925,
+          "beschreibung": "Klare Anreize setzen, damit Vermietende verfügbare öffentliche Fördermittel zur Sanierung auch nutzen",
+          "ursachen_ids": [5403],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr genutzte Förderung kann Sanierungen anstoßen; heute senkt der Abzug der Mittel von der Umlage den Anreiz dazu. Welche Anreize gemeint sind, bleibt offen, und Mängel wie Schimmel werden nicht gezielt angegangen.",
+          "zitat": "Damit diese positiven Effekte auch bei Mieter*innen ankommen, wollen wir klare Anreize dafür setzen, dass Vermieter*innen verfügbare öffentliche Fördermittel zur Sanierung auch tatsächlich nutzen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=72",
+          "beleg_studie_url": "https://ariadneprojekt.de/publikation/schweden-als-vorbild-zur-ueberwindung-des-vermieter-mieter-dilemmas-teil-warmmieten-oder-reform-der-modernisierungsumlage/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11926,
+          "instrument": 11888,
+          "beschreibung": "Modernisierungskosten nur warmmietenneutral auf Mietende umlegen",
+          "ursachen_ids": [5404],
+          "zitat": "Sanierungen müssen warmmietenneutral umgelegt werden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11927,
+          "beschreibung": "Modernisierungsumlage zeitlich befristen, um Mietende zu entlasten",
+          "ursachen_ids": [5404],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Die Mieterhöhung endet nach einer Frist statt dauerhaft weiterzulaufen, was langfristig spürbar entlastet. In den ersten Jahren bleibt die Belastung, und Sanieren kann sich weniger lohnen. Wirkung kaum untersucht; Bundesrecht.",
+          "zitat": "Da die Investitionen der Vermieter*innen nur zeitlich befristet umgelegt werden dürfen, entlasten wir die Mieter*innen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=72",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11928,
+          "beschreibung": "Mieterinnen und Mieter besser über ihre Rechte aufklären",
+          "ursachen_ids": [5405],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Viele Mietende kennen ihre Rechte nicht, Aufklärung setzt dort an. Studien belegen vor allem den Nutzen konkreter rechtlicher Hilfe; Information allein nimmt die Scheu vor Streit mit dem Vermieter kaum.",
+          "zitat": "Wir wollen Mieter*innen besser über ihre Rechte aufklären",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11929,
+          "instrument": 11893,
+          "beschreibung": "Kommunen befähigen, Mietende bei der Rechtsdurchsetzung zu unterstützen",
+          "ursachen_ids": [5405],
+          "zitat": "Wir wollen […] gleichzeitig die Kommunen befähigen, die Mieter*innen bei der Rechtsdurchsetzung zu unterstützen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11930,
+          "instrument": 11894,
+          "beschreibung": "Mietwucher bekämpfen, indem der Nachweis für Mietende durch die Stärkung eines Straftatbestands erleichtert wird",
+          "ursachen_ids": [5405],
+          "zitat": "Mietwucher muss durch die Stärkung des […] bekämpft werden, um den Nachweis für Mieter*innen zu erleichtern und somit Verstöße gegen die Mietpreisbremse stärker zu ahnden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11931,
+          "instrument": 11895,
+          "beschreibung": "Vermietung möblierter Wohnungen streng regulieren",
+          "ursachen_ids": [5406],
+          "zitat": "Die Vermietung möblierter Wohnungen muss streng reguliert […]",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11932,
+          "instrument": 11896,
+          "beschreibung": "Zweckentfremdung von Wohnraum ahnden",
+          "ursachen_ids": [5406],
+          "zitat": "Die Zweckentfremdung von […] geahndet werden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11933,
+          "instrument": 11879,
+          "beschreibung": "Umbau leer stehender Wohnungen zu günstigem Wohnraum stärker fördern",
+          "ursachen_ids": [5407],
+          "zitat": "Wir wollen den Kauf und den Neubau des ersten, selbst genutzten Wohneigentums […] sowie den Umbau leer stehender Wohnungen und Ausbauten zu günstigem Wohnraum stärker und sozial gerecht fördern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11934,
+          "beschreibung": "Nutzung von Wohnraum als Ferienwohnung unterbinden und ein Mindestbußgeld von 50.000 Euro bei Zweckentfremdung einführen.",
+          "ursachen_ids": [5406],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verbote von Ferienwohnungen erhöhten in Berlin das Mietangebot und senkten Mieten leicht; hohe Bußgelder können abschrecken. Betroffen ist nur ein kleiner Teil des Bestands, ein starres Mindestbußgeld ist rechtlich angreifbar.",
+          "zitat": "Die Nutzung von Wohnraum als Ferienwohnung werden wir weiter unterbinden und einen Bußgeldkatalog mit einem Mindestbußgeld von 50.000 Euro bei Zweckentfremdungen einführen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=49",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.810987.de/durch_airbnb-vermietungen_steigen_in_berlin_die_mietpreise.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11935,
+          "beschreibung": "Öffentlich einsehbare Karte und App für die Meldung und Verfolgung von Verdachtsfällen illegaler Ferienwohnungen.",
+          "ursachen_ids": [5406],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Hinweise aus der Bevölkerung können Behörden auf illegale Angebote aufmerksam machen. Ohne Personal für die Prüfung bleibt die Wirkung klein, falsche Meldungen sind möglich, und eine öffentliche Karte wirft Datenschutzfragen auf.",
+          "zitat": "Mit einer öffentlich einsehbaren, interaktiven Karte und einer entsprechenden App erleichtern wir die Meldung, Dokumentation und Verfolgung von Verdachtsfällen für illegale Ferienwohnungen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=49",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11936,
+          "instrument": 11881,
+          "beschreibung": "Wohnraum nach sechs Monaten Leerstand unter Zwangsverwaltung stellen können.",
+          "ursachen_ids": [5407],
+          "zitat": "Mit einem schärferen Gesetz gegen spekulativen Leerstand sorgen wir dafür, dass Wohnraum nach sechs Monaten Leerstand unter Zwangsverwaltung gestellt und in letzter Konsequenz vergesellschaftet werden kann.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=49",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11937,
+          "instrument": 11883,
+          "beschreibung": "Kommunen mit Wohnungsleerstand unterstützen, unter anderem durch Engagement Berliner Wohnungsunternehmen im Umland.",
+          "ursachen_ids": [5407],
+          "zitat": "Das bedeutet die Nutzung des Berliner Siedlungssterns, ein Engagement von Berliner Wohnungsunternehmen in kleineren Kommunen bei Neubau und Sanierung von Wohnungsbeständen sowie die Unterstützung von Kommunen mit Wohnungsleerstand.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11938,
+          "instrument": 11898,
+          "beschreibung": "Wirksame Kontrolle des Zweckentfremdungsverbots, zusammen mit der Mietpreisbremse.",
+          "ursachen_ids": [5406],
+          "zitat": "Damit Mieten für alle bezahlbar bleiben, fordern wir: […] die konsequente Anwendung der Mietpreisbremse in Universitätsstädten sowie in Küsten- und Tourismusregionen und die wirksame Kontrolle des Zweckentfremdungsverbots.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11939,
+          "instrument": 11883,
+          "beschreibung": "Leerstand aktiv managen durch kommunales Leerstands- und Brachflächenmanagement sowie Zwischennutzungen fördern.",
+          "ursachen_ids": [5407],
+          "zitat": "Für mehr Tempo bei der Schaffung von Wohnraum wollen wir: […] Leerstand aktiv managen, etwa durch kommunales Leerstands- und Brachflächenmanagement sowie die Förderung temporärer Zwischennutzungen.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=52",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11940,
+          "beschreibung": "Landesprogramme „Neuer Schwung für alte Orte“ und „Jung kauft Alt“ für Bestandsimmobilien, Dorfkerne und Sanierung.",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kaufhilfen für Altbauten können Ortskerne beleben und leere Häuser wieder bewohnbar machen. Das ähnliche Bundesprogramm erhielt im ersten Jahr nur 592 Zusagen; gefördert werden auch Häuser, die nicht leer stehen.",
+          "zitat": "Wir fördern bezahlbares Wohnen, indem wir: […] ein Landesprogramm „Neuer Schwung für alte Orte“ sowie „Jung kauft Alt“ aufsetzen, um Bestandsimmobilien für junge Familien zu erschließen, Dorfkerne zu beleben und die Sanierung alter Gebäude zu unterstützen.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=53",
+          "beleg_studie_url": "https://vdiv.de/news-details/jung-kauft-alt-bleibt-hinter-erwartungen-zurueck",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5406, 5407],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 93) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 8,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [5401, 5402, 5403, 5404, 5405, 5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11941,
+          "instrument": 11892,
+          "beschreibung": "Das Nebenkostenrecht vereinfachen, damit Vermieten attraktiver wird und Umlagen überschaubarer sind.",
+          "ursachen_ids": [5402],
+          "zitat": "Wir vereinfachen daher das Nebenkostenrecht.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11942,
+          "beschreibung": "Die Kappungsgrenzen bei energetischen Sanierungen lockern, damit die Modernisierung vorankommt.",
+          "ursachen_ids": [5404],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Höhere Grenzen können Sanierungen lohnender machen und Heizkosten senken. Die Kappung ist aber der Schutz vor starken Mieterhöhungen; laut Analyse übersteigt die Erhöhung oft schon heute die Ersparnis.",
+          "zitat": "Zudem werden wir die starren Kappungsgrenzen bei energetischen Sanierungen lockern, damit die Modernisierung des Gebäudebestands vorankommt.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=44",
+          "beleg_studie_url": "https://ariadneprojekt.de/publikation/schweden-als-vorbild-zur-ueberwindung-des-vermieter-mieter-dilemmas-teil-warmmieten-oder-reform-der-modernisierungsumlage/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11943,
+          "instrument": 11881,
+          "beschreibung": "Leerstehende Geisterhäuser nutzbar machen; blockierende Eigentümerinnen und Eigentümer durch finanziellen Druck zu Verkauf oder Sanierung bewegen.",
+          "ursachen_ids": [5407],
+          "zitat": "Wir wollen mit einem landesweiten Ansatz die Nutzbarmachung sogenannter Geisterhäuser zügig vorantreiben. Wir entwickeln ein effizientes Modell, um blockierende/untätige Eigentümerinnen und Eigentümer durch finanziellen Druck zu veranlassen, ihre Objekte abzugeben oder zu sanieren.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=41",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 19, 79) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 20,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5406, 5407],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 12) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 20,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [5401, 5402, 5403, 5404, 5405, 5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11944,
+          "beschreibung": "Hemmnisse für die Umwandlung von Mietwohnungen in Eigentum aufheben",
+          "ursachen_ids": [5401],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Erleichtert den Kauf von Wohnungen, auch durch Mietende selbst. Mehr Umwandlungen erhöhen aber das Risiko von Eigenbedarfskündigungen für die übrigen Mietenden; wie stark, ist umstritten. Einfaches Bundesrecht genügt.",
+          "zitat": "Eigentum ist Freiheit, schützt vor Altersarmut und vor Mietsteigerungen. Umwandlungshemmnisse wollen wir aufheben.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=38",
+          "beleg_studie_url": "https://www.iwkoeln.de/studien/michael-voigtlaender-die-folgen-eines-umwandlungsverbots-fuer-den-wohnungsmarkt-in-deutschland.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11945,
+          "instrument": 11891,
+          "beschreibung": "Grundsteuer abschaffen; Mieter sollen dadurch entlastet werden",
+          "ursachen_ids": [5402],
+          "zitat": "Grundsteuer abschaffen und Steuerausfälle kompensieren Die Erhebung der den Städten und Gemeinden zugutekommenden Grundsteuer ist äußerst kompliziert und mit sehr hohem Verwaltungsaufwand verbunden. […] Deshalb wird sie gänzlich abgeschafft. […] Für Mieter ergibt sich dadurch ebenfalls eine Entlastung.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=59",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11946,
+          "beschreibung": "Generelles Verbot der Untervermietung von Sozialwohnungen, um Missbrauch zu verhindern.",
+          "ursachen_ids": [5406],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann gewinnbringende Untervermietung geförderter Wohnungen verhindern. Betrifft nur einen kleinen Teil des Bestands, trifft auch berechtigte Untervermietung und kann mit dem Mietrecht des Bundes kollidieren; kaum untersucht.",
+          "zitat": "Um den Missbrauch zu verhindern, setzen wir uns für ein generelles Verbot der Untervermietung von Sozialwohnungen ein.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=6",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11947,
+          "instrument": 11880,
+          "beschreibung": "Leerstand soll durch Förderung von Sanierungen und Umbauten wieder nutzbar werden.",
+          "ursachen_ids": [5407],
+          "zitat": "Leerstände machen wir durch Förderung von Sanierungen und Umbauten nutzbar, so entsteht neuer Wohnraum ohne zusätzlichen Flächenfraß.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=90",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11948,
+          "instrument": 11884,
+          "beschreibung": "Kommunale Wohnungsgesellschaften sollen mit Landesfördermitteln bezahlbare Wohnungen sanieren und Leerstände zurückbauen.",
+          "ursachen_ids": [5407],
+          "zitat": "Das werden wir ändern und dazu die 1:1 Kofinanzierung der Bundesmittel für den sozialen Wohnungsbau wiederbeleben und entsprechende Fördermittel für die Wohnungsbau- und Städtebauförderung zur Verfügung stellen. […] Auf diese Weise helfen wir, dass, neben anderen Anbietern von Wohnraum, die kommunalen Wohnungsgesellschaften bezahlbare Wohnungen sanieren, Leerstände zurückbauen und barrierereduzierten/-freien Wohnraum schaffen.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=190",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [5401, 5402, 5403, 5404, 5405, 5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11949,
+          "instrument": 11887,
+          "beschreibung": "Eigenbedarfskündigungen nur für Verwandte ersten Grades",
+          "ursachen_ids": [5401],
+          "zitat": "Eigenbedarfskündigungen müssen auf Verwandte ersten Grades beschränkt werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11950,
+          "beschreibung": "Generelles Umwandlungsverbot für Mietwohnungen",
+          "ursachen_ids": [5401],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ohne Umwandlung entfällt ein wichtiger Auslöser späterer Eigenbedarfskündigungen. Wie groß dieses Risiko ist, ist umstritten, und Eigentumserwerb wird erschwert. Ein Verbot ohne Ausnahmen greift stark ins Eigentum ein.",
+          "zitat": "Mietwohnungen müssen durch ein generelles Umwandlungsverbot geschützt werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=8",
+          "beleg_studie_url": "https://www.iwkoeln.de/studien/michael-voigtlaender-die-folgen-eines-umwandlungsverbots-fuer-den-wohnungsmarkt-in-deutschland.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11951,
+          "instrument": 11885,
+          "beschreibung": "Kommunales Vorkaufsrecht wieder einführen und stärken",
+          "ursachen_ids": [5401],
+          "zitat": "Wir wollen das kommunale Vorkaufsrecht wieder einführen und stärken.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11952,
+          "instrument": 11890,
+          "beschreibung": "Grundsteuer nicht auf Mietende umlegen",
+          "ursachen_ids": [5402],
+          "zitat": "Die Grundsteuer darf nicht mehr als Teil der Betriebskosten auf die Mieter*innen umgelegt werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11953,
+          "beschreibung": "Überzogene Heizkostenabrechnungen unter Strafe stellen",
+          "ursachen_ids": [5402],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bei Prüfungen waren rund zwei Drittel der eingereichten Heizkostenabrechnungen fehlerhaft oder unklar; Strafen könnten abschrecken. Vorsatz ist schwer nachzuweisen, und korrekt berechnete hohe Kosten bleiben.",
+          "zitat": "Immobilien und Energiekonzerne machen Extraprofite, indem sie überzogene Heizkostenrechnungen an ihre Mieter*innen schicken und hoffen, dass es niemand merkt. Das wollen wir unter Strafe stellen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=8",
+          "beleg_studie_url": "https://www.vzbv.de/pressemitteilungen/heizkosten-abrechnungen-zu-haeufig-fehlerhaft",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11954,
+          "beschreibung": "Fonds für unbürokratische Übernahme von Heizkosten für Mietende",
+          "ursachen_ids": [5402],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Hilft Haushalten, die Heizkosten oder Nachzahlungen nicht tragen können. Lindert nur die Folgen, Heizung und Dämmung bleiben gleich; Finanzierung und Abgrenzung zu Wohngeld und Grundsicherung sind zu klären.",
+          "zitat": "Wir wollen einen Fonds einrichten, aus dem unbürokratisch die Heizkosten übernommen werden können, wenn sich Mieter*innen keine warme Wohnung leisten können.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=8",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11955,
+          "beschreibung": "CO2-Preise im Wärmebereich ablehnen, weil Mietende ihre Heizung nicht wechseln können",
+          "ursachen_ids": [5402],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Entlastet Mietende von einem Kostenteil, den sie kaum beeinflussen können. Heizung und Dämmung bleiben unverändert, und der Anreiz zum Umbau sinkt. Der künftige CO2-Preis für Gebäude beruht auf EU-Recht.",
+          "zitat": "Mieter*innen können ihre Heizungen nicht wechseln, deshalb lehnen wir CO2-Preise im Wärmebereich ab.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=34",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11956,
+          "instrument": 11889,
+          "beschreibung": "Modernisierungsumlage abschaffen",
+          "ursachen_ids": [5404],
+          "zitat": "Wir wollen die Modernisierungsumlage abschaffen!",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11957,
+          "instrument": 11888,
+          "beschreibung": "Kaltmiete plus eingesparte Energiekosten bei Sanierung gleich lassen (warmmietenneutral, Drittelmodell)",
+          "ursachen_ids": [5404],
+          "zitat": "Die Summe aus der Kaltmiete und der durch die Sanierung tatsächlich eingesparten Energiekosten muss gleichbleiben.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=34",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11958,
+          "beschreibung": "Vermietende verpflichten, Fördermittel für Sanierungen zu nutzen und Vorteile an Mietende weiterzugeben",
+          "ursachen_ids": [5404],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Genutzte und weitergegebene Förderung senkt die umlegbaren Kosten; ohne Förderung steigt die Warmmiete meist. Der Vorteil fehlt dann beim Vermieter, was Sanierungen bremsen kann. Eine Pflicht ist aufwendig zu kontrollieren.",
+          "zitat": "Wir wollen Vermieter*innen dazu verpflichten, Fördermittel in Anspruch zu nehmen und die finanziellen Vorteile weiterzureichen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=34",
+          "beleg_studie_url": "https://ariadneprojekt.de/publikation/schweden-als-vorbild-zur-ueberwindung-des-vermieter-mieter-dilemmas-teil-warmmieten-oder-reform-der-modernisierungsumlage/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11959,
+          "beschreibung": "Mieterbeiräte in Immobilienunternehmen mit mehr als zehn Wohnungen",
+          "ursachen_ids": [5405],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eine gemeinsame Vertretung kann Mietende ermutigen, Rechte anzusprechen, und Wissen bündeln. Klagen und Ansprüche bleiben Sache der Einzelnen; die Wirkung ist kaum untersucht, die Pflicht träfe auch kleine Unternehmen.",
+          "zitat": "Um der Vereinzelung von Mieter*innen entgegenzuwirken, wollen wir Immobilienunternehmen mit mehr als zehn Wohnungen verpflichten, Mieterbeiräte einzurichten.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=9",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11960,
+          "instrument": 11895,
+          "beschreibung": "Vermietung möblierter Wohnungen streng regulieren",
+          "ursachen_ids": [5406],
+          "zitat": "Staffelmieten und Indexmietverträge wollen wir verbieten und die Vermietung möblierter Wohnungen streng regulieren.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11961,
+          "instrument": 11896,
+          "beschreibung": "Zweckentfremdung von Wohnraum verbieten",
+          "ursachen_ids": [5406, 5407],
+          "zitat": "Wir wollen Zweckentfremdung von Wohnraum verbieten",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11962,
+          "beschreibung": "Leerstandsabgabe von 10 Euro je Quadratmeter nach systematischer Erfassung",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "In Frankreich senkte eine Leerstandssteuer die Leerstandsquote um rund 13 %, vor allem bei langem Leerstand. In Orten ohne Nachfrage hilft sie kaum. Eine Zuständigkeit des Bundes ist zweifelhaft, eine Erfassung fehlt noch.",
+          "zitat": "Wohnungsleerstände müssen systematisch erfasst werden und dann mit einer Leerstandsabgabe von 10 Euro pro Quadratmeter belegt werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=9",
+          "beleg_studie_url": "https://ideas.repec.org/a/eee/pubeco/v185y2020ics0047272719301409.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11963,
+          "beschreibung": "Langfristig leere Wohnungen vorübergehend beschlagnahmen, instandsetzen und vermieten",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bringt lange leere Wohnungen direkt zurück in die Vermietung. Erfahrungen mit Treuhändern in Berlin zeigen wenige, langwierige Fälle. Der Eingriff ins Eigentum ist heikel, und zuständig sind vor allem die Länder.",
+          "zitat": "In Fällen von langfristigem Leerstand muss die Wohnung im Sinne der Allgemeinheit vorübergehend beschlagnahmt, auf Kosten der Eigentümer instandgesetzt und wieder vermietet werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=10",
+          "beleg_studie_url": "https://www.berliner-mieterverein.de/magazin/online/mm1020/durchgriff-mit-gebremstem-schaum-bei-berlins-geisterhaeusern-102019/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11964,
+          "beschreibung": "Besetzung von mindestens ein Jahr leerem Wohnraum führt zu dauerhaftem Wohnrecht",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Könnte Eigentümer drängen, Wohnungen nicht leer stehen zu lassen. Es hilft nur Besetzenden, nicht Suchenden allgemein, und ist kaum untersucht. Der dauerhafte Eingriff ins Eigentum stößt auf hohe verfassungsrechtliche Hürden.",
+          "zitat": "Die Besetzung von Wohnraum, der seit mindestens einem Jahr leer steht, muss zu einem dauerhaften Wohnrecht führen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=10",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11965,
+          "beschreibung": "Verbot von möbliertem Kurzzeitwohnen in allen Milieuschutzgebieten durchsetzen; für den Neubau Richtlinien gegen spätere möblierte Vermietung.",
+          "ursachen_ids": [5406],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt dort an, wo Wohnungen dem dauerhaften Mietmarkt entgehen; das BBSR sieht Verlagerungen in befristete Angebote. Das IW nennt andere Gründe. Gilt nur in Schutzgebieten und ist rechtlich noch umstritten.",
+          "zitat": "Wir werden in allen Berliner Milieuschutzgebieten ein Verbot von möbliertem Kurzzeitwohnen durchsetzen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=20",
+          "beleg_studie_url": "https://www.iwkoeln.de/studien/christian-oberst-michael-voigtlaender-mehr-moeblierte-wohnungen-aus-guten-gruenden.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11966,
+          "instrument": 11898,
+          "beschreibung": "Digitale Tools, damit Behörden illegale Ferienangebote leichter finden und unterbinden können.",
+          "ursachen_ids": [5406],
+          "zitat": "[…] illegale Angebote zu finden, zu unterbinden und die betreffenden Apartments den Berlinerinnen und Berlinern wieder als Wohnraum zur Verfügung zu stellen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11967,
+          "beschreibung": "Regulierung der Plattformen (etwa Airbnb) mit Datenzugang, Transparenzpflichten und Schnittstellen verbindlich regeln.",
+          "ursachen_ids": [5406],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Daten der Plattformen helfen, illegale Angebote zu finden; in San Francisco sank das Angebot mit Registrierungspflicht um 20 bis 27 %. Pflichten für Plattformen regeln vor allem EU und Bund, das Land hat wenig Spielraum.",
+          "zitat": "Regulierung bedeutet daher auch, Datenzugang, Transparenzpflichten und Schnittstellenanforderungen verbindlich zu regeln.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=255",
+          "beleg_studie_url": "https://econpapers.repec.org/RePEc:bla:reesec:v:53:y:2025:i:4:p:841-868",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11968,
+          "beschreibung": "Stromzählermethode gesetzlich verankern und mit Stromversorgern spekulative Leerstände aufdecken und ahnden.",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verbrauchsdaten können verdeckten Leerstand zeigen und Verfahren erst möglich machen. Geringer Verbrauch beweist Leerstand nicht, die Wirkung ist kaum untersucht, und die Datenweitergabe braucht eine sichere Rechtsgrundlage.",
+          "zitat": "Wir wollen die Stromzählermethode gesetzlich verankern und dazu mit Stromversorgern kooperieren, um spekulative Leerstände aufzudecken und zu ahnden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=21",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11969,
+          "instrument": 11881,
+          "beschreibung": "Leerstehende Häuser instand setzen lassen; Ersatzvornahme und Treuhänder vereinfachen.",
+          "ursachen_ids": [5407],
+          "zitat": "J ahrelang leerstehende Geisterhäuser müssen endlich instand gesetzt werden. Dafür wollen wir die Ersatzvornahme und die Einsetzung von Treuhändern vereinfachen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11970,
+          "beschreibung": "Berliner Linie abschaffen; Besetzungen von mindestens ein Jahr leer stehendem Wohnraum können zu dauerhaftem Wohnrecht führen.",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Könnte Eigentümer drängen, leere Wohnungen zu sozialen Mieten anzubieten. Es hilft vor allem Besetzenden und ist kaum untersucht. Wohnrechte regelt der Bund, und das Eigentumsrecht setzt enge Grenzen.",
+          "zitat": "Wir wollen die sogenannte Berliner Linie abschaffen und durch ein Leerstandsgesetz ersetzen. Besetzungen von seit mindestens einem Jahr leer stehendem Wohnraum sollen zu einem dauerhaften Wohnrecht führen, es sei denn, die Eigentümer*innen verpflichten sich verbindlich, in einem begrenzten Zeitraum den Wohnraum zu sozialverträglichen Mieten zur Verfügung zu stellen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=21",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11971,
+          "instrument": 11882,
+          "beschreibung": "Einführung eines Leerstandskatasters zur systematischen Erfassung von Leerstand.",
+          "ursachen_ids": [5407],
+          "zitat": "Außerdem wollen wir die Einführung eines Leerstandskatasters zur systematischen Bestandserfassung von Leerstand.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=49",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11972,
+          "instrument": 11883,
+          "beschreibung": "Baupolitik priorisiert Umnutzung von Büroflächen und Sanierung leer stehender Immobilien gegenüber Neubau.",
+          "ursachen_ids": [5407],
+          "zitat": "Wir werden eine Baupolitik umsetzen, die Aufstockung von Bestandsbauten, Umnutzung von Büroflächen und Sanierung leer stehender Immobilien gegenüber flächenintensivem Neubau priorisiert.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=49",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 27, 26) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 19,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11973,
+          "instrument": 11897,
+          "beschreibung": "Gesetz gegen die Zweckentfremdung von Wohnraum, das Kommunen mehr Handlungsspielraum gegen Spekulation gibt.",
+          "ursachen_ids": [5406, 5407],
+          "zitat": "Wir wollen: […] ein Gesetz, das die Zweckentfremdung von Wohnraum sanktioniert, um den Kommunen mehr Handlungsspielraum bei Spekulationen zu geben.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=85",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11974,
+          "instrument": 11884,
+          "beschreibung": "Neues Stadtumbauprogramm bis 2035 gegen Wohnungsleerstand, für Rückbau und Aufwertung im Bestand.",
+          "ursachen_ids": [5407],
+          "zitat": "Wir wollen: […] gegen den Leerstand die Auflage eines neuen Stadtumbauprogramms bis 2035 für den Rückbau und Aufwertung im Bestand finanzieren.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=85",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [5401, 5402, 5403, 5404, 5405, 5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11975,
+          "beschreibung": "Initiativen gegen die Umwandlung von Wohnungen in gewerbliche Ferienwohnungen und gegen Wohnungsleerstand unterstützen",
+          "ursachen_ids": [5406, 5407],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Regeln gegen Ferienwohnungen brachten in Berlin Wohnungen zurück auf den Mietmarkt. Zugesagt wird nur, Initiativen zu befürworten; zuständig sind die Länder, der Bund kann allenfalls unterstützen.",
+          "zitat": "In Bund, Ländern und Kommunen befürworten wir Initiativen zur strengeren Regulierung der Umwandlung von Wohnungen in gewerbliche Ferienwohnungen sowie gegen den Leerstand von Wohnraum.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=28",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.810987.de/durch_airbnb-vermietungen_steigen_in_berlin_die_mietpreise.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11976,
+          "instrument": 11894,
+          "beschreibung": "Gesetz gegen Mietwucher und gesetzliches Vorgehen gegen überhöhte Mieten bei möblierten Zimmern",
+          "ursachen_ids": [5405],
+          "zitat": "Wir werden uns für die Verabschiedung eines Gesetzes zur besseren Bekämpfung von Mietwucher stark machen und gesetzlich gegen stark überhöhte Mieten bei möblierten Zimmern vorgehen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11977,
+          "instrument": 11889,
+          "beschreibung": "Sanierungskosten sollen die Vermieter tragen",
+          "ursachen_ids": [5404],
+          "zitat": "Kosten für Sanierungen haben die Vermieter zu tragen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11978,
+          "instrument": 11891,
+          "beschreibung": "Belastungsmoratorium bei der Grundsteuer für Eigenheimbesitzer und Mieter",
+          "ursachen_ids": [5402],
+          "zitat": "Wir fordern ein Belastungsmoratorium für normale Eigenheimbesitzer und Mieter.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11979,
+          "instrument": 11898,
+          "beschreibung": "Umwandlung von Wohnungen in Ferienunterkünfte oder ähnliche Nutzungen wirksam unterbinden; Bezirksämter dafür personell umorganisieren",
+          "ursachen_ids": [5406],
+          "zitat": "Deshalb muss die Umwandlung von Wohnungen in Ferienunterkünfte oder vergleichbare Nutzungen wirksam unterbunden werden. Dafür sind die entsprechenden Personalressourcen in den Bezirksämtern entsprechend umzuorganisieren.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11980,
+          "instrument": 11882,
+          "beschreibung": "Leerstand erfassen und beheben, als Teil einer Housing-First-Strategie",
+          "ursachen_ids": [5407],
+          "zitat": "Die öffentliche Hand muss dazu alle Instrumente nutzen: Leerstand erfassen und beheben, Zweckentfremdung verhindern, Mietwucher bekämpfen und Belegungsrechte ausweiten.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11981,
+          "beschreibung": "Geschäftsmodelle, die Wohnraum dem regulären Markt entziehen, wirksam begrenzen",
+          "ursachen_ids": [5406],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Begrenzungen von Ferienvermietung brachten in Berlin Wohnungen zurück auf den Mietmarkt. Hier bleibt offen, welche Geschäftsmodelle gemeint sind und mit welchen Mitteln sie begrenzt werden sollen.",
+          "zitat": "Geschäftsmodelle, die Wohnraum verteuern, verknappen oder dem regulären Markt entziehen, müssen wirksam begrenzt werden.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=7",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.810987.de/durch_airbnb-vermietungen_steigen_in_berlin_die_mietpreise.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11982,
+          "instrument": 11883,
+          "beschreibung": "Gegen spekulativen Leerstand konsequenter vorgehen",
+          "ursachen_ids": [5407],
+          "zitat": "Auch gegen spekulativen Leerstand muss Berlin konsequenter vorgehen.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11983,
+          "instrument": 11897,
+          "beschreibung": "Umwandlung von Wohnraum in Ferienwohnungen deutlich begrenzen, besonders in touristisch geprägten Regionen.",
+          "ursachen_ids": [5406],
+          "zitat": "Die Umwandlung von Wohnraum in Ferienwohnungen wollen wir deutlich begrenzen, insbesondere in touristisch geprägten Regionen Mecklenburg-Vorpommerns, damit Wohnen wieder bezahlbar wird.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11984,
+          "beschreibung": "Kommunale und gemeinnützige Wohnungsunternehmen finanziell stärken, damit Wohnraum erhalten und Leerstand verringert wird.",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Entlastete Unternehmen können leere Wohnungen eher sanieren und vermieten. Die Hilfe ist nicht an den Abbau von Leerstand gebunden, erreicht private Eigentümer nicht und kostet Landesmittel; Wirkungsstudien fehlen.",
+          "zitat": "Stärkung kommunaler und gemeinnütziger Wohnungsgesellschaften sowie Wohnungsgenossenschaften durch gezielte finanzielle Entlastung, vereinfachte Vorschriften und zinsvergünstigte Kredite, um bezahlbaren Wohnraum zu schaffen, zu erhalten und Leerstand entgegenzuwirken.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=21",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5406, 5407],
+      "massnahmen": [
+        {
+          "id": 11985,
+          "instrument": 11880,
+          "beschreibung": "Förderung kombinierter Wohn-Arbeits-Projekte und Genossenschaften mit Wohnraum und Atelier in Leerstand im ländlichen Raum",
+          "ursachen_ids": [5407],
+          "zitat": "Sachsen-Anhalt hat eine Ressource, die Städte wie Berlin und München nicht mehr haben: bezahlbaren Leerstand. Daher möchten wir kombinierte Wohn-Arbeits-Projekte fördern, sowie Genossenschaften, die Wohnraum und Atelier unter einem Dach anbieten.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=89",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11986,
+          "beschreibung": "Kommunale Vorkaufsrechte gegen Leerstand und Spekulation konsequent nutzen",
+          "ursachen_ids": [5407],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kommunen können leere Häuser beim Verkauf übernehmen und wieder nutzen. Das Recht besteht bereits, greift nur im Verkaufsfall und ist teuer; ob es genutzt wird, entscheiden die Kommunen.",
+          "zitat": "Das BSW setzt auf eine ganzheitliche Gemeindeentwicklung und die Stärkung lokaler Handlungsfähigkeit, etwa durch die konsequente Nutzung kommunaler Vorkaufsrechte gegen Leerstand und Spekulation.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=34",
+          "beleg_studie_url": "https://www.bundestag.de/dokumente/textarchiv/2022/kw19-pa-anhoerung-bauausschuss-889680",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
 }
