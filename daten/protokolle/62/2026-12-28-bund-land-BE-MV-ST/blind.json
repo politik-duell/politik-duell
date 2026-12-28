@@ -1,0 +1,2048 @@
+{
+  "pruefsumme": "65e3bb05d6ae6ccc2a3705db3e0e4d24fd609e5eb87c4c99d3bef47f4e4b8df8",
+  "thema": {
+    "id": 62,
+    "name": "Geburt, Kinderarzt, Notfall und Apotheke",
+    "ziel": "Familien und Kranke bekommen rund um Geburt, Kindergesundheit, Notfall und Medikamente rechtzeitig die passende Hilfe in erreichbarer Nähe."
+  },
+  "ursachen": [
+    {
+      "id": 6201,
+      "beschreibung": "Hebammen können die Nachfrage nicht decken (Bayern 2016: 71 % bekamen mehr Wochenbett-Anfragen als annehmbar). Belastung und geringes Einkommen drängen viele zum Kürzertreten.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6202,
+      "beschreibung": "Geburtsabteilungen werden aufgegeben, eher bei wenigen Geburten, ohne Kinderklinik und in dünn besiedelten Gebieten. Kliniken mit Entbindungen: 1991 1.186, 2024 578.",
+      "ebene": "land"
+    },
+    {
+      "id": 6203,
+      "beschreibung": "2025 gab es mehr Kinderärzte (1 je 1.603 unter 18), doch die Kapazität wächst nicht im selben Maß: mehr Arbeit, womöglich mehr Teilzeit. 30 % sind ab 60; regional ungleich verteilt.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6204,
+      "beschreibung": "Weniger dringende Fälle landen in der Notaufnahme, weil die Praxis (vermutlich) zu ist, Akuttermine fehlen oder sie dorthin verweist. Das trägt zur Überfüllung bei.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6205,
+      "beschreibung": "Der Rettungsdienst wird zunehmend bei wenig dringenden Beschwerden gerufen. Das verringert die Verfügbarkeit von Rettungswagen für zeitkritische Notfälle.",
+      "ebene": "land"
+    },
+    {
+      "id": 6206,
+      "beschreibung": "Apotheken geben auf (2021: 18.461, 2024: 17.041): Bei niedrigem Umsatz und starker Konkurrenz, auch durch Versand, trägt sich der Betrieb schwer; Nachfolge und Nachwuchs fehlen.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6201
+      ],
+      "text": "Zu 1: Hebammenvergütung, Haftung, Ausbildung, Arbeitsbedingungen, Vermittlung von Vor- und Nachsorge. Nicht dazu: Erhalt von Kreißsälen (2). Allgemeine Zusagen für Gesundheitsberufe ohne Nennung der Hebammen: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6202
+      ],
+      "text": "Zu 2: Erhalt, Planung, Finanzierung oder Bündelung der Geburtshilfe, Erreichbarkeit von Kreißsälen. Allgemeine Klinikzusagen (Standorte, Fallpauschalen) ohne Bezug zur Geburtshilfe gehören zum Krankenhaus-Thema, hier nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6203
+      ],
+      "text": "Zu 3: Sitze, Honorar, Ausbildung und Entlastung für Kinder- und Jugendmedizin in Praxen. Nicht dazu: Kinderklinikbetten, Kinderarzneien. Allgemeine Zusagen zu Arztterminen oder Landärzten ohne Kinderärzte: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6204,
+        6205
+      ],
+      "text": "Zu 4: Akutversorgung außerhalb der Klinik, Notaufnahme, Notfallzentren, Bereitschaftsdienst. Zu 5: Rettungsdienst, Leitstellen, Notruf, Transport. Eine Notfallreform zählt für 4 und 5 nur, wenn sie beide Bereiche nennt. Gebühren zählen nur für den genannten Bereich."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6205
+      ],
+      "text": "Zu 5 gehören auch Wachen, Fahrzeuge, Hilfsfristen und Gemeindenotfallsanitäter. Nicht dazu: Katastrophenschutz, Feuerwehr, Gewalt gegen Einsatzkräfte."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6206
+      ],
+      "text": "Zu 6: Apothekenhonorar, Versandhandel, Gründungs- und Betriebsregeln, Nachwuchs, Nachfolge, Versorgung ohne Apotheke vor Ort. Nicht dazu: Lieferengpässe und Arzneimittelpreise der Hersteller (Krankenhaus und Medikamente, Krankenkasse)."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Sich auf Bundesebene dafür einsetzen, dass die Krankenhausreform nicht zu Schließungen notwendiger Standorte führt.",
+      "zitat": "Wir werden uns dafür einsetzen, dass das Land [Land] seinen Beitrag auf Bundesebene dafür leistet, dass die Krankenhausreform zu einer Verbesserung der örtlichen Gesundheitsversorgung führt und nicht zu planlosen und politisch motivierten Krankhausschließungen notwendiger Standorte, um Finanzierungslöcher zu stopfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "aebc7a8d7619fa6e"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser mit 250 Millionen Euro aus dem Bundes-Sondervermögen stärken",
+      "zitat": "Aus dem Sondervermögen für Infrastruktur - und Klimaneutralität des Bundes stärken wir die Krankenhäuser in [Land] mit insgesamt 250 Millionen Euro.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "88b97160e78eef03"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Rettungsdienste mit modernem Equipment, ausreichend Personal und regelmäßiger Schulung stärken.",
+      "zitat": "Wir stärken Hilfswerk und Rettungsdienste mit modernem Equipment, ausreichend Personal und regelmäßiger Schulung",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "f7d2c70755c3a3cb"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "bund",
+      "beschreibung": "Krankenhausversorgung: spezialisierte Angebote vorhalten, Kostenentwicklung bremsen, Ärzte und Pflegekräfte entlasten.",
+      "zitat": "In der Krankenhausversorgung wollen wir spezialisierte und damit bessere Angebote vorhalten, die Kostenentwicklung bremsen und zugleich Ärzte und Pflegekräfte entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "d8e9993addfc87b0"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Tariftreuegesetz für alle Beschäftigten von Krankenhäusern.",
+      "zitat": "[Partei] fordert ein Tariftreuegesetz für Krankenhäuser in [Land], das für alle am Krankenhaus Beschäftigten gilt, unabhängig von Beschäftigungsform oder Ausgliederung in Tochterunternehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "dea36aa8ad863981"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Ärztliche Leistungen nicht mehr ohne Vergütungsanspruch erbringen lassen (Budgetierung beenden)",
+      "zitat": "Die Rationierung ärztlicher Leistungen durch den Zwang, Behandlungen ohne Vergütungsanspruch zu erbringen, muss beendet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203,
+        6204
+      ],
+      "pruefsumme": "af24e44711110489"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Kommunale Versorgungszentren fördern, die ambulante Versorgung auch mit notfallmedizinischen Behandlungen verbinden",
+      "zitat": "Wir wollen kommunale Versorgungszentren als Rückgrat der wohnortnahen Gesundheitsversorgung fördern! Sie sollen zentrale Anlaufstelle für Patient*innen sein und die ambulante Versorgung mit akutstationären, notfallmedizinischen […] Behandlungen verbinden.",
+      "ursachen_ids": [
+        6204
+      ],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "53b821a035231a9a"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Masterplan Boden- und Luftrettung mit flächendeckendem Telenotarzt, Gemeindenotfallsanitätern und moderner Leitstellentechnik.",
+      "zitat": "Wir schaffen eine Notfallversorgung, die schnell, intelligent und verlässlich ist. Ein Masterplan für Boden- und Luftrettung, der flächendeckende Einsatz des Telenotarztes, Gemeindenotfallsanitäter und moderne Leitstellentechnik gehören dazu.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "1711757185868cff"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Versorgungslücken im ländlichen Raum durch Beleghebammen schließen, mit besserer Vergütung.",
+      "zitat": "Wir wollen Versorgungslücken im ländlichen Raum durch Beleghebammen schließen. Dafür müssen die Rahmenbedingungen für Beleghebammen deutlich verbessert werden, etwa durch eine angemessene Vergütung.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "3b11502d00024322"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Geburtskliniken und Hebammen-geführte Kreißsäle wohnortnah zur Verfügung stellen.",
+      "zitat": "Geburtskliniken und Hebammen-geführte Kreißsäle dürfen nicht in unerreichbarer Ferne liegen, sondern müssen wohnortnah zur Verfügung stehen.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "b578c072956cf3cd"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "bund",
+      "beschreibung": "Betriebskosten der Krankenhäuser vollständig von den Krankenkassen finanzieren, Fallpauschalen abschaffen",
+      "zitat": "Wir wollen, dass die notwendigen Betriebskosten der Krankenhäuser von den Krankenkassen vollständig finanziert werden. Die Fallpauschalen müssen vollständig abgeschafft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "2d197850db25a146"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Zukunftsprogramm Geburtshilfe für eine möglichst wohnortnahe Entbindung mit Vor- und Nachsorge",
+      "zitat": "Mit dem Aufbau eines „Zukunftsprogramms Geburtshilfe“ wollen wir eine möglichst wohnortnahe Entbindung inklusive Vor- und Nachsorge ermöglichen.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "929dc5c07e2f8b4c"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Runder Tisch Rettungsdienst, damit Hilfesuchende an die geeignete Stelle gelangen.",
+      "zitat": "Mit einem Runden Tisch „Rettungsdienst“ werden wir die unterschiedlichen Akteur*innen mit der Gesundheitsversorgung verzahnen, damit jede*r Hilfesuchende an die geeignete Stelle […] gelangt und dort die passende Hilfe bekommt.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "1a9fd3438004ac36"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Gemeinsame Leitstelle für den privatrechtlich organisierten Krankentransport schaffen und an die Leitstelle der Feuerwehr anbinden.",
+      "zitat": "Ergänzend wollen wir eine gemeinsame Leitstelle für den privatrechtlich organisierten Krankentransport und eine leistungsfähige Schnittstelle zur integrierten Leitstelle der [Land] Feuerwehr schaffen, um die Steuerung von Einsätzen insgesamt effizienter zu gestalten.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "3cac952e05b34cf6"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "bund",
+      "beschreibung": "Versorgungsbezirke für Arztsitze kleiner bemessen, von Ländern und Kommunen festlegen",
+      "zitat": "Die Versorgungsbezirke müssen kleiner bemessen und von Ländern und Kommunen bestimmt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "774dbff48fe85fe3"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Bestehende Geburtsstationen sollen gesichert werden, sofern die medizinische Qualität gewährleistet ist",
+      "zitat": "Bestehende Geburtsstationen werden gesichert, sofern die medizinische Qualität gewährleistet ist.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "c4974fa21b6cfd46"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Psychosozialen Arbeitsplatz der Leitstelle der [Land] Feuerwehr verstetigen",
+      "zitat": "Zudem verstetigen wir das Sozialmedizinische Akutteam der [Land] Feuerwehr […] den psychosozialen Arbeitsplatz der Leitstelle der [Land] Feuerwehr als Teil der Gefahrenabwehr.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "1f2eeec31500de31"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Personelle Ausstattung in Kreißsälen verbessern.",
+      "zitat": "Wir wollen die personelle Ausstattung in Kreißsälen verbessern und so die Arbeitsbedingungen für Hebammen attraktiver machen.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "ef3c5c035ce5feb8"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "bund",
+      "beschreibung": "Bundeseinheitliche Personalausstattung für alle Beschäftigtengruppen im Gesundheitswesen einführen.",
+      "zitat": "Wir wollen zudem dafür sorgen, dass die bedarfsgerechte Personalausstattung bundeseinheitlich für alle Beschäftigtengruppen im Gesundheitswesen eingeführt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6201,
+        6203
+      ],
+      "pruefsumme": "4d87bcb5a3f12cad"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "bund",
+      "beschreibung": "Modellprojekte für Stadtteilgesundheitszentren und Polikliniken",
+      "zitat": "Wir unterstützen Modellprojekte für neue Versorgungsformen wie die bestehenden und entstehenden Stadtteilgesundheitszentren und Polikliniken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6204
+      ],
+      "pruefsumme": "c569ad324cf63cd3"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "KV-Notdienstpraxis pro Bezirk zur Entlastung der Krankenhaus-Rettungsstellen",
+      "zitat": "[Partei] setzt sich für die Schaffung einer KV-Notdienstpraxis pro Bezirk ein, um eine angemessene ambulante Versorgung für akute aber nicht potentiell lebensbedrohliche Erkrankungsfälle zu gewährleisten und damit gleichzeitig die Rettungsstellen der Krankenhäuser zu entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "e0a4acbe09d804e8"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Neuordnung der Krankenhausfinanzierung am tatsächlichen Patientenbedarf (Grenzfall: allgemeine Klinikzusage).",
+      "zitat": "Wir werden uns daher für eine Neuordnung der Krankenhausfinanzierung einsetzen, die sich am tatsächlichen medizinischen Patientenbedarf orientiert",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "ea69f07a6e8c5c97"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Bundesreform der Notfallversorgung, die den Rettungsdienst nicht mehr nur als Transportleistung vergütet.",
+      "zitat": "Die bisher verschleppte Reform der Notfallversorgung auf Bundesebene muss kommen und dafür Sorge tragen, dass der Rettungsdienst nicht mehr nur als Transportleistung verstanden und vergütet wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "9a80e485425ac3af"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Mehr Medizinstudienplätze und Ausbildungsplätze für Psychotherapeuten schaffen.",
+      "zitat": "Wir wollen mehr Medizinstudienplätze und Ausbildungsplätze für Psychotherapeuten schaffen, mehr Pflegepersonal ausbilden und eine bessere Bezahlung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "edc1cd982257b11d"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Hebammenmangel in der Geburtshilfe angehen (bessere Arbeitsbedingungen, Betreuungsschlüssel) und das Land übernimmt die Versicherung geburtshilflich tätiger Hebammen.",
+      "zitat": "In der Geburtshilfe wollen wir den stationären und ambulanten Mangel an Hebammen angehen, u. a. mit besseren Arbeitsbedingungen in den Krankenhäusern und einem festgelegten Betreuungsschlüssel. Hierbei übernimmt das Land zum Beispiel auch die Versicherung der Hebammen, die geburtshilflich tätig sind",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "766720c3bac70a16"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Apotheken vor Ort stärken als Anlaufstellen für Therapiebegleitung und Arzneimittelversorgung.",
+      "zitat": "Wir stärken Apotheken vor Ort als wichtige Anlaufstellen für Prävention, Therapiebegleitung und eine sichere Arzneimittelversorgung.",
+      "ursachen_ids": [
+        6206
+      ],
+      "pruefsumme": "19187fe2aa653180"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Dezentrale Leitstellen mit kurzen Entscheidungswegen und regionaler Expertise (Bestand, keine Zentralisierung).",
+      "zitat": "Dezentrale Leitstellen mit kurzen Entscheidungswegen und regionaler Expertise sind essentiell",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "a5e36e433e1ca773"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Einsatz für Ausnahmen von starren Fallzahl-Vorgaben, damit Frühgeborenen- und Geburtshilfe in der Fläche erhalten bleiben.",
+      "zitat": "Wir werden uns auf allen politischen Ebenen für eine Ausnahmeregelung einsetzen, die regionalen Besonderheiten Rechnung trägt.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "425d07769e403a55"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Hebammengeführte Kreißsäle sollen gezielt ausgebaut werden",
+      "zitat": "Hebammengeführte Kreißsäle werden gezielt ausgebaut.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "d7e3e64481dad503"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Gleiche fachliche und sprachliche Qualifikation für ausländisches medizinisches Personal wie in Deutschland",
+      "zitat": "Sowohl die fachliche als auch sprachliche Qualifikation (Niveau C1) müssen uneingeschränkt dem deutschen Standard genügen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "f64dc214190d4f8c"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Hebammengeführte Kreißsäle in Kliniken zur Regel machen.",
+      "zitat": "Ergänzend sollen hebammengeführte Kreißsäle in Kliniken zur Regel werden.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "ab47b63b34c4d1cc"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Aufsuchende Angebote für Eltern und Kind vor, um und nach der Geburt stärken.",
+      "zitat": "Weil die ersten Lebensmonate dabei die Weichen entscheidend stellen, werden wir Eltern hier gezielt Hilfe zukommen lassen, indem wir aufsuchende und unterstützende Angebote für Eltern und Kind vor, um und nach der Geburt stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "ffa1987ae911ee86"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Verteilung der niedergelassenen Ärzt*innen besser organisieren (allgemein, ohne Bezug zu Kinderärzten)",
+      "zitat": "Die Verteilung von niedergelassenen Ärzt*innen muss besser organisiert und enger mit der Krankenhausplanung der Länder verknüpft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "108c1ed192615e1d"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Rund um die Uhr erreichbares Pflegenotfall-Telefon einführen, um unnötige Notfalleinsätze zu vermeiden.",
+      "zitat": "Wir werden ein Pflegenotfall-Telefon einführen, das rund um die Uhr erreichbar ist und bei akuten Pflegeproblemen schnelle Hilfe bietet. […] Ziel ist es, akute Belastungssituationen im häuslichen Umfeld frühzeitig zu lösen und unnötige Notfalleinsätze zu vermeiden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "dc2ad558426ff642"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Kinderrelevante Krankenhausleistungen separat kalkulieren",
+      "zitat": "Regionale Besonderheiten fließen in die Planung ein, kinderrelevante Leistungen werden separat kalkuliert, und die Finanzierung der Krankenhäuser orientiert sich am tatsächlichen Bedarf.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "789ba2937f5708f1"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Versandhandel mit rezeptpflichtigen Medikamenten nicht mehr zulassen",
+      "zitat": "Den Versandhandel mit rezeptpflichtigen Medikamenten lassen wir nicht mehr zu, da er zu Wettbewerbsverzerrungen beiträgt.",
+      "ursachen_ids": [
+        6206
+      ],
+      "pruefsumme": "aedcf7c6cfc8e86d"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Krankenhausinvestitionen des Landes auf bedarfsgerechtes Niveau steigern (allgemeine Klinikzusage).",
+      "zitat": "Wir werden die vom jetzigen [Land] verursachten Kürzungen nicht nur zurücknehmen, sondern die Krankenhausinvestitionen auf ein bedarfsgerechtes Niveau steigern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "055e9911278e0bd7"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Wohnortnahe, ausreichende Versorgung der Geburtshilfe ermöglichen",
+      "zitat": "Für eine geschlechtergerechte Gesundheitsversorgung wollen wir: eine wohnortnahe, ausreichende Versorgung der Geburtshilfe […] ermöglichen.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "db033596c069a5f4"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Einheitliches Notrufsystem auf allen U-Bahn-Linien",
+      "zitat": "Gemeinsame Sicherheits- und Sauberkeitsstreifen auf allen U-Bahn-Linien und ein einheitliches Notrufsystem.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "8cf16c18d1ad3c85"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Primärarztsystem in der ambulanten Versorgung: Haus- und Kinderärzte als erste Anlaufstelle.",
+      "zitat": "In der ambulanten Versorgung setzen wir uns für ein Primärarztsystem ein: Haus- und Kinderärzte sollten die erste Anlaufstelle für Patientinnen und Patienten sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "bc1a85134a0cd357"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Krankenhausstandorte zu profilierten Zentren mit wohnortnaher Grund- und Notfallversorgung entwickeln.",
+      "zitat": "Bis 2030 entwickeln wir die Krankenhausstandorte zu klar profilierten Zentren innerhalb regionaler Versorgungsnetzwerke. Spezialisierung und Qualität gehen Hand in Hand mit wohnortnaher Grund- und Notfallversorgung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "0b250d6e71f3056d"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "bund",
+      "beschreibung": "Geburtshilfe und Versorgung von Kindern und Jugendlichen zukunftsfest umgestalten.",
+      "zitat": "Geburtshilfe und medizinische Versorgung von Kindern und Jugendlichen gestalten wir zukunftsfest um.",
+      "ursachen_ids": [
+        6202
+      ],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "31471c643152d7a5"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Aus- und Weiterbildungen in der Geburtshilfe stärken, Ausstattung der Geburtshilfeeinrichtungen verbessern",
+      "zitat": "Wir werden uns für Aus- und Weiterbildungen sowie eine bessere Ausstattung der Geburtshilfeeinrichtungen stark machen.",
+      "ursachen_ids": [
+        6201
+      ],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "b9b2bf3a18f82bcd"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Investitionsstau bei Krankenhäusern beenden; das Land soll seiner gesetzlichen Pflicht zur Investitionsfinanzierung nachkommen.",
+      "zitat": "Der Investitionsstau von mehreren hundert Millionen Euro muss beendet werden – das Land [Land] muss seiner gesetzlichen Pflicht zur Investitionsfinanzierung nachkommen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "c94c93689ddb1f85"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Spezialisierung der stationären Versorgung und Stärkung maximalversorgender Krankenhäuser (Grenzfall: allgemeine Klinikzusage).",
+      "zitat": "Deshalb setzen wir uns für die Stärkung der maximalversorgenden Krankenhäuser und die Spezialisierung der stationären Versorgung ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "6835394f0b3a6231"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Luftrettung um einen weiteren Rettungshubschrauber in Westmecklenburg verstärken",
+      "zitat": "Die Luftrettung wird um einen weiteren Rettungshubschrauber in Westmecklenburg verstärkt, um überall im Land gute und schnelle Hilfe zu gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "cd2ecce85b0506ad"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Landesweite Ersthelfer-App zur Einbindung registrierter Ersthelfer in die Rettungskette",
+      "zitat": "Mit der Einführung und Finanzierung einer landesweiten Ersthelfer-App nach dem Vorbild von LandIRetter in Kooperation mit Nachbarbundesländern ermöglichen wir die rechtssichere Einbindung von ausgebildeten und registrierten Ersthelfern in die Rettungskette.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "4a0ae139592ae262"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Landesrettungsdienstgesetz novellieren: Weiterleitung nicht dringlicher Fälle an Bereitschaftsdienst, Akutpflege und Notfall-Krankentransporter",
+      "zitat": "Auf Grundlage der geplanten Bundesreform werden wir das Landesrettungsdienstgesetz und dazugehörige Rechtsverordnungen novellieren, unter anderem mit der Flexibilisierung der Hilfsfristen bei nicht-dringlichen Fällen, der Schaffung von Rechtssicherheit für Weiterleitungen an den ärztlichen Bereitschaftsdienst oder die Akutpflege […] sowie dem Einsatz von Notfall-Krankentransportern bei nicht-dringlichen Fällen.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "92f8c29607daae0c"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "bund",
+      "beschreibung": "Ausbau hebammengeleiteter Kreißsäle",
+      "zitat": "Wir setzen uns für den Ausbau der hebammengeleiteten Kreißsäle ein.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "676cf21461932a7c"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Fallpauschalen im Krankenhaus abschaffen und Budgetvereinbarungen auf Landesebene zurückbringen",
+      "zitat": "Notwendig ist die vollständige Abschaffung der Fallpauschalen und mittelfristig die Rückkehr zu individuellen Budgetvereinbarungen zwischen den Krankenhäusern und den Spitzenverbänden der GKV auf Landesebene.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "4b14373329618d90"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Neue Kinderklinik gemeinsam mit der Charité errichten",
+      "zitat": "Wir werden gemeinsam mit der Charité [Land] eine neue hochmoderne, barrierefreie und digitale Kinderklinik errichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "5dbab6972c2a6db3"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Temporäre Rettungsstandorte in Tourismusregionen ermöglichen",
+      "zitat": "Auf Grundlage der geplanten Bundesreform werden wir das Landesrettungsdienstgesetz und dazugehörige Rechtsverordnungen novellieren, unter anderem mit […] der Ermöglichung temporärer Rettungsstandorte in Tourismusregionen […].",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "ae65fc1e71ab21d6"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Rettungsdienst modernisieren und die Notfallversorgung bedarfsgerechter und vernetzter gestalten.",
+      "zitat": "Wir wollen den Rettungsdienst modernisieren und die Notfallversorgungsstrukturen bedarfsgerechter und vernetzter gestalten.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "de54acbbe31c2725"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Geburtshilfestationen über individuelle Budget-Vereinbarungen flächendeckend absichern.",
+      "zitat": "Regionale Grundversorgung, Notaufnahmen und Geburtshilfestationen werden wir daher durch individuelle Budget-Vereinbarungen flächendeckend absichern.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "82e3bcbda50a5bcd"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Runder Tisch Geburtshilfe initiieren",
+      "zitat": "Um die Bedingungen für eine gesunde Geburt grundsätzlich zu stärken, wollen wir einen Runden Tisch Geburtshilfe initiieren.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "389f2676b195b9a4"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "bund",
+      "beschreibung": "Frühe Hilfen ausbauen und Zugang zu Familienhebammen oder Familienpatenschaften erleichtern.",
+      "zitat": "Mehr Eltern- und Familienbildung. Wir bauen Beratungsangebote und Frühe Hilfen für Familien aus. Dafür stärken wir den Fonds Frühe Hilfen und setzen uns für eine bessere Vernetzung bestehender Strukturen ein. So erleichtern wir Familien, die auf Unterstützung angewiesen sind, den Zugang zu Familienhebammen oder ehrenamtlichen Familienpatenschaften.",
+      "ursachen_ids": [
+        6201
+      ],
+      "pruefsumme": "a259c16a797d34f8"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Erhöhung der Investitionskostenzuschüsse für Krankenhäuser",
+      "zitat": "Die unzureichenden Investitionskostenzuschüsse müssen dem tatsächlichen Bedarf angepasst und deutlich erhöht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "52ad038673e122ad"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Flächendeckende Klinikkapazitäten für stationäre und ambulante Betreuung, besonders für Säuglinge und Kleinkinder",
+      "zitat": "Wir fordern flächendeckende Klinikkapazitäten für die stationäre und ambulante Betreuung insbesondere für Säuglinge und Kleinkinder.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "a43150c0a3c5da4e"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Breite Safety Lanes für Einsatzfahrzeuge und weniger Staus, damit Rettungsdienste schneller am Einsatzort sind.",
+      "zitat": "Breite Safety Lanes für Einsatzfahrzeuge und weniger Staus sorgen dafür, dass Feuerwehr, Polizei und Rettungsdienste schneller am Einsatzort sind.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "42baa5770e800289"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Finanzierung von Kranken- und Patient:innentransporten unbürokratisch regeln.",
+      "zitat": "Dazu gehören auch eine bedarfsgerechte Organisation und eine unbürokratische Finanzierung von Kranken- und Patient:innentransporten, damit notwendige Behandlungen nicht an finanziellen Hürden scheitern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "825dd8d71262e450"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "bund",
+      "beschreibung": "Kommunen sollen Rettungsdienst und andere übertragene Aufgaben vollständig von Bund und Ländern finanziert bekommen",
+      "zitat": "An die Kommunen übertragene Aufgaben wie die Bereitstellung von Rettungsdiensten, die Unterbringung und Integration von Geflüchteten oder beispielsweise die Jugendsozialarbeit müssen vollständig von Bund und Ländern übernommen werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "9577b65750e3e244"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Pflegenotrufnummer einführen oder an eine bundesweit einheitliche Rufnummer anschließen",
+      "zitat": "Ergänzend wollen wir eine Pflegenotrufnummer einführen oder an eine bundesweit einheitliche Rufnummer anschließen, um schnelle Hilfe im Notfall zu gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "6aed7bc290647fcd"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Telenotarzt-Konzept, das im Süden erprobt wird, landesweit etablieren.",
+      "zitat": "Das im Süden des Landes in Erprobung befindliche Konzept des Telenotarztes konnte bereits seinen Nutzen unter Beweis stellen. […] Wir befürworten daher ausdrücklich die landesweite Etablierung des Projektes.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "99e3772dd39db5c6"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Pilotprojekt Amtshebamme nach Bremer Vorbild, um die Hebammenversorgung in der Geburtshilfe zu verbessern",
+      "zitat": "Um die Versorgung und Betreuung von Schwangeren und jungen Familien in [Land] weiter zu stärken, wollen wir ein Pilotprojekt zur Schaffung einer Amtshebamme nach dem Vorbild [Land] auf den Weg bringen, wodurch die Hebammenversorgung in der Geburtshilfe […] verbessert und die Personalgewinnung unterstützt werden soll.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "b38c33f2d02c2746"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Eltern-Kind-Zentrum in [Land]: Zusammenarbeit der zwei großen Kliniken für Neugeborene und Mütter",
+      "zitat": "In [Land]´s größter und geburtenstärkster Stadt […] die Versorgung von Neugeborenen und Müttern auf komplett neue Füße, indem die Umsetzung eines wegweisenden Konzepts zur Zusammenarbeit der beiden großen Kliniken in [Land] in einem Eltern - Kind - Zentrum (ELKI) ermöglicht wird.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "be4c6a24bdea9b9b"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Flächendeckend digitale Notrufsäulen und einen stillen Notruf im Nahverkehr einführen.",
+      "zitat": "Wir setzen dabei vor allem auf mehr sichtbares Sicherheits- und Servicepersonal, mehr Videoüberwachung sowie den flächendeckenden Ausbau von digitalen Notrufsäulen und der Möglichkeit eines stillen Notrufs.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "52b627d4e45ae63e"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Schwerpunkt auf Haus- und Kinderärzte legen und die Ausbildungs- und Weiterbildungskapazitäten ausbauen.",
+      "zitat": "Bei den ärztlichen Berufen wollen wir den Schwerpunkt auf die Haus- und Kinderärztinnen und -ärzte legen und den Ausbau der Ausbildungs- und Weiterbildungskapazitäten vorantreiben sowie die Budgets für Hausärztinnen und -ärzte abschaffen. Denn wir brauchen nicht nur mehr Pflegekräfte, sondern auch mehr Haus- und Kinderärztinnen und -ärzte.",
+      "ursachen_ids": [
+        6203
+      ],
+      "pruefsumme": "f65eced0cfe0b394"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Regionale Gesundheitszentren und Hebammenzentren fördern.",
+      "zitat": "Wir wollen: […] Regionale Gesundheitszentren und Hebammenzentren fördern.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "fcf364eedfb9474a"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Befugnisse der Heilberufe, darunter Notfallsanitäter, ausweiten, damit sie stärker eigenverantwortlich behandeln.",
+      "zitat": "Wir wollen die Befugnisse der Heilberufe ausweiten und eine flächendeckende Versorgung gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "69bd2fccbb75c80e"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Anzahl der Leitstellen auf maximal drei bis vier landesweite Leitstellen verringern.",
+      "zitat": "Dafür werden wir uns dafür einsetzen, dass nicht mehr in (fast) jedem Landkreis eine Leitstelle betrieben wird, sondern maximal 3-4 Leitstellen, welche die Regionen des Landes abdecken und in Krisenfällen unterstützen.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "ffffeac74db48f60"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser mit den Mitteln der Krankenhausreform und des Transformationsfonds modernisieren.",
+      "zitat": "Daher werden wir alle Möglichkeiten bestmöglich nutzen, die uns die Krankenhausreformpläne des Bundes und der damit zusammenhängende Transformationsfonds bieten, um [Land] Krankenhäuser moderner, besser und digitaler aufzustellen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "2dacfb54289e8a58"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "bund",
+      "beschreibung": "Krankenhäuser, die private Betreiber aufgeben, in die öffentliche Hand überführen",
+      "zitat": "Wir wollen Krankenhäuser, die von privaten Betreibern aufgegeben werden, in die öffentliche Hand überführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "43da7b7a721ae653"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "land",
+      "beschreibung": "Freiwillige mobile Ersthelfer (First Responder) in das Notrufsystem aufnehmen",
+      "zitat": "Wir werden deshalb mobile Ersthelfer (First Responder) flankierend zum Rettungsdienst auf freiwilliger Basis in das Notrufsystem aufnehmen.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "2cd19f3f8a88e417"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Sicherung und Stärkung der wohnortnahen medizinischen Versorgung, besonders in ländlichen Regionen",
+      "zitat": "Sicherung und Stärkung der wohnortnahen medizinischen Versorgung, insbesondere in ländlichen Regionen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "ec215568f73cdb9b"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Die Kompetenzen von Notfallsanitätern gezielt erweitern.",
+      "zitat": "Die Kompetenzen von Notfallsanitätern sind gezielt zu erweitern.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "37e1212a306e37e5"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "bund",
+      "beschreibung": "Finanzierung der Apotheken reformieren, Telepharmazie und niedrigschwellige Impfangebote stärken",
+      "zitat": "Die Finanzierung der Apotheken wollen wir im Hinblick auf die Sicherstellung einer guten, flächendeckenden und effizienten Versorgung reformieren und gleichzeitig den Heilberuf der Apotheker*innen auch durch erweiterte Möglichkeiten von Telepharmazie oder niedrigschwelliger Impfangebote stärken.",
+      "ursachen_ids": [
+        6206
+      ],
+      "pruefsumme": "e45bec24be6af399"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Hebammenkreißsaal bundesrechtlich verankern, damit Geburten interventionsarm begleitet werden können",
+      "zitat": "Um dies zu gewährleisten und ein interventionsarmes und zugewandtes Betreuungsumfeld in Geburtskliniken zu fördern, werden wir uns dafür einsetzen, dass der Hebammenkreißsaal als Versorgungsform […] verankert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "f13fff6b482d7ac2"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Gewaltprävention, Erste-Hilfe-Schulungen und Sensibilisierung der Bevölkerung, um den Rettungsdienst zu entlasten.",
+      "zitat": "Zur Notfallversorgung wollen wir Gewaltprävention, Erste-Hilfe-Schulungen an Schulen und Sensibilisierung der Bevölkerung, um den Rettungsdienst zu entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "94e22648c3e06187"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Um Wartezeiten zu verringern, eine Termingarantie der Krankenkassen und Kassenärztlichen Vereinigungen einführen.",
+      "zitat": "Um Wartezeiten zu verringern, werden wir eine Termingarantie der Krankenkassen und Kassenärztlichen Vereinigungen einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6204
+      ],
+      "pruefsumme": "51598150ff5535aa"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Notdienstpraxen mit längeren Öffnungszeiten ausbauen, als Alternative zur Notaufnahme.",
+      "zitat": "Wir wollen Notdienstpraxen wie die Integrierten Notfallzentren (INZ) mit längeren Öffnungszeiten ausbauen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "1091b9a18c98fd15"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Ausweitung der Studienplätze in Human- und Zahnmedizin",
+      "zitat": "Wir fordern eine Ausweitung des Angebots an Studienplätzen in Zahn- und Humanmedizin.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "38a9c0b1c9f45ce9"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Sich gegen die Schließung von Krankenhäusern einsetzen.",
+      "zitat": "[Partei] [Land] setzt sich gegen die Schließung von Krankenhäusern ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "ff09537422979559"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Krankenhausstandorte als Ankerpunkte der Versorgung erhalten und weiterentwickeln.",
+      "zitat": "Das Netz der Krankenhausstandorte im Zuge der Umsetzung der bundesweiten Krankenhausreform als Ankerpunkte der medizinischen Versorgung erhalten und weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "f465ac1ee55c963f"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Landeskonzept für ein flächendeckendes, qualitätsgesichertes Versorgungsnetz rund um die Geburt",
+      "zitat": "Für eine geschlechtergerechte Gesundheitsversorgung wollen wir: […] ein Landeskonzept für ein flächendeckendes, qualitätsgesichertes und sektorenübergreifendes Versorgungsnetz rund um die Geburt.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "7c35b5bf4e0fb5b5"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Eins-zu-eins-Betreuung von Schwangeren und Gebärenden durch bessere Personalschlüssel.",
+      "zitat": "Eine Eins-zu-eins-Betreuung von Schwangeren und Gebärenden, auch bei Fehlgeburt oder Abbruch, soll durch bessere Personalschlüssel statt Lohneinbußen ermöglicht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "315dc84a616e32d6"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Geburtshilfe stärken: hebammengeleitete Kreißsäle, Geburtshäuser und mobile Hebammenangebote ausbauen",
+      "zitat": "Für eine geschlechtergerechte Gesundheitsversorgung wollen wir: […] die Stärkung der Geburtshilfe: d. h. hebammengeleitete Kreißsäle, den Ausbau von Geburtshäusern und mobilen Hebammenangeboten.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "414c84f9a3a31ab6"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Patient*innensteuerung verbessern, damit Menschen mit pflegerischen Bedarfen oder psychischen Krisen angemessen versorgt werden.",
+      "zitat": "Wir wollen die Patient*innensteuerung verbessern, damit neben der Notfallmedizin auch die Versorgung von Menschen mit akuten pflegerischen Bedarfen oder akuten psychische Krisen angemessen adressiert wird.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "aacdc2521b18d8a6"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Telemedizinische Kooperationen unter anderem mit dem Rettungsdienst schaffen",
+      "zitat": "Um jedoch eine flächendeckende medizinische Versorgung sicherzustellen, werden wir die Telemedizin im Land weiter ausbauen und telemedizinische Kooperationen zwischen […] Krankenhäusern, dem Rettungsdienst, der ambulanten Versorgung, den Reha - Kliniken und den Pflegeeinrichtungen schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "273b25810bca4d26"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Gesetz für Brandschutz, Rettungsdienst und Katastrophenschutz in einem Gesetz zusammenführen",
+      "zitat": "[Partei] wird ein modernes Gesetz schaffen, das die Aufgaben im Brandschutz, Rettungsdienst und Katastrophenschutz in einem einzigen Gesetz zusammenführt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "a9ac5ddabbced3b8"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Novellierung der Approbationsordnungen des Pharmazie- und Medizinstudiums (Nachwuchs)",
+      "zitat": "Wir setzen uns für eine Novellierung der Approbationsordnungen des Pharmazie- und Medizinstudiums ein.",
+      "ursachen_ids": [
+        6206
+      ],
+      "pruefsumme": "a5019213ac911821"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser als Orte der Gesundheits- und Notfallversorgung erhalten",
+      "zitat": "Die Krankenhäuser im Land müssen als Orte der Gesundheits- und Notfallversorgung erhalten werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "5e207ec5246e2a68"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Präsenzapotheken stärken und erhalten, unter anderem mit einer Apothekenreform.",
+      "zitat": "Apotheken stärken und erhalten. Sie sind nicht nur die erste und niederschwellige Anlaufstelle für viele Menschen mit ihren Gesundheitsanliegen. […] Mit einer Apothekenreform stärken wir die Präsenzapotheken und geben ihnen eine Zukunft.",
+      "ursachen_ids": [
+        6206
+      ],
+      "pruefsumme": "550f020cec6f1d0f"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Studiengang Hebammenwissenschaften dauerhaft finanziell sichern.",
+      "zitat": "Damit alle [Land]*innen Zugang zu sicheren und […] Geburten haben, muss der Studiengang „Angewandte Hebammenwissenschaften“ dauerhaft finanziell gesichert werden.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "1939d1c1dfa14965"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Notfallreform: Krankenhäuser, Ärzte und Rettungsdienst besser vernetzen, integrieren und koordinieren.",
+      "zitat": "Auch müssen Krankenhäuser, Ärzte und der Rettungsdienst mit einer Notfallreform besser vernetzt, integriert und koordiniert werden.",
+      "ursachen_ids": [
+        6204,
+        6205
+      ],
+      "pruefsumme": "2efc4246548fcf4f"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "bund",
+      "beschreibung": "Bundeseinheitliche gesetzliche Personalbemessung für pflegesensitive Bereiche im Krankenhaus",
+      "zitat": "Eine bundeseinheitliche, gesetzliche Personalbemessung für alle […] pflegesensitiven Bereiche ist zur Sicherstellung der pflegerischen Versorgung unerlässlich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "db5f5d8a665b595f"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Medizinische Leistungen nicht über Zusatzbeiträge oder Eigenbeteiligungen steuern.",
+      "zitat": "Pläne, medizinische Leistungen über Zusatzbeiträge oder Eigenbeteiligungen zu steuern, lehnen wir als unsolidarisch ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "2b940f650290aa55"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Hebammenversorgung und Geburtshilfe im Land stärken und ausbauen, damit Schwangere wohnortnah betreut werden.",
+      "zitat": "Die Hebammenversorgung und Geburtshilfe im Land stärken und ausbauen, damit Schwangere wohnortnah betreut werden können.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "fb2fbfccb78e8f3c"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Hebammengeleitete Kreißsäle landesweit etablieren, damit jede Gebärende die Wahl hat",
+      "zitat": "Das Erfolgsprojekt „hebammengeleiteter Kreißsaal“ in Halle, [Land], Stendal und Wernigerode wollen wir landesweit etablieren, sodass jede Gebärende die Wahl hat, ihr Kind in einer solchen Umgebung zur Welt zu bringen.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "e0d26b4138512b05"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Private Krankentransportunternehmen als zusätzliche Einsatzreserve einbinden, um den Rettungsdienst zu entlasten.",
+      "zitat": "Zur strukturellen Entlastung des Rettungsdienstes wollen wir private Krankentransportunternehmen und deren Leitstellen als zusätzliche Einsatzreserve stärker in die Katastrophenvorsorge einbinden und dafür die notwendigen organisatorischen und rechtlichen Voraussetzungen schaffen.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "983020cafdefdde3"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Landesfinanzierter Führerscheinzuschuss bei mindestens dreijährigem Engagement, u. a. im Rettungsdienst",
+      "zitat": "Wir werden einen landesfinanzierten Zuschuss von bis zu 2.000 Euro für den Führerschein der Klasse B anbieten, mindestens drei Jahre Engagement bei gemeinwohlorientierten Organisationen wie Freiwillige Feuerwehr, Katastrophenschutz oder Rettungsdiensten vorausgesetzt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "cfffe88f0d0ec724"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "[Land] Feuerwehr- und Rettungsdienstakademie endlich fertigstellen.",
+      "zitat": "Die [Land] Feuerwehr- und Rettungsdienstakademie wollen wir endlich fertigstellen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "48ca8b5aba1abd8b"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Personalstärken im Rettungsdienst über die Berufsfeuerwehr sichern, damit Zeitrahmen eingehalten werden.",
+      "zitat": "Die Berufsfeuerwehr muss so aufgestellt werden, dass die vorgegebenen Zeitrahmen und Personalstärken im Rettungsdienst und im Brandschutz eingehalten werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "4a1990090dc80510"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Ersthelfer-Apps flächendeckend ausrollen, über die qualifiziertes Personal bei Notfällen in der Nähe helfen kann.",
+      "zitat": "Zur Verbesserung der Qualität und der schnelleren Hilfe wollen wir Ersthelferapps flächendeckend ausrollen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "0e99af5798d669a8"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Investitionen in Ausrüstung und Gebäude der Feuerwehr, Haushalt zugunsten der Rettungskräfte",
+      "zitat": "Massive Investitionen in Ausrüstung und Gebäude der [Land] Feuerwehr sowie eine klare Schwerpunktsetzung der Haushaltspolitik zugunsten unserer Rettungs- und Sicherheitskräfte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "5f4f77dc66ba9d83"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Erhalt und Weiterentwicklung von Krankenhäusern und medizinischen Versorgungszentren",
+      "zitat": "Erhalt und Weiterentwicklung von Krankenhäusern und medizinischen Versorgungszentren als Teil der öffentlichen Daseinsvorsorge.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "9c747761e5362d0c"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Krankenhausreform mit Investitionsfinanzierung der Krankenhäuser vorantreiben (allgemeine Klinikzusage)",
+      "zitat": "Krankenhausreform vorantreiben: Durch die sektorenübergreifende medizinische Versorgung, die bedarfsgerechte Öffnung der Krankenhäuser für ambulante Leistungen im ländlichen Raum sowie durch eine angemessene Investitionsfinanzierung der Krankenhäuser stellen wir die flächendeckende Versorgung der Bevölkerung sicher.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "9215d8a592358b18"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Zukunftsperspektive für alle Krankenhausstandorte sichern",
+      "zitat": "Wir schaffen eine verlässliche Zukunftsperspektive für alle Krankenhausstandorte im Land, indem finanzielle, personelle und rechtliche Rahmenbedingungen gesichert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "2c4b73bcd252ebbb"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "bund",
+      "beschreibung": "Fehlsteuerungen durch die Krankenhausreform korrigieren.",
+      "zitat": "Fehlsteuerungen in Folge der Krankenhausreform werden wir korrigieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "e85bfe373bf0b076"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Telemedizin und Telenotarzt sowie Gemeindenotfallsanitäter in der Fläche ausrollen",
+      "zitat": "Digitale Instrumente wie Telemedizin […] der Telenotarzt und Gemeindenotfallsanitäter ergänzen die Versorgung. Positive Erfahrungen mit telemedizinischen Projekten werden genutzt und in der Fläche ausgerollt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "9f3a3261ea30a746"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Hilfsfristen reformieren: Entscheidend soll vor allem die Qualität der Versorgung am Patienten sein, nicht allein die Fahrzeit.",
+      "zitat": "Dabei reformieren wir die bestehenden Hilfsfristen: Entscheidend soll nicht allein die Fahrzeit sein, sondern vor allem die Qualität der Versorgung am Patienten.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "0b2448520c77eb34"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser in öffentlicher oder gemeinnütziger Hand, damit kostenintensive Abteilungen wie die Geburtshilfe nicht geschlossen werden.",
+      "zitat": "Krankenhäuser in öffentlicher (und gemeinnütziger) Hand, damit Konzerne wie AMEOS im Salzlandkreis nicht nach Umsatz kostenintensive Abteilungen (Notfallmedizin, Chirurgie, Geburtshilfe und Kindermedizin) schließen",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "c208a465262643d8"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Bau der gemeinsamen Leitstelle von Polizei und Feuerwehr zügig abschließen.",
+      "zitat": "Den Bau der gemeinsamen Leitstelle von Polizei und Feuerwehr als zentrale Einsatzzentrale werden wir zügig zum Abschluss bringen, um Abläufe zu beschleunigen und die Zusammenarbeit der Einsatzkräfte weiter zu verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "e1a8415f4d508004"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Langfristige, verlässliche Finanzierung gesundheitlicher Infrastruktur",
+      "zitat": "Langfristige, verlässliche Finanzierung gesundheitlicher Infrastruktur, unabhängig von kurzfristigen Sparzwängen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "85756946618bf6df"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Hausärzte als Ansprechpartner höher vergüten.",
+      "zitat": "Besonders Hausärzte als Ansprechpartner der Patienten müssen höher vergütet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "a41f41a0f145c4c3"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Gebündelte Leitzentrale für Rettungsdienst (112) und ärztlichen Bereitschaftsdienst (116 117)",
+      "zitat": "Wir wollen im Land eine gebündelte Leitzentrale für den Rettungsdienst (112) und den ärztlichen Bereitschaftsdienst (116 117) schaffen.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "1e20f8417f61fabc"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Regulatorische Änderungen schaffen, damit sich Hausärzte, Kinderärzte und Hebammen dort niederlassen, wo sie gebraucht werden.",
+      "zitat": "Wir werden in enger Kooperation mit der Kassenärztlichen Vereinigung zielgenaue und notwendige regulatorische Veränderungen schaffen, damit sich Hausärzte, Kinderärzte und Hebammen wieder dort niederlassen, wo sie gebraucht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "5f35e5559000d66b"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Sozialpsychiatrischer Dienst als 24-Stunden-Notfallnummer weiterentwickeln",
+      "zitat": "Den Sozialpsychiatrischen Dienst wollen wir zu einer 24-Stunden-Notfallnummer weiterentwickeln",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "8f696e26a1e8a87f"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Land will Rekommunalisierungen von Krankenhäusern im ländlichen Raum finanziell unterstützen",
+      "zitat": "Zur Sicherung der Versorgung im ländlichen Raum werden wir uns bei erforderlichen Rekommunalisierungen für finanzielle Unterstützung durch das Land einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "a11557d8227810c8"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Rettungswachen modernisieren und Rettungswagen sowie Hubschrauber bedarfsgerechter verteilen",
+      "zitat": "Rettungswachen modernisieren, Rettungswagen und Hubschrauber bedarfsgerechter im Flächenland [Land] verteilen.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "c1a30ac168b50a40"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Feuerwehrführerschein: Angehörige von Rettungsdienst und Feuerwehr dürfen größere Einsatzfahrzeuge bis 7,5 t mit Klasse B fahren",
+      "zitat": "Diese landesrechtliche Fahrberechtigung ermöglicht es allen Angehörigen von Feuerwehr, Rettungsdienst und Katastrophenschutz, mit einem normalen PKW-Führerschein (Klasse B) auch größere Einsatzfahrzeuge bis 7,5 t zu fahren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "95207b48692da097"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Mehr Investitionsmittel für Krankenhäuser statt Kürzungen und Schließungen",
+      "zitat": "Wir schließen uns der Bundeslinie [Partei] an, die eine bedarfsorientierte Krankenhausfinanzierung fordert, und setzen diese konkret für [Land] um: Investitionen in moderne Medizintechnik, bessere Arbeitsbedingungen und eine zukunftssichere Infrastruktur statt Kürzungen und Schließungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "2500df5bda6e95f2"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Erhalt und bessere Integration der Krankenhäuser in die Gesundheitsversorgung vor Ort.",
+      "zitat": "Wir fordern einen Erhalt und bessere Integration der Krankenhäuser in die Gesundheitsversorgung vor Ort.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "dafa085a739b5b6c"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Landesrettungsschirm von 300 Mio. Euro für Krankenhäuser, um Investitionslücken auszugleichen und Schließungen zu verhindern (Bezug zur Geburtshilfe offen).",
+      "zitat": "Wir wollen: […] einen Rettungsschirm für Krankenhäuser von 300 Mio. Euro vom Land, um die ausbleibende Investitionsförderung auszugleichen und weitere Insolvenzen und Schließungen zu verhindern",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "a9630387355736b4"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Pflegefachpersonen und Hebammen in der Heilkunde weiter befähigen und das Hebammenangebot ausbauen",
+      "zitat": "Wir werden: […] zugleich Pflegefachpersonen und Hebammen in ihrer Heilkundeübertragung weiter befähigen und das Angebot evidenzbasiert ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "9a5faf723ffae607"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Integrierte Notfallzentren und Akutleitstellen landesweit etablieren und ausstatten",
+      "zitat": "Integrierte Notfallzentren und Akutleitstellen werden wir landesweit etablieren und mit den notwendigen Investitionsmitteln ausstatten.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "2f33e19f4e442ea1"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Über den Bundesrat eine gesetzliche Korrektur der Hebammen-Honorare erzwingen, damit die Geburtshilfe nicht wegbricht.",
+      "zitat": "Zudem muss [Land] seinen Einfluss im Bundesrat nutzen, um eine gesetzliche Korrektur der Honorarstrukturen zu erzwingen, damit die geburtshilfliche Infrastruktur – insbesondere im ländlichen Raum – nicht unwiederbringlich wegbricht.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "c6490c6384967017"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Eintreffzeiten der Rettungsfahrzeuge auf deutlich unter zehn Minuten bringen, mit mehr Personal und Fahrzeugen (Grenzfall: im Feuerwehr-Abschnitt).",
+      "zitat": "Die Eintreffzeiten der Rettungsfahrzeuge müssen wieder ein Niveau von deutlich unter zehn Minuten pro Einsatz erreichen. Dies geht nur mit mehr Personal und mehr Fahrzeugen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "d261a7ed1204efff"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "bund",
+      "beschreibung": "Niederlassungshilfen für Ärzte im ländlichen Raum",
+      "zitat": "Zur Förderung der Niederlassung von Ärzten im ländlichen Räumen sind finanzielle und organisatorische Niederlassungshilfen zu etablieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "64d5faa7e43cbf35"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "bund",
+      "beschreibung": "Strukturanpassungen der Krankenhäuser planvoll und bedarfsgerecht statt über Insolvenzen",
+      "zitat": "Notwendige Strukturanpassungen […] müssen planvoll und bedarfsgerecht stattfinden statt über die kalte Strukturbereinigung durch Krankenhaus-Insolvenzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "d0a9182f3bfe5cb6"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Hilfsfrist einhalten durch mehr dezentrale Rettungswachen und Ausweitung der Luftrettung",
+      "zitat": "Wir werden dafür sorgen, dass die Hilfsfrist durch den Rettungsdienst eingehalten werden kann. Das bedeutet mehr Dezentralisierung der Rettungswachen und eine Ausweitung der Luftrettung.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "3f50b42ba2c04012"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "bund",
+      "beschreibung": "Engere Verzahnung von ambulanter und stationärer Versorgung fördern.",
+      "zitat": "Anstelle ihrer heutigen Konkurrenz, die zulasten der Patienten geht, ist eine engere Verzahnung von ambulanter und stationärer Krankenversorgung zu fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6204
+      ],
+      "pruefsumme": "29272528c6613941"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Standardisierte Arbeitsanweisungen einführen, damit unnötige Rettungsdiensteinsätze bereits in der Leitstelle verhindert werden.",
+      "zitat": "Darüber hinaus wollen wir über Standardisierte Arbeitsanweisungen (SAA) für mehr Einheitlichkeit und Entlastung sorgen. Dadurch können unnötige Einsätze im Rettungsdienst bereits in der Leitstelle verhindert werden.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "43daea543f5a3a2a"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Kritische Infrastruktur wie Rettungswachen und Leitstellen flächendeckend mit Notstrom ausstatten",
+      "zitat": "Wir werden: […] kritische Infrastruktur wie Rettungswachen, Leitstellen und Katastrophenschutzeinrichtungen flächendeckend mit Notstromversorgung ausstatten.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "7571eb7daba5128b"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "land",
+      "beschreibung": "Ersthelfende-Programm und Erste-Hilfe-Kurse an Schulen auf das ganze Land ausweiten.",
+      "zitat": "So wollen wir die Erste-Hilfe-Kurse an Schulen ausbauen und das bereits erfolgreich erprobte „Ersthelfende-Programm“ auf das gesamte Land ausweiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "a13d910d32cf08e0"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "bund",
+      "beschreibung": "Umfassende Reform der Notfallversorgung einschließlich des Rettungsdienstes auf den Weg bringen",
+      "zitat": "Ziel muss es deshalb auch sein, umgehend eine umfassende Reform der Notfallversorgung einschließlich des Rettungsdienstes auf den Weg zu bringen.",
+      "ursachen_ids": [
+        6204,
+        6205
+      ],
+      "pruefsumme": "6ee6860e67029003"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "Personaloffensive für mehr Notfallsanitäter*innen und eigene Laufbahn für den Rettungsdienst.",
+      "zitat": "Es braucht eine Personaloffensive zur Gewinnung von mehr Notfallsanitäter*innen und eine eigene Laufbahn für den Rettungsdienst.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "a4a4749d33fda2df"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Krankenhäuser, die für private Träger unattraktiv geworden sind, unverzüglich in die öffentliche Hand zurückführen.",
+      "zitat": "Krankenhäuser, die unter diesen Voraussetzungen für private Träger unattraktiv geworden sind, werden als Teil der öffentlichen Daseinsvorsorge unverzüglich in die öffentliche Hand zurückgeführt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "4dd6ef6d5d78971a"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "bund",
+      "beschreibung": "Notfallversorgung weiterentwickeln und den Rettungsdienst stärken, verzahnt mit der medizinischen Versorgung.",
+      "zitat": "Fehlanreize im Gesundheitssystem beseitigen. Wir entwickeln die Notfallversorgung weiter und stärken die Arbeit der Rettungsdienste – eng verzahnt mit der medizinischen Versorgung und dem Katastrophenschutz unter Beteiligung der Kommunen.",
+      "ursachen_ids": [
+        6204,
+        6205
+      ],
+      "pruefsumme": "65f825db5dbb19ee"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Rettungsdienste mit verlässlicher Landesfinanzierung und guter Ausstattung unterstützen",
+      "zitat": "Wir unterstützen deshalb weiterhin Rettungsdienste […]. Auf Landesseite sorgen wir für eine weiterhin verlässliche Finanzierung und gute Ausstattung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "d3267e0357774f6f"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Aufsuchende medizinische und psychische Versorgung für Wohnungs- und Obdachlose sichern, um Notlagen und Rettungseinsätze zu verringern.",
+      "zitat": "Insbesondere Wohnungs- und Obdachlose müssen ausreichenden Zugang zu aufsuchender medizinischen und zur psychischen Versorgung haben. Dadurch soll vermieden werden, dass diese Menschen insbesondere in Bahnhöfen oder im Nahverkehr regelmäßig in Notsituationen geraten – zudem kann dadurch der Rettungsdienst entlastet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "dbf5e8657c3b0cdf"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Erhalt tragfähiger Krankenhausstandorte, Abschluss der Krankenhausplanung und Strukturreform.",
+      "zitat": "Zugleich setzen wir uns für den Erhalt tragfähiger Krankenhausstandorte sowie einer Strukturreform zur Bewältigung der Herausforderungen durch den demografischen Wandel sowie den Fachkräftemangel ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "2528cd738aea972d"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Einführung der Leistungsgruppen nicht starr nach Bundesmaßstäben, sondern an Landesverhältnisse angepasst (Geburtshilfe besonders gefährdet)",
+      "zitat": "Wir werden dafür sorgen, dass die Einführung von Leistungsgruppen nicht starr nach bundesweiten Maßstäben erfolgt",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "4a30c4294b2a7f07"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "bund",
+      "beschreibung": "Sprechstundenanteil für gesetzlich Versicherte erhöhen, damit schneller Termine vergeben werden",
+      "zitat": "Gesundheitsfachberufe und Vertragsärzt*innen wollen wir von unnötiger Bürokratie und überflüssigen Regressverfahren entlasten und den Sprechstundenanteil für gesetzlich Versicherte erhöhen, damit Patient*innen schneller Termine erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6204
+      ],
+      "pruefsumme": "b584f7148514ff6b"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "land",
+      "beschreibung": "Landesförderprogramme und Niederlassungsprämien, um den Druck auf freiberufliche Hebammen abzufedern; Klinikfinanzierung für Hebammenstellen und Kreißsäle.",
+      "zitat": "Wir fordern die Landesregierung auf, den wirtschaftlichen Druck des Bundesvertrags durch eigene Landesförderprogramme und Niederlassungsprämien abzufedern sowie die Klinikfinanzierung gezielt für den Ausbau von Hebammenstellen und hebammengeleiteten Kreißsälen zu stärken.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "5535a62873ea9d29"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Landesweit einheitliche Ersthelfer-App betreiben und in Leitstellenprozesse integrieren",
+      "zitat": "Wir werden: […] die landesweit einheitliche Ersthelfer-App verlässlich betreiben, weiterentwickeln und in Leitstellenprozesse integrieren.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "4ea243eb8305f0a5"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Poller und Kiezblocks abbauen, damit Rettungswagen nicht ausgebremst werden.",
+      "zitat": "[Land] braucht freie Wege, keine künstlichen Barrieren. Rettungswagen, Feuerwehr und Lieferfahrzeuge dürfen nicht ausgebremst werden. Wir stoppen den Poller-Irrsinn und streichen die Gelder für immer mehr Poller und Kiezblocks.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "aa338f88a8e30b19"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Geburtshilfliche Versorgung und Kinderheilkunde im Zuge der Krankenhausreform sichern",
+      "zitat": "Insbesondere die ambulante und stationäre geburtshilfliche Versorgung und die Kinderheilkunde gilt es zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "5eb9d27e705b67ed"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "land",
+      "beschreibung": "Nicht-polizeiliche Krisenintervention mit multiprofessionellen Teams, angebunden an Notrufzentralen.",
+      "zitat": "Wir wollen stattdessen Fähigkeiten im Umgang mit Menschen in psychischen Ausnahmesituationen stärken. Das betrifft Aus- und Fortbildung der Polizeibeamt*innen, vor allem aber die Stärkung nicht-polizeilicher Ressourcen in der Krisenintervention u. a. durch den Aufbau multiprofessioneller Interventionsteams, die nicht Teil der Polizei und an die Notrufzentralen angebunden sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "1fae91de4dbfdf1a"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Rettungsdienste und Notaufnahmen durch telefonische Vorberatung über ärztliche Bereitschaftsdienste entlasten.",
+      "zitat": "Wir wollen die Rettungsdienste und die Notaufnahmen der [Land] Krankenhäuser mittels telefonischer Vorberatung durch ärztliche Bereitschaftsdienste von ambulanter Betreuung entlasten.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "1ffec7e171fe25e9"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Mobile Arztpraxen, Telemedizin und verbesserte Klinikstrukturen in den Landkreisen unterstützen",
+      "zitat": "Wir werden mobile Arztpraxen, Telemedizin und verbesserte Klinikstrukturen in den Landkreisen unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "1020cc4a904b940f"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "land",
+      "beschreibung": "Gemeindenotfallsanitäter und Tele-Notärzte im Rettungsdienst unterstützen",
+      "zitat": "Wir unterstützen zusätzlich Ansätze wie die Gemeindenotfallsanitäter*innen und Tele-Notärzt*innen im Rettungsdienst.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "18e45bb6e751d5b9"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "bund",
+      "beschreibung": "Haus- und Kinderarztpraxen weiterentwickeln; Patienten sollen die Behandlung besser steuern und Wartezeiten sinken.",
+      "zitat": "Wir entwickeln die Haus- und Kinderarztpraxen innovativ weiter. Sie soll eine stärkere Steuerungsfunktion der Patienten übernehmen, um zu einer besseren Koordination der Behandlungsabläufe beizutragen und die Wartezeiten auf Arzttermine zu senken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203,
+        6204
+      ],
+      "pruefsumme": "85055805fff70b1a"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "bund",
+      "beschreibung": "Ungekürzte, leistungsgerechte Vergütung aller Gesundheitsberufe in der ambulanten Versorgung.",
+      "zitat": "Zu einer Stärkung der flächendeckenden ambulanten Versorgung gehört für uns auch, dass die ungekürzte Vergütung aller Gesundheitsberufe leistungsgerecht erfolgen muss.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "0a6a90c44a35a6ed"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "land",
+      "beschreibung": "Digitale Systeme und Drohnen zur Lageerkundung sowie neue Mobilitätslösungen für Rettung erproben.",
+      "zitat": "Digitale Systeme, Drohnen zur Lageerkundung und Versorgung sowie neue Mobilitätslösungen erproben wir verantwortungsvoll.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "b7fe90fa6eec8a24"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "land",
+      "beschreibung": "Wohnortnahe Krankenhausversorgung und Notfallstrukturen sichern",
+      "zitat": "Wir sichern auch künftig wohnortnahe Versorgung und Notfallstrukturen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "8287d10b30dd70f6"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Umsetzung der Krankenhausreform mit einem Konzept und Investitionen in Infrastruktur und Ausstattung vorantreiben.",
+      "zitat": "Wir werden die Umsetzung der Krankenhausreform mit einem klaren, verlässlichen und gemeinsam mit allen [Land] Krankenhausträgern erarbeiteten Konzept vorantreiben. Durch gezielte Investitionen in Infrastruktur und Ausstattung werden wir eine moderne, leistungsfähige und bedarfsgerechte Versorgung sicherstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "f2af3be6916a4d08"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "bund",
+      "beschreibung": "Interdisziplinäre Zusammenarbeit mit Hebammen und anderen Gesundheitsberufen vorantreiben (allgemein)",
+      "zitat": "Wir wollen die interdisziplinäre Zusammenarbeit von Ärzt*innen und Angehörigen anderer Gesundheitsberufe wie zum Beispiel Community Health Nurses, Hebammen und Pflegekräfte weiter vorantreiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6201
+      ],
+      "pruefsumme": "cfc31b2c6b926f46"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Rettungsdienst von nicht unbedingt notwendigen Aufgaben entlasten, ohne das Qualifikationsniveau abzusenken.",
+      "zitat": "Wir wollen den Rettungsdienst von nicht unbedingt notwendigen Aufgaben entlasten und effizient aufstellen, ohne das Qualifikationsniveau bei der Besetzung von Einsatzwagen in der Notfallversorgung abzusenken.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "2ad920f35c8c80d5"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "bund",
+      "beschreibung": "Effektive Lösungen für eine bessere Versorgung rund um Geburt entwickeln.",
+      "zitat": "Für Erkrankungen wie Endometriose und Themen rund um Geburt und Wechseljahre werden wir effektive Lösungen für eine bessere Versorgung entwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "7a21bed5c280a2e5"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "bund",
+      "beschreibung": "Versorgungslücken bei Kinderärzt*innen abbauen",
+      "zitat": "Die Versorgung von Kindern und Jugendlichen werden wir weiter verbessern und hierbei auch auf eine verlässliche Arzneimittelversorgung und den Abbau von Versorgungslücken bei Kinderärzt*innen und -psychotherapeut*innen achten.",
+      "ursachen_ids": [
+        6203
+      ],
+      "pruefsumme": "8f754c89a89a6e7e"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "bund",
+      "beschreibung": "Strukturreformen fortsetzen, um die medizinische Versorgung in strukturschwachen Regionen zu sichern.",
+      "zitat": "Diesen erfolgreichen Kurs werden wir fortführen und die Versorgungssicherheit durch weitere Strukturreformen verbessern, insbesondere um die medizinische Versorgung in strukturschwachen Regionen zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "fa9f593c7a4481e7"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "bund",
+      "beschreibung": "Notfallversorgung und Rettungsdienst verstärken und Barrieren zwischen Praxen und Krankenhäusern abbauen.",
+      "zitat": "Wir möchten die Notfallversorgung und den Rettungsdienst verstärken, Barrieren zwischen Praxen, Krankenhäusern und weiteren Versorgungseinrichtungen aufheben und die Zusammenarbeit im Gesundheitswesen auch durch den Einsatz von Telemedizin und Telepharmazie verbessern.",
+      "ursachen_ids": [
+        6204,
+        6205
+      ],
+      "pruefsumme": "9947e2d8888632b6"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "bund",
+      "beschreibung": "Bessere Arbeitsbedingungen und gerechte Bezahlung für Hebammen in der Geburtshilfe",
+      "zitat": "In der Geburtshilfe werden wir die flächendeckende […] fördern und für alle Hebammen bessere Arbeitsbedingungen, eine gerechte Bezahlung sowie für die zu Betreuenden größtmögliche Sicherheit schaffen.",
+      "ursachen_ids": [
+        6201
+      ],
+      "pruefsumme": "cee927265cebb509"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Rettungsdienste besser miteinander vernetzen, um Abläufe zu verbessern und Krankenhäuser zu entlasten.",
+      "zitat": "Gleichzeitig müssen Rettungsdienste besser vernetzt werden, um Abläufe zu verbessern und Krankenhäuser zu entlasten.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "4ffc079d19d8fd47"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Gemeinwohlorientierte Krankenhausplanung unter Einbeziehung der Bürgerinnen und Bürger fordern.",
+      "zitat": "[Partei] [Land] fordert eine gemeinwohlorientierte Krankenhausplanung unter Einbeziehung der Bürgerinnen und Bürger.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "6df5ea5bbf426ce3"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "bund",
+      "beschreibung": "Heilberufe, auch Hebammen, Apotheken und Notfallsanitäter, eigenverantwortlicher und mit erweiterten Befugnissen",
+      "zitat": "Apotheker*innen, Pflegekräfte, Therapeut*innen, Hebammen, medizinische Fachangestellte und Notfallsanitäter*innen bringen ihre speziellen Kompetenzen mit und sind für eine gute Versorgung unentbehrlich. Sie sollen stärker eigenverantwortlich behandeln und beraten können. Wir wollen die Befugnisse der Heilberufe ausweiten und eine flächendeckende Versorgung gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6201,
+        6205,
+        6206
+      ],
+      "pruefsumme": "8d3a7c4ab642b9e9"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Flächendeckendes Netz an Hebammenangeboten mit Geburtshäusern und aufsuchender Betreuung, zuerst in unterversorgten Bezirken.",
+      "zitat": "Wir wollen ein flächendeckendes Netz an Hebammenangeboten aufbauen, das Geburtshäuser, aufsuchende Betreuung und wohnortnahe Angebote umfasst, insbesondere in bisher unterversorgten Bezirken.",
+      "ursachen_ids": [
+        6202
+      ],
+      "pruefsumme": "f4c186efabb555dd"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "land",
+      "beschreibung": "Landesmittel für die Krankenhausreform bereitstellen, damit die Bundesmittel voll genutzt werden",
+      "zitat": "Damit [Land] die für die Krankenhausreform bereitgestellten Bundesmittel voll nutzt, stellen wir die nötigen Landesmittel bereit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "475d525213325c1a"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "land",
+      "beschreibung": "Notfallversorgung weiterentwickeln mit vorklinischer Versorgung durch den Rettungsdienst und integrierten Rettungsstellen.",
+      "zitat": "Dazu gehört auch eine Weiterentwicklung der Notfallversorgung mit dem Dreiklang aus Gesundheitsnotfallkompetenz, differenzierter vorklinischer Versorgung durch den Rettungsdienst sowie integrierten Rettungsstellen",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "56e5d742233902e9"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "land",
+      "beschreibung": "Landesweite Etablierung des Gemeindenotfallsanitäters ablehnen.",
+      "zitat": "Die landesweite Etablierung des Projektes des Gemeindenotfallsanitäters lehnen wir ab.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "c4a0e9a31e049b3e"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "bund",
+      "beschreibung": "Benachteiligung der Kinder- und Jugendmedizin aufheben und die Ausbildung zur Kinderkrankenpflege wieder aufnehmen.",
+      "zitat": "Die Benachteiligung der Kinder- und Jugendmedizin ist aufzuheben, die Ausbildung zur Kinderkrankenpflege wieder aufzunehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6203
+      ],
+      "pruefsumme": "3a63b179b145ca66"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Krankenhausreform mit Spezialisierung, Kooperation und Qualität voranbringen",
+      "zitat": "Gleichzeitig treiben wir die Krankenhausreform voran. Sie setzt auf Spezialisierung, Kooperation und Qualität.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "87fe3be26713faa8"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "land",
+      "beschreibung": "Moderne Ausstattung und Aus- und Fortbildung für Feuerwehr, Rettungsdienste und Katastrophenschutz",
+      "zitat": "Moderne Ausstattung sowie hochwertige Aus- und Fortbildung für Feuerwehr, Rettungsdienste, DLRG und Katastrophenschutzorganisationen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "a67f82aec610941f"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Regionale Basisfinanzierung der Länder für die Vorhaltekosten der Krankenhäuser sichern",
+      "zitat": "Wir werden: […] eine Deckung der zusätzliche Vorhaltekosten zunächst durch eine Art regionale Basisfinanzierung der Länder sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "b122d46788254f32"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "land",
+      "beschreibung": "Rekommunalisierung von Krankenhäusern und Abteilungen, wenn private Träger sie aufgeben.",
+      "zitat": "Wir streben die Rekommunalisierung an, wo Private sich aus der Verantwortung ziehen und Häuser oder Abteilungen aufgeben und Qualitäts- und Personalstandards unterlaufen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "4ae277db7038fbf8"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "land",
+      "beschreibung": "Spezialisierung und Kooperation der Krankenhäuser verstärken, bei flächendeckender stationärer Grundversorgung",
+      "zitat": "Konkret werden wir eine flächendeckende stationäre Versorgung in der Regel - und Grundversorgung in allen Regionen unseres Landes gewährleisten und gleichzeitig Spezialisierungen der Krankenhäuser […] forcieren. Dazu müssen die Kooperationen zwischen den Krankenhäusern weiter verstärkt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "194612f6de11edd1"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "bund",
+      "beschreibung": "Kostenfreie, praxisnahe Ausbildungen in den Gesundheitsfachberufen.",
+      "zitat": "Deshalb setzen wir uns für praxisnahe und kostenfreie Ausbildungen in den Gesundheitsfachberufen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6201
+      ],
+      "pruefsumme": "4dbd8cf6e884479c"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "land",
+      "beschreibung": "Rettungswagen anschaffen und bestehende Kapazitäten ausbauen.",
+      "zitat": "Wir werden die Einsatzfahrzeuge umfassend modernisieren, bestehende Kapazitäten ausbauen und gezielt neue […] sowie Rettungswagen anschaffen.",
+      "ursachen_ids": [
+        6205
+      ],
+      "pruefsumme": "5673dd15d555bdc4"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "land",
+      "beschreibung": "Sonderinvestitionsprogramm für die Sanierung von Wachen und Wehren (Polizei und Feuerwehr)",
+      "zitat": "Für die Sanierung von Wachen und Wehren legen wir ein Sonderinvestitionsprogramm nach Vorbild der Schulbauoffensive auf. Dies gilt für Polizei und Feuerwehr.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "41a6c0140f0b2581"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "land",
+      "beschreibung": "Hebammenvermittlung berlinweit koordinieren und mit Anreizen unterstützen.",
+      "zitat": "Hebammenvermittlung wird berlinweit koordiniert und mit Anreizsystemen unterstützt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "224b64bc236961d2"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "land",
+      "beschreibung": "Kriseninterventionsteams einführen für Einsatzlagen mit psychosozialen Herausforderungen.",
+      "zitat": "Wir stärken die Präventionsfähigkeiten und führen Kriseninterventionsteams ein, um insbesondere auf Einsatzlagen mit psychosozialen Herausforderungen besser reagieren zu können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6205
+      ],
+      "pruefsumme": "58740c30ee4dfa37"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "bund",
+      "beschreibung": "Bund und Länder investieren nachhaltig in die Krankenhäuser",
+      "zitat": "Bund und Länder müssen nachhaltig in die Krankenhäuser investieren!",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "f7f37966da4c1d50"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "land",
+      "beschreibung": "Hebammenausbildung ausbauen und Masterstudiengang für Hebammen einrichten",
+      "zitat": "Wir bauen dazu die Hebammenausbildung aus. Gemeinsam mit Fachverbänden prüfen wir den Bedarf und richten einen Masterstudiengang für Hebammen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6202
+      ],
+      "pruefsumme": "f5e82fc4efbbe494"
+    }
+  ]
+}

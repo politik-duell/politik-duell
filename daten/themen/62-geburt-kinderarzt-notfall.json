@@ -59,5 +59,1627 @@
   "freigabe": {
     "datum": "2026-12-28",
     "art": "ki"
-  }
+  },
+  "instrumente": [
+    {
+      "id": 12975,
+      "name": "Wohnortnahe Geburtshilfe sichern, ohne genannten Weg (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Das Land plant die Krankenhäuser und kann Standorte im Plan halten. Dagegen: Es bleibt offen, wie Personalmangel und geringe Geburtenzahlen, zwei Gründe für Schließungen, behoben werden.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12976,
+      "name": "Landesprogramm oder Landeskonzept für ein Versorgungsnetz rund um die Geburt (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Planung kann Standorte und Wege abstimmen; längere Fahrzeiten gehen mit mehr ungeplanten Geburten außerhalb der Klinik einher. Dagegen: Mittel und Inhalte sind offen, die Wirkung solcher Konzepte auf Schließungen ist wenig untersucht.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://doi.org/10.1111/aogs.14156",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12977,
+      "name": "Hebammengeleitete Kreißsäle ausbauen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Laut Bonner Studie sichere Geburten, weniger Eingriffe, zufriedenere Hebammen. Dagegen: Das Angebot setzt eine bestehende Geburtsklinik voraus; dass es Schließungen verhindert, ist nicht belegt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.land.nrw/pressemitteilung/gesundheitsminister-laumann-und-universitaetsklinikum-bonn-stellen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12978,
+      "name": "Mehr Personal und feste Betreuungsschlüssel im Kreißsaal (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eins-zu-eins-Betreuung verbessert Geburtsverläufe, bessere Bedingungen können Personal halten. Dagegen: Hebammen fehlen, starre Schlüssel können kleine Abteilungen belasten; die Wirkung auf Schließungen ist kaum untersucht.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://doi.org/10.1002/14651858.CD003766.pub6",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12979,
+      "name": "Freiberufliche Hebammen in der Geburtshilfe fördern und besser vergüten (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Schwierige Personalgewinnung ist laut US-Studie ein Grund für Schließungen auf dem Land. Dagegen: Honorare werden bundesweit ausgehandelt, das Land kann nur ergänzen; die Wirkung von Prämien ist nicht unabhängig belegt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.sph.umn.edu/news/study_why_rural_ob_units_are_closing",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12980,
+      "name": "Netz aus Geburtshäusern und mobilen Hebammenangeboten ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Schafft Geburtsorte und Betreuung in der Nähe; von Hebammen getragene Betreuung zeigt gute Ergebnisse. Dagegen: Ersetzt bei Risikogeburten keine Klinik und braucht knappe Hebammen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://doi.org/10.1002/14651858.CD004667.pub6",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12981,
+      "name": "Ausnahmen von bundesweiten Fallzahl- und Strukturvorgaben für Kliniken (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Kann verhindern, dass Vorgaben Abteilungen in der Fläche zur Aufgabe zwingen. Dagegen: Schließungen hängen vor allem mit wenigen Geburten und fehlender Kinderklinik zusammen; mehr Fälle können die Qualität heben.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://doi.org/10.1186/s12913-023-09204-1",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12982,
+      "name": "Runder Tisch ohne festgelegte Maßnahmen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Bringt Beteiligte zusammen und ist schnell und günstig umsetzbar. Dagegen: Verändert für sich genommen weder Angebot noch Finanzierung; ob daraus Verbesserungen folgen, ist offen.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12983,
+      "name": "Mehr Rettungswachen, Fahrzeuge, Hubschrauber und Personal im Rettungsdienst (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Mehr Kapazität erhöht die Verfügbarkeit; schnelle Hilfe zählt bei Herzstillstand. Dagegen: Weniger dringende Einsätze bleiben, Personal ist knapp, und bei anderen Notfällen fand eine Studie keinen Einfluss der Eintreffzeit auf die Sterblichkeit.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://pubmed.ncbi.nlm.nih.gov/37788140/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12984,
+      "name": "Ausstattung, Finanzierung und Fortbildung des Rettungsdienstes sichern (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Gute Ausstattung und Ausbildung halten den Betrieb leistungsfähig und liegen beim Land. Dagegen: Weder sinkt die Zahl wenig dringender Einsätze, noch kommen erkennbar zusätzliche Rettungswagen hinzu.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12985,
+      "name": "Gemeindenotfallsanitäter und Telenotarzt in der Fläche einsetzen (Land)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine englische Studie mit Zufallsgruppen fand 28 % weniger Notaufnahmebesuche; in Oldenburg wurden drei Viertel zu Hause versorgt. Dagegen: Die Oldenburger Daten sind begrenzt aussagekräftig, Fachpersonal und Finanzierung müssen gesichert werden.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://eprints.whiterose.ac.uk/id/eprint/4813/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12986,
+      "name": "Telenotarzt und Telemedizin im Rettungsdienst ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: In einer Aachener Studie war der Telenotarzt nicht unterlegen, ein Arzt vor Ort wurde deutlich seltener gebraucht. Dagegen: Entlastet vor allem Notärzte, weniger die Rettungswagen; Technik und Netz müssen aufgebaut werden.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://doi.org/10.1186/s13054-023-04545-z",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12987,
+      "name": "Nicht dringliche Notrufe in der Leitstelle an passende Stellen weiterleiten (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Setzt direkt bei wenig dringenden Notrufen an. Dagegen: Die englische Nummer 111 senkte die Einsatzzahlen im ersten Jahr nicht; nötig sind gute Abfrage, Rechtssicherheit und erreichbare Bereitschaftsdienste.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://eprints.whiterose.ac.uk/id/eprint/114531/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12988,
+      "name": "Integrierte Notfallzentren mit Leitstelle und Rettungsdienst verzahnen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Gemeinsame Ersteinschätzung kann Menschen an die passende Stelle lenken und Rettungsmittel entlasten. Dagegen: Studien zu Hausärzten in Notaufnahmen sind widersprüchlich; Personal und Investitionen sind aufwendig.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.cochrane.org/evidence/CD002097_yixianhulizhuanyerenyuanzaiyiyuanjizhenketigongfeijinjihuli",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12989,
+      "name": "Rettungsdienst entlasten, vernetzen oder modernisieren, ohne genanntes Mittel (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Das Ziel trifft das Problem wenig dringender Einsätze, das Land ist zuständig. Dagegen: Es ist kein konkretes Mittel genannt, daher ist keine deutliche Wirkung ableitbar.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12990,
+      "name": "Befugnisse von Notfallsanitätern erweitern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Mit erweiterten Kompetenzen versorgten Rettungskräfte in einer englischen Studie mehr Menschen vor Ort, ohne höhere Sterblichkeit. Dagegen: Das Berufsrecht liegt beim Bund, das Land kann nur den Rahmen im Rettungsdienst erweitern.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://eprints.whiterose.ac.uk/id/eprint/4813/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12991,
+      "name": "Ersthelfer per App oder Notrufsystem alarmieren (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Alarmierte Ersthelfer gehen bei Herzstillstand mit mehr Wiederbelebung und besserem Überleben einher. Dagegen: Hilft nur bei wenigen Notfällen und senkt weder unnötige Einsätze noch die Auslastung der Rettungswagen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://pubmed.ncbi.nlm.nih.gov/35283448/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12992,
+      "name": "Erste-Hilfe-Schulungen und Aufklärung der Bevölkerung (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Eine australische Kampagne stärkte die Haltung, den Rettungswagen nur im Notfall zu rufen. Dagegen: Die Wirkung hängt von bekannten Alternativen ab, für Schulkurse ist eine Entlastung des Rettungsdienstes kaum belegt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://doi.org/10.1186/s12961-019-0430-5",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12993,
+      "name": "Notruftelefon für akute Pflegeprobleme (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Kann bei plötzlichen Pflegeproblemen eine Alternative zum Rettungsdienst bieten. Dagegen: Betrifft nur einen Teil der Einsätze und hilft nur, wenn kurzfristig Pflegekräfte verfügbar sind; Wirkung kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12994,
+      "name": "Geburtshilfe wohnortnah sichern, ohne genannten Weg (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Der Bund kann über Vergütung und Fördermittel beitragen. Dagegen: Standorte planen die Länder, und es bleibt offen, wie Schließungen oder Lücken verhindert werden.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12995,
+      "name": "Notfallreform für Praxen, Kliniken und Rettungsdienst (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Kann Notaufnahme, Bereitschaftsdienst und Rettungsdienst gemeinsam steuern; der Bund ist für die Kassenleistungen zuständig. Dagegen: Die englische Nummer 111 brachte anfangs keine Entlastung, Personal bleibt knapp.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://eprints.whiterose.ac.uk/id/eprint/114531/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12996,
+      "name": "Notfallversorgung und Rettungsdienst stärken, ohne genannte Reformschritte (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Der Bund kann Vergütung und Zusammenarbeit regeln. Dagegen: Es ist nicht benannt, wie Notaufnahmen und Rettungsdienst entlastet werden sollen, daher ist keine deutliche Wirkung ableitbar.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12997,
+      "name": "Apotheken vor Ort stärken, ohne genannte Vergütungsänderung (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Der Bund regelt Aufgaben und Honorar der Apotheken und kann ihre Rolle ausbauen. Dagegen: Es fehlt, wie sich wirtschaftlich schwache Betriebe tragen und Nachfolger gefunden werden sollen.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [6201, 6202, 6203, 6204, 6205, 6206],
+      "massnahmen": [
+        {
+          "id": 12998,
+          "beschreibung": "Frühe Hilfen ausbauen und Zugang zu Familienhebammen oder Familienpatenschaften erleichtern.",
+          "ursachen_ids": [6201],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Familienhebammen helfen belasteten Familien nach der Geburt, der Bund finanziert die Frühen Hilfen bereits. Dagegen: Erreicht nur einen Teil der Familien und erhöht die Zahl der Hebammen nicht.",
+          "zitat": "Mehr Eltern- und Familienbildung. Wir bauen Beratungsangebote und Frühe Hilfen für Familien aus. Dafür stärken wir den Fonds Frühe Hilfen und setzen uns für eine bessere Vernetzung bestehender Strukturen ein. So erleichtern wir Familien, die auf Unterstützung angewiesen sind, den Zugang zu Familienhebammen oder ehrenamtlichen Familienpatenschaften.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=63",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12999,
+          "instrument": 12994,
+          "beschreibung": "Geburtshilfe und Versorgung von Kindern und Jugendlichen zukunftsfest umgestalten.",
+          "ursachen_ids": [6202, 6203],
+          "zitat": "Geburtshilfe und medizinische Versorgung von Kindern und Jugendlichen gestalten wir zukunftsfest um.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13000,
+          "instrument": 12996,
+          "beschreibung": "Notfallversorgung weiterentwickeln und den Rettungsdienst stärken, verzahnt mit der medizinischen Versorgung.",
+          "ursachen_ids": [6204, 6205],
+          "zitat": "Fehlanreize im Gesundheitssystem beseitigen. Wir entwickeln die Notfallversorgung weiter und stärken die Arbeit der Rettungsdienste – eng verzahnt mit der medizinischen Versorgung und dem Katastrophenschutz unter Beteiligung der Kommunen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13001,
+          "instrument": 12997,
+          "beschreibung": "Präsenzapotheken stärken und erhalten, unter anderem mit einer Apothekenreform.",
+          "ursachen_ids": [6206],
+          "zitat": "Apotheken stärken und erhalten. Sie sind nicht nur die erste und niederschwellige Anlaufstelle für viele Menschen mit ihren Gesundheitsanliegen. […] Mit einer Apothekenreform stärken wir die Präsenzapotheken und geben ihnen eine Zukunft.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13002,
+          "instrument": 12983,
+          "beschreibung": "Rettungswagen anschaffen und bestehende Kapazitäten ausbauen.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir werden die Einsatzfahrzeuge umfassend modernisieren, bestehende Kapazitäten ausbauen und gezielt neue […] sowie Rettungswagen anschaffen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13003,
+          "beschreibung": "Gemeinsame Leitstelle für den privatrechtlich organisierten Krankentransport schaffen und an die Leitstelle der Feuerwehr anbinden.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Einfache Krankentransporte könnten verlässlich an Krankentransporter statt an Rettungswagen gehen. Dagegen: Hängt von freien Kapazitäten der privaten Anbieter ab; die Wirkung ist bisher kaum untersucht.",
+          "zitat": "Ergänzend wollen wir eine gemeinsame Leitstelle für den privatrechtlich organisierten Krankentransport und eine leistungsfähige Schnittstelle zur integrierten Leitstelle der Berliner Feuerwehr schaffen, um die Steuerung von Einsätzen insgesamt effizienter zu gestalten.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=9",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13004,
+          "beschreibung": "Private Krankentransportunternehmen als zusätzliche Einsatzreserve einbinden, um den Rettungsdienst zu entlasten.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Zusätzliche Fahrzeuge können bei hoher Last einspringen. Dagegen: Als Reserve in der Katastrophenvorsorge gedacht, im Alltag ändert sich wenig; Rechtsrahmen und Vergütung müssen geklärt werden.",
+          "zitat": "Zur strukturellen Entlastung des Rettungsdienstes wollen wir private Krankentransportunternehmen und deren Leitstellen als zusätzliche Einsatzreserve stärker in die Katastrophenvorsorge einbinden und dafür die notwendigen organisatorischen und rechtlichen Voraussetzungen schaffen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=14",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13005,
+          "beschreibung": "Bau der gemeinsamen Leitstelle von Polizei und Feuerwehr zügig abschließen.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Moderne gemeinsame Technik kann Abläufe beschleunigen, der Bau läuft bereits. Dagegen: Verbindet Polizei und Feuerwehr, nicht den ärztlichen Bereitschaftsdienst; wenig dringende Einsätze werden dadurch kaum weniger.",
+          "zitat": "Den Bau der gemeinsamen Leitstelle von Polizei und Feuerwehr als zentrale Einsatzzentrale werden wir zügig zum Abschluss bringen, um Abläufe zu beschleunigen und die Zusammenarbeit der Einsatzkräfte weiter zu verbessern.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=9",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13006,
+          "beschreibung": "Poller und Kiezblocks abbauen, damit Rettungswagen nicht ausgebremst werden.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Einzelne Sperren können Umwege verursachen. Dagegen: In London verlängerten verkehrsberuhigte Viertel die Anfahrt der Feuerwehr insgesamt nicht; die Zahl wenig dringender Einsätze bleibt gleich.",
+          "zitat": "Berlin braucht freie Wege, keine künstlichen Barrieren. Rettungswagen, Feuerwehr und Lieferfahrzeuge dürfen nicht ausgebremst werden. Wir stoppen den Poller-Irrsinn und streichen die Gelder für immer mehr Poller und Kiezblocks.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=68",
+          "beleg_studie_url": "https://researchonline.lshtm.ac.uk/id/eprint/4674971",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13007,
+          "instrument": 12993,
+          "beschreibung": "Rund um die Uhr erreichbares Pflegenotfall-Telefon einführen, um unnötige Notfalleinsätze zu vermeiden.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir werden ein Pflegenotfall-Telefon einführen, das rund um die Uhr erreichbar ist und bei akuten Pflegeproblemen schnelle Hilfe bietet. […] Ziel ist es, akute Belastungssituationen im häuslichen Umfeld frühzeitig zu lösen und unnötige Notfalleinsätze zu vermeiden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=99",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13008,
+          "instrument": 12976,
+          "beschreibung": "Zukunftsprogramm Geburtshilfe für eine möglichst wohnortnahe Entbindung mit Vor- und Nachsorge",
+          "ursachen_ids": [6202],
+          "zitat": "Mit dem Aufbau eines „Zukunftsprogramms Geburtshilfe“ wollen wir eine möglichst wohnortnahe Entbindung inklusive Vor- und Nachsorge ermöglichen.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=97",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13009,
+          "instrument": 12987,
+          "beschreibung": "Landesrettungsdienstgesetz novellieren: Weiterleitung nicht dringlicher Fälle an Bereitschaftsdienst, Akutpflege und Notfall-Krankentransporter",
+          "ursachen_ids": [6205],
+          "zitat": "Auf Grundlage der geplanten Bundesreform werden wir das Landesrettungsdienstgesetz und dazugehörige Rechtsverordnungen novellieren, unter anderem mit der Flexibilisierung der Hilfsfristen bei nicht-dringlichen Fällen, der Schaffung von Rechtssicherheit für Weiterleitungen an den ärztlichen Bereitschaftsdienst oder die Akutpflege […] sowie dem Einsatz von Notfall-Krankentransportern bei nicht-dringlichen Fällen.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13010,
+          "instrument": 12983,
+          "beschreibung": "Temporäre Rettungsstandorte in Tourismusregionen ermöglichen",
+          "ursachen_ids": [6205],
+          "zitat": "Auf Grundlage der geplanten Bundesreform werden wir das Landesrettungsdienstgesetz und dazugehörige Rechtsverordnungen novellieren, unter anderem mit […] der Ermöglichung temporärer Rettungsstandorte in Tourismusregionen […].",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13011,
+          "instrument": 12988,
+          "beschreibung": "Integrierte Notfallzentren und Akutleitstellen landesweit etablieren und ausstatten",
+          "ursachen_ids": [6205],
+          "zitat": "Integrierte Notfallzentren und Akutleitstellen werden wir landesweit etablieren und mit den notwendigen Investitionsmitteln ausstatten.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13012,
+          "instrument": 12993,
+          "beschreibung": "Pflegenotrufnummer einführen oder an eine bundesweit einheitliche Rufnummer anschließen",
+          "ursachen_ids": [6205],
+          "zitat": "Ergänzend wollen wir eine Pflegenotrufnummer einführen oder an eine bundesweit einheitliche Rufnummer anschließen, um schnelle Hilfe im Notfall zu gewährleisten.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13013,
+          "instrument": 12991,
+          "beschreibung": "Landesweite Ersthelfer-App zur Einbindung registrierter Ersthelfer in die Rettungskette",
+          "ursachen_ids": [6205],
+          "zitat": "Mit der Einführung und Finanzierung einer landesweiten Ersthelfer-App nach dem Vorbild von LandIRetter in Kooperation mit Nachbarbundesländern ermöglichen wir die rechtssichere Einbindung von ausgebildeten und registrierten Ersthelfern in die Rettungskette.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13014,
+          "instrument": 12985,
+          "beschreibung": "Masterplan Boden- und Luftrettung mit flächendeckendem Telenotarzt, Gemeindenotfallsanitätern und moderner Leitstellentechnik.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir schaffen eine Notfallversorgung, die schnell, intelligent und verlässlich ist. Ein Masterplan für Boden- und Luftrettung, der flächendeckende Einsatz des Telenotarztes, Gemeindenotfallsanitäter und moderne Leitstellentechnik gehören dazu.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [6201, 6202, 6203, 6204, 6205, 6206],
+      "massnahmen": [
+        {
+          "id": 13015,
+          "beschreibung": "Schwerpunkt auf Haus- und Kinderärzte legen und die Ausbildungs- und Weiterbildungskapazitäten ausbauen.",
+          "ursachen_ids": [6203],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Aus- und Weiterbildungsplätze erhöhen den Nachwuchs, wenn viele Kinderärzte in Rente gehen; eine Förderung besteht bereits. Dagegen: Wirkt erst nach Jahren, löst die ungleiche Verteilung nicht; Studienplätze sind Ländersache.",
+          "zitat": "Bei den ärztlichen Berufen wollen wir den Schwerpunkt auf die Haus- und Kinderärztinnen und -ärzte legen und den Ausbau der Ausbildungs- und Weiterbildungskapazitäten vorantreiben sowie die Budgets für Hausärztinnen und -ärzte abschaffen. Denn wir brauchen nicht nur mehr Pflegekräfte, sondern auch mehr Haus- und Kinderärztinnen und -ärzte.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=32",
+          "beleg_studie_url": "https://www.kbv.de/praxis/praxisfuehrung/weiterbildungsfoerderung",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13016,
+          "instrument": 12996,
+          "beschreibung": "Notfallversorgung und Rettungsdienst verstärken und Barrieren zwischen Praxen und Krankenhäusern abbauen.",
+          "ursachen_ids": [6204, 6205],
+          "zitat": "Wir möchten die Notfallversorgung und den Rettungsdienst verstärken, Barrieren zwischen Praxen, Krankenhäusern und weiteren Versorgungseinrichtungen aufheben und die Zusammenarbeit im Gesundheitswesen auch durch den Einsatz von Telemedizin und Telepharmazie verbessern.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13017,
+          "instrument": 12997,
+          "beschreibung": "Apotheken vor Ort stärken als Anlaufstellen für Therapiebegleitung und Arzneimittelversorgung.",
+          "ursachen_ids": [6206],
+          "zitat": "Wir stärken Apotheken vor Ort als wichtige Anlaufstellen für Prävention, Therapiebegleitung und eine sichere Arzneimittelversorgung.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13018,
+          "beschreibung": "Psychosozialen Arbeitsplatz der Leitstelle der Berliner Feuerwehr verstetigen",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Psychosoziale Anrufe können schon in der Leitstelle beraten statt mit Rettungswagen beantwortet werden; das Angebot besteht bereits. Dagegen: Ein einzelner Arbeitsplatz erreicht nur wenige Fälle, die Wirkung ist kaum untersucht.",
+          "zitat": "Zudem verstetigen wir das Sozialmedizinische Akutteam der Berliner Feuerwehr […] den psychosozialen Arbeitsplatz der Leitstelle der Berliner Feuerwehr als Teil der Gefahrenabwehr.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=31",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13019,
+          "beschreibung": "Eltern-Kind-Zentrum in Rostock: Zusammenarbeit der zwei großen Kliniken für Neugeborene und Mütter",
+          "ursachen_ids": [6202],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bündelt Geburtshilfe und Kinderklinik; fehlt die Kinderklinik, schließen Geburtsabteilungen laut Studie eher. Dagegen: Hilft vor allem einer Stadt, die Fläche profitiert kaum; Umbau und Abstimmung der Träger brauchen Jahre.",
+          "zitat": "In MV´s größter und geburtenstärkster Stadt […] die Versorgung von Neugeborenen und Müttern auf komplett neue Füße, indem die Umsetzung eines wegweisenden Konzepts zur Zusammenarbeit der beiden großen Kliniken in Rostock in einem Eltern - Kind - Zentrum (ELKI) ermöglicht wird.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=30",
+          "beleg_studie_url": "https://doi.org/10.1186/s12913-023-09204-1",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13020,
+          "instrument": 12977,
+          "beschreibung": "Hebammenkreißsaal bundesrechtlich verankern, damit Geburten interventionsarm begleitet werden können",
+          "ursachen_ids": [6202],
+          "zitat": "Um dies zu gewährleisten und ein interventionsarmes und zugewandtes Betreuungsumfeld in Geburtskliniken zu fördern, werden wir uns dafür einsetzen, dass der Hebammenkreißsaal als Versorgungsform […] verankert wird.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13021,
+          "instrument": 12983,
+          "beschreibung": "Luftrettung um einen weiteren Rettungshubschrauber in Westmecklenburg verstärken",
+          "ursachen_ids": [6205],
+          "zitat": "Die Luftrettung wird um einen weiteren Rettungshubschrauber in Westmecklenburg verstärkt, um überall im Land gute und schnelle Hilfe zu gewährleisten.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13022,
+          "instrument": 12986,
+          "beschreibung": "Telemedizinische Kooperationen unter anderem mit dem Rettungsdienst schaffen",
+          "ursachen_ids": [6205],
+          "zitat": "Um jedoch eine flächendeckende medizinische Versorgung sicherzustellen, werden wir die Telemedizin im Land weiter ausbauen und telemedizinische Kooperationen zwischen […] Krankenhäusern, dem Rettungsdienst, der ambulanten Versorgung, den Reha - Kliniken und den Pflegeeinrichtungen schaffen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13023,
+          "instrument": 12984,
+          "beschreibung": "Rettungsdienste mit verlässlicher Landesfinanzierung und guter Ausstattung unterstützen",
+          "ursachen_ids": [6205],
+          "zitat": "Wir unterstützen deshalb weiterhin Rettungsdienste […]. Auf Landesseite sorgen wir für eine weiterhin verlässliche Finanzierung und gute Ausstattung.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=49",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13024,
+          "instrument": 12975,
+          "beschreibung": "Bestehende Geburtsstationen sollen gesichert werden, sofern die medizinische Qualität gewährleistet ist",
+          "ursachen_ids": [6202],
+          "zitat": "Bestehende Geburtsstationen werden gesichert, sofern die medizinische Qualität gewährleistet ist.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13025,
+          "instrument": 12977,
+          "beschreibung": "Hebammengeführte Kreißsäle sollen gezielt ausgebaut werden",
+          "ursachen_ids": [6202],
+          "zitat": "Hebammengeführte Kreißsäle werden gezielt ausgebaut.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13026,
+          "instrument": 12985,
+          "beschreibung": "Telemedizin und Telenotarzt sowie Gemeindenotfallsanitäter in der Fläche ausrollen",
+          "ursachen_ids": [6205],
+          "zitat": "Digitale Instrumente wie Telemedizin […] der Telenotarzt und Gemeindenotfallsanitäter ergänzen die Versorgung. Positive Erfahrungen mit telemedizinischen Projekten werden genutzt und in der Fläche ausgerollt.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [6201, 6202, 6203, 6204, 6205, 6206],
+      "massnahmen": [
+        {
+          "id": 13027,
+          "beschreibung": "Bessere Arbeitsbedingungen und gerechte Bezahlung für Hebammen in der Geburtshilfe",
+          "ursachen_ids": [6201],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Setzt an Belastung und Einkommen an; Hebammen mit Burnout denken laut Studie häufiger ans Aufhören. Dagegen: Honorare und Löhne handeln Kassen, Verbände und Tarifparteien aus; wie viele dadurch mehr arbeiten, ist kaum gemessen.",
+          "zitat": "In der Geburtshilfe werden wir die flächendeckende […] fördern und für alle Hebammen bessere Arbeitsbedingungen, eine gerechte Bezahlung sowie für die zu Betreuenden größtmögliche Sicherheit schaffen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=89",
+          "beleg_studie_url": "https://doi.org/10.18332/ejm/150582",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13028,
+          "beschreibung": "Ausbau hebammengeleiteter Kreißsäle",
+          "ursachen_ids": [6202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Laut Bonner Studie sichere Geburten, weniger Eingriffe, zufriedenere Hebammen. Dagegen: Setzt eine bestehende Geburtsklinik voraus und verhindert Schließungen nicht nachweislich; der Bund kann nur Anreize setzen.",
+          "zitat": "Wir setzen uns für den Ausbau der hebammengeleiteten Kreißsäle ein.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=90",
+          "beleg_studie_url": "https://www.land.nrw/pressemitteilung/gesundheitsminister-laumann-und-universitaetsklinikum-bonn-stellen",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13029,
+          "beschreibung": "Aus- und Weiterbildungen in der Geburtshilfe stärken, Ausstattung der Geburtshilfeeinrichtungen verbessern",
+          "ursachen_ids": [6201, 6202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Aus- und Weiterbildung und bessere Ausstattung können die Geburtshilfe stützen. Dagegen: Belastung und Einkommen als Gründe fürs Kürzertreten bleiben, Umfang und Finanzierung sind offen; Kliniken fördern die Länder.",
+          "zitat": "Wir werden uns für Aus- und Weiterbildungen sowie eine bessere Ausstattung der Geburtshilfeeinrichtungen stark machen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=90",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13030,
+          "beschreibung": "Versorgungslücken bei Kinderärzt*innen abbauen",
+          "ursachen_ids": [6203],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Benennt die ungleiche Verteilung der Kinderärzte als Aufgabe, der Bund setzt den Rahmen der Bedarfsplanung. Dagegen: Es fehlt, wie zusätzliche Kapazität entstehen oder in unterversorgte Gebiete kommen soll.",
+          "zitat": "Die Versorgung von Kindern und Jugendlichen werden wir weiter verbessern und hierbei auch auf eine verlässliche Arzneimittelversorgung und den Abbau von Versorgungslücken bei Kinderärzt*innen und -psychotherapeut*innen achten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=90",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13031,
+          "instrument": 12995,
+          "beschreibung": "Umfassende Reform der Notfallversorgung einschließlich des Rettungsdienstes auf den Weg bringen",
+          "ursachen_ids": [6204, 6205],
+          "zitat": "Ziel muss es deshalb auch sein, umgehend eine umfassende Reform der Notfallversorgung einschließlich des Rettungsdienstes auf den Weg zu bringen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=89",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13032,
+          "beschreibung": "Kommunen sollen Rettungsdienst und andere übertragene Aufgaben vollständig von Bund und Ländern finanziert bekommen",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Entlastet Kommunen und kann die Vorhaltung im Rettungsdienst sichern. Dagegen: Ändert an wenig dringenden Einsätzen nichts, den Betrieb zahlen überwiegend die Krankenkassen; die Finanzierung ist ungeklärt.",
+          "zitat": "An die Kommunen übertragene Aufgaben wie die Bereitstellung von Rettungsdiensten, die Unterbringung und Integration von Geflüchteten oder beispielsweise die Jugendsozialarbeit müssen vollständig von Bund und Ländern übernommen werden",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=108",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13033,
+          "beschreibung": "Finanzierung der Apotheken reformieren, Telepharmazie und niedrigschwellige Impfangebote stärken",
+          "ursachen_ids": [6206],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Das Honorar bestimmt mit, ob sich umsatzschwache Apotheken tragen; Telepharmazie kann Lücken überbrücken. Dagegen: Laut Gutachterin verhindert das Honorar allein keine Schließungen; Nachfolge und Finanzierung bleiben offen.",
+          "zitat": "Die Finanzierung der Apotheken wollen wir im Hinblick auf die Sicherstellung einer guten, flächendeckenden und effizienten Versorgung reformieren und gleichzeitig den Heilberuf der Apotheker*innen auch durch erweiterte Möglichkeiten von Telepharmazie oder niedrigschwelliger Impfangebote stärken.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=89",
+          "beleg_studie_url": "https://www.apotheke-adhoc.de/nachrichten/detail/politik/honorar-kann-nicht-alle-apotheken-retten-interview-mit-2hm-gutachterin-iris-an-der-heiden/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13034,
+          "beschreibung": "Novellierung der Approbationsordnungen des Pharmazie- und Medizinstudiums (Nachwuchs)",
+          "ursachen_ids": [6206],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine zeitgemäße Ausbildung kann den Apothekerberuf attraktiver machen, der Bund kann sie mit Zustimmung der Länder ändern. Dagegen: Wirkt erst nach Jahren und ändert nichts am niedrigen Umsatz vieler Apotheken.",
+          "zitat": "Wir setzen uns für eine Novellierung der Approbationsordnungen des Pharmazie- und Medizinstudiums ein.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=90",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13035,
+          "instrument": 12978,
+          "beschreibung": "Personelle Ausstattung in Kreißsälen verbessern.",
+          "ursachen_ids": [6202],
+          "zitat": "Wir Grüne wollen die personelle Ausstattung in Kreißsälen verbessern und so die Arbeitsbedingungen für Hebammen attraktiver machen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=206",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13036,
+          "instrument": 12977,
+          "beschreibung": "Hebammengeführte Kreißsäle in Kliniken zur Regel machen.",
+          "ursachen_ids": [6202],
+          "zitat": "Ergänzend sollen hebammengeführte Kreißsäle in Kliniken zur Regel werden.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=206",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13037,
+          "instrument": 12980,
+          "beschreibung": "Flächendeckendes Netz an Hebammenangeboten mit Geburtshäusern und aufsuchender Betreuung, zuerst in unterversorgten Bezirken.",
+          "ursachen_ids": [6202],
+          "zitat": "Wir wollen ein flächendeckendes Netz an Hebammenangeboten aufbauen, das Geburtshäuser, aufsuchende Betreuung und wohnortnahe Angebote umfasst, insbesondere in bisher unterversorgten Bezirken.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=206",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13038,
+          "instrument": 12988,
+          "beschreibung": "Notfallversorgung weiterentwickeln mit vorklinischer Versorgung durch den Rettungsdienst und integrierten Rettungsstellen.",
+          "ursachen_ids": [6205],
+          "zitat": "Dazu gehört auch eine Weiterentwicklung der Notfallversorgung mit dem Dreiklang aus Gesundheitsnotfallkompetenz, differenzierter vorklinischer Versorgung durch den Rettungsdienst sowie integrierten Rettungsstellen",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=202",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13039,
+          "beschreibung": "Breite Safety Lanes für Einsatzfahrzeuge und weniger Staus, damit Rettungsdienste schneller am Einsatzort sind.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Freie Spuren können Fahrzeiten verkürzen. Dagegen: Weder sinkt die Zahl wenig dringender Einsätze, noch gibt es mehr Rettungswagen; der Umbau vieler Straßen dauert, die Wirkung auf Eintreffzeiten ist wenig untersucht.",
+          "zitat": "Breite Safety Lanes für Einsatzfahrzeuge und weniger Staus sorgen dafür, dass Feuerwehr, Polizei und Rettungsdienste schneller am Einsatzort sind.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=89",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13040,
+          "beschreibung": "Personaloffensive für mehr Notfallsanitäter*innen und eigene Laufbahn für den Rettungsdienst.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Personal fehlt und viele erwägen laut Befragungen den Ausstieg; bessere Laufbahnen können binden. Dagegen: Unnötige Einsätze sinken dadurch nicht, Ausbildung dauert drei Jahre; die Wirkung solcher Offensiven ist wenig untersucht.",
+          "zitat": "Es braucht eine Personaloffensive zur Gewinnung von mehr Notfallsanitäter*innen und eine eigene Laufbahn für den Rettungsdienst.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=235",
+          "beleg_studie_url": "https://www.aerzteblatt.de/archiv/228965/Rettungsdienst-Grosser-Personalmangel",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13041,
+          "instrument": 12989,
+          "beschreibung": "Patient*innensteuerung verbessern, damit Menschen mit pflegerischen Bedarfen oder psychischen Krisen angemessen versorgt werden.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir wollen die Patient*innensteuerung verbessern, damit neben der Notfallmedizin auch die Versorgung von Menschen mit akuten pflegerischen Bedarfen oder akuten psychische Krisen angemessen adressiert wird.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=235",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13042,
+          "instrument": 12982,
+          "beschreibung": "Runder Tisch Rettungsdienst, damit Hilfesuchende an die geeignete Stelle gelangen.",
+          "ursachen_ids": [6205],
+          "zitat": "Mit einem Runden Tisch „Rettungsdienst“ werden wir die unterschiedlichen Akteur*innen mit der Gesundheitsversorgung verzahnen, damit jede*r Hilfesuchende an die geeignete Stelle […] gelangt und dort die passende Hilfe bekommt.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=235",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13043,
+          "beschreibung": "Bundesreform der Notfallversorgung, die den Rettungsdienst nicht mehr nur als Transportleistung vergütet.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Wird auch die Versorgung vor Ort bezahlt, entfällt der Anreiz, wenig dringende Fälle in die Klinik zu fahren. Dagegen: Das Land kann nur über den Bundesrat mitwirken; die Wirkung der Vergütungsänderung ist kaum untersucht.",
+          "zitat": "Die bisher verschleppte Reform der Notfallversorgung auf Bundesebene muss kommen und dafür Sorge tragen, dass der Rettungsdienst nicht mehr nur als Transportleistung verstanden und vergütet wird.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=235",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13044,
+          "instrument": 12984,
+          "beschreibung": "Berliner Feuerwehr- und Rettungsdienstakademie endlich fertigstellen.",
+          "ursachen_ids": [6205],
+          "zitat": "Die Berliner Feuerwehr- und Rettungsdienstakademie wollen wir endlich fertigstellen",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=226",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13045,
+          "instrument": 12975,
+          "beschreibung": "Wohnortnahe, ausreichende Versorgung der Geburtshilfe ermöglichen",
+          "ursachen_ids": [6202],
+          "zitat": "Für eine geschlechtergerechte Gesundheitsversorgung wollen wir: eine wohnortnahe, ausreichende Versorgung der Geburtshilfe […] ermöglichen.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=83",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13046,
+          "instrument": 12980,
+          "beschreibung": "Geburtshilfe stärken: hebammengeleitete Kreißsäle, Geburtshäuser und mobile Hebammenangebote ausbauen",
+          "ursachen_ids": [6202],
+          "zitat": "Für eine geschlechtergerechte Gesundheitsversorgung wollen wir: […] die Stärkung der Geburtshilfe: d. h. hebammengeleitete Kreißsäle, den Ausbau von Geburtshäusern und mobilen Hebammenangeboten.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=83",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13047,
+          "instrument": 12976,
+          "beschreibung": "Landeskonzept für ein flächendeckendes, qualitätsgesichertes Versorgungsnetz rund um die Geburt",
+          "ursachen_ids": [6202],
+          "zitat": "Für eine geschlechtergerechte Gesundheitsversorgung wollen wir: […] ein Landeskonzept für ein flächendeckendes, qualitätsgesichertes und sektorenübergreifendes Versorgungsnetz rund um die Geburt.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=83",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13048,
+          "instrument": 12977,
+          "beschreibung": "Hebammengeleitete Kreißsäle landesweit etablieren, damit jede Gebärende die Wahl hat",
+          "ursachen_ids": [6202],
+          "zitat": "Das Erfolgsprojekt „hebammengeleiteter Kreißsaal“ in Halle, Dessau-Roßlau, Stendal und Wernigerode wollen wir landesweit etablieren, sodass jede Gebärende die Wahl hat, ihr Kind in einer solchen Umgebung zur Welt zu bringen.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=82",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13049,
+          "instrument": 12982,
+          "beschreibung": "Runder Tisch Geburtshilfe initiieren",
+          "ursachen_ids": [6202],
+          "zitat": "Um die Bedingungen für eine gesunde Geburt grundsätzlich zu stärken, wollen wir einen Runden Tisch Geburtshilfe initiieren.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=82",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13050,
+          "instrument": 12975,
+          "beschreibung": "Geburtshilfliche Versorgung und Kinderheilkunde im Zuge der Krankenhausreform sichern",
+          "ursachen_ids": [6202],
+          "zitat": "Insbesondere die ambulante und stationäre geburtshilfliche Versorgung und die Kinderheilkunde gilt es zu sichern.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=80",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13051,
+          "instrument": 12987,
+          "beschreibung": "Gebündelte Leitzentrale für Rettungsdienst (112) und ärztlichen Bereitschaftsdienst (116 117)",
+          "ursachen_ids": [6205],
+          "zitat": "Wir wollen im Land eine gebündelte Leitzentrale für den Rettungsdienst (112) und den ärztlichen Bereitschaftsdienst (116 117) schaffen.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=80",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13052,
+          "instrument": 12985,
+          "beschreibung": "Gemeindenotfallsanitäter und Tele-Notärzte im Rettungsdienst unterstützen",
+          "ursachen_ids": [6205],
+          "zitat": "Wir unterstützen zusätzlich Ansätze wie die Gemeindenotfallsanitäter*innen und Tele-Notärzt*innen im Rettungsdienst.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=80",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [6201, 6202, 6203, 6204, 6205, 6206],
+      "massnahmen": [
+        {
+          "id": 13053,
+          "instrument": 12995,
+          "beschreibung": "Notfallreform: Krankenhäuser, Ärzte und Rettungsdienst besser vernetzen, integrieren und koordinieren.",
+          "ursachen_ids": [6204, 6205],
+          "zitat": "Auch müssen Krankenhäuser, Ärzte und der Rettungsdienst mit einer Notfallreform besser vernetzt, integriert und koordiniert werden.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=33",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13054,
+          "instrument": 12978,
+          "beschreibung": "Hebammenmangel in der Geburtshilfe angehen (bessere Arbeitsbedingungen, Betreuungsschlüssel) und das Land übernimmt die Versicherung geburtshilflich tätiger Hebammen.",
+          "ursachen_ids": [6202],
+          "zitat": "In der Geburtshilfe wollen wir den stationären und ambulanten Mangel an Hebammen angehen, u. a. mit besseren Arbeitsbedingungen in den Krankenhäusern und einem festgelegten Betreuungsschlüssel. Hierbei übernimmt das Land zum Beispiel auch die Versicherung der Hebammen, die geburtshilflich tätig sind",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=116",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13055,
+          "instrument": 12989,
+          "beschreibung": "Rettungsdienst modernisieren und die Notfallversorgung bedarfsgerechter und vernetzter gestalten.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir wollen den Rettungsdienst modernisieren und die Notfallversorgungsstrukturen bedarfsgerechter und vernetzter gestalten.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=114",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13056,
+          "instrument": 12987,
+          "beschreibung": "Rettungsdienste und Notaufnahmen durch telefonische Vorberatung über ärztliche Bereitschaftsdienste entlasten.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir wollen die Rettungsdienste und die Notaufnahmen der Berliner Krankenhäuser mittels telefonischer Vorberatung durch ärztliche Bereitschaftsdienste von ambulanter Betreuung entlasten.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=114",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13057,
+          "instrument": 12983,
+          "beschreibung": "Eintreffzeiten der Rettungsfahrzeuge auf deutlich unter zehn Minuten bringen, mit mehr Personal und Fahrzeugen (Grenzfall: im Feuerwehr-Abschnitt).",
+          "ursachen_ids": [6205],
+          "zitat": "Die Eintreffzeiten der Rettungsfahrzeuge müssen wieder ein Niveau von deutlich unter zehn Minuten pro Einsatz erreichen. Dies geht nur mit mehr Personal und mehr Fahrzeugen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13058,
+          "instrument": 12983,
+          "beschreibung": "Rettungswachen modernisieren und Rettungswagen sowie Hubschrauber bedarfsgerechter verteilen",
+          "ursachen_ids": [6205],
+          "zitat": "Rettungswachen modernisieren, Rettungswagen und Hubschrauber bedarfsgerechter im Flächenland Mecklenburg-Vorpommern verteilen.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=128",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13059,
+          "instrument": 12991,
+          "beschreibung": "Landesweit einheitliche Ersthelfer-App betreiben und in Leitstellenprozesse integrieren",
+          "ursachen_ids": [6205],
+          "zitat": "Wir Freie Demokraten werden: […] die landesweit einheitliche Ersthelfer-App verlässlich betreiben, weiterentwickeln und in Leitstellenprozesse integrieren.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=128",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13060,
+          "beschreibung": "Hilfsfristen reformieren: Entscheidend soll vor allem die Qualität der Versorgung am Patienten sein, nicht allein die Fahrzeit.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Außer bei Herzstillstand fand eine dänische Studie keinen Zusammenhang von Eintreffzeit und Sterblichkeit, Qualität kann besser steuern. Dagegen: Eine neue Messgröße schafft allein keine Kapazität und kann längere Wartezeiten zulassen.",
+          "zitat": "Dabei reformieren wir die bestehenden Hilfsfristen: Entscheidend soll nicht allein die Fahrzeit sein, sondern vor allem die Qualität der Versorgung am Patienten.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=62",
+          "beleg_studie_url": "https://pubmed.ncbi.nlm.nih.gov/37788140/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13061,
+          "instrument": 12986,
+          "beschreibung": "Telenotarzt-Konzept, das im Süden erprobt wird, landesweit etablieren.",
+          "ursachen_ids": [6205],
+          "zitat": "Das im Süden des Landes in Erprobung befindliche Konzept des Telenotarztes konnte bereits seinen Nutzen unter Beweis stellen. […] Wir befürworten daher ausdrücklich die landesweite Etablierung des Projektes.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=62",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13062,
+          "beschreibung": "Landesweite Etablierung des Gemeindenotfallsanitäters ablehnen.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bindet kein Fachpersonal in einem neuen Dienst, dessen Oldenburger Auswertung nur begrenzt aussagekräftig ist. Dagegen: Verzichtet auf ein Angebot, das wenig dringende Fälle vor Ort versorgt und Rettungswagen entlastet.",
+          "zitat": "Die landesweite Etablierung des Projektes des Gemeindenotfallsanitäters lehnen wir ab.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=62",
+          "beleg_studie_url": "https://innovationsfonds.g-ba.de/presse/pressemitteilungen-meldungen/1221/",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13063,
+          "instrument": 12991,
+          "beschreibung": "Ersthelfer-Apps flächendeckend ausrollen, über die qualifiziertes Personal bei Notfällen in der Nähe helfen kann.",
+          "ursachen_ids": [6205],
+          "zitat": "Zur Verbesserung der Qualität und der schnelleren Hilfe wollen wir Ersthelferapps flächendeckend ausrollen.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13064,
+          "instrument": 12987,
+          "beschreibung": "Standardisierte Arbeitsanweisungen einführen, damit unnötige Rettungsdiensteinsätze bereits in der Leitstelle verhindert werden.",
+          "ursachen_ids": [6205],
+          "zitat": "Darüber hinaus wollen wir über Standardisierte Arbeitsanweisungen (SAA) für mehr Einheitlichkeit und Entlastung sorgen. Dadurch können unnötige Einsätze im Rettungsdienst bereits in der Leitstelle verhindert werden.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13065,
+          "beschreibung": "Anzahl der Leitstellen auf maximal drei bis vier landesweite Leitstellen verringern.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Nach einer Schweizer Zusammenlegung wurde die Dringlichkeit treffender eingeschätzt. Dagegen: Der Erfolg hing von der Qualität der stärkeren Leitstelle ab; Umbau und Abstimmung mit den Kreisen sind aufwendig.",
+          "zitat": "Dafür werden wir uns dafür einsetzen, dass nicht mehr in (fast) jedem Landkreis eine Leitstelle betrieben wird, sondern maximal 3-4 Leitstellen, welche die Regionen des Landes abdecken und in Krisenfällen unterstützen.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=63",
+          "beleg_studie_url": "https://doi.org/10.1186/s13049-017-0383-z",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [6201, 6202, 6203, 6204, 6205, 6206],
+      "massnahmen": [
+        {
+          "id": 13066,
+          "beschreibung": "Versandhandel mit rezeptpflichtigen Medikamenten nicht mehr zulassen",
+          "ursachen_ids": [6206],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Schützt Apotheken vor Konkurrenz durch Versender. Dagegen: Der Versand hatte 2017 nur rund 1 % des Umsatzes mit rezeptpflichtigen Mitteln, der Rückgang begann früher; das Verbot ist rechtlich umstritten und nimmt eine Bezugsquelle.",
+          "zitat": "Den Versandhandel mit rezeptpflichtigen Medikamenten lassen wir nicht mehr zu, da er zu Wettbewerbsverzerrungen beiträgt.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=29",
+          "beleg_studie_url": "https://www.iwkoeln.de/studien/jasmina-kirchhoff-christian-rusche-keine-bedrohung-fuer-den-apothekenmarkt-381147.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 69, 70, 17, 42) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 6,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13067,
+          "instrument": 12981,
+          "beschreibung": "Einsatz für Ausnahmen von starren Fallzahl-Vorgaben, damit Frühgeborenen- und Geburtshilfe in der Fläche erhalten bleiben.",
+          "ursachen_ids": [6202],
+          "zitat": "Wir werden uns auf allen politischen Ebenen für eine Ausnahmeregelung einsetzen, die regionalen Besonderheiten Rechnung trägt.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13068,
+          "beschreibung": "Geburtshilfestationen über individuelle Budget-Vereinbarungen flächendeckend absichern.",
+          "ursachen_ids": [6202],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine von der Geburtenzahl unabhängige Finanzierung setzt am Kostendruck kleiner Abteilungen an; US-Daten zeigen mehr Schließungen bei Verlusten. Dagegen: Personalmangel bleibt, und die Klinikvergütung regelt der Bund.",
+          "zitat": "Regionale Grundversorgung, Notaufnahmen und Geburtshilfestationen werden wir daher durch individuelle Budget-Vereinbarungen flächendeckend absichern.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=61",
+          "beleg_studie_url": "https://www.managedhealthcareexecutive.com/view/low-birth-volume-finances-tied-to-hospital-obstetric-unit-closures",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13069,
+          "instrument": 12981,
+          "beschreibung": "Einführung der Leistungsgruppen nicht starr nach Bundesmaßstäben, sondern an Landesverhältnisse angepasst (Geburtshilfe besonders gefährdet)",
+          "ursachen_ids": [6202],
+          "zitat": "Wir werden dafür sorgen, dass die Einführung von Leistungsgruppen nicht starr nach bundesweiten Maßstäben erfolgt",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=238",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13070,
+          "instrument": 12983,
+          "beschreibung": "Hilfsfrist einhalten durch mehr dezentrale Rettungswachen und Ausweitung der Luftrettung",
+          "ursachen_ids": [6205],
+          "zitat": "Wir werden dafür sorgen, dass die Hilfsfrist durch den Rettungsdienst eingehalten werden kann. Das bedeutet mehr Dezentralisierung der Rettungswachen und eine Ausweitung der Luftrettung.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=239",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13071,
+          "instrument": 12991,
+          "beschreibung": "Freiwillige mobile Ersthelfer (First Responder) in das Notrufsystem aufnehmen",
+          "ursachen_ids": [6205],
+          "zitat": "Wir werden deshalb mobile Ersthelfer (First Responder) flankierend zum Rettungsdienst auf freiwilliger Basis in das Notrufsystem aufnehmen.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=240",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13072,
+          "beschreibung": "Feuerwehrführerschein: Angehörige von Rettungsdienst und Feuerwehr dürfen größere Einsatzfahrzeuge bis 7,5 t mit Klasse B fahren",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Kräfte dürfen schwere Einsatzfahrzeuge fahren, das erleichtert die Besetzung. Dagegen: Wenig dringende Einsätze bleiben gleich, und der Engpass liegt eher bei ausgebildeten Rettungskräften als beim Führerschein.",
+          "zitat": "Diese landesrechtliche Fahrberechtigung ermöglicht es allen Angehörigen von Feuerwehr, Rettungsdienst und Katastrophenschutz, mit einem normalen PKW-Führerschein (Klasse B) auch größere Einsatzfahrzeuge bis 7,5 t zu fahren",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=114",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [6201, 6202, 6203, 6204, 6205, 6206],
+      "massnahmen": [
+        {
+          "id": 13073,
+          "beschreibung": "Heilberufe, auch Hebammen, Apotheken und Notfallsanitäter, eigenverantwortlicher und mit erweiterten Befugnissen",
+          "ursachen_ids": [6205, 6206],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Rettungskräfte mit erweiterten Kompetenzen versorgten in England mehr Menschen vor Ort; Apotheken könnten neue Aufgaben erhalten. Dagegen: Umfang und Vergütung sind offen, ob es Apotheken erhält, ist kaum untersucht.",
+          "zitat": "Apotheker*innen, Pflegekräfte, Therapeut*innen, Hebammen, medizinische Fachangestellte und Notfallsanitäter*innen bringen ihre speziellen Kompetenzen mit und sind für eine gute Versorgung unentbehrlich. Sie sollen stärker eigenverantwortlich behandeln und beraten können. Wir wollen die Befugnisse der Heilberufe ausweiten und eine flächendeckende Versorgung gewährleisten.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=19",
+          "beleg_studie_url": "https://eprints.whiterose.ac.uk/id/eprint/4813/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13074,
+          "beschreibung": "Kommunale Versorgungszentren fördern, die ambulante Versorgung auch mit notfallmedizinischen Behandlungen verbinden",
+          "ursachen_ids": [6204],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Schafft eine Anlaufstelle für akute Fälle außerhalb der Klinik. Dagegen: Studien zu Hausärzten in Notaufnahmen zeigen keine klare Entlastung; der Bund kann nur fördern, Personal und Träger vor Ort müssen gefunden werden.",
+          "zitat": "Wir wollen kommunale Versorgungszentren als Rückgrat der wohnortnahen Gesundheitsversorgung fördern! Sie sollen zentrale Anlaufstelle für Patient*innen sein und die ambulante Versorgung mit akutstationären, notfallmedizinischen […] Behandlungen verbinden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=19",
+          "beleg_studie_url": "https://www.cochrane.org/evidence/CD002097_yixianhulizhuanyerenyuanzaiyiyuanjizhenketigongfeijinjihuli",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13075,
+          "instrument": 12978,
+          "beschreibung": "Eins-zu-eins-Betreuung von Schwangeren und Gebärenden durch bessere Personalschlüssel.",
+          "ursachen_ids": [6202],
+          "zitat": "Eine Eins-zu-eins-Betreuung von Schwangeren und Gebärenden, auch bei Fehlgeburt oder Abbruch, soll durch bessere Personalschlüssel statt Lohneinbußen ermöglicht werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=139",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13076,
+          "instrument": 12992,
+          "beschreibung": "Gewaltprävention, Erste-Hilfe-Schulungen und Sensibilisierung der Bevölkerung, um den Rettungsdienst zu entlasten.",
+          "ursachen_ids": [6205],
+          "zitat": "Zur Notfallversorgung wollen wir Gewaltprävention, Erste-Hilfe-Schulungen an Schulen und Sensibilisierung der Bevölkerung, um den Rettungsdienst zu entlasten.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=139",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13077,
+          "instrument": 12989,
+          "beschreibung": "Rettungsdienst von nicht unbedingt notwendigen Aufgaben entlasten, ohne das Qualifikationsniveau abzusenken.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir wollen den Rettungsdienst von nicht unbedingt notwendigen Aufgaben entlasten und effizient aufstellen, ohne das Qualifikationsniveau bei der Besetzung von Einsatzwagen in der Notfallversorgung abzusenken.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=297",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13078,
+          "instrument": 12983,
+          "beschreibung": "Personalstärken im Rettungsdienst über die Berufsfeuerwehr sichern, damit Zeitrahmen eingehalten werden.",
+          "ursachen_ids": [6205],
+          "zitat": "Die Berufsfeuerwehr muss so aufgestellt werden, dass die vorgegebenen Zeitrahmen und Personalstärken im Rettungsdienst und im Brandschutz eingehalten werden können.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=297",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13079,
+          "instrument": 12975,
+          "beschreibung": "Hebammenversorgung und Geburtshilfe im Land stärken und ausbauen, damit Schwangere wohnortnah betreut werden.",
+          "ursachen_ids": [6202],
+          "zitat": "Die Hebammenversorgung und Geburtshilfe im Land stärken und ausbauen, damit Schwangere wohnortnah betreut werden können.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13080,
+          "instrument": 12979,
+          "beschreibung": "Versorgungslücken im ländlichen Raum durch Beleghebammen schließen, mit besserer Vergütung.",
+          "ursachen_ids": [6202],
+          "zitat": "Wir wollen Versorgungslücken im ländlichen Raum durch Beleghebammen schließen. Dafür müssen die Rahmenbedingungen für Beleghebammen deutlich verbessert werden, etwa durch eine angemessene Vergütung.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13081,
+          "instrument": 12992,
+          "beschreibung": "Ersthelfende-Programm und Erste-Hilfe-Kurse an Schulen auf das ganze Land ausweiten.",
+          "ursachen_ids": [6205],
+          "zitat": "So wollen wir die Erste-Hilfe-Kurse an Schulen ausbauen und das bereits erfolgreich erprobte „Ersthelfende-Programm“ auf das gesamte Land ausweiten.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=18",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13082,
+          "beschreibung": "Krankenhäuser in öffentlicher oder gemeinnütziger Hand, damit kostenintensive Abteilungen wie die Geburtshilfe nicht geschlossen werden.",
+          "ursachen_ids": [6202],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Öffentliche Träger können defizitäre Geburtshilfe eher weiterführen. Dagegen: In Deutschland waren wenige Geburten und fehlende Kinderklinik die gefundenen Faktoren für Schließungen; Übernahmen sind teuer und rechtlich schwierig.",
+          "zitat": "Krankenhäuser in öffentlicher (und gemeinnütziger) Hand, damit Konzerne wie AMEOS im Salzlandkreis nicht nach Umsatz kostenintensive Abteilungen (Notfallmedizin, Chirurgie, Geburtshilfe und Kindermedizin) schließen",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=54",
+          "beleg_studie_url": "https://doi.org/10.1186/s12913-023-09204-1",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13083,
+          "instrument": 12983,
+          "beschreibung": "Rettungsdienste mit modernem Equipment, ausreichend Personal und regelmäßiger Schulung stärken.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir stärken Hilfswerk und Rettungsdienste mit modernem Equipment, ausreichend Personal und regelmäßiger Schulung",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=130",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13084,
+          "beschreibung": "Dezentrale Leitstellen mit kurzen Entscheidungswegen und regionaler Expertise (Bestand, keine Zentralisierung).",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ortskenntnis und kurze Wege bleiben erhalten. Dagegen: Hält den bestehenden Zustand fest und steuert wenig dringende Notrufe nicht besser; ob kleine Leitstellen besser arbeiten, ist kaum untersucht.",
+          "zitat": "Dezentrale Leitstellen mit kurzen Entscheidungswegen und regionaler Expertise sind essentiell",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=130",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13085,
+          "instrument": 12990,
+          "beschreibung": "Befugnisse der Heilberufe, darunter Notfallsanitäter, ausweiten, damit sie stärker eigenverantwortlich behandeln.",
+          "ursachen_ids": [6205],
+          "zitat": "Wir wollen die Befugnisse der Heilberufe ausweiten und eine flächendeckende Versorgung gewährleisten.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [6201, 6202, 6203, 6204, 6205, 6206],
+      "massnahmen": [
+        {
+          "id": 13086,
+          "instrument": 12994,
+          "beschreibung": "Geburtskliniken und Hebammen-geführte Kreißsäle wohnortnah zur Verfügung stellen.",
+          "ursachen_ids": [6202],
+          "zitat": "Geburtskliniken und Hebammen-geführte Kreißsäle dürfen nicht in unerreichbarer Ferne liegen, sondern müssen wohnortnah zur Verfügung stehen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=27",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13087,
+          "beschreibung": "Aufsuchende medizinische und psychische Versorgung für Wohnungs- und Obdachlose sichern, um Notlagen und Rettungseinsätze zu verringern.",
+          "ursachen_ids": [6205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Frühe Hilfe vor Ort kann Notlagen und Rettungseinsätze bei wohnungslosen Menschen vermeiden. Dagegen: Betrifft nur einen kleinen Teil der Einsätze; Umfang und dauerhafte Finanzierung sind offen.",
+          "zitat": "Insbesondere Wohnungs- und Obdachlose müssen ausreichenden Zugang zu aufsuchender medizinischen und zur psychischen Versorgung haben. Dadurch soll vermieden werden, dass diese Menschen insbesondere in Bahnhöfen oder im Nahverkehr regelmäßig in Notsituationen geraten – zudem kann dadurch der Rettungsdienst entlastet werden.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=24",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13088,
+          "instrument": 12984,
+          "beschreibung": "Moderne Ausstattung und Aus- und Fortbildung für Feuerwehr, Rettungsdienste und Katastrophenschutz",
+          "ursachen_ids": [6205],
+          "zitat": "Moderne Ausstattung sowie hochwertige Aus- und Fortbildung für Feuerwehr, Rettungsdienste, DLRG und Katastrophenschutzorganisationen.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=68",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6202, 6205],
+      "massnahmen": [
+        {
+          "id": 13089,
+          "instrument": 12979,
+          "beschreibung": "Landesförderprogramme und Niederlassungsprämien, um den Druck auf freiberufliche Hebammen abzufedern; Klinikfinanzierung für Hebammenstellen und Kreißsäle.",
+          "ursachen_ids": [6202],
+          "zitat": "Wir fordern die Landesregierung auf, den wirtschaftlichen Druck des Bundesvertrags durch eigene Landesförderprogramme und Niederlassungsprämien abzufedern sowie die Klinikfinanzierung gezielt für den Ausbau von Hebammenstellen und hebammengeleiteten Kreißsälen zu stärken.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=61",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13090,
+          "beschreibung": "Über den Bundesrat eine gesetzliche Korrektur der Hebammen-Honorare erzwingen, damit die Geburtshilfe nicht wegbricht.",
+          "ursachen_ids": [6202],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bessere Honorare können Hebammen in der Geburtshilfe halten; fehlendes Personal trägt zu Schließungen bei. Dagegen: Honorare handeln Verbände und Kassen aus, das Land kann im Bundesrat nur anstoßen; die Wirkung ist kaum gemessen.",
+          "zitat": "Zudem muss Sachsen-Anhalt seinen Einfluss im Bundesrat nutzen, um eine gesetzliche Korrektur der Honorarstrukturen zu erzwingen, damit die geburtshilfliche Infrastruktur – insbesondere im ländlichen Raum – nicht unwiederbringlich wegbricht.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=61",
+          "beleg_studie_url": "https://www.sph.umn.edu/news/study_why_rural_ob_units_are_closing",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13091,
+          "instrument": 12990,
+          "beschreibung": "Die Kompetenzen von Notfallsanitätern gezielt erweitern.",
+          "ursachen_ids": [6205],
+          "zitat": "Die Kompetenzen von Notfallsanitätern sind gezielt zu erweitern.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=58",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13092,
+          "instrument": 12989,
+          "beschreibung": "Rettungsdienste besser miteinander vernetzen, um Abläufe zu verbessern und Krankenhäuser zu entlasten.",
+          "ursachen_ids": [6205],
+          "zitat": "Gleichzeitig müssen Rettungsdienste besser vernetzt werden, um Abläufe zu verbessern und Krankenhäuser zu entlasten.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=58",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
 }

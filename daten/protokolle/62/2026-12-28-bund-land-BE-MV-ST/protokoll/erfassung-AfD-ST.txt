@@ -1,0 +1,33 @@
+{
+  "partei_id": 15,
+  "land": "ST",
+  "massnahmen": [
+    { "beschreibung": "Mehr Investitionsmittel für Krankenhäuser statt Kürzungen und Schließungen", "ursachen_ids": [], "ursachen_offen": [6202], "zitat": "Wir schließen uns der Bundeslinie der AfD an, die eine bedarfsorientierte Krankenhausfinanzierung fordert, und setzen diese konkret für Sachsen-Anhalt um: Investitionen in moderne Medizintechnik, bessere Arbeitsbedingungen und eine zukunftssichere Infrastruktur statt Kürzungen und Schließungen.", "seite": 237 },
+    { "beschreibung": "Einführung der Leistungsgruppen nicht starr nach Bundesmaßstäben, sondern an Landesverhältnisse angepasst (Geburtshilfe besonders gefährdet)", "ursachen_ids": [6202], "zitat": "Wir werden dafür sorgen, dass die Einführung von Leistungsgruppen nicht starr nach bundesweiten Maßstäben erfolgt", "seite": 238 },
+    { "beschreibung": "Mobile Arztpraxen, Telemedizin und verbesserte Klinikstrukturen in den Landkreisen unterstützen", "ursachen_ids": [], "ursachen_offen": [6202], "zitat": "Wir werden mobile Arztpraxen, Telemedizin und verbesserte Klinikstrukturen in den Landkreisen unterstützen.", "seite": 191 },
+    { "beschreibung": "Hilfsfrist einhalten durch mehr dezentrale Rettungswachen und Ausweitung der Luftrettung", "ursachen_ids": [6205], "zitat": "Wir werden dafür sorgen, dass die Hilfsfrist durch den Rettungsdienst eingehalten werden kann. Das bedeutet mehr Dezentralisierung der Rettungswachen und eine Ausweitung der Luftrettung.", "seite": 239 },
+    { "beschreibung": "Freiwillige mobile Ersthelfer (First Responder) in das Notrufsystem aufnehmen", "ursachen_ids": [6205], "zitat": "Wir werden deshalb mobile Ersthelfer (First Responder) flankierend zum Rettungsdienst auf freiwilliger Basis in das Notrufsystem aufnehmen.", "seite": 240 },
+    { "beschreibung": "Gesetz für Brandschutz, Rettungsdienst und Katastrophenschutz in einem Gesetz zusammenführen", "ursachen_ids": [], "ursachen_offen": [6205], "zitat": "Die AfD wird ein modernes Gesetz schaffen, das die Aufgaben im Brandschutz, Rettungsdienst und Katastrophenschutz in einem einzigen Gesetz zusammenführt.", "seite": 113 },
+    { "beschreibung": "Feuerwehrführerschein: Angehörige von Rettungsdienst und Feuerwehr dürfen größere Einsatzfahrzeuge bis 7,5 t mit Klasse B fahren", "ursachen_ids": [], "ursachen_offen": [6205], "zitat": "Diese landesrechtliche Fahrberechtigung ermöglicht es allen Angehörigen von Feuerwehr, Rettungsdienst und Katastrophenschutz, mit einem normalen PKW-Führerschein (Klasse B) auch größere Einsatzfahrzeuge bis 7,5 t zu fahren", "seite": 114 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6202, "seiten": [236, 237, 238, 239, 240], "grund": "Geburtshilfe wird nur im Zusammenhang mit den Leistungsgruppen genannt. Keine konkrete Zusage zum Erhalt oder zur Bündelung von Kreißsälen; Ziele wie Grund- und Regelversorgung erhalten (S. 239) sind keine Handlungszusage." },
+    { "ursache": 6205, "seiten": [240], "grund": "Notaufnahmen erhalten (S. 240) gehört nach Leitfaden zu Ursache 6204, nicht zu 6205." }
+  ]
+}
+
+Protokoll
+
+Gelesen: Kapitel XVII Gesundheit und Pflege (S. 236–241, Kliniken, Leistungsgruppen, Rettungsdienst, Notaufnahmen, Abrechnung, Prävention); Fundstellen S. 113–114 (Feuerwehr, Rettungsdienst, Ehrenamt, Feuerschutzsteuer), S. 188–191 (Ländlicher Raum, Landärzte, Infrastruktur), S. 238–240, S. 251, S. 256 (Inhaltsverzeichnis).
+
+Nicht erfasst:
+- S. 113–114 (Ehrenamtskarte, Anerkennung im Rettungsdienst und in der Feuerwehr): Ehrenamtsförderung ohne Bezug zur Verfügbarkeit von Rettungswagen; nicht erfasst.
+- S. 113–114 (Feuerschutzsteuer, Sonderbudget Autobahnabschnitte, Feuerwehrförderung): Brandschutz, nicht Rettungsdienst.
+- S. 237 (Keine Privatisierung von Krankenhäusern): Trägerschaft, nicht 6202.
+- S. 238 (Umstrukturierung kleiner Krankenhäuser): nur bedingte Haltung („sofern die Versorgungsqualität nicht abnimmt“); nicht erfasst.
+- S. 239 (Gesundheitszentren): Haltung zu einer Versorgungsform; keine Zusage zu Geburtshilfe oder Rettungsdienst.
+- S. 240–241 (DRG-System, Prävention): nicht zu 6202 oder 6205.
+
+Grenzfälle: Investitionsoffensive (S. 237) und Landkreis-Unterstützung für Klinikstrukturen (S. 191) als ursachen_offen 6202, weil das allgemeine Klinikzusagen sind. Leistungsgruppen (S. 238) als ursachen_ids 6202, weil die Geburtshilfe dort ausdrücklich genannt ist. Feuerwehrführerschein (S. 114) und gemeinsames Rettungs-/Feuerwehr-Gesetz (S. 113) als ursachen_offen 6205, weil beide die Feuerwehr einschließen.
+
+Pflicht 6205 erfüllt: mehrere Maßnahmen (S. 239, 240) auf Treffer-Stellen. Seiten ohne Text spielten keine Rolle.
