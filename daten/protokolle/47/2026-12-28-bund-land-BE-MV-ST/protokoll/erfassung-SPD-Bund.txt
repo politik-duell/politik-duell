@@ -1,0 +1,48 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Elterngeld: jeder Elternteil erhält sechs nicht übertragbare Monate, weitere sechs Monate sind frei verteilbar.", "ursachen_ids": [4701], "zitat": "Jeder Elternteil soll Anspruch auf sechs nicht übertragbare Monate Elterngeld erhalten. Zusätzlich gibt es weitere sechs Monate, die frei auf beide Elternteile verteilt werden können.", "seite": 26 },
+    { "beschreibung": "Familienstartzeit: Väter oder Partnerinnen und Partner können sich nach der Geburt zwei Wochen mit umlagefinanzierter Lohnfortzahlung freistellen lassen.", "ursachen_ids": [], "ursachen_offen": [4701], "zitat": "Wir wollen deshalb eine Familienstartzeit einführen: Väter oder Partnerinnen und Partner sollen sich für die ersten zwei Wochen nach der Geburt eines Kindes bei voller, umlagefinanzierter Lohnfortzahlung freistellen lassen können.", "seite": 26 },
+    { "beschreibung": "Ein Teil des Kinderzuschlags- und Kindergeldbezugs soll Familien mit niedrigem Lohn den Bürgergeldbezug ersparen.", "ursachen_ids": [4702], "buendel": "Kindergeld und Zuschläge", "zitat": "Im nächsten Schritt wollen wir erreichen, dass Familien – insbesondere auch Alleinerziehende – mit eigenem niedrigem Lohneinkommen mit einer Kombination aus Kindergeld, Kinderzuschlag und Wohngeld nicht auf ergänzendes Bürgergeld angewiesen sind.", "seite": 27 },
+    { "beschreibung": "Kindergeld soll ohne Antrag automatisch gewährt werden; die Verwaltung prüft die Ansprüche selbst.", "ursachen_ids": [4702], "zitat": "Leistungen wie das Kindergeld sollen automatisch gewährt werden. Die Verwaltung prüft eigenständig, welche Ansprüche bestehen, und leitet diese ohne zusätzliche Anträge ein.", "seite": 37 },
+    { "beschreibung": "Kostenloses Mittagessen für alle Kita-Kinder und Schulkinder, gemeinsam mit den Ländern.", "ursachen_ids": [4702], "buendel": "Kostenfreie Angebote für Kinder", "zitat": "Gemeinsam mit den Ländern wollen wir dafür sorgen, dass alle Kita-Kinder und alle Schüler*innen in den Einrichtungen ein gesundes und kostenloses Mittagessen erhalten.", "seite": 27 },
+    { "beschreibung": "Für Alleinerziehende wird der Entlastungsbetrag in einen Abzug von der Steuerschuld umgewandelt.", "ursachen_ids": [4702], "buendel": "Steuer- und Abgabenentlastung für Familien", "zitat": "Für Alleinerziehende wollen wir den Entlastungsbetrag in einen Abzug von der Steuerschuld umwandeln.", "seite": 27 },
+    { "beschreibung": "Reform der Besteuerung von Paarfamilien: Überführung der Steuerklassenkombination III/V in das Faktorverfahren.", "ursachen_ids": [], "ursachen_offen": [4702], "zitat": "Die bereits eingeleitete Überführung der Steuerklassen-Kombination III/V in das Faktorverfahren der Steuerklasse IV wollen wir daher schnellstmöglich umsetzen.", "seite": 27 },
+    { "beschreibung": "Jährliches Familienbudget, mit dem haushaltsnahe Dienstleistungen gefördert werden.", "ursachen_ids": [], "ursachen_offen": [4702], "zitat": "Mit einem jährlichen Familienbudget für Alltagshelfer wollen wir sozialversicherungspflichtige haushaltsnahe Dienstleistungen direkt fördern und einfach digital zugänglich machen.", "seite": 26 },
+    { "beschreibung": "Häusliche Gewalt ist im Sorge- und Umgangsverfahren zu berücksichtigen.", "ursachen_ids": [], "ursachen_offen": [4704], "zitat": "Häusliche Gewalt und Partnerschaftsgewalt sind auch im Sorge- und Umgangsverfahren zu berücksichtigen.", "seite": 44 },
+    { "beschreibung": "Frühe Hilfen für Familien in belasteten Lagen sollen bis zum Ende der Grundschulzeit ausgeweitet werden.", "ursachen_ids": [], "ursachen_offen": [4705], "zitat": "Wir wollen die Frühen Hilfen für Familien in belasteten Lebenslagen schrittweise bis zum Ende der Grundschulzeit ausweiten.", "seite": 26 },
+    { "beschreibung": "Anreize für Schutzkonzepte gegen Gewalt in Einrichtungen, in denen sich Kinder und Jugendliche aufhalten.", "ursachen_ids": [], "ursachen_offen": [4705], "zitat": "Wir wollen das Familienrecht stärker an den Kinderrechten orientieren und Anreize für Schutzkonzepte in allen Einrichtungen schaffen, in denen sich Kinder und Jugendliche regelmäßig aufhalten.", "seite": 28 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4703, "seiten": [25, 26, 27, 28], "grund": "Kapitel 9 (S. 25–28) gelesen; Volltext ohne Treffer zu Unterhalt, Unterhaltsvorschuss, Rückgriff oder Vollstreckung." },
+    { "ursache": 4704, "seiten": [26, 27, 28, 44], "grund": "Kapitel 9 und Gewaltschutz (S. 44) gelesen; nichts zu Betreuungsmodellen, Trennungsberatung oder Familiengerichten. Familienrecht an Kinderrechten orientieren (S. 28) ist Leitbild ohne Maßnahme." },
+    { "ursache": 4706, "seiten": [25, 26, 27, 28], "grund": "Kapitel 9 gelesen; Volltext ohne Treffer zu Adoption, Adoptionsvermittlung oder Freigabe. Regenbogenfamilien (S. 47) betreffen das Abstammungsrecht, nicht die Adoption." },
+    { "ursache": 4707, "seiten": [28, 29, 30], "grund": "Gesundheitskapitel (S. 28–30) gelesen; Volltext ohne Treffer zu Kinderwunsch, künstlicher Befruchtung oder Kostenübernahme." }
+  ],
+  "neue_buendel": [
+    { "ursache": 4702, "name": "Automatische Leistungsgewährung", "seite": 37 },
+    { "ursache": 4702, "name": "Steuerklassen und Faktorverfahren", "seite": 27 },
+    { "ursache": 4702, "name": "Familienbudget für Alltagshelfer", "seite": 26 }
+  ]
+}
+
+Protokoll SPD (Bund), Thema 47 „Familie: Geld, Trennung und Unterstützung“
+
+Gelesen: Inhaltsverzeichnis (S. 3); Kapitel 9 Familie (S. 25–28); Gesundheitskapitel (S. 28–30, nur Bezug Kinderwunsch); Gewaltschutz (S. 44); Sozialstaat-Anlaufstelle (S. 37); Gleichstellung (S. 47). Stichwortsuche im Volltext für Unterhalt, Adoption, Kinderwunsch, Jugendamt, Umgang: ohne Treffer außer den genannten Stellen.
+
+Nicht erfasst:
+- S. 5, 27: Rückblick („Mit der Erhöhung des Kindergeldes … haben wir bereits …“), keine Zusage.
+- S. 26: kostenfreie Bildung von der Kita an und kostenfreie Verpflegung in allen Bildungseinrichtungen. Gleichartig zu 4702 Bündel „Kostenfreie Angebote für Kinder“, nur die konkretere Stelle (S. 27) erfasst.
+- S. 26: „Wir wollen Eltern und Familien entlasten“ und Ausbau von Betreuung, Bildung und Alltagshilfen: Ziel ohne Maßnahme zur Ursache.
+- S. 26: Mutterschutz bei Fehlgeburten und Mutterschutz für Selbstständige: nicht Ursache 4701 bis 4707.
+- S. 47: „Zusätzliche Urlaubstage für sorgearbeitende Eltern“: Arbeitsrecht, nicht zu den Ursachen.
+- S. 27: Gewaltschutz- und Kinderrechte-Passagen im Grundgesetz (Kinderrechte, Wahlalter): keine Ursache dieses Themas.
+- S. 31, 48: Familienpflegegeld und Familienpflegezeit: Pflege, kein Familienbezug zu 4701.
+- S. 44: Verschärfung des Gewaltschutzgesetzes: nicht Umgangsverfahren, nicht Ursache 4704.
+- S. 27: Familienzentren, Startchancenprogramm, Ganztag: Kita- und Schulthemen ohne Jugendamtsbezug.
+- S. 27: Jugendhilfeausschüsse mit Jugendbeteiligung: keine Personal-, Aufgaben- oder Aufsichtsregel der Jugendämter, daher nicht erfasst.
+
+Richtungen ohne Maßnahme: Ursache 4703 (Unterhalt), 4706 (Adoption), 4707 (Kinderwunsch). Ursache 4705 nur als offene Zusagen (Frühe Hilfen, Schutzkonzepte), keine Personalzusage.
+
+Stand: Beschlussdatum 11. Januar 2025 entspricht dem Auftrag.

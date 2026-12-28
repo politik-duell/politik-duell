@@ -1,0 +1,37 @@
+{
+  "partei_id": 11,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Aktivrente: Gehalt bis 2.000 Euro monatlich steuerfrei bei freiwilligem Weiterarbeiten nach dem Rentenalter", "ursachen_ids": [], "ursachen_offen": [4801], "buendel": "Anreize zur Weiterarbeit", "zitat": "Wir führen eine Aktivrente ein. Wer über das gesetzliche Rentenalter hinaus freiwillig weiterarbeitet, bekommt sein Gehalt bis zu 2.000 Euro im Monat steuerfrei.", "seite": 5 },
+    { "beschreibung": "Besondere Schutzregeln bei gefahrgeneigten Berufen, da das Unfallrisiko nach acht Stunden steigt", "ursachen_ids": [4801], "buendel": "Sonderregeln für belastende Berufe", "zitat": "Hohe Standards beim Arbeitsschutz wahren. Das gilt vor allem bei gefahrgeneigten Berufen. Hier berücksichtigen wir die besonderen Schutzerfordernisse, weil das Unfallrisiko nach acht Stunden steigt.", "seite": 14 },
+    { "beschreibung": "Reha-Verfahren vereinfachen, einheitliches Antragsverfahren, medizinische und berufliche Reha besser verzahnen", "ursachen_ids": [4802], "zitat": "Reha-Verfahren vereinfachen. Wir setzen uns für ein einheitliches Antragsverfahren ein. Medizinische und berufliche «Rehabilitation» müssen besser verzahnt werden.", "seite": 70 },
+    { "beschreibung": "Doppelbesteuerung von Renten vermeiden", "ursachen_ids": [4805], "zitat": "Doppelbesteuerung von Renten vermeiden wir.", "seite": 18 },
+    { "beschreibung": "Quellenabzug für Renten einführen, damit im Regelfall keine Steuererklärung mehr nötig ist", "ursachen_ids": [4805], "zitat": "Steuererklärungspflichten für Rentner und Pensionäre vereinfachen. Wir führen einen «Quellenabzug» ein, damit im Regelfall keine Steuererklärung mehr abgegeben werden muss.", "seite": 18 },
+    { "beschreibung": "Hinzuverdienstgrenzen bei Witwen- und Witwerrenten deutlich anheben", "ursachen_ids": [4806], "zitat": "Darüber hinaus heben wir die Hinzuverdienstgrenzen bei Witwenrenten deutlich an.", "seite": 35 }
+  ],
+  "hebel_nicht_gefunden": [
+    { "ursache": 4801, "hebel": "Höhe und Kopplung der Regelaltersgrenze", "seiten": [5, 34, 35], "grund": "Nur Festhalten an der bestehenden Regelung zum Renteneintrittsalter (Bekenntnis). Keine neue Höhe oder Kopplung." },
+    { "ursache": 4801, "hebel": "Abschlagsfreier Zugang nach Beitragsjahren", "seiten": [34, 35], "grund": "Nur Beibehaltung der Regelung für 45 Versicherungsjahre (Bekenntnis zu Bestehendem). Kein neuer Zugang." },
+    { "ursache": 4801, "hebel": "Abschläge bei vorzeitigem Bezug", "seiten": [5, 34, 35], "grund": "Kapitel Rente und Kurzfassung gelesen: keine Aussage zu Abschlägen bei vorzeitigem Bezug." },
+    { "ursache": 4801, "hebel": "Flexible Übergänge und Teilrente", "seiten": [35], "grund": "Nur die Absicht „mehr Flexibilität beim Übergang vom Beruf in die Rente“ ohne Maßnahme." },
+    { "ursache": 4801, "hebel": "Prävention und Umschulung", "seiten": [14, 15, 70], "grund": "Arbeitsschutz ist als Sonderregel erfasst. Allgemeine Gesundheitsprävention (S. 70) hat keinen Bezug zum Arbeiten; keine Umschulung für längeres Arbeiten gefunden." }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 4803, "seiten": [5, 34, 35, 70], "grund": "Kapitel Rente und Gesundheit gelesen: keine Aussage zu Höhe, Zurechnungszeit oder Abschlägen der Erwerbsminderungsrente; Stichwortsuche im gesamten Text ohne Treffer." },
+    { "ursache": 4804, "seiten": [34, 35], "grund": "Keine Maßnahme zu Grundrente, Mindestrente oder Freibeträgen. Nur das Ziel, die Rente nach langer Arbeit deutlich über der Grundsicherung liegen zu lassen (S. 35), ohne Mittel." }
+  ]
+}
+
+Protokoll
+
+Gelesene Seiten und Kapitel: Inhaltsverzeichnis (S. 2); Kurzfassung Wirtschaft, Arbeit und Sozialstaat (S. 3–5), Energie und Arbeitsschutz (S. 14–15), Steuern für Rentner (S. 18); Langfassung Kapitel „Ja zu einer Agenda für die Fleißigen“ und „Ja zu mehr Eigentum, Vermögensbildung und sicherer Altersvorsorge“ (S. 31–35); Kapitel Gesundheit und Pflege, Reha (S. 70–72); Stichwortsuche im gesamten Text (Erwerbsminderung, Berufsunfähigkeit, Grundrente, Grundsicherung im Alter, Doppelbesteuerung, Witwenrente, Hinzuverdienst).
+
+Zu 4801: Aktivrente (S. 5 und 35) als Anreiz zur Weiterarbeit, nur als ursachen_offen (Steuervorteil nach Altersgrenze). Sonderschutz bei gefahrgeneigten Berufen (S. 14) als Sonderregel. Das Festhalten am Renteneintrittsalter und an der 45-Jahre-Regelung (S. 5, 34, 35) ist ein Bekenntnis zu Bestehendem und nicht erfasst. „Wir wollen mehr Flexibilität beim Übergang vom Beruf in die Rente“ (S. 35) ist eine Absicht ohne Maßnahme.
+Zu 4802: Reha-Verfahren vereinfachen (S. 70). Die Stichwortsuche nach Begutachtung, Berufsschutz und Erwerbsminderung im gesamten Text ohne Treffer.
+Zu 4803: nicht erfasst (siehe oben).
+Zu 4804: nicht erfasst (siehe oben). Das Ziel „Rente deutlich oberhalb der Grundsicherung“ (S. 35) und „Keine Rentenkürzungen“ sind Ziele beziehungsweise Bekenntnisse.
+Zu 4805: Quellenabzug und Vermeidung der Doppelbesteuerung von Renten (S. 18). Die Stichwortsuche nach Rentenbesteuerung findet nur diese Stellen. Die Steuerentlastung für Rentner (S. 5) ist dieselbe Zusage wie der Quellenabzug und nicht doppelt erfasst.
+Zu 4806: Hinzuverdienstgrenzen bei Witwenrenten (S. 35). Ein Rentensplitting oder eine Änderung der Anrechnung über den Freibetrag hinaus ist nicht genannt.
+Gleichartige Stellen im Protokoll: Frühstart-Rente (S. 5, 35) betrifft nur die Altersvorsorge der Kinder und gehört nicht zu den Ursachen.
+Nicht erfasst (sonstige): Renteneinkommen aus Betriebsrenten (S. 35) ist Vorsorge und nicht Ursache 1 bis 6.
+Seiten ohne Text: 1 und 82, für das Thema nicht relevant.

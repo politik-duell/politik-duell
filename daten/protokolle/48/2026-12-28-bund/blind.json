@@ -1,0 +1,548 @@
+{
+  "pruefsumme": "a5fe9e5ab825d797d1920b19b606c15ebc9ff9b5f79c2efb88d02dfb30b7fd2f",
+  "thema": {
+    "id": 48,
+    "name": "Rente: Eintritt, Anrechnung und Erwerbsminderung",
+    "ziel": "Wer lange gearbeitet hat oder nicht mehr arbeiten kann, kommt zu fairen und verständlichen Bedingungen in die Rente und kann davon auskömmlich leben."
+  },
+  "ursachen": [
+    {
+      "id": 4801,
+      "beschreibung": "Viele, besonders in körperlich oder psychisch belastenden Berufen, erwarten nicht, bis zur Altersgrenze gesund durchzuhalten (2026: rund 40 Prozent). Früher gehen kostet meist dauerhaft Rente.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4802,
+      "beschreibung": "Krank zu sein reicht nicht für eine Erwerbsminderungsrente: Geprüft wird meist jede Tätigkeit, nicht der erlernte Beruf. Viele Anträge scheitern (2020: rund 154.000), Verfahren dauern oft lang.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4803,
+      "beschreibung": "Wer wegen Krankheit früh ausscheidet, bekommt oft eine Rente, die nicht zum Leben reicht, teils mit Abschlägen. Das Armutsrisiko Erwerbsgeminderter lag laut Studie von 2023 bei 26 Prozent.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4804,
+      "beschreibung": "Auch nach langem Arbeitsleben kann eine Rente bei niedrigem Verdienst kaum über der Grundsicherung liegen, die es ohne Beiträge gibt. Die Grundrente erreicht nur einen Teil.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4805,
+      "beschreibung": "Renten werden seit 2005 schrittweise stärker besteuert, Erhöhungen voll. 2022 zahlten rund 42 Prozent der Rentenbeziehenden Einkommensteuer.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4806,
+      "beschreibung": "Eigenes Einkommen aus Arbeit oder eigener Rente kürzt die Witwen- oder Witwerrente: Über einem Freibetrag werden 40 Prozent angerechnet (Stand 2026). Die Anrechnung ist fehleranfällig.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        4801
+      ],
+      "text": "Zu 1: Altersgrenze, Ausnahmen für Belastete, Abschläge bei Altersrenten, abschlagsfreie Rente nach Beitragsjahren, flexible Übergänge, Prävention und Umschulung für längeres Arbeiten. Nicht: Altersgrenze nur mit Finanzierung oder Niveau begründet (Thema Rente, 701). Steuervorteile für Weiterarbeit nach der Altersgrenze nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        4802,
+        4803
+      ],
+      "text": "Zu 2: Zugang, Begutachtung, Berufsschutz, Verfahren, Reha vor Rente. Zu 3: Höhe, Zurechnungszeit, Abschläge der Erwerbsminderungsrente. 'Erwerbsminderungsrente verbessern' ohne Angabe: nur als ursachen_offen. Allgemeine Prävention im Betrieb ohne Rentenbezug: eher 1. Private Berufsunfähigkeitsversicherung nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        4804
+      ],
+      "text": "Zu 4: Grundrente, Mindestrente, Freibeträge für Renten in der Grundsicherung, Abstand zwischen Rente nach langer Arbeit und Grundsicherung. Nicht: allgemeines Rentenniveau (701), Löhne und Erwerbslücken, Mütterrente (702), Antragstellung der Grundsicherung (Armut). Kürzung der Grundsicherung für Erwerbsfähige ohne Rentenbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        4805
+      ],
+      "text": "Zu 5: Besteuerung von Renten, Freibeträge für Rentner, Doppelbesteuerung, Steuererklärung im Alter. Allgemeine Erhöhung des Grundfreibetrags ohne Rentenbezug: nicht (Thema Steuern). Sozialbeiträge auf Renten und Betriebsrenten: nicht. Steuerfreier Hinzuverdienst im Rentenalter: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        4806
+      ],
+      "text": "Zu 6: Witwen-, Witwer-, Waisen- und Erziehungsrenten, Einkommensanrechnung darauf, Rentensplitting als Ersatz. Nicht: Hinzuverdienst bei eigenen Altersrenten (1) oder bei Erwerbsminderung (3). Grenzfall Ehegattensplitting oder Familienleistungen: nicht."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Abschlagsfreier Renteneintritt nach 45 Beitragsjahren bleibt möglich, zwei Jahre vor der Regelaltersgrenze.",
+      "zitat": "Ein «abschlagsfrei»er Renteneintritt nach 45 Beitragsjahren wird mit [Partei] auch künftig zwei Jahre früher möglich bleiben.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "4df54f6b08e2d845"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Rehabilitation als Säule der Gesundheitsversorgung stärken.",
+      "zitat": "Als wichtige Säule der Gesundheitsversorgung werden wir die «Rehabilitation» stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4802
+      ],
+      "pruefsumme": "939e5260e26556f6"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Reha-Verfahren vereinfachen, einheitliches Antragsverfahren, medizinische und berufliche Reha besser verzahnen",
+      "zitat": "Reha-Verfahren vereinfachen. Wir setzen uns für ein einheitliches Antragsverfahren ein. Medizinische und berufliche «Rehabilitation» müssen besser verzahnt werden.",
+      "ursachen_ids": [
+        4802
+      ],
+      "pruefsumme": "05173f4536500705"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Regelaltersgrenze auf 65 Jahre festsetzen statt Rente ab 67",
+      "zitat": "Die Rente erst ab 67 bedeutet Rentenkürzungen für alle, insbesondere in Berufen, in denen Erwerbstätige nicht so lange durchhalten können. Wir fordern eine Regelaltersgrenze von 65 Jahren.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "36296a8a62a5ede1"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Arbeitgeberbeitrag zur Arbeitslosen- und Rentenversicherung an Beschäftigte auszahlen, die sich gegen freiwillige Rentenbeiträge entscheiden, um Weiterarbeit neben dem Rentenbezug zu fördern.",
+      "zitat": "[…] Dafür werden wir den Arbeitgeberbeitrag zur Arbeitslosen- und Rentenversicherung an die Arbeitnehmer*innen auszahlen, falls sie sich gegen freiwillige Beiträge in die Rentenversicherung entscheiden.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "f0ca38a0cd509b4a"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Garantierente nach 30 Versicherungsjahren einführen, die mehr Menschen mit geringem Einkommen einbezieht.",
+      "zitat": "Die Grundrente werden wir zu einer Garantierente nach 30 Versicherungsjahren weiterentwickeln, die deutlich mehr Menschen als bisher einbezieht und finanziell besserstellt.",
+      "ursachen_ids": [
+        4804
+      ],
+      "pruefsumme": "2d2a978a00876437"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Bessere Arbeitsschutzverordnungen gegen berufliche Überlastung; Berufskrankheiten leichter anerkennen",
+      "zitat": "Wir brauchen bessere Arbeitsschutzverordnungen gegen berufliche Überlastung […] Berufskrankheiten müssen leichter anerkannt werden.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "baaee2e9068f2d91"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Wer 45 Jahre gearbeitet und Beiträge gezahlt hat, soll ohne Abschläge mit 63 Jahren in Rente gehen können.",
+      "zitat": "Wer 45 Jahre gearbeitet und in die Rentenkasse eingezahlt hat, muss abschlagsfrei mit 63 Jahren in Rente gehen können.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "b7880dc67f41ef5e"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Die gesetzliche Rente bis 2000 Euro soll von der Steuer befreit werden.",
+      "zitat": "Außerdem wollen wir Renten bis 2000 Euro von der Steuer befreien.",
+      "ursachen_ids": [
+        4805
+      ],
+      "pruefsumme": "1e6f45ddfc598e93"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Doppelbesteuerung von Renten vermeiden",
+      "zitat": "Auch eine Doppelbesteuerung von Renten wollen wir vermeiden.",
+      "ursachen_ids": [
+        4805
+      ],
+      "pruefsumme": "8b1c6de66d0d8adb"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Solidarische Mindestrente mit Zuschlag bis zur Armutsrisikogrenze für Menschen mit niedrigen Rentenansprüchen",
+      "zitat": "Gegen Altersarmut hilft unsere „solidarische Mindestrente“: für diejenigen, die wegen schlechter Jobs, erzwungener Teilzeit oder Erwerbslosigkeit keine auskömmliche Rente bekommen. Sie erhalten einen Zuschlag bis zur Höhe der Armutsrisikogrenze von derzeit rund 1400 Euro.",
+      "ursachen_ids": [
+        4804
+      ],
+      "pruefsumme": "8a70cc6ff36da50d"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "Eine weitere Anhebung des Renteneintrittsalters wird ausgeschlossen.",
+      "zitat": "Forderungen, das Renteneintrittsalter weiter zu erhöhen, erteilen wir eine klare Absage.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "37ab9c3a359acd62"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Anrechnung von Einkommen auf Hinterbliebenenrenten wird angepasst.",
+      "zitat": "Die Hinterbliebenenrenten wollen wir verbessern, indem wir die Anrechnung von Einkommen anpassen.",
+      "ursachen_ids": [
+        4806
+      ],
+      "pruefsumme": "b76ad924abf3ec00"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Besitzstandsregelung abschaffen, um den Regelsatz der Grundsicherung abzusenken",
+      "zitat": "Der Regelsatz liegt im Jahr 2025 weiter über dem Bedarf. Deshalb wollen wir mit der Abschaffung der sogenannten Besitzstandsregelung die Voraussetzung dafür schaffen, den Regelsatz abzusenken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4804
+      ],
+      "pruefsumme": "9a7035f9ba73f8a0"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Selbstständige sollen gegen Alter und Erwerbsminderung in der gesetzlichen Rentenversicherung abgesichert werden.",
+      "zitat": "Wir wollen zunächst alle Selbstständigen absichern, die oft ein hohes Schutzbedürfnis haben. Dabei kommt es auf gute Lösungen an, die auch bei zunehmenden Wechseln der Beschäftigungsform eine grundlegende Altersabsicherung und eine Versicherung gegen das Risiko der Erwerbsminderung bieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4803
+      ],
+      "pruefsumme": "c827c449425285cf"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Rente mit 63 für besonders langjährig Versicherte beibehalten.",
+      "zitat": "Für besonders langjährig Versicherte wollen wir die sogenannte Rente mit 63 beibehalten, welche insbesondere denjenigen zugutekommt, die nach jahrzehntelanger, anspruchsvoller und körperlicher Arbeit ihre Belastungsgrenze erreicht haben.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "85011de0794a0834"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "bund",
+      "beschreibung": "Grundrente eingeführt und Leistung für Erwerbsgeminderte verbessert; darauf soll aufgebaut werden.",
+      "zitat": "Wir haben die Grundrente eingeführt und die Leistung für Erwerbsgeminderte verbessert. Darauf werden wir aufbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4803,
+        4804
+      ],
+      "pruefsumme": "355d74e8812d6ab7"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "bund",
+      "beschreibung": "Erwerbsminderungsrente durchlässiger gestalten und Fehlanreize beseitigen.",
+      "zitat": "Die Erwerbsminderungsrente wollen wir durchlässiger gestalten und hierbei Fehlanreize beseitigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4803
+      ],
+      "pruefsumme": "87397573902eaf17"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "bund",
+      "beschreibung": "Steuerfreibetrag für Rentner, um Arbeit im Rentenalter attraktiver zu machen",
+      "zitat": "Schaffung von Arbeitsanreizen für Rentner durch einen zusätzlichen Steuergrundfreibetrag in Höhe von 12.000 €,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4801,
+        4805
+      ],
+      "pruefsumme": "3185cb05c438e45e"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "bund",
+      "beschreibung": "Höhere Rente bei späterem Renteneintritt",
+      "zitat": "Je später jemand in Rente geht, desto höher die Rente",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "e1bcbe258e103c20"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "bund",
+      "beschreibung": "Hinzuverdienstregeln in Grundsicherung und Wohngeld verbessern",
+      "zitat": "Wir wollen die Hinzuverdienstregeln in der Grundsicherung und im Wohngeld so verbessern, dass sich Arbeit und Leistung spürbar immer mehr lohnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4804
+      ],
+      "pruefsumme": "b92aec5f2ba16632"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "bund",
+      "beschreibung": "Unterstützung der Gewerkschaften für kürzere Arbeitszeiten bei vollem Lohn",
+      "zitat": "Wir unterstützen die Gewerkschaften im Kampf um kürzere Arbeitszeiten bei vollem Lohn- und notwendigem Personalausgleich in allen Branchen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4801
+      ],
+      "pruefsumme": "a7b1a0634f398444"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "bund",
+      "beschreibung": "Quellenabzug für Renten einführen, damit im Regelfall keine Steuererklärung mehr nötig ist",
+      "zitat": "Steuererklärungspflichten für Rentner und Pensionäre vereinfachen. Wir führen einen «Quellenabzug» ein, damit im Regelfall keine Steuererklärung mehr abgegeben werden muss.",
+      "ursachen_ids": [
+        4805
+      ],
+      "pruefsumme": "818332714ee2ea88"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Aktive Präventionsstrategie, damit Menschen gesund arbeiten können",
+      "zitat": "Wir wollen eine aktive Präventionsstrategie starten.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "b4a274aa81cd4c13"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "bund",
+      "beschreibung": "Anreize setzen, damit ältere Beschäftigte gesünder und länger im Erwerbsleben bleiben.",
+      "zitat": "Und wir schaffen Anreize, um ältere Beschäftigte gesünder und länger im Erwerbsleben zu halten.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "dc3e0dbca386adef"
+    },
+    {
+      "kennung": "M26",
+      "ebene": "bund",
+      "beschreibung": "Arbeitgeberbeitrag zur Arbeitslosen- und Rentenversicherung wird nach Erreichen des Rentenalters an die Beschäftigten ausgezahlt.",
+      "zitat": "Für alle, die das Rentenalter erreicht haben, soll der Arbeitgeberbeitrag zur Arbeitslosenversicherung und auch der Rentenversicherung direkt an die Beschäftigten ausgezahlt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4801
+      ],
+      "pruefsumme": "a39da050ea60a9e8"
+    },
+    {
+      "kennung": "M27",
+      "ebene": "bund",
+      "beschreibung": "Niedrigere Rente bei frühem Renteneintritt",
+      "zitat": "Je später jemand in Rente geht, desto höher die Rente - wer früher geht, bekommt eine niedrigere Rente.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "c19a52061fb25c28"
+    },
+    {
+      "kennung": "M28",
+      "ebene": "bund",
+      "beschreibung": "Zuverdienste von Witwen und Witwern nicht auf die Hinterbliebenenrente anrechnen",
+      "zitat": "Wir wollen der Rentenversicherung mehr Beitragszahler zuführen, die Verrentung flexibler und gerechter gestalten und Anreize für eine freiwillige Verlängerung der Lebensarbeitszeit setzen, indem wir: […] die Zuverdienste von Witwen und Witwern nicht auf die Hinterbliebenenrente anrechnen.",
+      "ursachen_ids": [
+        4806
+      ],
+      "pruefsumme": "56f2fc71496cd7d4"
+    },
+    {
+      "kennung": "M29",
+      "ebene": "bund",
+      "beschreibung": "Rentenbeziehende müssen wegen automatisch einbehaltener Einkommensteuer keine Steuererklärung mehr abgeben.",
+      "zitat": "Zudem befreien wir Millionen Rentner*innen von der Steuererklärungspflicht, indem wir deren anfallende Einkommensteuer automatisch durch die Versorgungsträger einbehalten lassen.",
+      "ursachen_ids": [
+        4805
+      ],
+      "pruefsumme": "60a0a3fe646990d9"
+    },
+    {
+      "kennung": "M30",
+      "ebene": "bund",
+      "beschreibung": "Besondere Schutzregeln bei gefahrgeneigten Berufen, da das Unfallrisiko nach acht Stunden steigt",
+      "zitat": "Hohe Standards beim Arbeitsschutz wahren. Das gilt vor allem bei gefahrgeneigten Berufen. Hier berücksichtigen wir die besonderen Schutzerfordernisse, weil das Unfallrisiko nach acht Stunden steigt.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "2a65263ef19d5b29"
+    },
+    {
+      "kennung": "M31",
+      "ebene": "bund",
+      "beschreibung": "Eine Mindestrente von 1500 Euro nach 40 Versicherungsjahren wird gefordert.",
+      "zitat": "Wir fordern eine Mindestrente von 1500 Euro nach 40 Versicherungsjahren.",
+      "ursachen_ids": [
+        4804
+      ],
+      "pruefsumme": "dba6f6a355a1e2da"
+    },
+    {
+      "kennung": "M32",
+      "ebene": "bund",
+      "beschreibung": "Doppelbesteuerung von Renten vermeiden",
+      "zitat": "Doppelbesteuerung von Renten vermeiden wir.",
+      "ursachen_ids": [
+        4805
+      ],
+      "pruefsumme": "7ebbd8a7fbf49763"
+    },
+    {
+      "kennung": "M33",
+      "ebene": "bund",
+      "beschreibung": "Für Polizeivollzugsbeamte des Bundes bleibt die Pensionsaltersgrenze bei 62 Jahren.",
+      "zitat": "Dabei ist für uns klar, dass wir die Pensionsaltersgrenze im Polizeivollzugsdienst des Bundes bei 62 Jahren stabil halten.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "7320c39f425d7cf9"
+    },
+    {
+      "kennung": "M34",
+      "ebene": "bund",
+      "beschreibung": "Grundsicherung im Alter bei Schonvermögen und Autobesitz wie Bürgergeldempfänger stellen",
+      "zitat": "Die Nebenbedingungen wie Schonvermögen und Autobesitz sind jedoch unterschiedlich geregelt. Insbesondere sind die Grundsicherungsempfänger im Alter in diesen Positionen gegenüber Bürgergeldempfängern schlechter gestellt, was wir ändern werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4804
+      ],
+      "pruefsumme": "554bc012cfac81a3"
+    },
+    {
+      "kennung": "M35",
+      "ebene": "bund",
+      "beschreibung": "Rentensplitting bei Erwerbsunterbrechung durch Carearbeit für Frauen, zur Bekämpfung von Altersarmut",
+      "zitat": "Zur Bekämpfung von Altersarmut bei Frauen möchten wir, dass Paare bei Erwerbsunterbrechungen aufgrund von Carearbeit standardisiert die Möglichkeit des Rentenpunkte-Splittings wahrnehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4806
+      ],
+      "pruefsumme": "1e0acdb3d68ec04f"
+    },
+    {
+      "kennung": "M36",
+      "ebene": "bund",
+      "beschreibung": "Flexibles Renteneintrittsalter, abschlagsfrei nach 45 Beitragsjahren",
+      "zitat": "Wir wollen der Rentenversicherung mehr Beitragszahler zuführen, die Verrentung flexibler und gerechter gestalten und Anreize für eine freiwillige Verlängerung der Lebensarbeitszeit setzen, indem wir: […] ein flexibles Renteneintrittsalter, abschlagsfrei nach 45 beitragsberechtigten Arbeitsjahren, ermöglichen.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "68c9355b15f29f6b"
+    },
+    {
+      "kennung": "M37",
+      "ebene": "bund",
+      "beschreibung": "Mehr Gefährdungsbeurteilungen, gestärktes betriebliches Eingliederungsmanagement, ausgebaute Reha und Prävention mit vereinfachten Zugängen.",
+      "zitat": "Deswegen werden wir eine deutliche Steigerung der durchgeführten ganzheitlichen Gefährdungsbeurteilungen vorantreiben, das betriebliche Eingliederungsmanagement (BEM) stärken und verbindlicher machen sowie Reha und Prävention ausbauen und Zugänge vereinfachen und verbessern.",
+      "ursachen_ids": [
+        4801,
+        4802
+      ],
+      "pruefsumme": "9af6c73bb69c375c"
+    },
+    {
+      "kennung": "M38",
+      "ebene": "bund",
+      "beschreibung": "Regelaltersgrenze wird nicht angehoben.",
+      "zitat": "Eine Anhebung der Regelaltersgrenze lehnen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4801
+      ],
+      "pruefsumme": "77749ff570b6135c"
+    },
+    {
+      "kennung": "M39",
+      "ebene": "bund",
+      "beschreibung": "Abschlagsfreie Rente ab 60 nach 40 Jahren mit eigenen Beiträgen",
+      "zitat": "Wer 40 Jahre lang gearbeitet und selbst Beiträge gezahlt hat, soll ab 60 abschlagsfrei in Rente gehen können.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "245b09a8527e24d4"
+    },
+    {
+      "kennung": "M40",
+      "ebene": "bund",
+      "beschreibung": "Einkommensteuer-Vollzug für Renten über eine Rentenabzugsteuer vereinfachen",
+      "zitat": "Das spart Zeit, Geld und Nerven. Das gelingt unter anderem durch eine Rentenabzugsteuer.",
+      "ursachen_ids": [
+        4805
+      ],
+      "pruefsumme": "16d53de6c98a0d96"
+    },
+    {
+      "kennung": "M41",
+      "ebene": "bund",
+      "beschreibung": "Flexibleren Übergang in die Altersteilzeit schaffen.",
+      "zitat": "Wir schaffen daher einen flexibleren Übergang in Altersteilzeit […].",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "e5d4affe8b37257b"
+    },
+    {
+      "kennung": "M42",
+      "ebene": "bund",
+      "beschreibung": "Aktivrente: Gehalt bis 2.000 Euro monatlich steuerfrei bei freiwilligem Weiterarbeiten nach dem Rentenalter",
+      "zitat": "Wir führen eine Aktivrente ein. Wer über das gesetzliche Rentenalter hinaus freiwillig weiterarbeitet, bekommt sein Gehalt bis zu 2.000 Euro im Monat steuerfrei.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4801
+      ],
+      "pruefsumme": "4d3504255c136549"
+    },
+    {
+      "kennung": "M43",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Förderung der Betriebsrente für Geringverdienende wird ausgebaut.",
+      "zitat": "Wir wollen eine attraktive betriebliche Altersvorsorge stärker fördern, die im Rahmen von Tarifverträgen ausgestaltet werden kann. […] Hierzu werden wir insbesondere die steuerliche Förderung der Betriebsrente für Geringverdiener ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4804
+      ],
+      "pruefsumme": "556c78db42c1c17e"
+    },
+    {
+      "kennung": "M44",
+      "ebene": "bund",
+      "beschreibung": "Renteneintritt selbst wählen, Teilrenten unkompliziert möglich",
+      "zitat": "Die Menschen sollen nach schwedischem Vorbild künftig selbst entscheiden, wann der Ruhestand beginnt, sofern dann keine Sozialleistungen beantragt werden müssen. […] Teilrenten sind unkompliziert möglich.",
+      "ursachen_ids": [
+        4801
+      ],
+      "pruefsumme": "059a06ac29515736"
+    },
+    {
+      "kennung": "M45",
+      "ebene": "bund",
+      "beschreibung": "Hinzuverdienstgrenzen bei Witwen- und Witwerrenten deutlich anheben",
+      "zitat": "Darüber hinaus heben wir die Hinzuverdienstgrenzen bei Witwenrenten deutlich an.",
+      "ursachen_ids": [
+        4806
+      ],
+      "pruefsumme": "d2879055f4782822"
+    }
+  ]
+}

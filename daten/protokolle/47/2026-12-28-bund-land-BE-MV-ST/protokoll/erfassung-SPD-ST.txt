@@ -1,0 +1,52 @@
+{
+  "partei_id": 12,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Landesweit über Angebote der Kinder- und Jugendhilfe informieren, um die Jugendämter zu entlasten",
+      "ursachen_ids": [4705],
+      "zitat": "Zur Entlastung der Jugendämter wird landesweit über Angebote der Kinder- und Jugendhilfe informiert.",
+      "seite": 27
+    },
+    {
+      "beschreibung": "Ehrenamtliche Vormundschaften stärken und dafür die Fachstelle weiterentwickeln",
+      "ursachen_ids": [],
+      "ursachen_offen": [4705],
+      "zitat": "Wir werden ehrenamtliche Vormundschaften stärken, dazu werden wir die Fachstelle weiterentwickeln.",
+      "seite": 27
+    },
+    {
+      "beschreibung": "Frühe Hilfen weiter stärken, die Familien von Anfang an begleiten und Kindeswohlgefährdungen verhindern sollen",
+      "ursachen_ids": [],
+      "ursachen_offen": [4705],
+      "zitat": "Die Frühen Hilfen sind ein zentraler Baustein präventiver Familienpolitik. […] Diese Arbeit werden wir weiter stärken.",
+      "seite": 27
+    },
+    {
+      "beschreibung": "Familiensozialarbeit und Familienbildung ausbauen",
+      "ursachen_ids": [],
+      "ursachen_offen": [4705],
+      "zitat": "Familiensozialarbeit und Familienbildung werden ausgebaut.",
+      "seite": 27
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4705,
+      "seiten": [26, 27],
+      "grund": "Häuser des Jugendrechts (S. 27) regeln die gemeinsame Bearbeitung von Delikten Minderjähriger, ohne Jugendamt-Personal oder Kinderschutz zu betreffen; Familienberatungszentren (S. 26) sind Beratung ohne Jugendamt-Bezug."
+    }
+  ]
+}
+
+Protokoll:
+
+Gelesen: Kapitel „Attraktiv durch gute Kinder- und Jugendpolitik“ und „Starke Familien – starkes Land“ (S. 25–29, Kapitel Frühe Hilfen, Gute Bildung und Betreuung), Fundstellen S. 26 und 27. Textsuche nach Jugendhilfe, Kinderschutz, Vormundschaft, Erziehung, Jugendamt und Sozialarbeit über die gesamte Textdatei: keine weiteren Stellen zu Jugendamt-Personal.
+
+Ursache 4705 (Jugendämter, Personal): vier Zusagen aus S. 27 aufgenommen. Die erste steht ausdrücklich zur Entlastung der Jugendämter (ursachen_ids). Die drei weiteren Prävention- und Vormundschaftszusagen (Grenzfälle) stehen in ursachen_offen.
+
+Nicht erfasst: Kita STABIL, Ganztag, Schulsozialarbeit, Kita-Personalschlüssel (S. 27–28) – Kita und Schule nach Leitfaden R5 ausgeschlossen. Kinderarmut und Kindergrundsicherung (S. 27) – keine Jugendamt-Zusage. Pflegefamilien (S. 26) – nur Nennung, keine Zusage. Häuser des Jugendrechts (S. 27) und Familienberatungszentren (S. 26) siehe nicht_erfasst.
+
+Seiten ohne Text: S. 1 (Titel), keine Rolle für das Ergebnis.
+
+Beschlussdatum: Im PDF kein abweichendes Datum gefunden, daher kein stand_im_pdf.

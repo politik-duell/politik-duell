@@ -1,0 +1,1835 @@
+{
+  "pruefsumme": "5b420c27f8a2caa6fac3e9576d5658c2eea0d96a27b636e27a8e51e9c3b0642d",
+  "thema": {
+    "id": 47,
+    "name": "Familie: Geld, Trennung und Unterstützung",
+    "ziel": "Menschen können eine Familie gründen und ihre Kinder auch nach einer Trennung gut versorgen und begleiten, und sie bekommen verlässlich Hilfe, wenn sie sie brauchen."
+  },
+  "ursachen": [
+    {
+      "id": 4701,
+      "beschreibung": "Das Elterngeld verliert an Wert: Mindest- und Höchstbetrag sind seit 2007 nicht mit den Preisen gestiegen. Seine Kaufkraft sank bis 2023 um rund 38 Prozent.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4702,
+      "beschreibung": "Mit Kindern wird das Geld knapper: Bei mittleren Einkommen hielten Netto und Kindergeld mit den Preisen nicht Schritt, 2024 lag die Kaufkraft teils unter der von 2021.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4703,
+      "beschreibung": "Unterhalt kommt oft nicht oder nur teilweise (2021: 37 % bei festem Anspruch): Der andere Elternteil kann oder will nicht zahlen, und die Durchsetzung gelingt oft nicht.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4704,
+      "beschreibung": "Nach der Trennung lässt sich Betreuung oft nicht wie gewünscht teilen: Konflikte dauern an, Zwischenformen bildet das Unterhaltsrecht nicht ab. 2017 wollten 48 % der Väter mehr Zeit.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4705,
+      "beschreibung": "Jugendämtern fehlt Personal: Stellen sind unbesetzt (2022 bei gut drei Vierteln der Ämter), Fachkräfte wechseln oft, und die Kinderschutzfälle nehmen zu.",
+      "ebene": "land"
+    },
+    {
+      "id": 4706,
+      "beschreibung": "Bei Adoptionen gibt es weit mehr Bewerbungen als vorgemerkte Kinder (2025: fünf je Kind). Viele warten deshalb lange oder vergeblich.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4707,
+      "beschreibung": "Kinderwunschbehandlung ist teuer: Die gesetzliche Kasse zahlt höchstens die Hälfte und nur unter Bedingungen wie Ehe und Altersgrenzen; auf Zuschüsse gibt es keinen Anspruch.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        4701
+      ],
+      "text": "Zu 1 gehören Höhe, Ersatzrate, Grenzen, Dauer und Aufteilung des Elterngeldes, auch andere Geldleistungen für die ersten Lebensjahre. Nicht dazu: Kindergeld (2), Kita-Plätze (Thema Kita), Elternzeit nur als Arbeitsrecht. Reine Partnermonate ohne Geldwirkung: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        4702
+      ],
+      "text": "Zu 2 gehören Kindergeld, Kinderfreibetrag, Steuer- und Abgabenentlastung wegen Kindern, gebührenfreie Angebote für Familien. Nicht dazu: Grundsicherung und Kindergrundsicherung gegen Armut (Thema Armut), Elterngeld (1), Mieten. Allgemeine Steuersenkung ohne Familienbezug: nicht zuordnen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        4703
+      ],
+      "text": "Zu 3 gehören Unterhaltsvorschuss, Rückgriff, Vollstreckung, Unterhaltsrecht und Selbstbehalt. Nicht dazu: Hilfen für Alleinerziehende ohne Unterhaltsbezug (2 oder Thema Armut). Unterhaltsregeln bei geteilter Betreuung zählen zu 3 und 4."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        4704
+      ],
+      "text": "Zu 4 gehören Sorge- und Umgangsrecht, Betreuungsmodelle, Trennungsberatung, Mediation und Familiengerichte in Kindschaftssachen. Nicht dazu: Scheidungsfolgen ohne Kind. Gewaltschutz im Umgangsverfahren: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        4705
+      ],
+      "text": "Zu 5 gehören Personal, Aufgaben, Arbeitsweise und Aufsicht der Jugendämter sowie Hilfen zur Erziehung. Nicht dazu: Jugendtreffs, Kita, Schulsozialarbeit ohne Jugendamtsbezug. Kinderschutz allgemein oder Kinderrechte ohne Jugendamt: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        4706
+      ],
+      "text": "Zu 6 gehören Adoptionsverfahren, Vermittlung, Zugang für Bewerbende, Freigabe zur Adoption und vertrauliche Geburt mit Adoptionsbezug. Nicht dazu: Abstammungsrecht und Elternschaft von Frauenpaaren, Schwangerschaftsabbruch ohne Adoptionsbezug. Pflegekinder: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        4707
+      ],
+      "text": "Zu 7 gehören Kostenübernahme und Zuschüsse für künstliche Befruchtung samt Voraussetzungen (Ehe, Alter, Versuche, gleichgeschlechtliche Paare, Alleinstehende). Nicht dazu: Verhütung, Hebammen, Abbruch. Eizellspende und Leihmutterschaft ohne Kostenbezug: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Finanzierungsschlüssel bei den Hilfen zur Erziehung so reformieren, dass kein Bezirk trotz hoher Bedarfe benachteiligt wird.",
+      "zitat": "Die aktuelle Finanzierungspraxis und den Finanzierungsschlüssel bei den Hilfen zur Erziehung reformieren wir so, dass kein Bezirk trotz hoher Bedarfe benachteiligt wird.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "f6062154addcb6af"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Familienstartzeit: Väter oder Partnerinnen und Partner können sich nach der Geburt zwei Wochen mit umlagefinanzierter Lohnfortzahlung freistellen lassen.",
+      "zitat": "Wir wollen deshalb eine Familienstartzeit einführen: Väter oder Partnerinnen und Partner sollen sich für die ersten zwei Wochen nach der Geburt eines Kindes bei voller, umlagefinanzierter Lohnfortzahlung freistellen lassen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4701
+      ],
+      "pruefsumme": "fac61dcf9592f017"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "bund",
+      "beschreibung": "Elternzeit so gestalten, dass jeder Elternteil mindestens ein Drittel nutzen kann.",
+      "zitat": "Die Elternzeit möchten wir deshalb so gestalten, dass mindestens jeweils ein Drittel der Zeit von jedem Elternteil genutzt werden kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4701
+      ],
+      "pruefsumme": "b61b4eb1bc94c93d"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Zusammenarbeit zwischen Justiz, Jugendhilfe, Gesundheitswesen und Opferschutz verbindlich stärken",
+      "zitat": "Die Zusammenarbeit zwischen Justiz, Jugendhilfe, Gesundheitswesen und Opferschutz verbindlich stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "05b793a723cd8623"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Mutterschaftsgeld auch für Selbstständige rund um die Geburt absichern.",
+      "zitat": "Wir setzen uns dafür ein, dass auch für Selbstständige die Wochen rund um die Geburt durch Mutterschaftsgeld finanziell abgesichert werden.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "172723b895dca4a1"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Bezirke finanziell besser ausstatten, damit sie die gesetzlichen Pflichten bei den Hilfen zur Erziehung erfüllen können; Finanzierung reformieren.",
+      "zitat": "Deshalb setzen wir uns dafür ein, die Bezirke hier finanziell besser auszustatten, um die gesetzlichen Pflichten zur Hilfe erfüllen zu können.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "e7e9dfe6d33d4590"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Vertretung für unbegleitete geflüchtete Minderjährige ab Einreise, mit Höchstzahl je Vertretung",
+      "zitat": "Unbegleitete minderjährige Geflüchtete brauchen ab Tag eins ihrer Einreise eine unabhängige Vertretung, die sie rechtlich vertritt, sie faktisch unterstützt und maximal 30 Minderjährige betreut.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "65b1b94c57c5682f"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Eigenständige Kindergrundsicherung mit Kindergeld von 350 Euro für alle Kinder und Kinderzuschlag",
+      "zitat": "Um Kinderarmut wirksam zu bekämpfen, wollen wir eine eigenständige Kindergrundsicherung einführen, von der alle Kinder und Jugendlichen profitieren. Sie bündelt vier soziale Leistungen: […] Kindergeld für alle Kinder in Höhe von 350 Euro monatlich (unabhängig vom Einkommen der Eltern).",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4702
+      ],
+      "pruefsumme": "dc4078dbdab1e170"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Pflegeeltern sollen Elterngeld erhalten.",
+      "zitat": "Auch Pflegeeltern sollen Elterngeld erhalten.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "4a22e455377d54d9"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Kindergeld gesetzlich an die regelmäßige Erhöhung des Kinderfreibetrags koppeln.",
+      "zitat": "Um der Ungleichheit der Entlastung zwischen Kinderfreibetrag und Kindergeld entgegenzuwirken, wollen wir zunächst die Höhe des Kindergeldes gesetzlich an die regelmäßige Erhöhung des Kinderfreibetrages koppeln.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "7732488227436b0f"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Rechts- und Fachaufsicht sowie Berichtspflichten auf ein Mindestmaß zurückführen",
+      "zitat": "Rechts- und Fachaufsicht, sowie Berichtspflichten werden wir auf ein Mindestmaß zurückführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "8dcfdd6670c07129"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "bund",
+      "beschreibung": "Mindestbetrag beim Elterngeld auf 420 Euro anheben; Mindest- und Höchstbetrag an den Verbraucherpreisindex koppeln",
+      "zitat": "Den Mindestbetrag beim Elterngeld wollen wir auf 420 Euro anheben. Mindest- und Höchstbetrag sollen an die Entwicklung des allgemeinen Verbraucherpreisindexes gekoppelt werden.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "e727249f273c316a"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "bund",
+      "beschreibung": "Inobhutnahmen so kurz wie möglich halten und die Bindung an Eltern pflegen",
+      "zitat": "Inobhutnahmen sollen so kurz wie irgend möglich sein, die Bindung an die Eltern und Geschwister ist zu pflegen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "24c992cb2c724fec"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Schulungen von Familienrichtern zum Kinderschutz und Hospitationen in Kinderschutzteams regeln.",
+      "zitat": "Wir setzen uns dafür ein, dass ergänzende Schulungen von Familienrichtern in Fragen des Kinderschutzes durch die [Land] Gewaltschutzambulanz sowie Hospitation in den Kinderschutzteams verbindlich geregelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "e1dd8e54b9bb0384"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Wirkungs- und Bedarfsanalyse mit dem Netzwerk der Frühen Hilfen erstellen, um deren Arbeit weiterzuentwickeln.",
+      "zitat": "Zusammen mit dem Netzwerk der Frühen Hilfen wollen wir eine Wirkungs- und Bedarfsanalyse erstellen, um deren Arbeit gezielt weiterzuentwickeln und zu fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "dd207e727528cf7f"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Familienservicebüros im Leistungsumfang erweitern, damit Familienleistungen gebündelt beantragt werden können.",
+      "zitat": "Außerdem setzen wir uns dafür ein, die Familienservicebüros in ihrem Leistungsumfang zu erweitern. Alle Leistungen, die Familien in unserer Stadt zustehen, sollen hier gebündelt beantragt werden können, damit Beratung und Unterstützung aus einer Hand erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "280faffe06509504"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Ausstattung der Bezirke für Hilfen zur Erziehung verbessern; Kosten der Hilfen zur Erziehung für arbeitsfähige Jugendämter vollständig vom Land tragen.",
+      "zitat": "[Partei] wird für eine verlässliche, frühzeitige und bedarfsgerechte Bereitstellung von HzE eintreten, Qualitätsstandards absichern, die finanzielle und personelle Ausstattung der Bezirke verbessern und Haushaltszwänge niemals über die konkrete Ausgestaltung der individuellen Hilfen entscheiden lassen. Für umfassend arbeitsfähige Jugendämter müssen die Kosten für die HzE vom Land [Land] in vollem Umfang getragen werden.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "c9fcd44625d3fd44"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Jugendämter erhalten ein Zugriffsrecht auf einen Anteil der Kitaplätze; das Freihalten dieser Plätze bei Trägern soll finanziert werden.",
+      "zitat": "Uns ist wichtig, dass die Jugendämter ein Zugriffsrecht auf einen bestimmten Prozentsatz von Kitaplätzen haben, um den Bedarfen besonders herausgeforderter Kinder und Familien entsprechen zu können. Das Freihalten einer bestimmten Zahl von Plätzen bei Freien Trägern und in den Eigenbetrieben wollen wir finanzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "09763f9f3207fd0b"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Beteiligte bei häuslicher Gewalt besser ausbilden, auch Jugendamtsmitarbeitende, und die Familiengerichtsbarkeit spezialisieren",
+      "zitat": "Wir wollen die Familiengerichtsbarkeit spezialisieren und alle Beteiligte im Zusammenhang mit häuslicher Gewalt besser ausbilden (Rechtspfleger, Familienrichter, Jugendamtsmitarbeiter).",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "fc78e1a4e0bc5501"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "bund",
+      "beschreibung": "Elterngeld: jeder Elternteil erhält sechs nicht übertragbare Monate, weitere sechs Monate sind frei verteilbar.",
+      "zitat": "Jeder Elternteil soll Anspruch auf sechs nicht übertragbare Monate Elterngeld erhalten. Zusätzlich gibt es weitere sechs Monate, die frei auf beide Elternteile verteilt werden können.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "1bf77732c910c7aa"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Personaloffensive im Regionalen Sozialen Dienst: deutliche Senkung des fallzahlorientierten Personalstandards anstreben.",
+      "zitat": "Der Regionale Soziale Dienst (RSD) braucht eine Personaloffensive: Wir streben eine deutliche Reduktion des fallzahlorientierten Personalstandards an",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "42dd10c774ceb100"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Sozialbehörden personell stärken, um Bearbeitungszeiten zu verkürzen (Jugendämter werden nicht eigens genannt).",
+      "zitat": "Bearbeitungszeiten verkürzen und Sozialbehörden personell stärken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "aa926513115b9ec0"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Ein Teil des Kinderzuschlags- und Kindergeldbezugs soll Familien mit niedrigem Lohn den Bürgergeldbezug ersparen.",
+      "zitat": "Im nächsten Schritt wollen wir erreichen, dass Familien – insbesondere auch Alleinerziehende – mit eigenem niedrigem Lohneinkommen mit einer Kombination aus Kindergeld, Kinderzuschlag und Wohngeld nicht auf ergänzendes Bürgergeld angewiesen sind.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "3fc4ddb35182a18f"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Unterhaltsvorschuss: Kindergeld nicht mehr voll anrechnen, Bezug bis zum 25. Lebensjahr",
+      "zitat": "Den Unterhaltsvorschuss machen wir gerechter, indem […] das Kindergeld nicht mehr voll angerechnet und das Bezugsalter bis zum 25. Lebensjahr ausgeweitet wird.",
+      "ursachen_ids": [
+        4703
+      ],
+      "pruefsumme": "12320d8e183d6590"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Childhood-Häuser ausbauen, besonders im östlichen Landesteil, für Opferschutz und Zusammenarbeit mit Sozialdiensten",
+      "zitat": "Deshalb werden wir den Opferschutz und die Zusammenarbeit von Polizei, Justiz, Sozialdiensten und Opferhilfeorganisationen verbessern. Childhood-Häuser werden wir ausbauen, insbesondere im östlichen Teil des Landes.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "b04b226f8f3e96d3"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Nach Trennung soll das Wechselmodell der Regelfall sein, wenn sich die Eltern einig sind",
+      "zitat": "Nach Trennung sollten Kinder möglichst abwechselnd bei beiden Eltern leben und den Alltag mit beiden Eltern teilen (Wechselmodell als Regelfall), unter der Voraussetzung, dass sich die Eltern einig sind und im gleichen Schulbezirk wohnen.",
+      "ursachen_ids": [
+        4704
+      ],
+      "pruefsumme": "e7d3a6809f3f2b4b"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Auf Bundesebene: erzieherische Maßnahmen für Jugendliche durch ein gerichtliches Verfahren statt durch das Jugendamt anordnen.",
+      "zitat": "Mit einem gerichtlichen „Verantwortungsverfahren“ wollen wir sicherstellen, dass erzieherische Maßnahmen nicht erst spät durch das Jugendamt, sondern verbindlich durch ein Gericht angeordnet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "15726ef8e74c5cee"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Unbegleitete minderjährige männliche Asylbewerber ab 16 Jahren in Gemeinschaftsunterkünften unterbringen, um Einrichtungen der Jugendhilfe zu entlasten.",
+      "zitat": "Wir streben die regelmäßige Unterbringung von unbegleiteten minderjährigen männlichen Asylbewerbern ab 16 Jahren in Gemeinschaftsunterkünften an. Sie sollen dort in separaten Bereichen und mit Betreuung untergebracht werden. Dadurch entlasten wir die Einrichtungen der Jugendhilfe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "d331ef12640ce22c"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Kindgerechte Verfahren mit Beteiligung der Kinder, verständlichen Entscheidungen und eingehaltenen Fristen",
+      "zitat": "Wir wollen: […] kindgerechte Verfahren verankern – Kinder werden gehört, Beschlüsse verständlich erklärt, Fristen eingehalten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "04a08f26ca29667c"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Kinder- und Jugendhilfe weiterentwickeln, psychosoziale Unterstützungsangebote ausbauen",
+      "zitat": "Wir entwickeln die Kinder- und Jugendhilfe so weiter, dass sie ihnen bestmögliche Unterstützung bietet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "d5651c6b159addd2"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Elterngeld verbessern",
+      "zitat": "Wir verbessern das Elterngeld.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "e31dd4447cc3c8ab"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Schulassistenz, die bisher zwischen Jugendämtern und Förderzentren aufgeteilt ist, in einer einzigen Landesstruktur bündeln.",
+      "zitat": "Wir befürworten die Zusammenlegung aller Zuständigkeiten für Schulassistenz in einer einzigen Landesstruktur, die transparent arbeitet, zügig entscheidet und Ressourcen effizient verwaltet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "7e41cdeebe738db9"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Qualitätsdialog mit den Kommunen, um die personelle Ausstattung der Jugendämter zu verbessern",
+      "zitat": "Staatlichen Schutz verbessern : Wir werden für einen Qualitätsdialog des Landes mit den Kommunen eintreten, um die personelle Ausstattung der Jugendämter zu verbessern.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "f9428b46f003185c"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Pflegeeltern im Alltag stärker unterstützen, den Weg des Startbonus Pflegekind fortsetzen.",
+      "zitat": "Diesen Weg wollen wir konsequent fortsetzen und Pflegeeltern in ihrem anspruchsvollen Alltag noch besser unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "d7f608e5feda639f"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Fachkräfte in Jugendämtern, Schulen und Kitas regelmäßig für Anzeichen von Kindeswohlgefährdung schulen; Präventionsangebote stärken.",
+      "zitat": "Wir werden Präventionsangebote in Schulen und Kindertageseinrichtungen stärken und Fachkräfte in Jugendämtern, Schulen und Kitas regelmäßig für Anzeichen von Kindeswohlgefährdung schulen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "1c76be981257b0fe"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Unterhaltspflichten nach der zeitlichen Intensität der Betreuung verteilen",
+      "zitat": "Wir wollen Unterhaltspflichten gleichmäßig an die zeitliche Intensität der Betreuung binden und so Kosten und Lasten gerechter aufteilen.",
+      "ursachen_ids": [
+        4703,
+        4704
+      ],
+      "pruefsumme": "7d45933a2ec56b55"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Bessere Schulung von Polizei, Justiz, Gesundheits- und Jugendämtern im Umgang mit Gewalt gegen Frauen.",
+      "zitat": "Bessere Schulung von Polizei, JusƟz, Gesundheits- und Jugendämtern im Umgang mit Gewalt gegen Frauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "9fb3aa4c33d32195"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Betreuungsgehalt bis zum dritten Geburtstag, damit Eltern ihre Kinder selbst betreuen können",
+      "zitat": "Mit einem Betreuungsgehalt bis zum 3. Geburtstag sollen Eltern echte Wahlfreiheit zwischen Fremd- und Selbstbetreuung",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "9d2facb42d44eaa6"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Mutter-Kind-Einrichtungen in ihrer Existenz sichern und Finanzierung stabilisieren; Jugendamt-Tagesentgelte sollen die tatsächlichen Kosten decken.",
+      "zitat": "Mutter-Kind-Einrichtungen […] Sie sind ein unverzichtbares Instrument der Kinder- und Jugendhilfe, das wir in seiner Existenz sichern und in seiner Finanzierung stabilisieren wollen. Die Tagesentgelte, die das Jugendamt als Kostenträger zahlt, müssen die tatsächlichen Kosten der Einrichtungen decken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "b3e2d001f92b57f8"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Familien sollen beim Erwerb des ersten selbst genutzten Eigenheims von der Grunderwerbsteuer befreit werden.",
+      "zitat": "Gleichzeitig wollen wir Familien beim Erwerb des ersten selbstgenutzten Eigenheims von der Grunderwerbsteuer befreien.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4702
+      ],
+      "pruefsumme": "7f7bef106f1a7723"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Reform der Besteuerung von Paarfamilien: Überführung der Steuerklassenkombination III/V in das Faktorverfahren.",
+      "zitat": "Die bereits eingeleitete Überführung der Steuerklassen-Kombination III/V in das Faktorverfahren der Steuerklasse IV wollen wir daher schnellstmöglich umsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4702
+      ],
+      "pruefsumme": "09c36b1dc8853ed4"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Erreichbare erste Anlaufstelle mit klaren Fristen für Erstkontakt und Rückmeldung",
+      "zitat": "Wir wollen: […] Erstkontakt und Rückmeldung sichern – eine erreichbare erste Anlaufstelle (Telefon, online, vor Ort) mit klaren Fristen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "30c04e1764ca3bfb"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal für die Kinder- und Jugendberatung in Frauenhäusern",
+      "zitat": "Wir schützen Frauen* vor Gewalt durch: […] den Ausbau zusätzlicher Personalressourcen zur langfristigen Absicherung in der Kinder- und Jugendberatung in Frauenhäusern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "15e1f88a858e4f86"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Ein Childhood-Haus pro Landgerichtsbezirk für Kinder, die körperliche oder sexualisierte Gewalt erlebt haben, mit interdisziplinärer Betreuung aus einer Hand",
+      "zitat": "Für eine unbeschwerte Kindheit und Jugend wollen wir: […] ein „Childhood-Haus“ in jedem Landgerichtsbezirk schaffen, damit Kinder und junge Menschen, die Opfer von körperlicher und sexualisierter Gewalt geworden sind, in einem geschützten Umfeld interdisziplinär betreut werden und Hilfen aus einer Hand erhalten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "298ed9322f6c52be"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "bund",
+      "beschreibung": "Gebührenfreie Kitas, damit alle Kinder unabhängig vom Einkommen einen Platz erhalten",
+      "zitat": "Gebührenfreie Kitas: Alle Kinder müssen Zugang zu einem Platz haben, unabhängig vom Einkommen in den Familien",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "aa81a5d915cb5a81"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Gesetzlich verankerte Fortbildungen für Familienrichter*innen und Verfahrensbeistände zum Kindeswohl",
+      "zitat": "Damit dies immer gewährleistet ist, wollen wir entsprechende Fortbildungen für Richter*innen und Verfahrensbeiständ*innen gesetzlich verankern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "e67326a7b0fec608"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Jugendämter bei der Digitalisierung unterstützen und eine auskömmliche Personalausstattung sichern.",
+      "zitat": "Zudem sind die Jugendämter bei der Digitalisierung zu unterstützen und benötigen eine auskömmliche Personalausstattung.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "8a40baf64ee5c5b8"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Personelle und finanzielle Ausstattung öffentlicher und freier Träger der Kinder- und Jugendhilfe verbessern.",
+      "zitat": "Verbesserung der personellen und finanziellen Ausstattung öffentlicher und freier Träger der Kinder- und Jugendhilfe.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "ad25384aa2f6027a"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "bund",
+      "beschreibung": "Jährliches Familienbudget, mit dem haushaltsnahe Dienstleistungen gefördert werden.",
+      "zitat": "Mit einem jährlichen Familienbudget für Alltagshelfer wollen wir sozialversicherungspflichtige haushaltsnahe Dienstleistungen direkt fördern und einfach digital zugänglich machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4702
+      ],
+      "pruefsumme": "58c2baf5629ba385"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Ehrenamtliche Vormundschaften für unbegleitete Minderjährige finanziell fördern und mehr davon gewinnen",
+      "zitat": "Für unbegleitete Minderjährige bieten ehrenamtliche Vormund*innen Schutz und Orientierung. Wir wollen sie deshalb durch eine finanzielle Förderung stärken und mit einer Kampagne mehr ehrenamtliche Vormund*innen gewinnen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "4e396009668dbea3"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "bund",
+      "beschreibung": "Einheitliche Anforderungen und Zulassungsverfahren für Gutachten und Gutachter",
+      "zitat": "Die Anforderungen an Gutachten und Gutachter müssen klar und einheitlich definiert und durch ein Zulassungsverfahren sichergestellt werden.",
+      "ursachen_ids": [
+        4705
+      ],
+      "ursachen_offen": [
+        4704
+      ],
+      "pruefsumme": "a31da317295368b6"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Ombudspersonen in den Jugendämtern der Kreise und kreisfreien Städte einsetzen.",
+      "zitat": "Wir werden: […] uns für den Einsatz von Ombudspersonen in den Jugendämtern der Kreise und kreisfreien Städte einsetzen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "88c8875399e9221f"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Kinder- und Familienzentren beibehalten und bei Bedarf weitere Standorte unterstützen.",
+      "zitat": "Die erfolgreichen Kinder- und Familienzentren werden wir daher beibehalten und bei Bedarf weitere Standorte unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "65d3ede9a2e04687"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Verwandte wie Großeltern vor Pflegefamilie oder Heim berücksichtigen",
+      "zitat": "Kompetente Familienmitglieder – zum Beispiel die Großeltern – sind der Übergabe an Pflegefamilien oder stationäre Einrichtungen immer vorzuziehen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "d44b185ff3cde730"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Ehrenamtliche Vormundschaften stärken und dafür die Fachstelle weiterentwickeln",
+      "zitat": "Wir werden ehrenamtliche Vormundschaften stärken, dazu werden wir die Fachstelle weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "de874409417408bf"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Ambulante Hilfen wie Familienpflege, Familienrat und Erziehungsberatung ausbauen, um Inobhutnahmen zu vermeiden",
+      "zitat": "Zur Vermeidung von Inobhutnahmen setzen wir auf Angebote der ambulanten Kinder- und Jugendhilfe, die auf die Aktivierung der Eigenverantwortung der Familien zielen. Dazu gehören u. a. die Familienpflege, der Familienrat und vor allem die Erziehungs- und Familienberatung (EFB).",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "693a8cdeaaac5fba"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Ombudsstellen landesweit als niedrigschwellige Anlaufstellen für Konflikte junger Menschen und Familien mit Jugendämtern etablieren.",
+      "zitat": "Unabhängige Ombudsstellen als niedrigschwellige Anlaufstellen landesweit etablieren",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "8eee00c3f1094bbf"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "bund",
+      "beschreibung": "Inklusive Kinder- und Jugendhilfe mit zentraler Ansprechstelle für alle Kinder und Jugendlichen.",
+      "zitat": "Mit der inklusiven Kinder- und Jugendhilfe im Achten Sozialgesetzbuch (SGB VIII) sorgen wir dafür, dass alle Kinder und Jugendlichen mit und ohne Behinderung eine zentrale Ansprechstelle haben und ganzheitlich und individuell gefördert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "cf86399761eb6fd7"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Stärkung der Erziehungs- und Familienberatung mit kurzen Wartezeiten und niedrigschwelligen Zugängen.",
+      "zitat": "Ergänzende Beratungs- und Unterstützungsangebote für Kinder, Jugendliche und Eltern, insbesondere Stärkung der Erziehungs- und Familienberatung, mit kurzen Wartezeiten und niedrigschwelligen Zugängen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "1211ee5bf22e23ba"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Ehe-Start-Kredit für Erstanschaffungen bei Familiengründung, mit Erlass je Kind",
+      "zitat": "Junge Paare erhalten für die Erstanschaffungen bei Familiengründung unter bestimmten Voraussetzungen einen Ehe-Start-Kredit. Mit jedem Kind wird ein Teil des Kredits erlassen.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "94ada2ef81016e67"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Landesweit über Angebote der Kinder- und Jugendhilfe informieren, um die Jugendämter zu entlasten",
+      "zitat": "Zur Entlastung der Jugendämter wird landesweit über Angebote der Kinder- und Jugendhilfe informiert.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "18827d834d63b8ed"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Monitoringstelle zur Umsetzung der Kinderrechte einrichten und Kinderrechtebüros in den Kommunen unterstützen.",
+      "zitat": "Damit diese Rechte nicht nur auf dem Papier stehen, wollen wir beim Landeskinderbeauftragten eine Monitoringstelle zur Umsetzung der UN-Kinderrechtskonvention und der Kinderrechte gemäß Landesverfassung einrichten und Kinderrechtebüros in den Kommunen unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "b3f19502a0ba2e43"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Anreize für Schutzkonzepte gegen Gewalt in Einrichtungen, in denen sich Kinder und Jugendliche aufhalten.",
+      "zitat": "Wir wollen das Familienrecht stärker an den Kinderrechten orientieren und Anreize für Schutzkonzepte in allen Einrichtungen schaffen, in denen sich Kinder und Jugendliche regelmäßig aufhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "f09a8f1c90057067"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "bund",
+      "beschreibung": "Diskriminierungsfreien Zugang zu reproduktionsmedizinischen Leistungen für alle ermöglichen.",
+      "zitat": "Wir ermöglichen den diskriminierungsfreien Zugang zu reproduktionsmedizinischen Leistungen für alle",
+      "ursachen_ids": [
+        4707
+      ],
+      "pruefsumme": "bbf1bafc00e9af9b"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Kinderschutzambulanz und Childhood-Haus stärken",
+      "zitat": "Die wertvolle Arbeit der «Kinderschutz»ambulanz und das Childhood-Haus [Land] an der Charité werden wir stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "50610b404097518c"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Schulische Rehabilitation ausbauen und Hilfen zur Erziehung mit ambulanter Psychiatrie und Schulen verknüpfen",
+      "zitat": "Dafür wollen wir die schulische Situation von psychisch erkrankten und neurodivergenten jungen Menschen verbessern, indem wir u. a. Angebote der schulischen Rehabilitation ausbauen und Hilfen zur Erziehung, ambulante Psychiatrie und Schulen an Standorten miteinander verknüpfen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "513cb752f6d2eeb3"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Flexiblerer, freiwilliger Mutterschutz für selbständige Frauen",
+      "zitat": "Wir setzen uns für einen flexiblen und freiwilligen Mutterschutz für selbständige Frauen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4701
+      ],
+      "pruefsumme": "7cbd06fd1ec01104"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Eltern bei Inobhutnahmen über ihre Rechte informieren, Akteneinsicht gewähren und rechtliche Beratung ausbauen",
+      "zitat": "Betroffene Eltern, die sich gegen fragwürdige Inobhutnahmen wehren wollen, wird [Partei] stärken. Dazu gehört auch das sofortige Gewähren von Akteneinsicht. Wir wollen, dass Eltern bei Inobhutnahmen über ihre Rechte (Widerspruchsrecht, Umgangsrecht) informiert werden müssen und dass die rechtliche Beratung und Hilfe für betroffene Eltern ausgebaut wird.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "3743d62275b2e882"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Anonyme oder vertrauliche Geburt ausbauen, Babyklappen sichern, Adoptionen erleichtern",
+      "zitat": "Wir wollen die Möglichkeiten der anonymen bzw. vertraulichen Geburt weiter ausbauen und stärken sowie die Verfügbarkeit von Babyklappen sicherstellen und Adoptionen erleichtern.",
+      "ursachen_ids": [
+        4706
+      ],
+      "pruefsumme": "6a22149e57a48abc"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Kindergeld anheben und künftig automatisch nach der Geburt auszahlen",
+      "zitat": "Entsprechend heben wir auch das Kindergeld an, das künftig nach der Geburt automatisch ausgezahlt werden soll.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "980a30696d186bca"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Unterkünfte für Wohnungslose vertraglich binden und qualitätssichern, unter anderem mit Mindeststandards zu Kinderschutzmaßnahmen.",
+      "zitat": "Deshalb werden wir dafür sorgen, dass alle Unterkünfte vertraglich gebunden und qualitätsgesichert sind. Das bedeutet, dass Mindeststandards an persönlich verfügbarem Platz für die Bewohnenden, an Kinderschutzmaßnahmen, Hygiene, Verpflegung, Privatsphäre sowie Angeboten psychosozialer Begleitung vorhanden sind",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "83d313cffbbb5f52"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Jugendamt über Schulversäumnisse informieren; in belasteten Bezirken ein Team für Schuldistanz beim Jugendamt einrichten",
+      "zitat": "Um Schuldistanz frühzeitig begegnen zu können, wollen wir verbindlich regeln, dass das «Jugendamt» über Schulversäumnisanzeigen informiert wird. Dazu wollen wir in den strukturell belasteten Bezirken ein RSD-Team Schuldistanz installieren.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "7f62c497d92656ac"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Künstliche Befruchtung allen zugänglich und von den gesetzlichen Krankenkassen (teil-)finanziert",
+      "zitat": "Eine künstliche Befruchtung (Kinderwunschbehandlung) muss allen zur Verfügung stehen, unabhängig von sexueller Orientierung, geschlechtlicher Identität, Ehe oder Beziehungsstatus, auch Ledigen. Sie muss von den gesetzlichen Krankenkassen (teil-)finanziert werden.",
+      "ursachen_ids": [
+        4707
+      ],
+      "pruefsumme": "ccafd5a624896b6a"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Erhalt und Ausbau der Childhood-Häuser (Anlaufstellen unter Beteiligung des Jugendamts) aktiv unterstützen.",
+      "zitat": "Den Erhalt und Ausbau der „Childhood-Häuser“ werden wir aktiv unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "8c2ae70687396fd3"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Jugendämter gezielt stärken, damit sie die Einhaltung von Schutzkonzepten in Jugendclubs wirksam kontrollieren können.",
+      "zitat": "Zugleich werden wir die Jugendämter gezielt stärken, damit sie die Einhaltung dieser Vorgaben wirksam kontrollieren können.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "2ae3dfbef20767f3"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "bund",
+      "beschreibung": "Bezahlte Leihmutterschaft ablehnen",
+      "zitat": "Bezahlte Leihmutterschaft ist eine Form von Kinderhandel. Dies lehnen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4707
+      ],
+      "pruefsumme": "62d4b0f0328ee13d"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Vereinheitlichung der Beihilfen- und Zuschusskataloge für Pflegefamilien im ganzen Land",
+      "zitat": "Wir wollen: […] die Vereinheitlichung der Kataloge der einmaligen Beihilfen und der Zuschüsse, um eine Gleichbehandlung aller Pflegefamilien im Land, unabhängig von ihrem Wohnort, umzusetzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "51ac6e99e8f2d15e"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Mindeststandards für die Jugendhilfeplanung der Landkreise und kreisfreien Städte",
+      "zitat": "Einheitliche Mindeststandards für die Jugendhilfeplanung : Wir werden dafür Sorge tragen, dass die Jugendhilfeplanungen der Landkreise und kreisfreien Städte nach quantitativen und qualitativen Mindeststandards erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "07436b0609b8de81"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Häusliche Gewalt ist im Sorge- und Umgangsverfahren zu berücksichtigen.",
+      "zitat": "Häusliche Gewalt und Partnerschaftsgewalt sind auch im Sorge- und Umgangsverfahren zu berücksichtigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4704
+      ],
+      "pruefsumme": "c93f57bb78348163"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Beratungsangebote und Frühe Hilfen für Familien ausbauen",
+      "zitat": "Wir bauen Beratungsangebote und Frühe Hilfen für Familien aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "234f1ce1a4e58754"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Landesweite Initiative zu lebenslagen und Bedarfen junger Menschen nach der Jugendhilfe (Care Leavers), mit Vorschlägen für Kinderschutzstrategie und Jugendhilfeberichte",
+      "zitat": "Eine landesweite Initiative starten, welche die Lebenslagen und Bedarfe von sogenannten „Care Leavers“ analysiert und Vorschläge zur Verankerung von Maßnahmen in der Landesstrategie «Kinderschutz» sowie in den Landesjugendhilfeberichten erarbeitet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "22d96871305d6221"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "bund",
+      "beschreibung": "Gleichwertigkeit aller Betreuungsmodelle im Familienrecht und in der Beratung verankern",
+      "zitat": "Die Gleichwertigkeit aller Betreuungsmodelle muss im Familienrecht und in der Beratung deutlich werden",
+      "ursachen_ids": [
+        4704
+      ],
+      "pruefsumme": "e42a7c73d9281aae"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "bund",
+      "beschreibung": "Freibetrag für Alleinerziehende zu einer Steuergutschrift ausbauen.",
+      "zitat": "Dafür bauen wir den bestehenden Freibetrag für Alleinerziehende zu einer Steuergutschrift aus, wovon besonders kleine und mittlere Einkommen profitieren.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "4e8c800da7e1343d"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Kinderschutzstandards in allen Einrichtungen für Kinder und Jugendliche verlässlich einführen",
+      "zitat": "Wir setzen uns dafür ein, dass in allen Einrichtungen, in denen Kinder und Jugendliche sich aufhalten, Kinderschutzstandards verlässlich implementiert werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "f09ed27f194a3745"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Gewaltschutz- und Kinderschutzambulanzen weiter stärken.",
+      "zitat": "Gewaltschutz- und Kinderschutzambulanzen leisten einen wichtigen Beitrag bei der Aufklärung und Dokumentation von Misshandlungen sowie bei der Unterstützung betroffener Kinder. Diese Strukturen wollen wir weiter stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "86045b0598a8bb41"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Ab 2026 Kinderschutzsiegel oder gleichwertiges Gewaltschutzkonzept verpflichtend für Sportorganisationen, die öffentliche Mittel erhalten.",
+      "zitat": "Schutzkonzepte werden zur Bedingung: Ab 2026 wird das Kinderschutzsiegel (oder ein gleichwertiges, extern evaluiertes Gewaltschutzkonzept) verpflichtend für alle Sportorganisationen, die öffentliche Mittel erhalten, auch bei der Vergabe von öffentlichen Sportflächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "30b82375a9d7cee8"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Absetzbarkeit von Betreuungskosten und Unterhaltsleistungen für Familien und Alleinerziehende verbessern",
+      "zitat": "Familien und Alleinerziehende wollen wir stärker entlasten, indem wir die steuerliche Absetzbarkeit von Betreuungskosten und gesetzlichen Unterhaltsleistungen verbessern.",
+      "ursachen_ids": [
+        4702
+      ],
+      "ursachen_offen": [
+        4703
+      ],
+      "pruefsumme": "9033352edc528808"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Entwicklung personeller Mindeststandards im erzieherischen Kinder- und Jugendschutz der Landkreise und kreisfreien Städte",
+      "zitat": "Wir setzen uns ein für die Entwicklung von personellen Mindeststandards beim erzieherischen Kinder- und Jugendschutz in den Landkreisen und kreisfreien Städten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "a98aaabbfdfe4d79"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Ombudsstelle Jugendhilfe stärken",
+      "zitat": "Dazu werden wir die Ombudsstelle Jugendhilfe stärken.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "5d1ea852faf5a318"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Frühe Hilfen weiter stärken, die Familien von Anfang an begleiten und Kindeswohlgefährdungen verhindern sollen",
+      "zitat": "Die Frühen Hilfen sind ein zentraler Baustein präventiver Familienpolitik. […] Diese Arbeit werden wir weiter stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "78a0e4b1de545395"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Modellprojekte zur sozialen Beratung für Familien in Kinderarztpraxen ausweiten, um Familien von Beginn an zu unterstützen.",
+      "zitat": "Um Familien von Beginn an zu unterstützen und möglichst viele zu erreichen, weiten wir die Modellprojekte zur sozialen Beratung in Kinderarztpraxen aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "84e6b701ac1eba23"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Legalisierung der Eizellspende und Klarstellung zur Embryonenspende in einem modernen Fortpflanzungsmedizingesetz",
+      "zitat": "Wir fordern ein modernes Fortpflanzungsmedizingesetz. Dies soll die Legalisierung der Eizellspende sowie die Klarstellung, dass die Embryonenspende zulässig ist, beinhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4707
+      ],
+      "pruefsumme": "1f0c8059445bbb7f"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "bund",
+      "beschreibung": "Volles Elterngeld (14 Monate), wenn beide Eltern je mindestens vier Monate nehmen",
+      "zitat": "Das volle Elterngeld (14 Monate) soll voll ausgezahlt werden, wenn beide Partner je mindestens vier Elterngeldmonate in Anspruch nehmen.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "0cb3ab3a6d41250b"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Hilfen für Familien und Kinder rund um die Geburt durch aufsuchende und unterstützende Angebote stärken",
+      "zitat": "Weil die ersten Lebensmonate dabei die Weichen entscheidend stellen, werden wir Eltern hier gezielt Hilfe zukommen lassen, indem wir aufsuchende und unterstützende Angebote für Eltern und Kind vor, um und nach der Geburt stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "ca85c5d9fc151b5d"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "bund",
+      "beschreibung": "Vor Familiengerichtsverfahren verpflichtende Mediation mit Sanktionen bei Verweigerung",
+      "zitat": "Vor Familiengerichtsverfahren soll Mediation verpflichtend sein, die das Kindeswohl in den Vordergrund stellt und bei Verweigerung zeitnah wirksame Sanktionen vorsieht.",
+      "ursachen_ids": [
+        4704
+      ],
+      "pruefsumme": "be2fb928e7a74b0f"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Leistungsprämien in den Verwaltungen und Beförderungen für kontinuierliche Leistung als Anreiz im öffentlichen Dienst.",
+      "zitat": "Damit es Anreize für mehr und bessere Arbeit gibt, sollen vermehrt Leistungsprämien in den Verwaltungen gezahlt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "1767584ca454760c"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Steuerungshoheit der Jugendämter zurückgewinnen durch eigene kommunale Angebote (Rekommunalisierung) in der Jugendhilfe.",
+      "zitat": "Wir wollen die Abhängigkeit von marktwirtschaftlichen Mechanismen beenden und die Steuerungshoheit der Jugendämter zurückgewinnen. Dazu werden wir den Aufbau eigener kommunaler Angebote (Rekommunalisierung) vorantreiben",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "559d40cac9debdd1"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Kostenloses Mittagessen für alle Kita-Kinder und Schulkinder, gemeinsam mit den Ländern.",
+      "zitat": "Gemeinsam mit den Ländern wollen wir dafür sorgen, dass alle Kita-Kinder und alle Schüler*innen in den Einrichtungen ein gesundes und kostenloses Mittagessen erhalten.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "daea439450ce5a85"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Adoption auch für unverheiratete Paare erlauben",
+      "zitat": "Ein modernes Familienrecht soll […] auch unverheirateten Paaren Adoptionen erlauben […].",
+      "ursachen_ids": [
+        4706
+      ],
+      "pruefsumme": "e10bc7b22c59333a"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Kinderschutz konsequenter machen: bei häuslicher Gewalt Schutz zuerst, Umgang sicher geregelt",
+      "zitat": "Wir wollen: […] Kinderschutz konsequent machen – bei häuslicher Gewalt gilt Schutz zuerst, Umgang wird sicher geregelt, bei Bedarf begleitet",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "70063b42fa3a29c7"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Partnerschaftsgewalt nach Trennung in Sorge- und Umgangsverfahren verpflichtend berücksichtigen.",
+      "zitat": "Nach einer Trennung muss Partnerschaftsgewalt in Sorge- und Umgangsverfahren verpflichtend berücksichtigt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4704
+      ],
+      "pruefsumme": "2478b32a5ead25f7"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "bund",
+      "beschreibung": "Unbewiesene Behauptungen sollen nicht zu einem Kontaktabbruch führen",
+      "zitat": "Unbewiesene Behauptungen dürfen nicht zu einem Kontaktabbruch führen, der dann Tatsachen für eine Entfremdung schafft.",
+      "ursachen_ids": [
+        4704
+      ],
+      "pruefsumme": "7308f720e82dab92"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Bürokratische Regeln und Beteiligungsvorgaben bei Stellenbesetzungen im öffentlichen Dienst gesetzlich auf ein Minimum reduzieren; Ziel ein Monat.",
+      "zitat": "Grund für die langen Stellenbesetzungsverfahren sind bürokratische Regularien und Beteiligungsvorgaben. Diese wollen wir gesetzlich auf ein Minimum reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "559462ed751d2ba2"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Für Alleinerziehende wird der Entlastungsbetrag in einen Abzug von der Steuerschuld umgewandelt.",
+      "zitat": "Für Alleinerziehende wollen wir den Entlastungsbetrag in einen Abzug von der Steuerschuld umwandeln.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "097ed50c9dc145da"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "bund",
+      "beschreibung": "Gewaltschutz hat im Umgangsrecht Vorrang vor der Regelung des Umgangs; Klarstellung im Gewaltschutzgesetz",
+      "zitat": "Das Gewaltschutzgesetz und die Regelungen zum Umgangs- und Sorgerecht widersprechen sich teilweise. Hier muss eine Klarstellung erfolgen, dass der Schutz vor Gewalt gegen Frauen und Kinder Vorrang hat vor der Regelung des Umgangs",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4704
+      ],
+      "pruefsumme": "3cab8143efaeac41"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Schieds- und Ombudsstellen für Konflikte in der Kinder- und Jugendhilfe ausbauen und bekannter machen.",
+      "zitat": "Für mehr Struktur und Transparenz bei Konflikten in der Kinder- und Jugendhilfe werden wir die bestehenden unabhängigen Schieds- und Ombudsstellen ausbauen und bekannter machen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "3c2d25b929d0e562"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "bund",
+      "beschreibung": "Umgangsmehrbedarf bei Trennungsfamilien mit beiden Elternteilen im Steuer- und Sozialrecht berücksichtigen.",
+      "zitat": "Wächst ein Kind in einer Trennungsfamilie bei beiden Elternteilen auf, wollen wir den sogenannten Umgangsmehrbedarf im Steuer- und Sozialrecht berücksichtigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4703,
+        4704
+      ],
+      "pruefsumme": "64360e9075e65f79"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Jugendämter, freie Träger und Gutachter unabhängig kontrollieren",
+      "zitat": "Jugendämter, freie Träger und Gutachter müssen unabhängig kontrolliert werden.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "3810e040eae0ed55"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "bund",
+      "beschreibung": "Partnerschaftsbonus bei vollzeitnaher Teilzeit beider Eltern weiterentwickeln",
+      "zitat": "Den Partnerschaftsbonus bei gleichzeitiger vollzeitnaher Teilzeit beider Eltern entwickeln wir weiter.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "82b3b4c9bfd83e3c"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "bund",
+      "beschreibung": "Frühe Hilfen für Familien in belasteten Lagen sollen bis zum Ende der Grundschulzeit ausgeweitet werden.",
+      "zitat": "Wir wollen die Frühen Hilfen für Familien in belasteten Lebenslagen schrittweise bis zum Ende der Grundschulzeit ausweiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "a70ae644c8022136"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Aufbau und Verstetigung von Kinderschutzzentren und Kinderschutzambulanzen gezielt unterstützen",
+      "zitat": "Wir werden den Aufbau und die Verstetigung von Kinderschutzzentren und Kinderschutzambulanzen im Land gezielt unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "aa7cdd4e22da06e4"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Heilberufekammergesetz anpassen, damit Ärztinnen und Ärzte bei Kinderschutz-Verdachtsfällen enger zusammenarbeiten können.",
+      "zitat": "Durch eine Anpassung des [Land] Heilberufekammergesetzes wollen wir die rechtlichen Voraussetzungen dafür schaffen, dass Ärztinnen und Ärzte bei Verdachtsfällen enger zusammenarbeiten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "0188164a5bd9c6d5"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Kinderschutzberatungsstellen gesetzlich verankern, damit sie nicht mehr von Zuwendungen abhängen",
+      "zitat": "Wir setzen uns dafür ein, dass […] und wollen Kinderschutzberatungsstellen gesetzlich verankern, damit sie in Zukunft nicht mehr zuwendungsfinanziert und damit abhängig von der aktuellen Haushaltslage sind",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "7d55c3e9f37ff4ef"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Für Neuehen individuelle Besteuerung mit übertragbarem Grundfreibetrag einführen.",
+      "zitat": "Deshalb wollen wir es grundlegend geschlechtergerecht reformieren, indem wir für Neuehen eine individuelle Besteuerung mit übertragbarem Grundfreibetrag einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4702
+      ],
+      "pruefsumme": "eacac76b9ca0d747"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "bund",
+      "beschreibung": "Zweiter Elternteil erhält 28 Tage Elternschutz nach der Geburt",
+      "zitat": "Um eine partnerschaftliche Aufteilung von Sorge- und Erwerbsarbeit zwischen den Elternteilen zu fördern, wollen wir für den zweiten Elternteil 28 Tage Elternschutz (ab Geburt des Kindes) einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4701
+      ],
+      "pruefsumme": "4bba788a94328910"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Der Bund übernimmt für alle Kinder das erste Jahr im Sportverein per Zuschuss.",
+      "zitat": "Der Bund soll für alle Kinder das erste Jahr im Sportverein bezahlen (Zuschuss von bis zu 150 Euro im Jahr).",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "fcdb7b9822349833"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Familienservicebüros wohnortnah ausbauen und um psychosoziale Beratung ergänzen",
+      "zitat": "Deshalb wollen wir den wohnortnahen Ausbau der Familienservicebüros weiterentwickeln und die Familienservicebüros so aufstellen, dass Eltern dort […] auch eine psychosoziale Beratung in Anspruch nehmen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "76108e63b3e87c79"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Land und Bezirke sollen gemeinsam den Hausbesuch nach der Geburt eines Kindes sicherstellen (Netzwerk Kinderschutz, Frühe Hilfen).",
+      "zitat": "Land und Bezirke müssen gemeinsam den Hausbesuch nach der Geburt eines Kindes sicherstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "27c25d82c2af1274"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Vernetzung, Ausstattung und Qualifizierung der Jugendämter (zusammen mit Polizei und Kinderärzten) verbessern, um Kinder wirksam zu schützen.",
+      "zitat": "Wir werden: […] uns für eine bessere Vernetzung und Ausstattung sowie Qualifizierung von Jugendämtern, Polizei und Kinderärztinnen und -ärzten einsetzen, um Kinder und Jugendliche wirksam zu schützen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "33e4a9399e6dce06"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "bund",
+      "beschreibung": "Mittel für Frühe Hilfen (niedrigschwellige Angebote für Familien mit kleinen Kindern) aufstocken.",
+      "zitat": "Die Mittel des Kinder- und Jugendplans, dem zentralen Förderinstrument für Jugendarbeit und Jugendhilfe, und für die Frühen Hilfen, die niedrigschwelligen Angebote für Familien mit kleinen Kindern in belasteten Lebenslagen, wollen wir aufstocken […].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "b909f25aebde50af"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "bund",
+      "beschreibung": "Wechselmodell als gesetzliches Leitbild bei der Betreuung minderjähriger Kinder nach Trennung, mit Unterhalt und Betreuung beider Eltern",
+      "zitat": "Wir wollen das sogenannte Wechselmodell zum gesetzlichen Leitbild bei der Betreuung minderjähriger Kinder nach einer Trennung der Eltern machen, wobei stets das Kindeswohl oberster Maßstab der Entscheidung bleibt.",
+      "ursachen_ids": [
+        4703,
+        4704
+      ],
+      "pruefsumme": "2eeb6232df72abe3"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "land",
+      "beschreibung": "Personelle und finanzielle Ausstattung der Jugendämter stärken; Zusammenarbeit mit Gesundheitswesen, Schulen und Jugendhilfe verbessern.",
+      "zitat": "Das Kinderschutzgesetz wollen wir evaluieren und weiterentwickeln. Dazu wollen wir die personelle und finanzielle Ausstattung der Jugendämter stärken und die Zusammenarbeit zwischen Gesundheitswesen, Schulen und Jugendhilfe verbessern.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "ae9bf32ad630c2fb"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "bund",
+      "beschreibung": "Steuergutschrift für Alleinerziehende, mindestens so hoch wie der heutige Entlastungsbetrag, regelmäßig erhöht",
+      "zitat": "Außerdem fordern wir eine Steuergutschrift, die mindestens der maximalen Wirkung des heutigen Entlastungsbetrags von 2.028 Euro im Jahr entspricht und die regelmäßig erhöht wird.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "446c40aad880a455"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "bund",
+      "beschreibung": "Kinderfreibetrag in Richtung des Grundfreibetrags der Eltern entwickeln",
+      "zitat": "Wir entwickeln perspektivisch den Kinderfreibetrag in Richtung des Grundfreibetrags der Eltern.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "d7d714208c0c937a"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "bund",
+      "beschreibung": "Einheitliche Kriterien für Inobhutnahmen auf Bundes- und Länderebene",
+      "zitat": "Es müssen einheitliche Kriterien für Inobhutnahmen auf Bundes- und Länderebene definiert werden.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "93741972281b6ccd"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Flächendeckende Ombudsstellen für Hilfen zur Erziehung in allen Landkreisen und kreisfreien Städten; Kommunen finanziell entlasten",
+      "zitat": "Hilfen zur Erziehung stärken : […] Deswegen wollen wir die flächendeckende Einführung von Ombudsstellen in allen Landkreisen und kreisfreien Städten. Die Kommunen wollen wir finanziell in dem Bereich entlasten.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "947c8c39dfffbf19"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "bund",
+      "beschreibung": "Kinderkrankengeld für 15 Tage je Elternteil (30 für Alleinerziehende) auch über 2025 hinaus.",
+      "zitat": "Auch über 2025 hinaus sollen Eltern jeweils an 15 Tagen Kinderkrankengeld beziehen können, Alleinerziehende an 30 Tagen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4702
+      ],
+      "pruefsumme": "04f81e2b4e02fe38"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Gezielte Fortbildungen für alle Fachkräfte, damit sie Kinder und Jugendliche schutzorientiert begleiten können",
+      "zitat": "Um Gleichstellung und Selbstbestimmung von Anfang an mitzudenken und zu stärken, wollen wir: […] alle Fachkräfte durch gezielte Fortbildungen unterstützen, damit sie Kinder und Jugendliche sicher, verantwortungsvoll und schutzorientiert begleiten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "7d94e1d222b417c1"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "bund",
+      "beschreibung": "Rechte der Großeltern im Umgang mit Enkelkindern stärken",
+      "zitat": "Die Rechte der Großeltern im Umgang mit diesen Kindern wollen wir stärken.",
+      "ursachen_ids": [
+        4704
+      ],
+      "pruefsumme": "61364adfdcb64a59"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "bund",
+      "beschreibung": "Bessere finanzielle Förderung von Kinderwunschbehandlungen, unabhängig von Familienstand oder sexueller Orientierung",
+      "zitat": "Wir wollen außerdem die nicht-kommerzielle Leihmutterschaft ermöglichen mit einem klaren Rechtsrahmen und eine bessere finanzielle Förderung von Kinderwunschbehandlungen, unabhängig von Familienstand oder sexueller Orientierung.",
+      "ursachen_ids": [
+        4707
+      ],
+      "pruefsumme": "7b298e982dd2fb46"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Fachkräfte für die Verwaltung über Ausbildungsbetriebe, duale Studiengänge und Quereinstieg gewinnen.",
+      "zitat": "Um diesen zu beheben, soll die öffentliche Hand verstärkt an alle relevanten Ausbildungsbetriebe herantreten, um geeignete Bewerber zu finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "a9596b769c52826d"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Zusammenarbeit von Polizei, Gewaltschutzambulanz, Jugendamt, Justiz und Gerichten bei häuslicher und sexualisierter Gewalt einrichten",
+      "zitat": "Wir wollen eine effiziente Zusammenarbeit zwischen Polizei, Gewaltschutzambulanz, Jugendamt, Justizbehörden und Gerichtsbarkeit einrichten, sodass das Vertrauen gewaltbetroffener Menschen in die Institutionen erhöht wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "3a514fec0501f6e6"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Landesfachstelle KipsFam für Kinder aus psychisch oder suchtbelasteten Familien über 2027 hinaus finanzieren.",
+      "zitat": "Um Kindern und Jugendlichen aus psychisch und/oder suchtbelasteten Familien Hilfe und Schutz bieten zu können und um Suchterkrankungen vorzubeugen, wollen wir die Finanzierung der Landesfachstelle KipsFam über das Jahr 2027 hinaus sicherstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "93b5fbf58b4e1876"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "bund",
+      "beschreibung": "Kein Betreuungsmodell nach Trennung als Regelfall festlegen; Entscheidung nach Einzelfall und Kindeswohl.",
+      "zitat": "Eine Festlegung auf ein Betreuungsmodell nach Trennung der Eltern als Regelfall lehnen wir ab. Vielmehr muss dieses dem Einzelfall angemessen und am Kindeswohl orientiert sein.",
+      "ursachen_ids": [
+        4704
+      ],
+      "pruefsumme": "31912d2b68da5fad"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Willkommenszentren für Familien in sozialen Brennpunkten mit niedrigschwelliger Hilfe, Beratung und Begleitung schaffen.",
+      "zitat": "Wir fordern Willkommenszentren für Familien in sozialen Brennpunkten, die niedrigschwellige Hilfe, Beratung und Begleitung anbieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "3ae382eff5932f00"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "bund",
+      "beschreibung": "Bei jeder Geburt 20.000 Euro Rentenbeiträge zurückzahlen oder von künftigen Beiträgen freistellen",
+      "zitat": "Zur Herstellung der Lastengerechtigkeit soll bei der Geburt jedes Kindes eine Rückzahlung von 20.000 € an Rentenbeiträgen oder eine entsprechende Freistellung von künftigen Zahlungen erfolgen.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "a44c12d53410555c"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "bund",
+      "beschreibung": "Strukturen des Kinder- und Jugendschutzes stärken und weiterentwickeln.",
+      "zitat": "Wir werden die vorhandenen Strukturen zum Kinder- und Jugendschutz mit einem ganzheitlichen Ansatz stärken und wissenschaftlich fundiert weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "7736d78a2c07a99f"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "bund",
+      "beschreibung": "Kindergeld nur zur Hälfte auf den Unterhaltsvorschuss anrechnen.",
+      "zitat": "Das Kindergeld rechnen wir nur noch zur Hälfte auf den Unterhaltsvorschuss an.",
+      "ursachen_ids": [
+        4703
+      ],
+      "pruefsumme": "73e84067ab0079c1"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "bund",
+      "beschreibung": "BAföG-Rückzahlung bei Geburt während Ausbildung oder Studium erlassen",
+      "zitat": "BAföG-Empfängern soll bei einer Geburt während der Ausbildung bzw. während des Studiums die Rückzahlung nach erfolgreichem Abschluss erlassen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4702
+      ],
+      "pruefsumme": "307e61ca3e87c31f"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "bund",
+      "beschreibung": "Elterngeld und Familienleistungen entbürokratisieren, digitalisieren und automatisieren",
+      "zitat": "Das Elterngeld sowie weitere Familienleistungen müssen entbürokratisiert, digitalisiert und automatisiert werden, z. B. durch eine KI-basierte Beantragung und einem Kinderchancenportal.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4701,
+        4702
+      ],
+      "pruefsumme": "b6af5c76983f8857"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Frühe Hilfen inklusive Familienhebammen landesweit stärken; Öffentlicher Gesundheitsdienst als Präventionsknoten",
+      "zitat": "Wir wollen: […] ÖGD zum Präventionsknoten machen – Lotsenstellen in die psychische Versorgung, frühe Hilfen inkl. Familienhebammen landesweit stärken",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "67e3104569da2df2"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Familiensozialarbeit und Familienbildung ausbauen",
+      "zitat": "Familiensozialarbeit und Familienbildung werden ausgebaut.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "cd048938b02901f0"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "bund",
+      "beschreibung": "Umgangsverweigerung zeitnah sanktionieren, bei Wiederholung das Sorgerecht prüfen",
+      "zitat": "Eine Umgangsverweigerung muss zeitnah und wirkungsvoll sanktioniert werden. Bei Wiederholungsfällen muss das Sorgerecht in Frage gestellt werden.",
+      "ursachen_ids": [
+        4704
+      ],
+      "pruefsumme": "b1bc69ef3f988850"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "land",
+      "beschreibung": "Zusammenarbeit von Schule, Kinder- und Jugendhilfe und Jugendsozialarbeit weiterentwickeln und stärken.",
+      "zitat": "Die Kooperation zwischen Schule sowie der Kinder- und Jugendhilfe und der Jugendsozialarbeit werden wir dabei konsequent weiterentwickeln und stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "93af3afc5ff0cdc9"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Kooperationsvereinbarungen zwischen den Sozialbehörden (dazu zählen die Jugendämter) mit klaren Zuständigkeiten und standardisierten Abläufen.",
+      "zitat": "Verbindliche Kooperationsvereinbarungen zwischen den Sozialbehörden schaffen klare Zuständigkeiten, standardisierte Abläufe und geregelten Informationsaustausch.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "4951a800d3f1c868"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Berlinweites, transparentes Belegungsmanagement für Plätze der Hilfen zur Erziehung einführen, damit die Platzvergabe fachlich erfolgt.",
+      "zitat": "Um den destruktiven Wettbewerb um Plätze zu beenden, führen wir ein berlinweites, transparentes Belegungsmanagement ein.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "c12a1fb8c8716275"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "bund",
+      "beschreibung": "Kinderrechte nicht ins Grundgesetz aufnehmen",
+      "zitat": "Kinderrechte sollen nicht ins Grundgesetz aufgenommen werden, da Kinder bereits Träger aller Grundrechte sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "802075343a6e89a6"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "land",
+      "beschreibung": "Beratungsangebote und Frühe Hilfen so aufstellen, dass Familien schnell die nötige Unterstützung erhalten.",
+      "zitat": "Beratungsangebote und Frühe Hilfen für Familien werden wir so aufstellen, dass Familien schnell die Unterstützung erhalten, die sie benötigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "fd98da34462d9f0b"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Sich für Teams gegen Schuldistanz und Jugenddelinquenz in allen Jugendämtern einsetzen, landesweit einheitlich verankert.",
+      "zitat": "Zudem setzen wir uns für die landesweit einheitliche rechtliche Verankerung und den flächendeckenden Ausbau der Schuldistanz- und Jugenddelinquenz-Teams in allen [Land] Jugendämtern ein.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "a797fe1611acd9dc"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Einrichtungen, in denen sich junge Menschen mehrere Stunden am Tag aufhalten, zur Erstellung und Umsetzung von Schutzkonzepten gegen Gewalt verpflichten.",
+      "zitat": "Wir verpflichten alle Einrichtungen, in welchen sich junge Menschen mehrere Stunden am Tag aufhalten, zur Erstellung und Umsetzung von Schutzkonzepten gegen sexualisierte und körperliche Gewalt",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "ac0163f31c906e6d"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "land",
+      "beschreibung": "Alle Jugendeinrichtungen zu verbindlichen Schutzkonzepten, Handlungsanweisungen und regelmäßigen Schulungen verpflichten.",
+      "zitat": "Jugendclubs müssen echte Schutzräume sein - ohne Wenn und Aber. Deshalb werden wir alle Einrichtungen zu verbindlichen Schutzkonzepten mit klaren Handlungsanweisungen, regelmäßigen Schulungen für das Personal und einer konsequenten Umsetzung im Alltag verpflichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "866108538ad927a4"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "land",
+      "beschreibung": "Kinderschutz-Siegel in Sportvereinen mit Jugendsport verpflichtend machen",
+      "zitat": "«Kinderschutz»-Siegel sollen in allen Vereinen mit Jugendsport verpflichtend sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "347e0b12bb732179"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "Kinderschutzteams in allen Jugendämtern vorhalten und mit Kinderschutzmobil, Smartphones und Tablets oder Laptops ausstatten.",
+      "zitat": "Wir haben mit dem Gesetz zur Weiterentwicklung der Kinder- und Jugendhilfe dafür gesorgt, dass in allen Jugendämtern verbindlich spezialisierte Kinderschutzteams vorzuhalten sind. Diese sind so auszustatten (Kinderschutzmobil, Smartphones, Tablets/ Laptops), dass sie schnell und wirksam handeln können.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "cdd8cb81543e6821"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "bund",
+      "beschreibung": "Familienstartzeit mit Lohnersatz für Väter und Co-Mütter in den ersten zwei Wochen nach der Geburt einführen.",
+      "zitat": "Wir werden mit einer Familienstartzeit entsprechend den Regelungen der Europäischen Union (EU) Vätern und Co-Müttern die Möglichkeit geben, sich die ersten zwei Wochen nach der Geburt eines Kindes mit einer Lohnersatzleistung von der Arbeit freizustellen.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "d27ff9dab4ef9926"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "land",
+      "beschreibung": "Das Land begleitet die Jugendämter und bildet Verfahrenslots*innen aus und fördert sie.",
+      "zitat": "Die Jugendämter sind bei dieser Aufgabe vom Land umfassend zu begleiten, Verfahrenslots*innen entsprechend auszubilden und zu fördern.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "791e0acc4b9c6e26"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Im Regionalen Sozialen Dienst ein verbindliches Recht auf regelmäßige Supervision und Fortbildung einführen und die Personal- und Sachmittelausstattung alle zwei Jahre überprüfen.",
+      "zitat": "Die Arbeit im RSD muss attraktiver werden: [Partei] setzt sich für ein verbindliches Recht auf regelmäßige Supervision und Fortbildung ein und wird alle zwei Jahre die sachgerechte Personal- und Sachmittelausstattung überprüfen.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "86bfe524bc2b485c"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "bund",
+      "beschreibung": "Bei Partnerschaftsgewalt Sorge- und Umgangsrecht des gewalttätigen Elternteils ausschließen",
+      "zitat": "Aus Gründen des Kindeswohls werden wir bei Partnerschaftsgewalt das Sorge- und Umgangsrecht des gewalttätigen Elternteils ausschließen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4704
+      ],
+      "pruefsumme": "5b978f801d06141f"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Monitoring- und Kontrollstelle für die Jugendämter einführen, die Missbrauch, Verzögerungen und Rechtsverletzungen erkennt.",
+      "zitat": "Wir setzen uns für die Einführung einer unabhängigen Monitoring- und Kontrollstelle für die Jugendämter ein.",
+      "ursachen_ids": [
+        4705
+      ],
+      "pruefsumme": "8e4d158aaf79314f"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "land",
+      "beschreibung": "Handyverbot an allen Grundschulen durchsetzen, unter anderem zur Förderung des Kinderschutzes.",
+      "zitat": "Für besseren Gesundheits- und Kinderschutz setzen wir ein Handyverbot an allen Grundschulen durch.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "66dbcb5ae6e93036"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "bund",
+      "beschreibung": "Kindertagesbetreuung so gestalten, dass die Inanspruchnahme nicht von hohen Beiträgen abhängt.",
+      "zitat": "Damit eine gute Kindertagesbetreuung für alle offen ist, werden wir daran arbeiten, dass die Inanspruchnahme nicht von hohen Beiträgen abhängt.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "1158a4feade32445"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Übergaben zwischen Jugendhilfe, Gesundheitsdienst, Schule und gegebenenfalls Familiengericht",
+      "zitat": "Wir wollen: […] die Übergaben verbindlich regeln – zwischen Jugendhilfe, ÖGD, Schule und, wo nötig, Familiengericht",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "15a1c96df1da9324"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "bund",
+      "beschreibung": "Mindest- und Höchstbetrag des Elterngeldes auf 500 bzw. 2.400 Euro erhöhen, Ersatzrate für geringe Einkommen anheben.",
+      "zitat": "Den Mindest- und Höchstbetrag, der seit der Einführung des Elterngeldes im Jahr 2007 unverändert ist, wollen wir auf 500 bzw. 2.400 Euro erhöhen. Zusätzlich werden wir die Ersatzrate für geringe Einkommen anheben.",
+      "ursachen_ids": [
+        4701
+      ],
+      "pruefsumme": "e141f16359036ad9"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "bund",
+      "beschreibung": "Kindergeld soll ohne Antrag automatisch gewährt werden; die Verwaltung prüft die Ansprüche selbst.",
+      "zitat": "Leistungen wie das Kindergeld sollen automatisch gewährt werden. Die Verwaltung prüft eigenständig, welche Ansprüche bestehen, und leitet diese ohne zusätzliche Anträge ein.",
+      "ursachen_ids": [
+        4702
+      ],
+      "pruefsumme": "a1a1b57ecd95ddab"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Bestehende Modellzentren für Kinder und Familien langfristig sichern und flächendeckend ausbauen, um Eltern zu stärken",
+      "zitat": "Um Familien zu stärken, wollen wir: […] Eltern stärken, indem wir die bestehenden 16 Modellzentren für Kinder und Familien langfristig sichern und schrittweise flächendeckend ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4705
+      ],
+      "pruefsumme": "a7201d92dd9124a7"
+    }
+  ]
+}

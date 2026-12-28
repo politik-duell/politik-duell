@@ -1,0 +1,48 @@
+{
+  "blind_pruefsumme": "5c23f78552da59663aa9dc7ae06d590ca36e3200ebf774359179d1f6add378d7",
+  "neue_instrumente": [
+    { "kennung": "I1", "name": "Öffentliche Stellen zur Annahme von Bargeld verpflichten (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Schließt Lücken bei Behörden, wo Barzahlung teils nicht möglich ist; für Läden ändert sich kaum etwas. Dänemarks Notenbank erwartet von einer Annahmepflicht mehr Barzahlung, gemessen ist das nicht. EU-Recht und Zuständigkeit der Länder setzen Grenzen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/analysis/2023/the-role-of-cash-in-a-society-with-low-usage-of-cash" },
+    { "kennung": "I2", "name": "Allgemeines Eintreten für den Erhalt des Bargelds ohne konkrete Regelung (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Stützt die Wahlfreiheit beim Bezahlen, nennt aber keine Pflicht zur Annahme und kein anderes Mittel. Eine Wirkung auf Läden oder Behörden, die Bargeld ablehnen, ist daher kaum absehbar.", "evidenz": "offen" },
+    { "kennung": "I3", "name": "Digitalen Euro nur als Ergänzung zum Bargeld einführen (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Die Zusage, Bargeld nicht zu ersetzen, schützt es am Rand, verpflichtet aber niemanden zur Annahme. Eine EZB-Auswertung sieht Bargeld als engsten Ersatz, misst eine Verdrängung aber nicht. Entschieden wird auf EU-Ebene.", "evidenz": "offen", "beleg_studie_url": "https://www.ecb.europa.eu/press/research-publications/resbull/2025/html/ecb.rb251219~ecc26e145b.en.html" },
+    { "kennung": "I4", "name": "Drei-Säulen-System und eigene Sicherungsverbünde der Banken erhalten (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Kann regional verankerte Institute stützen, sichert aber keine Filiale: Auch Sparkassen und Genossenschaftsbanken bauen Zweigstellen ab. Ein Effekt auf das Filialnetz ist kaum untersucht. Die Regeln werden überwiegend in der EU entschieden.", "evidenz": "offen" }
+  ],
+  "zuordnung": [
+    { "kennung": "M01", "ursachen": [] },
+    { "kennung": "M02", "instrument": "I3", "ursachen": [5006] },
+    { "kennung": "M03", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Stärkt Bargeld symbolisch und gegenüber dem Staat; gesetzliches Zahlungsmittel ist es nach EU-Recht schon seit 2002, Läden könnten es weiter vorab ausschließen. Nötig ist eine Grundgesetzänderung, für Währungsfragen ist die EU zuständig.", "evidenz": "offen" }, "ursachen": [5006] },
+    { "kennung": "M04", "instrument": "I3", "ursachen": [5006] },
+    { "kennung": "M05", "instrument": "I1", "ursachen": [5006] },
+    { "kennung": "M06", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Könnte einer Verdrängung des Bargelds vorbeugen; ob ein digitaler Euro sie auslöst, ist nicht geklärt. Dass Läden oder Behörden Bargeld heute ablehnen, ändert sich nicht. Deutschland kann darüber nicht allein entscheiden.", "evidenz": "offen", "beleg_studie_url": "https://www.ecb.europa.eu/press/research-publications/resbull/2025/html/ecb.rb251219~ecc26e145b.en.html" }, "ursachen": [5006] },
+    { "kennung": "M07", "instrument": "I4", "ursachen": [5004] },
+    { "kennung": "M08", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 1, "begruendung": "Bringt Post- und Bankdienste gebündelt in die Orte. Britische Banking Hubs ersetzen Filialen teilweise, haben aber Lücken bei Angebot und Abdeckung. Zentren in allen Gemeinden brauchen viel Geld und Personal, die Finanzierung ist offen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.which.co.uk/news/article/could-community-hubs-replace-bank-branches-a0AIJ0L5YdWn" }, "ursachen": [5003, 5004] },
+    { "kennung": "M09", "ursachen": [] },
+    { "kennung": "M10", "instrument": "I2", "ursachen": [5006] },
+    { "kennung": "M11", "instrument": "I1", "ursachen": [5006] },
+    { "kennung": "M12", "ursachen": [] },
+    { "kennung": "M13", "instrument": "I4", "ursachen": [5004] },
+    { "kennung": "M14", "instrument": "I2", "ursachen": [5006] },
+    { "kennung": "M15", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Kann Kostendruck kleiner Institute etwas senken, verpflichtet aber nicht zu Filialen. Eine Studie mit deutschen Bankdaten findet keinen größenabhängigen Kosteneffekt der Regulierung. Viele Vorgaben stammen aus EU-Recht, national bleibt Spielraum.", "evidenz": "gemischt", "beleg_studie_url": "https://www.diw.de/de/diw_01.c.888698.de/publikationen/vierteljahrshefte/2023_03_6/proportionalitaet_in_der_bankenregulierung__brauchen_wir_eine_small_banking_box__eine_empirische_analyse.html" }, "ursachen": [5004] },
+    { "kennung": "M16", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Erleichtert Barzahlung dort, wo sie rechtlich begrenzt ist, etwa bei hohen Beträgen. Dass Läden oder Behörden Bargeld im Alltag ablehnen, bleibt unberührt. Die EU-weite Obergrenze ab 2027 kann Deutschland nicht allein aufheben.", "evidenz": "offen" }, "ursachen": [5006] }
+  ]
+}
+
+Vorgeschlagene Ursachen, die ich nicht bestätige
+- M09 (5006): Bargeldloses Zahlen zu vereinfachen ändert nichts daran, ob Bargeld angenommen wird. Der Text enthält weder eine Vorgabe gegen Bargeld noch eine dafür.
+
+Offene Ursachen
+- M02 (5006): bestätigt. Der Text sagt ausdrücklich, dass Bargeld nicht ersetzt werden soll; gleicher Lösungsweg wie M04, daher gleiche Ursache und gleiches Instrument.
+- M13 (5004): bestätigt. Der Text nennt regional tätige, örtlich verankerte Sparkassen und Genossenschaftsbanken; gleicher Maßstab wie M07.
+- M01 (5006): nicht bestätigt. Der Text spricht von anonymem Bezahlen, nicht von Bargeld oder seiner Annahme; auch anonyme digitale Zahlung würde ihn erfüllen.
+- M12 (5004): nicht bestätigt. Angebote im Zahlungsverkehr ohne Bezug zu Filialen, Fläche oder Bargeldversorgung.
+
+Ohne Ursache: M01, M09, M12 (Gründe oben).
+
+Schwierige Einstufungen
+- M03: Wirksamkeit 1 oder 2. Ein Grundrecht würde alle staatlichen Stellen binden (Nähe zu I1). Für 1 spricht, dass der Status als gesetzliches Zahlungsmittel nach EU-Recht schon gilt und Läden vertraglich weiter ausschließen könnten. Slowenien, Ungarn und die Slowakei haben ähnliche Verfassungsregeln; Wirkungsstudien habe ich nicht gefunden.
+- I1: Öffentliche Stellen müssen Bargeld nach EuGH (2021) und BVerwG (2022) schon grundsätzlich annehmen, mit Ausnahmen. Beide Maßnahmen wollen die Ausnahmen schließen, deshalb normaler Maßstab. M05 reicht mit den beauftragten Unternehmen etwas weiter als M11; für eigene Werte reicht der Unterschied nicht. Die Bundesbank-Testkäufe (8 von 30 Behördenfällen ohne Barzahlung) sind eine kleine Stichprobe.
+- I3 und M06: gegensätzliche Wege, gleiche Werte. Beide berühren die Annahme von Bargeld nur am Rand und hängen von EU-Entscheidungen ab. Auch Wirksamkeit 0 wäre für beide vertretbar.
+- I4 und M07: M07 enthält zusätzlich eine allgemeine Begrenzung der Bankenbelastung. Der Bezug zur Fläche ist schwach; Grenzfall bei der Ursache 5004.
+- M08: Umsetzbarkeit 1 oder 2. Der Bund könnte fördern (2), „in allen Gemeinden“ ohne Finanzierung spricht für 1. Die britische Quelle ist eine Verbraucherorganisation; eine amtliche Evaluation konnte ich nicht auswerten (PDF nicht lesbar).
+- M16: Der Text sagt nicht, welche Einschränkungen gemeint sind. Ich habe ihn als Rücknahme gesetzlicher Grenzen für Barzahlungen gelesen.
+- Zeitpunkt: Die im Dezember 2026 gemeldete EU-Einigung zur Annahme von Bargeld ist noch nicht förmlich beschlossen und mindert keine Bewertung.
+- Quellenlage: Die Suche ergab zu Annahmepflichten, Verfassungsregeln und Sicherungsverbünden keine Wirkungsstudien; daher keine Einstufung „belegt“ und keine Wirksamkeit 3.

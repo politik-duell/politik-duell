@@ -1,0 +1,46 @@
+{
+  "partei_id": 17,
+  "land": "MV",
+  "massnahmen": [
+    {
+      "beschreibung": "Personelle und finanzielle Ausstattung öffentlicher und freier Träger der Kinder- und Jugendhilfe verbessern.",
+      "ursachen_ids": [4705],
+      "zitat": "Verbesserung der personellen und finanziellen Ausstattung öffentlicher und freier Träger der Kinder- und Jugendhilfe.",
+      "seite": 14
+    },
+    {
+      "beschreibung": "Bessere Schulung von Polizei, Justiz, Gesundheits- und Jugendämtern im Umgang mit Gewalt gegen Frauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4705],
+      "zitat": "Bessere Schulung von Polizei, JusƟz, Gesundheits- und Jugendämtern im Umgang mit Gewalt gegen Frauen.",
+      "seite": 71
+    },
+    {
+      "beschreibung": "Stärkung der Erziehungs- und Familienberatung mit kurzen Wartezeiten und niedrigschwelligen Zugängen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [4705],
+      "zitat": "Ergänzende Beratungs- und Unterstützungsangebote für Kinder, Jugendliche und Eltern, insbesondere Stärkung der Erziehungs- und Familienberatung, mit kurzen Wartezeiten und niedrigschwelligen Zugängen.",
+      "seite": 61
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 4705,
+      "seiten": [12, 13, 14, 15, 61, 71],
+      "grund": "Weitere Stellen betreffen Familienförderung, Schulsozialarbeit, Jugendtreffs, Jugendsozialarbeit, Finanzierung statt Projektförderung oder Frauenhäuser; kein Bezug zu Personal oder Arbeitsweise der Jugendämter."
+    }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Inhaltsverzeichnis (S. 2–5); Kapitel 2 „Soziale Gerechtigkeit“ (S. 11–15, Familien, Kinder- und Jugendhilfe, Teilhabe); Kapitel 5.2 Therapie, Prävention (S. 60–61); Kapitel 6.1 „Schutz von Frauen und Mädchen“ (S. 71–72). Fundstelle S. 71 gelesen.
+Nicht erfasst:
+- S. 12: Familienförderung, Familienbildung, Medienerziehung – kein Jugendamt-Bezug.
+- S. 13: Kinderarmut, soziale Räume, Freizeitangebote – nicht Personal oder Arbeitsweise der Jugendämter.
+- S. 13–14: „Verlässliche und langfristige Finanzierung statt befristeter Projektförderung“ – Finanzierung, nicht Personal; Kinder- und Jugendhilfe-Rahmen nur als Ziel formuliert.
+- S. 14: Flächendeckender Ausbau der Schulsozialarbeit – Schule ohne Jugendamtsbezug (R5).
+- S. 15: Jugendsozialarbeit, Krisentelefone – kein Jugendamtsbezug.
+- S. 61: Schulpsychologen, Kinder- und Jugendpsychotherapie – nicht Jugendamt.
+Richtungen ohne Maßnahme: Jugendämter stärken (Personal) – Treffer nur in Ziel-Stelle S. 14 erfasst; Vorbeugen und entlasten (Frühe Hilfen, Familienhilfe, Familienzentren) – keine Fundstelle; Eingriffe begrenzen und kontrollieren (Inobhutnahme, Elternrecht, Ombudsstelle, Fachaufsicht) – keine Fundstelle im Programm.
+Seiten ohne Text: S. 43 (Bildung), für dieses Thema ohne Bedeutung.
+Zuordnung: S. 14 nach R5 (öffentliche Träger = Jugendämter, Personal) als ursachen_ids. S. 71 (Schulung der Jugendämter, Arbeitsweise) und S. 61 (Erziehungsberatung als Hilfe zur Erziehung) sind Grenzfälle und stehen in ursachen_offen.
