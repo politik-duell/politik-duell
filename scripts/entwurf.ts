@@ -532,6 +532,8 @@ export function ordneKennungen(e: Erfassung, gespeichert: Kennung[], vergebenBis
       }
     }
   }
+  // Zuerst der ganze Inhalt: Zwei Zusagen aus demselben Satz (gleiches Zitat) dürfen ihre Kennungen nicht tauschen.
+  runde((x, m) => x.inhalt_sha !== undefined && x.inhalt_sha === inhaltSha(m) && (x.seite === undefined || x.seite === m.seite))
   runde((x, m) => x.zitat_sha !== undefined && x.zitat_sha === zitatSha(m.zitat))
   runde((x, m) => x.zitat_sha === undefined && x.zitat === anfang(m.zitat) && x.beschreibung === anfang(m.beschreibung))
   runde((x, m) => !!x.zitat && x.zitat === anfang(m.zitat))

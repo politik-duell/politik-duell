@@ -190,6 +190,16 @@ describe('Liste ohne Parteinamen', () => {
     expect(liste.massnahmen.map((m) => m.kennung)).toEqual(fest.map((x) => x.kennung))
   })
 
+  it('tauscht Kennungen nicht, wenn zwei Maßnahmen dasselbe Zitat haben', () => {
+    const e = erfassung()
+    const erste = e.programme[0].massnahmen[0]
+    for (const n of [1, 2, 3, 4]) e.programme[0].massnahmen.push({ ...erste, beschreibung: `Weitere Zusage ${n}` })
+    const fest = kennungen(e)
+    const a = ordneKennungen(e, fest)
+    expect(a.geaendert).toEqual([])
+    expect(a.kennungen).toEqual(fest)
+  })
+
   it('vergibt beim Einfügen nur der neuen Maßnahme eine neue, fortlaufende Kennung', () => {
     const e = erfassung()
     const fest = kennungen(e)
