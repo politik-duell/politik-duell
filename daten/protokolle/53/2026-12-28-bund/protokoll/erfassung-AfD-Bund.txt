@@ -1,0 +1,91 @@
+{
+  "partei_id": 15,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Transitverkehr durch Deutschland über Rollende Landstraße und Containerumschlag auf die Schiene verlagern",
+      "ursachen_ids": [5301],
+      "buendel": "Verkehr verlagern",
+      "zitat": "Bundesautobahnen entlasten – Transitverkehr auf Schiene und Wasserwege verlagern […] Das Konzept der „Rollenden Landstraße“ und des Containerumschlages soll für die Transitverbindungen durch Deutschland mit regelmäßigen Taktungen etabliert werden.",
+      "seite": 45
+    },
+    {
+      "beschreibung": "Erhalt und Ausbau innerstädtischer Fahrspuren und Parkraum, um Verkehrschaos zu vermeiden",
+      "ursachen_ids": [5301],
+      "zitat": "Gleichzeitig fordert die AfD den Erhalt und Ausbau von innerstädtischen Fahrspuren und Parkraum zur Vermeidung von wachsendem Verkehrschaos sowie zum Schutz der Attraktivität des Einzelhandels.",
+      "seite": 43
+    },
+    {
+      "beschreibung": "Lkw-Maut-Erhöhung zurücknehmen (Lkw-Maut als CO₂-Abgabe auf Transport)",
+      "ursachen_ids": [],
+      "ursachen_offen": [5301],
+      "zitat": "Die massive CO₂-bezogene Erhöhung der Lkw-Maut muss zurückgenommen werden, da sie vor allem die Waren verteuert.",
+      "seite": 45
+    },
+    {
+      "beschreibung": "Diesel-Fahrverbote und Tempo-30-Regelungen auf Hauptstraßen ablehnen",
+      "ursachen_ids": [],
+      "ursachen_offen": [5301, 5303],
+      "zitat": "Wissenschaftlich mangelhaft belegte Maßnahmen, wie z. B. Diesel-fahrverbote oder Tempo-30-Regelungen auf Hauptstraßen, erreichen das nicht.",
+      "seite": 43
+    },
+    {
+      "beschreibung": "Generelles Tempolimit auf Bundesautobahnen ablehnen",
+      "ursachen_ids": [],
+      "ursachen_offen": [5301],
+      "zitat": "Die AfD lehnt ein generelles Tempolimit auf Bundesautobahnen strikt ab.",
+      "seite": 45
+    },
+    {
+      "beschreibung": "Verbot des Verbrennungsmotors aufheben und Elektromobilität nicht mehr einseitig bevorzugen",
+      "ursachen_ids": [],
+      "ursachen_offen": [5302],
+      "zitat": "Im Verkehrssektor wird sich die AfD auf allen Ebenen dafür einsetzen, das Verbot des Verbrennungsmotors aufzuheben.",
+      "seite": 42
+    },
+    {
+      "beschreibung": "Verbote von Inlands- und Kurzstreckenflügen ablehnen",
+      "ursachen_ids": [],
+      "ursachen_offen": [5304],
+      "zitat": "Ideologisch motivierte Verbote von Inlands- und Kurzstreckenflügen lehnen wir ab.",
+      "seite": 46
+    },
+    {
+      "beschreibung": "Luftverkehr- und Ticketsteuer abschaffen",
+      "ursachen_ids": [],
+      "ursachen_offen": [5304],
+      "zitat": "Die AfD befürwortet die Abschaffung der Luftverkehr- und Ticketsteuer […]",
+      "seite": 47
+    },
+    {
+      "beschreibung": "Förderung von Holz als Energieträger",
+      "ursachen_ids": [],
+      "ursachen_offen": [5305],
+      "zitat": "Die AfD setzt sich für eine Förderung des Baumaterials und Energieträgers Holz ein, um eine nachhaltige Bewirtschaftung und Sicherung der Wälder zu erreichen.",
+      "seite": 83
+    }
+  ],
+  "nicht_erfasst": [
+    {"ursache": 5303, "seiten": [43, 44, 45], "grund": "Verkehrskapitel gelesen; kein Lärmschutz an Bestandsstraßen, kein Lärmaktionsplan, kein Rechtsanspruch. Nur die Tempo-Ablehnung (offen erfasst)."},
+    {"ursache": 5306, "seiten": [83], "grund": "Volltextsuche ohne Treffer zu Feuerwerk, Böllern oder Silvester; Waldkapitel gelesen, ohne Bezug."}
+  ]
+}
+
+Protokoll
+
+Gelesen: Inhaltsverzeichnis (S. 2–7); Kapitel Verkehr (S. 42–47) vollständig; Energiepolitik (S. 40–42, Auszug) und Landwirtschaft/Umwelt (S. 72–73, 83, Auszug); Fundstellen S. 15 (Flottengrenzwerte, ohne eigenen Satzbezug nicht übernommen), S. 43.
+
+Erfasst: S. 45 Transitverlagerung (Bündel „Verkehr verlagern“); S. 43 Fahrspuren (5301); offen: S. 42, 43, 45, 46, 47, 83.
+
+Nicht erfasst:
+- Elektromobilität nicht einseitig bevorzugen, Ladeinfrastruktur nicht öffentlich finanzieren (S. 44): gleicher Hebel wie der Verbrennerverbot-Eintrag (S. 42), nur als ein Eintrag erfasst (Verbrenner/Fahrzeugvorgaben).
+- Flottengrenzwerte aufheben (S. 15): Listenpunkt ohne eigene Einleitung auf der Seite, nicht übernommen; CO₂-Flottenwerte sind kein Luft- oder Lärmbezug.
+- Stauvermeidende Verkehrsführung „schützt die Umwelt“ (S. 43): Bewertung, gleicher Hebel wie der Fahrspuren-Eintrag.
+- Schienenpersonenverkehr-Ausbau (S. 44–45): Ziel ohne Straßenverkehrsbezug.
+- Lärm und Feinstaub: im Volltext kein Treffer zu Lärmschutz oder Feinstaub-Maßnahmen.
+
+Bündel „Ortsumgehungen“ und „Lkw-Lenkung“: Volltext gezielt durchsucht (Umgehung, Ortsdurchfahrt, Lkw-Route, Lenkung), ohne Zusage; nichts erfasst.
+
+Richtungen ohne Maßnahme: 5303 (nur offen), 5306 (siehe nicht_erfasst). 5302, 5304, 5305 nur offen.
+
+Seiten ohne Text: 35, 36, 52–54, 70–72, 85–86 – keine Rolle gespielt; S. 53 ist im Verkehrsumfeld nicht betroffen.

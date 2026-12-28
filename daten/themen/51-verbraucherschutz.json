@@ -78,5 +78,560 @@
   "freigabe": {
     "datum": "2026-12-27",
     "art": "ki"
-  }
+  },
+  "instrumente": [
+    {
+      "id": 11785,
+      "name": "Verpflichtende, klare Angaben zu Herkunft und Inhalt von Lebensmitteln (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Dafür: schließt Lücken, die der Europäische Rechnungshof bei Herkunftsangaben sieht. Dagegen: Angaben werden nicht immer verstanden oder genutzt; Pflichtangaben regelt vor allem die EU, nationale Alleingänge sind nur eng begrenzt möglich.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.eca.europa.eu/ECAHTML/SR-2024-23/en/body.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11786,
+      "name": "Verdeckte Preiserhöhungen durch weniger Inhalt unterbinden, ohne genanntes Mittel (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: setzt direkt am Problem an; Österreich verlangt seit April 2026 Hinweise im Handel. Dagegen: Das Mittel bleibt offen, und die Wirkung solcher Hinweispflichten ist noch kaum ausgewertet.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.sozialministerium.gv.at/Services/Aktuelles/archiv-2026/anti-mogelpackungs-gesetz.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11787,
+      "name": "Bundesweiter Reparaturbonus für Geräte (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: senkt die Kosten, den häufigsten Hinderungsgrund; in Österreich und Thüringen stark genutzt. Dagegen: Wie viele Reparaturen zusätzlich entstehen, ist unsicher, und der Bonus braucht laufend Haushaltsmittel.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://repair.eu/de/?p=4887",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11788,
+      "name": "Hochwasser- und Starkregenvorsorge ausbauen oder beschleunigen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Vorsorge vermeidet laut EU-Studie deutlich mehr Schäden, als sie kostet. Dagegen: Ob Versicherungsbeiträge dadurch sinken, ist kaum untersucht; Kfz-Schäden bleiben unberührt. Umsetzung vor allem durch Länder, über viele Jahre.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.forschung-und-lehre.de/forschung/was-bietet-den-effizientesten-schutz-bei-hochwasser-5379",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11789,
+      "name": "Erstattung und Entschädigung bei Verspätung automatisch auszahlen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Betroffene müssten Ansprüche nicht mehr selbst geltend machen. Dagegen: Die Wirkung ist kaum unabhängig gemessen; nötig sind Buchungs- und Zahlungsdaten, und Fluggastrechte regelt die EU.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11790,
+      "name": "Lebensmittelüberwachung und Kontrollen stärken (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Der Europäische Rechnungshof sieht schwache Kontrollen bei freiwilligen Angaben und im Onlinehandel. Dagegen: Pflichtangaben werden bereits gut geprüft; zuständig sind die Länder, der Bund kann nur beitragen, Personal ist knapp.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.eca.europa.eu/ECAHTML/SR-2024-23/en/body.html",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [5101, 5102, 5103, 5104, 5105, 5106, 5107],
+      "massnahmen": [
+        {
+          "id": 11791,
+          "instrument": 11785,
+          "beschreibung": "Eine verpflichtende, praxistaugliche Herkunftskennzeichnung für Lebensmittel einführen.",
+          "ursachen_ids": [5106],
+          "zitat": "Für Lebensmittel wollen wir eine verpflichtende, praxistaugliche Herkunftskennzeichnung.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=37",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11792,
+          "beschreibung": "Eine flächendeckende Pflichtversicherung für Elementarschäden einführen.",
+          "ursachen_ids": [5105],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Viele Versicherte teilen das Risiko; in Frankreich sind bei breiter Abdeckung die Beiträge niedrig. Dagegen: Das dortige System stützt sich auf eine Staatsgarantie und gilt als defizitär; wenig Gefährdete zahlen mit.",
+          "zitat": "Eine flächendeckende Pflichtversicherung für Elementarschäden ist die richtige finanzielle Schadensvorsorge. Wir werden sie deshalb einführen",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=25",
+          "beleg_studie_url": "https://www.cec-zev.eu/de/themen/finanzen-und-versicherung/die-franzoesische-elementarschadenversicherung/studie-elementarschadensversicherung/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11793,
+          "instrument": 11788,
+          "beschreibung": "Die Ausgleichspflicht für Maßnahmen des Küsten- und Hochwasserschutzes abschaffen.",
+          "ursachen_ids": [5105],
+          "zitat": "Hochwasser- und Küstenschutz schützt Leben. Um die Menschen in gefährdeten Regionen zu schützen, hat für uns der Küsten- und Hochwasserschutz Priorität. Wir wollen weg von der Ausgleichspflicht für Maßnahmen des Küsten- und Hochwasserschutzes.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [5101, 5102, 5103, 5104, 5105, 5106, 5107],
+      "massnahmen": [
+        {
+          "id": 11794,
+          "instrument": 11789,
+          "beschreibung": "Erstattungen bei der Bahn sollen möglichst automatisch ausgezahlt werden.",
+          "ursachen_ids": [5104],
+          "zitat": "Gemeinsam mit der Deutschen Bahn wollen wir Bahnfahren ganz einfach machen : Erstattungen sollen möglichst automatisch ausgezahlt werden.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=35",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11795,
+          "instrument": 11788,
+          "beschreibung": "Vorsorge gegen Klimafolgen wie extreme Niederschläge stärken.",
+          "ursachen_ids": [5105],
+          "zitat": "Wir stärken die Vorsorge gegen Klimafolgen wie extreme Niederschläge, Hitzewellen und Dürre.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=46",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [5101, 5102, 5103, 5104, 5105, 5106, 5107],
+      "massnahmen": [
+        {
+          "id": 11796,
+          "instrument": 11787,
+          "beschreibung": "Bundesweiter Reparaturbonus für haushaltsübliche Elektro- und Elektronikgeräte",
+          "ursachen_ids": [5103],
+          "zitat": "Das wollen wir jetzt ambitioniert umsetzen und einen bundesweiten Reparaturbonus für haushaltsübliche Elektro- und Elektronikgeräte einführen",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11797,
+          "beschreibung": "Ökodesign-Vorgaben umsetzen, damit Produkte langlebiger und reparaturfreundlicher werden",
+          "ursachen_ids": [5103],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Die EU-Grundlagen bestehen; bei Smartphones verbesserten sie den Zugang zu Ersatzteilen und Anleitungen. Dagegen: Reparaturen bleiben oft teuer, und für viele Gerätearten fehlen noch Vorgaben.",
+          "zitat": "Auf europäischer Ebene haben wir unter anderem mit Ökodesignvorgaben die gesetzlichen Grundlagen dafür erreicht, dass Produkte künftig langlebiger und reparaturfreundlicher hergestellt werden. Das wollen wir jetzt ambitioniert umsetzen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=31",
+          "beleg_studie_url": "https://www.beuc.eu/press-releases/smartphones-now-easier-repair-according-consumer-study",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11798,
+          "beschreibung": "Kreislaufwirtschaft fördern, unter anderem durch Reparatur",
+          "ursachen_ids": [5103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Förderung kann Reparaturen günstiger und leichter zugänglich machen. Dagegen: Reparatur ist nur einer von mehreren Punkten, Mittel und Umfang bleiben offen; Erfahrungen mit Förderungen anderswo fallen unterschiedlich aus.",
+          "zitat": "Zweitens fördern wir Abfallvermeidung, Langlebigkeit, Wiederverwendung, Reparatur und Recycling für den Aufbau einer effektiven Kreislaufwirtschaft.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=30",
+          "beleg_studie_url": "https://repair.eu/de/?p=4887",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11799,
+          "beschreibung": "Versicherungsschutz gegen Elementarschäden ausweiten",
+          "ursachen_ids": [5105],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Versicherte verteilen das Risiko breiter, wie Erfahrungen in Frankreich zeigen. Dagegen: Offen bleibt, wie der Schutz ausgeweitet und sozial abgefedert wird; das französische System gilt auch als defizitär.",
+          "zitat": "Den Versicherungsschutz gegen Elementarschäden werden wir sozialverträglich ausweiten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=46",
+          "beleg_studie_url": "https://www.cec-zev.eu/de/themen/finanzen-und-versicherung/die-franzoesische-elementarschadenversicherung/studie-elementarschadensversicherung/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11800,
+          "instrument": 11788,
+          "beschreibung": "Hochwasserschutzmaßnahmen prioritär und beschleunigt umsetzen",
+          "ursachen_ids": [5105],
+          "zitat": "Hochwasserschutzmaßnahmen wollen wir prioritär und beschleunigt umsetzen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=46",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11801,
+          "beschreibung": "Haltungskennzeichnung für Tierarten und Außer-Haus-Verpflegung ausweiten",
+          "ursachen_ids": [5106],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: macht die Haltung bei mehr Produkten und in Gaststätten einheitlich erkennbar. Dagegen: Viele nehmen solche Labels nicht bewusst wahr, in einem Versuch änderte mehr Sichtbarkeit den Einkauf nicht; Abstimmung mit der EU nötig.",
+          "zitat": "[…] Diese Kennzeichnung werden wir bürokratiearm auch auf die anderen Tierarten und die Außer-Haus-Verpflegung ausweiten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=58",
+          "beleg_studie_url": "https://www.uni-bonn.de/de/neues/054-2024",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11802,
+          "beschreibung": "Kennzeichnungspflicht für gentechnisch veränderte Lebensmittel und Saatgut fordern",
+          "ursachen_ids": [5106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: macht eine Eigenschaft erkennbar, die man dem Produkt nicht ansieht. Dagegen: betrifft nur einen kleinen Teil der Angaben und gilt für klassische Gentechnik schon; für neue Verfahren entscheidet die EU. Wirkung kaum untersucht.",
+          "zitat": "Und es braucht Risikoprüfungen gemäß dem europäisch verankerten Vorsorgeprinzip, Rückverfolgbarkeit und eine Kennzeichnungspflicht für gentechnisch verändertes Saatgut und Lebensmittel.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=31",
+          "beleg_studie_url": "https://food.ec.europa.eu/plants/new-genomic-techniques_en",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11803,
+          "instrument": 11786,
+          "beschreibung": "Verdeckte Preiserhöhungen durch Mogelpackungen abstellen",
+          "ursachen_ids": [5107],
+          "zitat": "Verdeckte Preiserhöhungen durch Mogelpackungen und unfaire Handelspraktiken stellen wir ab.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [5101, 5102, 5103, 5104, 5105, 5106, 5107],
+      "massnahmen": [
+        {
+          "id": 11804,
+          "instrument": 11789,
+          "beschreibung": "Verbraucherrechte einfacher durchsetzen, etwa durch Smart Contracts mit automatischer Entschädigung bei Verspätungen.",
+          "ursachen_ids": [5104],
+          "zitat": "Zudem wollen wir die Durchsetzung von Verbraucherrechten vereinfachen, zum Beispiel durch sogenannte Smart Contracts, die eine automatische Entschädigung von Verbrauchern bei Verspätungen vorsehen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [5101, 5102, 5103, 5104, 5105, 5106, 5107],
+      "massnahmen": [
+        {
+          "id": 11805,
+          "beschreibung": "Kennzeichnung von Produkten mit Angaben zu Inhalt und Gewicht in Bezug zum Verkaufspreis, um Verbrauchertäuschung zu verhindern",
+          "ursachen_ids": [5107],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mit Grundpreisen reagieren Kunden laut US-Studie stärker auf verdeckte Erhöhungen. Dagegen: Füllmenge und Grundpreis sind in Deutschland seit 2000 weitgehend Pflicht; ein Hinweis auf geschrumpften Inhalt ist nicht genannt.",
+          "zitat": "Ferner werden wir die Kennzeichnung von Produkten mit einer klaren Deklaration über Inhalt und Gewicht mit Bezug zum Verkaufspreis umsetzen, um Verbrauchertäuschung zu verhindern.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=76",
+          "beleg_studie_url": "https://www.card.iastate.edu/news/2026/harris-lagoudakis-and-crespi-publish-shrinkflation-article-food-policy",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11806,
+          "beschreibung": "Insekten in Lebensmitteln deutlich kennzeichnen statt verdeckt beizumischen",
+          "ursachen_ids": [5106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine deutlichere Angabe wäre leichter zu erkennen. Dagegen: Insekten müssen seit ihrer EU-Zulassung (Hausgrille 2022/2023) bereits im Zutatenverzeichnis stehen, samt Allergiehinweis; Weitergehendes regelt vor allem die EU.",
+          "zitat": "So wird es keine verdeckte Beimischung von Insekten in Lebensmitteln geben, sondern diese wird deutlich gekennzeichnet.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=76",
+          "beleg_studie_url": "https://correctiv.org/faktencheck/2023/01/31/eu-insekten-duerfen-nicht-ohne-kennzeichnung-in-lebensmitteln-enthalten-sein/",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [5101, 5102, 5103, 5104, 5105, 5106, 5107],
+      "massnahmen": [
+        {
+          "id": 11807,
+          "beschreibung": "Telefonisch geschlossene Verträge gelten nur nach schriftlicher Bestätigung",
+          "ursachen_ids": [5101],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ohne schriftliche Bestätigung kommt am Telefon kein Vertrag zustande; die Niederlande nutzen das seit 2014. Dagegen: Die Textform bei Energieverträgen seit 2021 verhinderte untergeschobene Verträge laut Verbraucherzentralen nicht.",
+          "zitat": "Telefonische Verträge sollen nur nach schriftlicher Bestätigung gelten.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "beleg_studie_url": "https://www.vzbv.de/pressemitteilungen/untergeschobene-vertraege-klare-regeln-fuer-unternehmen-gefordert",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11808,
+          "beschreibung": "Ermäßigte Steuersätze für Reparaturdienstleistungen",
+          "ursachen_ids": [5103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: kann Reparaturen etwas günstiger machen. Dagegen: Die Ersparnis ist klein und wird nicht immer weitergegeben; in Schweden blieb die Wirkung laut Fachverband gering. Steuerausfälle müssten Bund und Länder tragen.",
+          "zitat": "Für arbeitsintensives Handwerk, Arzneimittel und Produkte für Kinder wollen wir ermäßigte Steuersätze […] Das gilt auch für Reparaturdienstleistungen und Demontage, damit Reparatur und Wiedernutzung Vorrang vor Entsorgung haben.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=11",
+          "beleg_studie_url": "https://repair.eu/de/?p=4887",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11809,
+          "beschreibung": "Ökodesign-Vorgaben: Reparaturen, Updates und Weiterverwendung von Produkten ermöglichen",
+          "ursachen_ids": [5103],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bei Smartphones verbesserten EU-Vorgaben den Zugang zu Ersatzteilen und Anleitungen. Dagegen: Reparaturen bleiben oft teuer; neue Ökodesign-Vorgaben beschließt die EU, Deutschland kann sie nicht allein einführen.",
+          "zitat": "Wir wollen neue Ökodesignvorgaben […] Updates, Upgrades, Reparaturen und die Weiterverwendung müssen möglich sein.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=35",
+          "beleg_studie_url": "https://www.beuc.eu/press-releases/smartphones-now-easier-repair-according-consumer-study",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11810,
+          "beschreibung": "Längere Mindestupdate- und Garantiepflichten für Produkte",
+          "ursachen_ids": [5103],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Defekte würden länger kostenlos behoben, Geräte blieben länger nutzbar. Dagegen: Statt Reparatur ist oft Ersatz möglich, Preise könnten steigen; Wirkung kaum untersucht. Updatepflichten sind stark durch EU-Recht geprägt.",
+          "zitat": "Garantiepflichten und Mindestupdatepflichten müssen deutlich verlängert werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=57",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11811,
+          "beschreibung": "Abschaffung der Vorkasse bei Reisen und Schutz vor Airline-Insolvenzen",
+          "ursachen_ids": [5104],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ohne Vorkasse muss man Geld nicht zurückfordern; der Europäische Rechnungshof empfiehlt, sie einzuschränken. Dagegen: Preise könnten etwas steigen, praktische Erfahrungen fehlen; Flug- und Pauschalreiserecht regelt die EU.",
+          "zitat": "Wir fordern die Abschaffung der Vorkasse bei Reisen und Schutz vor Airline-Insolvenzen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "beleg_studie_url": "https://op.europa.eu/webpub/eca/special-reports/passenger-rights-15-2021/en/",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11812,
+          "beschreibung": "Sammelklage-Ergebnisse sollen allen geschädigten Verbraucherinnen und Verbrauchern automatisch zugutekommen",
+          "ursachen_ids": [5104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Geschädigte müssten sich nicht mehr selbst anmelden. Dagegen: Bei Flug und Reise sind Fälle oft verschieden; in Großbritannien kam bisher wenig Geld direkt bei Betroffenen an. Das Prozessrecht müsste umgebaut werden.",
+          "zitat": "Von Sammelklagen sollen alle geschädigten Verbraucher*innen automatisch profitieren.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "beleg_studie_url": "https://www.which.co.uk/policy-and-insight/article/the-opt-out-collective-actions-regime-review-call-for-evidence-which-response-aTZj24Z0cleJ",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11813,
+          "instrument": 11785,
+          "beschreibung": "Eindeutige Herkunftskennzeichnung von Lebensmitteln",
+          "ursachen_ids": [5106],
+          "zitat": "Es braucht eine eindeutige Herkunftskennzeichnung von Lebensmitteln.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11814,
+          "beschreibung": "Einheitliches staatliches Label für Lebensmittel",
+          "ursachen_ids": [5106],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein staatliches Label kann die Vielzahl der Siegel ordnen. Dagegen: Kombinierte Labels können laut Forschung auch falsche Eindrücke wecken; die Daten sind aufwendig, und national ist eher ein freiwilliges Label möglich.",
+          "zitat": "Lebensmittel im Handel brauchen ein einheitliches staatliches Label, das Klima, Umwelt, Tierschutz, Gesundheit und soziale Aspekte berücksichtigt.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=42",
+          "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12298846/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11815,
+          "instrument": 11790,
+          "beschreibung": "Mehr Lebensmittelkontrollen mit Veröffentlichung der Ergebnisse",
+          "ursachen_ids": [5106],
+          "zitat": "Wir fordern mehr Lebensmittelkontrollen und die Veröffentlichung der Ergebnisse im Internet.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11816,
+          "beschreibung": "Starkes Verbraucherinformationsgesetz und strengere Transparenzstandards",
+          "ursachen_ids": [5106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Behörden müssten mehr über Lebensmittel und Verstöße offenlegen; das Gesetz ist Bundesrecht. Dagegen: Angaben auf der Packung ändern sich dadurch nicht, Auskünfte muss man meist selbst anfragen; Wirkung kaum untersucht.",
+          "zitat": "Es braucht ein starkes Verbraucherinformationsgesetz und strengere Transparenzstandards.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11817,
+          "instrument": 11786,
+          "beschreibung": "Schluss mit Mogelpackungen und versteckten Preiserhöhungen",
+          "ursachen_ids": [5107],
+          "zitat": "Schluss mit Mogelpackungen und versteckten Preiserhöhungen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [5101, 5102, 5103, 5104, 5105, 5106, 5107],
+      "massnahmen": [
+        {
+          "id": 11818,
+          "instrument": 11787,
+          "beschreibung": "Reparaturen defekter Geräte durch niedrigere Mehrwertsteuer und einen bundesweiten Reparaturbonus attraktiver machen",
+          "ursachen_ids": [5103],
+          "zitat": "Reparaturen von defekten Geräten wollen wir attraktiver machen – durch eine niedrigere Mehrwertsteuer und einen bundesweiten Bonus für Reparaturleistungen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11819,
+          "beschreibung": "Software-Hersteller sollen bei Marktaustritt ihre Produkte als Open Source veröffentlichen oder Lizenzcodes offenlegen",
+          "ursachen_ids": [5103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Programme ließen sich nach dem Marktaustritt weiter pflegen, Geräte blieben nutzbar. Dagegen: betrifft wenige Fälle und braucht Freiwillige; Urheberrechte Dritter und Insolvenzrecht sind hohe Hürden. Wirkung kaum untersucht.",
+          "zitat": "Software-Hersteller sollen bei Marktaustritt verpflichtet werden, ihre Produkte als Open Source zu publizieren oder Lizenzcodes für deren Nutzung offenzulegen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=43",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11820,
+          "beschreibung": "Bundesweite, anteilig vom Bund finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe gegen Wetterextreme",
+          "ursachen_ids": [5105],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: senkt Beiträge für Betriebe mit Wetterrisiken. Dagegen: hilft nur der Landwirtschaft und senkt keine Schäden; in Bayern fand der Rechnungshof geringe Nachfrage und Mitnahmeeffekte. Braucht dauerhaft Haushaltsmittel.",
+          "zitat": "Zur Anpassung an klimabedingte Wetterextreme wollen wir eine vom Bund anteilig finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe bundesweit etablieren.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=20",
+          "beleg_studie_url": "https://www.topagrar.com/betriebsleitung/news/rechnungshof-ruffelt-geforderte-mehrgefahrenversicherung-in-bayern-20015673.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11821,
+          "instrument": 11788,
+          "beschreibung": "Katastrophenschutz stärken, Mittel für Auf- und Ausbau von Deichen und Dämmen bereitstellen",
+          "ursachen_ids": [5105],
+          "zitat": "Wir wollen den Katastrophenschutz stärken, Hochwasserereignisse in ihren Folgen abmildern, Mittel für Auf- und Ausbau von Deichen und Dämmen zur Verfügung stellen",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11822,
+          "instrument": 11785,
+          "beschreibung": "Klare, verständliche Kennzeichnung von Lebensmitteln mit Inhalt und Herkunft",
+          "ursachen_ids": [5106],
+          "zitat": "Wir treten für klare und verständliche Kennzeichnungen auf allen Lebensmitteln ein. Verbraucher müssen auf den ersten Blick erkennen können, was in einem Produkt enthalten ist und woher es stammt.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11823,
+          "instrument": 11790,
+          "beschreibung": "Lebensmittelüberwachung ausreichend finanzieren und personell stärken, um Verbrauchertäuschung zu bekämpfen",
+          "ursachen_ids": [5106],
+          "zitat": "Die staatliche Lebensmittelüberwachung muss ausreichend finanziert und personell gestärkt werden, um Verbrauchertäuschung und Gesundheitsrisiken durch schädliche Produkte effektiv zu bekämpfen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
 }

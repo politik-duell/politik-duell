@@ -1,0 +1,30 @@
+{
+  "partei_id": 17,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Integriertes und getaktetes Bahn- und ÖPNV-Konzept nach Schweizer Vorbild", "ursachen_ids": [5301], "buendel": "Verkehr verlagern", "zitat": "Wir fordern ein integriertes und getaktetes Bahn- und ÖPNV-Konzept nach Schweizer Vorbild.", "seite": 30 },
+    { "beschreibung": "Niedrigere Preise bei Bus und Bahn und dauerhafter Erhalt des Deutschland-Tickets", "ursachen_ids": [5301], "zitat": "Wir setzen uns für niedrigere Preise bei Bus und Bahn und für den dauerhaften Erhalt des Deutschland-Tickets zum bezahlbaren Preis ein.", "seite": 29 },
+    { "beschreibung": "Neue Straßen bauen, wo sie nötig sind", "ursachen_ids": [], "ursachen_offen": [5301], "zitat": "Wo die Infrastruktur verfällt, wollen wir sie wieder in Stand setzen, wo neue Straßen nötig sind, wollen wir sie bauen.", "seite": 29 },
+    { "beschreibung": "Verbrennerverbot aufheben", "ursachen_ids": [], "ursachen_offen": [5302], "zitat": "Das Verbrennerverbot wollen wir kippen.", "seite": 29 },
+    { "beschreibung": "Förderung verschiedener Antriebstechnologien, alternativer Kraftstoffe und sparsamerer Verbrennermotoren", "ursachen_ids": [], "ursachen_offen": [5302], "zitat": "Statt blind auf E-Mobilität zu setzen, wollen wir verschiedene Ansätze fördern, darunter neue Antriebstechnologien, alternative Kraftstoffe und die Entwicklung sparsamerer Verbrennermotoren.", "seite": 29 },
+    { "beschreibung": "Volksleasing für Fahrzeuge aus europäischer Produktion, auch verbrauchsarme Verbrenner unter 5 Liter", "ursachen_ids": [], "ursachen_offen": [5302], "zitat": "Mit einem „Volksleasing“ für umweltfreundliche Fahrzeuge aus europäischer Produktion, einschließlich verbrauchsarmer Verbrenner (unter 5l), wollen wir Menschen in Regionen mit geringen öffentlichen Verkehrsangeboten angemessene Mobilität ermöglichen.", "seite": 29 },
+    { "beschreibung": "Lebendtiertransporte auf höchstens vier Stunden begrenzen", "ursachen_ids": [], "ursachen_offen": [5305], "zitat": "Lebendtiertransporte wollen wir auf maximal vier Stunden begrenzen.", "seite": 20 }
+  ],
+  "neue_buendel": [
+    { "ursache": 5301, "name": "ÖPNV-Preise senken", "seite": 29 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 5303, "seiten": [28, 29, 30], "grund": "Kein Bezug zu Lärmschutz an bestehenden Straßen, Lärmsanierung, Lärmaktionsplänen oder Tempo 30 im gesamten Text. Verkehrskapitel (S. 28–30) gelesen; Schlaglöcher und Brücken (S. 29) sind Sanierung, nicht dazu." },
+    { "ursache": 5304, "seiten": [28, 29, 30], "grund": "Kein Bezug zu Flugverkehr, Nachtflug, Flughäfen oder Fluglärm im gesamten Text (Stichwortsuche ohne Treffer, Verkehrskapitel gelesen)." },
+    { "ursache": 5306, "seiten": [19, 20, 28, 29, 30], "grund": "Kein Bezug zu Feuerwerk, Böllern oder Silvester im gesamten Text. Verkehrskapitel (S. 28–30) und Landwirtschaft (S. 19–20) gelesen." }
+  ]
+}
+
+Protokoll
+Gelesen: Inhaltsverzeichnis, Kapitel Verkehr (S. 28–30), Landwirtschaft und Umwelt (S. 19–20), Energie und Klima (S. 10–12), Fundstelle S. 28 (Autofeindlichkeit), Stichwortsuche im gesamten Text auf Lärm, Luft, Feinstaub, Holz, Ammoniak, Feuerwerk, Flug.
+Bündel „Verkehr verlagern“: Takt-Konzept (S. 30) als konkreteste Stelle erfasst. Gleichartige Stellen nicht erneut erfasst: S. 29 „Wir wollen mehr Verkehr von der Straße auf die Schiene bringen.“; S. 30 Bahn auf Kernaufgaben konzentrieren (Bahnorganisation). Die Preiszusage (Deutschland-Ticket) hat einen anderen Hebel und steht als eigene Maßnahme ohne Bündel (neue_buendel „ÖPNV-Preise senken“).
+Bündel „Ortsumgehungen“: keine Stelle gefunden (Suche nach Umgehung, Ortsdurchfahrt, Ortsumgehung ohne Treffer).
+Bündel „Lkw-Lenkung“: nur Problembeschreibung (S. 30 „Viele Autobahnen sind durch LKW überfüllt.“), keine Zusage.
+Nicht erfasst: S. 28 „Schluss machen mit der Autofeindlichkeit“ und „Autofahren immer teurer zu machen, ist rücksichtslos“ (Ablehnung ohne Handlungszusage); S. 30 Trassenpreise („wäre die Senkung … ein echter Gewinn“, Wertung statt Zusage); S. 29 Raststätten-Preise (kein Lärm- oder Luftbezug); S. 30 Radwege (Radsicherheit, nicht dazu); S. 10 Kaufprämien („können“, Möglichkeit); S. 10 verbrauchsarme Verbrennermotoren („Wir wollen alle Technologien nutzen, um CO2 zu reduzieren“), gleicher Hebel wie Antriebsförderung S. 29, nicht erneut erfasst; S. 12 Emissionshandel und CCS (CO₂-Klima, nicht Lärm oder Luft).
+Richtungen ohne Maßnahme: 5303, 5304, 5306 (siehe nicht_erfasst). 5305 nur über eine Tierhaltungszusage ohne Luftbezug (offen); Holzöfen, Feinstaub und Ammoniak kommen im Programm nicht vor.
+Seiten ohne Text: keine relevanten.

@@ -1,0 +1,614 @@
+{
+  "pruefsumme": "57b03d2a4acc8a73fb9f0abb997eaf60824d62e5a96d5f339570b5945256276e",
+  "thema": {
+    "id": 51,
+    "name": "Verbraucherschutz",
+    "ziel": "Menschen bekommen bei Verträgen, Käufen und Reisen das, was sie wollten, zu klar erkennbaren und tragbaren Bedingungen, und kommen ohne großen Aufwand zu ihrem Recht."
+  },
+  "ursachen": [
+    {
+      "id": 5101,
+      "beschreibung": "Am Telefon oder per Klick entstehen Verträge, die Menschen so nicht wollten. 2025 gingen 39.842 Beschwerden über unerlaubte Werbeanrufe bei der Bundesnetzagentur ein.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5102,
+      "beschreibung": "Abos und Verträge sind schwerer zu beenden als abzuschließen oder verlängern sich unbemerkt. 2024 sagten 40 Prozent in einer EU-Befragung, die Seitengestaltung habe das Kündigen sehr erschwert.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5103,
+      "beschreibung": "Defekte Geräte zu reparieren ist oft zu teuer oder zu umständlich. 2024 nannten 77 Prozent derer, die nicht reparieren ließen, zu hohe Kosten als Grund.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5104,
+      "beschreibung": "Bei Flügen und Reisen ist oft vorab bezahlt, Ansprüche muss man selbst durchsetzen. Viele kennen sie zu wenig und kommen häufig nicht zu ihrem Recht (Europäischer Rechnungshof 2018).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5105,
+      "beschreibung": "Schäden und Reparaturen sind stark teurer geworden, was auf die Versicherungsbeiträge durchschlägt. Die Kfz-Versicherung war 2024 um 43,6 Prozent teurer als 2020.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5106,
+      "beschreibung": "Angaben auf Lebensmitteln, etwa zu Inhalt und Herkunft, sind oft verwirrend, irreführend oder unverständlich (Europäischer Rechnungshof 2024).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5107,
+      "beschreibung": "Preise werden verdeckt erhöht: In der Packung ist bei gleichem Preis weniger drin, ohne deutlichen Hinweis. 2024 bemerkten das nach eigenen Angaben 62 Prozent häufig oder sehr häufig.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5101
+      ],
+      "text": "Zu 1 gehört das Zustandekommen ungewollter Verträge: Telefonwerbung, Bestätigung in Textform, Haustür- und Klickfallen. Nicht dazu: Kündigen und Verlängern (2), Fakeshops und Betrug als Straftat (Thema Sicherheit). Allgemeines Widerrufsrecht ohne Bezug zum Abschluss: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5102
+      ],
+      "text": "Zu 2 gehören Kündigung, Laufzeiten, automatische Verlängerung, Probeabos und manipulative Gestaltung beim Beenden. Nicht dazu: der ungewollte Abschluss (1). Manipulative Designs allgemein ohne Vertragsbezug und Jugendschutz im Netz: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5103
+      ],
+      "text": "Zu 3 gehören Reparierbarkeit, Ersatzteile, Reparaturkosten und -förderung, Software-Updates. Nicht dazu: Recycling und Müllvermeidung ohne Reparaturbezug. Reine Haltbarkeits- oder Gewährleistungsvorgaben: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5104
+      ],
+      "text": "Zu 4 gehören Erstattung, Entschädigung, Vorkasse und Insolvenzschutz bei Flug und Reise sowie deren Durchsetzung. Nicht dazu: Pünktlichkeit von Bahn und Bus (eigenes Thema). Allgemeine Sammelklagen oder Schlichtung ohne Reisebezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5105
+      ],
+      "text": "Zu 5 gehören Beiträge von Sachversicherungen und deren Schadenkosten, auch Elementarschaden-Regelungen. Nicht dazu: Kranken-, Pflege- und Rentenversicherung (eigene Themen), Klimaschutz allgemein. Provisionen und Versicherungsberatung: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5106
+      ],
+      "text": "Zu 6 gehören Angaben, Siegel, Herkunft, Nährwerte, Tierhaltung und irreführende Aufmachung bei Lebensmitteln. Nicht dazu: weniger Inhalt bei gleichem Preis (7). Werbeverbote für bestimmte Lebensmittel ohne Informationsziel: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5107
+      ],
+      "text": "Zu 7 gehören Hinweispflichten und Regeln gegen weniger Inhalt bei gleichem Preis. Nicht dazu: allgemeine Lebensmittelpreise, Steuern und Handelsmacht (Thema Preise und Löhne). Geänderte Rezeptur bei gleichem Preis (Skimpflation) und allgemeine Preistransparenz: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Klare, verständliche Kennzeichnung von Lebensmitteln mit Inhalt und Herkunft",
+      "zitat": "Wir treten für klare und verständliche Kennzeichnungen auf allen Lebensmitteln ein. Verbraucher müssen auf den ersten Blick erkennen können, was in einem Produkt enthalten ist und woher es stammt.",
+      "ursachen_ids": [
+        5106
+      ],
+      "pruefsumme": "67ba36dc4cf3676c"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Schluss mit Mogelpackungen und versteckten Preiserhöhungen",
+      "zitat": "Schluss mit Mogelpackungen und versteckten Preiserhöhungen",
+      "ursachen_ids": [
+        5107
+      ],
+      "pruefsumme": "19af75accff35f0e"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Produktinformationsblätter für Finanzprodukte kundenorientierter und transparenter machen.",
+      "zitat": "Verbraucher besser informieren. Produktinformationsblätter müssen kundenorientierter und transparenter werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5101
+      ],
+      "pruefsumme": "2daddea82b3e3935"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Vergleichbarkeit bei Langzeitverträgen durch Ausweisung monatlicher Durchschnittspreise verbessern.",
+      "zitat": "Selbstbestimmung setzt aber eine freie und informierte Entscheidung voraus. Dies wollen wir ermöglichen, indem wir uns insbesondere zur besseren Vergleichbarkeit bei Langzeitverträgen für die Ausweisung monatlicher Durchschnittspreise aussprechen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5101,
+        5102
+      ],
+      "pruefsumme": "25ec089645d0ec36"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Kreislaufwirtschaft fördern, unter anderem durch Reparatur",
+      "zitat": "Zweitens fördern wir Abfallvermeidung, Langlebigkeit, Wiederverwendung, Reparatur und Recycling für den Aufbau einer effektiven Kreislaufwirtschaft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5103
+      ],
+      "pruefsumme": "c2000f3b79abf1f4"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Schriftform soll bei Betrieben zur Ausnahme werden, um Formalitäten abzubauen.",
+      "zitat": "Betrieben dürfen sich nicht länger mit Papierkram rumschlagen müssen. Deshalb wollen wir, dass die Schriftform zur Ausnahme wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5101
+      ],
+      "pruefsumme": "52cfcd584ca730f1"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Sammelklage-Ergebnisse sollen allen geschädigten Verbraucherinnen und Verbrauchern automatisch zugutekommen",
+      "zitat": "Von Sammelklagen sollen alle geschädigten Verbraucher*innen automatisch profitieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5104
+      ],
+      "pruefsumme": "a03e7955f5f3d04b"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Katastrophenschutz stärken, Mittel für Auf- und Ausbau von Deichen und Dämmen bereitstellen",
+      "zitat": "Wir wollen den Katastrophenschutz stärken, Hochwasserereignisse in ihren Folgen abmildern, Mittel für Auf- und Ausbau von Deichen und Dämmen zur Verfügung stellen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5105
+      ],
+      "pruefsumme": "78dd97dc098513f8"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Eine flächendeckende Pflichtversicherung für Elementarschäden einführen.",
+      "zitat": "Eine flächendeckende Pflichtversicherung für Elementarschäden ist die richtige finanzielle Schadensvorsorge. Wir werden sie deshalb einführen",
+      "ursachen_ids": [
+        5105
+      ],
+      "pruefsumme": "2f78081ab6bc829d"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Transparente, positive Bewerbung sicherer und gesunder Lebensmittel soll möglich bleiben.",
+      "zitat": "Produkte, die sicher und gesund sind, sollen auch weiterhin transparent und positiv beworben werden können, damit Verbraucher die Wahl haben, was am besten zu ihrem Leben passt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5106
+      ],
+      "pruefsumme": "4ee17bc76f215c37"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Verdeckte Preiserhöhungen durch Mogelpackungen abstellen",
+      "zitat": "Verdeckte Preiserhöhungen durch Mogelpackungen und unfaire Handelspraktiken stellen wir ab.",
+      "ursachen_ids": [
+        5107
+      ],
+      "pruefsumme": "3244340fe9fa55b2"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "Ökodesign-Vorgaben: Reparaturen, Updates und Weiterverwendung von Produkten ermöglichen",
+      "zitat": "Wir wollen neue Ökodesignvorgaben […] Updates, Upgrades, Reparaturen und die Weiterverwendung müssen möglich sein.",
+      "ursachen_ids": [
+        5103
+      ],
+      "pruefsumme": "301cf54a9eb5f6cf"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Versicherungsschutz gegen Elementarschäden ausweiten",
+      "zitat": "Den Versicherungsschutz gegen Elementarschäden werden wir sozialverträglich ausweiten.",
+      "ursachen_ids": [
+        5105
+      ],
+      "pruefsumme": "f7a786b6bc3e78d0"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Werbung für ungesunde Lebensmittel für Kinder einschränken",
+      "zitat": "Außerdem werden wir Kinder vor Werbung für ungesunde Lebensmittel schützen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5106
+      ],
+      "pruefsumme": "944af57ad5750ca4"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Werbe- und Marketingverbot für ungesunde Lebensmittel",
+      "zitat": "Wir fordern ein Werbe- und Marketingverbot für ungesunde Lebensmittel, besonders für Kinder und Jugendliche.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5106
+      ],
+      "pruefsumme": "cc4b9ece95a9cf7f"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Starkes Verbraucherinformationsgesetz und strengere Transparenzstandards",
+      "zitat": "Es braucht ein starkes Verbraucherinformationsgesetz und strengere Transparenzstandards.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5106
+      ],
+      "pruefsumme": "fc01e7eea094f197"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "bund",
+      "beschreibung": "Behörden stärken, damit ausgewählte Lebensmittelpreise von der Produktion bis zum Verkauf transparent werden.",
+      "zitat": "Dazu wollen wir die zuständigen Behörden stärken, die die Entwicklung und Zusammensetzung ausgewählter Lebensmittelpreise von der Produktion bis zum Verkauf transparent und öffentlich machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5107
+      ],
+      "pruefsumme": "fad9e177f0db02ea"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "bund",
+      "beschreibung": "Längere Mindestupdate- und Garantiepflichten für Produkte",
+      "zitat": "Garantiepflichten und Mindestupdatepflichten müssen deutlich verlängert werden.",
+      "ursachen_ids": [
+        5103
+      ],
+      "pruefsumme": "e39f2a661bdfb820"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "bund",
+      "beschreibung": "Ökodesign-Vorgaben umsetzen, damit Produkte langlebiger und reparaturfreundlicher werden",
+      "zitat": "Auf europäischer Ebene haben wir unter anderem mit Ökodesignvorgaben die gesetzlichen Grundlagen dafür erreicht, dass Produkte künftig langlebiger und reparaturfreundlicher hergestellt werden. Das wollen wir jetzt ambitioniert umsetzen.",
+      "ursachen_ids": [
+        5103
+      ],
+      "pruefsumme": "f906628b097a3b69"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "bund",
+      "beschreibung": "Kennzeichnungspflicht für gentechnisch veränderte Lebensmittel und Saatgut fordern",
+      "zitat": "Und es braucht Risikoprüfungen gemäß dem europäisch verankerten Vorsorgeprinzip, Rückverfolgbarkeit und eine Kennzeichnungspflicht für gentechnisch verändertes Saatgut und Lebensmittel.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5106
+      ],
+      "pruefsumme": "678b4393cdbf594d"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "bund",
+      "beschreibung": "Abschaffung der Vorkasse bei Reisen und Schutz vor Airline-Insolvenzen",
+      "zitat": "Wir fordern die Abschaffung der Vorkasse bei Reisen und Schutz vor Airline-Insolvenzen.",
+      "ursachen_ids": [
+        5104
+      ],
+      "pruefsumme": "5007085e51e690d4"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "bund",
+      "beschreibung": "Hochwasserschutzmaßnahmen prioritär und beschleunigt umsetzen",
+      "zitat": "Hochwasserschutzmaßnahmen wollen wir prioritär und beschleunigt umsetzen.",
+      "ursachen_ids": [
+        5105
+      ],
+      "pruefsumme": "24ba2625f4676b67"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "bund",
+      "beschreibung": "Eine verpflichtende, praxistaugliche Herkunftskennzeichnung für Lebensmittel einführen.",
+      "zitat": "Für Lebensmittel wollen wir eine verpflichtende, praxistaugliche Herkunftskennzeichnung.",
+      "ursachen_ids": [
+        5106
+      ],
+      "pruefsumme": "0a79e00d75fda059"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Eindeutige Herkunftskennzeichnung von Lebensmitteln",
+      "zitat": "Es braucht eine eindeutige Herkunftskennzeichnung von Lebensmitteln.",
+      "ursachen_ids": [
+        5106
+      ],
+      "pruefsumme": "9cf2aff33e169289"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "bund",
+      "beschreibung": "Verbandsklagerecht für anerkannte Tierschutzorganisationen einführen",
+      "zitat": "Dafür wollen wir unter anderem das in dieser Wahlperiode […] und ein umfassendes Verbandsklagerecht für anerkannte Tierschutzorganisationen einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5104
+      ],
+      "pruefsumme": "225304b54c28c05c"
+    },
+    {
+      "kennung": "M26",
+      "ebene": "bund",
+      "beschreibung": "Bundesweiter Reparaturbonus für haushaltsübliche Elektro- und Elektronikgeräte",
+      "zitat": "Das wollen wir jetzt ambitioniert umsetzen und einen bundesweiten Reparaturbonus für haushaltsübliche Elektro- und Elektronikgeräte einführen",
+      "ursachen_ids": [
+        5103
+      ],
+      "pruefsumme": "3b6967117dd45fc7"
+    },
+    {
+      "kennung": "M27",
+      "ebene": "bund",
+      "beschreibung": "Verbandsklagerecht für Gewerkschaften einführen (allgemeine Verbandsklage ohne Reisebezug).",
+      "zitat": "Wir werden […] ein «Verbandsklage»recht für Gewerkschaften einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5104
+      ],
+      "pruefsumme": "afaa13dcedf78df6"
+    },
+    {
+      "kennung": "M28",
+      "ebene": "bund",
+      "beschreibung": "Mehr Lebensmittelkontrollen mit Veröffentlichung der Ergebnisse",
+      "zitat": "Wir fordern mehr Lebensmittelkontrollen und die Veröffentlichung der Ergebnisse im Internet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5106
+      ],
+      "pruefsumme": "46e8947182760b9e"
+    },
+    {
+      "kennung": "M29",
+      "ebene": "bund",
+      "beschreibung": "Telefonisch geschlossene Verträge gelten nur nach schriftlicher Bestätigung",
+      "zitat": "Telefonische Verträge sollen nur nach schriftlicher Bestätigung gelten.",
+      "ursachen_ids": [
+        5101
+      ],
+      "pruefsumme": "c2d40cff791199e2"
+    },
+    {
+      "kennung": "M30",
+      "ebene": "bund",
+      "beschreibung": "Finanz- und Versicherungsprodukte nicht auf Provision verkaufen",
+      "zitat": "Finanz- und Versicherungsprodukte dürfen nicht auf Provision verkauft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5105
+      ],
+      "pruefsumme": "788b2631b652dd2f"
+    },
+    {
+      "kennung": "M31",
+      "ebene": "bund",
+      "beschreibung": "Kennzeichnung von Produkten mit Angaben zu Inhalt und Gewicht in Bezug zum Verkaufspreis, um Verbrauchertäuschung zu verhindern",
+      "zitat": "Ferner werden wir die Kennzeichnung von Produkten mit einer klaren Deklaration über Inhalt und Gewicht mit Bezug zum Verkaufspreis umsetzen, um Verbrauchertäuschung zu verhindern.",
+      "ursachen_ids": [
+        5107
+      ],
+      "pruefsumme": "8000b575970261fc"
+    },
+    {
+      "kennung": "M32",
+      "ebene": "bund",
+      "beschreibung": "Software-Hersteller sollen bei Marktaustritt ihre Produkte als Open Source veröffentlichen oder Lizenzcodes offenlegen",
+      "zitat": "Software-Hersteller sollen bei Marktaustritt verpflichtet werden, ihre Produkte als Open Source zu publizieren oder Lizenzcodes für deren Nutzung offenzulegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5103
+      ],
+      "pruefsumme": "16a9b3cb22ba51ea"
+    },
+    {
+      "kennung": "M33",
+      "ebene": "bund",
+      "beschreibung": "Haltungskennzeichnung für Tierarten und Außer-Haus-Verpflegung ausweiten",
+      "zitat": "[…] Diese Kennzeichnung werden wir bürokratiearm auch auf die anderen Tierarten und die Außer-Haus-Verpflegung ausweiten.",
+      "ursachen_ids": [
+        5106
+      ],
+      "pruefsumme": "3e54409b422a15fa"
+    },
+    {
+      "kennung": "M34",
+      "ebene": "bund",
+      "beschreibung": "Übererfüllung von EU-Recht zurücknehmen und künftig unterbinden.",
+      "zitat": "Wir machen Schluss mit Draufsatteln: Dazu nehmen wir die deutsche Übererfüllung von europäischem Recht zurück und unterbinden sie künftig.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5102
+      ],
+      "pruefsumme": "e58fe866cfb901cf"
+    },
+    {
+      "kennung": "M35",
+      "ebene": "bund",
+      "beschreibung": "Reparaturen defekter Geräte durch niedrigere Mehrwertsteuer und einen bundesweiten Reparaturbonus attraktiver machen",
+      "zitat": "Reparaturen von defekten Geräten wollen wir attraktiver machen – durch eine niedrigere Mehrwertsteuer und einen bundesweiten Bonus für Reparaturleistungen.",
+      "ursachen_ids": [
+        5103
+      ],
+      "pruefsumme": "6df8eab115a0c97f"
+    },
+    {
+      "kennung": "M36",
+      "ebene": "bund",
+      "beschreibung": "Einheitliches staatliches Label für Lebensmittel",
+      "zitat": "Lebensmittel im Handel brauchen ein einheitliches staatliches Label, das Klima, Umwelt, Tierschutz, Gesundheit und soziale Aspekte berücksichtigt.",
+      "ursachen_ids": [
+        5106
+      ],
+      "pruefsumme": "2d38be0412d9e571"
+    },
+    {
+      "kennung": "M37",
+      "ebene": "bund",
+      "beschreibung": "Ein offenes Datenökosystem im Versicherungsbereich („Open Insurance“) etablieren.",
+      "zitat": "Zudem fordern wir die Etablierung eines offenen und transparenten Datenökosystems im Versicherungsbereich („Open Insurance“).",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5105
+      ],
+      "pruefsumme": "2cf228e3a0333a65"
+    },
+    {
+      "kennung": "M38",
+      "ebene": "bund",
+      "beschreibung": "Erstattungen bei der Bahn sollen möglichst automatisch ausgezahlt werden.",
+      "zitat": "Gemeinsam mit der Deutschen Bahn wollen wir Bahnfahren ganz einfach machen : Erstattungen sollen möglichst automatisch ausgezahlt werden.",
+      "ursachen_ids": [
+        5104
+      ],
+      "pruefsumme": "851cc0128a189971"
+    },
+    {
+      "kennung": "M39",
+      "ebene": "bund",
+      "beschreibung": "Kennzeichnungspflicht für die Lebensdauer technischer Produkte",
+      "zitat": "Wir wollen mit einer Kennzeichnungspflicht für die Lebensdauer den Druck auf die Hersteller erhöhen, ihre Produkte langlebiger zu produzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5103
+      ],
+      "pruefsumme": "f5aa2e5b9045eb10"
+    },
+    {
+      "kennung": "M40",
+      "ebene": "bund",
+      "beschreibung": "Vorsorge gegen Klimafolgen wie extreme Niederschläge stärken.",
+      "zitat": "Wir stärken die Vorsorge gegen Klimafolgen wie extreme Niederschläge, Hitzewellen und Dürre.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5105
+      ],
+      "pruefsumme": "09738d075436b5d2"
+    },
+    {
+      "kennung": "M41",
+      "ebene": "bund",
+      "beschreibung": "Lebensmittelüberwachung ausreichend finanzieren und personell stärken, um Verbrauchertäuschung zu bekämpfen",
+      "zitat": "Die staatliche Lebensmittelüberwachung muss ausreichend finanziert und personell gestärkt werden, um Verbrauchertäuschung und Gesundheitsrisiken durch schädliche Produkte effektiv zu bekämpfen.",
+      "ursachen_ids": [
+        5106
+      ],
+      "pruefsumme": "fb5c229626e00c69"
+    },
+    {
+      "kennung": "M42",
+      "ebene": "bund",
+      "beschreibung": "Verbraucherrechte einfacher durchsetzen, etwa durch Smart Contracts mit automatischer Entschädigung bei Verspätungen.",
+      "zitat": "Zudem wollen wir die Durchsetzung von Verbraucherrechten vereinfachen, zum Beispiel durch sogenannte Smart Contracts, die eine automatische Entschädigung von Verbrauchern bei Verspätungen vorsehen.",
+      "ursachen_ids": [
+        5104
+      ],
+      "pruefsumme": "4e95a8857d0a9cb8"
+    },
+    {
+      "kennung": "M43",
+      "ebene": "bund",
+      "beschreibung": "Ermäßigte Steuersätze für Reparaturdienstleistungen",
+      "zitat": "Für arbeitsintensives Handwerk, Arzneimittel und Produkte für Kinder wollen wir ermäßigte Steuersätze […] Das gilt auch für Reparaturdienstleistungen und Demontage, damit Reparatur und Wiedernutzung Vorrang vor Entsorgung haben.",
+      "ursachen_ids": [
+        5103
+      ],
+      "pruefsumme": "41108ebd82b8795f"
+    },
+    {
+      "kennung": "M44",
+      "ebene": "bund",
+      "beschreibung": "Die Ausgleichspflicht für Maßnahmen des Küsten- und Hochwasserschutzes abschaffen.",
+      "zitat": "Hochwasser- und Küstenschutz schützt Leben. Um die Menschen in gefährdeten Regionen zu schützen, hat für uns der Küsten- und Hochwasserschutz Priorität. Wir wollen weg von der Ausgleichspflicht für Maßnahmen des Küsten- und Hochwasserschutzes.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5105
+      ],
+      "pruefsumme": "3a1846ae0300baba"
+    },
+    {
+      "kennung": "M45",
+      "ebene": "bund",
+      "beschreibung": "Steuerfreie betriebliche Risikoausgleichsrücklage für landwirtschaftliche Betriebe unterstützen",
+      "zitat": "Zusätzlich unterstützen wir die Bildung einer steuerfreien betrieblichen Risikoausgleichsrücklage.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5105
+      ],
+      "pruefsumme": "60a9309c0f9a2e93"
+    },
+    {
+      "kennung": "M46",
+      "ebene": "bund",
+      "beschreibung": "Verbot bewusster und gezielter Verringerung der Produktlebensdauer",
+      "zitat": "Eine bewusste und gezielte Verringerung der Lebensdauer von Produkten soll verboten werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5103
+      ],
+      "pruefsumme": "964412898bb0abc9"
+    },
+    {
+      "kennung": "M47",
+      "ebene": "bund",
+      "beschreibung": "Lebendtiertransporte auf höchstens vier Stunden begrenzen",
+      "zitat": "Lebendtiertransporte wollen wir auf maximal vier Stunden begrenzen.",
+      "ursachen_ids": [
+        5106
+      ],
+      "pruefsumme": "7ac36be994b60930"
+    },
+    {
+      "kennung": "M48",
+      "ebene": "bund",
+      "beschreibung": "Insekten in Lebensmitteln deutlich kennzeichnen statt verdeckt beizumischen",
+      "zitat": "So wird es keine verdeckte Beimischung von Insekten in Lebensmitteln geben, sondern diese wird deutlich gekennzeichnet.",
+      "ursachen_ids": [
+        5106
+      ],
+      "pruefsumme": "adae394374e4b28f"
+    },
+    {
+      "kennung": "M49",
+      "ebene": "bund",
+      "beschreibung": "Bundesweite, anteilig vom Bund finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe gegen Wetterextreme",
+      "zitat": "Zur Anpassung an klimabedingte Wetterextreme wollen wir eine vom Bund anteilig finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe bundesweit etablieren.",
+      "ursachen_ids": [
+        5105
+      ],
+      "pruefsumme": "b44eb89f1e66edca"
+    }
+  ]
+}

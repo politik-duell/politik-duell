@@ -1,0 +1,733 @@
+{
+  "pruefsumme": "ef28994add1571c3ea3206574492dc8b90833da9d02f7c5c13d56c0d21f59db4",
+  "thema": {
+    "id": 53,
+    "name": "Lärm und schlechte Luft",
+    "ziel": "Menschen können zu Hause ungestört schlafen und zur Ruhe kommen und atmen an ihrem Wohnort Luft, die sie nicht krank macht."
+  },
+  "ursachen": [
+    {
+      "id": 5301,
+      "beschreibung": "Viel Pkw- und Lkw-Verkehr führt nah an Wohnungen vorbei, auch durch Orte, und bringt Lärm und Abgase. Die Lkw fuhren 2024 rund 60 Milliarden Kilometer.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5302,
+      "beschreibung": "Viele Fahrzeuge sind im Alltag lauter oder schmutziger, als Prüfwerte erwarten lassen. Euro-5-Diesel-Pkw stießen 2018 real 968 statt 180 mg Stickoxide je Kilometer aus.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5303,
+      "beschreibung": "An bestehenden Straßen gibt es keine generelle Regelung zum Lärmschutz und keinen Rechtsanspruch auf Lärmsanierung. Grenzwerte gelten nur bei Neubau oder wesentlicher Änderung.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5304,
+      "beschreibung": "Flugzeuge starten und landen auch nachts und früh morgens; ein generelles Nachtflugverbot gibt es nicht. 2017 gab es an 16 Flughäfen 215.843 Flüge von 22 bis 6 Uhr.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5305,
+      "beschreibung": "Holzöfen und Landwirtschaft belasten die Luft mit Feinstaub, etwa über Ammoniak aus der Tierhaltung. Holzfeuerungen in Haushalten lieferten 2020 18 Prozent des PM2,5-Ausstoßes.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5306,
+      "beschreibung": "Privates Feuerwerk ist zum Jahreswechsel erlaubt, daneben kursiert illegales. Es bringt Knalle, Rauch und Verletzungen. Pro Jahr entstehen so rund 2.170 Tonnen Feinstaub (2026).",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5301
+      ],
+      "text": "Zu 1: Menge und Führung des Straßenverkehrs (verringern, verlagern, umleiten, Umgehungen, Lkw-Routen, Mautausweichverkehr, Verkehrsfluss). Nicht dazu: Fahrzeugtechnik (2), Radsicherheit, Straßensanierung. Verkehrszusagen ohne Bezug zu Wohnorten, Lärm oder Luft (z. B. nur Klima): nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5301,
+        5303
+      ],
+      "text": "Tempo 30 und Lärmschutz: Regeln zu Ansprüchen, Grenzwerten, Sanierung, Tempo aus Lärmschutz und baulichem Schutz an Straßen gehören zu 3. Lenkt oder verringert die Zusage den Verkehr selbst, gehört sie zu 1. Tempolimit auf Autobahnen ohne Lärm- oder Luftbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5302
+      ],
+      "text": "Zu 2: Lärm- und Abgaswerte von Fahrzeugen und Reifen, ihre Kontrolle und die Erneuerung der Flotte, auch Lockerungen. Nicht dazu: Verkehrsmenge (1). Elektroauto- oder Verbrennerzusagen ohne Bezug zu Luft oder Lärm: nur als ursachen_offen (sonst Autofahren oder Klimaschutz)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5303
+      ],
+      "text": "Zu 3 gehören auch Zuständigkeiten der Kommunen für Lärmschutz, Lärmaktionspläne und Geld für Lärmschutz an bestehenden Straßen. Nicht dazu: Lärm von Baustellen, Clubs, Jugendlichen oder Sportanlagen. Allgemeine Planungsbeschleunigung mit Folgen für Lärmschutz: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5304
+      ],
+      "text": "Zu 4: Nacht- und Randstundenflüge, Flugrouten, Betriebszeiten, Schallschutz rund um Flughäfen, auch Ausweitungen. Nicht dazu: Luftverkehrsteuer oder Kurzstreckenflüge ohne Lärmbezug (nur als ursachen_offen)."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5305
+      ],
+      "text": "Zu 5: Holzöfen und Kamine (Grenzwerte, Filter, Verbote, Schutz vor Verboten), Ammoniak und Feinstaub aus der Landwirtschaft. Nicht dazu: Heizungstausch wegen CO2 oder Kosten. Tierhaltungszusagen ohne Bezug zur Luft: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5306
+      ],
+      "text": "Zu 6: Verkauf und Abbrennen von Feuerwerk, Verbotszonen, Kontrolle illegaler Böller, auch die Ablehnung von Verboten. Nicht dazu: Angriffe auf Einsatzkräfte ohne Feuerwerksbezug (Sicherheit, Polizei)."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Fahrverbote für Innenstädte und ein generelles Tempolimit auf Autobahnen ablehnen.",
+      "zitat": "Anti-Auto-Haltung, Fahrverbote für Innenstädte, das Umwidmen von Parkplätzen und ein generelles Tempolimit auf deutschen Autobahnen lehnen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301,
+        5303
+      ],
+      "pruefsumme": "e1992929b7cfc4c4"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Städte und Gemeinden bei der Einschränkung von Feuerwerk stärken",
+      "zitat": "Wir stärken Städte und Gemeinden bei der Einschränkung von Feuerwerk",
+      "ursachen_ids": [
+        5306
+      ],
+      "pruefsumme": "5d99c1791003e812"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Weniger Staus durch einen Baustellen-Turbo, mit Anreizen für schnelles Bauen.",
+      "zitat": "Wir wollen weniger Staus durch den Baustellen-Turbo.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "9dbef188a5de77b1"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Flächengebundene Tierhaltung mit Begrenzung der Viehbestände",
+      "zitat": "Statt Megaställen wollen wir für das Wohl von Menschen und Tieren eine flächengebundene Tierhaltung (maximal 1,5 Großvieheinheiten pro Hektar) und damit die Reduzierung der Viehbestände in der Bundesrepublik.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5305
+      ],
+      "pruefsumme": "c5196c7376c9c8e5"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Generelles Tempolimit von 130 km/h auf Autobahnen einführen",
+      "zitat": "Ein Sicherheitstempo von 130 km/h auf Autobahnen als generelles Tempolimit ist deshalb überfällig.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5303
+      ],
+      "pruefsumme": "41ced7abaeedea1e"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Transitverkehr durch Deutschland über Rollende Landstraße und Containerumschlag auf die Schiene verlagern",
+      "zitat": "Bundesautobahnen entlasten – Transitverkehr auf Schiene und Wasserwege verlagern […] Das Konzept der „Rollenden Landstraße“ und des Containerumschlages soll für die Transitverbindungen durch Deutschland mit regelmäßigen Taktungen etabliert werden.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "8106d5637d14d3c3"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Verbrennerverbot aufheben",
+      "zitat": "Das Verbrennerverbot wollen wir kippen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "b4733c17cf5bcd54"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Konzepte wie Co-Working fördern, die unnötige Pendelfahrten vermeiden",
+      "zitat": "Deshalb setzen wir – gerade auch in ländlichen Regionen – auf angepasste klimafreundliche Konzepte wie mehr Co-Working, die unnötige Pendelfahrten vermeiden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "afc6ab6162b8ebc0"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Schienennetz auch durch Lärmschutz leistungsfähig machen (Schiene, nicht Straße).",
+      "zitat": "Wir machen unser Schienennetz durch Digitalisierung, Elektrifizierung und Lärmschutz wieder leistungsfähig und zukunftsfest.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5303
+      ],
+      "pruefsumme": "8323cd287253b109"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Autofreie Innenstädte mit Ausnahmen für Menschen mit besonderen Bedarfen und Lieferverkehr",
+      "zitat": "Wir setzen uns für autofreie Innenstädte ein – selbstverständlich mit Ausnahmen für Menschen mit besonderen Bedarfen oder für den Lieferverkehr.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "42f595fdcc55b25b"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Förderung verschiedener Antriebstechnologien, alternativer Kraftstoffe und sparsamerer Verbrennermotoren",
+      "zitat": "Statt blind auf E-Mobilität zu setzen, wollen wir verschiedene Ansätze fördern, darunter neue Antriebstechnologien, alternative Kraftstoffe und die Entwicklung sparsamerer Verbrennermotoren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "c0448d2bc7f8e5e1"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "EU-Flottengrenzwerte für Fahrzeuge abschaffen und Emissionsvorgaben über den Lebenszyklus betrachten.",
+      "zitat": "Zudem möchten wir die EU-Flottengrenzwerte abschaffen.",
+      "ursachen_ids": [
+        5302
+      ],
+      "pruefsumme": "713de0e0905f2bf8"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Tempo 30 innerorts und Tempolimit 120 auf Autobahnen, außer Hauptverkehrsachsen",
+      "zitat": "Um Menschen und Klima zu schützen, brauchen wir endlich ein Tempolimit von 120 km/h auf Autobahnen und innerorts \"Tempo 30\" – außer auf Hauptverkehrsachsen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5303
+      ],
+      "pruefsumme": "348a77d8ab46ab9f"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Lkw-Maut-Erhöhung zurücknehmen (Lkw-Maut als CO₂-Abgabe auf Transport)",
+      "zitat": "Die massive CO₂-bezogene Erhöhung der Lkw-Maut muss zurückgenommen werden, da sie vor allem die Waren verteuert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "180cef3585c0a960"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Den öffentlichen Personennahverkehr attraktiver und zuverlässiger machen.",
+      "zitat": "ÖPNV attraktiver und zuverlässiger machen. Wichtig ist ein bedarfsgerechter und zukunftsfester öffentlicher Personennahverkehr.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "215af2a04a7758dc"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Luftverkehrsteuer streichen und Luftsicherheitsgebühren senken.",
+      "zitat": "Damit das so bleibt, streichen wir die Luftverkehrsteuer und senken Luftsicherheitsgebühren auf ein wettbewerbsfähiges Niveau.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5304
+      ],
+      "pruefsumme": "16bc78e40a3e5913"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "bund",
+      "beschreibung": "Die Gesamtkosten des Luftverkehrs auf ein wettbewerbsfähiges europäisches Niveau zurückführen.",
+      "zitat": "Luftverkehrsstandort Deutschland erhalten. Die Gesamtkosten des Luftverkehrs werden auf ein wettbewerbsfähiges europäisches Niveau zurückgeführt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5304
+      ],
+      "pruefsumme": "7199f81c1851a477"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "bund",
+      "beschreibung": "Niedrigere Preise bei Bus und Bahn und dauerhafter Erhalt des Deutschland-Tickets",
+      "zitat": "Wir setzen uns für niedrigere Preise bei Bus und Bahn und für den dauerhaften Erhalt des Deutschland-Tickets zum bezahlbaren Preis ein.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "dc0d3141bc43edc5"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "bund",
+      "beschreibung": "Verbot des Verbrennungsmotors aufheben und Elektromobilität nicht mehr einseitig bevorzugen",
+      "zitat": "Im Verkehrssektor wird sich [Partei] auf allen Ebenen dafür einsetzen, das Verbot des Verbrennungsmotors aufzuheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "08e2cd5306a891a7"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "bund",
+      "beschreibung": "Verbot von Flügen unter 500 Kilometern oder fünf Zugstunden",
+      "zitat": "Flüge, die kürzer sind als 500 Kilometer oder fünf Zugstunden, wollen wir verbieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5304
+      ],
+      "pruefsumme": "49eb346af3a8f945"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "bund",
+      "beschreibung": "Tempolimit von 130 km/h auf Bundesautobahnen einführen.",
+      "zitat": "Wir wollen ein Tempolimit von 130 km/h auf Bundesautobahnen einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301,
+        5303
+      ],
+      "pruefsumme": "b3e306d22504b63f"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "bund",
+      "beschreibung": "Keine neuen Flughafenkapazitäten",
+      "zitat": "Neue Flughafenkapazitäten sind nicht nötig.",
+      "ursachen_ids": [
+        5304
+      ],
+      "pruefsumme": "81219cc18dd7b0cd"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "bund",
+      "beschreibung": "Schienengüterverkehr ausbauen und die Verlagerung von Straßentransport auf die Schiene fördern",
+      "zitat": "Auch für den Schienengüterverkehr wollen wir Kapazitäten, zum Beispiel im Kombiverkehr, ausbauen und die Verlagerung von Straßentransport auf die Schiene fördern.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "81a746a24ec7c61f"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Das Verbrenner-Verbot rückgängig machen und die Flottengrenzwerte überprüfen.",
+      "zitat": "Das Verbrenner-Verbot muss rückgängig gemacht werden. Die Flottengrenzwerte müssen überprüft, Strafzahlungen verhindert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "3d545b59d0220ef8"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "bund",
+      "beschreibung": "Automobilherstellern Strafzahlungen wegen CO2-Flottengrenzwerten ersparen.",
+      "zitat": "Wir setzen uns dafür ein, dass die deutschen Automobilhersteller aktuell keine Strafzahlungen im Zusammenhang mit den CO 2 -Flottengrenzwerten an Brüssel leisten müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "f5018bd40e72ef93"
+    },
+    {
+      "kennung": "M26",
+      "ebene": "bund",
+      "beschreibung": "Ab 2035 nur noch klimaneutrale Antriebe neu zulassen",
+      "zitat": "Wir bleiben dabei, ab 2035 nur noch klimaneutrale Antriebe neu zuzulassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "98772ca2c599a9a4"
+    },
+    {
+      "kennung": "M27",
+      "ebene": "bund",
+      "beschreibung": "Das faktische Verbrenner-Verbot ab 2035 aufheben.",
+      "zitat": "Deshalb setzen wir uns für eine umgehende Aufhebung des faktischen Verbrenner-Verbots ab dem Jahr 2035",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "9c961e2e31d86edb"
+    },
+    {
+      "kennung": "M28",
+      "ebene": "bund",
+      "beschreibung": "Das Heizen mit Holz als Teil technologieoffener Wärmelösungen ausdrücklich zulassen.",
+      "zitat": "Heizungsgesetz der Ampel zurücknehmen. […] Es geht uns darum, technologieoffen emissionsarme Wärmelösungen zu fördern und zu nutzen. Dazu gehört für uns auch das Heizen mit dem nachwachsenden Rohstoff Holz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5305
+      ],
+      "pruefsumme": "eb9c76d2966800bb"
+    },
+    {
+      "kennung": "M29",
+      "ebene": "bund",
+      "beschreibung": "Lärmschutz für die Bevölkerung um Flughäfen deutlich stärken, besonders nachts",
+      "zitat": "Den Lärmschutz für die Bevölkerung um Flughäfen wollen wir deutlich stärken, gerade in den Nachtstunden.",
+      "ursachen_ids": [
+        5304
+      ],
+      "pruefsumme": "d31e71247a8cf378"
+    },
+    {
+      "kennung": "M30",
+      "ebene": "bund",
+      "beschreibung": "Neue Straßen bauen, wo sie nötig sind",
+      "zitat": "Wo die Infrastruktur verfällt, wollen wir sie wieder in Stand setzen, wo neue Straßen nötig sind, wollen wir sie bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "f469a5e61e9d655b"
+    },
+    {
+      "kennung": "M31",
+      "ebene": "bund",
+      "beschreibung": "Auflagen für Kamine und Öfen reduzieren; Heizen mit Holz bleibt möglich.",
+      "zitat": "Heizen mit Holz bleibt mit uns weiter möglich, Auflagen für Kamine und Öfen wollen wir reduzieren.",
+      "ursachen_ids": [
+        5305
+      ],
+      "pruefsumme": "f78809ae604ddf71"
+    },
+    {
+      "kennung": "M32",
+      "ebene": "bund",
+      "beschreibung": "Förderung von Holz als Energieträger",
+      "zitat": "[Partei] setzt sich für eine Förderung des Baumaterials und Energieträgers Holz ein, um eine nachhaltige Bewirtschaftung und Sicherung der Wälder zu erreichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5305
+      ],
+      "pruefsumme": "ff85e4167c38b394"
+    },
+    {
+      "kennung": "M33",
+      "ebene": "bund",
+      "beschreibung": "Sozial gestaffelte Förderung kleiner E-Fahrzeuge",
+      "zitat": "Für Handwerksbetriebe, Pflegedienste oder Menschen im ländlichen Raum, die auf ein Auto zum Pendeln angewiesen sind, wollen wir sozial gestaffelte Förderangebote für kleine E-Fahrzeuge einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "0bf728bc0de78df8"
+    },
+    {
+      "kennung": "M34",
+      "ebene": "bund",
+      "beschreibung": "Nahverkehrsangebot verbessern, mit dem Ziel, die Fahrgastzahlen bis 2040 zu verdoppeln",
+      "zitat": "Wir werden das Nahverkehrsangebot in Deutschland weiter verbessern, um die Fahrgastzahlen in klimaneutralen Bussen und Bahnen bis 2040 zu verdoppeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "d8edec6f6c128f5f"
+    },
+    {
+      "kennung": "M35",
+      "ebene": "bund",
+      "beschreibung": "Diesel-Fahrverbote und Tempo-30-Regelungen auf Hauptstraßen ablehnen",
+      "zitat": "Wissenschaftlich mangelhaft belegte Maßnahmen, wie z. B. Diesel-fahrverbote oder Tempo-30-Regelungen auf Hauptstraßen, erreichen das nicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301,
+        5303
+      ],
+      "pruefsumme": "39ad53e54a850618"
+    },
+    {
+      "kennung": "M36",
+      "ebene": "bund",
+      "beschreibung": "Güterverkehr von der Straße auf die Schiene verlagern",
+      "zitat": "Wir wollen den Güterverkehr auf der Straße reduzieren und auf die Schiene verlagern.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "ea81d31bb3628a9f"
+    },
+    {
+      "kennung": "M37",
+      "ebene": "bund",
+      "beschreibung": "Rechtssicherheit für Verbotszonen für alle Feuerwerkskategorien schaffen",
+      "zitat": "Wir stärken Städte und Gemeinden bei der Einschränkung von Feuerwerk und schaffen Rechtssicherheit bei der Aussprache von Verbotszonen für alle Kategorien von Feuerwerk.",
+      "ursachen_ids": [
+        5306
+      ],
+      "pruefsumme": "c0302219bd64f7e8"
+    },
+    {
+      "kennung": "M38",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsrechtliche Hürden für Ställe abbauen und tierwohlgerechte Ställe finanziell absichern.",
+      "zitat": "Wir sorgen für eine verlässliche Finanzierung tierwohlgerechter Ställe und schaffen genehmigungsrechtliche Hürden ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5305
+      ],
+      "pruefsumme": "b11a20f08956cea7"
+    },
+    {
+      "kennung": "M39",
+      "ebene": "bund",
+      "beschreibung": "Private Feuerwerke reduzieren",
+      "zitat": "Private Feuerwerke (das „Böllern“) müssen zum Schutz von Menschen, Tier und Natur reduziert werden.",
+      "ursachen_ids": [
+        5306
+      ],
+      "pruefsumme": "dc5867e20138bf7b"
+    },
+    {
+      "kennung": "M40",
+      "ebene": "bund",
+      "beschreibung": "9-Euro-Ticket für den öffentlichen Nahverkehr wieder einführen",
+      "zitat": "Wir wollen das 9-Euro-Ticket sofort wieder einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "d609d9204663d371"
+    },
+    {
+      "kennung": "M41",
+      "ebene": "bund",
+      "beschreibung": "WHO-Leitlinien zum gesetzlichen Maßstab für Lärm und Luft machen",
+      "zitat": "Ob dreckige Luft oder Lärm – im Luftkurort genauso wie an der viel befahrenen Straße in der Stadt: Wir wollen die Leitlinien der Weltgesundheitsorganisation (WHO) zum gesetzlichen Maßstab für ein gesundes Leben in Deutschland und Europa machen.",
+      "ursachen_ids": [
+        5303
+      ],
+      "ursachen_offen": [
+        5301,
+        5305
+      ],
+      "pruefsumme": "97eaa896940dfadf"
+    },
+    {
+      "kennung": "M42",
+      "ebene": "bund",
+      "beschreibung": "Integriertes und getaktetes Bahn- und ÖPNV-Konzept nach Schweizer Vorbild",
+      "zitat": "Wir fordern ein integriertes und getaktetes Bahn- und ÖPNV-Konzept nach Schweizer Vorbild.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "cfe01b1b3e94dd14"
+    },
+    {
+      "kennung": "M43",
+      "ebene": "bund",
+      "beschreibung": "Engpässe auf der Straße beseitigen.",
+      "zitat": "Auch künftig sollen Engpässe auf der Straße beseitigt werden.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "348d1719720b1231"
+    },
+    {
+      "kennung": "M44",
+      "ebene": "bund",
+      "beschreibung": "Gleisanschlüsse und lokale Logistikzentren fördern",
+      "zitat": "Damit dies gelingt, wollen wir Gleisanschlüsse und lokale Logistikzentren fördern.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "d4d66afae4b3c639"
+    },
+    {
+      "kennung": "M45",
+      "ebene": "bund",
+      "beschreibung": "EU-weite E-Auto-Quoten für gewerbliche Flottenbetreiber",
+      "zitat": "Wir setzen uns dafür ein, dass auf EU-Ebene für gewerbliche Flottenbetreiber E-Auto-Quoten eingeführt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "6007d780c6e6222a"
+    },
+    {
+      "kennung": "M46",
+      "ebene": "bund",
+      "beschreibung": "Generelles Tempolimit auf Bundesautobahnen ablehnen",
+      "zitat": "[Partei] lehnt ein generelles Tempolimit auf Bundesautobahnen strikt ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "e210e2b4c9bce195"
+    },
+    {
+      "kennung": "M47",
+      "ebene": "bund",
+      "beschreibung": "Verkehr von der Straße vor allem auf Schiene und Wasserstraße lenken.",
+      "zitat": "Wir werden Verkehr von der Straße vor allem auf die Schiene und auch auf die Wasserstraße lenken.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "c132043e471f2a8c"
+    },
+    {
+      "kennung": "M48",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche Hand beschafft in der Regel reine E-Fahrzeuge",
+      "zitat": "Die öffentliche Hand soll Vorreiter für die Elektromobilität werden. Ab sofort sollen in der Regel reine E-Fahrzeuge angeschafft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "75af03479ea972e0"
+    },
+    {
+      "kennung": "M49",
+      "ebene": "bund",
+      "beschreibung": "Verbote von Inlands- und Kurzstreckenflügen ablehnen",
+      "zitat": "Ideologisch motivierte Verbote von Inlands- und Kurzstreckenflügen lehnen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5304
+      ],
+      "pruefsumme": "b25cf9c81013ea7f"
+    },
+    {
+      "kennung": "M50",
+      "ebene": "bund",
+      "beschreibung": "Lebendtiertransporte auf höchstens vier Stunden begrenzen",
+      "zitat": "Lebendtiertransporte wollen wir auf maximal vier Stunden begrenzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5305
+      ],
+      "pruefsumme": "145d11b88466500d"
+    },
+    {
+      "kennung": "M51",
+      "ebene": "bund",
+      "beschreibung": "Kommunen mehr Spielräume geben, um innerorts flächendeckend Tempo 30 zu ermöglichen",
+      "zitat": "In einem nächsten Schritt wollen wir unseren Kommunen noch mehr Spielräume einräumen, etwa um flächendeckend innerorts Tempo 30 zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5303
+      ],
+      "pruefsumme": "ac55c0eef031033b"
+    },
+    {
+      "kennung": "M52",
+      "ebene": "bund",
+      "beschreibung": "Ladesäulenausbau vorantreiben und Tankstellen zu Schnellladeangeboten verpflichten.",
+      "zitat": "Wir werden beim Ladesäulenausbau weiter Tempo machen und Tankstellen verpflichten, Schnelllademöglichkeiten anzubieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "13c11295de7aef87"
+    },
+    {
+      "kennung": "M53",
+      "ebene": "bund",
+      "beschreibung": "Erhalt und Ausbau innerstädtischer Fahrspuren und Parkraum, um Verkehrschaos zu vermeiden",
+      "zitat": "Gleichzeitig fordert [Partei] den Erhalt und Ausbau von innerstädtischen Fahrspuren und Parkraum zur Vermeidung von wachsendem Verkehrschaos sowie zum Schutz der Attraktivität des Einzelhandels.",
+      "ursachen_ids": [
+        5301
+      ],
+      "pruefsumme": "b9950eeb0a313425"
+    },
+    {
+      "kennung": "M54",
+      "ebene": "bund",
+      "beschreibung": "Luftverkehr- und Ticketsteuer abschaffen",
+      "zitat": "[Partei] befürwortet die Abschaffung der Luftverkehr- und Ticketsteuer […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5304
+      ],
+      "pruefsumme": "23ffca01b9d8b8bd"
+    },
+    {
+      "kennung": "M55",
+      "ebene": "bund",
+      "beschreibung": "Keine neuen Start- und Landekapazitäten im Flugverkehr schaffen",
+      "zitat": "Für die Schaffung neuer Start- und Landekapazitäten im Flugverkehr sehen wir nicht nur aus ökologischen, sondern auch aus wirtschaftlichen Gründen keinen Bedarf.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5304
+      ],
+      "pruefsumme": "7966533fa03998ce"
+    },
+    {
+      "kennung": "M56",
+      "ebene": "bund",
+      "beschreibung": "Befristeter Steuerabzug beim Kauf eines in Deutschland produzierten E-Autos.",
+      "zitat": "Wir wollen mit einem zeitlich befristeten Steuerabzugsbetrag für die Anschaffung eines in Deutschland produzierten E-Autos auch den privaten Neuwagenkauf fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "b96ccab1bb85cee8"
+    },
+    {
+      "kennung": "M57",
+      "ebene": "bund",
+      "beschreibung": "Grenzwert für Ultrafeinstaub einführen",
+      "zitat": "Für den Gesundheitsschutz schaffen wir einen Grenzwert für Ultrafeinstaub.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5305
+      ],
+      "pruefsumme": "8378becb4f7fe9d4"
+    },
+    {
+      "kennung": "M58",
+      "ebene": "bund",
+      "beschreibung": "Volksleasing für Fahrzeuge aus europäischer Produktion, auch verbrauchsarme Verbrenner unter 5 Liter",
+      "zitat": "Mit einem „Volksleasing“ für umweltfreundliche Fahrzeuge aus europäischer Produktion, einschließlich verbrauchsarmer Verbrenner (unter 5l), wollen wir Menschen in Regionen mit geringen öffentlichen Verkehrsangeboten angemessene Mobilität ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5302
+      ],
+      "pruefsumme": "ddb0ca9a43ca77b3"
+    },
+    {
+      "kennung": "M59",
+      "ebene": "bund",
+      "beschreibung": "Starre Linienverkehre durch flexible, bedarfsgerechte ÖPNV-Angebote ergänzen.",
+      "zitat": "Starre Linienverkehre werden wir durch flexible, bedarfsgerechte Angebote ergänzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5301
+      ],
+      "pruefsumme": "d8e8f9ba017d9a47"
+    }
+  ]
+}

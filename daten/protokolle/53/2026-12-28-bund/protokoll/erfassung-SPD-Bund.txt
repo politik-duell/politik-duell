@@ -1,0 +1,84 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Verkehr von der Straße vor allem auf Schiene und Wasserstraße lenken.",
+      "ursachen_ids": [5301],
+      "buendel": "Verkehr verlagern",
+      "zitat": "Wir werden Verkehr von der Straße vor allem auf die Schiene und auch auf die Wasserstraße lenken.",
+      "seite": 34
+    },
+    {
+      "beschreibung": "Engpässe auf der Straße beseitigen.",
+      "ursachen_ids": [5301],
+      "zitat": "Auch künftig sollen Engpässe auf der Straße beseitigt werden.",
+      "seite": 36
+    },
+    {
+      "beschreibung": "Tempolimit von 130 km/h auf Bundesautobahnen einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [5301, 5303],
+      "zitat": "Wir wollen ein Tempolimit von 130 km/h auf Bundesautobahnen einführen.",
+      "seite": 36
+    },
+    {
+      "beschreibung": "Automobilherstellern Strafzahlungen wegen CO2-Flottengrenzwerten ersparen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [5302],
+      "zitat": "Wir setzen uns dafür ein, dass die deutschen Automobilhersteller aktuell keine Strafzahlungen im Zusammenhang mit den CO 2 -Flottengrenzwerten an Brüssel leisten müssen.",
+      "seite": 7
+    },
+    {
+      "beschreibung": "Befristeter Steuerabzug beim Kauf eines in Deutschland produzierten E-Autos.",
+      "ursachen_ids": [],
+      "ursachen_offen": [5302],
+      "zitat": "Wir wollen mit einem zeitlich befristeten Steuerabzugsbetrag für die Anschaffung eines in Deutschland produzierten E-Autos auch den privaten Neuwagenkauf fördern.",
+      "seite": 7
+    },
+    {
+      "beschreibung": "Ladesäulenausbau vorantreiben und Tankstellen zu Schnellladeangeboten verpflichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [5302],
+      "zitat": "Wir werden beim Ladesäulenausbau weiter Tempo machen und Tankstellen verpflichten, Schnelllademöglichkeiten anzubieten.",
+      "seite": 7
+    },
+    {
+      "beschreibung": "Schienennetz auch durch Lärmschutz leistungsfähig machen (Schiene, nicht Straße).",
+      "ursachen_ids": [],
+      "ursachen_offen": [5303],
+      "zitat": "Wir machen unser Schienennetz durch Digitalisierung, Elektrifizierung und Lärmschutz wieder leistungsfähig und zukunftsfest.",
+      "seite": 35
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 5301, "name": "Straßen-Engpässe beseitigen", "seite": 36 },
+    { "ursache": 5301, "name": "Tempolimit", "seite": 36 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 5304, "seiten": [35, 36, 37], "grund": "Keine Zusage zu Nachtflug, Nachtruhe, Betriebszeiten oder Schallschutz an Flughäfen. Level-Playing-Field und Luftverkehrsteuer (S. 36–37) betreffen Klima und Abgaben. Bahnausbau als Alternative zum Kurzstreckenflug (S. 35) hat keinen Fluglärm-Bezug." },
+    { "ursache": 5305, "seiten": [52, 53], "grund": "Kapitel Landwirtschaft (S. 52–53) gelesen: nichts zu Holzöfen, Kaminen, Feinstaub oder Ammoniak. Agrarförderung und Tierschutz ohne Luftbezug." },
+    { "ursache": 5306, "seiten": [43], "grund": "Nur Prüfauftrag (S. 43): ‚prüfen wir die Ausweitung der rechtlichen Möglichkeiten der Kommunen‘. Keine Zusage zu Verkauf, Verbotszonen oder Kontrolle illegaler Böller." }
+  ]
+}
+
+Protokoll SPD-Bund, Thema 53 Lärm und schlechte Luft
+
+Gelesen: Inhaltsverzeichnis (S. 3–6); Energie und Industrie mit Fahrzeugbezug (S. 7 vollständig); Mobilität und Bahn (S. 34–37 vollständig); Sicherheit und Feuerwerk (S. 43); Landwirtschaft und Umwelt (S. 52–53). S. 8 nur per Stichwortsuche (Dienstwagen-Abschreibung, keine Zusage zu Lärm oder Luft).
+
+Bündel:
+- „Verkehr verlagern“: gewählt S. 34. Weitere gleichartige Stellen: S. 35 (Trassenpreissystem reformieren, mehr Güter auf die Schiene), S. 36 (Entlastung über Schiene oder Wasserstraße, wo möglich).
+- „Ortsumgehungen“ und „Lkw-Lenkung“: Textsuche nach Ortsumgehung, Umgehung, Maut, Lkw-Routen und Lenkung ohne Treffer. Keine Zusage.
+
+Gleichartige Stellen zu Fahrzeugförderung: S. 36 „Neben der neuen Förderung für E-Autos“ und „Beschaffung von klimafreundlichen Lkw und Nahverkehrsbussen werden wir fördern“. Dieselbe Förderart wie S. 7, nicht gesondert erfasst.
+
+Ladeinfrastruktur (S. 36, zusätzlich S. 7) ist nicht als Maßnahme gegen Lärm oder Schadstoffe gemeint, nach Leitfaden R3 als Elektroauto-Zusage offen erfasst.
+
+Nicht erfasst:
+- S. 34–35: Netzentgelte, Strompreise, Fernwärme (Thema Energiepreise, kein Verkehr).
+- S. 36: Klimafreundlicher Luftverkehr und Level-Playing-Field (Klima, nicht Fluglärm).
+- S. 37: Luftverkehrsteuer in EU-Klimaabgabe (Abgabe, kein Lärm- oder Luftbezug).
+
+Richtungen ohne Maßnahme: Beschränkungen (Fahrverbote, Umweltzonen); Abgasnorm und Euro 7; Lärmsanierung und Lärmaktionspläne; Tempo 30; Flüsterasphalt; Nachtflug und Flugrouten; Holzöfen und Ammoniak; Verbot oder Verkauf von Feuerwerk.
+
+Seiten ohne Text (1, 2, 67, 68): nicht betroffen.
