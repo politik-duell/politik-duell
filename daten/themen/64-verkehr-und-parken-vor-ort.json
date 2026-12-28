@@ -1,0 +1,135 @@
+{
+  "id": 64,
+  "name": "Verkehr und Parken vor Ort",
+  "beschreibung": "Parkplatzsuche, Parkgebühren, Raser, Roller auf dem Gehweg und Fahrverbote belasten den Alltag vor der eigenen Haustür.",
+  "ziel": "Menschen kommen vor Ort sicher und ungehindert voran, auch zu Fuß und als Kind, und können ein benötigtes Fahrzeug zu tragbaren Kosten nutzen und abstellen.",
+  "schlagwoerter": [
+    "parken",
+    "parkplatz",
+    "anwohnerparkausweis",
+    "raser",
+    "tempo 30",
+    "e-roller",
+    "e-scooter",
+    "gehweg",
+    "diesel fahrverbot",
+    "umweltzone",
+    "verkehr vor ort"
+  ],
+  "ursachen": [
+    {
+      "id": 6401,
+      "beschreibung": "Immer mehr Autos brauchen Abstellplatz: 2026 kamen 593 Pkw auf 1.000 Einwohner, so viele wie nie. Der Platz in den Straßen wird knapp.",
+      "alltag": "Ich finde abends keinen Parkplatz, weil es immer mehr Autos gibt",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_N050_46_85.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "zu viele autos",
+        "zugeparkt",
+        "parkplatzsuche",
+        "zweitwagen"
+      ]
+    },
+    {
+      "id": 6402,
+      "beschreibung": "In manchen dicht bebauten Altbauvierteln kommen auf eine Straßenlänge für vier parkende Autos 30 bis 40 Wohnungen (Difu, 2020).",
+      "alltag": "In meinem dicht bebauten Viertel gibt es viel weniger Stellplätze als Wohnungen",
+      "gilt_fuer": "Dicht bebaute Viertel, vor allem mit Altbauten",
+      "quelle_url": "https://difu.de/nachrichten/bewohnerparken-in-den-staedten-wie-teuer-darf-es-sein",
+      "ebene": "land",
+      "schlagwoerter": [
+        "zu wenig parkplaetze",
+        "stellplaetze",
+        "altbauviertel",
+        "tiefgarage"
+      ]
+    },
+    {
+      "id": 6403,
+      "beschreibung": "Anwohnerparken ist oft sehr billig. Der Preis steuert dann nicht, wer den knappen Platz belegt, und günstiges Parken erhöht laut Forschung den Autobesitz.",
+      "alltag": "Parken am Straßenrand ist so billig, dass viele dort Autos abstellen und die Plätze voll bleiben",
+      "gilt_fuer": "Viertel mit knappem Parkraum",
+      "quelle_url": "https://difu.de/nachrichten/bewohnerparken-in-den-staedten-wie-teuer-darf-es-sein",
+      "ebene": "land",
+      "schlagwoerter": [
+        "billiges parken",
+        "dauerparker",
+        "parkgebuehren",
+        "bewohnerparken"
+      ]
+    },
+    {
+      "id": 6404,
+      "beschreibung": "Seit 2020 gilt der Höchstbetrag von 30,70 Euro im Jahr nicht mehr. Länder und Städte legen die Gebühr fest; 360 Euro hielt das Bundesverwaltungsgericht 2023 der Höhe nach für zulässig.",
+      "alltag": "Mein Anwohnerparkausweis wird viel teurer, weil der alte Höchstpreis weggefallen ist und vor Ort mehr verlangt werden darf",
+      "gilt_fuer": "Bewohnerparkgebiete in Ländern oder Städten, die die Gebühr angehoben haben",
+      "quelle_url": "https://www.bverwg.de/de/pm/2023/47",
+      "ebene": "land",
+      "schlagwoerter": [
+        "anwohnerparkausweis",
+        "bewohnerparkausweis",
+        "parkausweis teurer"
+      ]
+    },
+    {
+      "id": 6405,
+      "beschreibung": "Viele fahren schneller als erlaubt: Bei Messungen der Unfallforschung der Versicherer (bis 2017) fuhr in Hamburg bei Tempo 50 fast jeder Fünfte (18 Prozent) über 55 km/h.",
+      "alltag": "Bei uns rasen Autos durch die Straße, weil viele sich nicht ans Tempolimit halten",
+      "quelle_url": "https://udv.de/de/strasse/stadtstrassen/geschwindigkeiten-innerortsstrassen",
+      "ebene": "land",
+      "schlagwoerter": [
+        "raser",
+        "zu schnell",
+        "blitzer",
+        "kinder strasse"
+      ]
+    },
+    {
+      "id": 6406,
+      "beschreibung": "Tempo 30 darf innerorts oft nur bei besonderer Gefahr oder in gesetzlich genannten Fällen angeordnet werden, etwa vor Schulen. Gemeinden können es nicht frei festlegen.",
+      "alltag": "Unser Ort darf Tempo 30 nicht einfach selbst festlegen, auch wenn wir es an einer Straße für nötig halten",
+      "gilt_fuer": "Innerorts, vor allem Durchgangs- und Hauptstraßen",
+      "quelle_url": "https://www.gesetze-im-internet.de/stvo_2013/__45.html",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "tempo 30",
+        "ortsdurchfahrt",
+        "tempolimit ort",
+        "schulweg"
+      ]
+    },
+    {
+      "id": 6407,
+      "beschreibung": "Für E-Roller fehlen klare Regeln und Sammelplätze, sie stehen oft im Weg. Etwa jede sechste Person zu Fuß ist schon über einen gestolpert oder gefallen (Difu, 2022).",
+      "alltag": "E-Roller liegen und stehen mir auf dem Gehweg im Weg, weil klare Regeln und feste Abstellplätze fehlen",
+      "gilt_fuer": "Orte mit E-Rollern, vor allem Leihrollern",
+      "quelle_url": "https://difu.de/presse/pressemitteilungen/2022-11-02/konfliktthema-e-tretroller-auf-geh-und-radwegen-wie-staedte-damit-umgehen-koennen",
+      "ebene": "land",
+      "schlagwoerter": [
+        "e-roller",
+        "e-scooter",
+        "leihroller",
+        "gehweg blockiert",
+        "barrierefrei"
+      ]
+    },
+    {
+      "id": 6408,
+      "beschreibung": "Ältere Diesel stoßen auf der Straße viel mehr Stickoxid aus als erlaubt, Euro 5 etwa fünfmal so viel. Deshalb gibt es dort, wo die Luft Grenzwerte riss, teils Fahrverbote.",
+      "alltag": "Mit meinem älteren Diesel darf ich nicht mehr überall in die Stadt, weil er viel mehr Abgase ausstößt als erlaubt",
+      "gilt_fuer": "Ältere Diesel in Städten mit Fahrverbotszonen oder gesperrten Strecken",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/sieben-fragen-antworten-diesel",
+      "ebene": "bund",
+      "schlagwoerter": [
+        "diesel",
+        "fahrverbot",
+        "umweltzone",
+        "euro 5"
+      ]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  }
+}
