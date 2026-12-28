@@ -1,0 +1,657 @@
+{
+  "pruefsumme": "3110d814f22a6ef723d42ac413bb67a1b02003e40b34246d21a7d8ef93cd6783",
+  "thema": {
+    "id": 73,
+    "name": "Eigener Solarstrom und E-Auto laden",
+    "ziel": "Menschen können eigenen Solarstrom mit vertretbarem Aufwand und verlässlicher Rechnung nutzen und ihr E-Auto leicht und zu nachvollziehbaren, angemessenen Preisen laden."
+  },
+  "ursachen": [
+    {
+      "id": 7301,
+      "beschreibung": "Wer zur Miete oder in einer Eigentümergemeinschaft wohnt, kann über eine Solaranlage, auch ein Balkonkraftwerk, nicht allein entscheiden. Zustimmung ist nötig, und darüber gibt es Streit.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7302,
+      "beschreibung": "Solarstrom vom Dach eines Mehrfamilienhauses an die Bewohner zu liefern, verlangt aufwendige Messung, Abrechnung und Meldungen. Oft lohnt es sich nicht.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7303,
+      "beschreibung": "Digitale Stromzähler kommen schleppend an: 2026 liefen viele Aufsichtsverfahren wegen Rückstands. Eingebaute Geräte bleiben teils lange ungenutzt, auch weil Rückmeldungen der Netzbetreiber fehlen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7304,
+      "beschreibung": "Der Ertrag aus eingespeistem Strom ist gering und wird unsicherer: Für neue kleine Dachanlagen sinkt die feste Vergütung, ab 2031 entfällt der feste Satz (Gesetz vom Dezember 2026).",
+      "ebene": "bund"
+    },
+    {
+      "id": 7305,
+      "beschreibung": "Kleine Solaranlagen speisen ein, auch wenn niemand den Strom braucht. Mittags entstehen Überschüsse, die Preise fallen bis unter null und Netze können überlastet werden.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7306,
+      "beschreibung": "Öffentliche Ladepunkte sind regional ungleich verteilt: In vier ostdeutschen Ländern gibt es wenige, in dünn besiedelten Gegenden dauert die Fahrt zur nächsten teils bis zu 30 Minuten.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7307,
+      "beschreibung": "Beim öffentlichen Laden fehlt vielerorts Wettbewerb, auch weil Flächen ohne faires Verfahren vergeben werden. Das lässt viele zu viel für Ladestrom zahlen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7308,
+      "beschreibung": "Die Preise an öffentlichen Ladesäulen sind schwer zu durchschauen und zu vergleichen. Auch deshalb zahlen viele zu viel.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        7301
+      ],
+      "text": "Zu 1: Rechte von Mietenden und Eigentümern, Solaranlagen oder Balkonkraftwerke anzubringen, Zustimmung, Auflagen, Beschlüsse, auch Einschränkungen dieser Rechte. Nicht dazu: Lieferung und Abrechnung von Dachstrom (2); Wallbox oder Laden zu Hause (Thema Autofahren); Kaufzuschüsse ohne Bezug zur Zustimmung: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        7302
+      ],
+      "text": "Zu 2: Mieterstrom, gemeinschaftliche Gebäudeversorgung, Teilen von Strom im Haus, Messung, Abrechnung, Steuern und Zuschläge dafür. Nicht dazu: Zustimmung zur Anlage (1); allgemeine Solarpflicht oder Ausbauziele: nur als ursachen_offen. Energy Sharing über Grundstücke hinweg nur, wenn Wohnende im Haus ausdrücklich erfasst sind."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        7303
+      ],
+      "text": "Zu 3: Einbau und Inbetriebnahme digitaler Zähler: Pflichten, Fristen, Sanktionen, Datenaustausch und Rückmeldungen der Netz- und Messstellenbetreiber, auch Rücknahme von Einbaupflichten. Steuerung, flexible Tarife und Speicher gehören zu 5. Schnellere Anmeldung oder Netzanschluss von Solaranlagen ohne Zählerbezug: nur als ursachen_offen. Nicht dazu: Übertragungsnetzausbau, allgemeiner Bürokratieabbau."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        7304
+      ],
+      "text": "Zu 4: Höhe, Dauer und Bestand der Vergütung für Strom aus Dachanlagen, Direktvermarktung als Ersatz, Steuerregeln für den Ertrag, auch Kürzung oder Abschaffung. Nicht dazu: Förderung großer Parks, Ackerflächen (Wertfrage), allgemeines Bekenntnis zu erneuerbaren Energien: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        7305
+      ],
+      "text": "Zu 5: Speicher, steuerbare Verbraucher, dynamische Tarife, Einspeisebegrenzung, Verteilnetze für Solarspitzen, Regeln bei negativen Preisen. Vergütungshöhe allein gehört zu 4. Allgemeiner Netzausbau ohne Bezug zum Verteilnetz oder zu Solarstrom: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        7306
+      ],
+      "text": "Zu 6: Zahl, Verteilung und Erreichbarkeit öffentlicher Ladepunkte, Förderung, Vorgaben an Tankstellen und Parkplätze, Flächen, Netzanschluss für Ladesäulen, auch Förderstopp. Nicht dazu: Laden zu Hause (Thema Autofahren); Preise (7, 8); Kaufprämien und Verbrennerregeln: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        7307,
+        7308
+      ],
+      "text": "Zu 7: Ausschreibung von Standorten, Kartellaufsicht, Durchleitung anderer Stromanbieter, Preisregeln. Zu 8: Preisanzeige, Vergleichsstellen, einheitliches Bezahlen, Roaming. Nur „günstiger Ladestrom“ ohne Weg: nur als ursachen_offen. Senkung von Stromsteuer oder Netzentgelten allgemein gehört zum Thema Energiepreise; ausdrücklich für Ladesäulen: zu 7."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Verbrennerverbot aufheben.",
+      "zitat": "Das Verbrennerverbot wollen wir kippen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "f547376f12b24606"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Aufhebung des Verbrenner-Verbots ab 2035 anstreben und Technologieoffenheit im Verkehr setzen.",
+      "zitat": "Deshalb setzen wir uns für eine umgehende Aufhebung des faktischen Verbrenner-Verbots ab dem Jahr 2035",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "37d5e70e0355248e"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Zudem kostensenkender Wettbewerb beim Laden und Schluss mit überzogenen Preisen an Ladesäulen.",
+      "zitat": "Zudem sorgen wir für kostensenkenden Wettbewerb und stärken den Verbraucherschutz. Damit beenden wir überzogene Preise an Ladesäulen, sodass alle günstigen erneuerbaren Ladestrom nutzen können.",
+      "ursachen_ids": [
+        7307
+      ],
+      "pruefsumme": "654ec6d3bb3137ea"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Bevorzugung der Elektromobilität und öffentliche Finanzierung der Ladeinfrastruktur beenden",
+      "zitat": "Die heutige einseitige Bevorzugung von Elektromobilität ist sofort zu stoppen, ebenso die Finanzierung der Ladeinfrastruktur aus öffentlichen Mitteln.",
+      "ursachen_ids": [
+        7306
+      ],
+      "pruefsumme": "431db85128ea6eeb"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Preisaufschläge an öffentlichen Ladesäulen verhindern, ohne konkreten Weg dorthin.",
+      "zitat": "Das Tanken an der öffentlichen Ladesäule darf nicht mit hohen Preisaufschlägen bestraft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7307
+      ],
+      "pruefsumme": "f78be6186f0ed25a"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Ladesäulenausbau entlang von Straßen und Autobahnen sowie in Depots und Betriebshöfen vorantreiben.",
+      "zitat": "Wir machen weiter Tempo beim Ladesäulenausbau – entlang der Straßen und Autobahnen und in Depots und Betriebshöfen.",
+      "ursachen_ids": [
+        7306
+      ],
+      "pruefsumme": "aa137e6939cbaf30"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Dezentrale Solar- und Windstromerzeuger unterstützen: Bürokratieabbau, Planungssicherheit, rentable Geschäftsmodelle.",
+      "zitat": "Dazu werden wir auch in Zukunft dezentrale Erzeuger von Solar- und Windenergie sowie Speicher und Elektrolyseure durch konsequenten Bürokratieabbau, Planungssicherheit und rentable Geschäftsmodelle unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7304
+      ],
+      "pruefsumme": "42871f310d7471d9"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Bürger*innen und Betriebe als Prosument*innen stärken: Energiemanagement- und Speichertechnik fördern.",
+      "zitat": "Wir stärken die aktive Rolle von Bürger*innen und Betrieben in der Energiewende als Prosument*innen, die selbst produzierte Energie konsumieren, und fördern hierfür Energiemanagement- und Speichertechnik.",
+      "ursachen_ids": [
+        7305
+      ],
+      "pruefsumme": "ee48ec2cc5e65125"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Forschung und Entwicklung bei Speichertechnologien fördern.",
+      "zitat": "Im Bereich der Speichertechnologien gibt es eine große Zahl vielversprechender Ansätze. Hier wollen wir die Forschungs- und Entwicklungsarbeit fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "85b9b678e7155be2"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Netze digitalisieren und die Nachfrage über dynamische Netzentgelte flexibler machen.",
+      "zitat": "Um die Netzkosten zu senken, wollen wir die Netze durch Digitalisierung und die Nachfrage durch dynamische Netzentgelte flexibilisieren.",
+      "ursachen_ids": [
+        7305
+      ],
+      "pruefsumme": "593f3d4a07140a82"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Flexibilisierung der industriellen Stromnachfrage anregen, statt gleichbleibende Nachfrage zu belohnen.",
+      "zitat": "Die Flexibilisierung der industriellen Stromnachfrage muss angeregt werden, anstatt eine gleichbleibende Nachfrage zu belohnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "b7eaebc560e7db7c"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "Volksleasing für kleine, verbrauchsarme Fahrzeuge mit einkommensabhängiger Förderung.",
+      "zitat": "Mit einem „Volksleasing“ für umweltfreundliche Fahrzeuge aus europäischer Produktion, einschließlich verbrauchsarmer Verbrenner (unter 5l), wollen wir Menschen in Regionen mit geringen öffentlichen Verkehrsangeboten angemessene Mobilität ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "3f5aca58e84afb9e"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Energieerzeugung zum Eigenverbrauch steuer- und abgabenfrei halten",
+      "zitat": "Die Technologieoffenheit wird gewährleistet, und für die Industrie sowie die Bürger wird die Energieerzeugung zum Eigenverbrauch steuer- und abgabenfrei gehalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7304
+      ],
+      "pruefsumme": "1a2c032b23a9a0b9"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Ladeinfrastruktur für Elektromobilität angemessen ausbauen.",
+      "zitat": "Für die E-Mobilität muss die Ladeinfrastruktur angemessen ausgebaut werden.",
+      "ursachen_ids": [
+        7306
+      ],
+      "pruefsumme": "4b695336b7f4dcc6"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Tankstellen verpflichten, Schnellademöglichkeiten anzubieten.",
+      "zitat": "Wir werden beim Ladesäulenausbau weiter Tempo machen und Tankstellen verpflichten, Schnelllademöglichkeiten anzubieten.",
+      "ursachen_ids": [
+        7306
+      ],
+      "pruefsumme": "32cbf62a4d06e7af"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Solarpflicht für Neubauten und für Bestandsbauten nach umfassender Dachsanierung, wo möglich und lohnend.",
+      "zitat": "Wir wollen eine Solarpflicht für Neubauten sowie für Bestandsbauten nach einer umfassenden Dachsanierung, wo es baulich möglich und lohnend ist, insbesondere auf den Dächern von Gewerbeflächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7302
+      ],
+      "pruefsumme": "29130d0f3ccdd56d"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "bund",
+      "beschreibung": "Verbraucherzentralen ausreichend finanzieren und ihre Beratung und Marktbeobachtung ausbauen.",
+      "zitat": "Die Verbraucherzentralen wollen wir ausreichend finanzieren, ihre Beratungsangebote und die wichtige Marktbeobachtung (sog. „Marktwächter“) ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7308
+      ],
+      "pruefsumme": "84ad775ff01d5610"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "bund",
+      "beschreibung": "Sozial gestaffelte Förderangebote für kleine E-Fahrzeuge, etwa für Handwerk, Pflegedienste und Pendelnde auf dem Land.",
+      "zitat": "Für Handwerksbetriebe, Pflegedienste oder Menschen im ländlichen Raum, die auf ein Auto zum Pendeln angewiesen sind, wollen wir sozial gestaffelte Förderangebote für kleine E-Fahrzeuge einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "a4239165aa6db60a"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "bund",
+      "beschreibung": "Akkumulatoren und Wasserstofftechnik für die Stromversorgung nicht vorsehen",
+      "zitat": "[…] Teure Techniken, wie Akkumulatoren, Brennstoffzellen und Wasserstofftechnik, werden dafür nicht benötigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "fc3f0de3a969096b"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "bund",
+      "beschreibung": "Gezielte Förderung der Ladeinfrastruktur, um den Hochlauf der Elektromobilität zu beschleunigen.",
+      "zitat": "Wir beschleunigen den Hochlauf der Elektromobilität durch gezielte Förderung für die Ladeinfrastruktur",
+      "ursachen_ids": [
+        7306
+      ],
+      "pruefsumme": "a8112bf6af44ccc4"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "bund",
+      "beschreibung": "Energienetze verstaatlichen und Netzentgelte auf ein Minimum senken.",
+      "zitat": "Statt privaten Netzbetreibern Traumrenditen zu sichern, wollen wir die Netze verstaatlichen und die Netzentgelte auf ein Minimum reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7303
+      ],
+      "pruefsumme": "3996fd8c7ebd8a98"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "bund",
+      "beschreibung": "Anlagen für erneuerbare Energien sollen ihren Nutzen ohne Vorrangeinspeisung und Subvention nachweisen",
+      "zitat": "Zukünftig müssen Anlagen zur Erzeugung „Erneuerbarer Energien“ ihre uneingeschränkte Umweltverträglichkeit sowie ihren ökonomischen Nutzen durch den Verzicht auf Vorrangeinspeisung und Subvention nachweisen.",
+      "ursachen_ids": [
+        7304
+      ],
+      "pruefsumme": "7e621d4bdcff47f0"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "bund",
+      "beschreibung": "Einheitliches, kontaktloses Bezahlsystem an allen Ladesäulen einführen.",
+      "zitat": "Wir wollen ein kontaktloses und einheitliches Bezahlsystem an allen Ladesäulen",
+      "ursachen_ids": [
+        7308
+      ],
+      "pruefsumme": "e824e6fdc15b9ad2"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Das eigene Auto als Stromspeicher zu Hause ermöglichen.",
+      "zitat": "Wir wollen […] das eigene Auto als Stromspeicher zu Hause ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "77c912e21c4ca198"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "bund",
+      "beschreibung": "Nur klimafreundliche und systemdienliche Kapazitäten ans Netz bringen, beginnend mit gezieltem Ausbau der Erneuerbaren.",
+      "zitat": "Ideologiefrei und technologieoffen zu bezahlbarer Energie. Wir bringen alle Kapazitäten ans Netz, die klimafreundlich und systemdienlich sind, angefangen bei einem zielgerichteten weiteren Ausbau der Erneuerbaren Energien.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "be0b53b5e933b5e3"
+    },
+    {
+      "kennung": "M26",
+      "ebene": "bund",
+      "beschreibung": "Verteilnetze technisch und regulatorisch auf die Integration erneuerbarer Energien ausrichten.",
+      "zitat": "Die Verteilnetze richten wir technisch und regulatorisch auf die effiziente und effektive Integration der erneuerbaren Energien in regionale Wärme- und Mobilitätsmärkte aus.",
+      "ursachen_ids": [
+        7305
+      ],
+      "pruefsumme": "9bca5197102b2c5f"
+    },
+    {
+      "kennung": "M27",
+      "ebene": "bund",
+      "beschreibung": "Eine-Million-Balkone-Programm mit Zuschüssen für Steckersolargeräte, vor allem für Menschen mit geringeren Einkommen.",
+      "zitat": "Wir werden ein Eine-Million-Balkone-Programm starten und Menschen mit geringeren Einkommen bei der Anschaffung von Steckersolargeräten unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7301
+      ],
+      "pruefsumme": "3c707cfb13159a40"
+    },
+    {
+      "kennung": "M28",
+      "ebene": "bund",
+      "beschreibung": "Ladekarte für das Tanken an öffentlichen Ladesäulen.",
+      "zitat": "Hierzu gehören unter anderem eine Ladekarte für das Tanken an öffentlichen Ladesäulen",
+      "ursachen_ids": [
+        7308
+      ],
+      "pruefsumme": "3fbddd0992f60c35"
+    },
+    {
+      "kennung": "M29",
+      "ebene": "bund",
+      "beschreibung": "Staatliche Unterstützung beim Erwerb verbrauchsarmer E-Autos, auch als Social Leasing und steuerliche Förderung.",
+      "zitat": "Dazu schlagen wir eine staatliche Unterstützung beim Erwerb eines verbrauchsarmen E-Autos vor, welches zusätzlich die europäische Automobilwirtschaft unterstützt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "071610d982cb8fca"
+    },
+    {
+      "kennung": "M30",
+      "ebene": "bund",
+      "beschreibung": "Intelligente Netze und Messstellen in öffentliche Hand bringen, Kommunen dabei unterstützen.",
+      "zitat": "Intelligente Netze und Messstellen ermöglichen eine flexiblere Energieversorgung. Auch sie sollten aus Gründen des Datenschutzes in öffentlicher Hand sein. Zur Erreichung dieses Ziels wollen wir Kommunen unterstützen.",
+      "ursachen_ids": [
+        7303
+      ],
+      "pruefsumme": "9e56053d7c4c5a31"
+    },
+    {
+      "kennung": "M31",
+      "ebene": "bund",
+      "beschreibung": "Netze, Speicher und Erneuerbare ausbauen, um Versorgungssicherheit zu sichern.",
+      "zitat": "Wir bauen Netze, Speicher und alle Erneuerbaren aus und setzen auf Bezahlbarkeit und Versorgungssicherheit. Nur mehr Angebot senkt die Preise.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "d23252b0fac600dd"
+    },
+    {
+      "kennung": "M32",
+      "ebene": "bund",
+      "beschreibung": "PV-Anlagen auf öffentlichen Gebäuden, Parkplätzen, Ställen und Werkshallen fördern.",
+      "zitat": "Wir wollen die Errichtung von PV-Anlagen auf öffentlichen Gebäuden, auf Parkplätzen, […] Ställen und Werkshallen fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7304
+      ],
+      "pruefsumme": "ccddfdb13c83d37b"
+    },
+    {
+      "kennung": "M33",
+      "ebene": "bund",
+      "beschreibung": "Stromnutzung durch Smart Meter und Digitalisierung steuerbar machen, damit Verbraucherinnen und Verbraucher flexibel auf den Strompreis reagieren.",
+      "zitat": "Smarte Energie. Verbraucher sollen flexibler auf den Strompreis reagieren können. Dazu muss die Stromnutzung durch Smart Meter und Digitalisierung intelligenter werden. So erreichen wir eine bessere Lastverteilung. So sinken Verbrauch und Kosten.",
+      "ursachen_ids": [
+        7305
+      ],
+      "pruefsumme": "039822ce0f293a54"
+    },
+    {
+      "kennung": "M34",
+      "ebene": "bund",
+      "beschreibung": "Netzausbau besser mit dem Ausbau erneuerbarer Energien, Kraftwerken und Speichern abstimmen.",
+      "zitat": "Gleichzeitig fordern wir eine bessere Synchronisierung des Netzausbaus mit dem Ausbau von Erneuerbaren Energien, Kraftwerke, Speichern und der Wasserstoffwirtschaft",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "1bf62d289bda4bb6"
+    },
+    {
+      "kennung": "M35",
+      "ebene": "bund",
+      "beschreibung": "Bundeskartellamt mit Ressourcen und Kompetenzen ausstatten, um Fusionen wirksam zu kontrollieren.",
+      "zitat": "Wir wollen das Bundeskartellamt mit den nötigen Ressourcen und Kompetenzen ausstatten, um eine wirksame Fusionskontrolle zu betreiben.",
+      "ursachen_ids": [
+        7307
+      ],
+      "pruefsumme": "70901f68fea9fdfa"
+    },
+    {
+      "kennung": "M36",
+      "ebene": "bund",
+      "beschreibung": "Neue Anlagen nur ans Netz anschließen, wenn dies systemdienlich und rentabel ist.",
+      "zitat": "Wir wollen den Netzanschlusszwang abschaffen, sodass neue Anlagen nur ans Netz angeschlossen werden, wenn dies systemdienlich und rentabel ist.",
+      "ursachen_ids": [
+        7305
+      ],
+      "pruefsumme": "eefaeba40ea39646"
+    },
+    {
+      "kennung": "M37",
+      "ebene": "bund",
+      "beschreibung": "Speicher aller Arten und Nutzung von Flexibilität in Haushalten, Gewerbe und Verkehr, um Angebot und Nachfrage abzustimmen.",
+      "zitat": "Daher müssen wir Angebot und Nachfrage optimal und möglichst dezentral aufeinander abstimmen. Dies erreichen wir durch kosteneffizienten Netzausbau und bessere Netznutzung, Speicher aller Arten, die effiziente Nutzung der enormen Flexibilitätspotenziale von Industrie, Gewerbe, Verkehr und privaten Verbraucher*innen […].",
+      "ursachen_ids": [
+        7305
+      ],
+      "pruefsumme": "42de38ef1749346e"
+    },
+    {
+      "kennung": "M38",
+      "ebene": "bund",
+      "beschreibung": "EEG-Umlage, CO₂-Steuer und Gebäudeenergiegesetz abschaffen",
+      "zitat": "Ideologiegetriebene Kosten wie EEG-Umlage, CO₂-Steuer und das Gebäudeenergiegesetz (GEG) werden wir abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7304
+      ],
+      "pruefsumme": "952fdeb5269d9a25"
+    },
+    {
+      "kennung": "M39",
+      "ebene": "bund",
+      "beschreibung": "Europäische Schnellladesäulen-Offensive fordern.",
+      "zitat": "Damit auch der Urlaub oder die Geschäftsreise elektrisch werden, fordern wir eine europäische Schnellladesäulen-Offensive.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "f8ea812448bc13af"
+    },
+    {
+      "kennung": "M40",
+      "ebene": "bund",
+      "beschreibung": "Die Finanzierung von Biogasanlagen so anpassen, dass ihre Flexibilität zur Senkung der Stromkosten beiträgt.",
+      "zitat": "Die Finanzierung von Biogasanlagen passen wir zukünftig so an, dass ihre Flexibilität zur Senkung von Stromkosten und zur weiteren Nutzung der bestehenden Biogasanlagen beiträgt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "0fe390dd57d6c137"
+    },
+    {
+      "kennung": "M41",
+      "ebene": "bund",
+      "beschreibung": "Umfassende Investitionen in die öffentliche Ladeinfrastruktur mit Auflagen für mehr Ladepunkte an Tankstellen, im Einzelhandel und am Arbeitsplatz.",
+      "zitat": "Wir wollen endlich umfassende Investitionen in die öffentliche Ladeinfrastruktur, verbunden mit günstigen Tarifen und Auflagen für mehr Ladepunkte an Tankstellen, im Einzelhandel und am Arbeitsplatz.",
+      "ursachen_ids": [
+        7306
+      ],
+      "pruefsumme": "f23f0a5a9b25a56f"
+    },
+    {
+      "kennung": "M42",
+      "ebene": "bund",
+      "beschreibung": "Erneuerbare Energien vollständig in den Markt überführen; EEG-Subventionen für neue Anlagen sollen wegfallen.",
+      "zitat": "Wir wollen die erneuerbaren Energien vollständig in den Markt überführen. Da auf diese bereits heute mehr als 60 Prozent der Stromproduktion entfallen, sind die EEG-Subventionen für neue Anlagen nicht mehr zu rechtfertigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7304
+      ],
+      "pruefsumme": "0e4f35485c299fcb"
+    },
+    {
+      "kennung": "M43",
+      "ebene": "bund",
+      "beschreibung": "Mit digitalen, flexiblen Stromnetzen und dynamischen Stromtarifen Solarstrom zeitlich passend speichern oder das E-Auto laden.",
+      "zitat": "Mit digitalen und flexiblen Stromnetzen und dynamischen Stromtarifen werden künftig die Bürger*innen in die Lage versetzt, in Zeiten von viel Wind und Sonne den Strom per Batterie oder Wärmepumpe systemdienlich zu speichern oder das E-Auto laden zu lassen.",
+      "ursachen_ids": [
+        7305
+      ],
+      "pruefsumme": "f8e40cedc096aa46"
+    },
+    {
+      "kennung": "M44",
+      "ebene": "bund",
+      "beschreibung": "Verbrenner-Verbot rückgängig machen.",
+      "zitat": "Wir stehen zum Auto und zur Automobilindustrie. Das Verbrenner-Verbot muss rückgängig gemacht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "ef0a53d6baeb0d46"
+    },
+    {
+      "kennung": "M45",
+      "ebene": "bund",
+      "beschreibung": "Verbot des Verbrennungsmotors aufheben",
+      "zitat": "Im Verkehrssektor wird sich [Partei] auf allen Ebenen dafür einsetzen, das Verbot des Verbrennungsmotors aufzuheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "0962385aa1f479ff"
+    },
+    {
+      "kennung": "M46",
+      "ebene": "bund",
+      "beschreibung": "Befugnisse des Bundeskartellamts zum Markteingriff wieder an einen Rechtsverstoß binden.",
+      "zitat": "„Grundgesetz der Sozialen Marktwirtschaft“ rechtssicher machen. Wir binden die wettbewerbsrechtlichen Befugnisse des Bundeskartellamts zum Markteingriff wieder an einen Rechtsverstoß.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7307
+      ],
+      "pruefsumme": "260d7b39c848e64b"
+    },
+    {
+      "kennung": "M47",
+      "ebene": "bund",
+      "beschreibung": "Dezentrale Energieversorgung vereinfachen, vom Balkonkraftwerk bis zum Bürgerwindpark.",
+      "zitat": "Wir wollen darum die dezentrale Versorgung mit Energie weiter vereinfachen, vom Balkonkraftwerk bis zum Bürgerwindpark (Energy Sharing).",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7301
+      ],
+      "pruefsumme": "df593dc625daa705"
+    },
+    {
+      "kennung": "M48",
+      "ebene": "bund",
+      "beschreibung": "Energy Sharing: erneuerbaren Strom gemeinschaftlich und kommunal noch einfacher teilen.",
+      "zitat": "Mit Energy Sharing werden wir es möglich machen, günstig erzeugten erneuerbaren Strom noch einfacher gemeinschaftlich und kommunal zu teilen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7302
+      ],
+      "pruefsumme": "9f4fb041b899828d"
+    },
+    {
+      "kennung": "M49",
+      "ebene": "bund",
+      "beschreibung": "Vertraglich zugesagte Subventionen für bestehende Anlagen bleiben bestehen",
+      "zitat": "Vertraglich zugesagte Subventionen für bestehende Anlagen bleiben bestehen.",
+      "ursachen_ids": [
+        7304
+      ],
+      "pruefsumme": "4eeeb06e030f6b46"
+    },
+    {
+      "kennung": "M50",
+      "ebene": "bund",
+      "beschreibung": "Deutschlandfonds mit öffentlichem und privatem Kapital schaffen, unter anderem für Investitionen in E-Ladesäulen.",
+      "zitat": "Wir schaffen einen Deutschlandfonds, der öffentliches und privates Kapital mobilisiert, um die wichtigen Investitionsbedarfe erfüllen zu können – etwa bei Strom- und Wärmenetzen, beim Wasserstoffnetz, bei den E-Ladesäulen oder beim Wohnungsbau.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7306
+      ],
+      "pruefsumme": "253a1da78bb9e7a5"
+    },
+    {
+      "kennung": "M51",
+      "ebene": "bund",
+      "beschreibung": "Subventionen für Techniken grundsätzlich ablehnen",
+      "zitat": "[Partei] lehnt Subvention von Techniken ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7304
+      ],
+      "pruefsumme": "ff3e081ead27e45c"
+    },
+    {
+      "kennung": "M52",
+      "ebene": "bund",
+      "beschreibung": "Großflächige Wind- und Photovoltaikanlagen in Wäldern, auf Feldern und Äckern sofort beenden",
+      "zitat": "Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen sofort beenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7305
+      ],
+      "pruefsumme": "19e12a4aadc0c9ce"
+    }
+  ]
+}

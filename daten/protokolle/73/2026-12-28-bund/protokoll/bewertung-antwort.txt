@@ -1,0 +1,101 @@
+{
+  "blind_pruefsumme": "3110d814f22a6ef723d42ac413bb67a1b02003e40b34246d21a7d8ef93cd6783",
+  "neue_instrumente": [
+    { "kennung": "I1", "name": "Öffentliche Ladeinfrastruktur mit Bundesmitteln ausbauen (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 3, "begruendung": "Mehr öffentliche Ladepunkte verkürzen Wege; in Norwegen stieg nach der ersten Station vor Ort die Zahl der E-Autos deutlich. Ohne Vorrang für dünn versorgte Regionen bleibt offen, ob die Lücken dort schließen.", "evidenz": "belegt", "beleg_studie_url": "https://ideas.repec.org/a/eee/enepol/v160y2022ics0301421521005255.html" },
+    { "kennung": "I2", "name": "Verbrauch über digitale Netze, dynamische Tarife und Netzentgelte flexibel machen (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Preissignale können Verbrauch in sonnenreiche Stunden verschieben und laut Modellrechnung Netzkosten senken. Der Nutzen hängt von digitalen Zählern und Beteiligung ab; über Netzentgelte entscheidet die Bundesnetzagentur.", "evidenz": "gemischt", "beleg_studie_url": "https://www.pv-magazine.de/2023/12/11/agora-studie-elektroautos-heimspeicher-und-waermepumpen-koennen-bedarf-an-wasserstoff-kraftwerken-verringern/" },
+    { "kennung": "I3", "name": "Speicher und Energiemanagement in Haushalten und Betrieben voranbringen (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Speicher nehmen Mittagsüberschüsse auf und erhöhen den Eigenverbrauch. Ohne vorausschauendes Laden sind Heimspeicher laut HTW Berlin oft schon vormittags voll und entlasten das Netz kaum; die Finanzierung ist offen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.topagrar.com/energie/news/wenige-klicks-warum-sie-ihren-solarstromspeicher-mittags-laden-lassen-sollten-20013272.html" },
+    { "kennung": "I4", "name": "Netze, Speicher und Erneuerbare allgemein ausbauen und abstimmen (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Mehr Speicher und ein abgestimmter Netzausbau können Überschüsse mindern. Ein Weg für kleine Dachanlagen oder Verteilnetze ist nicht genannt, die Wirkung auf Solarspitzen bleibt daher unbestimmt.", "evidenz": "offen" },
+    { "kennung": "I5", "name": "Einheitliches Bezahlen an öffentlichen Ladesäulen, per Karte oder kontaktlos (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Einheitliches Bezahlen erleichtert den Zugang, macht Preise aber kaum vergleichbar; Laden ohne Vertrag kostet teils bis zu 62 Prozent mehr. Für neue Schnelllader gilt eine Kartenpflicht schon seit April 2024 (EU-Recht).", "evidenz": "offen", "beleg_studie_url": "https://www.autohaus.de/nachrichten/autohandel/adac-test-auf-autobahnen-ad-hoc-laden-bis-zu-62-prozent-teurer-3691826" }
+  ],
+  "zuordnung": [
+    { "kennung": "M01", "ursachen": [] },
+    { "kennung": "M02", "ursachen": [] },
+    { "kennung": "M03", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Das Bundeskartellamt sieht fehlenden Wettbewerb, etwa durch exklusive Flächenvergabe, als wichtigen Grund für hohe Ladepreise. Der Weg zu mehr Wettbewerb bleibt offen, und viele Flächen vergeben die Kommunen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.noerr.com/de/insights/zu-hohe-preise-an-der-ladesaeule-zum-abschlussbericht-der-sektoruntersuchung-zur-ladeinfrastruktur" }, "ursachen": [7307] },
+    { "kennung": "M04", "einzeln": { "wirksamkeit": 0, "umsetzbarkeit": 3, "begruendung": "Ein Förderstopp spart öffentliches Geld, schließt aber keine Versorgungslücken. Wo sich Ladesäulen wirtschaftlich noch nicht tragen, dürfte der Ausbau langsamer werden.", "evidenz": "offen" }, "ursachen": [7306] },
+    { "kennung": "M05", "ursachen": [] },
+    { "kennung": "M06", "instrument": "I1", "ursachen": [7306] },
+    { "kennung": "M07", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Planungssicherheit und tragfähige Geschäftsmodelle können den Ertrag kleiner Erzeuger verlässlicher machen. Höhe oder Dauer einer Vergütung sind nicht genannt, die Wirkung bleibt daher unbestimmt.", "evidenz": "offen" }, "ursachen": [7304] },
+    { "kennung": "M08", "instrument": "I3", "ursachen": [7305] },
+    { "kennung": "M09", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Forschung kann Speicher langfristig günstiger und besser machen. Sie bringt kurzfristig keine zusätzlichen Speicher in Häuser oder Netze; der Bund fördert Energieforschung bereits.", "evidenz": "offen" }, "ursachen": [7305] },
+    { "kennung": "M10", "instrument": "I2", "ursachen": [7305] },
+    { "kennung": "M11", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Flexible Betriebe können mittags mehr Strom abnehmen und so Überschüsse mindern. An der Einspeisung in örtlichen Netzen ändert das wenig, und über die Netzentgelte der Industrie entscheidet die Bundesnetzagentur.", "evidenz": "offen" }, "ursachen": [7305] },
+    { "kennung": "M12", "ursachen": [] },
+    { "kennung": "M13", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Bestätigt weitgehend geltendes Recht: Die EEG-Umlage auf Eigenverbrauch entfiel 2022, kleine Anlagen sind seit 2022 einkommensteuerfrei. Das sichert den Vorteil, verbessert den Ertrag aber kaum zusätzlich.", "evidenz": "offen" }, "ursachen": [7304] },
+    { "kennung": "M14", "instrument": "I1", "ursachen": [7306] },
+    { "kennung": "M15", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Tankstellen liegen verkehrsgünstig, freiwillige Zusagen der Branche wurden verfehlt. Eine Pflicht brächte mehr Schnelllader; Kosten und Netzanschlüsse sind Hürden, und die Wirkung auf dem Land ist kaum untersucht.", "evidenz": "offen", "beleg_studie_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1021856" }, "ursachen": [7306] },
+    { "kennung": "M16", "ursachen": [] },
+    { "kennung": "M17", "ursachen": [] },
+    { "kennung": "M18", "ursachen": [] },
+    { "kennung": "M19", "ursachen": [] },
+    { "kennung": "M20", "instrument": "I1", "ursachen": [7306] },
+    { "kennung": "M21", "ursachen": [] },
+    { "kennung": "M22", "einzeln": { "wirksamkeit": 0, "umsetzbarkeit": 1, "begruendung": "Entlastet öffentliche Kassen, senkt aber Ertrag und Sicherheit für Dachanlagen. EU-Recht gibt kleinen Anlagen einen Einspeisevorrang, den Staaten nur unter Bedingungen für neue Anlagen einschränken dürfen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.solarserver.de/2026/02/04/kleine-dach-pv-ise-studie-warnt-vor-abschaffung-der-eeg-verguetung" }, "ursachen": [7304] },
+    { "kennung": "M23", "instrument": "I5", "ursachen": [7308] },
+    { "kennung": "M24", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Das Auto kann Solarstrom vom Mittag für den Abend speichern und den Eigenverbrauch erhöhen. Laut einer Studie bringt das ohne Solaranlage finanziell kaum Vorteile; Zählerausbau und teure Technik bremsen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.electrive.net/2025/11/04/bidi-laden-agora-studie-nennt-fuer-2030-erloespotenzial-von-500-euro-im-jahr/" }, "ursachen": [7305] },
+    { "kennung": "M25", "ursachen": [] },
+    { "kennung": "M26", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Stärkere und besser steuerbare Verteilnetze können mehr Solarstrom aufnehmen. Der Ausbau braucht laut dena hohe Investitionen und Fachkräfte; Überschüsse am Strommarkt verschwinden dadurch allein nicht.", "evidenz": "gemischt", "beleg_studie_url": "https://www.solarserver.de/2025/07/01/dena-verteilnetzstudie-ii-liefert-betriebswirtschaftlich-fokussierte-analyse/" }, "ursachen": [7305] },
+    { "kennung": "M27", "ursachen": [] },
+    { "kennung": "M28", "instrument": "I5", "ursachen": [7308] },
+    { "kennung": "M29", "ursachen": [] },
+    { "kennung": "M30", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Öffentliche Betreiber könnten Einbau und Datenschutz stärker steuern. Dass die Eigentumsform den Einbau beschleunigt, ist kaum untersucht; Übernahmen kosten viel Geld und Zeit, die Finanzierung ist offen.", "evidenz": "offen" }, "ursachen": [7303] },
+    { "kennung": "M31", "instrument": "I4", "ursachen": [7305] },
+    { "kennung": "M32", "ursachen": [] },
+    { "kennung": "M33", "instrument": "I2", "ursachen": [7305] },
+    { "kennung": "M34", "instrument": "I4", "ursachen": [7305] },
+    { "kennung": "M35", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Eine starke Fusionskontrolle kann weitere Konzentration bei Ladesäulen verhindern. Das Hauptproblem, die Vergabe von Flächen ohne faires Verfahren, löst sie nicht.", "evidenz": "offen" }, "ursachen": [7307] },
+    { "kennung": "M36", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Weniger neue Anschlüsse können Netze entlasten, erschweren aber den Anschluss eigener Solaranlagen. EU-Recht erlaubt eine Verweigerung laut Rechtsstudie nur bei konkret festgestellten Engpässen.", "evidenz": "offen", "beleg_studie_url": "https://idw-online.de/de/news874655" }, "ursachen": [7305] },
+    { "kennung": "M37", "instrument": "I3", "ursachen": [7305] },
+    { "kennung": "M38", "ursachen": [] },
+    { "kennung": "M39", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Mehr Schnelllader in Europa erleichtern vor allem lange Reisen. Lücken in dünn besiedelten Gegenden Deutschlands schließt das kaum, und die Umsetzung hängt von EU-Entscheidungen ab.", "evidenz": "offen" }, "ursachen": [7306] },
+    { "kennung": "M40", "ursachen": [] },
+    { "kennung": "M41", "instrument": "I1", "ursachen": [7306] },
+    { "kennung": "M42", "einzeln": { "wirksamkeit": 0, "umsetzbarkeit": 3, "begruendung": "Spart Fördergeld und setzt stärker auf Marktpreise. Für neue kleine Dachanlagen sinkt der Ertrag und wird unsicherer; laut Fraunhofer ISE ist die Direktvermarktung für sie noch aufwendig und lohnt sich weniger.", "evidenz": "gemischt", "beleg_studie_url": "https://www.solarserver.de/2026/02/04/kleine-dach-pv-ise-studie-warnt-vor-abschaffung-der-eeg-verguetung" }, "ursachen": [7304] },
+    { "kennung": "M43", "instrument": "I2", "ursachen": [7305] },
+    { "kennung": "M44", "ursachen": [] },
+    { "kennung": "M45", "ursachen": [] },
+    { "kennung": "M46", "einzeln": { "wirksamkeit": 0, "umsetzbarkeit": 3, "begruendung": "Gibt Unternehmen mehr Rechtssicherheit. Das Kartellamt könnte gestörten Wettbewerb, etwa beim Ladestrom, aber nicht mehr ohne Rechtsverstoß beheben; diese Befugnis hat es seit 2023.", "evidenz": "offen" }, "ursachen": [7307] },
+    { "kennung": "M47", "ursachen": [] },
+    { "kennung": "M48", "ursachen": [] },
+    { "kennung": "M49", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Schützt den Ertrag bestehender Anlagen, deren Vergütung schon nach geltendem Recht in der Regel für 20 Jahre zugesagt ist. Für neue Dachanlagen ändert sich nichts.", "evidenz": "offen" }, "ursachen": [7304] },
+    { "kennung": "M50", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Ein Fonds kann zusätzliches Kapital für Ladesäulen gewinnen. Privates Kapital sucht Rendite, die in dünn besiedelten Gegenden oft fehlt; der Anteil für Ladesäulen ist offen.", "evidenz": "offen" }, "ursachen": [7306] },
+    { "kennung": "M51", "ursachen": [] },
+    { "kennung": "M52", "ursachen": [] }
+  ]
+}
+
+Nicht bestätigte vorgeschlagene Ursachen: keine; alle Vorschläge aus ursachen_ids sind übernommen.
+
+Offene Ursachen, bestätigt:
+- M07 (7304): Planungssicherheit und rentable Geschäftsmodelle für dezentrale Solarerzeuger berühren die Ertragssicherheit, aber nur unbestimmt.
+- M09, M11, M24, M31, M34 (7305): Speicher oder flexible Verbraucher sind ausdrücklich genannt.
+- M13 (7304): Steuerregel für selbst erzeugten Strom, weitgehend geltendes Recht. Grenzfall, weil die Ursache vor allem den eingespeisten Strom meint.
+- M39, M50 (7306): öffentliche Ladepunkte ausdrücklich genannt, aber nur am Rand für regionale Lücken.
+- M42 (7304): Ende der Förderung für neue Anlagen, auch auf Dächern.
+- M46 (7307): Einschränkung der Kartellaufsicht, spiegelbildlich zu M35 behandelt.
+
+Setzen an keiner Ursache an:
+- M01, M02, M44, M45: Verbrennerregeln, kein Bezug zu Ladepunkten.
+- M12, M18, M29: Kauf- oder Leasingförderung für Fahrzeuge, keine Ladepunkte.
+- M05: Ziel ohne Weg.
+- M16: Solarpflicht, regelt weder Messung noch Abrechnung im Haus.
+- M17: allgemeine Verbraucherberatung ohne Bezug zu Ladepreisen.
+- M19: Aussage zu Speichern, keine Regelung; Wirkung wäre ohnehin 0.
+- M21: Eigentum an Netzen und Entgelte, kein Zählerbezug.
+- M25: allgemeines Ausbaubekenntnis.
+- M27: Kaufzuschuss, ändert nichts an der Zustimmung.
+- M32: Anlagen auf öffentlichen und gewerblichen Bauten, keine Vergütungsregel.
+- M38: Umlage zahlten Verbraucher, sie ist kein Ertrag aus Einspeisung.
+- M40: Biogas, kein Bezug zu Solarspitzen kleiner Anlagen.
+- M47, M48: Vereinfachung und Energy Sharing ohne Bezug zur Zustimmung oder zu Wohnenden im Haus.
+- M51: allgemeine Ablehnung von Subventionen ohne Bezug zu Dachanlagen.
+- M52: Freiflächen- und Windanlagen.
+
+Schwierige Einstufungen:
+- I1: Forschung belegt die Wirkung auf die Zahl der E-Autos, nicht direkt die Schließung regionaler Lücken; deshalb Wirksamkeit 2 statt 3. M41 enthält zusätzlich Auflagen, bleibt aber wegen des Schwerpunkts Investitionen hier.
+- M15: keine unabhängige Wirkungsstudie gefunden. Die verlinkte Quelle ist die Bundestagsmeldung zum früheren Gesetzentwurf, kein Wirkungsnachweis.
+- I5: M28 nennt nur „eine Ladekarte“; ob sie für alle Säulen gilt, ist unklar.
+- M36: entlastet Netze, erschwert aber den Anschluss eigener Anlagen; 0 wäre ebenfalls vertretbar.
+- M22 und M42: weniger Zubau mindert auch Mittagsspitzen; 7305 stand dort aber nicht zur Auswahl.
+- M30: Quellen zum Zählereinbau in Europa geöffnet, sie sagen nichts zur Wirkung öffentlicher Trägerschaft.
+- Mehrere Studien (Agora, HTW Berlin, Fraunhofer ISE, dena, Bundeskartellamt) wurden über Fachberichte gelesen, nicht im Original; die Links führen zu diesen Berichten. Die ISE-Studie hat ein Ökostromanbieter beauftragt.
+- Ohne geöffnete Quelle, aus Allgemeinwissen: M46 (Befugnis seit 2023; geöffnet wurde nur der Gesetzestext § 32f GWB) und M49 (20 Jahre Vergütung). M13 stützt sich auf Suchergebnisse, nicht auf eine geöffnete Seite.

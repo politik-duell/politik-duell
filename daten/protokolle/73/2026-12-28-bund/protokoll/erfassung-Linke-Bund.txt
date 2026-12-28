@@ -1,0 +1,37 @@
+{
+  "partei_id": 16,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Bürger*innen und Betriebe als Prosument*innen stärken: Energiemanagement- und Speichertechnik fördern.", "ursachen_ids": [7305], "zitat": "Wir stärken die aktive Rolle von Bürger*innen und Betrieben in der Energiewende als Prosument*innen, die selbst produzierte Energie konsumieren, und fördern hierfür Energiemanagement- und Speichertechnik.", "seite": 32 },
+    { "beschreibung": "Flexibilisierung der industriellen Stromnachfrage anregen, statt gleichbleibende Nachfrage zu belohnen.", "ursachen_ids": [], "ursachen_offen": [7305], "zitat": "Die Flexibilisierung der industriellen Stromnachfrage muss angeregt werden, anstatt eine gleichbleibende Nachfrage zu belohnen.", "seite": 32 },
+    { "beschreibung": "Umfassende Investitionen in die öffentliche Ladeinfrastruktur mit Auflagen für mehr Ladepunkte an Tankstellen, im Einzelhandel und am Arbeitsplatz.", "ursachen_ids": [7306], "zitat": "Wir wollen endlich umfassende Investitionen in die öffentliche Ladeinfrastruktur, verbunden mit günstigen Tarifen und Auflagen für mehr Ladepunkte an Tankstellen, im Einzelhandel und am Arbeitsplatz.", "seite": 32 },
+    { "beschreibung": "Sozial gestaffelte Förderangebote für kleine E-Fahrzeuge, etwa für Handwerk, Pflegedienste und Pendelnde auf dem Land.", "ursachen_ids": [], "ursachen_offen": [7306], "zitat": "Für Handwerksbetriebe, Pflegedienste oder Menschen im ländlichen Raum, die auf ein Auto zum Pendeln angewiesen sind, wollen wir sozial gestaffelte Förderangebote für kleine E-Fahrzeuge einführen.", "seite": 32 },
+    { "beschreibung": "Solarpflicht für Neubauten und für Bestandsbauten nach umfassender Dachsanierung, wo möglich und lohnend.", "ursachen_ids": [], "ursachen_offen": [7302], "zitat": "Wir wollen eine Solarpflicht für Neubauten sowie für Bestandsbauten nach einer umfassenden Dachsanierung, wo es baulich möglich und lohnend ist, insbesondere auf den Dächern von Gewerbeflächen.", "seite": 33 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7301, "seiten": [8, 9, 10, 32, 33], "grund": "Kapitel 2 (Ausschnitt) und Fundstellen gelesen: keine Zusage zu Balkonkraftwerken, Zustimmung von Vermietenden oder Eigentümergemeinschaften." },
+    { "ursache": 7302, "seiten": [32, 33], "grund": "Keine Zusage zu Mieterstrom, Gebäudeversorgung oder Messung und Abrechnung. Solarpflicht (S. 33) nur als offen erfasst." },
+    { "ursache": 7303, "seiten": [32, 33, 34], "grund": "Keine Aussage zu digitalen Zählern, Einbaufristen oder Rückmeldungen der Netzbetreiber." },
+    { "ursache": 7304, "seiten": [32, 33, 56], "grund": "Keine Zusage zu Einspeisevergütung oder Höhe der Vergütung für Solarstrom. Bestandsschutz (S. 56) betrifft Kulturorte, Zahlungen an Standortkommunen (S. 33) sind keine Vergütung für Haushalte." },
+    { "ursache": 7307, "seiten": [6, 41, 57], "grund": "Kartellrecht und Wettbewerb nur für Lebensmittel, Landwirtschaft und digitale Monopole genannt, nicht für öffentliche Ladesäulen. Keine Ausschreibung von Ladeflächen." },
+    { "ursache": 7308, "seiten": [32], "grund": "Keine Zusage zu Preisanzeige, Vergleichsstellen, einheitlichem Bezahlen oder Roaming." }
+  ]
+}
+
+# Protokoll Thema 73 (Linke, Bund)
+
+Gelesen: Inhaltsverzeichnis (S. 2 bis 6), Kapitel 1 (S. 6 bis 7, Ausschnitt Energiepreise), Kapitel 2 (S. 8 bis 10, Ausschnitt), Kapitel 8 (S. 29 bis 35, Energiewende und Klimaschutz; S. 31 bis 35 vollständig), Kapitel 9 (S. 36 bis 37, Elektromobilität und E-Auto-Förderung), Kapitel 11 (S. 41), Kapitel 19 bis 20 (S. 56 bis 57, Ausschnitte).
+
+Nicht erfasst:
+- S. 7 und 32: Sockeltarife, Stromsteuer, Netzentgelte, Strom- und Gassperren: allgemeine Energiepreise (Thema Energiepreise), nicht Solarstrom oder Laden.
+- S. 32: Strom erzeugungsnah einsetzen, Netzausbau reduzieren: allgemeiner Netzbezug, im Auftrag nicht als 7305 Verteilnetz-Zusage erkennbar; Flexibilisierung der Industrie dagegen als Grenzfall erfasst.
+- S. 33: Kommunen erhalten Bonus und Zahlungen von Betreibern von Wind- und Solaranlagen: Gemeindeabgaben, keine Vergütung für Haushalte.
+- S. 33: Re-Kommunalisierung von Strom-, Wärme- und Gasnetzen: keine Zusage zu Verteilnetzen für Solarspitzen.
+- S. 36 und 37: Verbrenner-Auslauf für Neuwagen festhalten: Verbrennerregel (R6: nur offen, hier nicht erfasst, da kein Ladebezug).
+- S. 32: Pflicht für Flotten zu E-Fahrzeugen (öffentliche Beschaffung, E-Auto-Quoten): Fahrzeugvorgabe, kein Ladebezug.
+- S. 6 und 41 und 57: Kartellrecht für Lebensmittel, Landwirtschaft und digitale Plattformen: nicht auf öffentliche Ladesäulen bezogen (R7 nur Ladesäulen).
+- S. 29: Solarindustrie und Importe: Industriepolitik, kein Haushaltsbezug.
+- S. 56: Bestandsschutz für Kulturorte: nicht Thema.
+
+Richtungen ohne Maßnahme: 7301, 7303, 7304, 7307, 7308 (siehe nicht_erfasst).
+Seiten ohne Text: 1, 59, 60 (nicht betroffen).
