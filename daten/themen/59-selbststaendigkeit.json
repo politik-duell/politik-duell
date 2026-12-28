@@ -62,5 +62,621 @@
   "freigabe": {
     "datum": "2026-12-28",
     "art": "ki"
-  }
+  },
+  "instrumente": [
+    {
+      "id": 12705,
+      "name": "Krankenkassenbeiträge Selbstständiger am tatsächlichen Einkommen bemessen, Mindestbemessung senken (Bund)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt direkt am Mindestbeitrag an, der kleine Einkommen laut Studie am stärksten belastet; die Senkung 2019 brachte spürbare Entlastung. Dagegen: Einnahmeausfälle der Kassen (rund 0,2 bis 0,7 Mrd. Euro) müssen gedeckt werden.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/unsere-projekte/integrierte-krankenversicherung/projektnachrichten/krankenversicherungspflicht-fuer-selbststaendige",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12706,
+      "name": "Gesetzlicher Anspruch auf Mutterschaftsleistungen für Selbstständige (Bund)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Schließt die Lücke direkt: Freiwillig nutzte nur rund ein Viertel der Gebärenden Leistungen; Österreich sichert Selbstständige gesetzlich ab. Dagegen: Kosten bis etwa 229 Mio. Euro im Jahr, Umlage und Verwaltung sind neu aufzubauen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://ideas.repec.org/p/zbw/ifmduf/300698.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12707,
+      "name": "Selbstständige ohne ausreichende Absicherung verpflichtend fürs Alter absichern (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Erreicht die Gruppe ohne Vorsorge direkt und sichert ein Mindestmaß. Dagegen: Bei kleinen Einkommen belasten Beiträge, und die Rente kann laut DIW ohne Zuschüsse unter der Grundsicherung bleiben; Übergangsregeln sind nötig.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.1003115.de/publikationen/wochenberichte/2026_12_1/nur_ein_bruchteil_der_selbststaendigen_in_deutschland_sorgt_nicht_fuer_das_alter_vor.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12708,
+      "name": "Zugang Selbstständiger zur Arbeitslosenversicherung öffnen und vereinfachen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Öffnet das fehlende Netz für mehr Selbstständige; das IAB hält die freiwillige Versicherung für sinnvoll. Dagegen: 44 Prozent stiegen wieder aus, oft wegen der Beitragshöhe; leichterer Zugang allein erhöht die Nutzung nicht sicher.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://idw-online.de/de/news540292",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12709,
+      "name": "Statusfeststellungsverfahren reformieren, klarere Kriterien für Selbstständigkeit (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Setzt an der unklaren Abgrenzung an; laut Befragung verliert rund ein Drittel der Geprüften Aufträge. Dagegen: Wie stark neue Kriterien helfen, ist kaum untersucht; zu weite Kriterien könnten Scheinselbstständigkeit erleichtern.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.iwkoeln.de/presse/pressemitteilungen/oliver-stettes-holger-schaefer-zu-viel-buerokratie-treibt-selbstaendige-ins-ausland.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12710,
+      "name": "Künstlersozialkasse ausbauen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Mehr Kreative zahlten nur etwa den halben Beitrag und wären kranken- und rentenversichert. Dagegen: Honorare steigen nicht, aus kleinen Einkommen folgen sehr kleine Renten; Bundeszuschuss oder Abgabe müssten steigen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bpb.de/themen/soziale-lage/rentenpolitik/289211/kuenstlersozialversicherung/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12711,
+      "name": "Künstlersozialkasse sichern und reformieren, ohne nähere Angaben (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Die Kasse halbiert die Beitragslast vieler Kreativer, ihr Erhalt hilft. Dagegen: Offen bleibt, was sich ändern soll; das niedrige, schwankende Einkommen selbst und die daraus folgenden kleinen Renten bleiben bestehen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bpb.de/themen/soziale-lage/rentenpolitik/289211/kuenstlersozialversicherung/",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [5901, 5902, 5903, 5904, 5905, 5906],
+      "massnahmen": [
+        {
+          "id": 12712,
+          "instrument": 12709,
+          "beschreibung": "Statusfeststellungsverfahren im Sinne von Selbständigen und Unternehmen anpassen; Scheinselbständigkeit verhindern.",
+          "ursachen_ids": [5906],
+          "zitat": "Rechtssicherheit schaffen, Scheinselbständigkeit verhindern. Wir passen das Statusfeststellungsverfahren im Sinne der Selbständigen und Unternehmen an.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12713,
+          "instrument": 12707,
+          "beschreibung": "Verbindliche Altersvorsorge für Selbständige, die nicht anderweitig ausreichend abgesichert sind.",
+          "ursachen_ids": [5905],
+          "zitat": "Altersvorsorge für Selbständige. Wir führen eine verbindliche Altersvorsorge für Selbständige ein, die nicht anderweitig ausreichend abgesichert sind.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=35",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [5901, 5902, 5903, 5904, 5905, 5906],
+      "massnahmen": [
+        {
+          "id": 12714,
+          "instrument": 12707,
+          "beschreibung": "Alle Erwerbstätigen langfristig in die gesetzliche Rentenversicherung einbeziehen, zunächst die Selbstständigen absichern.",
+          "ursachen_ids": [5905],
+          "zitat": "Wir wollen mehr und langfristig alle Erwerbstätigen in die Solidarität der gesetzlichen Rentenversicherung einbeziehen. Wir wollen zunächst alle Selbstständigen absichern, die oft ein hohes Schutzbedürfnis haben.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12715,
+          "beschreibung": "Ein Konzept für einen Mutterschutz für Selbstständige entwickeln lassen.",
+          "ursachen_ids": [5904],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein Konzept kann die Absicherung vorbereiten und ist leicht umsetzbar. Dagegen: Es schafft selbst noch keinen Anspruch und keine Leistung; die Lücke bei Selbstständigen bliebe zunächst bestehen.",
+          "zitat": "Wir halten es zudem für richtig, dass die nächste Bundesregierung ein Konzept für einen Mutterschutz für Selbstständige entwickelt.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=26",
+          "beleg_studie_url": "https://ideas.repec.org/p/zbw/ifmduf/300698.html",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12716,
+          "instrument": 12710,
+          "beschreibung": "Die Künstlersozialkasse ausbauen und die soziale Absicherung besser auf die Kunstbranche abstimmen.",
+          "ursachen_ids": [5903],
+          "zitat": "Wir sorgen für die Absicherung und faire Bezahlung von Künstlerinnen und Künstlern. Die Künstlersozialkasse werden wir ausbauen und die soziale Absicherung grundsätzlich besser auf die besonderen Arbeits- und Lebensbedingungen in der Kunstbranche abstimmen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12717,
+          "beschreibung": "Urheber- und Leistungsschutzrechte gewährleisten und für eine angemessene Vergütung kreativer Produkte sorgen.",
+          "ursachen_ids": [5903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Schutzrechte sind eine Grundlage für Einnahmen aus kreativer Arbeit. Dagegen: Der Anspruch auf angemessene Vergütung steht seit 2002 im Urheberrechtsgesetz; eine konkrete Verbesserung wird nicht genannt.",
+          "zitat": "Wir gewährleisten auch künftig Urheber- und Leistungsschutzrechte. Dafür schützen wir kreative Produkte und sorgen für eine angemessene Vergütung.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=51",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [5901, 5902, 5903, 5904, 5905, 5906],
+      "massnahmen": [
+        {
+          "id": 12718,
+          "instrument": 12705,
+          "beschreibung": "Mindestbemessung der Krankenversicherung für Soloselbstständige mit kleinem Einkommen reformieren",
+          "ursachen_ids": [5901],
+          "zitat": "Um freiwillig versicherte, geringverdienende oder in Teilzeit beschäftigte Soloselbstständige besser abzusichern, werden wir die Mindestbemessungsgrenze in der gesetzlichen Krankenversicherung reformieren.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=94",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12719,
+          "instrument": 12708,
+          "beschreibung": "Zugang für Selbstständige zur freiwilligen Arbeitslosenversicherung vereinfachen",
+          "ursachen_ids": [5902],
+          "zitat": "Zu den staatlichen Sozialversicherungssystemen sollen alle Zugang haben – unabhängig davon, ob sie selbstständig oder abhängig beschäftigt arbeiten. Für Selbstständige vereinfachen wir daher den Zugang zur freiwilligen Arbeitslosenversicherung.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=100",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12720,
+          "instrument": 12711,
+          "beschreibung": "Künstlersozialversicherung zukunftsfest machen und die soziale Absicherung von Soloselbstständigen verbessern",
+          "ursachen_ids": [5903],
+          "zitat": "Wir wollen die soziale Lage der Künstler*innen und Kulturproduzent*innen nachhaltig verbessern, indem wir die Künstlersozialversicherung zukunftsfest machen, die soziale Absicherung für Soloselbstständige, hybrid Erwerbstätige und abhängig […] Beschäftigte verbessern",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=125",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12721,
+          "beschreibung": "Bundesweite Honoraruntergrenzen in der Kulturförderung verstetigen",
+          "ursachen_ids": [5903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Hebt Honorare in überwiegend vom Bund geförderten Projekten und führt eine Regel von 2024 fort. Dagegen: Der größte Teil der Kulturarbeit ist nicht erfasst, und ohne mehr Geld drohen weniger Projekte; Wirkung noch nicht ausgewertet.",
+          "zitat": "[…] Beschäftigte verbessern und die in dieser Wahlperiode von der Beauftragten der Bundesregierung für Kultur und Medien eingeführten Honoraruntergrenzen in der Bundeskulturförderung verstetigen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=126",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12722,
+          "beschreibung": "Digitale Plattformen sollen sich an der Künstlersozialversicherung beteiligen",
+          "ursachen_ids": [5903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verbreitert die Finanzierung der Künstlersozialkasse, die unter mangelnder Zahlungsbereitschaft von Auftraggebern leidet. Dagegen: Honorare und Einkommen der Kreativen steigen dadurch nicht; die Erfassung der Plattformen ist aufwendig.",
+          "zitat": "Digitale Plattformen, die von den Inhalten von Kreativen profitieren, sollen sich an der Künstlersozialversicherung beteiligen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=126",
+          "beleg_studie_url": "https://www.bpb.de/themen/soziale-lage/rentenpolitik/289211/kuenstlersozialversicherung/",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12723,
+          "beschreibung": "Durchsetzung von Vergütungsansprüchen der Urheber bei KI-Nutzung, etwa durch Lizenz- oder Abgabenmodelle",
+          "ursachen_ids": [5903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann eine neue Einnahmequelle für Kreative schaffen; eine Studie für das EU-Parlament empfiehlt gesetzliche Lizenzen. Dagegen: Höhe und Verteilung sind ungewiss, und der Rahmen hängt weitgehend vom EU-Urheberrecht ab.",
+          "zitat": "Wir wollen bei der Verwendung urheberrechtlich geschützter Daten für KI-Systeme erreichen, dass Urheber*innen ihre Rechte und Vergütungsansprüche, zum Beispiel durch Lizenz- oder Abgabenmodelle, künftig durchsetzen können.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=126",
+          "beleg_studie_url": "https://legalblogs.wolterskluwer.com/copyright-blog/european-parliament-study-recommends-statutory-licensing-as-the-optimal-copyright-framework-for-ai-training/",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12724,
+          "beschreibung": "Ausbau der Bundeskulturfonds für die freie Szene (ohne Bezug zum Einkommen)",
+          "ursachen_ids": [5903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Projektmittel schaffen zusätzliche Aufträge für freie Kulturschaffende. Dagegen: Projektförderung ist befristet und erreicht nur ausgewählte Vorhaben; ob das Einkommen dauerhaft steigt, ist kaum untersucht.",
+          "zitat": "Wir helfen der freien Szene durch den Ausbau der Bundeskulturfonds.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=125",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12725,
+          "instrument": 12706,
+          "beschreibung": "Mutterschaftsgeld für Selbstständige absichern, Selbstständige an der Umlagefinanzierung beteiligen",
+          "ursachen_ids": [5904],
+          "zitat": "Wir setzen uns dafür ein, dass auch für Selbstständige die Wochen rund um die Geburt durch Mutterschaftsgeld finanziell abgesichert werden. Hierzu sollen sich künftig auch Selbstständige an der dafür vorgesehenen Umlagefinanzierung beteiligen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=82",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12726,
+          "instrument": 12707,
+          "beschreibung": "Selbstständige ohne anderweitige Absicherung in die gesetzliche Rente einbeziehen",
+          "ursachen_ids": [5905],
+          "zitat": "Um das Alterssicherungssystem gerechter und zukunftsfest zu machen, wollen wir die gesetzliche Rente schrittweise zu einer Bürgerversicherung weiterentwickeln. Dafür sollen auch Abgeordnete in die gesetzliche Rente einzahlen und auch nicht anderweitig abgesicherte Selbstständige wollen wir unter fairen Bedingungen einbeziehen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=98",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12727,
+          "instrument": 12709,
+          "beschreibung": "Klare Definition von Selbstständigkeit auf Basis von Positivkriterien für das Statusfeststellungsverfahren",
+          "ursachen_ids": [5906],
+          "zitat": "Zentral ist dabei eine zeitgemäße Definition von Selbstständigkeit auf Basis von Positivkriterien, damit das Statusfeststellungsverfahren transparent und rechtssicher durchgeführt werden kann.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=27",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12728,
+          "beschreibung": "Entschiedenes Vorgehen gegen Scheinselbstständigkeit, Missbrauch von Werkverträgen und Schwarzarbeit",
+          "ursachen_ids": [5906],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kontrollen können Betroffene vor falscher Einstufung schützen. Dagegen: Konkrete Schritte fehlen, die schwierige Abgrenzung im Einzelfall bleibt, und mehr Prüfungen können echte Selbstständige verunsichern.",
+          "zitat": "Gegen Scheinselbstständigkeit, etwa bei Plattformunternehmen, den Missbrauch von Werkverträgen und Schwarzarbeit wollen wir entschieden vorgehen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=68",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [5901, 5902, 5903, 5904, 5905, 5906],
+      "massnahmen": [
+        {
+          "id": 12729,
+          "instrument": 12705,
+          "beschreibung": "Beiträge für Selbstständige zur Krankenversicherung an den tatsächlichen Einnahmen orientieren; Ungleichbehandlungen abbauen.",
+          "ursachen_ids": [5901],
+          "zitat": "Wir Freie Demokraten fordern Fairness für Selbstständige. Ungleichbehandlungen wollen wir deshalb abbauen und zum Beispiel die «Beiträge für Selbstständige» zur gesetzlichen Krankenversicherung an den tatsächlichen Einnahmen orientieren.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12730,
+          "beschreibung": "Flexiblen, freiwilligen Mutterschutz für selbstständige Frauen einführen; Mutterschutz reformieren.",
+          "ursachen_ids": [5904],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Selbstständige könnten rund um die Geburt aussetzen, ohne Arbeitsverbot. Dagegen: Freiwillige Absicherung gibt es schon, nur etwa die Hälfte ist versichert; Höhe und Finanzierung der Leistung bleiben offen.",
+          "zitat": "Der Mutterschutz gehört reformiert. Wir setzen uns für einen flexiblen und freiwilligen Mutterschutz für selbständige Frauen ein.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=30",
+          "beleg_studie_url": "https://ideas.repec.org/p/zbw/ifmduf/300698.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12731,
+          "beschreibung": "Maximale Wahlfreiheit für Selbstständige bei der Altersvorsorge; Form der Vorsorge frei wählbar.",
+          "ursachen_ids": [5905],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Passt zu schwankenden Einnahmen, und 93 Prozent sorgen bereits vor. Dagegen: Die meisten Selbstständigen können ihre Vorsorge schon frei wählen; wer aus Geldmangel gar nicht vorsorgt, wird dadurch kaum erreicht.",
+          "zitat": "Wir Freie Demokraten wollen maximale Wahlfreiheit für Selbstständige bei der Altersvorsorge. Auch die Form der Vorsorge soll frei wählbar sein.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=19",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.1003115.de/publikationen/wochenberichte/2026_12_1/nur_ein_bruchteil_der_selbststaendigen_in_deutschland_sorgt_nicht_fuer_das_alter_vor.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12732,
+          "beschreibung": "Steuerlich gefördertes Altersvorsorgedepot einführen, auch für Selbstständige (Zusatzvorsorge für alle).",
+          "ursachen_ids": [5905],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Öffnet geförderte Vorsorge auch für Selbstständige und erlaubt höhere Renditen. Dagegen: Laut DIW erreichen freiwillige Anreize Haushalte mit kleinem Einkommen kaum, und gerade dort fehlt die Vorsorge meist.",
+          "zitat": "Schließlich fordern wir Freie Demokraten die Einführung eines Altersvorsorgedepots für die private Altersvorsorge. Dieses Depot soll steuerlich gefördert sein und den langfristigen Vermögensaufbau für die Altersvorsorge ermöglichen, auch für alle, die selbstständig sind.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=21",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.1003813.de/altersvorsorgedepot__richtige_schritte__aber_das_groesste_problem_bleibt.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12733,
+          "instrument": 12709,
+          "beschreibung": "Statusfeststellungsverfahren reformieren; klare gesetzliche Positivkriterien für Selbstständigkeit schaffen.",
+          "ursachen_ids": [5906],
+          "zitat": "Zudem fordern wir eine Reform des Statusfeststellungsverfahrens. Klare gesetzliche Positivkriterien müssen Rechtssicherheit gewährleisten.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12734,
+          "beschreibung": "Keine rückwirkende Erhebung von Beitragszahlungen bei abhängiger Beschäftigung, außer bei Vorsatz oder grober Fahrlässigkeit.",
+          "ursachen_ids": [5906],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Senkt das Risiko für Auftraggeber und kann Aufträge erleichtern. Dagegen: Die Abgrenzung selbst bleibt unklar, Betroffenen können Rentenansprüche entgehen, und der Anreiz zur frühen Klärung sinkt; Wirkung kaum untersucht.",
+          "zitat": "Um bei Auftraggebern Risiken zu minimieren, wollen wir […] dass Beitragszahlungen nicht rückwirkend erhoben werden dürfen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=19",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [5901, 5902, 5903, 5904, 5905, 5906],
+      "massnahmen": [
+        {
+          "id": 12735,
+          "beschreibung": "Künstlerische und pädagogische Tätigkeiten bis zu einer Einkommensgrenze von der Umsatzsteuerpflicht befreien",
+          "ursachen_ids": [5903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann bei Privatkundschaft etwas mehr Einnahmen lassen und spart Aufwand. Dagegen: Kleine Umsätze sind über die Kleinunternehmerregelung schon befreit, der Vorsteuerabzug entfällt, und das EU-Mehrwertsteuerrecht setzt Grenzen.",
+          "zitat": "Wir werden künstlerische und pädagogische Tätigkeiten im Kunst- und Kulturbereich bis zu einer sinnvollen Einkommensgrenze von der Umsatzsteuerpflicht befreien.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=174",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [5901, 5902, 5903, 5904, 5905, 5906],
+      "massnahmen": [
+        {
+          "id": 12736,
+          "beschreibung": "Gesetzliche Kranken- und Pflegeversicherung für alle, Beiträge auf alle Einkommen; entlastet auch Selbstständige",
+          "ursachen_ids": [5901],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Beiträge nach Einkommen können Selbstständige mit wenig Verdienst entlasten. Dagegen: Gutverdienende zahlen mehr, der Wegfall des Mindestbeitrags ist nicht zugesagt; der Umbau der Privatversicherung ist rechtlich umstritten und langwierig.",
+          "zitat": "Wir setzen uns für eine solidarische Gesundheits- und Pflegeversicherung ein. Alle zahlen ein, Beiträge werden auf alle Einkommen erhoben, alle werden gut versorgt. […] Der allergrößte Teil der Bevölkerung wird durch dieses Konzept finanziell entlastet, auch viele Selbstständige und Rentner*innen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=18",
+          "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/unsere-projekte/integrierte-krankenversicherung/projektnachrichten/krankenversicherungspflicht-fuer-selbststaendige",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12737,
+          "beschreibung": "Auftraggeber sollen bei Soloselbstständigen Sozialversicherungsbeiträge zahlen und Mindesthonorare einhalten",
+          "ursachen_ids": [5901, 5903],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Teilt die allein getragenen Beiträge auf und stützt Honorare. Dagegen: Auftraggeber könnten weniger Aufträge vergeben, zu hohe Mindestsätze senken laut Modellstudie die Nachfrage; Einzug und Honorare je Branche sind aufwendig.",
+          "zitat": "Auch im Fall von Soloselbstständigen müssen Auftraggeber*innen Sozialversicherungsbeiträge zahlen und branchenweite Mindesthonorare einhalten.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=26",
+          "beleg_studie_url": "https://wageindicator.org/what-we-do/news-stories/minimum-rates-platform-economy",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12738,
+          "beschreibung": "Mindeststandards für die Honorierung freier Kunst- und Kulturarbeit, Basishonorare und Ausstellungsvergütungen",
+          "ursachen_ids": [5903],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt direkt an niedrigen Honoraren an. Dagegen: In Schweden erhielten 2013 trotz Abkommen nur 28 Prozent der in Museen Ausstellenden die vorgesehene Vergütung; ohne Durchsetzung und mehr Fördergeld bleibt die Wirkung begrenzt.",
+          "zitat": "Wir brauchen Mindeststandards für die Honorierung von freier Kunst- und Kulturarbeit, verbindliche Basishonorare und rechtlich abgesicherte Ausstellungsvergütungen für bildende Künstler*innen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=55",
+          "beleg_studie_url": "https://www.svt.se/kultur/over-halften-av-alla-konstnarer-jobbar-gratis?sportmeny=1",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12739,
+          "instrument": 12710,
+          "beschreibung": "Künstlersozialkasse für weitere Berufsgruppen öffnen und Bundeszuschuss erhöhen",
+          "ursachen_ids": [5903],
+          "zitat": "Die Künstlersozialkasse muss für weitere Berufsgruppen geöffnet und der Bundeszuschuss erhöht werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12740,
+          "instrument": 12706,
+          "beschreibung": "Gesetzlicher Mutterschutz und Mutterschutzleistungen auch für Selbstständige",
+          "ursachen_ids": [5904],
+          "zitat": "Selbstständige Schwangere brauchen eine faire finanzielle Absicherung. Wir setzen uns für eine gesetzliche Verankerung des Mutterschutzes und der Mutterschutzleistungen für Selbstständige ein.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=47",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12741,
+          "beschreibung": "Erwerbstätigenversicherung, in die auch Selbstständige einzahlen",
+          "ursachen_ids": [5905],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Alle Selbstständigen erhielten Rentenansprüche, auch die ohne Vorsorge. Dagegen: Kleine Einkommen ergeben kleine Renten, und wer schon vorsorgt, zahlt mit; die Einbeziehung von Beamten stößt auf hohe verfassungsrechtliche Hürden.",
+          "zitat": "Für ein gerechtes Rentensystem zahlen alle Menschen mit Erwerbseinkommen – auch Beamt*innen, Selbstständige, Freiberufler*innen, Manager*innen und Abgeordnete – in eine solidarische Erwerbstätigenversicherung ein.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=15",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.1003115.de/publikationen/wochenberichte/2026_12_1/nur_ein_bruchteil_der_selbststaendigen_in_deutschland_sorgt_nicht_fuer_das_alter_vor.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12742,
+          "beschreibung": "Arbeit über digitale Plattformen gilt als Beschäftigung, außer das Gegenteil ist belegt",
+          "ursachen_ids": [5906],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Klärt den Status bei Plattformarbeit im Regelfall; EU-Recht verlangt eine widerlegbare Vermutung. Dagegen: In Spanien stieg der Anteil Angestellter, laut Modellstudie sanken aber Löhne, und nicht alle fanden eine Anstellung.",
+          "zitat": "Arbeit, die über digitale Plattformen organisiert wird, muss automatisch als Beschäftigungsverhältnis gelten, es sei denn, das Gegenteil kann belegt werden. Hierbei müssen strenge Kriterien zur Anwendung kommen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=28",
+          "beleg_studie_url": "https://www.iza.org/publications/dp/17740",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [5901, 5902, 5903, 5904, 5905, 5906],
+      "massnahmen": [
+        {
+          "id": 12743,
+          "beschreibung": "Alle Erwerbstätigen und damit alle Selbstständigen in die Sozialversicherungen einbeziehen.",
+          "ursachen_ids": [5901, 5905],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Sichert alle Selbstständigen verpflichtend ab und kann kleine Einkommen bei der Krankenkasse entlasten. Dagegen: Für andere steigen die Beiträge deutlich; Beamte und Privatversicherte einzubeziehen, ist rechtlich schwierig.",
+          "zitat": "Wir fordern, alle Erwerbstätigen und ihre Arbeitseinkommen […] auch alle Selbstständigen in die Sozialversicherungen einzubeziehen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=15",
+          "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/unsere-projekte/integrierte-krankenversicherung/projektnachrichten/krankenversicherungspflicht-fuer-selbststaendige",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12744,
+          "instrument": 12709,
+          "beschreibung": "Reform des Statusfeststellungsverfahrens, damit Selbstständige für Musikschulen, Volkshochschulen und Unternehmen rechtssicher beauftragt werden können.",
+          "ursachen_ids": [5906],
+          "zitat": "Wir streben eine Reform des Statusfeststellungsverfahrens an, damit Musikschulen, Volkshochschulen und Unternehmen wieder rechtssicher und ohne Angst vor Nachzahlungen oder gar vor strafrechtlicher Verfolgung Selbstständige beauftragen können, wenn diese nicht längerfristig überwiegend für denselben Auftraggeber arbeiten.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12745,
+          "beschreibung": "Lehrkräfte an Musikschulen und in der Erwachsenenbildung sozialversichert beschäftigen, wenn sie es wünschen.",
+          "ursachen_ids": [5906],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Klärt den Status dieser Lehrkräfte und sichert sie sozial ab. Dagegen: Hilft nur einer Berufsgruppe, höhere Kosten können das Angebot verkleinern; zuständig sind vor allem Länder und Kommunen, die Finanzierung ist offen.",
+          "zitat": "Wenn sie dies wünschen, müssen Lehrkräfte an Musikschulen, in Erwachsenenbildung usw. sozialversichert beschäftigt werden, die höheren Kosten müssen aufgebracht werden.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=15",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12746,
+          "instrument": 12708,
+          "beschreibung": "Selbstständigen den Zugang zur Arbeitslosenversicherung öffnen, mit Beitrags- und Leistungsbedingungen wie bei Beschäftigten.",
+          "ursachen_ids": [5902],
+          "zitat": "Für Selbstständige möchten wir den Zugang zur Arbeitslosenversicherung öffnen und die Beitrags- und Leistungsbedingungen, an denen der abhängig Beschäftigten orientieren.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12747,
+          "instrument": 12711,
+          "beschreibung": "Künstlersozialkasse reformieren, damit sie die Existenz von Künstlern und Kulturschaffenden sichert.",
+          "ursachen_ids": [5903],
+          "zitat": "Das BSW lehnt jeglichen Angriff auf die Künstlersozialkasse ab und fordert deren Reformierung zur Existenzsicherung von Künstlern und Kulturschaffenden.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12748,
+          "beschreibung": "Schutzinstrumente für Kunst- und Kulturschaffende vor unverschuldeten Verdienstausfällen schaffen.",
+          "ursachen_ids": [5903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein Ausgleich bei Ausfällen könnte schwankende Einkommen glätten; in Irland half ein Grundeinkommen für Kunstschaffende messbar. Dagegen: Art, Höhe und Finanzierung des Schutzes sind offen, und niedrige Honorare bleiben.",
+          "zitat": "Die Sicherung von staatlichen, privaten und freien Kunst- und Kulturorten muss auf die Schaffung langfristiger Schutzinstrumente für Kunst- und Kulturschaffende vor unverschuldeten Verdienstausfällen ausgedehnt werden.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=42",
+          "beleg_studie_url": "https://www.kcl.ac.uk/news/what-happens-when-you-give-artists-free-money-ireland-just-found-out",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
 }
