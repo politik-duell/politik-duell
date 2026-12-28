@@ -3,16 +3,7 @@
   "name": "Ausbildungsplatz und Berufswahl",
   "beschreibung": "Junge Menschen finden keinen passenden Ausbildungsplatz, wissen nicht, welcher Beruf zu ihnen passt, oder brechen die Ausbildung ab.",
   "ziel": "Junge Menschen finden einen Beruf, der zu ihnen passt, bekommen einen erreichbaren Ausbildungsplatz und können ihre Ausbildung erfolgreich abschließen.",
-  "schlagwoerter": [
-    "ausbildung",
-    "ausbildungsplatz",
-    "lehrstelle",
-    "azubi",
-    "berufswahl",
-    "bewerbung ausbildung",
-    "berufsorientierung",
-    "ausbildungsabbruch"
-  ],
+  "schlagwoerter": ["ausbildung", "ausbildungsplatz", "lehrstelle", "azubi", "berufswahl", "bewerbung ausbildung", "berufsorientierung", "ausbildungsabbruch"],
   "ursachen": [
     {
       "id": 7101,
@@ -20,12 +11,7 @@
       "alltag": "Betriebe bieten immer weniger Ausbildungsplätze an, und auf meine vielen Bewerbungen kommen Absagen",
       "quelle_url": "https://www.bibb.de/de/pressemitteilung_231959.php",
       "ebene": "bund",
-      "schlagwoerter": [
-        "absagen",
-        "keine lehrstelle",
-        "zu wenige ausbildungsplaetze",
-        "betriebe bilden nicht aus"
-      ]
+      "schlagwoerter": ["absagen", "keine lehrstelle", "zu wenige ausbildungsplaetze", "betriebe bilden nicht aus"]
     },
     {
       "id": 7102,
@@ -33,13 +19,7 @@
       "alltag": "Einen passenden Ausbildungsplatz gibt es nur weit weg, und ein Umzug ist mir zu teuer oder zu schwer",
       "quelle_url": "https://iab-forum.de/https-iab-forum-de-knapp-die-haelfte-der-ausbildungsinteressierten-jugendlichen-koennte-sich-einen-umzug-vorstellen/",
       "ebene": "land",
-      "schlagwoerter": [
-        "weit weg",
-        "umzug",
-        "pendeln",
-        "azubiwohnung",
-        "land ohne ausbildungsplaetze"
-      ]
+      "schlagwoerter": ["weit weg", "umzug", "pendeln", "azubiwohnung", "land ohne ausbildungsplaetze"]
     },
     {
       "id": 7103,
@@ -47,12 +27,7 @@
       "alltag": "In meinem Wunschberuf finde ich keinen Platz, obwohl in anderen Berufen noch Ausbildungsplätze frei sind",
       "quelle_url": "https://www.bibb.de/de/33214.php",
       "ebene": "bund",
-      "schlagwoerter": [
-        "wunschberuf",
-        "traumberuf",
-        "handwerk",
-        "unbesetzte lehrstellen"
-      ]
+      "schlagwoerter": ["wunschberuf", "traumberuf", "handwerk", "unbesetzte lehrstellen"]
     },
     {
       "id": 7104,
@@ -60,11 +35,7 @@
       "alltag": "Betriebe nehmen mich nicht, weil mein Schulabschluss nicht reicht",
       "quelle_url": "https://www.bibb.de/de/pressemitteilung_209794.php",
       "ebene": "land",
-      "schlagwoerter": [
-        "hauptschulabschluss",
-        "ohne abschluss",
-        "schulabschluss reicht nicht"
-      ]
+      "schlagwoerter": ["hauptschulabschluss", "ohne abschluss", "schulabschluss reicht nicht"]
     },
     {
       "id": 7105,
@@ -72,13 +43,7 @@
       "alltag": "Ich weiß nach der Schule nicht, was ich beruflich machen soll",
       "quelle_url": "https://iab-forum.de/berufsziele-junger-menschen-die-mehrheit-hat-einen-oder-mehrere-berufe-im-blick/",
       "ebene": "land",
-      "schlagwoerter": [
-        "berufswahl",
-        "orientierungslos",
-        "berufsberatung",
-        "praktikum",
-        "nach der schule"
-      ]
+      "schlagwoerter": ["berufswahl", "orientierungslos", "berufsberatung", "praktikum", "nach der schule"]
     },
     {
       "id": 7106,
@@ -87,23 +52,14 @@
       "gilt_fuer": "Wer bereits in einer Ausbildung ist oder sie abgebrochen hat",
       "quelle_url": "https://www.ueberaus.de/wws/vorzeitige-vertragsloesungen-in-der-dualen-berufsausbildung.php",
       "ebene": "bund",
-      "schlagwoerter": [
-        "ausbildungsabbruch",
-        "ausbildung abbrechen",
-        "chef",
-        "ueberstunden",
-        "lehre schmeissen"
-      ]
+      "schlagwoerter": ["ausbildungsabbruch", "ausbildung abbrechen", "chef", "ueberstunden", "lehre schmeissen"]
     }
   ],
   "symptome": [
     {
       "nr": 1,
       "alltag": "Ich bewerbe mich oft und bekomme trotzdem keinen Ausbildungsplatz",
-      "ursachen_ids": [
-        7101,
-        7103
-      ],
+      "ursachen_ids": [7101, 7103],
       "ki_entwurf": true
     }
   ],
