@@ -1204,7 +1204,10 @@ export function pruefeProgramm(k: Katalog, e: Pick<Erfassung, 'thema_id' | 'leit
     if (!fehlt.length && fehltOffen.length) f.push(`${was}: Ursachen gehören laut Leitfaden zusammen – auch ${fehltOffen.join(', ')} eintragen (ursachen_ids oder ursachen_offen wie die übrigen)`)
     if (m.buendel !== undefined) {
       const erlaubt = alle.flatMap((u) => buendelVon(e.leitfaden, u))
-      if (!erlaubt.includes(m.buendel))
+      const richtung = Object.values(e.leitfaden?.suchbegriffe ?? {}).some((r) => !Array.isArray(r) && Object.keys(r).includes(m.buendel!))
+      if (!erlaubt.includes(m.buendel) && richtung)
+        f.push(`${was}: „${m.buendel}“ ist eine Lösungsrichtung der Suchbegriffe, kein Bündel – jede Zusage einzeln ohne „buendel“ erfassen, mit eigenem Zitat`)
+      else if (!erlaubt.includes(m.buendel))
         f.push(`${was}: Bündel „${m.buendel}“ steht im Leitfaden nicht bei ihren Ursachen – im Protokoll unter „Neue Bündel“ melden; der Koordinator ergänzt den Leitfaden für alle Programme`)
       const vorher = buendelGesehen.get(m.buendel)
       if (vorher !== undefined) f.push(

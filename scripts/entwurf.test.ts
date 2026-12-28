@@ -728,6 +728,12 @@ describe('Leitfaden und Bündel', () => {
     const f = pruefeProgramm(k, e, p).join('\n')
     expect(f).toMatch(/Bündel „Vergütung“ schon bei Maßnahme 2/)
     expect(f).toMatch(/Bündel „Gehälter“ steht im Leitfaden nicht.*„Neue Bündel“/)
+    // Eine Lösungsrichtung als Bündel fasst verschiedene Zusagen zusammen – Fehler, keine Meldung an die Koordination.
+    p.massnahmen[p.massnahmen.length - 1].buendel = 'Fachkräfte gewinnen'
+    const e2 = { ...e, leitfaden: { ...e.leitfaden!, suchbegriffe: { '1702': { 'Fachkräfte gewinnen': ['fachkraft'] } } } }
+    const f2 = pruefeProgramm(k, e2, p).join('\n')
+    expect(f2).toMatch(/„Fachkräfte gewinnen“ ist eine Lösungsrichtung/)
+    expect(f2).not.toMatch(/„Neue Bündel“/)
     // Ungebündelt viele Maßnahmen an einer Ursache mit Bündelliste.
     const viele = { ...erfassung(), leitfaden: LEITFADEN }
     viele.programme[0].massnahmen = Array.from({ length: BUENDEL_OHNE + 1 }, (_, i) => ({ beschreibung: `Zusage ${i}`, ursachen_ids: [1702], zitat: `Zusage ${i}.`, seite: 13 }))
