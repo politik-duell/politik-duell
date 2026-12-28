@@ -19,7 +19,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 - [x] 1 Lücken messen – Abgleich von Hand; Stichprobe mit der Spiel-KI steht aus (Freigabe nötig)
 - [x] 2 Spiel: Rest besser auffangen (verwandte Themen, Haltungen 17, 22, 23, 36) – Deploy der Edge Function und Seed stehen aus (Freigabe nötig)
 - [ ] 3 Löcher in vorhandenen Themen
-- [ ] 4 Neue Themen
+- [ ] 4 Neue Themen – Themen 47–70 in allen Programmen erfasst (28. 12. 2026); Folgen über das Thema hinaus offen (`/nebenwirkungen-erfassen`)
 - [ ] 5 Neue Haltungen und Forderungen – Block 1 erledigt (Haltungen 38–52, 27. 12. 2026)
 - [ ] 6 Nachmessen
 
@@ -31,15 +31,16 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 | 27. 12. 2026 (Haltungen 17, 22, 23, 36, 38–52) | 156 von 311 (50 %) | 57 % | 41 % | 70 % | 80 % |
 | 28. 12. 2026 (Themen 47–59, 61, 62) | 233 von 311 (75 %) | 80 % | 73 % | 78 % | 80 % |
 | 28. 12. 2026 (Themen 47–66) | 258 von 311 (83 %) | 86 % | 85 % | 78 % | 80 % |
+| 28. 12. 2026 (Themen 47–70) | 276 von 311 (89 %) | 91 % | 92 % | 78 % | 80 % |
 
 **Grenzen der Messung:** Eingaben, Häufigkeit (1–3) und Zuordnung stammen von der KI (`docs/abdeckung/eingaben.json`); der Katalog war ihr beim Schreiben in Umrissen schon bekannt. Ob die Spiel-KI jede Eingabe wirklich so zuordnet, zeigt erst die Stichprobe mit `ki:testset`.
 
-### Lückenliste (Häufigkeit in Klammern)
+### Lückenliste (Stand 28. 12. 2026, 35 Eingaben ohne Ergebnis)
 
-- **Neue Themen:** Familie (10) · Verbraucherschutz (8) · Lärm und Luft (6) · Post und Bank (6) · Tiere und Landwirtschaft (6) · Natur und Wasser (5) · Demokratie und Medien (5) · Selbstständige (4) · Ganztag (4) · Müll (4) · Wohnungslosigkeit (3) · Überschuldung (3) · Geburtshilfe (3) · Datenschutz (3) · Justiz (2)
-- **Fehlende Ursachen in vorhandenen Themen:** Thema 2 (12) · Thema 5 (10) · Thema 1 (7) · Thema 4 (7) · Thema 26 (6) · Thema 7 (6) · Thema 40 (5) · Thema 15 (5) · Thema 42 (4) · Thema 38 (4) · Thema 6 (4) · Thema 46 (3) · Thema 41 (3) · Thema 11 (2) · Thema 28 (2) · Thema 10 (2) · Thema 14 (2) · Thema 12 (2) · Thema 3 (2) · Thema 30 (2) · Thema 9 (2) · Thema 21 (2) · Thema 24 (2) · Thema 37 (2) · Thema 39 (1) · Thema 20 (1) · Thema 31 (1) · Thema 25 (1) · Thema 43 (1) · Thema 32 (1) · Thema 29 (1)
-- **Fehlende Haltungen:** Böllerverbot (2) · Organspende als Problem geschildert (1) · Klimaziele (1) · Staat und Wirtschaft (1) · China (1) · Grundeinkommen (1) · Sonntagsöffnung (1) · Kopftuch (1) · Atomwaffen (1) · Gemeinsames-Lernen (1) · Chatkontrolle (1)
-- **Forderungen ohne Lösungsweg:** Thema 8 (3) · Thema 2 (2) · Thema 6 (2) · Demokratie und Medien (2) · Thema 33 (1) · Thema 40 (1) · Thema 30 (1) · Tiere und Landwirtschaft (1) · Müll (1)
+- **Ursache oder Thema fehlt:** Baulärm · digitale Hürden im Alter · Berufsorientierung · Ladesäulen · Balkonkraftwerk zur Miete · Anmeldung von Solaranlagen · volle Tierheime · Umgang im Jobcenter · Kreditablehnung durch Computer · Angst vor Krieg · Belastung durch Krisennachrichten
+- **Ursache da, aber in keinem Programm eine Maßnahme:** Paketzustellung · Brieflaufzeiten · Tierarztkosten · abgelehnter Pflegegrad · Videoüberwachung
+- **Fehlende Haltungen:** Klimaziele · Staat und Wirtschaft · Chatkontrolle · China · Grundeinkommen · Sonntagsöffnung · Kopftuch im Staatsdienst · US-Atomwaffen · gemeinsames Lernen · Böllerverbot · Organspende (als Problem geschildert)
+- **Forderungen ohne Lösungsweg:** Wohnungskonzerne enteignen · Grenzkontrollen · Social Media ab 16 · kostenloser Nahverkehr · Bahn in staatlicher Hand · Vier-Tage-Woche · Rauchverbot auf Spielplätzen · Verbot der Massentierhaltung
 
 ## Arbeitspakete (nacheinander, je Paket eigener Zweig und Pull Request)
 
