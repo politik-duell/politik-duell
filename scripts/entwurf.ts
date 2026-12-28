@@ -1185,7 +1185,7 @@ export function pruefeProgramm(k: Katalog, e: Pick<Erfassung, 'thema_id' | 'leit
     if (!m.beschreibung?.trim()) f.push(`${was}: beschreibung fehlt`)
     else if (m.beschreibung.length > 200) f.push(`${was}: beschreibung ist länger als 200 Zeichen (${m.beschreibung.length})`)
     // Die Beschreibung erscheint im Spiel; Zweifel an der Zuordnung gehören in ursachen_offen und den Kurzbericht.
-    if (/\((?:grenzfall|ohne nähere angabe|kein \S*bezug)/i.test(m.beschreibung ?? '')) f.push(`${was}: interne Notiz in der Beschreibung („(Grenzfall …)“) – streichen, Zweifel als ursachen_offen führen`)
+    if (/\((?:grenzfall|allgemein[,)]|zuordnung|ohne (?:nähere|konkrete|bezug)|[^)]*kein \S*bezug|bedingte zusage)|ohne bezug zu/i.test(m.beschreibung ?? '')) f.push(`${was}: interne Notiz in der Beschreibung („(Grenzfall …)“) – streichen, Zweifel als ursachen_offen führen`)
     if (!m.zitat?.trim()) f.push(`${was}: zitat fehlt`)
     else if (m.zitat.length > 800) f.push(`${was}: zitat ist länger als 800 Zeichen`)
     else if (m.beschreibung) {

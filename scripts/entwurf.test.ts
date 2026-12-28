@@ -795,6 +795,8 @@ describe('Leitfaden und Bündel', () => {
     }
     expect(mit('Mehr Busse einsetzen (Grenzfall: Zuordnung offen)')).toMatch(/interne Notiz/)
     expect(mit('Mehr Busse einsetzen (Grenzfall, kein Bahnbezug).')).toMatch(/interne Notiz/)
+    expect(mit('Mehr Busse einsetzen (allgemein, ohne Bezug zur Schule).')).toMatch(/interne Notiz/)
+    expect(mit('Mehr Busse einsetzen (Zuordnung offen).')).toMatch(/interne Notiz/)
     expect(mit('Mehr Busse einsetzen (Deutschlandtakt)')).not.toMatch(/interne Notiz/)
   })
 })
