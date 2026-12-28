@@ -785,6 +785,18 @@ describe('Leitfaden und Bündel', () => {
     expect(zitatHinweise({ beschreibung: 'x', ursachen_ids: [1701], zitat: '[…] mehr Kitaplätze schaffen.', seite: 1 })).toHaveLength(1)
     expect(zitatHinweise({ beschreibung: 'x', ursachen_ids: [1701], zitat: 'Wir schaffen mehr Kitaplätze.', seite: 1 })).toEqual([])
   })
+
+  it('interne Notizen in der Beschreibung sind Fehler, gewöhnliche Klammern nicht', () => {
+    const k = katalog()
+    const e = erfassung()
+    const mit = (beschreibung: string) => {
+      const p = e.programme.find((x) => x.massnahmen.length)!
+      return pruefeProgramm(k, e, { ...p, massnahmen: [{ ...p.massnahmen[0], beschreibung }] }).join()
+    }
+    expect(mit('Mehr Busse einsetzen (Grenzfall: Zuordnung offen)')).toMatch(/interne Notiz/)
+    expect(mit('Mehr Busse einsetzen (Grenzfall, kein Bahnbezug).')).toMatch(/interne Notiz/)
+    expect(mit('Mehr Busse einsetzen (Deutschlandtakt)')).not.toMatch(/interne Notiz/)
+  })
 })
 
 describe('Erfassungsauftrag', () => {
