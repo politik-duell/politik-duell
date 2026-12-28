@@ -15,47 +15,38 @@ export const Scene1IntroHook: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  // Snappy weighted ballot-card entrance (starts immediately on frame 0!)
+  // Calm, weighted ballot-card entrance (zero bounce!)
   const cardSpring = spring({
     frame,
-    fps,
-    config: SPRINGS.tactile,
-  });
-
-  const textSpring = spring({
-    frame: frame - 6,
     fps,
     config: SPRINGS.editorial,
   });
 
   // Crisp highlight sweep behind "wirksamere" right as the pen finishes stroke 2
-  const highlightScaleX = interpolate(frame, [44, 72], [0, 1], {
+  const highlightScaleX = interpolate(frame, [48, 82], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: EASE.out,
   });
 
-  // Confident upward handoff exit (f=112..152) as the 3D smartphone sweeps up from below
-  const exitProgress = interpolate(frame, [112, 152], [0, 1], {
+  // Generous 1.03s calm reading hold (f=68..130), then unhurried upward handoff as phone glides in
+  const exitProgress = interpolate(frame, [130, 174], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
-    easing: EASE.glide,
+    easing: EASE.cinema,
   });
 
+  // Instant thumb-stop poster frame at f=0 (already crisp & legible, zero blank first frame!)
   const cardOpacity =
-    interpolate(cardSpring, [0, 0.45], [0, 1], { extrapolateRight: 'clamp' }) *
+    interpolate(frame, [0, 8], [0.96, 1], {
+      extrapolateLeft: 'clamp',
+      extrapolateRight: 'clamp',
+    }) *
     (1 - exitProgress);
 
-  const cardY = (1 - cardSpring) * 44 - exitProgress * 190;
-  const cardRotate = (1 - cardSpring) * -2.6 - exitProgress * 2.2;
-  const cardScale = (0.94 + cardSpring * 0.06) * (1 - exitProgress * 0.045);
-
-  // Subtle quiet brand pill at top only while the 3D phone finishes sweeping in (f=145..238)
-  const phoneCueOpacity = interpolate(frame, [142, 168, 214, 236], [0, 1, 1, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-    easing: EASE.out,
-  });
+  const cardY = (1 - cardSpring) * 14 - exitProgress * 140;
+  const cardRotate = (1 - cardSpring) * -0.8 - exitProgress * 1.4;
+  const cardScale = (0.982 + cardSpring * 0.018) * (1 - exitProgress * 0.035);
 
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
@@ -164,23 +155,14 @@ export const Scene1IntroHook: React.FC = () => {
               <div style={{ flexShrink: 0 }}>
                 <BallotCross
                   frame={frame}
-                  startFrame={16}
+                  startFrame={10}
                   size={140}
                   variant="circle"
                   color={COLORS.kuliBlue}
                 />
               </div>
 
-              <div
-                style={{
-                  flex: 1,
-                  opacity: interpolate(textSpring, [0, 0.7], [0, 1], {
-                    extrapolateRight: 'clamp',
-                  }),
-                  translate: `0px ${(1 - textSpring) * 18}px`,
-                  transformOrigin: 'left bottom',
-                }}
-              >
+              <div style={{ flex: 1 }}>
                 <h1
                   style={{
                     margin: 0,
@@ -217,47 +199,6 @@ export const Scene1IntroHook: React.FC = () => {
               </div>
             </div>
           </div>
-        </div>
-      )}
-
-      {/* Minimalist subtle brand pill while 3D smartphone glides in (zero filler clutter) */}
-      {phoneCueOpacity > 0.001 && (
-        <div
-          style={{
-            position: 'absolute',
-            top: 146,
-            left: 78,
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: 12,
-            padding: '10px 22px',
-            borderRadius: 999,
-            backgroundColor: COLORS.card,
-            border: `2px solid ${COLORS.ink}`,
-            boxShadow: '0 8px 24px rgba(26, 34, 51, 0.08)',
-            opacity: phoneCueOpacity,
-          }}
-        >
-          <span
-            style={{
-              width: 11,
-              height: 11,
-              borderRadius: 999,
-              backgroundColor: COLORS.blue,
-              display: 'inline-block',
-            }}
-          />
-          <span
-            style={{
-              fontFamily: FONTS.headline,
-              fontSize: 28,
-              fontWeight: 800,
-              letterSpacing: '-0.02em',
-              color: COLORS.ink,
-            }}
-          >
-            Politik-Duell
-          </span>
         </div>
       )}
     </AbsoluteFill>

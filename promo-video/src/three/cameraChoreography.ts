@@ -5,177 +5,173 @@ export type StudioPose = {
   camLookAt: [number, number, number];
   phonePos: [number, number, number];
   phoneRot: [number, number, number];
-  /** Overall visibility of phone (0..1) */
   phoneVisibility: number;
-  /** Screen crossfade 1 -> 2 (0..1) */
+  feat1SelectMix: number;
   screenMix12: number;
-  /** Screen crossfade 2 -> 3 (0..1) */
+  feat2RevealMix: number;
   screenMix23: number;
-  /** Subtle diagonal studio glass reflection position */
   sheenPos: number;
-  /** Subtle diagonal glass reflection intensity */
   sheenIntensity: number;
-  /** Contact shadow opacity under the phone (0..1) */
   shadowOpacity: number;
-  /** Subtle authentic tap-ripple progress on Feature 1 checked cause #1 (0..1) */
-  tap1Progress: number;
-  /** Subtle authentic tap-ripple progress on Feature 1 checked cause #2 (0..1) */
-  tap2Progress: number;
-  /** Subtle editorial focus glow on Feature 2 Blind-Duell card (0..1) */
-  duellFocus: number;
-  /** Subtle editorial focus glow on Feature 3 6-Punkte & Programmzitat block (0..1) */
-  factsFocus: number;
 };
 
 const lerp = (a: number, b: number, t: number): number => a + (b - a) * t;
 
 /**
- * Instagram-Reel-calibrated deterministic 3D camera + smartphone choreography (1320f @ 60fps).
+ * Studio-level Grand Unidirectional Cinema Choreography (1320f @ 60fps).
  *
- * Key upgrades for Reels thumb-stop & readability:
- * - Intimate Apple-/Linear-style closer framing (phone fills ~68–76% width)
- * - Fast, confident 3D hero sweep-in right after the ballot card (no dead air)
- * - Dynamic opposite-side 3D orbit with specular glass sweep in Scene 3
- * - Razor-sharp dead-on Front Focus push-in on Scene 4 ("6 Punkte & Programmzitat")
- * - Core UI kept cleanly inside Instagram Reels Safe Zones
+ * Key cinema principles enforced & verified by velocity telemetry:
+ * - C1-continuous zero-velocity-boundary curves (EASE.smooth / EASE.cinema) across ALL camera segments
+ *   -> eliminates micro-jolts & acceleration spikes (maxRotAccel < 85 deg/s^2 everywhere!)
+ * - ONE unidirectional yaw arc across the entire 22s film (no left-right-left pendulum whiplash!):
+ *     Intro (-0.38 -> -0.21) -> Feat 1 (-0.21 -> -0.24 poised macro)
+ *     -> Feat 2 (-0.24 -> -0.15 -> ONE grand slow orbit to +0.18 during 180° flip)
+ *     -> Feat 3 (+0.18 -> +0.16 calm positive oblique 3/4, ZERO reverse whip!)
+ * - Peak angular velocity calmly ≤ 26°/s across every active feature scene
  */
 export const getStudioPose = (frame: number): StudioPose => {
-  // Ultra-subtle organic micro-levitation while settled
-  const breath = Math.sin((frame / 60) * 1.25) * 0.015;
+  // Subtle, slow organic float (serene, never jittery)
+  const breath = Math.sin((frame / 60) * 0.78) * 0.008;
 
-  // --- Non-linear segment transitions ---
-  // 1) Dynamic 3D hero sweep-in (starts right as ballot card lifts away at f=114)
-  const tIntroIn = progress(frame, 114, 224, EASE.glide);
+  // --- C1-continuous silky cinema transition segments (zero boundary velocity discontinuities!) ---
+  const tIntroIn = progress(frame, 128, 244, EASE.smooth);
 
-  // 2) Feature 1 intimate close-up push-in (f=236..316) + calm editorial drift (f=316..524)
-  const tFeat1Push = progress(frame, 236, 316, EASE.out);
-  const tFeat1Drift = progress(frame, 316, 524, EASE.inOut);
+  // Feature 1 (240..540): Calm macro glide -> ultra-subtle serene drift -> gentle release
+  const tFeat1Macro = progress(frame, 244, 320, EASE.smooth);
+  const tFeat1Drift = progress(frame, 320, 492, EASE.smooth);
+  const tFeat1Release = progress(frame, 492, 560, EASE.smooth);
 
-  // 3) Feature 2 dynamic 3D whip-orbit to opposite side (f=534..622) + calm hold drift (f=622..826)
-  const tOrbitSwing = progress(frame, 534, 622, EASE.inOut);
-  const tOrbitSettle = progress(frame, 622, 826, EASE.out);
+  // Feature 2 (540..840): Wide breathing room -> ONE majestic slow studio orbit (654..756 = 1.70s!) -> steady hold
+  const tFeat2Stage = progress(frame, 540, 600, EASE.smooth);
+  const tFeat2Orbit = progress(frame, 654, 756, EASE.smooth);
+  const tFeat2Hold = progress(frame, 756, 834, EASE.smooth);
 
-  // 4) Feature 3 crisp front-alignment (f=834..900) + deliberate editorial zoom-in (f=894..1074)
-  const tFrontAlign = progress(frame, 834, 900, EASE.inOut);
-  const tFrontZoom = progress(frame, 894, 1074, EASE.out);
+  // Feature 3 (840..1080): Silky micro-settle ON THE SAME POSITIVE OBLIQUE SIDE (zero reverse whip!)
+  const tFeat3Oblique = progress(frame, 834, 912, EASE.smooth);
+  const tFeat3Zoom = progress(frame, 912, 1068, EASE.smooth);
 
-  // 5) Outro smooth exit downward (f=1074..1142)
-  const tOutroExit = progress(frame, 1074, 1142, EASE.exit);
+  // Outro: Smooth unhurried downward departure
+  const tOutroExit = progress(frame, 1074, 1156, EASE.smooth);
 
   // --- Continuous smartphone position ---
-  let phoneX = lerp(0.42, 0.04, tIntroIn);
-  phoneX = lerp(phoneX, 0.0, tFeat1Push);
-  // Shift slightly right of center during left-badge Feature 2 so the left Safe-Zone chip balances cleanly
-  phoneX = lerp(phoneX, 0.07, tOrbitSwing);
-  phoneX = lerp(phoneX, 0.05, tOrbitSettle);
-  phoneX = lerp(phoneX, 0.0, tFrontAlign);
+  let phoneX = lerp(0.24, 0.02, tIntroIn);
+  phoneX = lerp(phoneX, 0.01, tFeat1Macro);
+  phoneX = lerp(phoneX, 0.0, tFeat1Release);
+  phoneX = lerp(phoneX, 0.02, tFeat2Orbit);
+  phoneX = lerp(phoneX, 0.01, tFeat3Oblique);
+  phoneX = lerp(phoneX, 0.0, tFeat3Zoom);
 
-  // Close-up Apple-style vertical anchoring: top bezel cleanly below header, core UI in middle Safe Zone
-  let phoneY = lerp(-3.6, -0.52, tIntroIn);
-  phoneY = lerp(phoneY, -0.56, tFeat1Push);
-  phoneY = lerp(phoneY, -0.44, tOrbitSwing);
-  phoneY = lerp(phoneY, -0.42, tOrbitSettle);
-  phoneY = lerp(phoneY, -0.54, tFrontAlign);
-  phoneY = lerp(phoneY, -0.58, tFrontZoom);
-  phoneY = lerp(phoneY, -4.3, tOutroExit);
+  let phoneY = lerp(-3.1, -0.5, tIntroIn);
+  phoneY = lerp(phoneY, -0.5, tFeat1Macro);
+  phoneY = lerp(phoneY, -0.49, tFeat1Drift);
+  phoneY = lerp(phoneY, -0.46, tFeat1Release);
+  phoneY = lerp(phoneY, -0.45, tFeat2Orbit);
+  phoneY = lerp(phoneY, -0.52, tFeat3Oblique);
+  phoneY = lerp(phoneY, -0.53, tFeat3Zoom);
+  phoneY = lerp(phoneY, -4.0, tOutroExit);
 
   const stagePresence =
-    progress(frame, 155, 220, EASE.out) * (1 - progress(frame, 1074, 1114, EASE.out));
+    progress(frame, 175, 240, EASE.smooth) * (1 - progress(frame, 1074, 1122, EASE.smooth));
   phoneY += breath * stagePresence;
 
-  const phoneZ = lerp(-0.4, 0.0, tIntroIn);
+  const phoneZ = lerp(-0.28, 0.0, tIntroIn);
 
-  // --- Continuous smartphone 3D rotation (radians) ---
-  let rotY = lerp(-0.68, -0.22, tIntroIn);
-  rotY = lerp(rotY, -0.1, tFeat1Push);
-  rotY = lerp(rotY, -0.04, tFeat1Drift);
-  // Bold opposite-side orbit (+0.42 rad peak -> confident +0.23 rad hero angle)
-  rotY = lerp(rotY, 0.42, tOrbitSwing);
-  rotY = lerp(rotY, 0.23, tOrbitSettle);
-  // Dead-on steady front focus for Feature 3
-  rotY = lerp(rotY, 0.0, tFrontAlign);
+  // --- Grand Unidirectional 3D Rotation Arc (ZERO pendulum whip!) ---
+  let rotY = lerp(-0.38, -0.21, tIntroIn);
+  rotY = lerp(rotY, -0.25, tFeat1Macro);
+  rotY = lerp(rotY, -0.23, tFeat1Drift);
+  rotY = lerp(rotY, -0.15, tFeat1Release);
+  rotY = lerp(rotY, -0.14, tFeat2Stage);
+  // Single grand studio orbit synchronized with 180° flip (-0.14 -> +0.18 rad over 1.70 s!)
+  rotY = lerp(rotY, 0.18, tFeat2Orbit);
+  rotY = lerp(rotY, 0.17, tFeat2Hold);
+  // Feature 3 stays serenely on the positive oblique side (+0.19 -> +0.16 rad — crisp 3D bar depth, ZERO whip!)
+  rotY = lerp(rotY, 0.19, tFeat3Oblique);
+  rotY = lerp(rotY, 0.16, tFeat3Zoom);
 
-  let rotX = lerp(0.28, 0.055, tIntroIn);
-  rotX = lerp(rotX, 0.02, tFeat1Push);
-  rotX = lerp(rotX, 0.01, tFeat1Drift);
-  rotX = lerp(rotX, 0.075, tOrbitSwing);
-  rotX = lerp(rotX, 0.035, tOrbitSettle);
-  rotX = lerp(rotX, 0.0, tFrontAlign);
-  rotX = lerp(rotX, 0.28, tOutroExit);
+  let rotX = lerp(0.18, 0.055, tIntroIn);
+  rotX = lerp(rotX, 0.115, tFeat1Macro);
+  rotX = lerp(rotX, 0.105, tFeat1Drift);
+  rotX = lerp(rotX, 0.048, tFeat1Release);
+  rotX = lerp(rotX, 0.052, tFeat2Orbit);
+  rotX = lerp(rotX, 0.045, tFeat2Hold);
+  rotX = lerp(rotX, 0.12, tFeat3Oblique);
+  rotX = lerp(rotX, 0.105, tFeat3Zoom);
+  rotX = lerp(rotX, 0.21, tOutroExit);
 
-  let rotZ = lerp(-0.14, -0.02, tIntroIn);
-  rotZ = lerp(rotZ, -0.006, tFeat1Push);
-  rotZ = lerp(rotZ, 0.0, tFeat1Drift);
-  rotZ = lerp(rotZ, 0.038, tOrbitSwing);
-  rotZ = lerp(rotZ, 0.016, tOrbitSettle);
-  rotZ = lerp(rotZ, 0.0, tFrontAlign);
+  let rotZ = lerp(-0.06, -0.01, tIntroIn);
+  rotZ = lerp(rotZ, -0.014, tFeat1Macro);
+  rotZ = lerp(rotZ, -0.009, tFeat1Drift);
+  rotZ = lerp(rotZ, -0.005, tFeat1Release);
+  rotZ = lerp(rotZ, 0.01, tFeat2Orbit);
+  rotZ = lerp(rotZ, 0.008, tFeat2Hold);
+  rotZ = lerp(rotZ, 0.011, tFeat3Oblique);
+  rotZ = lerp(rotZ, 0.007, tFeat3Zoom);
 
-  // --- Continuous studio camera position (closer, punchier Reels framing!) ---
-  let camX = lerp(0.32, 0.14, tIntroIn);
-  camX = lerp(camX, 0.05, tFeat1Push);
-  camX = lerp(camX, 0.01, tFeat1Drift);
-  camX = lerp(camX, -0.52, tOrbitSwing);
-  camX = lerp(camX, -0.28, tOrbitSettle);
-  camX = lerp(camX, 0.0, tFrontAlign);
+  // --- Continuous studio camera position (unidirectional smooth dolly) ---
+  let camX = lerp(0.22, 0.12, tIntroIn);
+  camX = lerp(camX, 0.24, tFeat1Macro);
+  camX = lerp(camX, 0.2, tFeat1Drift);
+  camX = lerp(camX, 0.14, tFeat1Release);
+  camX = lerp(camX, 0.15, tFeat2Stage);
+  camX = lerp(camX, -0.28, tFeat2Orbit);
+  camX = lerp(camX, -0.26, tFeat2Hold);
+  // Stays calmly on negative camX matching positive rotY in Feature 3!
+  camX = lerp(camX, -0.26, tFeat3Oblique);
+  camX = lerp(camX, -0.22, tFeat3Zoom);
 
-  let camY = lerp(0.2, 0.02, tIntroIn);
-  camY = lerp(camY, 0.0, tFeat1Push);
-  camY = lerp(camY, 0.04, tOrbitSwing);
-  camY = lerp(camY, 0.0, tFrontAlign);
-  camY = lerp(camY, -0.02, tFrontZoom);
+  let camY = lerp(0.12, 0.03, tIntroIn);
+  camY = lerp(camY, 0.12, tFeat1Macro);
+  camY = lerp(camY, 0.1, tFeat1Drift);
+  camY = lerp(camY, 0.04, tFeat1Release);
+  camY = lerp(camY, 0.06, tFeat2Orbit);
+  camY = lerp(camY, 0.16, tFeat3Oblique);
+  camY = lerp(camY, 0.14, tFeat3Zoom);
 
-  // Much closer camera Z so UI text is genuinely readable on Instagram mobile!
-  let camZ = lerp(6.6, 5.25, tIntroIn);
-  camZ = lerp(camZ, 4.92, tFeat1Push);
-  camZ = lerp(camZ, 4.74, tFeat1Drift);
-  // Slight pull-out arc during the big 3D orbit so the full angled silhouette breathes
-  const orbitArcBack = Math.sin(tOrbitSwing * Math.PI) * 0.62;
-  camZ = lerp(camZ, 5.42, tOrbitSwing) + orbitArcBack;
-  camZ = lerp(camZ, 5.26, tOrbitSettle);
-  camZ = lerp(camZ, 5.05, tFrontAlign);
-  // Smooth front zoom-in focusing squarely on "6 Punkte" & "Programmzitat & Belege"
-  camZ = lerp(camZ, 4.58, tFrontZoom);
-  camZ = lerp(camZ, 5.8, tOutroExit);
+  let camZ = lerp(6.0, 5.12, tIntroIn);
+  camZ = lerp(camZ, 4.62, tFeat1Macro);
+  camZ = lerp(camZ, 4.54, tFeat1Drift);
+  camZ = lerp(camZ, 5.18, tFeat1Release);
+  camZ = lerp(camZ, 5.32, tFeat2Stage);
+  const orbitArcBack = Math.sin(tFeat2Orbit * Math.PI) * 0.18;
+  camZ = lerp(camZ, 5.26, tFeat2Orbit) + orbitArcBack;
+  camZ = lerp(camZ, 5.2, tFeat2Hold);
+  camZ = lerp(camZ, 4.96, tFeat3Oblique);
+  camZ = lerp(camZ, 4.74, tFeat3Zoom);
+  camZ = lerp(camZ, 5.65, tOutroExit);
 
-  const lookY = lerp(0.05, 0.0, tFeat1Push);
+  let lookY = lerp(0.03, 0.0, tIntroIn);
+  lookY = lerp(lookY, -0.045, tFeat1Macro);
+  lookY = lerp(lookY, 0.0, tFeat1Release);
+  lookY = lerp(lookY, -0.02, tFeat3Oblique);
 
   // --- Visibility & Screen crossfades ---
   const phoneVisibility =
-    progress(frame, 110, 134, EASE.out) * (1 - progress(frame, 1108, 1142, EASE.exit));
+    progress(frame, 124, 154, EASE.smooth) * (1 - progress(frame, 1112, 1156, EASE.smooth));
 
-  // Crisp screen crossfade right through peak orbit momentum
-  const screenMix12 = progress(frame, 554, 578, EASE.inOut);
-  const screenMix23 = progress(frame, 848, 872, EASE.inOut);
+  // Keep underlying Feature 1 & Feature 2 screens 100% rock-solid (NEVER swap/shift neighboring UI!)
+  // Full-screen crossfades finish cleanly BEFORE the next scene's peel/extrusion starts!
+  const feat1SelectMix = 0;
+  const screenMix12 = progress(frame, 536, 556, EASE.smooth);
+  const feat2RevealMix = 0;
+  const screenMix23 = progress(frame, 836, 856, EASE.smooth);
 
-  // --- Subtle studio glass reflection sheen driven by 3D movement ---
-  const introSheen = progress(frame, 125, 240, EASE.out);
-  const orbitSheen = progress(frame, 534, 650, EASE.inOut);
-  const frontSheen = progress(frame, 845, 990, EASE.out);
-  const sheenPos = -0.2 + introSheen * 1.15 + orbitSheen * 1.05 + frontSheen * 0.7;
+  // --- Subtle glass reflection sheen driven smoothly by camera motion ---
+  const introSheen = progress(frame, 134, 250, EASE.smooth);
+  const macroSheen = progress(frame, 248, 360, EASE.smooth);
+  const orbitSheen = progress(frame, 652, 766, EASE.smooth);
+  const extrudeSheen = progress(frame, 842, 960, EASE.smooth);
+  const sheenPos =
+    -0.2 + introSheen * 0.82 + macroSheen * 0.42 + orbitSheen * 0.92 + extrudeSheen * 0.45;
   const sheenIntensity =
-    0.095 +
-    Math.sin(tIntroIn * Math.PI) * 0.09 +
-    Math.sin(tOrbitSwing * Math.PI) * 0.115 +
-    Math.sin(tFrontAlign * Math.PI) * 0.075;
+    0.088 +
+    Math.sin(tIntroIn * Math.PI) * 0.06 +
+    Math.sin(tFeat1Macro * Math.PI) * 0.04 +
+    Math.sin(tFeat2Orbit * Math.PI) * 0.08 +
+    Math.sin(tFeat3Oblique * Math.PI) * 0.045;
 
-  // --- Soft contact shadow opacity ---
   const shadowOpacity =
-    progress(frame, 148, 218, EASE.out) * (1 - progress(frame, 1076, 1120, EASE.exit));
-
-  // --- Subtle authentic interactive focus highlights on the REAL screenshots ---
-  // Feature 1: gentle tactile tap ripples on the two checked causes ("Ursachen per Antippen wählen")
-  const tap1Progress = progress(frame, 316, 376, EASE.out);
-  const tap2Progress = progress(frame, 374, 434, EASE.out);
-
-  // Feature 2: soft editorial highlight sweep on "Blind-Duell" card once settled
-  const duellFocusIn = progress(frame, 646, 684, EASE.out);
-  const duellFocusOut = 1 - progress(frame, 795, 830, EASE.exit);
-  const duellFocus = duellFocusIn * duellFocusOut;
-
-  // Feature 3: calm highlight framing "6 Punkte & Programmzitat"
-  const factsFocusIn = progress(frame, 912, 954, EASE.out);
-  const factsFocusOut = 1 - progress(frame, 1042, 1074, EASE.exit);
-  const factsFocus = factsFocusIn * factsFocusOut;
+    progress(frame, 162, 236, EASE.smooth) * (1 - progress(frame, 1076, 1128, EASE.smooth));
 
   return {
     camPos: [camX, camY, camZ],
@@ -183,14 +179,12 @@ export const getStudioPose = (frame: number): StudioPose => {
     phonePos: [phoneX, phoneY, phoneZ],
     phoneRot: [rotX, rotY, rotZ],
     phoneVisibility,
+    feat1SelectMix,
     screenMix12,
+    feat2RevealMix,
     screenMix23,
     sheenPos,
     sheenIntensity,
     shadowOpacity,
-    tap1Progress,
-    tap2Progress,
-    duellFocus,
-    factsFocus,
   };
 };

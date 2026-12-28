@@ -38,32 +38,32 @@ export const LAYOUT = {
 } as const;
 
 /**
- * Calibrated spring presets following emil-design-eng & editorial restraint:
- * confident deceleration, zero cartoon jitter, responsive settle.
+ * Critically damped studio-grade spring presets (heavy ballot cardstock physics):
+ * weighted mass, zero nervous bounce or plastic jitter, serene settle.
  */
 export const SPRINGS = {
-  /** Calm, authoritative entrance for headlines and ballot cards */
+  /** Calm, authoritative entrance for headlines and ballot cards (zero overshoot) */
   editorial: {
-    damping: 26,
-    stiffness: 170,
-    mass: 0.95,
+    damping: 34,
+    stiffness: 130,
+    mass: 1.05,
   },
-  /** Crisp, tactile pop for badges, pills and foreground accents */
+  /** Weighted tactile cardstock lift & press return (solid, unhurried) */
   tactile: {
-    damping: 22,
-    stiffness: 220,
-    mass: 0.85,
-  },
-  /** Smooth weighted settle for hero logo & CTA lockup */
-  hero: {
-    damping: 28,
+    damping: 30,
     stiffness: 150,
     mass: 1.05,
   },
-  /** Gentle, unhurried settle for 3D camera / floating UI elements */
+  /** Smooth weighted settle for hero logo & CTA lockup */
+  hero: {
+    damping: 36,
+    stiffness: 115,
+    mass: 1.15,
+  },
+  /** Architectural zero-bounce extrusion & floating 3D elements */
   float: {
-    damping: 32,
-    stiffness: 120,
-    mass: 1.1,
+    damping: 36,
+    stiffness: 110,
+    mass: 1.2,
   },
 } as const;

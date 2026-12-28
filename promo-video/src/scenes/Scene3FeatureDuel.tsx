@@ -1,41 +1,36 @@
 import React from 'react';
-import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, interpolate, useCurrentFrame } from 'remotion';
 import { BallotCross } from '../components/BallotCross';
 import { EditorialHeader } from '../components/EditorialHeader';
 import { FONTS } from '../design/fonts';
 import { EASE } from '../design/motion';
 import { SCENES } from '../design/timeline';
-import { COLORS, SPRINGS } from '../design/tokens';
+import { COLORS } from '../design/tokens';
 
 /**
- * Scene 3 (9–14 s | Frames 540–840) — Feature 2 (screen-2-duell.png)
- * Dynamic 3D orbit to the opposite side + Editorial Header +
- * subtle animated Kuli-Kreuz foreground chip positioned strictly inside
- * Instagram Reels Safe Zones (left side, well above bottom caption bar).
+ * Scene 3 (9–14 s | Frames 540–840) — Feature 2 (screen-2-blind-duell.png)
+ * Dynamic 3D orbit & synchronized 180° card flip + quiet Kuli-Kreuz decoration fade-in.
  */
 export const Scene3FeatureDuel: React.FC = () => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
   const duration = SCENES.feature2.durationInFrames;
 
-  // Enters right after the 3D orbit swings into position
-  const badgeSpring = spring({
-    frame: frame - 64,
-    fps,
-    config: SPRINGS.tactile,
+  // Enters smoothly right as the blind cards peel open (f=40..66 = global f=580..606, during blind phase!)
+  const badgeIn = interpolate(frame, [40, 66], [0, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+    easing: EASE.smooth,
   });
 
-  const exitProgress = interpolate(frame, [duration - 22, duration - 3], [0, 1], {
+  const exitProgress = interpolate(frame, [duration - 26, duration - 4], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: EASE.exit,
   });
 
-  const badgeOpacity =
-    interpolate(badgeSpring, [0, 0.6], [0, 1], { extrapolateRight: 'clamp' }) *
-    (1 - exitProgress);
-  const badgeX = (1 - badgeSpring) * -28 - exitProgress * 18;
-  const badgeScale = (0.93 + badgeSpring * 0.07) * (1 - exitProgress * 0.03);
+  const badgeOpacity = badgeIn * (1 - exitProgress);
+  const badgeY = (1 - badgeIn) * 8 + exitProgress * 8;
+  const badgeScale = 0.985 + badgeIn * 0.015;
 
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
@@ -50,42 +45,42 @@ export const Scene3FeatureDuel: React.FC = () => {
         enterDelay={8}
       />
 
-      {/* Instagram-Safe-Zone foreground animated Kuli-Kreuz chip (mid-left depth layer) */}
+      {/* Compact Instagram-Safe-Zone Kuli-Kreuz stamp (bottom >= 325px matching Outro, 100% opaque white card!) */}
       <div
         style={{
           position: 'absolute',
-          left: 64,
-          bottom: 430, // Strictly clears Reels bottom caption & right action rail!
+          left: 68,
+          bottom: 325,
           display: 'flex',
           alignItems: 'center',
-          gap: 18,
-          padding: '18px 26px 18px 20px',
-          borderRadius: 24,
-          backgroundColor: 'rgba(255, 255, 255, 0.96)',
+          gap: 14,
+          padding: '11px 20px 11px 15px',
+          borderRadius: 20,
+          backgroundColor: COLORS.card,
           border: `3px solid ${COLORS.ink}`,
           boxShadow:
-            '0 18px 44px rgba(26, 34, 51, 0.16), 0 4px 12px rgba(26, 34, 51, 0.07)',
+            '0 18px 40px rgba(26, 34, 51, 0.14), 0 4px 10px rgba(26, 34, 51, 0.06)',
           opacity: badgeOpacity,
-          translate: `${badgeX}px 0px`,
+          translate: `0px ${badgeY}px`,
           scale: `${badgeScale}`,
-          rotate: '-2deg',
-          transformOrigin: 'left center',
+          rotate: '-1.0deg',
+          transformOrigin: 'left bottom',
         }}
       >
         <BallotCross
           frame={frame}
-          startFrame={86}
-          size={68}
+          startFrame={50}
+          size={46}
           variant="circle"
           color={COLORS.kuliBlue}
         />
 
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
             <span
               style={{
-                width: 9,
-                height: 9,
+                width: 8,
+                height: 8,
                 borderRadius: 999,
                 backgroundColor: COLORS.green,
                 display: 'inline-block',
@@ -94,7 +89,7 @@ export const Scene3FeatureDuel: React.FC = () => {
             <span
               style={{
                 fontFamily: FONTS.body,
-                fontSize: 20,
+                fontSize: 18,
                 fontWeight: 700,
                 letterSpacing: '0.055em',
                 textTransform: 'uppercase',
@@ -107,7 +102,7 @@ export const Scene3FeatureDuel: React.FC = () => {
           <span
             style={{
               fontFamily: FONTS.headline,
-              fontSize: 30,
+              fontSize: 26,
               fontWeight: 800,
               letterSpacing: '-0.022em',
               color: COLORS.ink,

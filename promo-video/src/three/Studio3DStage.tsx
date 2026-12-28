@@ -1,4 +1,4 @@
-import React, { Suspense, useEffect, useMemo } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import * as THREE from 'three';
 import { useThree } from '@react-three/fiber';
 import { Environment, Lightformer } from '@react-three/drei';
@@ -73,31 +73,31 @@ const EditorialContactShadow: React.FC<{ pose: StudioPose }> = ({ pose }) => {
 
   return (
     <group>
-      {/* Ground contact shadow under bottom edge */}
+      {/* Ground contact shadow under bottom edge — deeper multi-layer studio anchor */}
       <mesh
         position={[shadowX, -1.72, -0.05]}
         rotation={[-Math.PI / 2, 0, 0]}
-        scale={[1.52 * rotStretch, 0.72, 1]}
+        scale={[1.65 * rotStretch, 0.82, 1]}
       >
         <planeGeometry args={[1, 1]} />
         <meshBasicMaterial
           map={shadowTexture}
           transparent
-          opacity={pose.shadowOpacity * 0.82}
+          opacity={pose.shadowOpacity * 0.94}
           depthWrite={false}
         />
       </mesh>
 
-      {/* Ultra-soft backdrop ambient occlusion halo behind chassis */}
+      {/* Soft studio backdrop ambient occlusion halo behind smartphone silhouette */}
       <mesh
-        position={[pose.phonePos[0] - pose.phoneRot[1] * 0.18, pose.phonePos[1] - 0.06, -0.42]}
-        scale={[1.72, 2.88, 1]}
+        position={[pose.phonePos[0] - pose.phoneRot[1] * 0.22, pose.phonePos[1] - 0.08, -0.44]}
+        scale={[1.82, 2.98, 1]}
       >
         <planeGeometry args={[1, 1]} />
         <meshBasicMaterial
           map={shadowTexture}
           transparent
-          opacity={pose.shadowOpacity * 0.42}
+          opacity={pose.shadowOpacity * 0.56}
           depthWrite={false}
         />
       </mesh>
@@ -130,64 +130,60 @@ export const Studio3DStage: React.FC = () => {
     >
       <DeterministicCamera camPos={pose.camPos} camLookAt={pose.camLookAt} />
 
-      {/* Bright Editorial Daylight Studio Lighting (no dark mode!) */}
-      <hemisphereLight args={['#ffffff', '#dce4f0', 1.45]} />
-      <directionalLight position={[3.6, 4.8, 5.2]} intensity={1.75} color="#fffdf9" />
-      <directionalLight position={[-4.4, 2.2, 3.4]} intensity={0.95} color="#e4ebfb" />
-      <directionalLight position={[0.4, 3.4, -4.5]} intensity={1.15} color="#ffffff" />
+      {/* Bright Editorial Daylight Studio Lighting (calibrated for sculpted bevels & softbox rim reflections) */}
+      <hemisphereLight args={['#ffffff', '#d8e1ef', 1.4]} />
+      <directionalLight position={[3.8, 5.2, 5.4]} intensity={2.05} color="#fffcf7" />
+      <directionalLight position={[-4.6, 2.4, 3.6]} intensity={1.08} color="#dfe8fb" />
+      <directionalLight position={[0.4, 3.6, -4.6]} intensity={1.35} color="#ffffff" />
 
-      {/* Procedural daylight softbox environment for authentic glass & titanium reflections */}
+      {/* High-contrast daylight studio softbox rig for crisp glass specular & brushed titanium chamfers */}
       <Environment resolution={256} frames={1}>
         <Lightformer
           form="rect"
-          intensity={2.4}
+          intensity={3.0}
           color="#ffffff"
-          scale={[6, 2.5, 1]}
-          position={[0, 4.5, 2]}
-          rotation={[Math.PI / 2.6, 0, 0]}
+          scale={[6.5, 2.6, 1]}
+          position={[0.4, 4.6, 2.2]}
+          rotation={[Math.PI / 2.5, 0, 0]}
+        />
+        <Lightformer
+          form="rect"
+          intensity={2.4}
+          color="#f7faff"
+          scale={[1.5, 7.2, 1]}
+          position={[-4.4, 1.2, 2.4]}
+          rotation={[0, Math.PI / 3.1, 0]}
         />
         <Lightformer
           form="rect"
           intensity={1.9}
-          color="#f7faff"
-          scale={[1.8, 6.5, 1]}
-          position={[-4.5, 1.0, 2.5]}
-          rotation={[0, Math.PI / 3.2, 0]}
-        />
-        <Lightformer
-          form="rect"
-          intensity={1.4}
           color="#e4ebfb"
-          scale={[2.2, 5.5, 1]}
-          position={[4.5, 0.5, 2.2]}
-          rotation={[0, -Math.PI / 3.0, 0]}
+          scale={[2.0, 6.2, 1]}
+          position={[4.6, 0.8, 2.4]}
+          rotation={[0, -Math.PI / 2.9, 0]}
         />
         <Lightformer
           form="ring"
-          intensity={0.9}
+          intensity={1.15}
           color="#ffffff"
-          scale={[4, 4, 1]}
-          position={[0, 0, -4.5]}
+          scale={[4.2, 4.2, 1]}
+          position={[0, 0.2, -4.6]}
         />
       </Environment>
 
       <EditorialContactShadow pose={pose} />
 
-      <Suspense fallback={null}>
-        <SmartphoneModel
-          position={pose.phonePos}
-          rotation={pose.phoneRot}
-          visibility={pose.phoneVisibility}
-          screenMix12={pose.screenMix12}
-          screenMix23={pose.screenMix23}
-          sheenPos={pose.sheenPos}
-          sheenIntensity={pose.sheenIntensity}
-          tap1Progress={pose.tap1Progress}
-          tap2Progress={pose.tap2Progress}
-          duellFocus={pose.duellFocus}
-          factsFocus={pose.factsFocus}
-        />
-      </Suspense>
+      <SmartphoneModel
+        position={pose.phonePos}
+        rotation={pose.phoneRot}
+        visibility={pose.phoneVisibility}
+        feat1SelectMix={pose.feat1SelectMix}
+        screenMix12={pose.screenMix12}
+        feat2RevealMix={pose.feat2RevealMix}
+        screenMix23={pose.screenMix23}
+        sheenPos={pose.sheenPos}
+        sheenIntensity={pose.sheenIntensity}
+      />
     </ThreeCanvas>
   );
 };

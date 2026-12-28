@@ -41,36 +41,31 @@ export const EditorialHeader: React.FC<EditorialHeaderProps> = ({
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const pillSpring = spring({
+  // Per choreograph Hard Rule #1: unified calm entrance (pill fades with lead, single gentle rise)
+  const titleSpring = spring({
     frame: frame - enterDelay,
     fps,
-    config: SPRINGS.tactile,
-  });
-
-  const titleSpring = spring({
-    frame: frame - (enterDelay + 4),
-    fps,
     config: SPRINGS.editorial,
   });
 
-  const subSpring = spring({
-    frame: frame - (enterDelay + 10),
-    fps,
-    config: SPRINGS.editorial,
+  const subOpacity = interpolate(frame, [enterDelay + 6, enterDelay + 28], [0, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+    easing: EASE.out,
   });
 
-  // Brisk exit 20 frames before handoff (faster than enter per emil-design-eng)
-  const exitStart = sceneDuration - 22;
-  const exitProgress = interpolate(frame, [exitStart, sceneDuration - 3], [0, 1], {
+  // Calm exit 26 frames before handoff
+  const exitStart = sceneDuration - 26;
+  const exitProgress = interpolate(frame, [exitStart, sceneDuration - 4], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: EASE.exit,
   });
 
   const exitOpacity = 1 - exitProgress;
-  const exitLift = -22 * exitProgress;
+  const exitLift = -14 * exitProgress;
 
-  const ruleScaleX = interpolate(frame, [enterDelay + 10, enterDelay + 44], [0.06, 1], {
+  const ruleScaleX = interpolate(frame, [enterDelay + 8, enterDelay + 42], [0.08, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: EASE.out,
@@ -103,10 +98,7 @@ export const EditorialHeader: React.FC<EditorialHeaderProps> = ({
           border: '2px solid rgba(26, 34, 51, 0.14)',
           boxShadow: '0 6px 18px rgba(26, 34, 51, 0.06)',
           marginBottom: 16,
-          opacity: interpolate(pillSpring, [0, 0.65], [0, 1], { extrapolateRight: 'clamp' }),
-          translate: `0px ${(1 - pillSpring) * 14}px`,
-          scale: `${0.95 + pillSpring * 0.05}`,
-          transformOrigin: 'left center',
+          opacity: interpolate(titleSpring, [0, 0.7], [0, 1], { extrapolateRight: 'clamp' }),
         }}
       >
         <span
@@ -143,9 +135,7 @@ export const EditorialHeader: React.FC<EditorialHeaderProps> = ({
           letterSpacing: '-0.028em',
           color: COLORS.ink,
           opacity: interpolate(titleSpring, [0, 0.7], [0, 1], { extrapolateRight: 'clamp' }),
-          translate: `0px ${(1 - titleSpring) * 22}px`,
-          scale: `${0.965 + titleSpring * 0.035}`,
-          transformOrigin: 'left bottom',
+          translate: `0px ${(1 - titleSpring) * 14}px`,
         }}
       >
         <span style={{ color: COLORS.blue }}>{headlinePrefix}</span>
@@ -163,7 +153,7 @@ export const EditorialHeader: React.FC<EditorialHeaderProps> = ({
           backgroundColor: accentColor,
           transformOrigin: 'left center',
           scale: `${ruleScaleX} 1`,
-          opacity: interpolate(subSpring, [0, 0.7], [0, 1], { extrapolateRight: 'clamp' }),
+          opacity: subOpacity,
         }}
       />
 
@@ -177,10 +167,8 @@ export const EditorialHeader: React.FC<EditorialHeaderProps> = ({
           lineHeight: 1.24,
           letterSpacing: '-0.01em',
           color: COLORS.inkMuted,
-          opacity: interpolate(subSpring, [0, 0.75], [0, 1], { extrapolateRight: 'clamp' }),
-          translate: `0px ${(1 - subSpring) * 14}px`,
-          scale: `${0.975 + subSpring * 0.025}`,
-          transformOrigin: 'left top',
+          opacity: subOpacity,
+          translate: `0px ${(1 - subOpacity) * 8}px`,
         }}
       >
         {subline}

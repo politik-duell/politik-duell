@@ -22,56 +22,32 @@ export const Scene5OutroCta: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
+  // Collapsed from 7 competing steps into 2 serene, weighted editorial waves + 2.40s motionless CTA hold!
   const logoSpring = spring({
-    frame: frame - 14,
+    frame: frame - 18,
     fps,
     config: SPRINGS.hero,
   });
 
-  const line1Spring = spring({
-    frame: frame - 24,
+  const claimSpring = spring({
+    frame: frame - 26,
     fps,
     config: SPRINGS.editorial,
   });
 
-  const line2Spring = spring({
-    frame: frame - 31,
+  const ctaSpring = spring({
+    frame: frame - 42,
     fps,
-    config: SPRINGS.editorial,
+    config: SPRINGS.hero,
   });
 
-  const line3Spring = spring({
-    frame: frame - 38,
-    fps,
-    config: SPRINGS.editorial,
-  });
-
-  const sublineSpring = spring({
-    frame: frame - 48,
-    fps,
-    config: SPRINGS.editorial,
-  });
-
-  const badgeSpring = spring({
-    frame: frame - 58,
-    fps,
-    config: SPRINGS.tactile,
-  });
-
-  const privacySpring = spring({
-    frame: frame - 70,
-    fps,
-    config: SPRINGS.editorial,
-  });
-
-  // Subtle tactile button-press invitation pulse (160ms down/up per emil-design-eng)
-  const tapPulse = interpolate(frame, [104, 109, 117], [1, 0.968, 1], {
+  const privacyOpacity = interpolate(frame, [52, 76], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: EASE.out,
   });
 
-  const dividerScaleX = interpolate(frame, [40, 76], [0, 1], {
+  const dividerScaleX = interpolate(frame, [36, 72], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: EASE.out,
@@ -142,7 +118,7 @@ export const Scene5OutroCta: React.FC = () => {
         </span>
       </div>
 
-      {/* Headline: "Entdecken. Vergleichen. Hinterfragen." */}
+      {/* Headline: "Entdecken. Vergleichen. Hinterfragen." — ONE unified calm entrance */}
       <div
         style={{
           display: 'flex',
@@ -150,6 +126,10 @@ export const Scene5OutroCta: React.FC = () => {
           alignItems: 'center',
           textAlign: 'center',
           marginBottom: 30,
+          opacity: interpolate(claimSpring, [0, 0.7], [0, 1], { extrapolateRight: 'clamp' }),
+          translate: `0px ${(1 - claimSpring) * 18}px`,
+          scale: `${0.975 + claimSpring * 0.025}`,
+          transformOrigin: 'center bottom',
         }}
       >
         <div
@@ -160,10 +140,6 @@ export const Scene5OutroCta: React.FC = () => {
             lineHeight: 1.06,
             letterSpacing: '-0.03em',
             color: COLORS.ink,
-            opacity: interpolate(line1Spring, [0, 0.7], [0, 1], { extrapolateRight: 'clamp' }),
-            translate: `0px ${(1 - line1Spring) * 24}px`,
-            scale: `${0.96 + line1Spring * 0.04}`,
-            transformOrigin: 'center bottom',
           }}
         >
           Entdecken.
@@ -176,10 +152,6 @@ export const Scene5OutroCta: React.FC = () => {
             lineHeight: 1.06,
             letterSpacing: '-0.03em',
             color: COLORS.ink,
-            opacity: interpolate(line2Spring, [0, 0.7], [0, 1], { extrapolateRight: 'clamp' }),
-            translate: `0px ${(1 - line2Spring) * 24}px`,
-            scale: `${0.96 + line2Spring * 0.04}`,
-            transformOrigin: 'center bottom',
           }}
         >
           Vergleichen.
@@ -192,10 +164,6 @@ export const Scene5OutroCta: React.FC = () => {
             lineHeight: 1.06,
             letterSpacing: '-0.03em',
             color: COLORS.blue,
-            opacity: interpolate(line3Spring, [0, 0.7], [0, 1], { extrapolateRight: 'clamp' }),
-            translate: `0px ${(1 - line3Spring) * 24}px`,
-            scale: `${0.96 + line3Spring * 0.04}`,
-            transformOrigin: 'center bottom',
           }}
         >
           Hinterfragen.
@@ -218,7 +186,7 @@ export const Scene5OutroCta: React.FC = () => {
         <span style={{ width: 14, height: 4, borderRadius: 999, backgroundColor: COLORS.yellow }} />
       </div>
 
-      {/* Subline */}
+      {/* Subline + CTA Badge arrive cleanly together as Wave 2, then hold motionless for 2.40s */}
       <p
         style={{
           margin: 0,
@@ -230,15 +198,15 @@ export const Scene5OutroCta: React.FC = () => {
           textAlign: 'center',
           color: COLORS.inkMuted,
           maxWidth: 760,
-          opacity: interpolate(sublineSpring, [0, 0.75], [0, 1], { extrapolateRight: 'clamp' }),
-          translate: `0px ${(1 - sublineSpring) * 16}px`,
+          opacity: interpolate(ctaSpring, [0, 0.7], [0, 1], { extrapolateRight: 'clamp' }),
+          translate: `0px ${(1 - ctaSpring) * 14}px`,
           transformOrigin: 'center top',
         }}
       >
         Jetzt kostenlos zu zweit im Browser spielen
       </p>
 
-      {/* Primary Stimmblau CTA Badge with subtle tactile press pulse */}
+      {/* Primary Stimmblau CTA Badge — rock-steady authority, zero nervous twitch */}
       <div
         style={{
           display: 'inline-flex',
@@ -250,9 +218,9 @@ export const Scene5OutroCta: React.FC = () => {
           border: `3.5px solid ${COLORS.ink}`,
           boxShadow: `0 11px 0 ${COLORS.kuliBlue}, 0 24px 48px rgba(31, 75, 184, 0.25)`,
           marginBottom: 38,
-          opacity: interpolate(badgeSpring, [0, 0.65], [0, 1], { extrapolateRight: 'clamp' }),
-          translate: `0px ${(1 - badgeSpring) * 22}px`,
-          scale: `${(0.94 + badgeSpring * 0.06) * tapPulse}`,
+          opacity: interpolate(ctaSpring, [0, 0.65], [0, 1], { extrapolateRight: 'clamp' }),
+          translate: `0px ${(1 - ctaSpring) * 18}px`,
+          scale: `${0.965 + ctaSpring * 0.035}`,
           transformOrigin: 'center center',
         }}
       >
@@ -269,7 +237,7 @@ export const Scene5OutroCta: React.FC = () => {
         </span>
       </div>
 
-      {/* Privacy micro-note underneath */}
+      {/* Privacy micro-note underneath (quiet fade only per choreograph Decoration role) */}
       <div
         style={{
           display: 'inline-flex',
@@ -279,8 +247,7 @@ export const Scene5OutroCta: React.FC = () => {
           borderRadius: 999,
           backgroundColor: 'rgba(255, 255, 255, 0.76)',
           border: '1.5px solid rgba(26, 34, 51, 0.12)',
-          opacity: interpolate(privacySpring, [0, 0.8], [0, 1], { extrapolateRight: 'clamp' }),
-          translate: `0px ${(1 - privacySpring) * 14}px`,
+          opacity: privacyOpacity,
         }}
       >
         <span
