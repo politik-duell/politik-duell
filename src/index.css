@@ -2294,6 +2294,142 @@ textarea {
   padding: 0 20px 12px;
   font-weight: 700;
 }
+.start-aktionen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  padding: 0 20px 16px;
+}
+.start-video-knopf {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0.45rem 0.85rem;
+  border: 1.5px solid var(--stimmblau);
+  border-radius: 999px;
+  background: var(--stimmblau-hell);
+  color: var(--stimmblau);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.15s ease, transform 0.08s ease;
+}
+.start-video-knopf svg {
+  flex: none;
+  fill: currentColor;
+}
+@media (hover: hover) {
+  .start-video-knopf:hover {
+    background: #d6e2fa;
+  }
+}
+.start-video-knopf:active {
+  transform: scale(0.97);
+}
+.start-video-knopf:focus-visible,
+.video-dialog-schliessen:focus-visible {
+  outline: 3px solid var(--fokus);
+  outline-offset: 2px;
+}
+.start-themen-link {
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+
+/* ---------- Erklärvideo-Dialog (9:16, selbst gehostet) ---------- */
+.video-dialog {
+  width: min(92vw, 410px);
+  max-width: none;
+  max-height: 92dvh;
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  color: var(--text);
+}
+.video-dialog::backdrop {
+  background: rgb(26 34 51 / 0.62);
+  backdrop-filter: blur(6px);
+}
+.video-dialog-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px 12px 18px;
+  border-bottom: 1.5px solid var(--linie);
+  background: var(--flaeche);
+}
+.video-dialog-titel-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.video-dialog-titel {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+.video-dialog-dauer {
+  flex: none;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  background: var(--stimmblau-hell);
+  color: var(--stimmblau);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.video-dialog-schliessen {
+  appearance: none;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1.5px solid var(--linie);
+  border-radius: 10px;
+  background: var(--flaeche);
+  color: var(--tinte);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.video-dialog-schliessen svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+@media (hover: hover) {
+  .video-dialog-schliessen:hover {
+    background: var(--flaeche-2);
+    border-color: var(--tinte);
+  }
+}
+.video-dialog-buehne {
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  background: var(--papier);
+}
+.video-dialog-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(76dvh, 660px);
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  border-radius: 10px;
+  background: var(--papier);
+  border: 1px solid var(--linie);
+}
 .kachel {
   display: flex;
   flex-direction: column;

@@ -64,6 +64,7 @@ describe('Startseite und neuer dreizeiliger Einstieg (#166)', () => {
     expect(text).toContain('Ihr wählt zwei Parteien – wessen Lösung mehr Punkte holt, gewinnt die Runde.')
     expect(text).toContain('Blind-Duell')
     expect(text).toContain('Tippt, wer dahintersteckt – dann kommen Parteien und Punkte.')
+    expect(text).toContain('In 22 Sek. erklärt')
 
     // Keine Altlasten zu fünf Pflichtrunden oder zur eigenen Einschätzung
     expect(text).not.toMatch(/fünf Runden|5 Runden|überzeugt|ihr entscheidet/i)
