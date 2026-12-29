@@ -1,0 +1,70 @@
+{
+  "id": 75,
+  "name": "Versicherung, Kredit und Konto",
+  "beschreibung": "Versicherungen zahlen zögerlich, Kredite werden ohne klare Erklärung abgelehnt, Zinsen sind hoch und Erspartes verliert an Wert.",
+  "ziel": "Menschen bekommen Versicherung, Kredit und Konto zu fairen, verständlichen Bedingungen, erhalten zustehende Leistungen zügig und ihr Erspartes behält seinen Wert.",
+  "schlagwoerter": ["versicherung", "schaden", "kredit", "schufa", "bonitaet", "konto", "dispo", "zinsen", "finanzberatung", "geldanlage", "erspartes", "sparbuch"],
+  "ursachen": [
+    {
+      "id": 7501,
+      "beschreibung": "Versicherer bearbeiten Schäden verzögert oder zahlen strittig: 2025 betraf der Großteil der Beschwerden über sie bei der Finanzaufsicht die Schadenbearbeitung.",
+      "alltag": "Nach einem Schaden lässt mich die Versicherung lange warten oder streitet mit mir über die Zahlung",
+      "quelle_url": "https://www.bafin.de/DE/die-bafin/publikationen-daten/jahresbericht/jahresbericht-2025/schlaglichter-praxis/verbraucherschutz/verbraucherschutz_node.html",
+      "ebene": "bund",
+      "schlagwoerter": ["versicherung zahlt nicht", "schadenregulierung", "schaden", "warten", "ablehnung"]
+    },
+    {
+      "id": 7502,
+      "beschreibung": "Warum eine Bonitätsbewertung so ausfällt, ist für viele schwer nachzuvollziehen (Erhebung 2018, Beschwerden 2024). Seit 2026 ist der neue Schufa-Score nachrechenbar.",
+      "alltag": "Eine Auskunftei oder ein Computer bewertet mich, und ich verstehe nicht, wie es dazu kommt",
+      "quelle_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2018/heft/12/beitrag/eine-vermessene-gesellschaft-braucht-transparenz.html",
+      "ebene": "bund",
+      "schlagwoerter": ["schufa", "score", "bonitaet", "computer", "auskunftei", "keine begruendung"]
+    },
+    {
+      "id": 7503,
+      "beschreibung": "Bei Privatkrediten stieg die Ablehnungsquote (3. Quartal 2026). Auf die Vergaberichtlinien wirkten schlechtere Kreditwürdigkeit der Haushalte und die Wirtschaftslage bremsend.",
+      "alltag": "Ich bekomme schwer einen Kredit, weil Banken Haushalte und die Wirtschaftslage vorsichtiger beurteilen",
+      "gilt_fuer": "Konsumentenkredite und sonstige Kredite an Privatpersonen, nicht die Baufinanzierung",
+      "quelle_url": "https://www.bundesbank.de/de/presse/pressemitteilungen/oktober-ergebnisse-der-umfrage-zum-kreditgeschaeft-bank-lending-survey-in-deutschland-1012864",
+      "ebene": "bund",
+      "schlagwoerter": ["kredit abgelehnt", "ratenkredit", "einkommen", "bank gibt kein geld"]
+    },
+    {
+      "id": 7504,
+      "beschreibung": "Beim Dispo fehlt Preiswettbewerb, weil das Konto kaum nach dem Zins gewählt wird (Studie 2012). Auch Kredite vergleichen viele nicht und zahlen mehr als nötig (BaFin 2026).",
+      "alltag": "Dispo und Kredit sind teuer, weil Angebote selten verglichen werden und Banken beim Zins wenig Wettbewerb spüren",
+      "quelle_url": "https://www.zew.de/fileadmin/FTP/gutachten/StudieDispoZinsRatenKredit2012.pdf",
+      "ebene": "bund",
+      "schlagwoerter": ["dispo", "dispozinsen", "kreditzinsen", "konto ueberzogen", "vergleichen"]
+    },
+    {
+      "id": 7505,
+      "beschreibung": "Beratung lebt oft vom Verkauf: In einer Studie brachten beratene Depots netto weniger; bei Sparversicherungen lagen die Effektivkosten in Einzelfällen über vier Prozent.",
+      "alltag": "Mir wird beim Geldanlegen oder Versichern Teures verkauft, weil die Beratung am Abschluss verdient",
+      "quelle_url": "https://econpapers.repec.org/RePEc:sef:csefwp:219",
+      "ebene": "bund",
+      "schlagwoerter": ["finanzberatung", "provision", "vertreter", "lebensversicherung", "kosten", "schlechtes produkt"]
+    },
+    {
+      "id": 7506,
+      "beschreibung": "Grundwissen zu Zins, Inflation und Risikostreuung fehlt vielen: 2023 beantworteten nur 66 % der Befragten alle drei Testfragen richtig.",
+      "alltag": "Ich weiß zu wenig über Zinsen, Inflation und Geldanlage, um Angebote selbst zu beurteilen",
+      "quelle_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/7/beitrag/finanzwissen-in-der-bevoelkerung-heraus-forderungen-fuer-die-altersvorsorgeplanung.html",
+      "ebene": "bund",
+      "schlagwoerter": ["finanzbildung", "finanzwissen", "schule", "nicht verstehen"]
+    },
+    {
+      "id": 7507,
+      "beschreibung": "Die ärmere Hälfte der Haushalte hält ihr Geld meist in Einlagen und Versicherungen; im zweiten Quartal 2026 lag ihre Rendite nach Inflation bei rund −0,7 %.",
+      "alltag": "Mein Erspartes liegt auf dem Konto oder in einer Versicherung und verliert durch die Inflation an Wert",
+      "quelle_url": "https://www.bundesbank.de/de/presse/pressemitteilungen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-zweiten-quartal-2026-1012260",
+      "ebene": "bund",
+      "schlagwoerter": ["erspartes", "sparbuch", "tagesgeld", "inflation", "sparzinsen", "wertverlust"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-29",
+    "art": "ki"
+  }
+}

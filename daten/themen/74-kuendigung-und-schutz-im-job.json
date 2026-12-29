@@ -1,0 +1,84 @@
+{
+  "id": 74,
+  "name": "Kündigung und Schutz im Job",
+  "beschreibung": "Menschen verlieren ihre Stelle oder fürchten das, warten auf Lohn oder wissen nach der Kündigung nicht weiter.",
+  "ziel": "Beschäftigte können sich auf Stelle und Lohn verlassen und kommen nach einem Verlust ohne Not bald wieder in passende Arbeit.",
+  "schlagwoerter": ["kuendigung", "gekuendigt", "job verloren", "kuendigungsschutz", "entlassung", "probezeit", "lohn nicht bezahlt", "arbeitslos", "abfindung"],
+  "ursachen": [
+    {
+      "id": 7401,
+      "beschreibung": "In Betrieben mit höchstens zehn Beschäftigten und in den ersten sechs Monaten greift der allgemeine Kündigungsschutz in der Regel nicht.",
+      "alltag": "Mir kann ohne nähere Begründung gekündigt werden, weil mein Betrieb klein ist oder ich noch neu bin",
+      "gilt_fuer": "Kleinbetriebe (Verträge ab 2004) und die ersten sechs Monate",
+      "quelle_url": "https://www.gesetze-im-internet.de/kschg/__23.html",
+      "ebene": "bund",
+      "schlagwoerter": ["kleinbetrieb", "probezeit", "kleine firma"]
+    },
+    {
+      "id": 7402,
+      "beschreibung": "Nach längerer Krankheit fehlt oft das Angebot zur Wiedereingliederung: 2024 bekamen es 52 % der Berechtigten, in Betrieben bis 49 Beschäftigten 40 %.",
+      "alltag": "Ich war lange krank, niemand hilft mir beim Wiedereinstieg, und ich fürchte um meine Stelle",
+      "gilt_fuer": "Beschäftigte nach längerer Krankheit",
+      "quelle_url": "https://tbs-rlp.de/2025/12/01/betriebliches-eingliederungsmanagement-stand-der-umsetzung-nach-20-jahren/",
+      "ebene": "bund",
+      "schlagwoerter": ["krank", "wiedereingliederung", "krankheit kuendigung"]
+    },
+    {
+      "id": 7403,
+      "beschreibung": "Eltern werden rund um die Elternzeit benachteiligt: In einer Befragung (2022) berichteten 15 % der Mütter und 6 % der Väter von Kündigung oder Stellenstreichung.",
+      "alltag": "Seit ich Kinder habe und in Elternzeit war, will mich mein Arbeitgeber loswerden oder verlängert meinen Vertrag nicht",
+      "gilt_fuer": "Mütter und Väter rund um Schwangerschaft und Elternzeit",
+      "quelle_url": "https://www.antidiskriminierungsstelle.gov.de/SharedDocs/aktuelles/DE/2022/20220524_Caregiverstudie.html",
+      "ebene": "bund",
+      "schlagwoerter": ["elternzeit", "mutterschutz", "schwanger"]
+    },
+    {
+      "id": 7404,
+      "beschreibung": "Betriebsräte sind vor jeder Kündigung zu hören, doch vielen fehlt eine Vertretung: 2025 hatten 44 % der Beschäftigten Betriebs- oder Personalrat, in der Privatwirtschaft 35 %.",
+      "alltag": "Bei uns gibt es keinen Betriebsrat, bei einer Kündigung wird niemand für mich angehört",
+      "gilt_fuer": "Betriebe ohne Betriebs- oder Personalrat",
+      "quelle_url": "https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Qualitaet-Arbeit/Dimension-5/arbeitnehmervertretungen.html",
+      "ebene": "bund",
+      "schlagwoerter": ["betriebsrat", "allein", "vertretung"]
+    },
+    {
+      "id": 7405,
+      "beschreibung": "Ein Teil der Arbeitgeber zahlt nicht, was zusteht: 2017 lag bei rund 2,4 Mio. Beschäftigten (7,7 %) der vertragliche Stundenlohn im Hauptjob unter dem Mindestlohn.",
+      "alltag": "Mein Arbeitgeber zahlt mir nicht den Lohn, der mir zusteht, und kommt damit durch",
+      "quelle_url": "https://www.diw.de/de/diw_01.c.635358.de/publikationen/wochenberichte/2019_28_1/mindestlohn__nach_wie_vor_erhalten_ihn_viele_anspruchsberechtigte_beschaeftigte_nicht.html",
+      "ebene": "bund",
+      "schlagwoerter": ["lohn", "gehalt fehlt", "mindestlohn", "lohnbetrug"]
+    },
+    {
+      "id": 7406,
+      "beschreibung": "Arbeitslosigkeit geht oft mit knappem Geld einher: 2025 waren 64,9 % der Arbeitslosen armutsgefährdet, der höchste Wert aller Gruppen nach Erwerbsstatus.",
+      "alltag": "Ich bin arbeitslos, und das Geld reicht kaum zum Leben",
+      "gilt_fuer": "Arbeitslose",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_039_63.html",
+      "ebene": "bund",
+      "schlagwoerter": ["arbeitslosengeld", "geld fehlt", "grundsicherung"]
+    },
+    {
+      "id": 7407,
+      "beschreibung": "Wer sich gegen eine Kündigung wehren will, muss binnen drei Wochen vor dem Arbeitsgericht klagen, sonst gilt sie als von Anfang an wirksam.",
+      "alltag": "Ich will mich gegen meine Kündigung wehren, habe dafür aber nur wenige Wochen und muss vor Gericht",
+      "gilt_fuer": "Beschäftigte, denen schriftlich gekündigt wurde",
+      "quelle_url": "https://www.gesetze-im-internet.de/kschg/__4.html",
+      "ebene": "bund",
+      "schlagwoerter": ["kuendigung wehren", "klagefrist", "arbeitsgericht"]
+    },
+    {
+      "id": 7408,
+      "beschreibung": "Kündigungsschutz kann Einstellungen bremsen, die Befunde sind uneinheitlich: Nach der Lockerung 2004 stellten Kleinbetriebe mehr ein, eine andere Studie fand keinen Effekt.",
+      "alltag": "Betriebe zögern, mich fest einzustellen, weil sie mich später schwer wieder loswerden",
+      "gilt_fuer": "vor allem Einstellungen in kleinen Betrieben",
+      "quelle_url": "https://econpapers.repec.org/article/kapsbusec/v_3a40_3ay_3a2013_3ai_3a2_3ap_3a293-307.htm",
+      "ebene": "bund",
+      "schlagwoerter": ["keine festanstellung", "kuendigungsschutz zu streng"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-29",
+    "art": "ki"
+  }
+}

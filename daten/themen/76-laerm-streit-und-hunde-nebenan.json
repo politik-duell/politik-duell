@@ -1,0 +1,65 @@
+{
+  "id": 76,
+  "name": "Lärm, Streit und Hunde nebenan",
+  "beschreibung": "Nachbarn oder Baustellen sind laut, Ärger schaukelt sich hoch, Hunde machen Sorgen, und Abhilfe ist schwer zu bekommen.",
+  "ziel": "Menschen leben zu Hause und im Wohnumfeld ungestört und ohne Gefahr, und Ärger mit Nachbarn wird geklärt, bevor er sich verhärtet.",
+  "schlagwoerter": ["nachbarn", "nachbarschaft", "ruhestoerung", "laerm", "laute nachbarn", "baulaerm", "nachbarschaftsstreit", "gartenzaun", "hunde", "hundebiss", "hundekot", "ordnungsamt"],
+  "ursachen": [
+    {
+      "id": 7601,
+      "beschreibung": "Der vorgeschriebene Mindestschallschutz schließt Belästigungen durch Geräusche aus Nachbarwohnungen nicht aus, auch wenn er eingehalten wird.",
+      "alltag": "Unser Haus ist so hellhörig, dass mich Geräusche aus den Nachbarwohnungen ständig stören",
+      "gilt_fuer": "Geräusche, die durch Wände und Decken oder aus der Haustechnik dringen",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/laerm/nachbarschaftslaerm-laerm-von-anlagen/baulicher-schallschutz",
+      "ebene": "land",
+      "schlagwoerter": ["hellhoerig", "schallschutz", "trittschall", "duenne waende", "nachbarn hoeren"]
+    },
+    {
+      "id": 7602,
+      "beschreibung": "Ärger über Nachbarlärm hängt mit dem Verhältnis zueinander zusammen: Wo es schlechter ist, wird der Lärm eher als Belästigung empfunden.",
+      "alltag": "Mit den Nachbarn verstehe ich mich schlecht, es gibt Streit, und schon ihr Lärm ärgert mich sehr",
+      "quelle_url": "https://www.mdpi.com/1660-4601/18/15/8098",
+      "ebene": "land",
+      "schlagwoerter": ["streit mit nachbarn", "nachbarschaftsstreit", "gartenzaun", "hecke", "grundstuecksgrenze", "schiedsamt", "hausfrieden"]
+    },
+    {
+      "id": 7603,
+      "beschreibung": "Baustellen gehören zu den besonders lästigen Lärmquellen: Baumaschinen laufen im Freien und häufig in unmittelbarer Nähe zu Wohnungen.",
+      "alltag": "Auf der Baustelle nebenan laufen Maschinen direkt vor meiner Wohnung, und der Lärm belastet mich sehr",
+      "gilt_fuer": "Gewerbliche Baustellen, nicht das Heimwerken der Nachbarn",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/laerm/nachbarschaftslaerm-laerm-von-anlagen/baulaerm",
+      "ebene": "bund",
+      "schlagwoerter": ["baulaerm", "baustelle", "baumaschinen", "presslufthammer"]
+    },
+    {
+      "id": 7604,
+      "beschreibung": "Das Ordnungsamt ist nicht rund um die Uhr erreichbar: Nachts und am Wochenende springt die Polizei bei Ruhestörungen nur im Eilfall ein.",
+      "alltag": "Wenn es nachts oder am Wochenende Ärger gibt, ist beim Ordnungsamt niemand da, und die Polizei hilft nur im Eilfall",
+      "gilt_fuer": "Störungen außerhalb der Dienstzeiten des Ordnungsamts",
+      "quelle_url": "https://polizei.brandenburg.de/seite/ich-moechte-eine-ruhestoerung-melden/60293",
+      "ebene": "land",
+      "schlagwoerter": ["ordnungsamt nachts", "wochenende", "ruhestoerung", "niemand zustaendig"]
+    },
+    {
+      "id": 7605,
+      "beschreibung": "Stellen in Ordnungsämtern bleiben unbesetzt: In Berlin waren 2025 von rund 2.483 Vollzeitstellen der bezirklichen Ämter rund 686 nicht besetzt.",
+      "alltag": "Beim Ordnungsamt sind Stellen unbesetzt, und bei Ärger vor Ort fehlen dort die Leute",
+      "quelle_url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-23804.pdf",
+      "ebene": "land",
+      "schlagwoerter": ["ordnungsamt kommt nicht", "personalmangel", "unterbesetzt", "keine kontrollen"]
+    },
+    {
+      "id": 7606,
+      "beschreibung": "Gefahren durch Hunde werden nicht immer früh erkannt und beherrscht; dabei kommt es unter anderem auf die Sachkunde der Halter an (Studie 2020).",
+      "alltag": "Hunde in der Nachbarschaft machen mir Angst, weil Gefahren nicht früh erkannt und beherrscht werden, auch von Haltern",
+      "gilt_fuer": "Gefährliche Situationen und Bisse, nicht Hundekot oder Bellen",
+      "quelle_url": "https://vetline.de/der-umgang-mit-gefaehrlichen-hunden-eine-herausforderung-fuer-den-tierschutz",
+      "ebene": "land",
+      "schlagwoerter": ["hundebiss", "bissiger hund", "kampfhund", "unangeleinte hunde", "leinenpflicht"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-29",
+    "art": "ki"
+  }
+}
