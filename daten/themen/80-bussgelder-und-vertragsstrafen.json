@@ -1,0 +1,66 @@
+{
+  "id": 80,
+  "name": "Bußgelder, Strafen und Vertragsstrafen",
+  "beschreibung": "Strafen und Zusatzkosten in Bus und Bahn, beim Parken oder bei offenen Rechnungen treffen manche hart, während sich unbezahltes Parken lohnen kann.",
+  "ziel": "Menschen zahlen nur Strafen und Zusatzkosten, die nachvollziehbar und für sie tragbar sind, und Regeln gelten spürbar für alle.",
+  "schlagwoerter": ["bussgeld", "strafe", "knoellchen", "strafzettel", "schwarzfahren", "vertragsstrafe", "inkasso", "falschparker"],
+  "ursachen": [
+    {
+      "id": 8001,
+      "beschreibung": "Ohne gültigen Fahrschein kann pauschal bis zu 60 Euro verlangt werden, auch bei eigenem Versehen. Nur wer eine persönliche Zeitkarte binnen einer Woche nachweist, zahlt 7 Euro.",
+      "alltag": "Mir ist beim Ticket ein Fehler passiert, und ich zahle denselben Aufschlag wie jemand, der bewusst ohne fährt",
+      "gilt_fuer": "Nahverkehr; nicht, wenn eine persönliche Zeitkarte nachgewiesen wird (dann 7 Euro)",
+      "quelle_url": "https://www.gesetze-im-internet.de/befbedv/__9.html",
+      "ebene": "bund",
+      "schlagwoerter": ["falsches ticket", "nicht entwertet", "erhoehtes befoerderungsentgelt", "60 euro"]
+    },
+    {
+      "id": 8002,
+      "beschreibung": "Fahren ohne Fahrschein ist eine Straftat. Wer die Geldstrafe nicht zahlen kann, kommt oft in Haft: In Berlin traf das laut Studie von 2026 die Hälfte der deshalb Bestraften.",
+      "alltag": "Weil ich Ticket und Strafe nicht bezahlen kann, droht mir wegen Fahrens ohne Fahrschein das Gefängnis",
+      "quelle_url": "https://uni-koeln.de/en/research/research-news/detail-forschungsmeldung-en/massnahmen-zur-vermeidung-von-haft-erreichen-vulnerable-menschen-oft-nicht",
+      "ebene": "bund",
+      "schlagwoerter": ["schwarzfahren", "gefaengnis", "ersatzfreiheitsstrafe", "geldstrafe"]
+    },
+    {
+      "id": 8003,
+      "beschreibung": "Bußgelder haben meist feste Beträge. Bei geringfügigen Verstößen zählt das Einkommen in der Regel nicht, sodass dieselbe Summe Menschen mit wenig Geld härter trifft.",
+      "alltag": "Ein Bußgeld, das andere nebenbei zahlen, reißt bei meinem kleinen Einkommen ein Loch in den Monat",
+      "gilt_fuer": "Bußgelder, nicht Geldstrafen vom Gericht",
+      "quelle_url": "https://www.bundestag.de/resource/blob/1170340/WD-7-002-26.pdf",
+      "ebene": "bund",
+      "schlagwoerter": ["bussgeld", "einkommen", "armut", "strafzettel zu teuer"]
+    },
+    {
+      "id": 8004,
+      "beschreibung": "Auch kleine Forderungen werden durch Inkasso teurer: Bis 50 Euro unbestrittener Forderung errechnen sich die Kosten aus einem Gebührenwert von 31,50 Euro (Stand Dezember 2026).",
+      "alltag": "Zu einer kleinen offenen Rechnung oder Strafe kommen Inkassokosten, die im Verhältnis dazu hoch sind",
+      "gilt_fuer": "kleine Forderungen, für die ein Inkassounternehmen eingeschaltet wird",
+      "quelle_url": "https://www.gesetze-im-internet.de/rvg/__13.html",
+      "ebene": "bund",
+      "schlagwoerter": ["inkasso", "inkassokosten", "mahnung", "kleine rechnung"]
+    },
+    {
+      "id": 8005,
+      "beschreibung": "Auf privaten Parkplätzen kann schon durch das Abstellen eine Vertragsstrafe anfallen (BGH 2019). Die Verbraucherzentrale Rheinland-Pfalz rügte 2026 schlecht lesbare Schilder eines Betreibers.",
+      "alltag": "Ich soll auf einem privaten Kundenparkplatz eine Strafe zahlen, obwohl mir die Regel dort nicht klar war",
+      "gilt_fuer": "private Parkplätze, etwa vor Supermärkten oder Praxen",
+      "quelle_url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2019/2019164.html",
+      "ebene": "bund",
+      "schlagwoerter": ["supermarktparkplatz", "parkplatzfirma", "vertragsstrafe", "parkscheibe", "kennzeichen"]
+    },
+    {
+      "id": 8006,
+      "beschreibung": "Beim Parken kann sich der Verstoß rechnen: In Freiburg (Daten 2019) war Nichtbezahlen wegen seltener Kontrollen und niedriger Bußgelder im Zentrum in 86 % der Ort-Zeit-Einheiten günstiger.",
+      "alltag": "Viele parken, ohne zu bezahlen, weil selten kontrolliert wird und ein Knöllchen billiger kommt, als immer zu zahlen",
+      "gilt_fuer": "unbezahltes Parken, wo Parkgebühren gelten",
+      "quelle_url": "https://ideas.repec.org/a/eee/trapol/v116y2022icp248-257.html",
+      "ebene": "land",
+      "schlagwoerter": ["falschparker", "ohne parkschein", "parkverstoss", "keine kontrolle"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-31",
+    "art": "ki"
+  }
+}

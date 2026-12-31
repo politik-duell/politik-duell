@@ -1,0 +1,79 @@
+{
+  "id": 78,
+  "name": "Studium: Studienplatz, Wohnheim, Abschluss und Schulden",
+  "beschreibung": "Das Studium scheitert oder stockt am Studienplatz, am Zimmer, am Zugang zum BAföG oder an den Studienbedingungen. Danach belasten Darlehensschulden oder ein schwerer Berufseinstieg.",
+  "ziel": "Studierende bekommen einen Platz in ihrem Fach und ein Zimmer, erhalten zustehende Förderung rechtzeitig, schließen ohne drückende Schulden ab und finden passende Arbeit.",
+  "schlagwoerter": ["studium", "uni", "hochschule", "studienplatz", "nc", "wohnheim", "bafoeg antrag", "studienkredit", "studienabbruch", "absolventen"],
+  "ursachen": [
+    {
+      "id": 7801,
+      "beschreibung": "In einigen Fächern gibt es viel mehr Bewerbungen als Plätze: Im Wintersemester 2025/26 kamen an Universitäten je Studienanfänger 3,0 Bewerbende in Medizin und 5,5 in Psychologie.",
+      "alltag": "Ich bekomme keinen Studienplatz in meinem Wunschfach, weil sich viel mehr bewerben, als es Plätze gibt",
+      "gilt_fuer": "Zulassungsbeschränkte Fächer wie Medizin und Psychologie, nicht frei zugängliche Studiengänge",
+      "quelle_url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Tabellen/studierende-anfaenger-bewerber-sfh.html",
+      "ebene": "land",
+      "schlagwoerter": ["nc", "numerus clausus", "medizinstudium", "psychologie", "masterplatz", "studienplatz"]
+    },
+    {
+      "id": 7802,
+      "beschreibung": "Das Wohnangebot für Studierende reicht nicht für die Nachfrage. 2025 lag in 33 von 70 untersuchten Städten die Miete für kleine Wohnungen oder WG-Zimmer über der BAföG-Pauschale von 380 Euro.",
+      "alltag": "Ich finde am Studienort keinen Wohnheimplatz und kein bezahlbares Zimmer",
+      "quelle_url": "https://www.bbsr.bund.de/BBSR/DE/startseite/topmeldungen/wohnen-studierende-auszubildende.html",
+      "ebene": "land",
+      "schlagwoerter": ["wohnheim", "wg zimmer", "studentenwohnung", "zimmer am studienort"]
+    },
+    {
+      "id": 7803,
+      "beschreibung": "Studienförderung läuft teils über Schulden: BAföG gibt es an Hochschulen in der Regel zur Hälfte als Darlehen. Studienkredite kommen mit Zinsen hinzu.",
+      "alltag": "Nach dem Studium habe ich Schulden aus BAföG-Darlehen oder Studienkredit",
+      "quelle_url": "https://www.gesetze-im-internet.de/baf_g/__17.html",
+      "ebene": "bund",
+      "schlagwoerter": ["bafoeg schulden", "bafoeg darlehen", "studienkredit", "bafoeg rueckzahlung"]
+    },
+    {
+      "id": 7804,
+      "beschreibung": "Bis zu 70 % der Berechtigten beziehen kein BAföG (Studie 2025). Ohne Antrag halten sich 82,2 % fälschlich für nicht förderfähig; nur 13,2 % kennen den Anspruch, davon scheuen 62 % Schulden.",
+      "alltag": "Ich habe kein BAföG beantragt, weil ich dachte, ich bekäme nichts, oder, seltener, weil ich keine Schulden wollte",
+      "quelle_url": "https://www.fit.fraunhofer.de/de/geschaeftsfelder/mikrosimulation-und-oekonometrische-datenanalyse/bildung-und-beruf.html",
+      "ebene": "bund",
+      "schlagwoerter": ["bafoeg anspruch", "kein bafoeg", "elterneinkommen"]
+    },
+    {
+      "id": 7805,
+      "beschreibung": "BAföG-Ämter kommen teils nicht nach: In München dauerte die Bearbeitung Ende 2026 im Schnitt sechs bis neun Monate, laut Stadt wegen vieler Anträge und Personalengpässen.",
+      "alltag": "Ich warte monatelang auf mein BAföG, weil das Amt mit den Anträgen nicht hinterherkommt",
+      "quelle_url": "https://stadt.muenchen.de/news/bafoeg-aktuelle-hinweise.html",
+      "ebene": "land",
+      "schlagwoerter": ["bafoeg antrag", "bearbeitungszeit", "bafoeg amt"]
+    },
+    {
+      "id": 7806,
+      "beschreibung": "Hochschulen fehlt Geld: In Hessen müssen sie 2026 rund 30 Millionen Euro (1,3 % des Budgets 2025) einsparen, Stellen fallen weg. Viele Gebäude sind zudem sanierungsbedürftig.",
+      "alltag": "An meiner Hochschule wird gespart: Stellen oder Fächer fallen weg, und Gebäude sind marode",
+      "gilt_fuer": "Je nach Land und Hochschule sehr verschieden",
+      "quelle_url": "https://hessen.de/presse/hochschulpakt-2026-2031-unterzeichnet",
+      "ebene": "land",
+      "schlagwoerter": ["kuerzungen uni", "stellen gestrichen", "studiengang gestrichen", "sanierung uni", "marode uni"]
+    },
+    {
+      "id": 7807,
+      "beschreibung": "Voraussetzungen der Studierenden und Anforderungen des Studiums passen oft nicht zusammen. 28 % der deutschen Bachelorstudierenden der Anfangsjahrgänge 2016/17 brachen ab.",
+      "alltag": "Ich komme im Studium nicht mit und denke ans Abbrechen, weil das, was ich mitbringe, nicht zu den Anforderungen passt",
+      "quelle_url": "https://idw-online.de/de/news799836",
+      "ebene": "land",
+      "schlagwoerter": ["studienabbruch", "durchfallen", "exmatrikulation", "pruefung nicht bestanden"]
+    },
+    {
+      "id": 7808,
+      "beschreibung": "Für Einsteiger gibt es weniger Stellen, vor allem wegen schwacher Wirtschaft, auch durch Transformation und KI. Arbeitslose Akademiker unter 30: 23.000 (Sept. 2021), rund 46.000 (Sept. 2026).",
+      "alltag": "Ich finde nach dem Studium keine passende Stelle, weil wegen schwacher Wirtschaft, Strukturwandel oder KI weniger eingestellt wird",
+      "quelle_url": "https://www.arbeitsagentur.de/presse/2026-44-arbeitsmarkt-fuer-akademikerinnen-hoehere-arbeitslosigkeit-aber-weiterhin-gute-beschaeftigungschancen",
+      "ebene": "bund",
+      "schlagwoerter": ["berufseinstieg", "arbeitslose akademiker", "keine stelle nach studium", "ki einstiegsjobs"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-31",
+    "art": "ki"
+  }
+}

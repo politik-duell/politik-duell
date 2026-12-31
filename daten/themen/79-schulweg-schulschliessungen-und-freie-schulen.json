@@ -1,0 +1,87 @@
+{
+  "id": 79,
+  "name": "Schulweg, Schulschließungen und freie Schulen",
+  "beschreibung": "Der Weg zu Schule oder Kita ist unsicher oder weit, der Standort schließt, oder die gewünschte Schule ist nicht erreichbar oder zu teuer.",
+  "ziel": "Kinder erreichen eine passende Schule oder Kita sicher und mit zumutbarem Weg; Familien können sich auf den Standort verlassen und die gewählte Schule bezahlen.",
+  "schlagwoerter": ["schulweg", "schulbus", "schulschliessung", "dorfschule", "kindergarten schliesst", "freie schule", "schulgeld", "wunschschule"],
+  "ursachen": [
+    {
+      "id": 7901,
+      "beschreibung": "Es gibt weniger kleine Kinder. In Ostdeutschland sank die Zahl der unter Dreijährigen 2020 bis 2025 um 21,4 %; das IW hält dort einen Rückbau der Kita-Plätze für unvermeidbar.",
+      "alltag": "Unser Kindergarten schließt, weil es hier nicht mehr genug kleine Kinder gibt",
+      "gilt_fuer": "Kitas und Kindergärten",
+      "quelle_url": "https://www.iwkoeln.de/studien/wido-geis-thoene-weniger-kinder-brauchen-weniger-kitaplaetze-eine-betrachtung-der-entwicklung-von-bedarf-und-bestand-an-betreuungsplaetzen.html",
+      "ebene": "land",
+      "schlagwoerter": ["weniger kinder", "geburtenrueckgang", "kita schliesst", "kindergarten schliesst"]
+    },
+    {
+      "id": 7902,
+      "beschreibung": "Länder knüpfen Schulen an Mindestzahlen, in Sachsen etwa 15 Kinder für die erste Grundschulklasse (Stand 2024). Werden sie nicht erreicht, kann der Standort infrage stehen.",
+      "alltag": "Unsere Dorf- oder Stadtteilschule steht vor dem Aus, weil sie die vorgeschriebene Mindestzahl an Kindern nicht erreicht",
+      "gilt_fuer": "Schulen, nicht Kitas",
+      "quelle_url": "https://www.revosax.sachsen.de/vorschrift/4192-Saechsisches-Schulgesetz",
+      "ebene": "land",
+      "schlagwoerter": ["mindestschuelerzahl", "dorfschule", "schule zu klein", "schulschliessung"]
+    },
+    {
+      "id": 7903,
+      "beschreibung": "Kreise sparen bei der Schülerbeförderung. 2026 strich der Landkreis Freudenstadt wegen seiner Haushaltslage Zuschüsse zu Schülerfahrkarten und erhöhte Eigenanteile.",
+      "alltag": "Der Schulbus wird für uns teurer oder Fahrten fallen weg, weil der Landkreis sparen muss",
+      "quelle_url": "https://www.kreis-fds.de/aenderung-schuelerbefoerderungskosten",
+      "ebene": "land",
+      "schlagwoerter": ["schulbus gestrichen", "schuelerbefoerderung", "eigenanteil", "busfahrkarte schule"]
+    },
+    {
+      "id": 7904,
+      "beschreibung": "Morgens häufen sich Fahrten zu Ausbildung und Beruf, der Nahverkehr wird überlastet. In Ingolstadt ist er laut Uni-Studie (2022) vor allem zwischen 7 und 8 Uhr stark gefragt.",
+      "alltag": "Der Schulbus ist überfüllt, weil morgens alle zur selben Zeit fahren müssen",
+      "quelle_url": "https://www.ku.de/fileadmin/190803/Publikationen/Bericht_Staffelung_Unterrichtsbeginnzeiten_Ingolstadt_2022.pdf",
+      "ebene": "land",
+      "schlagwoerter": ["schulbus voll", "schulbus ueberfuellt", "stehplatz", "schulbeginn"]
+    },
+    {
+      "id": 7905,
+      "beschreibung": "Neun von zehn Eltern halten den Schulweg 2025 für sehr oder eher sicher. Wer ihn unsicher findet, nennt häufiger fehlende Radwege, schwer einsehbare Kreuzungen oder marode Straßen.",
+      "alltag": "Auf dem Schulweg meines Kindes fehlen Radwege, Kreuzungen sind schwer einsehbar oder Wege und Straßen marode",
+      "quelle_url": "https://dguv.de/de/mediencenter/pm/barometer-bildung-2025.jsp",
+      "ebene": "land",
+      "schlagwoerter": ["gefaehrlicher schulweg", "radweg zur schule", "kreuzung", "uebergang"]
+    },
+    {
+      "id": 7906,
+      "beschreibung": "Autos und Elterntaxis vor der Schule gefährden Kinder. 2025 sagten rund zwei Drittel der befragten Eltern, ihre Schule habe ein Problem mit Elterntaxis.",
+      "alltag": "Vor der Schule wird es gefährlich, weil dort so viele Eltern mit dem Auto unterwegs sind",
+      "quelle_url": "https://dguv.de/de/mediencenter/pm/barometer-bildung-2025.jsp",
+      "ebene": "land",
+      "schlagwoerter": ["elterntaxi", "autos vor der schule", "verkehrschaos schule"]
+    },
+    {
+      "id": 7907,
+      "beschreibung": "Der Staat ersetzt freien Schulen nicht alle Kosten. In Sachsen erhalten neue Schulen anfangs 40 % des Ausgabensatzes; freie Schulen verlangen dort in der Regel Schulgeld.",
+      "alltag": "Die freie Schule verlangt Schulgeld oder muss sparen, weil der Staat nur einen Teil ihrer Kosten ersetzt",
+      "quelle_url": "https://www.schule.sachsen.de/finanzierung-4561.html",
+      "ebene": "land",
+      "schlagwoerter": ["freie schule", "schulgeld", "privatschule teuer", "zuschuesse", "ersatzschule"]
+    },
+    {
+      "id": 7908,
+      "beschreibung": "Wo sich mehr Kinder anmelden, als Plätze da sind, gehen Erstwünsche leer aus. In Schleswig-Holstein geschah das 2025 an Gemeinschaftsschulen mit Oberstufe in 946 Fällen.",
+      "alltag": "Mein Kind bekommt keinen Platz an der Wunschschule, weil sich dort mehr Kinder anmelden, als es Plätze gibt",
+      "quelle_url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/III/Presse/PI/2025/April/20250430_weiterfuehrende_Schulen",
+      "ebene": "land",
+      "schlagwoerter": ["wunschschule", "kein schulplatz", "schulwahl", "losverfahren"]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Der Schulweg meines Kindes ist gefährlich",
+      "ursachen_ids": [7905, 7906],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-31",
+    "art": "ki"
+  }
+}

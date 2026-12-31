@@ -1,0 +1,81 @@
+{
+  "id": 81,
+  "name": "Haustiere und Tierheime",
+  "beschreibung": "Tierheime sind voll, Tiere werden abgegeben, schlecht gehalten oder dubios gehandelt, und nicht jede Wohnung steht mit Tier offen.",
+  "ziel": "Menschen und ihre Haustiere finden verlässlich Hilfe und ein Zuhause, die Haltung ist bezahlbar, und Tiere müssen nicht unter Zucht, Handel oder schlechter Haltung leiden.",
+  "schlagwoerter": ["tierheim", "haustier", "hund", "katze", "welpen", "tierschutz", "qualzucht", "streuner"],
+  "ursachen": [
+    {
+      "id": 8101,
+      "beschreibung": "Bei exotischen Heimtieren gibt es Haltungsmängel, auch weil die Informationsquellen unzureichend sind und fundierte Haltungsstandards fehlen.",
+      "alltag": "Reptilien, Vögel, Fische oder andere Exoten werden falsch gehalten, weil verlässliche Infos und klare Standards fehlen",
+      "gilt_fuer": "exotische Vögel und Säugetiere, Reptilien, Amphibien, Fische; Hunde und Katzen nicht untersucht",
+      "quelle_url": "https://service.ble.de/ptdb/index2.php?detail_id=57204&site_key=141",
+      "ebene": "bund",
+      "schlagwoerter": ["exoten", "reptilien", "kleintiere", "haltung", "sachkunde"]
+    },
+    {
+      "id": 8102,
+      "beschreibung": "Tierfutter ist deutlich teurer geworden: für Hunde und Katzen 2025 um 35,8 % gegenüber 2020 (alle Preise 21,9 %). Manche Halter geraten in Geldnot.",
+      "alltag": "Futter und Unterhalt sind so teuer, dass Menschen ihr Tier kaum noch bezahlen können oder es abgeben",
+      "gilt_fuer": "laufende Haltungskosten, nicht Tierarztrechnungen",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_N069_73.html",
+      "ebene": "bund",
+      "schlagwoerter": ["futterkosten", "teuer", "geldnot", "abgeben", "hundesteuer"]
+    },
+    {
+      "id": 8103,
+      "beschreibung": "Fund- und Abgabetiere in Tierheimen aufzunehmen und zu vermitteln, ist für den privaten Tierschutz in der Regel nicht kostendeckend (Landesregierung NRW, 2023).",
+      "alltag": "Dem Tierheim fehlt Geld, weil das Aufnehmen und Vermitteln der Tiere mehr kostet, als dafür hereinkommt",
+      "quelle_url": "https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-5629.pdf",
+      "ebene": "land",
+      "schlagwoerter": ["tierheim", "geld", "kostendeckung", "fundtiere", "abgabetiere", "spenden"]
+    },
+    {
+      "id": 8104,
+      "beschreibung": "Im Internet können Händler Tiere anonym oder unter falschem Namen anbieten; Herkunft und Gesundheit lassen sich schwer prüfen.",
+      "alltag": "Im Netz werden Welpen aus dubiosen Quellen verkauft, und man weiß nicht, wer wirklich dahintersteckt",
+      "quelle_url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/24/1041/16.html",
+      "ebene": "bund",
+      "schlagwoerter": ["welpenhandel", "kleinanzeigen", "onlinehandel", "anonym"]
+    },
+    {
+      "id": 8105,
+      "beschreibung": "Das Qualzuchtverbot ist schwer durchzusetzen, weil der Nachweis im Einzelfall schwierig ist, und Käufern fehlt häufig das Problembewusstsein.",
+      "alltag": "Tiere werden so gezüchtet, dass sie leiden, trotzdem werden sie gekauft und kaum jemand stoppt das",
+      "quelle_url": "https://www.lgl.bayern.de/tiergesundheit/tierschutz/tierhaltung_heimtiere/et_qualzuchten.htm",
+      "ebene": "bund",
+      "schlagwoerter": ["qualzucht", "mops", "bulldogge", "zucht", "atemnot"]
+    },
+    {
+      "id": 8106,
+      "beschreibung": "Private Tierhaltungen werden nicht regelmäßig kontrolliert, sondern meist erst nach einer Anzeige oder einem Hinweis.",
+      "alltag": "Ein Tier wird zu Hause schlecht gehalten, aber keiner schaut hin, solange niemand etwas meldet",
+      "gilt_fuer": "private Haltung von Haustieren, nicht Ställe oder gewerbliche Betriebe",
+      "quelle_url": "https://www.gesetze-im-internet.de/tierschg/__16.html",
+      "ebene": "land",
+      "schlagwoerter": ["veterinaeramt", "kontrolle", "vernachlaessigt", "tierquaelerei"]
+    },
+    {
+      "id": 8107,
+      "beschreibung": "Vermieter entscheiden über Hunde und Katzen im Einzelfall, und ein Teil der Mietangebote schließt Haustiere aus; Wohnen mit Tier ist unsicher.",
+      "alltag": "Mein Vermieter erlaubt kein Haustier, oder ich finde mit Tier keine Wohnung",
+      "gilt_fuer": "Mietwohnungen",
+      "quelle_url": "https://lexetius.com/2013,972",
+      "ebene": "bund",
+      "schlagwoerter": ["vermieter", "mietwohnung", "haustierverbot", "hund"]
+    },
+    {
+      "id": 8108,
+      "beschreibung": "Unkastrierte Katzen mit Freigang und freilebende Katzen vermehren sich und lassen die Zahl der Streuner immer wieder wachsen.",
+      "alltag": "Bei uns gibt es viele streunende Katzen, weil unkastrierte Katzen ständig Nachwuchs bekommen",
+      "quelle_url": "https://presse.sachsen-anhalt.de/not-rated/2021/01/05/informationskampagne-kastration-von-katzen-ist-tierschutz",
+      "ebene": "land",
+      "schlagwoerter": ["streuner", "katzen", "kastration", "katzenschutzverordnung"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-31",
+    "art": "ki"
+  }
+}

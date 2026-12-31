@@ -1,0 +1,226 @@
+{
+  "thema_id": 78,
+  "stand": "2026-12-31",
+  "herkunft": "Perspektivenprüfung 31. 12. 2026",
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        7801
+      ],
+      "text": "Zu 1: Studienplätze, Zulassung, NC, Auswahlverfahren und Vergabe in Medizin, Psychologie und anderen beschränkten Fächern, auch Psychologie-Master. Nicht dazu: Ausbildungsplätze (Thema 71), Referendariat, Facharztweiterbildung. Zusage nur zur Ärzteversorgung ohne Studienplätze: nicht zuordnen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        7802
+      ],
+      "text": "Zu 2: Wohnheime, Studierendenwohnen, Junges Wohnen, BAföG-Wohnkostenpauschale. Nicht dazu: Wohnungsbau oder Mietrecht ohne Bezug zu Studierenden (Thema 2); Grundbedarf, Lebensunterhalt, Semesterbeitrag (Thema 31). Zuzug oder internationale Studierende nur mit Bezug auf Studienort oder Wohnraum, sonst nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        7803,
+        7804
+      ],
+      "text": "Zu 3: Darlehensanteil, Vollzuschuss, Schuldendeckel, Erlass, Rückzahlung, Studienkreditzinsen. Vollzuschuss zählt nur für 3; zusätzlich für 4 nur, wenn die Zusage ausdrücklich mehr Anträge oder weniger Schuldenangst bezweckt (betrifft eine kleine Gruppe ohne Antrag). Nicht dazu: Lebensunterhalt, Nebenjob (Thema 31); Studiengebühren (Haltung)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        7804
+      ],
+      "text": "Zu 4: vor allem Information und automatische Anspruchsprüfung; auch Kreis der Berechtigten, Elternfreibeträge, elternunabhängige Förderung. Höhere Bedarfssätze ohne Bezug auf Zugang oder Anspruch: nicht hier, sondern Thema 31. Schnellere Bescheide: 5."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        7805
+      ],
+      "text": "Zu 5: Bearbeitungszeit, Personal der Ämter, digitaler Antrag, weniger Nachweise, Abschlagszahlung. Vereinfachung des BAföG zählt für 5, für 4 nur, wenn die Zusage mehr Anspruch oder mehr Anträge nennt. Verwaltungsdigitalisierung ohne BAföG: nicht dazu."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        7806
+      ],
+      "text": "Zu 6: Grundfinanzierung der Hochschulen, Stellen in der Lehre, Befristung mit Bezug zur Lehre, Hochschulbau und Sanierung, Kürzungen oder Schwerpunktsetzung. Nur Forschungsförderung oder Exzellenz: nicht dazu. Mehr Plätze in einem Fach: 1. Wohnheimbau: 2."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        7807
+      ],
+      "text": "Zu 7: Studienorientierung, Eignungstests, Vorkurse, Studieneingang, Betreuung, Teilzeitstudium, Prüfungsversuche, Wechsel in eine Ausbildung. Nicht dazu: Berufsorientierung nur für Ausbildung (Thema 71), Schulreformen ohne Studienbezug (Thema 4). Nebenjob als Abbruchgrund: Thema 31."
+    },
+    {
+      "nr": 8,
+      "ursachen": [
+        7808
+      ],
+      "text": "Zu 8: Stellen für Absolventen, Berufseinstieg, Praxisanteile, Gründung aus der Hochschule. Wachstum, Strukturwandel oder KI nur mit Bezug auf Einstieg oder Akademiker, sonst nur als ursachen_offen. Befristung von Arbeitsverträgen: Thema 49."
+    }
+  ],
+  "suchbegriffe": {
+    "7801": {
+      "Mehr Plätze": [
+        "studienplätz",
+        "medizinstudienpl",
+        "masterpl"
+      ],
+      "Vergabe ändern": [
+        "numerus clausus",
+        "auswahlverfahren",
+        "landarztquote",
+        "eignungstest medizin"
+      ],
+      "Nachfrage lenken": [
+        "studierendenquote",
+        "akademisierung"
+      ]
+    },
+    "7802": {
+      "Geförderter Bau": [
+        "wohnheim",
+        "junges wohnen",
+        "studierendenwerk",
+        "studentenwerk"
+      ],
+      "Bauen erleichtern": [
+        "studentisches wohnen",
+        "umnutzung",
+        "dachaufstockung"
+      ],
+      "Pauschale": [
+        "wohnkostenpauschale",
+        "wohnpauschale"
+      ],
+      "Nachfrage steuern": [
+        "internationale studierende",
+        "ausländische studierende"
+      ]
+    },
+    "7803": {
+      "Zuschuss oder Erlass": [
+        "vollzuschuss",
+        "darlehensanteil",
+        "schuldendeckel",
+        "schuldenerlass"
+      ],
+      "Kredite günstiger": [
+        "studienkredit",
+        "zinsfrei"
+      ],
+      "Darlehen beibehalten oder Rückzahlung koppeln": [
+        "nachgelagert",
+        "leistungsabhängiger teilerlass",
+        "einkommensabhängige rückzahlung"
+      ]
+    },
+    "7804": {
+      "Information und Automatik": [
+        "anspruchsprüfung",
+        "bafög-beratung"
+      ],
+      "Zugang ausweiten": [
+        "elternunabhängig",
+        "elternfreibetr",
+        "einkommensfreibetr"
+      ],
+      "Begrenzen oder an Leistung binden": [
+        "leistungsstipendi",
+        "deutschlandstipendium",
+        "leistungsnachweis"
+      ]
+    },
+    "7805": {
+      "Digital und einfacher": [
+        "bafög digital",
+        "bafög-antrag",
+        "once-only"
+      ],
+      "Personal und Ämter": [
+        "bafög-ämter",
+        "bafög-amt",
+        "ausbildungsförderungsämter",
+        "bearbeitungszeit"
+      ]
+    },
+    "7806": {
+      "Mehr Grundfinanzierung": [
+        "grundfinanzierung",
+        "hochschulpakt",
+        "zukunftsvertrag studium",
+        "hochschulbau",
+        "sanierungsstau"
+      ],
+      "Personalstruktur": [
+        "dauerstellen",
+        "wissenschaftszeitvertrag",
+        "betreuungsrelation"
+      ],
+      "Umschichten oder sparen": [
+        "studienangebot",
+        "orchideenfäch",
+        "hochschulfusion",
+        "schwerpunktsetzung"
+      ],
+      "Private Mittel": [
+        "drittmittel",
+        "studiengebühr"
+      ]
+    },
+    "7807": {
+      "Betreuung und Flexibilität": [
+        "studienabbr",
+        "teilzeitstudium",
+        "studieneingang",
+        "mentoring"
+      ],
+      "Vorbereitung und Auswahl": [
+        "studierfähigkeit",
+        "studienorientierung",
+        "vorkurs",
+        "abiturstandard"
+      ],
+      "Anforderungen ändern": [
+        "prüfungsversuch",
+        "regelstudienzeit",
+        "bologna"
+      ],
+      "Andere Wege": [
+        "studienaussteiger",
+        "duales studium"
+      ]
+    },
+    "7808": {
+      "Wirtschaft und Stellen": [
+        "akademikerarbeitslos",
+        "berufseinstieg",
+        "hochschulabsolvent"
+      ],
+      "Wandel und KI": [
+        "einstiegsstelle",
+        "einstiegsjob",
+        "ki-kompetenz"
+      ],
+      "Passung zum Arbeitsmarkt": [
+        "praxissemester",
+        "bedarfsgerechte studi",
+        "berufliche bildung stärken"
+      ],
+      "Gründen": [
+        "ausgründung",
+        "gründerstipendi"
+      ]
+    }
+  },
+  "buendel": {
+    "7802": [
+      "Förderung von Wohnheimbau"
+    ],
+    "7806": [
+      "Grundfinanzierung der Hochschulen"
+    ]
+  }
+}
