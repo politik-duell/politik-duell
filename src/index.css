@@ -2579,6 +2579,35 @@ textarea {
   font-size: 0.85rem;
 }
 
+/* Suche in langen Listen der Übersicht */
+.diagramm-suche {
+  display: grid;
+  gap: 4px;
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+}
+.diagramm-suche input {
+  width: 100%;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--flaeche);
+  border: 1.5px solid var(--text-leise);
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+}
+.diagramm-suche input:focus-visible {
+  outline: 3px solid var(--fokus);
+  outline-offset: 2px;
+}
+.diagramm-suche p {
+  margin: 0;
+  color: var(--text-leise);
+}
+.diagramm-suche p:empty {
+  display: none;
+}
+
 /* Aufklappbare Balken (Ursachen, Lösungswege, Stand je Partei) */
 .diagramm-steuerung {
   display: flex;

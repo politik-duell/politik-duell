@@ -273,3 +273,12 @@ export function haltungStand(daten: Daten): HaltungStand[] {
 /** Ist ein Thema für beide Parteien eines Duells ausgewertet (Bundesprogramme)? */
 export const fuerBeideErfasst = (daten: Daten, themaId: number, parteiIds: [number, number]) =>
   parteiIds.every((id) => findeAbdeckung(daten.abdeckung, id, themaId) !== null)
+
+const suchform = (text: string) =>
+  text.toLocaleLowerCase('de-DE').replaceAll('ä', 'ae').replaceAll('ö', 'oe').replaceAll('ü', 'ue').replaceAll('ß', 'ss')
+
+/** Suche in der Übersicht: Jedes eingegebene Wort muss vorkommen, auch als Wortteil; „ü“ und „ue“ sind gleich. */
+export function suchTreffer(text: string, begriff: string): boolean {
+  const t = suchform(text)
+  return suchform(begriff).split(/\s+/).every((wort) => t.includes(wort))
+}

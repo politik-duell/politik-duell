@@ -1,10 +1,11 @@
-import { type ReactNode, useEffect, useState } from 'react'
+import { type ReactNode, useEffect, useId, useState } from 'react'
 import type { Daten } from '../data/quelle'
 import {
   fortschritt,
   haltungStand,
   instrumentStand,
   statistik,
+  suchTreffer,
   themenStand,
   type Erfassung,
   type Fortschritt,
@@ -65,6 +66,8 @@ interface Zeile {
   /** Leer: Zeile ohne Balken, nur Name und Wert (z. B. Stand je Partei). */
   segmente: { klasse: string; anteil: number }[]
   detail: string
+  /** Worin das Suchfeld sucht (zusätzlich zum Namen). */
+  suchtext?: string
   /** Aufklappbare Unterzeilen (z. B. Ursachen eines Themas). */
   kinder?: Zeile[]
 }
@@ -86,7 +89,8 @@ const ANFANGS = 8
 
 /**
  * Balkendiagramm aus Zeilen: Hover, Fokus oder Tippen zeigt die Details unter dem Diagramm.
- * Zeilen mit `kinder` klappen beim Tippen ihre Unterzeilen auf. Lange Listen sind gekürzt.
+ * Zeilen mit `kinder` klappen beim Tippen ihre Unterzeilen auf. Lange Listen sind gekürzt und durchsuchbar;
+ * die Suche läuft nur im Browser, die Eingabe wird nicht übertragen oder gespeichert.
  */
 function Balkendiagramm({
   titel,
@@ -97,6 +101,7 @@ function Balkendiagramm({
   leer,
   klasse,
   einheit,
+  suche,
 }: {
   /** Zusätzliche CSS-Klasse der Abbildung, z. B. `diagramm-prozent` für eine breitere Wertspalte. */
   klasse?: string
@@ -109,14 +114,23 @@ function Balkendiagramm({
   leer: string
   /** Mehrzahl für den Knopf „Alle … zeigen“, z. B. „Themen“. */
   einheit?: string
+  /** Beschriftung des Suchfelds; ohne sie gibt es keines. */
+  suche?: string
 }) {
+  const suchId = useId()
+  const [begriff, setBegriff] = useState('')
   const [aktiv, setAktiv] = useState<string | null>(null)
   const [offen, setOffen] = useState<ReadonlySet<number>>(new Set())
   const [alle, setAlle] = useState(false)
   const klappbar = zeilen.some((z) => z.kinder?.length)
   // Erst ab ein paar Zeilen mehr kürzen, sonst spart der Knopf nichts.
   const kuerzbar = zeilen.length > ANFANGS + 2
-  const sichtbar = kuerzbar && !alle ? zeilen.slice(0, ANFANGS) : zeilen
+  const sucht = !!suche && kuerzbar && begriff.trim() !== ''
+  const sichtbar = sucht
+    ? zeilen.filter((z) => suchTreffer(`${z.name} ${z.suchtext ?? ''}`, begriff))
+    : kuerzbar && !alle
+      ? zeilen.slice(0, ANFANGS)
+      : zeilen
   const schluessel = (z: Zeile, eltern?: number) => (eltern === undefined ? `${z.id}` : `${eltern}/${z.id}`)
   const detail = [
     ...zeilen.map((z) => [schluessel(z), z.detail]),
@@ -171,6 +185,24 @@ function Balkendiagramm({
       </figcaption>
       {steuerung}
       {legende && <Legende eintraege={legende} />}
+      {suche && kuerzbar && (
+        <div className="diagramm-suche">
+          <label htmlFor={suchId}>{suche}</label>
+          <input
+            id={suchId}
+            type="search"
+            autoComplete="off"
+            value={begriff}
+            onChange={(e) => setBegriff(e.target.value)}
+          />
+          <p role="status">
+            {sucht &&
+              (sichtbar.length
+                ? `${zahl(sichtbar.length)} von ${zahl(zeilen.length)} ${einheit ?? 'Einträgen'}`
+                : 'Dieses Wort kommt hier nicht vor. Im Spiel wird dein Anliegen oft trotzdem erkannt – versuch auch ein ähnliches Wort.')}
+          </p>
+        </div>
+      )}
       {klappbar && (
         <p className="diagramm-steuerung">
           <button type="button" className="knopf-link" onClick={() => setOffen(new Set(zeilen.map((z) => z.id)))}>
@@ -195,7 +227,7 @@ function Balkendiagramm({
           </li>
         ))}
       </ul>
-      {kuerzbar && (
+      {kuerzbar && !sucht && (
         <p className="diagramm-mehr">
           <button type="button" className="knopf-link" aria-expanded={alle} onClick={() => setAlle((a) => !a)}>
             {alle ? 'Weniger zeigen' : `Alle ${zahl(zeilen.length)} ${einheit ?? 'Einträge'} zeigen`}
@@ -416,6 +448,16 @@ function wegeSicht(themen: ThemaInstrumente[], parteien: number): Sicht {
  */
 function Themendiagramm({ daten, themen, testphase }: { daten: Daten; themen: ThemaStand[]; testphase: boolean }) {
   const [ansicht, setAnsicht] = useState<Ansicht>('auswertung')
+  // In jeder Ansicht dieselben Treffer: Beschreibung und Ursachen des Themas.
+  const suchtexte = new Map(
+    daten.themen.map((t) => [
+      t.id,
+      [
+        t.beschreibung ?? '',
+        ...daten.ursachen.filter((u) => u.thema_id === t.id).map((u) => u.beschreibung),
+      ].join(' '),
+    ]),
+  )
   const sicht =
     ansicht === 'auswertung'
       ? auswertungSicht(daten, themen)
@@ -426,6 +468,7 @@ function Themendiagramm({ daten, themen, testphase }: { daten: Daten; themen: Th
     <Balkendiagramm
       titel="Zahlen je Thema"
       einheit="Themen"
+      suche="Thema suchen"
       steuerung={
         <div className="strang-wahl" role="radiogroup" aria-label="Was das Diagramm je Thema zeigt">
           {ANSICHTEN.map((a) => (
@@ -443,6 +486,7 @@ function Themendiagramm({ daten, themen, testphase }: { daten: Daten; themen: Th
         </div>
       }
       {...sicht}
+      zeilen={sicht.zeilen.map((z) => ({ ...z, suchtext: suchtexte.get(z.id) }))}
     />
   )
 }
@@ -453,6 +497,7 @@ function Haltungsdiagramm({ haltungen }: { haltungen: HaltungStand[] }) {
     <Balkendiagramm
       titel="Positionen je Haltung"
       einheit="Haltungen"
+      suche="Haltung suchen"
       unterzeile="Eine Haltungskarte gibt es erst, wenn die Positionen aller Parteien erfasst sind („Alle oder keine“); ✓ = im Spiel"
       legende={[
         { klasse: 'st-massnahmen', label: 'Position erfasst' },
@@ -466,6 +511,7 @@ function Haltungsdiagramm({ haltungen }: { haltungen: HaltungStand[] }) {
         return {
           id: h.id,
           name: `${h.vollstaendig ? '✓ ' : ''}${kurz(h.frage)}`,
+          suchtext: h.frage,
           wert: `${erfasst}/${h.parteien}`,
           segmente: [
             { klasse: 'st-massnahmen', anteil: anteil(h.positionen) },
@@ -666,7 +712,8 @@ function Inhalt({ daten }: { daten: Daten }) {
 
       <h2>Dein Thema fehlt?</h2>
       <p>
-        Du kannst es trotzdem nennen: Das Spiel gibt dann eine vorläufige Einschätzung ohne Wertung. Gespeichert wird
+        Du kannst es trotzdem nennen: Das Spiel schlägt dann verwandte Themen vor, wenn es welche kennt, oder gibt eine
+        vorläufige Einschätzung ohne Wertung. Gespeichert wird
         aus dem Spiel nichts – damit wir das Thema aufnehmen können, <a href="#/vorschlag">schlag es vor</a>. Wie wir
         bewerten, steht unter <a href="#/methode">So bewerten wir</a>; alle
         Daten mit Belegen liegen im <a href={BETREIBER.quellcode}>öffentlichen Quellcode</a>.
