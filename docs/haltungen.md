@@ -334,3 +334,38 @@ Ergebnis (KI-Entwurf, Einordnung ohne Parteinamen, 27. 12. 2026; Seite im Bundes
 | 52 | SPD (49), Grüne (121), Linke (47) | – | CDU/CSU (9), AfD (152), BSW (34) | FDP |
 
 In vier Zitaten (38, 45, 48, 52) blieb das Wort „Ampel“ für die Einordnung sichtbar.
+
+### Haltungen 53–62 (28. 12. 2026, Plan Abdeckung)
+
+Phase A als KI-Entwurf, KI-Freigabe 28. 12. 2026. Die Kernzahlen zu 53–57 und 62 sind an den verlinkten Seiten abgeglichen, soweit abrufbar; die übrigen Zitate der Quellen hat ein Abrufwerkzeug ausgelesen.
+
+| Nr. | Frage | Quellen der Zielkonflikte |
+| --- | --- | --- |
+| 53 | Soll Deutschland am Ziel festhalten, bis 2045 klimaneutral zu werden? | [ariadneprojekt.de](https://ariadneprojekt.de/publikation/report-szenarien-zur-klimaneutralitat-2045/), [idw-online.de](https://idw-online.de/de/news864490), [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1007974), [kfw.de](https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_909120.html) |
+| 54 | Soll der Staat ausgewählte Branchen oder Unternehmen gezielt mit Fördergeld unterstützen? | [diw.de](https://www.diw.de/de/diw_01.c.937484.de/publikationen/diw_aktuell/2025_0109/wettbewerbsorientierte_strategische_industriepolitik_als_antwort_auf_den_investitionsstau_in_deutschland.html), [kielinstitut.de](https://www.kielinstitut.de/publications/news/high-subsidies-despite-budget-bottlenecks) |
+| 55 | Sollen Messenger-Dienste private Nachrichten auch ohne konkreten Verdacht automatisch auf Darstellungen von Kindesmissbrauch durchsuchen müssen? | [bka.de](https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/260721_PM_BLB_SexualdeliktezNvKindernuJugendlichen.html), [edps.europa.eu](https://www.edps.europa.eu/press-publications/press-news/press-releases/2022/combat-child-sexual-abuse-online-presents-serious-risks-fundamental-rights_en), [arxiv.org](https://arxiv.org/abs/2110.07450) |
+| 56 | Soll der Staat die wirtschaftliche Abhängigkeit von China gezielt verringern, auch wenn das Kosten verursacht? | [destatis.de](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_N023_51.html), [iwkoeln.de](https://www.iwkoeln.de/presse/pressemitteilungen/adriana-neligan-cornelius-baehr-hubertus-bardt-edgar-schmitz-kritische-rohstoffe-aus-china-sechs-von-zehn-betroffenen-firmen-fuerchten-produktionsstopps.html), [kielinstitut.de](https://www.kielinstitut.de/publications/news/cost-of-decoupling-from-china-for-german-economy-severe-but-not-devastating) |
+| 57 | Soll ein bedingungsloses Grundeinkommen für alle eingeführt werden? | [diw.de](https://www.diw.de/de/diw_01.c.699957.de/publikationen/wochenberichte/2019_49_1/starke_nichtinanspruchnahme_von_grundsicherung_deutet_auf_hohe_verdeckte_altersarmut.html), [beck-aktuell.de](https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/wissenschaftlicher-beirat-bedingungsloses-grundeinkommen-nicht-machbar-2021-09-15), [wirtschaftsdienst.eu](https://www.wirtschaftsdienst.eu/inhalt/jahr/2025/heft/5/beitrag/bedingungsloses-grundeinkommen-sind-experimente-sinnvoll.html) |
+| 58 | Sollen Geschäfte häufiger sonntags öffnen dürfen? | [cep.lse.ac.uk](https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=4592), [ideas.repec.org](https://ideas.repec.org/p/cpr/ceprdp/20409.html), [bundesverfassungsgericht.de](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/12/rs20091201_1bvr285707.html) |
+| 59 | Sollen Staatsbedienstete wie Lehrkräfte oder Richterinnen und Richter im Dienst sichtbare Zeichen ihrer Religion tragen dürfen? | [bundesverfassungsgericht.de](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2015/bvg15-014.html) |
+| 60 | Sollen in Deutschland weiterhin Atomwaffen der USA stationiert sein? | [swp-berlin.org](https://www.swp-berlin.org/10.18449/2020A48/), [blog.prif.org](https://blog.prif.org/2020/07/08/mitgehangen-mitgefangen-argumente-aus-der-nuklearen-teilhabe-auszusteigen/) |
+| 61 | Sollen Kinder länger als bis zur vierten Klasse gemeinsam lernen, bevor sie auf verschiedene Schulformen aufgeteilt werden? | [ifo.de](https://www.ifo.de/en/press-release/2024-05-13/educational-opportunities-differ-markedly-between-germanys-federal-states), [researchonline.lse.ac.uk](https://researchonline.lse.ac.uk/id/eprint/108478), [fachportal-paedagogik.de](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=3356323), [iab.de](https://iab.de/publication/?id=6655295) |
+| 62 | Soll privates Silvesterfeuerwerk verboten werden? | [dog.org](https://dog.org/pressemeldungen/zehn-jahres-statistik-zu-augenverletzungen-an-silvester), [umweltbundesamt.de](https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk), [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1133806), [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC12192314/) |
+
+Ergebnis (KI-Entwurf, Einordnung ohne Parteinamen, 28. 12. 2026; Seite im Bundesprogramm in Klammern):
+
+| ID | ja | teils | nein | keine Aussage |
+| --- | --- | --- | --- | --- |
+| 53 | Grüne (38), Linke (32) | CDU/CSU (23), SPD (33) | FDP (40), AfD (80), BSW (10) | – |
+| 54 | CDU/CSU (27), SPD (6), Grüne (24), Linke (30), BSW (13) | AfD (165) | FDP (36) | – |
+| 55 | – | – | Grüne (115), FDP (24), Linke (49), BSW (43) | CDU/CSU, SPD, AfD |
+| 56 | Grüne (146) | CDU/CSU (20), SPD (61), FDP (49), BSW (13) | AfD (94) | Linke |
+| 58 | – | – | CDU/CSU (59), Linke (50) | SPD, Grüne, FDP, AfD, BSW |
+| 59 | Linke (50) | AfD (126) | – | CDU/CSU, SPD, Grüne, FDP, BSW |
+| 60 | CDU/CSU (52), Grüne (153) | – | Linke (23), BSW (6) | SPD, FDP, AfD |
+| 61 | Linke (39), BSW (24) | – | AfD (159) | CDU/CSU, SPD, Grüne, FDP |
+| 62 | Grüne (54) | SPD (43), Linke (35) | – | CDU/CSU, FDP, AfD, BSW |
+
+Zurückgestellt: 57 (Grundeinkommen) – nur die SPD äußert sich erkennbar (nein, S. 14), nötig sind zwei Programme.
+
+Hinweise: Bei 53 nennt das SPD-Programm kein Zieljahr (ganzer Text geprüft), daher „teils“. Bei 59 fordert die AfD nur ein Kopftuchverbot, andere religiöse Zeichen nennt sie nicht, daher „teils“. Für die Einordnung sichtbar blieben „Ampel“ (55) und „christlichen“ (58).

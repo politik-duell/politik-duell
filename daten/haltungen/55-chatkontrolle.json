@@ -1,0 +1,100 @@
+{
+  "id": 55,
+  "frage": "Sollen Messenger-Dienste private Nachrichten auch ohne konkreten Verdacht automatisch auf Darstellungen von Kindesmissbrauch durchsuchen müssen?",
+  "beschreibung": "Ob Anbieter verpflichtet werden sollen, private Chats automatisch auf solche Darstellungen zu prüfen, oder ob es keine Pflicht zur Durchsuchung ohne Verdacht geben soll.",
+  "verwandte_themen": [9, 58, 69],
+  "zielkonflikte": [
+    {
+      "seite": "ja",
+      "text": "Wer die Pflicht will, nennt den Schutz von Kindern und das Aufdecken von Taten. Laut Bundeskriminalamt kamen 2025 über 100.000 strafrechtlich relevante Hinweise von der US-Organisation NCMEC. Das BKA sah zudem seit April 2026 eine Lücke beim Erkennen und Melden solcher Inhalte in der EU.",
+      "quelle_url": "https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/260721_PM_BLB_SexualdeliktezNvKindernuJugendlichen.html"
+    },
+    {
+      "seite": "nein",
+      "text": "Wer die Pflicht ablehnt, nennt die Vertraulichkeit privater Nachrichten. Die europäischen Datenschutzbehörden warnten 2022, der damalige EU-Vorschlag könne zu einem allgemeinen und unterschiedslosen Durchsuchen fast aller elektronischen Kommunikation führen.",
+      "quelle_url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2022/combat-child-sexual-abuse-online-presents-serious-risks-fundamental-rights_en"
+    },
+    {
+      "seite": "nein",
+      "text": "Wer sie ablehnt, nennt auch die IT-Sicherheit. Nach einer 2024 begutachtet veröffentlichten Studie von Sicherheitsforschern schafft das Durchsuchen auf dem eigenen Gerät Risiken für alle und lässt sich umgehen oder missbrauchen.",
+      "quelle_url": "https://arxiv.org/abs/2110.07450"
+    }
+  ],
+  "einordnung": {
+    "ja": "Will Anbieter verpflichten, private Nachrichten auch ohne konkreten Verdacht automatisch auf strafbare Darstellungen zu prüfen.",
+    "teils": "Will eine solche Prüfung nur begrenzt oder unter Bedingungen (etwa nur bekanntes Material, nur bestimmte Dienste, nur ohne Eingriff in die Verschlüsselung) oder unterstützt eine freiwillige Prüfung durch die Anbieter ohne Pflicht.",
+    "nein": "Lehnt das Durchsuchen privater Nachrichten ohne Verdacht ab (etwa \"keine Chatkontrolle\"), auch wenn gezielte Überwachung bei konkretem Verdacht befürwortet wird."
+  },
+  "suchbegriffe": ["chatkontrolle", "messenger", "verschlüsselung", "private kommunikation", "private nachrichten", "kommunikationsgeheimnis", "client-side", "hintertür", "missbrauchsdarstellung", "kinderpornogra"],
+  "schlagwoerter": ["chatkontrolle", "chats mitlesen", "messenger", "verschluesselung", "whatsapp ueberwachung"],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel Recht und Ordnung sowie digitaler Raum (S. 38–41) gelesen, Suche nach Chat, Messenger, Verschlüsselung, Missbrauch, IP-Adressen: nur IP-Speicherung, Quellen-TKÜ und Online-Durchsuchung, nichts zum verdachtslosen Durchsuchen privater Nachrichten.",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel 16 Sicherheit und Gewalt (S. 42–46, darin Gewalt und Kriminalität im Netz S. 44–45) gelesen, Suche nach Chatkontrolle, Messenger, Verschlüsselung, private Nachrichten, Missbrauchsdarstellung, Kinderpornografie, Überwachung, IP-Adressen, Vorratsdaten: nichts zum verdachtslosen Durchsuchen privater Nachrichten.",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "nein",
+      "kurzfassung": "Lehnt Chatkontrolle, Vorratsdatenspeicherung und biometrische Erfassung im öffentlichen Raum als anlasslose Massenüberwachung ab.",
+      "zitat": "Instrumente der anlasslosen Massenüberwachung wie Vorratsdatenspeicherungen, Chatkontrolle oder die biometrische Erfassung im öffentlichen Raum lehnen wir ab.",
+      "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=115",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "nein",
+      "kurzfassung": "Lehnt Chatkontrollen und andere anlasslose Datenerfassung ab und will ein Recht auf Verschlüsselung.",
+      "zitat": "Dazu gehört ein Recht auf Verschlüsselung, damit private Kommunikation privat bleibt. Wir lehnen Netzsperren, Chatkontrollen, Uploadfilter, die Vorratsdatenspeicherung und andere Formen der anlasslosen Datenerfassung ab.",
+      "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=24",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "keine_aussage",
+      "begruendung": "Kapitel Digitalisierung (S. 47-50), Grundrechte/Innere Sicherheit (S. 117-126) und Suche nach Chatkontrolle, Messenger, Verschlüsselung, private Nachrichten, Verdacht, Kindesmissbrauch: nichts zum Durchsuchen privater Nachrichten.",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "nein",
+      "kurzfassung": "Will Chatkontrollen und biometrische Videoüberwachung verbieten.",
+      "zitat": "Biometrische Videoüberwachung und Chat-Kontrollen wollen wir verbieten",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=49",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "nein",
+      "kurzfassung": "Will anlasslose Datenaufzeichnung und den Zugriff auf private Kommunikation stoppen und nennt die Chatkontrolle als Beispiel.",
+      "zitat": "Neben der privatwirtschaftlichen Gier nach Daten werden auch von staatlicher Seite immer wieder Rufe laut, massenhaft und anlasslos Daten aufzuzeichnen und den vollständigen Zugriff auf die private Kommunikation aller Bürger zu ermöglichen. Beispielhaft sind die Diskussionen zur „Chatkontrolle“ in der EU und die jüngst von der Rest-Ampel wieder ins Spiel gebrachte Vorratsdatenspeicherung. […] Diesen Weg in die völlige Überwachung wollen wir stoppen",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=43",
+      "stand": "2026-12-28",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
+}
