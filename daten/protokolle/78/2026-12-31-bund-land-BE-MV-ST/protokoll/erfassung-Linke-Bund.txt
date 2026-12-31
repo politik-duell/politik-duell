@@ -1,0 +1,91 @@
+{
+  "partei_id": 16,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "BAföG für alle: unabhängig von Eltern, Alter und Herkunft, existenzsichernd, unbefristet und als Vollzuschuss.",
+      "ursachen_ids": [7803, 7804],
+      "zitat": "Die Linke fordert, ein BAföG für alle, das heißt: eltern-, alters- und herkunftsunabhängig, existenzsichernd, unbefristet und als «Vollzuschuss».",
+      "seite": 40
+    },
+    {
+      "beschreibung": "Studierendenwerke ausreichend finanzieren, damit sie Semesterbeiträge, Mensapreise und Wohnkosten für Studierende senken können.",
+      "ursachen_ids": [7802],
+      "buendel": "Förderung von Wohnheimbau",
+      "zitat": "Die Studierendenwerke müssen ausreichend finanziert werden, damit sie die Semesterbeiträge, Mensapreise und Wohnkosten für Studierende senken können.",
+      "seite": 40
+    },
+    {
+      "beschreibung": "Grundfinanzierung der Hochschulen statt Abhängigkeit von Drittmitteln.",
+      "ursachen_ids": [7806],
+      "buendel": "Grundfinanzierung der Hochschulen",
+      "zitat": "Wir fordern eine Grundfinanzierung der Hochschulen statt Abhängigkeit von Drittmitteln: So wollen wir Wissenschaftsfreiheit sichern und Kettenbefristungen von Arbeitsverhältnissen verhindern",
+      "seite": 41
+    },
+    {
+      "beschreibung": "Dauerstellen für Daueraufgaben in Forschung und Lehre, insbesondere für PostDocs.",
+      "ursachen_ids": [7806],
+      "zitat": "Wir fordern Dauerstellen für Daueraufgaben insbesondere für sogenannte PostDocs, die zentrale Aufgaben in Forschung und Lehre übernehmen",
+      "seite": 41
+    },
+    {
+      "beschreibung": "Sondervermögen von 100 Milliarden Euro für Sanierung und Modernisierung von Bildungseinrichtungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7806],
+      "zitat": "Bis dahin fordern wir vom Bund ein 100-Milliarden-Euro-Sondervermögen für die Sanierung, Modernisierung und Unterstützung von Bildungseinrichtungen",
+      "seite": 38
+    },
+    {
+      "beschreibung": "Mentoringprogramm für Studierende aus Nichtakademikerfamilien.",
+      "ursachen_ids": [7807],
+      "zitat": "Wir wollen ein Mentoringprogramm für Studierende aus Nichtakademikerfamilien einführen",
+      "seite": 40
+    },
+    {
+      "beschreibung": "Zugang zur Universität auch mit Fachabitur oder beruflicher Ausbildung erleichtern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7801],
+      "zitat": "Wir wollen den Zugang zur Universität mit Fachabitur, beruflicher Ausbildung oder vergleichbare Abschlüsse sollen reichen",
+      "seite": 40
+    },
+    {
+      "beschreibung": "Zusätzliche Studienplätze für Geflüchtete und andere Studierende schaffen, bei vereinfachtem Zugang.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7801],
+      "zitat": "Wir fordern für Geflüchtete und andere Studierende eine unbürokratische Anerkennung von Abschlüssen und einen vereinfachten Zugang zum Studium Dafür müssen zusätzliche Studienplätze geschaffen werden.",
+      "seite": 40
+    }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7805, "seiten": [40], "grund": "Keine Aussage zu Bearbeitungszeit, Personal oder Digitalisierung der BAföG-Ämter; nur BAföG für alle (S. 40)." },
+    { "ursache": 7808, "seiten": [28, 38, 40, 41], "grund": "Keine Zusage zu Stellen oder Berufseinstieg für Akademiker; S. 28 nennt nur allgemeine Beschäftigungsmaßnahmen und Weiterbildung bei Erwerbslosigkeit." }
+  ],
+  "neue_buendel": [
+    { "ursache": 7806, "name": "Befristung und Dauerstellen", "seite": 41 },
+    { "ursache": 7806, "name": "Sondervermögen für Bildungseinrichtungen", "seite": 38 }
+  ]
+}
+
+Protokoll (Thema 78, Linke Bund):
+
+Gelesen: Inhaltsverzeichnis (S. 2 bis 4); Kapitel 10 Gute Bildung (S. 38 bis 41, vollständig); Kapitel 2 Wohnen (S. 8 bis 9, vollständig); Kapitel 4 (S. 15, Bürgergeld); Kapitel 7 (S. 27 und 28, vollständig); Fundstellen S. 38, 39, 40, 41.
+
+Grenzfälle:
+- S. 40 Studierendenwerke: Die Zusage betrifft die Betriebsfinanzierung der Studierendenwerke, nicht den Bau. Sie ist dennoch dem Wohnangebot zugeordnet (Wohnkosten, Träger der Wohnheime). Bündel „Förderung von Wohnheimbau“ gesetzt.
+- S. 40 BAföG für alle: Vollzuschuss und Kreis der Berechtigten in einer Zusage, daher 7803 und 7804.
+- S. 40 Zugang mit Fachabitur und zusätzliche Studienplätze für Geflüchtete: nur als ursachen_offen, da nicht auf beschränkte Fächer bezogen.
+- S. 38 Sondervermögen: „Bildungseinrichtungen“ ohne ausdrückliche Nennung der Hochschulen, daher ursachen_offen.
+
+Nicht erfasst:
+- S. 39 Azubi-Wohnheime („Unternehmen sollten … finanziell zu beteiligen“): nur Auszubildende und Formulierung „sollten“ (Prüfauftrag), nicht aufgenommen.
+- S. 41 Hochschul-Digitalpakt: gleicher Hebel wie das Sondervermögen (öffentliche Investition), Ausstattung statt Grundfinanzierung; Protokoll only, nicht erfasst.
+- S. 41 Promotionsstellen mindestens sechs Jahre und Tarifsperre: gleicher Hebel wie Dauerstellen (Befristung), nicht gesondert erfasst.
+- S. 38 Schulen, Kitas, Lehrkräfte: keine Hochschulen-Ursache (Thema 79, 80 oder Bildungsthemen).
+- S. 40 Studiengebühren („gegen Studiengebühren“): Haltung, keine Zusage.
+- S. 40 Studierendenschaften, Zivilklauseln, Kooperationen (S. 40 bis 41): nicht zu einer Ursache dieses Themas.
+- S. 15 Bürgergeld-Sanktionen („ohne Gängelung und Strafen“): keine Ursache dieses Themas.
+- S. 28 Weiterbildungsgeld und Erwerbslosigkeit: keine Einstiegs- oder Akademikerzusage (7808).
+
+Richtungen ohne Maßnahme: 7805 (BAföG-Ämter), 7804 (nur über BAföG für alle erfasst, Information und Automatik nicht im Text), 7808 (Berufseinstieg).
+
+Seiten ohne Text: 1, 59, 60 (nicht relevant).

@@ -1,0 +1,2799 @@
+{
+  "pruefsumme": "77f207aa952a2f8fb46cc507c4fbaa19ceeb8041cc0c24d9cd02fb9794eee126",
+  "thema": {
+    "id": 78,
+    "name": "Studium: Studienplatz, Wohnheim, Abschluss und Schulden",
+    "ziel": "Studierende bekommen einen Platz in ihrem Fach und ein Zimmer, erhalten zustehende Förderung rechtzeitig, schließen ohne drückende Schulden ab und finden passende Arbeit."
+  },
+  "ursachen": [
+    {
+      "id": 7801,
+      "beschreibung": "In einigen Fächern gibt es viel mehr Bewerbungen als Plätze: Im Wintersemester 2025/26 kamen an Universitäten je Studienanfänger 3,0 Bewerbende in Medizin und 5,5 in Psychologie.",
+      "ebene": "land"
+    },
+    {
+      "id": 7802,
+      "beschreibung": "Das Wohnangebot für Studierende reicht nicht für die Nachfrage. 2025 lag in 33 von 70 untersuchten Städten die Miete für kleine Wohnungen oder WG-Zimmer über der BAföG-Pauschale von 380 Euro.",
+      "ebene": "land"
+    },
+    {
+      "id": 7803,
+      "beschreibung": "Studienförderung läuft teils über Schulden: BAföG gibt es an Hochschulen in der Regel zur Hälfte als Darlehen. Studienkredite kommen mit Zinsen hinzu.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7804,
+      "beschreibung": "Bis zu 70 % der Berechtigten beziehen kein BAföG (Studie 2025). Ohne Antrag halten sich 82,2 % fälschlich für nicht förderfähig; nur 13,2 % kennen den Anspruch, davon scheuen 62 % Schulden.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7805,
+      "beschreibung": "BAföG-Ämter kommen teils nicht nach: In München dauerte die Bearbeitung Ende 2026 im Schnitt sechs bis neun Monate, laut Stadt wegen vieler Anträge und Personalengpässen.",
+      "ebene": "land"
+    },
+    {
+      "id": 7806,
+      "beschreibung": "Hochschulen fehlt Geld: In Hessen müssen sie 2026 rund 30 Millionen Euro (1,3 % des Budgets 2025) einsparen, Stellen fallen weg. Viele Gebäude sind zudem sanierungsbedürftig.",
+      "ebene": "land"
+    },
+    {
+      "id": 7807,
+      "beschreibung": "Voraussetzungen der Studierenden und Anforderungen des Studiums passen oft nicht zusammen. 28 % der deutschen Bachelorstudierenden der Anfangsjahrgänge 2016/17 brachen ab.",
+      "ebene": "land"
+    },
+    {
+      "id": 7808,
+      "beschreibung": "Für Einsteiger gibt es weniger Stellen, vor allem wegen schwacher Wirtschaft, auch durch Transformation und KI. Arbeitslose Akademiker unter 30: 23.000 (Sept. 2021), rund 46.000 (Sept. 2026).",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        7801
+      ],
+      "text": "Zu 1: Studienplätze, Zulassung, NC, Auswahlverfahren und Vergabe in Medizin, Psychologie und anderen beschränkten Fächern, auch Psychologie-Master. Nicht dazu: Ausbildungsplätze (Thema 71), Referendariat, Facharztweiterbildung. Zusage nur zur Ärzteversorgung ohne Studienplätze: nicht zuordnen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        7802
+      ],
+      "text": "Zu 2: Wohnheime, Studierendenwohnen, Junges Wohnen, BAföG-Wohnkostenpauschale. Nicht dazu: Wohnungsbau oder Mietrecht ohne Bezug zu Studierenden (Thema 2); Grundbedarf, Lebensunterhalt, Semesterbeitrag (Thema 31). Zuzug oder internationale Studierende nur mit Bezug auf Studienort oder Wohnraum, sonst nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        7803,
+        7804
+      ],
+      "text": "Zu 3: Darlehensanteil, Vollzuschuss, Schuldendeckel, Erlass, Rückzahlung, Studienkreditzinsen. Vollzuschuss zählt nur für 3; zusätzlich für 4 nur, wenn die Zusage ausdrücklich mehr Anträge oder weniger Schuldenangst bezweckt (betrifft eine kleine Gruppe ohne Antrag). Nicht dazu: Lebensunterhalt, Nebenjob (Thema 31); Studiengebühren (Haltung)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        7804
+      ],
+      "text": "Zu 4: vor allem Information und automatische Anspruchsprüfung; auch Kreis der Berechtigten, Elternfreibeträge, elternunabhängige Förderung. Höhere Bedarfssätze ohne Bezug auf Zugang oder Anspruch: nicht hier, sondern Thema 31. Schnellere Bescheide: 5."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        7805
+      ],
+      "text": "Zu 5: Bearbeitungszeit, Personal der Ämter, digitaler Antrag, weniger Nachweise, Abschlagszahlung. Vereinfachung des BAföG zählt für 5, für 4 nur, wenn die Zusage mehr Anspruch oder mehr Anträge nennt. Verwaltungsdigitalisierung ohne BAföG: nicht dazu."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        7806
+      ],
+      "text": "Zu 6: Grundfinanzierung der Hochschulen, Stellen in der Lehre, Befristung mit Bezug zur Lehre, Hochschulbau und Sanierung, Kürzungen oder Schwerpunktsetzung. Nur Forschungsförderung oder Exzellenz: nicht dazu. Mehr Plätze in einem Fach: 1. Wohnheimbau: 2."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        7807
+      ],
+      "text": "Zu 7: Studienorientierung, Eignungstests, Vorkurse, Studieneingang, Betreuung, Teilzeitstudium, Prüfungsversuche, Wechsel in eine Ausbildung. Nicht dazu: Berufsorientierung nur für Ausbildung (Thema 71), Schulreformen ohne Studienbezug (Thema 4). Nebenjob als Abbruchgrund: Thema 31."
+    },
+    {
+      "nr": 8,
+      "ursachen": [
+        7808
+      ],
+      "text": "Zu 8: Stellen für Absolventen, Berufseinstieg, Praxisanteile, Gründung aus der Hochschule. Wachstum, Strukturwandel oder KI nur mit Bezug auf Einstieg oder Akademiker, sonst nur als ursachen_offen. Befristung von Arbeitsverträgen: Thema 49."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Landesflächen kostengünstig für studentisches Wohnen nutzbar machen",
+      "zitat": "Landesflächen kostengünstig für studentisches Wohnen nutzbar machen",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "987bf3911a520d7e"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Hochschulen sollen sich für Orientierungsstudien öffnen.",
+      "zitat": "Die Hochschulen sollen sich für Orientierungsstudien öffnen.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "d0a047ddd2025c40"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "bund",
+      "beschreibung": "Duales Studium soll stärker gefördert und Schutzrechte des Berufsbildungsgesetzes sollen darauf ausgeweitet werden.",
+      "zitat": "Darüber hinaus werden wir das duale Studium stärker fördern und die Schutzrechte des Berufsbildungsgesetzes auch auf diesen Ausbildungsweg ausweiten.",
+      "ursachen_ids": [
+        7807
+      ],
+      "ursachen_offen": [
+        7808
+      ],
+      "pruefsumme": "7859be5af30ec435"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Studiengebühren werden abgelehnt",
+      "zitat": "Studiengebühren lehnt [Partei] ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "0a122405dce995db"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Nachteilsausgleich für Studierende mit Care-Aufgaben, Erwerbstätigkeit oder Behinderung sichern.",
+      "zitat": "Einen Nachteilsausgleich für Studierende mit Care-Aufgaben, Erwerbstätigkeit oder Behinderung sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "32918f386e4da4d3"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Grundausstattung der Hochschulen verbessern, indem die Grundzuweisung erhöht wird.",
+      "zitat": "Die finanzielle Grundausstattung der Hochschulen verbessern, indem die Grundzuweisung an die Universitäten und Hochschulen erhöht wird.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "036c8f82a241cc03"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Tarifaufwüchse im öffentlichen Dienst, auch an Hochschulen, vom Land vollständig ausgleichen.",
+      "zitat": "Tarifaufwüchse im öffentlichen Dienst müssen vom Land vollständig ausgeglichen werden.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "f020cd10466073e2"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Mehr Studienplätze für Ärzte und Apotheker im Land, statt Abwerbung von Medizinern aus dem Ausland",
+      "zitat": "Langen Wartezeiten auf einen Arzttermin begegnen wir zudem mit einem Mehr an Studienplätzen. […] Statt Abwerbungen von Medizinern im Ausland wollen wir das Studienplatzangebot für Ärzte und Apotheker hier forcieren.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "b43bc055059dc9c8"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Bologna-Studienstruktur (BA/MA) rückabwickeln und zu den deutschen Studienabschlüssen zurückkehren.",
+      "zitat": "Deshalb werden wir den Bologna-Prozess rückabwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "f5cb943d6e9ca9da"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Junges Wohnen: höherer Landesmittel-Anteil für Wohnheimplätze, auch für Auszubildende",
+      "zitat": "Wir wollen: das Bundesförderprogramm für „Junges Wohnen“ mit einem deutlich höheren Landesmittel-Anteil ausstatten, damit Auszubildende ebenso von Wohnheimplätzen profitieren können",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "13f8edb699665500"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Wohnheime für Auszubildende sollen gemeinsam mit den landeseigenen Betrieben aufgebaut werden.",
+      "zitat": "Auch das Azubi-Wohnen wollen wir durch den Aufbau von Wohnheimen in Zusammenarbeit mit den landeseigenen Betrieben stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "4278b27a456b6f81"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Junges Wohnen stärken: Studierende und Auszubildende sollen über ein neues Vermietungskonzept der landeseigenen Wohnungsunternehmen leichteren Zugang zu bezahlbarem Wohnraum erhalten.",
+      "zitat": "Gleichzeitig wollen wir „Junges Wohnen“ stärken und Studierenden und Auszubildenden mit einem neuen Vermietungskonzept bei den landeseigenen Wohnungsunternehmen den Zugang zu bezahlbarem Wohnraum in der ganzen Stadt erleichtern.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "7c0a7939b5cc776e"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Aufnahmeprüfungen der Hochschulen für einen Teil der Studienplätze",
+      "zitat": "Die [Land] Hochschulen sollen daher das Recht erhalten, für einen Teil ihrer Studienplätze eigene Aufnahmeprüfungen durchzuführen.",
+      "ursachen_ids": [
+        7807
+      ],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "2c50558d575c1b51"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "BAföG-Anträge einfacher und vollständig digital stellen, bearbeiten und schneller bescheiden",
+      "zitat": "Wir sorgen dafür, dass BAföG-Anträge künftig einfacher und vollständig digital gestellt, bearbeitet und damit schneller beschieden werden können.",
+      "ursachen_ids": [
+        7805
+      ],
+      "pruefsumme": "4e3c68643a389fd0"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Änderung des Zulassungsrechts für Psychologie, Medizin und Soziale Arbeit als Vorschlag, um den Gesundheitsdienst attraktiver zu machen.",
+      "zitat": "Wir schlagen vor, die Attraktivität des ÖGD für Gesundheitspersonal zu steigern, auch über eine Änderung des Zulassungsrechts zu den [Land] Hochschulen für Psychologie, Medizin und Soziale Arbeit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "c205c42602d8db34"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Grundfinanzierung der Hochschulen erhöhen, um die Abhängigkeit von Drittmitteln zurückzufahren",
+      "zitat": "Wir wollen die entstandene Abhängigkeit der Hochschulen von Drittmitteln zurückfahren und deshalb die Grundfinanzierung der Hochschulen erhöhen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "2c837a4de21c4757"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Mentoring- und Trägerprogramme stärken, damit mehr junge Menschen aus Familien ohne Hochschulerfahrung ihr Studium schaffen.",
+      "zitat": "Mentoring- und Trägerprogramme stärken wir, damit mehr junge Menschen aus Nicht-Akademikerfamilien erfolgreich ins Studium finden.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "fb92a5c89512c515"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Programm „Junges Wohnen“ fördert Neubau und Sanierung von Studierendenwohnheimen.",
+      "zitat": "Bezahlbares studentisches Wohnen fördern wir durch das Programm „Junges Wohnen“, das den Neubau und die Sanierung von Wohnheimen unterstützt.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "2498fb1f6d0633de"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Ausbildungskapazitäten der Hochschulen sollen gesetzlich verbindlich am prognostizierten Einstellungsbedarf ausgerichtet werden.",
+      "zitat": "Wir wollen gesetzlich regeln, dass die Ausbildungskapazitäten an den Hochschulen verbindlich an den prognostizierten Einstellungsbedarf angepasst werden müssen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "58b35cf9f317544a"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Auf- und Ausbau unbefristeter Professuren in der Geschlechterforschung",
+      "zitat": "Der Auf- und Ausbau unbefristeter Professuren mit (Teil-)Denomination in der Geschlechterforschung wird gestärkt.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "7b052f7eb63e01f2"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Zukunftsvertrag Studium und Lehre mit zusätzlichen Landesmitteln kofinanzieren",
+      "zitat": "Wir wollen: […] aufgabengerechte Finanzierung sichern und den „Zukunftsvertrag Studium und Lehre sichern“ durch zusätzliche Landesmittel kofinanzieren",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "18cedf88fa7f1be2"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Fachabhängige Studiengebühren ab 1.500 Euro pro Semester für Studierende aus Nicht-EU-Staaten",
+      "zitat": "Deshalb ist es angemessen, diese Studenten auch an den Studienkosten zu beteiligen. Wir werden fachabhängige Studiengebühren ab 1.500 Euro pro Semester einführen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "19da02f3a8a976f5"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Landesstipendien für Studium und Promotion alternativ zum BAföG aufbauen.",
+      "zitat": "Wir werden deshalb alternativ zu dem Bafög-System eine Landesförderung aufbauen, die Stipendien für Promotion und Studium vergibt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7805
+      ],
+      "pruefsumme": "7029385ddfd7a0eb"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Unterstützungsangebote bei Krise, Fachwechsel und Studienverlauf ausbauen („eine Tür – viele Hilfen“)",
+      "zitat": "Wir wollen: […] Unterstützungsangebote ausbauen (Krise, Fachwechsel, Studienverlauf) – „eine Tür – viele Hilfen“",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "274277f0aead7246"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Investitionen in Gebäude und Infrastruktur der Hochschulen, damit sie klimaneutral werden.",
+      "zitat": "Klimaneutrale Hochschulen durch Investitionen in Gebäude und Infrastruktur befördern.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "d7a6afc4d6c2fe3f"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Hochschulgebäude sanieren und neu bauen über eine vom Land ausfinanzierte Hochschulbaugesellschaft.",
+      "zitat": "Wissenschaftsgebäude sanieren, modernisieren und bauen wir neu – über eine vom Land ausfinanzierte Hochschulbaugesellschaft.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "1c849580626c2392"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Hochschulbaukorridor auch nach 2030 auskömmlich ausstatten.",
+      "zitat": "Den Hochschulbaukorridor werden wir auch nach 2030 auskömmlich ausstatten.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "89f096f05b071ee4"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "bund",
+      "beschreibung": "Bildungssparen attraktiv machen, steuerfrei für Eltern und Großeltern.",
+      "zitat": "Zusätzlich wollen wir das Bildungssparen attraktiv machen. Wenn Eltern und Großeltern für die Bildung ihrer Kinder und Enkelkinder vorsorgen wollen, soll dies steuerfrei möglich sein",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7803
+      ],
+      "pruefsumme": "933648e5dfe8959f"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Vorhandene Studienplätze an den Hochschulen erhalten statt sie zu kürzen.",
+      "zitat": "Statt Studienplätze zu kürzen, erhalten wir die vorhandenen Plätze an unseren Hochschulen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "490757cf1826fb16"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Zugang zum höheren Dienst des Bundes auch für Bachelor-Absolventen mit Promotion oder mehrjähriger Berufserfahrung öffnen",
+      "zitat": "Schranken abbauen. Wir öffnen den Zugang zum höheren Dienst des Bundes auch für Bachelor-Absolventen mit Promotion oder mehrjähriger beruflicher Erfahrung.",
+      "ursachen_ids": [
+        7808
+      ],
+      "pruefsumme": "59ad441f5c5d6166"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Festen Zinssatz für Studienkredite sicherstellen und faire Konditionen für Studienkredite schaffen",
+      "zitat": "Die Aufnahme eines Studienkredits darf kein unkalkulierbares Risiko sein. Deshalb setzen wir uns für faire Konditionen ein und stellen einen festen Zinssatz sicher.",
+      "ursachen_ids": [
+        7803
+      ],
+      "pruefsumme": "1eae0c0b04419527"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Mehr Praktika und duale Studiengänge zur Verbindung von Studium und Arbeitswelt.",
+      "zitat": "Zudem wollen wir eine stärkere Verbindung zur […] durch vermehrte Praktika und duale Studiengänge herstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "b04360c1c3318efe"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Grundfinanzierung der Hochschulen verbessern",
+      "zitat": "Damit die Hochschulen ihren Auftrag erfüllen können, wollen wir ihre Grundfinanzierung verbessern.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "16a200cc1efaad44"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "bund",
+      "beschreibung": "Studierende mit Kindern sollen die Regelstudienzeit auf Antrag um bis zu sechs Semester verlängern können.",
+      "zitat": "Für Studenten mit Kindern soll die Regelstudienzeit auf Antrag um bis zu 6 Semester verlängert werden.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "448765b1c9bee752"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "bund",
+      "beschreibung": "Novellierung der Approbationsordnungen des Pharmazie- und Medizinstudiums.",
+      "zitat": "Wir setzen uns für eine Novellierung der Approbationsordnungen des Pharmazie- und Medizinstudiums ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "d46924db0413b06e"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Höhere Grundfinanzierung der Hochschulen, damit sie weniger von Drittmitteln abhängen.",
+      "zitat": "Wir wollen eine höhere Grundfinanzierung der Hochschulen, um […] deren Abhängigkeit von Drittmitteln zu verringern.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "975d7b1efd87afbd"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Unterstützung von Netzwerken wie ArbeiterKind, die Schulen besuchen und Schülerinnen und Schüler aus Nichtakademikerfamilien ermutigen.",
+      "zitat": "Wir unterstützen Netzwerke wie „ArbeiterKind“ dabei, die Schulen zu besuchen und Schülerinnen und Schülern aus Nichtakademikerfamilien Mut zu machen, ihren eigenen Weg zu gehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "949c5c68d3c1b63f"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Internationale Studierende unterstützen, von Sprache bis Berufseinstieg vor Ort",
+      "zitat": "Wir wollen: […] internationale Studierende unterstützen (Sprache, Anerkennung, Aufenthalt) – von Studienkolleg bis zum Berufseinstieg vor Ort",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "fb6eff2aa38ec364"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Studienverläufe flexibilisieren und individuelle Gestaltungsmöglichkeiten stärken.",
+      "zitat": "Studienverläufe flexibilisieren und individuelle Gestaltungsmöglichkeiten stärken.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "607940d499955c7b"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Bau und Sanierung von Wohnheimen für Studierende und Auszubildende über das Programm „Junges Wohnen“ verstetigen und fördern.",
+      "zitat": "Für mehr bezahlbaren, inklusiven und barrierefreien Wohnraum möchten wir den Bau sowie die Sanierung von Wohnheimen über das von uns in der laufenden Wahlperiode aufgelegte Programm „Junges Wohnen“ verstetigen und weiter fördern.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "3453baae6817f761"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Dauerstellen für Daueraufgaben in Wissenschaft und Verwaltung schaffen.",
+      "zitat": "Dauerstellen für Daueraufgaben in Wissenschaft und Verwaltung und verlässliche Karrierewege auch jenseits der Professur.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "f4cdc5d5f2fa4574"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "bund",
+      "beschreibung": "Die bestehenden Bund-Länder-Pakte für Hochschulen fortführen, weiterentwickeln und gezielt ergänzen; gute Grundfinanzierung schaffen.",
+      "zitat": "Die bestehenden Bund-Länder-Pakte für Hochschule, Wissenschaft und Forschung wollen wir fortführen, weiterentwickeln und gezielt ergänzen. Eine gute Grundfinanzierung, die Planungssicherheit schafft, stärkt die Hochschulen als Orte von Bildung, guter Arbeit und innovativer Forschung.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "cd89c84c208137dd"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Mentoringprogramm für Studierende aus Nichtakademikerfamilien.",
+      "zitat": "Wir wollen ein Mentoringprogramm für Studierende aus Nichtakademikerfamilien einführen",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "7d636c7e8c2abcaa"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Landeszuschüsse für die Hochschulen auf mindestens zwei Prozent des [Land] BIP erhöhen.",
+      "zitat": "Wir fordern, die Landeszuschüsse für die [Land] Hochschulen auf mindestens zwei Prozent des [Land] Bruttoinlandsprodukts (BIP) zu erhöhen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "735debfb31787cb9"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Zugangskriterien zum Studium nicht absenken; Studienzugangsberechtigung bleibt Mindestvoraussetzung, mögliche Hochschulzugangsprüfung.",
+      "zitat": "Wir werden: […] keinen Wettbewerb um Studierende durch ein Absenken der Zugangskriterien: Die Studienzugangsberechtigung bleibt Mindestvoraussetzung, ergänzt durch eine mögliche Hochschulzugangsprüfung. Das senkt Abbruchquoten und stärkt den Fachkräftenachwuchs.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "0e1840bc30d53d82"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Dynamische Grundfinanzierung der Hochschulen, die Kostensteigerungen berücksichtigt",
+      "zitat": "Für gut finanzierte Hochschulen fordern wir: eine dynamische Grundfinanzierung der Hochschulen, die Kostensteigerungen berücksichtigt und langfristige Planungssicherheit schafft.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "5051c64a260e9962"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Teilzeit- und Fernstudium werden ausgebaut, für Studierende mit Familie, Behinderung oder Beruf.",
+      "zitat": "Studienangebote wie Teilzeit- und Fernstudium bauen wir aus, damit Studierende mit Familienverantwortung, Behinderungen oder im Beruf flexibel studieren können.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "2adbf4a8ad8371dc"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Hochschulverträge neu gestalten und die Finanzierung der Hochschulen verlässlich erhöhen.",
+      "zitat": "Deshalb wollen wir Hochschulverträge künftig in einem partizipativen Prozess mit den Hochschulen, unter Einbeziehung ihrer Gremien, neugestalten, die Finanzierung verlässlich erhöhen und so nachhaltig wieder auf rechtlich sichere Füße stellen",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "3cf38b23b01535a1"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Studienorientierung an [Land] Schulen stärken, mit mehr Praxisbezug und Zusammenarbeit mit Hochschulen.",
+      "zitat": "Deshalb stärken wir die Berufs- und Studienorientierung an [Land] Schulen, bauen die Zusammenarbeit mit Wirtschaft, Handwerk und Hochschulen aus und fördern mehr Praxisbezug im Schulalltag.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "fc92b0f605a99f35"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Studierendenwerke stärken, um bezahlbares Wohnen für Studierende zu sichern",
+      "zitat": "Studierendenwerke werden gestärkt, um bezahlbares Wohnen, Beratung und soziale Infrastruktur zu sichern.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "42005b2c7096dc8a"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "bund",
+      "beschreibung": "BAföG zu einem elternunabhängigen Baukasten-System weiterentwickeln.",
+      "zitat": "Die Wahl des Studiums darf nicht von den Voraussetzungen des Elternhauses abhängig sein. Daher wollen wir das BAföG zu einem elternunabhängigen Baukasten-System weiterentwickeln.",
+      "ursachen_ids": [
+        7804
+      ],
+      "pruefsumme": "07471fe16de77da9"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Landesgrundfinanzierung der Hochschulen wird erhöht, mindestens zum Ausgleich von Inflation und Baukosten.",
+      "zitat": "Daher erhöhen wir die Grundfinanzierung des Landes für Hochschulen weiter, um zumindest die Inflation und steigende Energie- und Baukosten aufzufangen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "4abf0c97262236a0"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Hochschulen bei der neuen Lehrkräfteausbildung unterstützen, damit mehr Lehramtsstudierende erfolgreich abschließen.",
+      "zitat": "Wir haben die Lehrkräftebildung in [Land] umfassend verbessert und modernisiert, damit mehr Studierende ihr Lehramtsstudium erfolgreich beenden. Wir werden die Hochschulen bei der Einführung der neuen Lehrkräfteausbildung weiter unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "da42d85f7bab4362"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Gründerinnen und Gründer in der Startphase weitgehend von bürokratischen Vorschriften befreien (Gründerschutzzone)",
+      "zitat": "Hürden aus dem Weg räumen. Wir führen eine „Gründerschutzzone“ ein und befreien Gründerinnen und Gründer in der Startphase weitgehend von bürokratischen Vorschriften.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7808
+      ],
+      "pruefsumme": "7962403313148fe2"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Bewerbende mit Bezug zu [Land] im Auswahlverfahren für Human- und Zahnmedizin stärker berücksichtigen.",
+      "zitat": "Gleichzeitig sollen Bewerberinnen und Bewerber mit Bezug zu [Land] im Auswahlverfahren für Human- und Zahnmedizin stärker berücksichtigt werden.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "1642593be003fe98"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Erhalt und Weiterentwicklung aller Hochschulstandorte im Land.",
+      "zitat": "Wir werden die einzelnen Hochschulstandorte im Land erhalten und weiterentwickeln.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "891bc6ab4b90bbfb"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "bund",
+      "beschreibung": "Hochschulsozialpakt für eine gute soziale Infrastruktur an den Hochschulen.",
+      "zitat": "Eine BAföG-Reform zur auskömmlichen Finanzierung des Studiums und einen Hochschulsozialpakt für gute soziale Infrastruktur sind dringend nötig.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "fe72f438193a16d5"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Gesetzliche Grundlage schaffen, um den Anteil festangestellter Wissenschaftler*innen an Hochschulen deutlich zu erhöhen.",
+      "zitat": "Wir wollen eine verfassungskonforme gesetzliche Grundlage schaffen, um den Anteil festangestellter Wissenschaftler*innen, insbesondere Postdocs, deutlich zu erhöhen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "b4cff287f757c2dd"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Ausweitung und Reform des BAföG, damit Studium unabhängig von sozialer Herkunft möglich ist.",
+      "zitat": "[Partei] setzt sich zudem für eine deutliche Ausweitung und Reform des BAföG ein, damit ein Studium unabhängig von sozialer Herkunft möglich ist und Studenten nicht gezwungen sind, ihren Studienerfolg durch umfangreiche Erwerbsarbeit zu gefährden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7805
+      ],
+      "pruefsumme": "9475a5a2356b618d"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Förderung von studentischem Wohnraum, besonders in Hochschulstädten.",
+      "zitat": "Förderung von studenƟschem Wohnraum, insbesondere in Hochschulstädten.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "07dccb71b73a1280"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Zweitstudiengebühren abschaffen",
+      "zitat": "Lern- und Lehrmittelfreiheit unbürokratisch einführen, Zweitstudiengebühren abschaffen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "efa4f69a39a2ef07"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Landarztquote als Zugang zum Medizinstudium weiter verfolgen.",
+      "zitat": "Wir haben Programme aufgelegt und Bedingungen verbessert […] und werden dafür insbesondere die Landarztquote als Zugangsmöglichkeit zum Medizinstudium weiter kraftvoll verfolgen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "281120a75911817b"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Zugang zum Lehramtsstudium erweitern, etwa mit der Fachhochschulreife.",
+      "zitat": "Wir fordern die Erweiterung des Zugangs zum Lehramtsstudium. Neben dem Abitur soll künftig zum Beispiel auch die Fachhochschulreife den Zugang zum grundständigen Lehramtsstudium ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "726bcfde33d83ac6"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "bund",
+      "beschreibung": "Bei einer Geburt während Ausbildung oder Studium soll die BAföG-Rückzahlung nach dem Abschluss erlassen werden.",
+      "zitat": "BAföG-Empfängern soll bei einer Geburt während der Ausbildung bzw. während des Studiums die Rückzahlung nach erfolgreichem Abschluss erlassen werden.",
+      "ursachen_ids": [
+        7803
+      ],
+      "pruefsumme": "3831f5ce1a1d7375"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Berufs- und Studienorientierung an allen Schulformen ausbauen",
+      "zitat": "Berufs- und Studienorientierung wird an allen Schulformen ausgebaut.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "ad02450b6f47ba73"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Die Betreuung der Studierenden im Praxissemester des Lehramtsstudiums soll verbessert werden.",
+      "zitat": "Wir wollen die Betreuung der Studierenden während dieser Zeit verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "10f529315704f10d"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Prüfungsorganisation vereinfachen und die Prüfungslast auf das notwendige Maß reduzieren.",
+      "zitat": "Zudem wollen wir die Prüfungsorganisation im Sinne der Beteiligten vereinfachen und die Prüfungslast auf das notwendige Maß reduzieren.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "579bfd343cb46465"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Mehr Ausbildungswohnheime; Studierendenwerke langfristig auch für Auszubildende öffnen.",
+      "zitat": "Wir möchten mehr Ausbildungswohnheime in [Land] bereitstellen, damit Auszubildende günstigen Wohnraum finden. Langfristig wollen wir die Studierendenwerke und die Auszubildendenförderung zusammenlegen bzw. die Studierendenwerke für Auszubildende öffnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "f5b902a64b043f29"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Gesetzesvollzug für das Auslands-BAföG beschleunigen und zentral in bundeseigener Verwaltung verankern",
+      "zitat": "Den Gesetzesvollzug für das Auslands-BAföG beschleunigen wir und verankern ihn zentral in bundeseigener Verwaltung.",
+      "ursachen_ids": [
+        7805
+      ],
+      "pruefsumme": "b7adc5b55d75e21d"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Landesfonds für den Neubau bezahlbarer Wohnheimplätze innerhalb von fünf Jahren.",
+      "zitat": "Ein [Land] Studentenwohnheim-Fonds, der den Neubau von bezahlbaren Wohnheimplätzen innerhalb von fünf Jahren vorsieht, um Studierende vor sozialer Verdrängung aus dem immer unerschwinglicher werdenden [Land] Wohnungsmarkt zu schützen, soll eingerichtet werden.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "6d1c9bd92ef8fb90"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Mehr Wohnheimplätze für Studierende durch das Studierendenwerk schaffen, mit Mitteln des Bundesprogramms „Junges Wohnen“.",
+      "zitat": "Mehr Wohnheimplätze durch das Studierendenwerk schaffen und das Bundesprogramm „Junges Wohnen“ dafür gezielt nutzen.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "aa5c2c67451c2c36"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Kapazitäten für das Medizinstudium an den Landesuniversitäten um mindestens 20 Prozent ausbauen.",
+      "zitat": "In einem ersten Schritt werden wir die Kapazitäten für Medizinstudenten an den Universitäten des Landes ausbauen. Der Aufwuchs an Studienplätzen soll mindestens 20 Prozent betragen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "59d47c4d90b66457"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Grundfinanzierung der Hochschulen statt Abhängigkeit von Drittmitteln.",
+      "zitat": "Wir fordern eine Grundfinanzierung der Hochschulen statt Abhängigkeit von Drittmitteln: So wollen wir Wissenschaftsfreiheit sichern und Kettenbefristungen von Arbeitsverhältnissen verhindern",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "2cd336f3f776000b"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Keine Kürzungen bei Hochschulen und Forschung, auch keine versteckten Einsparungen durch Stellenabbau.",
+      "zitat": "Keine Kürzungen bei Hochschulen und Forschung und keine versteckten Einsparungen durch Stellenabbau.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "2c85c2ff8a405d88"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "bund",
+      "beschreibung": "Der Bund beteiligt sich an der Grundfinanzierung der Hochschulen und am Hochschulbau.",
+      "zitat": "Zwingend notwendig ist eine Beteiligung des Bundes an der Grundfinanzierung von Hochschulen und mit Investitionsmitteln am Hochschulbau.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "410cb30d9972e20a"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Berufsbegleitende, hybride und duale Studienangebote ausbauen, damit erwerbstätige Studierende weniger belastet werden.",
+      "zitat": "Weil viele Studierende erwerbstätig sind, müssen Studienstrukturen stärker darauf reagieren. Wir bauen berufsbegleitende, hybride und duale Angebote aus, um Belastungen zu senken und Studienerfolg zu fördern.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "5d8b8a56231f9b1c"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "bund",
+      "beschreibung": "Hörsäle, Labore, Mensen und Bibliotheken klimagerecht modernisieren.",
+      "zitat": "Mit einer „Innovationsinitiative Zukunfts-Campus“ wollen wir Hörsäle, Labore, Mensen und Bibliotheken, die oftmals baufällig oder veraltet sind, gemeinsam mit den Ländern klimagerecht modernisieren und zu resilienten Experimentierräumen für den nachhaltigen, digitalen Wandel machen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "ae1fbf273e6a5be2"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Gezielte Beratungsangebote für Studienerfolg, auch zu alternativen Bildungswegen.",
+      "zitat": "Studienerfolge wollen wir durch gezielte Beratungsangebote, auch zu alternativen Bildungswegen, unterstützen.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "a8fdca8217347509"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Dauerstellen für Daueraufgaben in Forschung und Lehre, insbesondere für PostDocs.",
+      "zitat": "Wir fordern Dauerstellen für Daueraufgaben insbesondere für sogenannte PostDocs, die zentrale Aufgaben in Forschung und Lehre übernehmen",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "cc13df670d5e9cca"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Nationale Patent- und Ausgründungsstrategie für Gründungen aus Hochschulen und Forschungseinrichtungen",
+      "zitat": "Gründen und Ausgründen aus Wissenschaftseinrichtungen vorantreiben. Dazu legen wir eine nationale Patent- und Ausgründungsstrategie mit Best Practice-Standards auf.",
+      "ursachen_ids": [
+        7808
+      ],
+      "pruefsumme": "6ab7d80eba91b81f"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Zentrale Anlaufstellen für Beratung und Orientierung schaffen, besonders für junge Menschen ohne akademischen Hintergrund.",
+      "zitat": "Besonders unterstützen wir junge Menschen ohne akademischen Hintergrund durch Beratung, Orientierung und Mentoring. Dafür schaffen wir zentrale Anlaufstellen (One-Stop-Agencies) sowie barrierefreie digitale Angebote.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "9fa1a58be8a48285"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Hochschul-Digitalpakt mit nachhaltiger Finanzierung etablieren.",
+      "zitat": "Einen Hochschul-Digitalpakt mit nachhaltiger Finanzierung etablieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "b3e092e1ca442db7"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Die Vorbereitung auf MINT-Studiengänge in der Schule durch Kooperationen mit Hochschulen unterstützen.",
+      "zitat": "Die Vorbereitung auf MINT-Studiengänge beginnt bereits in der Schule und wird durch systematische Kooperationen mit Hochschulen unterstützt.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "1a8eaff41d6448f8"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Onlineplattform soll Mietansprüche von Studierenden und Azubis kostenlos geltend machen und Mehrbeträge über 400 Euro erstatten.",
+      "zitat": "Indem wir in Kooperation mit Studierenden- und Azubi-Werken eine Onlineplattform schaffen, die als Rechtsdienstleister kostenlos und unkompliziert die Ansprüche von Azubis und Studierenden aus der Mietpreisbremse geltend macht, stellen wir sicher, dass die Mietpreisbremse auch durchgesetzt wird. Über die gleiche Plattform werden wir Studierenden und Azubis, deren Mietverträge in den Anwendungsbereich der Mietpreisbremse fallen und von der Plattform überprüft und ggf. die Einhaltung der Mietpreisbremse eingeklagt wurde, die Differenz erstatten, wenn die Miete für ihr Zimmer oberhalb von 400 Euro liegt.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "08716e643a132cd4"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "bund",
+      "beschreibung": "Aufstiegs-BAföG reformieren, mit einem vollständig digitalisierten Antragsverfahren.",
+      "zitat": "Für Berufstätige, die beispielsweise einen Meister machen wollen, reformieren wir das Aufstiegs-BAföG und ermöglichen den Bezug des Unterhaltszuschusses auch in Teilzeit, die Förderung gleichwertiger Fortbildungsabschlüsse und von Orientierungsstudienphasen sowie ein vollständig digitalisiertes Antragsverfahren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7805
+      ],
+      "pruefsumme": "909ac365ec3ccc94"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Mehr Wohnheimplätze und Internate für Studierende und Auszubildende.",
+      "zitat": "[Partei] [Land] setzt sich für eine deutliche Ausweitung des sozialen und gemeinnützigen Wohnungsbaus ein – ebenso für mehr Wohnheimplätze und Internate für Studierende und Auszubildende.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "84b61b4052680f9e"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Die landeseigene Berlinovo soll verstärkt bezahlbare Wohnungen für Studierende bauen und bereitstellen.",
+      "zitat": "Künftig soll die Berlinovo verstärkt bezahlbare Wohnungen für Studierende, Senior*innen und weitere besondere Bedarfsgruppen bauen und zur Verfügung stellen.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "afc73ea1cbb95945"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "bund",
+      "beschreibung": "Zugang zur Universität auch mit Fachabitur oder beruflicher Ausbildung erleichtern.",
+      "zitat": "Wir wollen den Zugang zur Universität mit Fachabitur, beruflicher Ausbildung oder vergleichbare Abschlüsse sollen reichen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "8d20a2a7e7de0b8b"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Mit Landesgesellschaften und Genossenschaften bezahlbare Wohngemeinschaften schaffen, auch für Azubis und Studierende.",
+      "zitat": "Gemeinsam mit landeseigenen Wohnungsbaugesellschaften und Genossenschaften schaffen wir gezielt barrierefreie bezahlbare Wohnangebote für Alleinerziehende, Menschen mit Behinderungen und auch für Wohngemeinschaften, wie WGs für junge Menschen, die zum Beispiel Azubis und Studierende zusammenbringen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "e1a3958c84a29b63"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Die Teilnahme an Vorlesungen soll eigenverantwortlich geregelt werden.",
+      "zitat": "Wir werden: […] die Teilnahme an Vorlesungen eigenverantwortlich regeln",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "c5aca15a1896d257"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Teams für Berufs- und Studienorientierung an den Schulen sollen gestärkt und mit mehr Anrechnungsstunden ausgestattet werden.",
+      "zitat": "Die Teams für Berufs- und Studienorientierung (BSO-Teams/-Tandems) an den Schulen wollen wir stärken und mit mehr Anrechnungsstunden ausstatten.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "d35551abc6ef25f6"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Hochschulinfrastruktur weiterentwickeln und Studierendenwerke stärken.",
+      "zitat": "Mehr Lehrkräfte einstellen, […] die Hochschulinfrastruktur weiterentwickeln und die Studierendenwerke stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "6d7dd7d4c815a6fd"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "bund",
+      "beschreibung": "Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen",
+      "zitat": "Aufgeben ist keine Option. Innovative Konzepte für Schulabgänger, Studienabbrecher und -zweifler, wie das Freiwillige Handwerksjahr, müssen sich mehr herumsprechen. […] Deshalb werden wir Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "9546b3d91a1420d0"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Abitur soll verlässlich die Studierfähigkeit belegen und nicht nur formal zum Studium berechtigen",
+      "zitat": "Wir werden dafür sorgen, dass das Abitur wieder verlässlicher Ausweis realer Studierfähigkeit ist und nicht nur ein aufgewerteter Schulabschluss, der formal zum Studium berechtigt.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "653437cb89ca6080"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Mehr Studienplätze in Humanmedizin und Zahnmedizin.",
+      "zitat": "Die Zahl der Studienplätze in der Humanmedizin und insbesondere in der Zahnmedizin muss erhöht werden.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "e6987b420632bd27"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Ziel- und Leistungsvereinbarungen mit den Hochschulen über ausreichende Studienplatzkapazitäten",
+      "zitat": "Mit den Hochschulen des Landes vereinbaren wir über Ziel- und Leistungsvereinbarungen ausreichende Studienplatzkapazitäten und eine moderne Institutsausstattung.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "31fc88825769a6dd"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Zweitwohnsitzsteuer für Studierende und Auszubildende abschaffen.",
+      "zitat": "Wir investieren in bezahlbare Wohnheimplätze, schaffen die Zweitwohnsitzsteuer für Studierende und Auszubildende ab und fördern Wohnungen für Studierende als Schwerpunkt der Landeswohnungsbauförderung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "858d47db41a6e728"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Ausbau der Studienplätze in der Kindheitspädagogik.",
+      "zitat": "Ausbildungskapazitäten für staatlich anerkannte Erzieher müssen deutlich ausgeweitet und Studienplätze in der Kindheitspädagogik ausgebaut werden.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "76ceb07b7c7cfae9"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Flexiblere Einstiegsmodelle mit Sprach- und Brückenkursen sowie studienvorbereitenden Angeboten erproben.",
+      "zitat": "Für Studierende aus Familien mit Flucht- und Migrationsgeschichte ist besonders die Studieneingangsphase sensibel. Deshalb erproben wir flexiblere Einstiegsmodelle mit Sprach- und Brückenkursen sowie studienvorbereitenden Angeboten, verbunden mit einer BAföG-fähigen Verlängerung.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "de1741c7e791931f"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Ausbau von Beratungs- und Unterstützungsangeboten für Erstakademiker*innen und andere Studierende aus benachteiligten Gruppen.",
+      "zitat": "Damit alle Menschen unabhängig von Herkunft oder sozialem Hintergrund die gleichen Chancen auf ein Studium haben, fordern wir einen Ausbau der Beratungs- und Unterstützungsangebote für Erstakademiker*innen, Studierende mit Migrationsgeschichte und Studierende aus einkommensschwachen Haushalten.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "1e87d04494b39486"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Ein einjähriges Orientierungsvisum zur Arbeitsfindung für Absolventen der weltweit besten 200 Universitäten einführen.",
+      "zitat": "Außerdem wollen wir […] den Absolventen der weltweit besten 200 Universitäten ein einjähriges Orientierungsvisum zur Arbeitsfindung nach niederländischem Vorbild ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7808
+      ],
+      "pruefsumme": "82eabedd9d305267"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Durchlässigkeit zwischen beruflicher Bildung und Hochschulbildung stärken.",
+      "zitat": "Die Durchlässigkeit zwischen beruflicher Bildung, Hochschulbildung und Weiterbildung wird gestärkt, um lebenslanges Lernen, Fachkräftesicherung und individuelle Bildungsbiografien zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "6f64a2c354e09b5a"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "bund",
+      "beschreibung": "Mehr Studienplätze in Zahn- und Humanmedizin.",
+      "zitat": "Wir fordern eine Ausweitung des Angebots an Studienplätzen in Zahn- und Humanmedizin.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "411a9df36b2eb054"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Verbesserung der Betreuungsrelationen an Hochschulen und Entlastung des Lehrpersonals.",
+      "zitat": "Verbesserung der BetreuungsrelaƟonen und Entlastung des Lehrpersonals.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "0667b62fc519565f"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Den Neubau von Azubi-Wohnheimen auf Landesgrundstücken will die Partei vorantreiben.",
+      "zitat": "Den Neubau von Azubi-Wohnheimen auf Landesgrundstücken wollen wir forcieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "ee54fd8802107ad8"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "bund",
+      "beschreibung": "Mietpreisbremse soll auf mehr Studierende und Azubis ausgeweitet werden.",
+      "zitat": "Wir wollen sicherstellen, dass Studierende und Azubis für ein WG-Zimmer möglichst nicht mehr als 400 Euro zahlen. […] Indem wir den Anwendungsbereich der Mietpreisbremse ausweiten, werden deutlich mehr Azubis und Studierende erfasst.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "a2d450acd211ead7"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Studienabbrecher über Studienaussteigermessen für eine Berufsausbildung gewinnen.",
+      "zitat": "Studienabbrecher wollen wir mit Studienaussteigermessen für eine Berufsausbildung gewinnen.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "3da55cf59b5f7195"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "bund",
+      "beschreibung": "Schrittweise Rückkehr vom BAföG-Darlehen zum Vollzuschuss wird angestrebt.",
+      "zitat": "Eine schrittweise Rückkehr zum Vollzuschuss streben wir an.",
+      "ursachen_ids": [
+        7803
+      ],
+      "pruefsumme": "3ae251dcff6aac9e"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "bund",
+      "beschreibung": "Den wissenschaftlichen Mittelbau an Hochschulen gezielt stärken",
+      "zitat": "Deshalb stärken wir gezielt den Mittelbau an Hochschulen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "6544c7c9c4e7f96c"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Regelstudienzeiten verlängern, 8-semestriger Bachelor mit 4-semestrigem Master kombinierbar machen",
+      "zitat": "Wir wollen: […] Regelstudienzeiten verlängern, so dass ein 8-semestriger Bachelorstudiengang mit einem 4-semestrigen Master kombiniert werden kann",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "a73eb591afa7e729"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Modularisierte Studiengänge sollen studierbarer gestaltet werden.",
+      "zitat": "Wir wollen die modularisierten Studiengänge studierbarer gestalten",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "82db234ac972f414"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "bund",
+      "beschreibung": "Zusätzliche Studienplätze für Geflüchtete und andere Studierende schaffen, bei vereinfachtem Zugang.",
+      "zitat": "Wir fordern für Geflüchtete und andere Studierende eine unbürokratische Anerkennung von Abschlüssen und einen vereinfachten Zugang zum Studium Dafür müssen zusätzliche Studienplätze geschaffen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "df533261c766db65"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Verwaltungsstellen für wachsende Aufgaben der Hochschulen.",
+      "zitat": "Wachsende Aufgaben an den Hochschulen mit zusätzlichen Verwaltungsstellen unterlegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "e323b8d4898ba6bb"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Diplom- und Magisterstudiengänge wieder einführen; Modularisierung und Akkreditierungsbürokratie abschaffen.",
+      "zitat": "[Partei] will die bewährten Diplom- und Magisterstudiengänge wiedereinführen. Die Modularisierung des Studiums und die Akkreditierungsbürokratie sollen abgeschafft werden.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "cc6be8f6ae4f565e"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Den Sanierungs- und Investitionsstau an den Hochschulen will die Partei abbauen.",
+      "zitat": "Wir wollen den Sanierungs- und Investitionsstau abbauen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "05384aac67197d2f"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Studierendenwerke ausreichend finanzieren, damit sie Semesterbeiträge, Mensapreise und Wohnkosten für Studierende senken können.",
+      "zitat": "Die Studierendenwerke müssen ausreichend finanziert werden, damit sie die Semesterbeiträge, Mensapreise und Wohnkosten für Studierende senken können.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "b7395dedff0b7abd"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Unterstützung der Charité beim Bau eines weiteren Bettenhauses, damit historische Klinikgebäude umgenutzt werden können.",
+      "zitat": "Wir unterstützen die Charité dabei, ihre Vision 2030 zu verwirklichen […] Dazu gehört der Bau eines weiteren Bettenhauses, um die Umnutzung der historischen Klinikgebäude zu Verwaltungs- und Forschungszwecken zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "f4f57be6cc7ff9f2"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Wohnungsunternehmen sollen sich an möblierter Kurzzeitvermietung nicht beteiligen; günstige Apartments für Studierende sind ausgenommen.",
+      "zitat": "Landeseigene Wohnungsunternehmen dürfen sich an diesem Geschäftsmodell nicht beteiligen. Ausgenommen sind Apartments für Studierende und Auszubildene, sofern die Miete unterhalb der BAföG-Wohnpauschale bzw. der Leistbarkeitsgrenze für Auszubildende liegt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "5d900411322a923d"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für den Bau von Studierenden- und Azubiwohnheimen mit erweiterten Krediten und öffentlichen Zuschüssen, auch durch Umnutzung.",
+      "zitat": "Wohnen darf junge Menschen und Studierende nicht arm machen! Wir werden ein Programm für den Bau von Studierenden- und Azubiwohnheimen durch erweiterte Kreditmöglichkeiten und öffentliche Zuschüsse sowie die Umnutzung von Gebäuden auflegen.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "bfb44119e35cb257"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "bund",
+      "beschreibung": "Hochschulen sollen weiter ausreichend staatlich gefördert werden, um Qualität von Studium und Lehre zu verbessern.",
+      "zitat": "Wir werden die Wissenschafts- und Innovationspolitik in eine neue Ära führen, indem wir den Beitrag der Wissenschaft für die Transformation und die Ausbildung von Fachkräften stärken. Dafür werden wir die Hochschulen weiter ausreichend staatlich fördern, um die Qualität von Studium und Lehre zu verbessern.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "b9bb7089d5e79ddf"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Kooperation von Schule und Hochschule stärken, damit Abiturienten besser studierfähig sind und der Übergang gelingt.",
+      "zitat": "Wir werden: […] die Kooperation zwischen Schule und Hochschule stärken, um die Studierfähigkeit der Abiturienten zu verbessern und den Übergang zwischen Schule und Hochschule zu erleichtern.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "0debbde753170497"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Bildungskreditprogramm kurzfristig stärken und ausbauen.",
+      "zitat": "Das Bildungskreditprogramm wollen wir bereits kurzfristig stärken und ausbauen.",
+      "ursachen_ids": [
+        7803
+      ],
+      "pruefsumme": "82998283cde2cb22"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Studienplätze vorrangig an Absolventinnen und Absolventen vergeben, die sich im Land niederlassen; Stipendien für Landeskinder",
+      "zitat": "Studienplätze an diejenigen vergeben, die sich nach dem Abschluss in [Land] niederlassen, ergänzt durch ein gezieltes Stipendiensystem für Landeskinder.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "61d48a07b30d8e07"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Online-Studiengänge, Übertragung von Lehrveranstaltungen im Internet und Teilzeitangebote ausweiten",
+      "zitat": "Online-Studiengänge und die Übertragung von Lehrveranstaltungen im Internet, sowie Teilzeitangebote ausweiten.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "8d2190e40f4d9e6a"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "bund",
+      "beschreibung": "Wissenschaftler*innen ermöglichen, sich für eine Unternehmensgründung unbezahlt freistellen zu lassen; Ausgründungen aus Hochschulen stärken.",
+      "zitat": "Wir werden Wissenschaftler*innen ermöglichen, sich für die Gründung eines Unternehmens unbezahlt freistellen zu lassen. Ausgründungen und IP-Transfer aus Hochschulen verschaffen wir mit den Startup Factories einen echten Schub.",
+      "ursachen_ids": [
+        7808
+      ],
+      "pruefsumme": "9b4e338492d826bf"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Masterplatzgarantie für alle Bachelor-Absolvent:innen im Land",
+      "zitat": "Wir wollen: […] eine Masterplatzgarantie für alle Bachelor-Absolvent:innen im Land umsetzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "a36ec44cd744e24d"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Studentenwerke finanziell besser ausstatten, damit sie Wohnraum und Angebote ausbauen können.",
+      "zitat": "Die Studentenwerke übernehmen zentrale Aufgaben für das soziale und wirtschaftliche Gelingen eines Studiums – von Wohnraum über Verpflegung bis zur Beratung. Sie müssen finanziell […] deutlich besser ausgestattet werden, um steigende Kosten abzufedern, Angebote auszubauen und Studierende wirksam zu unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "8e59f7570106fc9d"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Langfristige Finanzierungs- und Zielvereinbarungen mit Hochschulen, für Planungssicherheit.",
+      "zitat": "LangfrisƟge Finanzierungs- und Zielvereinbarungen, die Planungssicherheit für Hochschulen schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "5a46e95b6c692f3b"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Studiengebühren für Studierende aus Nicht-EU-Staaten einführen",
+      "zitat": "Analog zur Praxis in [Land] wollen wir Studiengebühren für Nicht-EU-Bürger einführen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "0ac476348e4adff4"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Hochschulfinanzierung stabil und verlässlich gestalten, angelehnt an den Pakt für Forschung und Innovation.",
+      "zitat": "Die Hochschulfinanzierung gestalten wir stabil und verlässlich, analog zum Pakt für Forschung und Innovation (PFI).",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "f64c65fe72186e13"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Teilzeit im Studium ermöglichen",
+      "zitat": "Wir wollen: […] Barrierefreiheit ausbauen, Teilzeit ermöglichen",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "6bb74bbd6ee8769b"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "bund",
+      "beschreibung": "Anteil befristeter Beschäftigter an Hochschulen deutlich senken, Daueraufgaben auf Dauerstellen bearbeiten.",
+      "zitat": "Wir wollen den Anteil befristet Beschäftigter, vor allem nach der Promotion, deutlich senken und dafür sorgen, dass Daueraufgaben auf Dauerstellen bearbeitet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "28a01ae95daaaf2a"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Betreuungsschlüssel verbessern und Lehrverpflichtungen flexibilisieren, um die Betreuung im Studium zu stärken.",
+      "zitat": "Studium soll forschungs- und kompetenzorientiert sein. Dafür verbessern wir Betreuungsschlüssel, flexibilisieren Lehrverpflichtungen und stärken Hochschuldidaktik.",
+      "ursachen_ids": [
+        7807
+      ],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "f9ec62d76996741a"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "bund",
+      "beschreibung": "BAföG soll für schrittweise mehr Studierende einen Anspruch begründen und langfristig elternunabhängiger werden.",
+      "zitat": "Zu wenige Studierende profitieren derzeit vom BAföG. Daher sollen für uns schrittweise mehr Studierende einen Anspruch haben. Langfristig wollen wir das BAföG elternunabhängiger machen.",
+      "ursachen_ids": [
+        7804
+      ],
+      "pruefsumme": "2c02c443879ecdf3"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Zuschuss an das Studierendenwerk im nächsten Rahmenvertrag deutlich erhöhen.",
+      "zitat": "Das Studierendenwerk [Land] unterstützen wir weiter: Wir nutzen das Instrument des Rahmenvertrags und erhöhen den Zuschuss im nächsten Vertrag deutlich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "0aff09314931ce7f"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "Bezahlbaren, barrierefreien Wohnraum für Studierende ausbauen und das Angebot an Studierendenwohnungen stark erhöhen.",
+      "zitat": "Bezahlbaren und barrierefreien Wohnraum für Studierende bauen wir aus und verdoppeln die Quote an Studierendenwohnungen.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "3e1e290a283c1db7"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Lehramtsausbildung in [Land] um 200 Erstsemesterplätze erweitern, vor allem für Mangelfächer",
+      "zitat": "Deshalb wollen wir: […] die Lehramtsausbildung an der Otto-von-Guericke-Universität in [Land] für das neue Lehramt für die Sekundarstufe I und II um 200 Erstsemesterplätze insbesondere für Mangelfächer erweitern",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "f2c5a8f38f3c503d"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "bund",
+      "beschreibung": "Die BAföG-Wohnkostenpauschale an die ortsüblichen Mieten anpassen.",
+      "zitat": "Die Wohnkostenpauschale soll den ortsüblichen Mieten angepasst werden.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "154e8df1094e84d4"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Mehr dauerhafte Stellen für wissenschaftliches Personal, unbefristete Beschäftigung für Promovierte zum Regelfall machen.",
+      "zitat": "Wir schaffen frühzeitiger Perspektiven und mehr dauerhafte Stellen für wissenschaftliches Personal. Unbefristete Beschäftigung für promovierte Wissenschaftler*innen machen wir zum Regelfall.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "869ded23e82198f8"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Dauerstellen für Daueraufgaben an Hochschulen zum Regelfall machen.",
+      "zitat": "Dauerstellen für Daueraufgaben müssen zum Regelfall werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "0c00e1d7b0caa2ba"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Stärkung des Teilzeitstudiums, damit Studieren in jeder Lebenslage möglich ist.",
+      "zitat": "Studieren muss in jeder Lebenslage möglich sein, deshalb werden wir uns für die Stärkung des Teilzeitstudiums einsetzen.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "55ce6444b4a54fe5"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Hochschulverträge und auskömmliche Grundfinanzierung der Hochschulen",
+      "zitat": "Verlässliche Hochschulverträge, auskömmliche Grundfinanzierung und klare Perspektiven für Beschäftigte schaffen Stabilität.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "a37eead17cd3dffa"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Mehrjähriges Investitionsprogramm für Hochschulbau und Infrastruktur",
+      "zitat": "Für gut finanzierte Hochschulen fordern wir: […] ein mehrjähriges Investitionsprogramm für Hochschulbau und Infrastruktur, um den Sanierungsstau abzubauen und moderne Lern- und Forschungsräume zu schaffen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "2d3a77973b6e7884"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "land",
+      "beschreibung": "Anpassungen der Zulassungsordnung der Universitäten, zusammen mit Praktika und Investitionsförderung in ländlichen Praxen",
+      "zitat": "Dem wirken wir durch […] gezielte Maßnahmen entgegen. Praktika in ländlichen Arztpraxen, Anpassungen in der Zulassungsordnung der Universitäten und Investitionsförderung für Praxen, ergänzend zu bestehenden KV-Programmen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "3bd9947fa20f496c"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Landesmittel für die Hochschulen um mindestens 20 Prozent bzw. 80 Millionen Euro erhöhen.",
+      "zitat": "Deshalb werden wir als Ergebnis eines strategisch angelegten Prozesses der Schwerpunktbildung und stärkeren Kooperation die Landesmittel für unsere Hochschulen um mindestens 20 Prozent bzw. 80 Millionen Euro erhöhen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "1884240ce709b70e"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Studienplätze für Human- und Zahnmedizin sowie Pharmazie schaffen.",
+      "zitat": "Deshalb werden wir zusätzliche Studienplätze für Human- und Zahnmedizin sowie für Pharmazie schaffen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "29bc5cf42e42de42"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "bund",
+      "beschreibung": "Mehr Mittel für Ausbau und Neubau von Wohnheimen für Studierende und Azubis, die Länder sollen sie dafür verwenden; WG-Zimmer möglichst bis 400 Euro.",
+      "zitat": "Wir wollen sicherstellen, dass Studierende und Azubis für ein WG-Zimmer möglichst nicht mehr als 400 Euro zahlen. Dafür wollen wir die Mittel in den Ausbau von Studierenden- und Azubi-Wohnheimen verstetigen und erhöhen und sicherstellen, dass diese Mittel von den Ländern tatsächlich für den Neubau von Wohnheimen verwendet werden.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "f64a894680221d18"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "land",
+      "beschreibung": "Mehr Mittel für bezahlbare Wohnheimplätze für Studierende.",
+      "zitat": "Wir investieren in bezahlbare Wohnheimplätze, schaffen die Zweitwohnsitzsteuer für Studierende und Auszubildende ab und fördern Wohnungen für Studierende als Schwerpunkt der Landeswohnungsbauförderung.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "e9500a19e48790f5"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Hochschulen sollen zusätzliche Einnahmen durch Studienbeiträge für bestimmte Gruppen erhalten, etwa bei deutlicher Überschreitung der Regelstudienzeit oder für Studierende aus Nicht-EU-Staaten.",
+      "zitat": "Wir wollen den Hochschulen zusätzliche finanzielle Spielräume eröffnen und dazu in klar begrenztem Umfang Studienbeiträge für bestimmte Gruppen ermöglichen – etwa bei deutlicher Überschreitung der Regelstudienzeit oder für Studierende aus Nicht-EU-Staaten.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "142f44d874d3aab3"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Die Mieten für Studierendenwohnheimplätze sollen begrenzt werden.",
+      "zitat": "Wir werden die Mieten für Studierendenwohnheimplätze begrenzen […]",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "ccf1f2ff74455fa1"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "land",
+      "beschreibung": "Daueraufgaben in Lehre, Forschung und Verwaltung mit Dauerstellen unterlegen",
+      "zitat": "Wir wollen: […] Daueraufgaben mit Dauerstellen unterlegen – in Lehre, Forschung und Verwaltung",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "16cea568a684d1f2"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "bund",
+      "beschreibung": "Mehr Studienplätze für Medizin schaffen.",
+      "zitat": "Wir wollen mehr Medizinstudienplätze […] schaffen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "1948298e024e2868"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "Studiengebühren sollen abgeschafft werden, auch die Zweitstudiengebühren an Hochschulen.",
+      "zitat": "Studiengebühren lehnen wir aus diesem Grund kategorisch ab. Auch die Zweitstudiengebühren an unseren Hochschulen und Universitäten sollen abgeschafft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "91e4e204bb34cb25"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "land",
+      "beschreibung": "Förderverfahren beschleunigen, Bearbeitungszeiten verbindlich verkürzen (Förderprogramme allgemein).",
+      "zitat": "Ziel ist eine schnelle, transparente und praxistaugliche Abwicklung von Förderprogrammen. Antragsverfahren werden deutlich vereinfacht, Bearbeitungszeiten verbindlich verkürzt und digitale Prozesse konsequent ausgebaut.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7805
+      ],
+      "pruefsumme": "cdd5e9ff1df768c6"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "land",
+      "beschreibung": "Prüfungsunfähigkeitsbescheinigungen abschaffen",
+      "zitat": "Prüfungsunfähigkeitsbescheinigungen abschaffen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "448546a278f8451c"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Keine zusätzlichen Studiengebühren für internationale Studierende, steigende Semesterbeiträge verhindern.",
+      "zitat": "Steigende Semesterbeiträge verhindern und lehnen zusätzliche Studiengebühren für internationale Studierende ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "62c4bd20ec99fc60"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Studieren mit Kind erleichtern: Kinderbetreuung an den Hochschulen und bis zu sechs Urlaubssemester pro Kind",
+      "zitat": "Das Studieren mit Kind wird [Partei] erleichtern – durch Sicherstellung der Kinderbetreuung an den Hochschulen, durch Gewährung von bis zu sechs Urlaubssemestern pro Kind […]",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "657ada293d791db0"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Landesweite Strategie für die psychische Gesundheit Studierender und mehr psychosoziale Beratung an allen Hochschulen",
+      "zitat": "Um die Bedingungen für Studierende und Mitarbeitende an Hochschulen zu verbessern und die Qualität von Lehre und Arbeitsbedingungen nachhaltig zu stärken, fordern wir: […] eine landesweite Strategie zur Förderung der psychischen Gesundheit von Studierenden sowie den Ausbau psychosozialer Beratungsangebote an allen Hochschulstandorten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "49baafde09b75bf3"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "land",
+      "beschreibung": "Mehr und sanierte Wohnheime für Studierende mit sozialverträglichen Mieten, an die BAföG-Wohnkostenpauschale gekoppelt; Studierendenwerk über einen Bund-Länder-Pakt stärken.",
+      "zitat": "Auch das Studierendenwerk [Land] muss gestärkt werden, um verlässliche Strukturen für die Studierenden dieser Stadt zu schaffen. Deshalb setzen wir uns für einen Bund-Länder-Pakt „Studium und Ausbildung“ ein, der die Finanzierung der Studierendenwerke bundesweit mit verbindlichen Mindeststandards sichert, über den Status quo in [Land] hinausgeht und die besten Unterstützungs- und Beteiligungsansätze aus allen Bundesländern […] bündelt. Dazu gehören mehr und sanierte Wohnheime mit sozialverträglichen Mieten, die an die Wohnkostenpauschale der Ausbildungsförderung gekoppelt sind.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "1aed271871dacc2f"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "land",
+      "beschreibung": "Mehr unbefristete Stellen an den Hochschulen, nach dem Grundsatz „Dauerstellen für Daueraufgaben“",
+      "zitat": "Für ein [Land], in dem gute Ideen wachsen können, fordern wir: […] mehr unbefristete Stellen: Wir bauen unbefristete Stellen an den Hochschulen aus und setzen den Grundsatz „Dauerstellen für Daueraufgaben“ konsequent um.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "f950fed01045c565"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Anzahl der Prüfungsversuche im Studium erhöhen, wenn das endgültige Nichtbestehen Studiengänge dauerhaft ausschließt.",
+      "zitat": "Das endgültige Nichtbestehen, das den erneuten Zugang zu Studiengängen dauerhaft ausschließt, führt in vielen Fällen zu massiven Einschnitten in das Leben der Studierenden, die nicht verhältnismäßig sind. Deshalb werden wir die Anzahl der Prüfungsversuche erhöhen",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "aa52df754fd71fe9"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "land",
+      "beschreibung": "Regelversorgung für Studierende um digitale Mental-Health-Angebote erweitern",
+      "zitat": "Wir werden: […] die Regelversorgung um digitale Mental Health-Angebote erweitern, indem dezentrale Selbstmanagement-Programme an den Hochschulen und für Studierende bekannt gemacht werden",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "b25fa255f59e74bb"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "bund",
+      "beschreibung": "Sondervermögen von 100 Milliarden Euro für Sanierung und Modernisierung von Bildungseinrichtungen.",
+      "zitat": "Bis dahin fordern wir vom Bund ein 100-Milliarden-Euro-Sondervermögen für die Sanierung, Modernisierung und Unterstützung von Bildungseinrichtungen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "4d4e1fdf344142a9"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Moderate Erhöhung unbefristeter Stellen an Hochschulen nach der Qualifizierungsphase, für die Absicherung der Lehrveranstaltungen.",
+      "zitat": "Eine moderate Erhöhung unbefristeter Stellen nach der Qualifizierungsphase an den Hochschulen für eine bessere Absicherung der Lehrveranstaltungen",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "9a1ae4b18504f3da"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Angemessene Versorgung mit studentischem Wohnraum sichern.",
+      "zitat": "Wir werden: […] eine angemessene Versorgung mit studentischem Wohnraum sichern.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "196f9d66cf206d55"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "land",
+      "beschreibung": "Ziel von 1.000 neuen oder sanierten Wohnheimplätzen für Auszubildende und Studierende.",
+      "zitat": "Unser Ziel sind 1.000 neue oder sanierte Wohnheimplätze für Auszubildende und Studierende.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "b361120ae10e608b"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Mentoring und Unterstützung für Studierende aus nicht-akademischen Elternhäusern und mit Migrationsgeschichte ausbauen; das Orientierungsstudium sichern.",
+      "zitat": "Wir wollen die strukturellen Hürden für das Studium und die wissenschaftliche Betätigung an den Hochschulen abbauen. Hierzu wollen wir Mentoringprogramme und Maßnahmen zur Unterstützung von Studierenden aus nicht-akademischen Elternhäusern sowie von Studierenden mit Migrationsgeschichte ausbauen und verstetigen sowie das Orientierungsstudium sichern.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "f1c838b24816f13b"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "land",
+      "beschreibung": "Lehramtsstudium praxisnäher gestalten, um Abbrüche zu senken",
+      "zitat": "Um bessere Arbeitsbedingungen zu schaffen, wollen wir: […] die Abbruchquoten im Lehramtsstudium senken, indem wir das Studium praxisnäher gestalten und die Qualität der Betreuung im Vorbereitungsdienst verbessern.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "b724e21613b37ce5"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "bund",
+      "beschreibung": "Vorrang für Bewerber mit deutscher Staatsangehörigkeit bei der Ausbildung in Medizin und Zahnmedizin.",
+      "zitat": "Es müssen vorrangig Studienplatzbewerber mit deutscher Staatsangehörigkeit für das Fach Medizin/Zahnmedizin ausgebildet werden.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "5187479d2503a5c5"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "land",
+      "beschreibung": "Finanzierung der Studierendenwerke sicherstellen und inflationsgerecht anpassen.",
+      "zitat": "Für gute Rahmenbedingungen werden wir die Finanzierung der Studierendenwerke sicherstellen und inflationsgerecht anpassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "3c847ab855dabe58"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "bund",
+      "beschreibung": "BAföG für alle: unabhängig von Eltern, Alter und Herkunft, existenzsichernd, unbefristet und als Vollzuschuss.",
+      "zitat": "[Partei] fordert, ein BAföG für alle, das heißt: eltern-, alters- und herkunftsunabhängig, existenzsichernd, unbefristet und als «Vollzuschuss».",
+      "ursachen_ids": [
+        7803,
+        7804
+      ],
+      "pruefsumme": "da5b5ff87d632237"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Notwendige Sanierungsmaßnahmen an Hochschulgebäuden nicht länger aufschieben",
+      "zitat": "Die notwendigen Sanierungsmaßnahmen dürfen nicht länger auf die lange Bank geschoben werden.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "a9997ccc51649dad"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "land",
+      "beschreibung": "Studium durch flexible Stundenpläne und hybride Teilnahmemöglichkeiten modernisieren.",
+      "zitat": "Das Studium wollen wir durch flexible Stundenpläne mit hybriden Teilnahme-Möglichkeiten modernisieren.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "61448a29a0cb4847"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Berufs- und Studienorientierung an allen weiterführenden Schulen.",
+      "zitat": "Wir fordern, dass an allen weiterführenden Schulen, unabhängig von der Schulform, verbindlich sowohl eine Berufs- als auch Studienorientierung angeboten wird, um Schüler*innen frühzeitig auf ihre künftige Berufs- und Bildungswelt vorzubereiten.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "1590d02628bc2dc2"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "land",
+      "beschreibung": "Duale Studiengänge fördern.",
+      "zitat": "Um Studierende früh in unternehmerische Prozesse einzubinden, werden wir duale Studiengänge fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "3ac319f4e8e94b4b"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "bund",
+      "beschreibung": "Bearbeitungszeiten für BAföG-Anträge sollen durch mehr Digitalisierung und Vereinfachung verkürzt werden.",
+      "zitat": "Darüber hinaus müssen die Bearbeitungszeiten für BAföG-Anträge verkürzt werden – durch weitere Digitalisierung und Vereinfachung.",
+      "ursachen_ids": [
+        7805
+      ],
+      "pruefsumme": "e8732ad6b602cc71"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "land",
+      "beschreibung": "Investitionen in Wohnheimplätze haben Priorität; junges Wohnen für Studierende wird gestärkt",
+      "zitat": "Der soziale Wohnungsbau wird gestärkt, insbesondere für altersgerechte und barrierefreie Wohnungen, Wohnraum für Familien in Oberzentren sowie junges Wohnen für Studierende und Auszubildende. Investitionen in Wohnheimplätze haben Priorität.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "cfd93e4dc90cc305"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "land",
+      "beschreibung": "Landarzt-, Landzahnarzt- und Landapothekerquote innerhalb der Vorabquoten stärken.",
+      "zitat": "Dazu schaffen wir 100 zusätzliche Studienplätze für Humanmedizin und stärken die Landarzt-, Landzahnarzt- und Landapothekerquote innerhalb der Vorabquoten, um gezielt Nachwuchs für die Regionen zu gewinnen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "d439c4dcafe9379f"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "land",
+      "beschreibung": "Sozial-psychologische Beratung flächendeckend stärken",
+      "zitat": "Wir wollen: […] die sozial-psychologische Beratung flächendeckend stärken",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "2aedbbc0791280e5"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "land",
+      "beschreibung": "Flexibler, temporärer Personaleinsatz über Behörden hinweg, um personell belastete Bereiche besser zu besetzen.",
+      "zitat": "Wir werden die Voraussetzungen für einen flexiblen, temporären Personaleinsatz über Behörden hinweg schaffen, um diese Bereiche möglichst gut besetzen und auf besondere Belastungssituationen reagieren zu können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7805
+      ],
+      "pruefsumme": "90c9c8d85c433139"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "land",
+      "beschreibung": "Anträge kurz, verständlich und zügig entscheiden, BAföG-Bearbeitungszeiten senken",
+      "zitat": "Wir wollen: […] Anträge kurz, verständlich und zügig entscheiden, BAföG-Bearbeitungszeiten senken",
+      "ursachen_ids": [
+        7805
+      ],
+      "pruefsumme": "2432576c3be75c01"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "land",
+      "beschreibung": "Lehrkräftebildende Hochschulen sollen für die Legislatur zusätzliche Mittel über die Hochschulverträge hinaus erhalten.",
+      "zitat": "Um dieses Ziel zu erreichen, wollen wir den lehrkräftebildenden Hochschulen über die Hochschulverträge hinaus für die gesamte Legislatur zusätzliche Mittel zur Verfügung stellen, mindestens im Umfang der bisherigen Sonderprogramme „Beste Lehrkräftebildung“ und „Steigerung Lehramtsabsolvierende“.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "b6362322bba6247f"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "land",
+      "beschreibung": "Beim Bau von Studentenwohnheimen Bedürfnisse von Studierenden mit Kindern berücksichtigen und Wohnraum schaffen",
+      "zitat": "Beim Bau von Studentenwohnheimen wollen wir die Bedürfnisse von Studenten mit Kindern stärker als bislang berücksichtigen und entsprechenden Wohnraum schaffen.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "ca77cd162cda55ac"
+    },
+    {
+      "kennung": "M184",
+      "ebene": "land",
+      "beschreibung": "Antragsverfahren für das Meister-BAföG vereinfachen",
+      "zitat": "Wir werden: […] den Beantragungsprozess für Empfänger des „Meister-BAföG“ vereinfachen, um die Heranbildung von qualifizierten Fach- und Führungskräften zu fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7805
+      ],
+      "pruefsumme": "8d182423f3d02a39"
+    },
+    {
+      "kennung": "M185",
+      "ebene": "land",
+      "beschreibung": "Öffentliche Wohnungsbaugesellschaften sollen Wohnungskontingente für Studierende ausbauen.",
+      "zitat": "Darüber hinaus halten wir die öffentlichen Wohnungsbaugesellschaften an, Wohnungskontingente für Studierende auszubauen.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "c65cb61f5703ef88"
+    },
+    {
+      "kennung": "M186",
+      "ebene": "land",
+      "beschreibung": "Weitere Landarztquoten, unter anderem für Kinder- und Zahnärzte",
+      "zitat": "Wir wirken dem Fachärztemangel durch weitere Landarztquoten, wie bspw. für Kinder- und Zahnärzte, entgegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "f48625d7ab68c6f7"
+    },
+    {
+      "kennung": "M187",
+      "ebene": "land",
+      "beschreibung": "Daueraufgaben an den Hochschulen sollen durch Dauerstellen abgesichert werden.",
+      "zitat": "Hierbei müssen Daueraufgaben grundsätzlich durch Dauerstellen abgesichert sein.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "ec520575009a3fd8"
+    },
+    {
+      "kennung": "M188",
+      "ebene": "bund",
+      "beschreibung": "Hochschulen und außeruniversitären Forschungseinrichtungen ermöglichen, Geräte gegen Gebühr zu vermieten",
+      "zitat": "Mehr Freiräume geben. Wir ermöglichen Hochschulen und außeruniversitären Forschungseinrichtungen, ihre Geräte gegen Gebühr zu vermieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "37f3944d789fb80f"
+    },
+    {
+      "kennung": "M189",
+      "ebene": "land",
+      "beschreibung": "100 zusätzliche Studienplätze für Humanmedizin im Land schaffen.",
+      "zitat": "Dazu schaffen wir 100 zusätzliche Studienplätze für Humanmedizin und stärken die Landarzt-, Landzahnarzt- und Landapothekerquote innerhalb der Vorabquoten, um gezielt Nachwuchs für die Regionen zu gewinnen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "9c11f821ad8b6bd1"
+    },
+    {
+      "kennung": "M190",
+      "ebene": "land",
+      "beschreibung": "Studiengebühren für ausländische Studierende aus Nicht-EU-Staaten zur Mitfinanzierung der Hochschulen.",
+      "zitat": "Mit den mitteldeutschen Nachbarländern abgestimmte Studiengebühren für ausländische Studentinnen und Studenten aus Nicht-EU-Staaten sollen zur Mitfinanzierung unserer Hochschullandschaft beitragen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "a6ea5d99fc8986ea"
+    },
+    {
+      "kennung": "M191",
+      "ebene": "bund",
+      "beschreibung": "BAföG elternunabhängiger gestalten und das Einkommen der Geschwister aus der Berechnung herausnehmen.",
+      "zitat": "Wir wollen das BAföG elternunabhängiger gestalten und das Einkommen der Geschwister aus der Berechnung herausnehmen.",
+      "ursachen_ids": [
+        7804
+      ],
+      "pruefsumme": "03502186b694bdc8"
+    },
+    {
+      "kennung": "M192",
+      "ebene": "land",
+      "beschreibung": "Wissenschaftler besser bezahlen und befristete Beschäftigungsverhältnisse zurückdrängen.",
+      "zitat": "Wir werden diesen Teufelskreis durchbrechen, indem wir einerseits höhere fachliche Anforderungen an Wissenschaftler stellen, andererseits Wissenschaftler aber auch besser bezahlen. […] Außerdem müssen als weiterer Anreiz die befristeten Beschäftigungsverhältnisse zurückgedrängt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "d13ec532fbaccb4e"
+    },
+    {
+      "kennung": "M193",
+      "ebene": "land",
+      "beschreibung": "Möglichkeiten, neben einer Beschäftigung oder Care-Aufgaben zu studieren, sollen erweitert werden.",
+      "zitat": "Entsprechende Möglichkeiten des Studiums neben einer Beschäftigung oder der Wahrnehmung von Care-Aufgaben sollen erweitert werden.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "8e750caf95cf119f"
+    },
+    {
+      "kennung": "M194",
+      "ebene": "land",
+      "beschreibung": "Mehr Studienplätze im Lehramt, verbunden mit mehr Praxisbezug.",
+      "zitat": "Wir wollen die Stärken beider Modelle zusammenführen: mehr Studienplätze schaffen, den Praxisbezug landesweit ausbauen […]",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "f184c5030ad3194c"
+    },
+    {
+      "kennung": "M195",
+      "ebene": "bund",
+      "beschreibung": "Hochschulen sollen Bewerbende mit standardisierten Eignungstests und Aufnahmeprüfungen auswählen dürfen.",
+      "zitat": "Hochschulen sollen das Recht besitzen, Bewerber mittels standardisierter Eignungstests und Aufnahmeprüfungen auszuwählen.",
+      "ursachen_ids": [
+        7807
+      ],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "306750a42c4b07ac"
+    },
+    {
+      "kennung": "M196",
+      "ebene": "land",
+      "beschreibung": "Die Anerkennung der Hochschulzugangsberechtigung ausländischer Bewerbender soll wieder in die Hände der Hochschulen gelegt werden.",
+      "zitat": "Wir wollen die Anerkennung der Hochschulzugangsberechtigung für ausländische Bewerbende in die Hände der Hochschulen zurückführen und damit eine Alternative zu Uni-Assist entwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "96036a200531bea8"
+    },
+    {
+      "kennung": "M197",
+      "ebene": "land",
+      "beschreibung": "Betreuungsrelationen in der Lehre durch Reform der Lehrverpflichtung verbessern.",
+      "zitat": "Durch eine Reform der Lehrverpflichtungsverordnung und kapazitätsrechtliche Anpassungen werden wir bedarfsabhängig die Betreuungsrelationen verbessern.",
+      "ursachen_ids": [
+        7807
+      ],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "103e28d90152cf9b"
+    },
+    {
+      "kennung": "M198",
+      "ebene": "land",
+      "beschreibung": "Mehr Bauen ermöglichen, damit ein größeres Wohnungsangebot die Mieten auch für Studierende senkt",
+      "zitat": "Wir werden: […] nicht nur neue staatliche Wohnheimprogramme auflegen, sondern endlich mehr Bauen ermöglichen, damit ein größeres Wohnungsangebot die Mieten auch für Studierende wieder senkt.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "9da749805d8f127d"
+    },
+    {
+      "kennung": "M199",
+      "ebene": "land",
+      "beschreibung": "Hochschulsozialpakt mit günstigen Mieten und stabilen Mensapreisen auflegen",
+      "zitat": "Wir wollen: […] einen Hochschulsozialpakt auflegen (günstige Mieten, stabile Mensapreise)",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "ebafaa792157d5fd"
+    },
+    {
+      "kennung": "M200",
+      "ebene": "land",
+      "beschreibung": "Mehr Studienplätze und Ausbildungskapazitäten in der Psychologie, vereinfachte Zulassung.",
+      "zitat": "Dazu braucht es deutlich mehr Psychologen und Psychotherapeuten. Studienplätze und Ausbildungskapazitäten müssen ausgeweitet, Zulassungsverfahren vereinfacht und der Zugang zu Therapie, insbesondere durch Akutsprechstunden, erleichtert werden.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "a7a798bc31f1522a"
+    },
+    {
+      "kennung": "M201",
+      "ebene": "land",
+      "beschreibung": "Im Bund für eine BAföG-Reform einsetzen; die erhöhten Wohnkosten in Großstädten wie [Land] sollen berücksichtigt werden.",
+      "zitat": "Zur Absicherung der Lebenssituation der Studierenden werden wir uns weiterhin im Bund für eine BAföG-Reform einsetzen, welche das BAföG elternunabhängig gestaltet. […] zudem müssen die erhöhten Wohnkosten in Großstädten wie [Land] berücksichtigt werden.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "3ff639a13348dd26"
+    },
+    {
+      "kennung": "M202",
+      "ebene": "land",
+      "beschreibung": "Garantierter Zugang zu einem Masterstudienplatz im Land für Bachelorabsolventinnen und -absolventen.",
+      "zitat": "Wer in [Land] ein Bachelorstudium erfolgreich abgeschlossen hat, soll einen garantierten Zugang zu einem Masterstudienplatz im Land erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "212683b31c7b56ec"
+    },
+    {
+      "kennung": "M203",
+      "ebene": "land",
+      "beschreibung": "Mehr Medizinstudienplätze an beiden Landesuniversitäten",
+      "zitat": "Wir sorgen für mehr Fachkräfte, indem wir: […] die Zahl der Medizinstudienplätze an beiden Landesuniversitäten erhöhen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "b1b68f1213204f50"
+    },
+    {
+      "kennung": "M204",
+      "ebene": "land",
+      "beschreibung": "Mindestens 25 Landarztstudienplätze im EU-Ausland mit Rückkehrverpflichtung schaffen.",
+      "zitat": "Parallel schaffen wir mindestens 25 Landarztstudienplätze im EU-Ausland, verbunden mit einer Rückkehrverpflichtung",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "bf63143913c96efe"
+    },
+    {
+      "kennung": "M205",
+      "ebene": "land",
+      "beschreibung": "Akademische Pflegeausbildung über eine Anpassung der Studienplätze stärken.",
+      "zitat": "So müssen wir die akademische Ausbildung durch eine Anpassung der Studienplätze stärken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7801
+      ],
+      "pruefsumme": "1f275d7ed3b73f49"
+    },
+    {
+      "kennung": "M206",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Studienplatzquote an der Charité für Medizin, um Ärzt*innen im öffentlichen Dienst zu gewinnen.",
+      "zitat": "Insbesondere für Ärzt*innen im öffentlichen Dienst werden wir diesbezüglich durch eine verbindliche Studienplatzquote an der Charité (Stadtärzt*innenquote), wie sie in anderen Bundesländern bereits erfolgreich praktiziert wird, unterstützen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "80c02336767fcc99"
+    },
+    {
+      "kennung": "M207",
+      "ebene": "land",
+      "beschreibung": "Mehr Dauerstellen für Daueraufgaben an Hochschulen, vor allem im akademischen Mittelbau.",
+      "zitat": "Wir setzen uns für mehr Dauerstellen für Daueraufgaben an unseren Universitäten und Hochschulen ein, insbesondere im akademischen Mittelbau.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "47843b6bafb0f515"
+    },
+    {
+      "kennung": "M208",
+      "ebene": "land",
+      "beschreibung": "Duale Studiengänge, die Ausbildung und Hochschulstudium verbinden, als gleichwertigen Bildungsweg stärken",
+      "zitat": "Duale Studiengänge, die Ausbildung und Hochschulstudium verbinden, werden wir als gleichwertigen Bildungsweg aktiv stärken",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "daf7aba619fafcbc"
+    },
+    {
+      "kennung": "M209",
+      "ebene": "land",
+      "beschreibung": "Mehr Studienplätze in Medizin, Numerus Clausus aufweichen, Landeskinderförderung ausbauen",
+      "zitat": "Wir wollen: […] mehr Studienplätze, den Numerus Clausus aufweichen und die Landeskinderförderung ausbauen",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "39939826bcc10f0a"
+    },
+    {
+      "kennung": "M210",
+      "ebene": "land",
+      "beschreibung": "Hochschulverträge als Instrument der Hochschulfinanzierung verstetigen.",
+      "zitat": "Die Erprobungsklausel im [Land] Hochschulgesetz und das bewährte Instrument der Hochschulverträge haben den [Land] Hochschulen Freiräume ermöglicht, die sie genutzt haben, um besser zu werden. Wir wollen diese Erfolgsgeschichte weiterschreiben und in einem [Land] Hochschulfreiheitsgesetz verstetigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "796ab1a5f3a10388"
+    },
+    {
+      "kennung": "M211",
+      "ebene": "land",
+      "beschreibung": "Mittel auf Angebote konzentrieren, die den Studienerfolg nachweislich verbessern; Maßnahmen gegen Studienabbruch evaluieren",
+      "zitat": "Maßnahmen gegen Studienabbrüche evidenzbasiert evaluieren und Mittel auf die Angebote konzentrieren, die nachweislich den Studienerfolg verbessern.",
+      "ursachen_ids": [
+        7807
+      ],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "ca17e7c6ea17901a"
+    },
+    {
+      "kennung": "M212",
+      "ebene": "land",
+      "beschreibung": "Studierendenwerke bei der Digitalisierung der BAföG-Verfahren unterstützen.",
+      "zitat": "Die Studierendenwerke […] bei der Digitalisierung der BAföG-Verfahren unterstützen.",
+      "ursachen_ids": [
+        7805
+      ],
+      "pruefsumme": "91efc498268001a7"
+    },
+    {
+      "kennung": "M213",
+      "ebene": "land",
+      "beschreibung": "Rahmenlehrpläne überarbeiten, damit Schulabgänger studierfähig sind",
+      "zitat": "Die Rahmenlehrpläne werden wir überarbeiten. Oberstes Ziel muss es sein, dass Schulabgänger wieder über eine echte Ausbildungsreife bzw. Studierfähigkeit verfügen.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "93b5e44222539786"
+    },
+    {
+      "kennung": "M214",
+      "ebene": "land",
+      "beschreibung": "Duales Studium für das Lehramt an Sekundarschulen fortführen und möglichst zum Standard ausbauen.",
+      "zitat": "Der Modellstudiengang „Duales Studium für das Lehramt an Sekundarschulen“ wird fortgeführt, verstetigt und nach Möglichkeit zum Standard ausgebaut.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "774825a29d553876"
+    },
+    {
+      "kennung": "M215",
+      "ebene": "land",
+      "beschreibung": "Tenure-Track zum Standard machen und Alternativen zur Professur ausbauen.",
+      "zitat": "Wir wollen Tenure-Tracks zum Standard machen, Alternativen zur Professur ausbauen und das Wissenschaftszeitvertragsgesetz immer wieder kritisch überprüfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "5bacc46cadc23be1"
+    },
+    {
+      "kennung": "M216",
+      "ebene": "land",
+      "beschreibung": "Zulassung in Studienrichtungen außerhalb der MINT-Fächer begrenzen.",
+      "zitat": "Daher sollten die Mittel eher gezielt in die sogenannten MINT-Fächer fließen, bei denen ein Bedarf an Absolventen besteht, und der Zugang in andere Studienrichtungen limitiert werden.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "22333ee256ade2ea"
+    },
+    {
+      "kennung": "M217",
+      "ebene": "land",
+      "beschreibung": "Zugang zum Medizinstudium erleichtern, Auswahlverfahren überprüfen, Abiturnoten nicht primär entscheidend.",
+      "zitat": "Der Zugang zum Medizinstudium muss erleichtert werden durch eine kritische Überprüfung des Auswahlverfahrens für Studienplätze. Leistung und Eignung dürfen nicht primär an formalen Abiturnoten festgemacht werden.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "0d811fc0f03309f1"
+    },
+    {
+      "kennung": "M218",
+      "ebene": "land",
+      "beschreibung": "Wahlfreiheit im Studium absichern und Curricula flexibler gestalten.",
+      "zitat": "Wir wollen Wahlfreiheiten und Selbstbestimmung im Studium absichern, den Erwerb von Qualifikationen – besonders in aktuellen Forschungsfeldern – in der gesamten [Land] Hochschullandschaft vereinfachen und Curricula flexibler gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "61411a3e66fb5046"
+    },
+    {
+      "kennung": "M219",
+      "ebene": "land",
+      "beschreibung": "Jura-Studium und Rechtsreferendariat weiterentwickeln, Prüfungssysteme überarbeiten",
+      "zitat": "Das Jura-Studium und das Rechtsreferendariat werden zeitgemäß weiterentwickelt, Prüfungssysteme werden überarbeitet.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "a225656fd2f01ec3"
+    },
+    {
+      "kennung": "M220",
+      "ebene": "land",
+      "beschreibung": "Mehr Studienplätze in medizinischen Fächern an Landeshochschulen",
+      "zitat": "Wir werden: […] uns für eine Erhöhung der Studienkapazitäten an Hochschulen des Landes in den medizinischen Fächern einsetzen",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "dd891a39c435858c"
+    },
+    {
+      "kennung": "M221",
+      "ebene": "bund",
+      "beschreibung": "Erfolgreiche Arbeit der Jugendberufsagenturen soll weiter gestärkt werden.",
+      "zitat": "Die erfolgreiche Arbeit der Jugendberufsagenturen werden wir weiter stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7808
+      ],
+      "pruefsumme": "2c836cc667b9f470"
+    },
+    {
+      "kennung": "M222",
+      "ebene": "bund",
+      "beschreibung": "Angemessene Studiengebühren für internationale Studierende aus Staaten außerhalb des EWR.",
+      "zitat": "Für internationale Studenten aus Ländern, die nicht Teil des Abkommens über den Europäischen Wirtschaftsraum sind, sollen angemessene Studiengebühren erhoben werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "aff5a4f457f2e7b9"
+    },
+    {
+      "kennung": "M223",
+      "ebene": "land",
+      "beschreibung": "Studieninhalte flexibilisieren, etwa mit mehr Wahlmodulen und individuellen Lernpfaden.",
+      "zitat": "Wir werden uns für eine Flexibilisierung von Studieninhalten einsetzen, um den individuellen Bedürfnissen der Studierenden gerecht zu werden; beispielsweise durch mehr Wahlmodule und individuelle Lernpfade.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "18e7cad7d9f29ff5"
+    },
+    {
+      "kennung": "M224",
+      "ebene": "land",
+      "beschreibung": "Hausarztquote bei Studienplätzen für Allgemeinmedizin und Pädiatrie, damit Absolventen in die Versorgung einsteigen.",
+      "zitat": "Um den künftigen Bedarf zu decken, fordern wir eine Hausarztquote bei Studienplätzen. Wer Allgemeinmedizin oder Pädiatrie studiert, soll verlässlich in die Versorgung einsteigen können.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "c7955bde614d5621"
+    },
+    {
+      "kennung": "M225",
+      "ebene": "land",
+      "beschreibung": "Studiengebühren jeglicher Form für Studierende ablehnen.",
+      "zitat": "Studiengebühren jeglicher Form lehnen wir für Studierende aller Nationalitäten ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "b1403fedd1573d17"
+    },
+    {
+      "kennung": "M226",
+      "ebene": "land",
+      "beschreibung": "Hochschulen über eine auskömmliche Grundfinanzierung statt über Drittmittel ausstatten.",
+      "zitat": "Wir werden deshalb dafür sorgen, dass die Wissenschaft unabhängig von Drittmitteln wieder über eine auskömmliche Grundfinanzierung verfügt.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "3e82e5ada9cf0b06"
+    },
+    {
+      "kennung": "M227",
+      "ebene": "bund",
+      "beschreibung": "Ende von Kettenbefristungen an Hochschulen; stattdessen Dauerstellen für Daueraufgaben.",
+      "zitat": "Wir stehen für das Ende von Kettenbefristungen und fordern stattdessen Dauerstellen für Daueraufgaben an Hochschulen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "ddcd2e45c7a3b2a3"
+    },
+    {
+      "kennung": "M228",
+      "ebene": "bund",
+      "beschreibung": "BAföG-Wohnkostenpauschale soll regelmäßig und automatisch erhöht werden, damit sie den Mietentwicklungen folgt.",
+      "zitat": "Ähnlich wollen wir auch für Menschen in Ausbildung eine regelmäßige und automatische Erhöhung der BAföG-Wohnkostenpauschale festschreiben.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "635a696fcea62ecb"
+    },
+    {
+      "kennung": "M229",
+      "ebene": "land",
+      "beschreibung": "Hochschulen mit einer verlässlichen, dauerhaften Grundfinanzierung ausstatten, Zukunftsvertrag-Mittel dort überführen.",
+      "zitat": "Die Mittel aus dem Bund-Länder-Zukunftsvertrag „Studium und Lehre stärken“ müssen vollständig und dauerhaft in die Grundfinanzierung der Hochschulen überführt werden.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "1f99ab1906654004"
+    },
+    {
+      "kennung": "M230",
+      "ebene": "land",
+      "beschreibung": "Zwangsrücklagen an Hochschulen verhindern; Rücklagen nicht je nach Kassenlage des Landes entziehen",
+      "zitat": "Zwangsrücklagen an den Hochschulen verhindern und gebildeten Rücklagen nicht die Zweckbindung entziehen je nach Kassenlage des Landes.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "619c47105b01f42e"
+    },
+    {
+      "kennung": "M231",
+      "ebene": "bund",
+      "beschreibung": "Unternehmenssteuerbelastung auf maximal 25 Prozent senken",
+      "zitat": "Wir senken die Unternehmenssteuerbelastung auf maximal 25 Prozent, schaffen den Rest-Soli ab und verbessern Abschreibungen und Verlustverrechnung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7808
+      ],
+      "pruefsumme": "cf1169bd59c0e7c6"
+    },
+    {
+      "kennung": "M232",
+      "ebene": "land",
+      "beschreibung": "Sanierungsrückstau der [Land] Hochschulen abbauen und die Hochschulbaugesellschaft so weiterentwickeln, dass Bauprojekte schneller umgesetzt werden.",
+      "zitat": "Den bestehenden Sanierungs- und Instandhaltungsrückstau der [Land] Hochschulen werden wir konsequent abbauen und die Hochschulbaugesellschaft so weiterentwickeln, dass Bauprojekte schneller und effizienter umgesetzt werden können.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "77a009cd4ee0c2cb"
+    },
+    {
+      "kennung": "M233",
+      "ebene": "land",
+      "beschreibung": "Vorbereitungstage in der Oberstufe mit Hochschulen, um Anforderungen des Studiums kennenzulernen.",
+      "zitat": "Auch den Übergang von der Schule zur Hochschule wollen wir stärken. Durch spezielle Vorbereitungstage in der Oberstufe in Kooperation mit den Hochschulen sollen Schülerinnen und Schüler frühzeitig Einblicke in das wissenschaftliche Arbeiten und die Anforderungen in einem Studium erhalten.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "4a31b39278be4548"
+    },
+    {
+      "kennung": "M234",
+      "ebene": "land",
+      "beschreibung": "Ausbau des Pflegestudiums, um den Fachkräftebedarf im Gesundheitswesen zu sichern.",
+      "zitat": "Gleichzeitig sichern wir den Fachkräftebedarf im Gesundheitswesen – unter anderem durch den Ausbau des Pflegestudiums […]",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "5b12e09514b26aa0"
+    },
+    {
+      "kennung": "M235",
+      "ebene": "land",
+      "beschreibung": "Masterplan, um alle baulichen Mängel an Hochschulen zu beseitigen und die Gebäude zu modernisieren.",
+      "zitat": "Wir fordern einen Masterplan dafür, dass alle baulichen Mängel an Universitäten und Hochschulen beseitigt und die Gebäudeinfrastruktur auf den neuesten Stand gebracht wird.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "25e2ac84191fdb8a"
+    },
+    {
+      "kennung": "M236",
+      "ebene": "land",
+      "beschreibung": "Bau- und Sanierungsprogramm für den Sanierungsstau an den Hochschulen.",
+      "zitat": "Den massiven Sanierungsstau an unseren Hochschulen werden wir mit einem langfristig angelegten, effizienten und qualitativ hochwertigen Bau- und Sanierungsprogramm abbauen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "e08a39925581727d"
+    },
+    {
+      "kennung": "M237",
+      "ebene": "land",
+      "beschreibung": "Hochschulbaugesellschaft gründen, die ein Konzept für die energetische Sanierung der Hochschulgebäude erarbeitet und kreditfinanziert umsetzt.",
+      "zitat": "Wir setzen uns daher für die Gründung einer Hochschulbaugesellschaft in Kooperation mit der WISTA Management GmbH ein, die ein Konzept für die gesamte energetisch-nachhaltige und ökologische Sanierung erarbeitet und kreditfinanziert umsetzt.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "54c5a37228cffb85"
+    },
+    {
+      "kennung": "M238",
+      "ebene": "land",
+      "beschreibung": "Abschaffung befristeter Kettenverträge in Forschung und Lehre.",
+      "zitat": "Wir setzen uns für die Abschaffung befristeter Kettenverträge in Forschung und Lehre ein.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "062b17f9c9494b43"
+    },
+    {
+      "kennung": "M239",
+      "ebene": "bund",
+      "beschreibung": "Lehrausbildung zu einem dualen Lehramtsstudium mit enger Verzahnung von Theorie und Praxis sowie Fokus auf digitale und KI-Kompetenzen weiterentwickeln.",
+      "zitat": "Die Lehrausbildung wollen wir bundesweit zu einem dualen Lehramtsstudium weiterentwickeln, das Theorie und Praxis eng miteinander verzahnt und einen stärkeren Fokus auf digitale und KI-Kompetenzen legt.",
+      "ursachen_ids": [
+        7808
+      ],
+      "pruefsumme": "9e85db9eb3e609ef"
+    },
+    {
+      "kennung": "M240",
+      "ebene": "land",
+      "beschreibung": "Grundmittel je Studierenden, Betreuungsrelation und Raumausstattung an den Hochschulen erhalten.",
+      "zitat": "Wir werden: […] Grundmittel je Studierenden, Betreuungsrelation und Raumausstattung erhalten",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "90b6272f6de08058"
+    },
+    {
+      "kennung": "M241",
+      "ebene": "land",
+      "beschreibung": "Stärkung der Grundfinanzierung der Hochschulen, um die Abhängigkeit von Drittmitteln zu begrenzen.",
+      "zitat": "Stärkung der Grundfinanzierung, um die wachsende Abhängigkeit von DriƩmiƩeln zu begrenzen.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "5a3811d51e670c30"
+    },
+    {
+      "kennung": "M242",
+      "ebene": "land",
+      "beschreibung": "Ausbau sozialer Unterstützungsangebote für Studierende, einschließlich psychologischer Beratung.",
+      "zitat": "Ausbau sozialer Unterstützungsangebote, einschließlich psychologischer Beratung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "f7aa95ea049f97f3"
+    },
+    {
+      "kennung": "M243",
+      "ebene": "land",
+      "beschreibung": "Bachelorstudiengänge sollen berufsqualifizierend sein.",
+      "zitat": "Wir werden: […] Bachelorstudiengänge sollen berufsqualifizierend sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "37557978c5a3466a"
+    },
+    {
+      "kennung": "M244",
+      "ebene": "land",
+      "beschreibung": "Bestandsaufnahme der Kürzungen bei Finanzen, Stellen und Studienkapazitäten sowie Erfassung der Finanzbedarfe der Hochschulen.",
+      "zitat": "Dazu werden wir sofort nach der Wahl eine Bestandsaufnahme der Kürzungen bei Finanzen, Stellen und Studienkapazitäten durchführen und Finanzbedarfe der Hochschulen erfassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "75dda2003c4f858d"
+    },
+    {
+      "kennung": "M245",
+      "ebene": "land",
+      "beschreibung": "Bezahlbarer Wohnraum für Studierende soll schon im Bebauungsplan verankert werden.",
+      "zitat": "Wir fordern außerdem, dass die Schaffung bezahlbaren Wohnraums für Studierende, Auszubildende und ähnliche Bedarfsgruppen bereits im Bebauungsplan verankert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7802
+      ],
+      "pruefsumme": "5953ba329d4f6992"
+    },
+    {
+      "kennung": "M246",
+      "ebene": "land",
+      "beschreibung": "Bei Überbelegung Aufnahmeprüfungen statt der Abiturnote als alleiniges Zugangskriterium einführen.",
+      "zitat": "Wir werden deshalb im Rahmen der Landesgesetzgebung dafür sorgen, dass die Universitäten und Hochschulen bei Überbelegung Aufnahmeprüfungen durchführen, in denen die spezifischen Voraussetzungen für das Studium festgestellt werden.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "4b8df4be5351e5c0"
+    },
+    {
+      "kennung": "M247",
+      "ebene": "land",
+      "beschreibung": "Moderne Auswahlverfahren unterstützen, bei denen die Abiturnote nicht allein über die Studienplatzvergabe entscheidet",
+      "zitat": "Wir unterstützen moderne Auswahlverfahren, die dazu beitragen, dass die Abiturnote nicht allein ausschlaggebend für die Studienplatzvergabe ist, sondern auch Berufserfahrung und soziale Kompetenz berücksichtigt werden können.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "186022a756f3b3e9"
+    },
+    {
+      "kennung": "M248",
+      "ebene": "land",
+      "beschreibung": "Ortsabhängige Wohnkostenpauschale für Studierende einführen, die sich für das Leben in [Land] an den realen Kosten orientiert.",
+      "zitat": "Trotzdem bleibt die Finanzierung schwierig, weil das BAföG für ein Leben in [Land] zu niedrig ist. Wir setzen uns deshalb für eine ortsabhängige Wohnkostenpauschale ein.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "85a90b2ec039fabe"
+    },
+    {
+      "kennung": "M249",
+      "ebene": "land",
+      "beschreibung": "BAföG-Anträge über eine echte E-Akte bei den Studentenwerken bearbeiten, Einführung bis Sommersemester 2027",
+      "zitat": "Wir werden die Studentenwerke daher dabei unterstützen, durch gezielte Arbeitsgruppen aus IT-Fachleuten und Sachbearbeitern das neue Fachverfahren mit echter E-Akte spätestens zum Sommersemester 2027 einzuführen.",
+      "ursachen_ids": [
+        7805
+      ],
+      "pruefsumme": "d9b0eaedba08d9ad"
+    },
+    {
+      "kennung": "M250",
+      "ebene": "land",
+      "beschreibung": "Duales Studium und Praxisanteile in der Lehramtsausbildung ausbauen",
+      "zitat": "Das duale Studium und die Praxisanteile in der Lehramtsausbildung werden ausgebaut, der Vorbereitungsdienst weiterentwickelt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "6c7c4e8618b1d039"
+    },
+    {
+      "kennung": "M251",
+      "ebene": "land",
+      "beschreibung": "Anerkennung im Ausland erbrachter Studienleistungen erleichtern; Nichtanerkennung muss die Hochschule begründen.",
+      "zitat": "Wir wollen eine einfachere und rechtssichere Anerkennungspraxis für im Ausland erbrachte Studienleistungen durch eine Umkehr der Argumentationslast: Grundsätzlich soll die Hochschule die im Ausland erbrachten Leistungen anerkennen, Fälle der Nichtanerkennung muss sie explizit begründen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "aea9bddf40a5ddc5"
+    },
+    {
+      "kennung": "M252",
+      "ebene": "land",
+      "beschreibung": "Elternunabhängiges BAföG auf Bundesebene, nach dem Studium sozial gestaffelt zurückzuzahlen.",
+      "zitat": "Die finanzielle Situation der Einzelnen darf keinen Einfluss auf die Studienentscheidung und den Studienerfolg haben. Wir setzen uns auf Bundesebene für ein elternunabhängiges BAföG ein, das sich an den Bedürfnissen […] der jeweiligen Studierenden orientiert und nach dem Verlassen der Hochschule unter Berücksichtigung sozialer Kriterien zurückgezahlt werden muss.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7805
+      ],
+      "pruefsumme": "aeaa510b1545f4fc"
+    },
+    {
+      "kennung": "M253",
+      "ebene": "land",
+      "beschreibung": "Wohnangebote für Studierende in angespannten Wohnungsmärkten ausbauen",
+      "zitat": "Auch Wohnangebote für Studierende und Auszubildende, Senior*innen, Menschen mit Behinderungen und betreute Wohngruppen bauen wir in angespannten Wohnungsmärkten aus.",
+      "ursachen_ids": [
+        7802
+      ],
+      "pruefsumme": "2182eb9638f5f1cf"
+    },
+    {
+      "kennung": "M254",
+      "ebene": "land",
+      "beschreibung": "Finanzierung und Personal des Landesstudienkollegs verbessern.",
+      "zitat": "Das Landesstudienkolleg mit den Standorten Halle und Köthen leistet einen wichtigen Beitrag zur Studienvorbereitung für internationale Studierende. Seine Finanzierung sowie die personelle Ausstattung müssen deutlich verbessert werden, um Sprachförderung, fachliche Vorbereitung und soziale Integration verlässlich zu gewährleisten.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "a012048e2957c83b"
+    },
+    {
+      "kennung": "M255",
+      "ebene": "land",
+      "beschreibung": "Hochschulen auskömmlich und verlässlich finanzieren, auf Basis von Zielvereinbarungen und Evaluierung.",
+      "zitat": "Wissenschaft braucht eine auskömmliche und verlässliche Finanzierung. Diese soll auf der Basis von Zielvereinbarungen mit klaren strategischen Schwerpunkten, leistungsorientierten Förderinstrumenten und Evaluierungen gewährleistet werden.",
+      "ursachen_ids": [
+        7806
+      ],
+      "pruefsumme": "ed8739045ba8473b"
+    },
+    {
+      "kennung": "M256",
+      "ebene": "land",
+      "beschreibung": "Landarztquoten ausschöpfen, Assistenz-Studiengänge und Auslandsstipendien auflegen, um Nachwuchs zu gewinnen.",
+      "zitat": "Programme wie „Landarztquoten“ ausschöpfen, Assistenz-Studiengänge und Stipendien für Studierende im Ausland auflegen, um Nachwuchs gezielt zu gewinnen.",
+      "ursachen_ids": [
+        7801
+      ],
+      "pruefsumme": "2a9cec28b0727efa"
+    },
+    {
+      "kennung": "M257",
+      "ebene": "land",
+      "beschreibung": "Psychosoziale Beratung der Studierendenwerke verstetigen und erweitern.",
+      "zitat": "Die psychosoziale Beratung durch die Studierendenwerke verstetigen und erweitern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7807
+      ],
+      "pruefsumme": "807619a96d021c2f"
+    },
+    {
+      "kennung": "M258",
+      "ebene": "land",
+      "beschreibung": "Studentische Tutorien sollen ausgebaut und abgesichert werden.",
+      "zitat": "Um die Hürden beim Umgang mit Lehrinhalten zu reduzieren, wollen wir die studentischen Tutorien ausbauen und absichern.",
+      "ursachen_ids": [
+        7807
+      ],
+      "pruefsumme": "152790032c0a9a4a"
+    },
+    {
+      "kennung": "M259",
+      "ebene": "land",
+      "beschreibung": "Investitionsprogramme und Klimaschutzfonds des Landes für klimaneutrale Hochschulen bis 2030.",
+      "zitat": "Wir setzen das Ziel, dass alle Hochschulen spätestens bis 2030 klimaneutral arbeiten. Landesseitig unterstützen wir dies mit Investitionsprogrammen und einem Klimaschutzfonds für Hochschulen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7806
+      ],
+      "pruefsumme": "f7e16402ecfb36d2"
+    }
+  ]
+}

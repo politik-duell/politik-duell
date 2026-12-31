@@ -1,0 +1,29 @@
+{
+  "partei_id": 17,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Förderung von studentischem Wohnraum, besonders in Hochschulstädten.", "ursachen_ids": [7802], "buendel": "Förderung von Wohnheimbau", "zitat": "Förderung von studenƟschem Wohnraum, insbesondere in Hochschulstädten.", "seite": 52 },
+    { "beschreibung": "Stärkung der Grundfinanzierung der Hochschulen, um die Abhängigkeit von Drittmitteln zu begrenzen.", "ursachen_ids": [7806], "buendel": "Grundfinanzierung der Hochschulen", "zitat": "Stärkung der Grundfinanzierung, um die wachsende Abhängigkeit von DriƩmiƩeln zu begrenzen.", "seite": 51 },
+    { "beschreibung": "Keine Kürzungen bei Hochschulen und Forschung, auch keine versteckten Einsparungen durch Stellenabbau.", "ursachen_ids": [7806], "zitat": "Keine Kürzungen bei Hochschulen und Forschung und keine versteckten Einsparungen durch Stellenabbau.", "seite": 51 },
+    { "beschreibung": "Moderate Erhöhung unbefristeter Stellen an Hochschulen nach der Qualifizierungsphase, für die Absicherung der Lehrveranstaltungen.", "ursachen_ids": [7806], "zitat": "Eine moderate Erhöhung unbefristeter Stellen nach der Qualifizierungsphase an den Hochschulen für eine bessere Absicherung der Lehrveranstaltungen", "seite": 52 },
+    { "beschreibung": "Langfristige Finanzierungs- und Zielvereinbarungen mit Hochschulen, für Planungssicherheit.", "ursachen_ids": [], "ursachen_offen": [7806], "zitat": "LangfrisƟge Finanzierungs- und Zielvereinbarungen, die Planungssicherheit für Hochschulen schaffen.", "seite": 51 },
+    { "beschreibung": "Verbesserung der Betreuungsrelationen an Hochschulen und Entlastung des Lehrpersonals.", "ursachen_ids": [7807], "zitat": "Verbesserung der BetreuungsrelaƟonen und Entlastung des Lehrpersonals.", "seite": 52 },
+    { "beschreibung": "Ausbau sozialer Unterstützungsangebote für Studierende, einschließlich psychologischer Beratung.", "ursachen_ids": [], "ursachen_offen": [7807], "zitat": "Ausbau sozialer Unterstützungsangebote, einschließlich psychologischer Beratung.", "seite": 52 }
+  ],
+  "neue_buendel": [
+    { "ursache": 7806, "name": "Kürzungsverbot", "seite": 51 },
+    { "ursache": 7806, "name": "Unbefristete Stellen an Hochschulen", "seite": 52 },
+    { "ursache": 7806, "name": "Langfristige Finanzierungsvereinbarungen", "seite": 51 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7801, "seiten": [39, 50, 52, 57, 58, 80], "grund": "Fundstellen S. 39 und 80 sowie Kapitel Wissenschaft (S. 50–53) und Therapie (S. 57–58) gelesen; keine Studienplätze, Zulassung oder Auswahlverfahren für Medizin oder Psychologie. Therapieausbildung (Thema 71) ist nicht dazu." },
+    { "ursache": 7805, "seiten": [30, 52, 91], "grund": "BAföG-Ämter und Bearbeitungszeiten nicht erwähnt. S. 30 betrifft Wirtschaftsförderung, S. 91 Verwaltungsdigitalisierung ohne BAföG; bedarfsdeckendes BAföG (S. 52) betrifft die Höhe, nicht die Ämter." },
+    { "ursache": 7802, "seiten": [52], "grund": "Bezahlbares Studieren und Semesterbeiträge (S. 52) gehören zu Thema 31 (Grundbedarf)." }
+  ]
+}
+
+Protokoll:
+- Gelesen: Inhaltsverzeichnis (S. 2–5); Kapitel 4.2 Wissenschaft, Hochschulen und Forschung (S. 50–54); Fundstellen S. 30, 35, 39, 51, 70, 80, 91 (nur Wirtschaft, Sicherheit, Landwirtschaft, Verwaltung: nicht zum Thema); Lehrkräftegewinnung S. 47 („praxisnäheres Studium … Duales Studium“) nicht erfasst, da kein Bezug zu Abbruch oder Studienpassung; Wohnungsfrage (S. 20–21) nicht erfasst, da allgemeiner Wohnungsbau (Thema 2).
+- Nicht erfasst: „Ein Hochschulsozialpakt gegen Unterfinanzierung“ (S. 51) gleichartig zu Grundfinanzierung, daher nicht zusätzlich. „Stärkung guter Studienbedingungen … planbare Studienverläufe“ (S. 52) Ziel, gleiche Richtung wie Betreuungsrelationen. „Bedarfsdeckendes BAföG“ (S. 52) nicht zu 7805. „Bezahlbares Studieren“ (S. 52) Thema 31.
+- Richtungen ohne Maßnahme: Studienplätze und Zulassung (7801); BAföG-Ämter und Bearbeitungszeit (7805); Wohnangebot außer studentischem Wohnraum (7802).
+- Stand im PDF: Beschluss laut Auftrag 2026-03-14, im Text keine abweichende Angabe gefunden.
