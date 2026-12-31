@@ -1,0 +1,101 @@
+{
+  "id": 48,
+  "frage": "Sollen Internetanbieter IP-Adressen ohne Anlass für die Strafverfolgung speichern müssen?",
+  "beschreibung": "Ob Anbieter für alle Kundinnen und Kunden eine Zeit lang speichern sollen, welchem Anschluss eine IP-Adresse zugeteilt war, oder ob Daten erst bei einem konkreten Anlass gesichert werden dürfen.",
+  "verwandte_themen": [9, 25],
+  "zielkonflikte": [
+    {
+      "seite": "ja",
+      "text": "Wer die Speicherung will, nennt die Aufklärung von Straftaten im Netz: In einer Stichprobe des Bundeskriminalamts von 1.000 Verdachtshinweisen zu Darstellungen sexuellen Kindesmissbrauchs (Ende 2021/Anfang 2022) waren etwa 34 Prozent der IP-Adressen beim Anbieter nicht mehr gespeichert.",
+      "quelle_url": "https://www.bka.de/SharedDocs/Kurzmeldungen/DE/Kurzmeldungen/2023/230623_Mindestspeicherfristen_IP-Adressen.html"
+    },
+    {
+      "seite": "nein",
+      "text": "Wer sie ablehnt, nennt den Schutz der Privatsphäre aller, auch ohne jeden Verdacht: Das Bundesverfassungsgericht sah 2010 in der damaligen, viel weiter gehenden Speicherung von Verkehrsdaten einen besonders schweren Eingriff, der ein Gefühl des Beobachtetseins erzeugen kann.",
+      "quelle_url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2010/bvg10-011.html"
+    }
+  ],
+  "einordnung": {
+    "ja": "Will eine Pflicht, IP-Adressen ohne Anlass zu speichern, allein oder zusammen mit weiteren Verkehrsdaten; eine befristete Speicherdauer und ein zusätzliches Quick Freeze ändern daran nichts.",
+    "teils": "Will die anlasslose Speicherung nur in eng begrenzten Ausnahmen (etwa nur bei Gefahr für die nationale Sicherheit), will sie erst prüfen oder spricht von Datenspeicherung, ohne erkennbar zu machen, ob ohne Anlass gespeichert werden soll.",
+    "nein": "Lehnt die anlasslose Speicherung ab, auch die von IP-Adressen; wer stattdessen nur ein anlassbezogenes Sichern (Quick Freeze, Login-Falle) will, zählt hierher."
+  },
+  "suchbegriffe": ["vorratsdaten", "ip-adress", "quick freeze", "quick-freeze", "verkehrsdaten", "mindestspeicher", "datenspeicherung", "speicherpflicht", "anlasslos", "login-falle"],
+  "schlagwoerter": ["vorratsdatenspeicherung", "ip-adressen speichern", "ip-speicherung", "quick freeze", "datenschutz", "ueberwachung", "internetkriminalitaet"],
+  "freigabe": {
+    "datum": "2026-12-27",
+    "art": "ki"
+  },
+  "positionen": [
+    {
+      "partei_id": 11,
+      "position": "ja",
+      "kurzfassung": "Will Internetanbieter verpflichten, IP-Adressen und Portnummern für eine Mindestdauer zu speichern.",
+      "zitat": "Im Kampf gegen schwere Straftaten, wie etwa sexuelle Gewalt gegen Kinder, oder um Terroranschläge zu verhindern, verpflichten wir die Internetanbieter zur Speicherung der IP-Adressen und Portnummern für eine Mindestdauer.",
+      "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=40",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 12,
+      "position": "teils",
+      "kurzfassung": "Will IP-Adressen und Port-Nummern für die Strafverfolgung bei konkretem Tatverdacht besser nutzbar machen, ergänzt durch die Log-in-Falle.",
+      "zitat": "Dadurch verbessern wir die Zusammenarbeit zwischen Bund und Ländern und stärken die Verteidigung gegen Cyberangriffe auf Menschen und Wirtschaft – insbesondere IP-Adressen und Port-Nummern. […] Gleichzeitig schaffen wir damit eine bessere Grundlage für die wirksame Strafverfolgung bei konkreten Tatverdachten. Ergänzend setzen wir dabei auf die Log-in-Falle, die bei der Anmeldung an einem verdächtigen Benutzerkonto die IP-Adresse erfasst, wodurch per Justiz-Schnittstellen Stammdaten ermittelt werden können – selbstverständlich unter strikter Wahrung der Grundrechte und des Datenschutzes.",
+      "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=45",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 13,
+      "position": "nein",
+      "kurzfassung": "Lehnt anlasslose Massenüberwachung wie Vorratsdatenspeicherung, Chatkontrolle und biometrische Erfassung im öffentlichen Raum ab.",
+      "zitat": "Instrumente der anlasslosen Massenüberwachung wie Vorratsdatenspeicherungen, Chatkontrolle oder die biometrische Erfassung im öffentlichen Raum lehnen wir ab.",
+      "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=115",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 14,
+      "position": "nein",
+      "kurzfassung": "Lehnt anlasslose Datenerfassung ab und will Daten nur im Verdachtsfall auf richterliche Anordnung sichern.",
+      "zitat": "Wir lehnen Netzsperren, Chatkontrollen, Uploadfilter, die Vorratsdatenspeicherung und andere Formen der anlasslosen Datenerfassung ab. Mit unserem Quick-Freeze-Modell können stattdessen im Verdachtsfall bestimmte Daten auf richterliche Anordnung gesichert werden.",
+      "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=24",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 15,
+      "position": "nein",
+      "kurzfassung": "Lehnt Vorratsdatenspeicherung und Staatstrojaner ab.",
+      "zitat": "Wir lehnen Staatstrojaner und die Vorratsdatenspeicherung ab.",
+      "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=125",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 16,
+      "position": "nein",
+      "kurzfassung": "Lehnt Vorratsdatenspeicherung, Bestandsdatenauskunft und Onlinedurchsuchungen ab.",
+      "zitat": "Wir wollen das Recht auf informationelle Selbstbestimmung sichern: gegen Vorratsdatenspeicherung, Bestandsdatenauskunft und Onlinedurchsuchungen (Staatstrojaner)",
+      "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=49",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    },
+    {
+      "partei_id": 17,
+      "position": "nein",
+      "kurzfassung": "Will Vorratsdatenspeicherung und Chatkontrolle stoppen und das Speichern individueller Verhaltensdaten verbieten.",
+      "zitat": "Neben der privatwirtschaftlichen Gier nach Daten werden auch von staatlicher Seite immer wieder Rufe laut, massenhaft und anlasslos Daten aufzuzeichnen und den vollständigen Zugriff auf die private Kommunikation aller Bürger zu ermöglichen. Beispielhaft sind die Diskussionen zur „Chatkontrolle“ in der EU und die jüngst von der Rest-Ampel wieder ins Spiel gebrachte Vorratsdatenspeicherung. ✔ Diesen Weg in die völlige Überwachung wollen wir stoppen und das Sammeln und Speichern individueller Verhaltensdaten verbieten.",
+      "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=43",
+      "stand": "2026-12-27",
+      "geprueft": false,
+      "ki_entwurf": true
+    }
+  ]
+}
