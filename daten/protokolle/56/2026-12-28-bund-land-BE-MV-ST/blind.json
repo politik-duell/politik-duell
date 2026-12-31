@@ -1,0 +1,2162 @@
+{
+  "pruefsumme": "580d9f558d5368091df91740ab0e7df63065135e75f479061db45cd7fed7c8eb",
+  "thema": {
+    "id": 56,
+    "name": "Schulden und Wohnungslosigkeit",
+    "ziel": "Menschen können ihre Rechnungen dauerhaft bezahlen oder ihre Schulden wieder abbauen und haben eine eigene, sichere Wohnung."
+  },
+  "ursachen": [
+    {
+      "id": 5601,
+      "beschreibung": "Jobverlust, Krankheit, Sucht, Unfall, Trennung, Todesfall oder gescheiterte Selbstständigkeit führen dazu, dass Verpflichtungen nicht mehr bezahlbar sind.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5602,
+      "beschreibung": "Das Einkommen ist über längere Zeit so niedrig, dass laufende Verpflichtungen nicht gedeckt werden und Schulden entstehen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5603,
+      "beschreibung": "Ausgaben und Zahlungsverpflichtungen passen über längere Zeit nicht zum Einkommen (amtlich: unwirtschaftliche Haushaltsführung).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5604,
+      "beschreibung": "Mietschulden führen zum Verlust der Wohnung. 2024 hatten 37 % der befragten Wohnungslosen ihre Wohnung deswegen verloren.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5605,
+      "beschreibung": "Trennung, Haft, Krankheit oder das Ende eines Arbeitsverhältnisses, an das die Wohnung gebunden war, führen zum Verlust der Wohnung.",
+      "ebene": "land"
+    },
+    {
+      "id": 5606,
+      "beschreibung": "Wer wohnungslos ist, kommt schwer an eine neue Wohnung: 2024 gaben 53 % an, bei der Suche wegen ihrer Wohnungslosigkeit diskriminiert zu werden.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5601,
+        5605
+      ],
+      "text": "Zu 1: Folgen von Lebenseinschnitten für Zahlungsfähigkeit und Schulden. Zu 5: Folgen für die Wohnung. Zusagen ohne Bezug zu Schulden oder Wohnen zählen bei keiner. Trennung oder Krankheit allgemein ohne diesen Bezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5601
+      ],
+      "text": "Zu 1: Absicherung bei Jobverlust, Krankheit, Unfall, Trennung, Tod, gescheiterter Selbstständigkeit und Entschuldung danach. Nicht: Suchtprävention ohne Bezug zu Schulden (Thema Sucht). Insolvenzregeln oder Schuldnerberatung ohne genannten Auslöser: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5602
+      ],
+      "text": "Zu 2: Zusagen, die niedriges Einkommen ausdrücklich mit Schulden oder unbezahlbaren Rechnungen verbinden, sowie Pfändungsfreigrenzen. Allgemeine Lohn-, Steuer- oder Grundsicherungspolitik: nur als ursachen_offen (Thema Armut)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5603
+      ],
+      "text": "Zu 3: Regeln für Kredite, Ratenkauf, Später-Bezahlen, Kreditwürdigkeitsprüfung, Finanzbildung. Nicht: Abofallen und Verträge (Thema Verbraucherschutz). Inkassokosten: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5604
+      ],
+      "text": "Zu 4: Mietschuldenübernahme, Schonfrist, Räumungsschutz bei Zahlungsrückstand, Direktzahlung der Miete, Fachstellen. Nicht: Eigenbedarf und Nebenkostenstreit (Thema Mietverhältnis), Energiepreise. Kündigungsschutz ohne Bezug zu Zahlungsrückstand: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5605
+      ],
+      "text": "Zu 5: Hilfen, damit Trennung, Haft, Krankheit oder Jobende nicht zum Wohnungsverlust führen: Übergang aus der Haft, Schutz bei Werkswohnungen, Beratung bei Trennung mit Wohnbezug. Gewaltschutz ohne Wohnbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5606
+      ],
+      "text": "Zu 6: Wohnungen gezielt für Wohnungslose (Housing First, Belegungsrechte), Schutz vor Diskriminierung bei der Vergabe, Wege von der Straße in Wohnraum. Neubau, Mietpreise, Sozialwohnungen, Zuzug ohne Bezug zu Wohnungslosen: Thema Miete, hier nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "bund",
+      "beschreibung": "Einkommensteuer für die große Mehrheit der Steuerpflichtigen senken, finanziert über Spitzeneinkommen und -vermögen",
+      "zitat": "Wir wollen die große Mehrheit der Einkommensteuerpflichtigen entlasten (etwa 95 Prozent) und dafür unter anderem Spitzeneinkommen und -vermögen stärker an der Finanzierung des Gemeinwohls und der Modernisierung unseres Landes beteiligen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "a508986efc956bdd"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Ausbau von betreutem Wohnen und psychiatrischer Einzelfallhilfe, damit Wohnen bei psychischer Krankheit gesichert ist.",
+      "zitat": "Wohnen, Teilhabe und Arbeit sollen durch den Ausbau von betreutem Wohnen und psychiatrischer Einzelfallhilfe gesichert werden.",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "310383b5d1a8d38b"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "bund",
+      "beschreibung": "Mitversicherung der Bürgergeldempfänger in der Krankenversicherung vollständig aus dem Bundeshaushalt finanzieren",
+      "zitat": "Das werden wir verhindern, indem die beitragsfreie Mitversicherung der Bürgergeldempfänger, die heute zu zwei Dritteln vom Beitragszahler finanziert wird, zukünftig vollständig aus dem Bundeshaushalt aufgebracht wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "79bb658029389fd9"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Kooperationsverträge zwischen Wohnungsunternehmen, Land und Bezirken, um Menschen aus Geflüchtetenunterkünften in Wohnraum zu vermitteln.",
+      "zitat": "Außerdem wollen wir durch Kooperationsverträge zwischen landeseigenen Wohnungsbaugesellschaften, dem Land und den Bezirken mehr Menschen aus Geflüchtetenunterkünften in eigenen Wohnraum vermitteln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "2f941573e827f07d"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Gesetzlichen Mindestlohn unverzüglich auf 15 Euro anheben",
+      "zitat": "Wir wollen den gesetzlichen Mindestlohn unverzüglich auf 15 Euro anheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "ec93337b7e3cd560"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Bei der Vergabe von Wohnraum Einheimische bevorzugen",
+      "zitat": "Bei der Vergabe von Wohnbaugrundstücken und Wohnraum sind Einheimische nach dem Einheimischen-Modell zu bevorzugen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "faef28eec346415c"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Milieuschutz-Regeln lockern, damit bauliche Veränderungen und Neubau leichter möglich sind",
+      "zitat": "Wir streben eine Gesetzesänderung an, so dass bauliche Veränderungen und Neubautätigkeit leichter durchgeführt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "3558cb5da8a8b1c3"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Zwangsräumungen nur noch mit Ersatzwohnungen, Zwangsräumungsmoratorium im Winter und für vulnerable Personen.",
+      "zitat": "Zwangsräumungen dürfen künftig nur noch mit Ersatzwohnungen erfolgen. Zudem setzen wir uns zumindest im Winter sowie für vulnerable Personen für ein Zwangsräumungsmoratorium ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "43f8617019983641"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Schuldner- und Sozialberatung ausbauen, Mietschuldenübernahmen beschleunigen, damit Wohnungslosigkeit gar nicht erst entsteht.",
+      "zitat": "Wohnungslosigkeit wollen wir verhindern, bevor sie überhaupt entsteht. Deshalb wollen wir Schuldner- und Sozialberatungen ausbauen, Prävention ermöglichen, behördliche Entscheidungszeiten bei Mietschuldenübernahmen verkürzen und für schnelle, mehrsprachige und niedrigschwellige Hilfsangebote sorgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "69c2121566d32747"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Rechtsanspruch auf Schutz und Beratung sowie kostenfreie Frauenhäuser und Schutzwohnungen bei Partnerschaftsgewalt.",
+      "zitat": "Um Betroffene bei Partnerschaftsgewalt, häuslicher und geschlechtsspezifischer Gewalt besser zu schützen, sollen alle Betroffenen und ihre Kinder einen Rechtsanspruch auf Schutz und Beratung erhalten. Durch eine Bundesbeteiligung stellen wir gemeinsam mit den Ländern kostenfreie Hilfen wie Frauenhäuser, Beratungsstellen und Schutzwohnungen flächendeckend sicher.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "8f9b275f4e081fac"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Novellierung des Allgemeinen Gleichbehandlungsgesetzes über eine Bundesratsinitiative.",
+      "zitat": "Außerdem setzen wir uns für eine umfassende Novellierung des Allgemeinen Gleichbehandlungsgesetzes (AGG) ein und werden hierzu eine Bundesratsinitiative einbringen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "ed1c23ca4a901bd4"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Förderung neuer fachlicher Ansätze wie Housing First in der Obdach- und Wohnungslosenhilfe",
+      "zitat": "Wir möchten die aktuelle Entwicklung der Obdach - und Wohnungslosenhilfe aufgreifen und neue fachliche Ansätze (z.B. Housing - First) in unserem Bundesland fördern.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "613d189c9435fe59"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "bund",
+      "beschreibung": "Hinzuverdienstgrenzen und Transferentzugsraten der Grundsicherung reformieren.",
+      "zitat": "Arbeitsanreize verstärken. Wir reformieren die Hinzuverdienstgrenzen und die Transferentzugsraten, um die Anreize zu erhöhen, eine Arbeit aufzunehmen oder mehr zu arbeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "284b3c3e1ed4af87"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "Selbstständige in die gesetzliche Absicherung einbeziehen, mit Altersabsicherung und Schutz bei Erwerbsminderung",
+      "zitat": "Wir wollen zunächst alle Selbstständigen absichern, die oft ein hohes Schutzbedürfnis haben. Dabei kommt es auf gute Lösungen an, die auch bei zunehmenden Wechseln der Beschäftigungsform eine grundlegende Altersabsicherung und eine Versicherung gegen das Risiko der Erwerbsminderung bieten.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "f1118f17ff6fc54b"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld abschaffen und durch eine Neue Grundsicherung mit Fördern und Fordern ersetzen.",
+      "zitat": "„Bürgergeld“ abschaffen. Das sogenannte „Bürgergeld“ in der jetzigen Form schaffen wir ab und ersetzen es durch eine Neue Grundsicherung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "791c28b68c99b0b4"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Ausbau von Wohn- und Betreuungsangeboten für psychisch schwer Erkrankte und Vermeidung von Entlassungen in Obdachlosigkeit",
+      "zitat": "Für eine moderne Politik zum Erhalt der seelischen Gesundheit setzen wir auf: […] den Ausbau von Wohn- und Betreuungsangeboten für Menschen mit schweren psychischen Erkrankungen, die Vermeidung von Entlassungen in Obdachlosigkeit […]",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "7c7bd1b75bc4719c"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Hindernisse beseitigen, die das Angebot von Mietwohnungen einschränken",
+      "zitat": "Deshalb wollen wir alle Hindernisse beseitigen, die das Angebot von Mietwohnungen einschränken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "0ef1b773152e6bfe"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "bund",
+      "beschreibung": "Gleichberechtigten Zugang zum Hilfesystem unabhängig von Staatsbürgerschaft und Aufenthaltsstatus sichern.",
+      "zitat": "Unabhängig von ihrer Staatsbürgerschaft und ihrem Aufenthaltsstatus müssen Menschen einen gleichberechtigten Zugang zum Hilfesystem erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "afadc35895f8f275"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "bund",
+      "beschreibung": "Erwerbsminderungsrente verbessern für Menschen, die aus gesundheitlichen Gründen nicht mehr arbeiten können.",
+      "zitat": "Menschen, die lange in die Rentenkasse eingezahlt haben, aber aus gesundheitlichen Gründen nicht länger arbeiten können, verdienen unsere solidarische Unterstützung. Deshalb wollen wir die Erwerbsminderungsrente verbessern.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "0abce91cb9b93bf7"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Gründung einer Landeswohnungsbaugesellschaft (Grenzfall: Neubau)",
+      "zitat": "Wir setzen uns für die Gründung einer Landeswohnungsbaugesellschaft ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "99a819781c90eb83"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "bund",
+      "beschreibung": "Wohnungsbauförderung auf Geschosswohnungsbau in angespannten Märkten konzentrieren (Neubau).",
+      "zitat": "Wohnungsbauförderung wirksam machen. Dazu konzentrieren wir die Förderung auf den Geschosswohnungsbau in angespannten Wohnungsmärkten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "971a160d9bf8a62c"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Förderung von sozialem Wohnungsbau.",
+      "zitat": "Stattdessen setzen wir uns auf Bundesebene für die Wiedereinführung des Baukindergeldes ein, […] fördern den sozialen Wohnungsbau und unterstützen energetische und barrierefreie Sanierungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "7eb95c52da84e2a1"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Hilfen wie Unterstützung bei der Wohnungssuche fördern.",
+      "zitat": "Wir fördern direkte Hilfsangebote wie finanzielle Hilfen, Lebensmittel, Kleidung oder Unterstützung bei der Wohnungssuche und gewährleisten rechtliche und psychologische Betreuung bei gleichzeitiger Verringerung bürokratischer Hürden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "412c5b15a5d4c287"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Unterstützung der Kommunen bei der Unterbringung wohnungsloser Menschen",
+      "zitat": "Wir wollen: […] Kommunen bei der Unterbringung wohnungsloser Menschen angemessen unterstützen",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "5bd632c7c1e24c12"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Sozialen Wohnhilfen in den Bezirken mehr Personal und bessere digitale Verfahren geben.",
+      "zitat": "Die sozialen Wohnhilfen in den Bezirken brauchen mehr Personal und bessere digitale Verfahren, um wohnungslosen und von Wohnungslosigkeit bedrohten Menschen schnell und wirksam helfen zu können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "d12af2c0ce2782cf"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Baugenehmigungen vereinfachen und beschleunigen, digitales Bauamt unterstützen.",
+      "zitat": "Wir vereinfachen und beschleunigen Baugenehmigungen und unterstützen die Kommunen bei der Schaffung eines durchgängig digitalen Bauamtes.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "de86e60ccf6a7335"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Das Prinzip Housing First, zuerst eine Wohnung zu vermitteln, soll Leitmotiv der Wohnungsnotfallpolitik sein.",
+      "zitat": "Das Prinzip Housing First – zuerst eine Wohnung – soll dabei Leitmotiv sein.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "11f129b753f84835"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "bund",
+      "beschreibung": "Arbeitsplatzerhalt in schwierigen Phasen durch Regelungen für Kurzarbeit",
+      "zitat": "Sozialdemokratische Arbeitsmarktpolitik setzt dabei auf die Förderung der Qualifizierung und in schwierigen Phasen auf Arbeitsplatzerhalt, zum Beispiel durch gute Regelungen für Kurzarbeit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "361b98d1b46834d6"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Strengere Kontrollen und anonymisierte Bewerbungsverfahren gegen Diskriminierung bei der Wohnraumvergabe.",
+      "zitat": "Wir wollen rassistische und familienfeindliche Diskriminierung bei der Wohnraumvergabe konsequent bekämpfen. Dazu gehören strengere Kontrollen bei Landeseigenen Wohnungsunternehmen und geförderten Projekten sowie der Einsatz anonymisierter Bewerbungsverfahren.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "5cf0624488f6e96a"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Housing-First-Ansatz bevorzugen, um Wohnungslosen schnell und dauerhaft ein sicheres Zuhause zu geben",
+      "zitat": "Dabei soll der Ansatz „Housing First“ bevorzugt werden, um Menschen schnell und dauerhaft ein sicheres Zuhause zu geben.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "040f3b2ea72156a6"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Unterhaltspflichten nach Trennung an den Umfang der Betreuung binden",
+      "zitat": "Wegen starrer Betreuungsregeln im Gesetz wird die Barunterhaltspflicht abweichend von der tatsächlichen Betreuungszeit einseitig zugeteilt. Dies ist nicht zeitgemäß und führt oft zu finanzieller Überforderung des zahlenden Elternteils und zu unnötigen Konflikten. […] Wir wollen Unterhaltspflichten gleichmäßig an die zeitliche Intensität der Betreuung binden und so Kosten und Lasten gerechter aufteilen.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "6c73f494a7efbf44"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Bei der Vergabe gefördeter Wohnungen [Land] mit langem Wohnsitz vorrangig berücksichtigen",
+      "zitat": "Wir treten deshalb dafür ein, dass [Land], die hier geboren sind oder seit vielen Jahren in unserer Stadt leben, bei der Vergabe von gefördertem Wohnraum vorrangig berücksichtigt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "e6c9e33a9f0cd37b"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Einkommensteuer: stufenweiser Chancentarif und Anhebung des Grundfreibetrags um mindestens 1.000 Euro.",
+      "zitat": "Dazu wollen wir stufenweise einen linear-progressiven Chancentarif in der Einkommensteuer einführen, der den Mittelstandsbauch vollständig beseitigt. Den Grundfreibetrag wollen wir im Zuge der Bürgergeldreform schrittweise um mindestens 1.000 Euro anheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "dc9f9d6f0708207e"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "bund",
+      "beschreibung": "Kinderkrankengeld für Eltern an mehr Tagen, auch über 2025 hinaus, und für Alleinerziehende an 30 Tagen.",
+      "zitat": "Auch über 2025 hinaus sollen Eltern jeweils an 15 Tagen Kinderkrankengeld beziehen können, Alleinerziehende an 30 Tagen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "16af90a009568707"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Ersatzfreiheitsstrafen vermeiden, Projekte zum Abarbeiten von Geldstrafen stärken; wohnungslose Betroffene sollen Hilfe erhalten.",
+      "zitat": "Um zu verhindern, dass Menschen, die zu einer Geldstrafe verurteilt wurden, im Gefängnis landen, werden wir Projekte stärken, bei denen Menschen ihre Geldstrafen abarbeiten können. Von Ersatzfreiheitsstrafen sind oft wohnungslose Personen betroffen. Sie benötigen Hilfe, um die Inhaftierung zu vermeiden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "f21d9550c30be1dc"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Kreis der WBS-Berechtigten eingrenzen, damit Berechtigte mit besonderem Wohnbedarf eine WBS-Wohnung erhalten",
+      "zitat": "Wir werden den Kreis der Wohnberechtigungsschein-(WBS-)Berechtigten eingrenzen, damit die Berechtigten für einen „WBS mit besonderem Wohnbedarf“ wieder eine bessere Chance haben, überhaupt eine WBS-Wohnung zu erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "0af93c9ad2209a46"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Vorrang von Asylbewerbern bei der Wohnraumvergabe beenden",
+      "zitat": "Auch die bevorzugte Wohnraumvergabe an Asylbewerber muss beendet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "002a2bf887cdb72a"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Diskriminierungsarme Vermietung: Landesantidiskriminierungsgesetz anwenden, Leitbild „[Land] vermietet fair!“ bei den Landeseigenen Wohnungsunternehmen umsetzen.",
+      "zitat": "Die entsprechende Anwendung des Landesantidiskriminierungsgesetzes stellen wir sicher und setzen uns dafür ein, dass die Landeseigenen Wohnungsunternehmen das Leitbild „[Land] vermietet fair!“ für diskriminierungsarmes Vermieten umsetzen, das von der Fachstelle gegen Diskriminierung auf dem Wohnungsmarkt gemeinsam mit Akteur*innen der Zivilgesellschaft und der Wohnungswirtschaft erarbeitet wurde.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "237d36d46926aad2"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Beratungs- und Versorgungsangebote für Wohnungslose ausbauen, dazu Clearingstellen",
+      "zitat": "Parallel bauen wir Beratungs- und Versorgungsangebote aus und verstetigen sie. Dazu zählen psychosoziale Beratung und Suchtberatung sowie Clearingstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "f1457fafafbdf4f8"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Erwerbsfähige Grundsicherungsbeziehende schneller zurück in Arbeit bringen",
+      "zitat": "Wir wollen erwerbsfähige Grundsicherungsbezieher schneller wieder in Arbeit bringen, damit sie wieder auf eigenen Beinen stehen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "b46d7bbbcba4a8cb"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Housing-First-Ansatz konsequent umsetzen, um wohnungslose Drogenkonsumierende in sichere Wohnverhältnisse zu bringen",
+      "zitat": "Wir wollen den Housing-First-Ansatz konsequent umsetzen, um wohnungslose Drogenkonsumierende dauerhaft in sichere Wohnverhältnisse zu bringen und so den Kreislauf von Sucht und Obdachlosigkeit zu durchbrechen. Ein besonderer Fokus soll dabei auf die Unterversorgung von betroffenen Frauen gelegt werden.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "8c3b68ad6e42d7d0"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Landesweite Förderung von Housing-First-Modellen gegen Wohnungslosigkeit",
+      "zitat": "Damit Mieten für alle bezahlbar bleiben, fordern wir: […] die landesweite Förderung von Housing-First-Modellen zur nachhaltigen Bekämpfung von Wohnungslosigkeit.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "162d29be893eaecf"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld durch eine Arbeitslosenversicherung mit 60 % des letzten Nettogehalts für langjährig Versicherte ersetzen",
+      "zitat": "Das Bürgergeld wollen wir durch eine leistungsstarke und leistungsgerechte Arbeitslosenversicherung und eine faire Grundsicherung ersetzen. […] Um das Abrutschen in die Grundsicherung zu verhindern, sollen langjährig Versicherte so lange 60 Prozent ihres letzten Nettogehalts erhalten, bis ihnen eine zumutbare Beschäftigung angeboten wird oder sie eigenständig eine gefunden haben.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "6d00ac889f174098"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Bessere Hilfsangebote und Stärkung der Sozialarbeit für Obdachlose statt Verdrängung",
+      "zitat": "Obdachlosen und Suchtabhängigen ist nicht mit einer Verdrängung aus den Innenstädten geholfen, vielmehr benötigen sie bessere Hilfsangebote und eine Stärkung der Sozialarbeit",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "25fb85a1026c03b8"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Städtische Akquiseeinheit gewinnt Vermieter*innen für wohnungslose Mieter*innen; Mietausfallgarantie auf zehn Jahre verlängert.",
+      "zitat": "Den Profit mit Wohnungslosigkeit beenden wir, indem wir den Geschützten Wohnungsmarkt ausbauen: Eine städtische Akquiseeinheit soll mehr Vermieter*innen gewinnen und vermitteln. Die Mietausfallgarantie wird auf zehn Jahre verlängert, damit jede an wohnungslose Menschen vermietete Wohnung abgesichert ist.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "3a3f8e434189655f"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "bund",
+      "beschreibung": "Allgemeines Gleichbehandlungsgesetz modernisieren, um effektiveren Schutz vor Diskriminierung zu gewährleisten",
+      "zitat": "Wir wollen das Allgemeine „Gleichbehandlungsgesetz” (AGG) modernisieren, um effektiveren Schutz vor Diskriminierung zu gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "d871612eb93f421c"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Ein eigenes Landesantidiskriminierungsgesetz auf den Weg bringen.",
+      "zitat": "Wir wollen: […] Ein eigenes Landesantidiskriminierungsgesetz auf den Weg bringen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "4bdce7930cbc428a"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "bund",
+      "beschreibung": "Ausweitung des Kündigungsschutzes und Dauermietverträge",
+      "zitat": "Wir wollen den Kündigungsschutz ausweiten und fordern Dauermietverträge für alle.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5604
+      ],
+      "pruefsumme": "661644d710357d67"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Wohngeld, Wohnungslosenhilfe und Übergangslösungen so ausgestalten, dass Haushalte mit geringem Einkommen die Zeit bis zum neuen Wohnungsangebot überbrücken",
+      "zitat": "Darüber hinaus müssen Wohngeld, Wohnungslosenhilfe und zielgenaue Übergangslösungen so ausgestaltet werden, dass Haushalte mit geringem Einkommen die Zeit bis zur Realisierung des zusätzlichen Wohnungsangebots überbrücken können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "24183d56f40a7924"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Existenzminimum von Eltern und Kindern im Wechselmodell in beiden Haushalten sichern",
+      "zitat": "Beim Wechselmodell muss das Existenzminimum von Eltern und Kindern in beiden Haushalten gesichert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "d62be815084d3184"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Notfall-Sofort-Wohnberechtigungsschein innerhalb von 48 Stunden bei konkreten Angeboten, die nur mit Schein anmietbar sind.",
+      "zitat": "Bei konkreten Wohnungsangeboten, die nur mit WBS angemietet werden können, soll innerhalb von 48 Stunden ein Notfall-Sofort-WBS ausgestellt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "1336a2bf30ce37d2"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Housing-First-Erkenntnisse aus dem [Land] Modellprojekt nutzen, um Wohnungs- und Obdachlosigkeit anzugehen.",
+      "zitat": "Wir wollen: […] Die [Land] Erkenntnisse aus dem Modellprojekt „Housing First“ nutzen und engagiert gegen Wohnungs- und Obdachlosigkeit angehen.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "f2fcc55bea3d7e86"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Umwandlung von Wohnraum in Ferienwohnungen deutlich begrenzen.",
+      "zitat": "Die Umwandlung von Wohnraum in Ferienwohnungen wollen wir deutlich begrenzen, insbesondere in touristisch geprägten Regionen [Land], damit Wohnen wieder bezahlbar wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "e9c23b665086336c"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Ein SozialWohnWerk schaffen, das obdachlosen Menschen Wohnungen verschafft, nach dem Ansatz Housing First",
+      "zitat": "Wir gründen deshalb ein SozialWohnWerk für neuen Wohnraum. Es soll obdachlosen Menschen Wohnungen verschaffen. […] Unser Ziel sind 2.500 Wohnungen im geschützten Wohnungsmarkt. Wir verfolgen dabei den Ansatz „Housing First“.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "459e88107db9466d"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Mietpreisbremse einsetzen (Grenzfall: Thema Miete)",
+      "zitat": "Wir wollen: […] uns für eine Mietpreisbremse einsetzen und die gemeinnützige Wohnungswirtschaft stärken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "8a9a6c6041977381"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Housing First als verstetigte, flächendeckende Regelmaßnahme verbindlich verankern, mit Belegungsrechten.",
+      "zitat": "Wir wollen „Housing First“ als verstetigte und flächendeckende Regelmaßnahme in [Land] verbindlich verankern. Die öffentliche Hand muss dazu alle Instrumente nutzen: Leerstand erfassen und beheben, Zweckentfremdung verhindern, Mietwucher bekämpfen und Belegungsrechte ausweiten.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "94f9d22996ab84ff"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Milieuschutzgebiete und die damit verbundenen Einschränkungen abschaffen",
+      "zitat": "Milieuschutzgebiete und die damit verbundenen Einschränkungen werden wir abschaffen, sie haben sich in der Vergangenheit als wirkungslos erwiesen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "b163047ba7b245b0"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Neue Wohnquartiere entwickeln, mit gefördertem Wohnungsbau und Belegungsrechten",
+      "zitat": "Neue Wohnquartiere wollen wir lebenswert, freundlich, vielseitig, schön und den Wohnbedürfnissen möglichst vieler [Land] Bürgerinnen und Bürger entsprechend entwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "7c363c4caaa3c7b6"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Reform des AGG mit Verbandsklage und zusätzlichen Diskriminierungsmerkmalen, etwa sozialer Status",
+      "zitat": "Zudem fordern wir eine grundlegende Reform des Allgemeinen Gleichbehandlungsgesetzes (AGG), die insbesondere die Klagefristen verlängert, ein Verbandsklagerecht vorsieht, die Diskriminierungsformen „Staatsangehörigkeit“, „Aufenthaltsstatus“, „familiärer Status“ und „sozialer Status“ umfasst",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "cf26a657abdeaa0f"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Ausbildung und Berufsabschlüsse im Strafvollzug für die Zeit nach der Entlassung (ohne Wohnbezug)",
+      "zitat": "Damit Strafgefangene nach ihrer Entlassung ihre kriminelle Vergangenheit hinter sich lassen können, werden wir: […] die Möglichkeit ausbauen, im Strafvollzug Berufsabschlüsse zu erwerben und Studiengänge bis zum Abschluss zu absolvieren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "71c9a76fc3b77729"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Landesfonds zum Abbau von Altschulden kommunaler Wohnungsunternehmen und Genossenschaften auflegen",
+      "zitat": "Wir wollen einen landeseigenen, befristeten Altschuldenfonds auflegen, der kommunale Wohnungsunternehmen und Genossenschaften gleichbehandelt und verbliebene Altlasten schrittweise abbaut.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "fa8f6e8b50f9bc9c"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Fördermittel nur für unbefristet gebundenen sozialen Mietwohnungsbau (Grenzfall: Sozialwohnungen)",
+      "zitat": "Wir wollen: […] Fördermittel für den Wohnungsbau nur für unbefristet gebundenen sozialen Mietwohnungsbau verwenden und nicht für die Förderung von Eigentum",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "166b0783a9f41c42"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Landesweites Moratorium für Zwangsräumungen wegen Mietschulden bei Wohnungen in öffentlicher Hand",
+      "zitat": "Des Weiteren befürworten wir ein landesweites Moratorium für Zwangsräumungen aufgrund von Mietschulden bei Wohnungen in öffentlicher Hand.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "bca9ff6820b2680f"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Betroffenen aktiv alternative Wohnmöglichkeiten aufzeigen",
+      "zitat": "Zudem soll der Bau von Obdachlosencamps konsequent verhindert und Betroffenen sollen aktiv alternative Wohnmöglichkeiten aufgezeigt werden.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "4fe36997016f3ac6"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Frauenhäuser und Schutzwohnungen dauerhaft und auskömmlich finanzieren.",
+      "zitat": "Frauenhäuser, Beratungsstellen und Schutzwohnungen benötigen eine dauerhafte und auskömmliche Finanzierung.",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "f50296aed1ebb79c"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Hilfen für ehemalige Häftlinge schaffen, damit sie nach der Haft nicht obdachlos werden.",
+      "zitat": "Wir möchten deshalb geeignete Strukturen schaffen, damit ehemalige Häftlinge nicht in der Obdachlosigkeit landen.",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "37b53a34a953f428"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Sozialer Wohnungsbau wird gestärkt, unter anderem für Familien, Studierende und Auszubildende.",
+      "zitat": "Der soziale Wohnungsbau wird gestärkt, insbesondere für altersgerechte und barrierefreie Wohnungen, Wohnraum für Familien in Oberzentren sowie junges Wohnen für Studierende und Auszubildende.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "64a2a3aea006b183"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Wegweisungen und Annäherungsverbote konsequent anwenden, um Betroffene schnell zu schützen.",
+      "zitat": "Konsequente Wegweisungen und Annäherungsverbote zum schnellen Schutz Betroffener.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "dde47ec9860a5555"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Feste Ansprechpartner:innen in Staatsanwaltschaften für häusliche Gewalt (Grenzfall: Gewaltschutz ohne Wohnbezug)",
+      "zitat": "Wir wollen: […] feste Ansprechpartner:innen in Staatsanwaltschaften speziell für Fälle häuslicher Gewalt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "daad535f0b3897a3"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Anonymisierte, diskriminierungssensible Monitorings bei den landeseigenen Wohnungsunternehmen zur Sichtbarmachung ungleicher Vergabe.",
+      "zitat": "Wir wollen anonymisierte, diskriminierungssensible Monitorings bei Landeseigenen Wohnungsunternehmen einrichten, um ungleiche Vergabepraktiken sichtbar zu machen.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "696a09d818cdd61d"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Bezahlbare Sozialwohnungen fördern: Bundesmittel für den sozialen Wohnungsbau wieder kofinanzieren, Fördermittel bereitstellen.",
+      "zitat": "Das werden wir ändern und dazu die 1:1 Kofinanzierung der Bundesmittel für den sozialen Wohnungsbau wiederbeleben und entsprechende Fördermittel für die Wohnungsbau- und Städtebauförderung zur Verfügung stellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "52f8752ce09e17f7"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "bund",
+      "beschreibung": "Nationalen Aktionsplan gegen Wohnungs- und Obdachlosigkeit weiterentwickeln.",
+      "zitat": "Deshalb wollen wir den Nationalen Aktionsplan zur Vermeidung und Bewältigung von Wohnungs- und Obdachlosigkeit weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "712f531771e9d4d5"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Recht auf eine eigene Wohnung im Grundgesetz; regulärer Wohnraum für Wohnungslose statt Massenunterkünften",
+      "zitat": "Jeder Mensch hat das Recht auf eine eigene Wohnung! Dies wollen wir im Grundgesetz klar verankern",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "8818f7283da3ad7a"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld-Regelsatz nicht sinken lassen und regelmäßig an das soziokulturelle Existenzminimum anpassen.",
+      "zitat": "Wir lassen nicht zu, dass der Regelsatz darunter sinkt. Deshalb passen wir das Bürgergeld regelmäßig an, damit das soziokulturelle Existenzminimum immer garantiert ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "6e68b41ecc9b56cd"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Eigenständiges Landesprogramm zur Förderung des Mietwohnungsbaus, Neubau und Modernisierung durch kommunale und genossenschaftliche Wohnungsunternehmen",
+      "zitat": "Neben der Förderung des Wohneigentums werden wir ein eigenständiges Programm zur Förderung des Mietwohnungsbaus auflegen. Dieses unterstützt insbesondere kommunale und genossenschaftliche Wohnungsunternehmen beim Neubau sowie bei der Modernisierung von Bestandswohnungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "4862e590bf761348"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Verfahrensbeschleunigung im Gewaltschutz durch Vernetzung aller beteiligten Stellen bei häuslicher Gewalt",
+      "zitat": "Bei häuslicher Gewalt wollen wir durch die Vernetzung aller im Gewaltschutz beteiligten Akteurinnen und Akteure eine Verfahrensbeschleunigung erreichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "e8b46e55c7c91c4a"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Sozialen Wohnhilfen als Fachstellen stärken, aufsuchende Sozialarbeit und Online-Beratung ausbauen, um Wohnungsverlust zu verhindern.",
+      "zitat": "Der Erhalt von Wohnraum ist entscheidend, um Wohnungslosigkeit zu verhindern. Die bezirklichen Sozialen Wohnhilfen wollen wir als Fachstellen weiter stärken und insbesondere die aufsuchende Sozialarbeit und die Online-Beratung ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "7775fa92e662f65d"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Modernisierung und bedarfsgerechter Ausbau von Frauenhäusern",
+      "zitat": "Unser Ziel ist darüber hinaus, die Situation der Frauenschutzhäuser […] zu verbessern. Dazu werden wir auch die zusätzlichen Investitionsmöglichkeiten nutzen, um bspw. Frauenhäuser zu modernisieren und bedarfsgerecht auszubauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "8019c3a4a8ac825f"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Schutz vor Wärme- und Stromsperren auf den Weg bringen.",
+      "zitat": "Wir werden einen wirksamen Schutz vor Wärme- und Stromsperren auf den Weg bringen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5603
+      ],
+      "pruefsumme": "ce00909dbbca1aeb"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Kostenfreie Schuldnerberatung",
+      "zitat": "Wir fordern eine kostenfreie Schuldnerberatung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "f2520cbb6ce3f277"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Genossenschaftswesen verstärkt fördern, damit mehr Bürger genossenschaftlichen Wohnraum erhalten",
+      "zitat": "Wir werden durch die verstärkte Förderung des Genossenschaftswesens mehr Bürgern zu genossenschaftlichem Wohnraum verhelfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "bf1cf821bd82ad82"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Wohnungsvergabe: vulnerable und einkommensarme Gruppen stärker berücksichtigen, unter anderem mit höherer WBS-Quote.",
+      "zitat": "Wir werden bei der Wohnungsvergabe vulnerable und einkommensarme Gruppen besser berücksichtigen, indem wir unter anderem die Quote für Haushalte mit Wohnberechtigungsschein (WBS-Quote) erhöhen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "ac9be76c57e5d21f"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Land übernimmt die Tagessätze in Frauenschutzhäusern für Frauen ohne Anspruch auf Unterstützung.",
+      "zitat": "Die Aufnahme von Frauen ohne Anspruch auf sozialgesetzliche oder asylrechtliche Unterstützung darf nicht an finanziellen Hürden scheitern. Das Land soll die Tagessätze übernehmen, die Betroffene in Frauenschutzhäusern bislang selbst leisten müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "07ac4f14de0b14dc"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Anschlussversorgung und Betreuung nach der Haftentlassung sichern",
+      "zitat": "Wir setzen uns dafür ein, dass die Sucht- und Präventionsarbeit im Strafvollzug als zentraler Bestandteil der Resozialisierung abgesichert wird. Dabei braucht es Zugang zu Substitutions- und Therapiemöglichkeiten. Das betrifft insbesondere den Zugang zur Diamorphintherapie sowie eine nahtlose Anschlussversorgung und medizinisch-psychologische Betreuung nach der Haftentlassung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "445dee50eb5df7e7"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "bund",
+      "beschreibung": "Bonitätsauskünfte bei Verbraucherverträgen ohne Kredit untersagen; Auskunfteien streng regulieren",
+      "zitat": "Die SCHUFA und andere private Auskunfteien wollen wir streng regulieren, damit die Rechte der Verbraucher gewahrt bleiben. Das Einholen von Bonitätsauskünften bei Verbraucherverträgen, die nichts mit Krediten zu tun haben, sollte untersagt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5603
+      ],
+      "pruefsumme": "56762511cc4ede9c"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "[Land] Bauordnung entschlacken, Baugenehmigungen beschleunigen",
+      "zitat": "Damit Bauen in [Land] wieder schneller geht, werden wir die umfangreichen Regelungen der [Land] Bauordnung entschlacken und weiter vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "7e21b1cce2230b41"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Bedarfsgerechter Ausbau von Frauenhäusern und anderen Schutzräumen",
+      "zitat": "Zugleich braucht es einen bedarfsgerechten Ausbau von Frauenhäusern und anderen Schutzräumen, damit ausreichend Plätze in allen Regionen zur Verfügung stehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "e86e86d14bfaa138"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Erhöhung der Sozialwohnungsquote bei Neubauten",
+      "zitat": "Damit Mieten für alle bezahlbar bleiben, fordern wir: […] die Erhöhung der Sozialwohnungsquote bei Neubauten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "26fd6b14a3a389e8"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Gewaltschutzgesetz verschärfen, unter anderem mit Fußfesseln und Aufenthaltsverboten für Täter",
+      "zitat": "Mit einer Verschärfung des Gewaltschutzgesetzes wollen wir Betroffenen häuslicher Gewalt und anderer Nachstellungen besser schützen: Maßnahmen wie elektronische Fußfesseln, verpflichtende Anti-Gewalt-Trainings für Täter und Aufenthaltsverbote sowie Hausarreste bieten besseren Schutz vor Tätern und ermöglichen eine engmaschigere Überwachung in Gefahrensituationen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "d5c0d418a6fd8f8f"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter personell und finanziell so ausstatten, dass sie Bürgergeld-Beziehende individuell beraten",
+      "zitat": "Ziel des Bürgergelds ist es, Menschen mithilfe von Qualifizierung und Weiterbildung zu unterstützen, die eigene Hilfebedürftigkeit zu beenden. Wir wollen die Jobcenter dafür personell und finanziell so ausstatten, dass sie eine individuelle und engmaschige Beratung sicherstellen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "188cf264196fd1b8"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Mehr niedrigschwellige, sichere und betreute Unterbringungsformen für Wohnungslose schaffen, die reguläre Angebote nicht nutzen können.",
+      "zitat": "Wir wollen mehr niedrigschwellige, sichere und betreute Unterbringungsformen für Menschen schaffen, die reguläre Angebote nicht nutzen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "1a23e8cc59237612"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Härtefallfonds für Energieschulden fortführen, um Wohnungsverlust zu verhindern.",
+      "zitat": "Den Härtefallfonds für Energieschulden führen wir fort, um Wohnungsverlust zu verhindern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "099018440e557215"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "bund",
+      "beschreibung": "Zugang für Selbstständige zur freiwilligen Arbeitslosenversicherung vereinfachen.",
+      "zitat": "Zu den staatlichen Sozialversicherungssystemen sollen alle Zugang haben – unabhängig davon, ob sie selbstständig oder abhängig beschäftigt arbeiten. Für Selbstständige vereinfachen wir daher den Zugang zur freiwilligen Arbeitslosenversicherung.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "5dabac78d9c19c80"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Die Richtwerte der AV Wohnen sollen an das reale Mietgeschehen angepasst werden.",
+      "zitat": "Um Wohnungslosigkeit zu vermeiden und auch das Zuhause für sozialleistungsbeziehende Menschen zu erhalten, werden wir die Richtwerte in der sogenannten AV Wohnen dem realen Mietgeschehen anpassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "04f5e572927fc3d2"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Krankenwohnungen und niedrigschwellige Gesundheitszentren ausbauen.",
+      "zitat": "In der Gesundheitsversorgung wollen wir die niedrigschwelligen Gesundheitszentren und Krankenwohnungen ausbauen und den Zugang zu medizinischer Behandlung auch ohne Versicherung verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "7b37f35f9daca0c4"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Das Allgemeine Gleichbehandlungsgesetz evaluieren und mit besseren Klagemöglichkeiten und Sanktionen weiterentwickeln.",
+      "zitat": "Wir wollen das Allgemeine Gleichbehandlungsgesetz auf Bundesebene evaluieren und zu einem wirksamen Schutzinstrument gegen Diskriminierung weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "39a4235527987310"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "bund",
+      "beschreibung": "Zugang zur Arbeitslosenversicherung für Selbstständige öffnen",
+      "zitat": "Für Selbstständige möchten wir den Zugang zur Arbeitslosenversicherung öffnen",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "080ebf0d0c61227e"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Einmaliger Reisegutschein in die Heimat für Obdachlose",
+      "zitat": "Wir wollen es den Obdachlosen ermöglichen, wieder in ihre Heimat zu gelangen und ihr Leben dort wieder aufzunehmen. Dafür soll die Stadt pro Person einmalig einen Reisegutschein in das Heimatland anbieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "1539331bc7aff511"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosengeld stärken und Qualifizierungszeiten nicht auf die Bezugsdauer anrechnen",
+      "zitat": "Die Versicherungsleistung des Arbeitslosengelds muss wieder gestärkt werden. Wir wollen mehr Sicherheit für die arbeitende Mitte, die sich gerade in den transformationsbetroffenen Branchen um ihre Zukunft sorgt. Deshalb werden wir Zeiten einer Qualifizierung während der Arbeitslosigkeit nicht mehr auf die Bezugsdauer des Arbeitslosengelds anrechnen, sodass sich der Anspruch auf Unterstützung durch die Arbeitslosenversicherung entsprechend verlängert.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "d1d91109e6a09bdc"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Antidiskriminierungsgesetz für die Verwaltung, Diskriminierung bei öffentlichen Stellen abbauen",
+      "zitat": "Mit einem Antidiskriminierungsgesetz holen wir für die Verwaltung nach, was für private Unternehmen längst gelebte Praxis ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "d6f7f3c1fb71293b"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Hinterbliebenenrenten verbessern, durch eine neue Anrechnung von Einkommen",
+      "zitat": "Die Hinterbliebenenrenten wollen wir verbessern, indem wir die Anrechnung von Einkommen anpassen.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "b8ed69008edef9f5"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "bund",
+      "beschreibung": "Frauenhäuser bedarfsgerecht, einzelfallunabhängig und verlässlich finanzieren",
+      "zitat": "Frauenhäuser müssen bedarfsgerecht, einzelfallunabhängig und verlässlich finanziert werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "79e6bf099f4f29a0"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "bund",
+      "beschreibung": "Wechselmodell als gesetzliches Leitbild nach Trennung der Eltern, mit Unterhaltspflicht beider Eltern.",
+      "zitat": "Beide Eltern sollten berechtigt und verpflichtet sein, sowohl für den Unterhalt als auch für die Betreuung mit einem substantiellen Anteil zu sorgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "82bcda40840768c1"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Diskriminierungsfreie Vergabe von Wohnungen durch anonymisierte Bewerbungsverfahren und Anti-Diskriminierungsstandards sichern",
+      "zitat": "Wir stellen diskriminierungsfreie Vergabe- und Vermietungsmodelle sicher, in dem wir anonymisierte Bewerbungsverfahren einführen, verbindliche Anti-Diskriminierungsstandards schaffen und systematische Testverfahren zur Aufdeckung von Benachteiligung ausbauen.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "594d9c21d23318e0"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosenversicherung flexibler gestalten: Wahl zwischen geringeren Beiträgen und einem geringeren Anspruch auf Arbeitslosengeld.",
+      "zitat": "Deshalb wollen wir die Möglichkeit schaffen, sich für geringere Beitragszahlungen und in der Folge einen geringeren Anspruch auf Arbeitslosengeld zu entscheiden.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "1b5ee5bf57781edd"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "bund",
+      "beschreibung": "Ausbau der Frauenhausplätze und Schutzwohnungen",
+      "zitat": "Bundesweit fehlen über 12.000 Frauenhausplätze. Wir setzen uns das Ziel, die Gewaltschutz- und Hilfesysteme auszubauen, und die Zahl an Schutzwohnungen und Frauenhausplätzen signifikant zu erhöhen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "024d0ae155fe7ab6"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Fehlbelegungsabgabe wieder einführen",
+      "zitat": "Um die Belegung dieser Wohnungen sozial gerecht zu gestalten, wollen wir die Fehlbelegungsabgabe wieder einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "fe7a1ef68cf6f5ea"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Betreuung entlassener Gefangener flächendeckend sicherstellen und Übergangsmanagement verbessern",
+      "zitat": "Darüber hinaus werden wir flächendeckende Strukturen zur Betreuung von entlassenen Gefangenen sicherstellen, um ihren Weg in ein selbstbestimmtes Leben ohne Straftaten zu gewährleisten.",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "3f43871f7ac5bdce"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Antidiskriminierungsstelle per Landesgesetz, die Diskriminierung bekämpft (nicht auf Wohnungsvergabe bezogen)",
+      "zitat": "Für ein [Land], in dem alle sicher sind, fordern wir: […] eine unabhängige Antidiskriminierungsstelle: Wir schaffen eine zentrale Stelle nach Landesgesetz, die Diskriminierung bekämpft",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "df931df77dbb9096"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Sonderbaurecht für Einheimische in angespannten Wohnungsmärkten schaffen",
+      "zitat": "Wir setzen uns deshalb für eine Neufassung des § 246 BauGB mit dem Ziel ein, ein Sonderbaurecht speziell für Einheimische in angespannten Wohnungsmärkten zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "9c50fa5039c40e30"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Übergangsmanagement nach der Haft in die ambulante Versorgung (Suchthilfe)",
+      "zitat": "Suchtbekämpfung muss als zentraler Bestandteil von Resozialisierung verstanden werden, inklusive Übergangsmanagements in die ambulante Versorgung nach der Haft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "bb3e16f17430b2f7"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Die Ausführungsvorschriften Wohnen sollen so geändert werden, dass Wohnungen auch dann mietbar sind, wenn die Miete unter den Unterbringungskosten liegt.",
+      "zitat": "Die Ausführungsvorschriften Wohnen (AV Wohnen) sind so zu ändern, dass Menschen auch eine Wohnung mieten können, wenn die Miete geringer ist als die Kosten für die Unterbringung in einer Gemeinschaftsunterkunft.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "314dac515b38b3db"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Zugang zu den 67er-Hilfen erleichtern, um Wohnungslosigkeit zu vermeiden oder zu beenden.",
+      "zitat": "Um Wohnungslosigkeit zu vermeiden bzw. zu beenden, müssen die Hilfen zur Überwindung besonderer sozialer Schwierigkeiten (sogenannte 67er-Hilfen) gestärkt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "c1b34bc8511a14bd"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Verbot von Zwangsräumungen in die Obdachlosigkeit",
+      "zitat": "Wir wollen Zwangsräumungen in die Obdachlosigkeit verbieten!",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5604
+      ],
+      "pruefsumme": "b298df31b3a4d560"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Verbindliches Übergangsmanagement zur Entlassung aus der Haft bei der Planung einer neuen Justizvollzugsanstalt",
+      "zitat": "Sozial- und Therapieräume, Arbeits- und Ausbildungsbereiche sowie ein verbindliches Übergangsmanagement zur Entlassung müssen bei der Planung ebenso Einfluss finden.",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "82d529b5e3c8d7d2"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Not- und Übergangsunterkünfte mit menschenwürdigen Standards ausbauen.",
+      "zitat": "Wir setzen auf […] den Ausbau von Not- und Übergangsunterkünften mit menschenwürdigen Standards.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "3710da1ed7967c43"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "bund",
+      "beschreibung": "Stärkeren Kündigungsschutz bei Kündigungen wegen Mietschulden.",
+      "zitat": "Mieter*innen wollen wir besser schützen. Wir wollen einen deutlich stärkeren Schutz bei […] Kündigungen wegen Mietschulden sowie eine Entfristung der Umwandlungsbremse.",
+      "ursachen_ids": [
+        5604
+      ],
+      "pruefsumme": "9fbd10eac3bfbc13"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Zehn Prozent der landeseigenen und geförderten Neuvermietungen belegungsgebunden an Wohnungslose vergeben.",
+      "zitat": "An Menschen, die von Wohnungslosigkeit betroffen sind, sollen zudem 10 Prozent der neu bzw. wieder zu vermietenden Wohnungen der landeseigenen und geförderten Wohnungen mietpreis- und belegungsgebunden vermietet werden.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "bff32462f6750753"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Haftvermeidung und Alternativen zur Freiheitsstrafe stärken.",
+      "zitat": "Wir wollen: […] Haftvermeidung und Alternativen zur Freiheitsstrafe dort stärken, wo sie sinnvoll rechtlich möglich und sozialpolitisch geboten sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "3225528bf974c513"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Safe Places wie Tiny Houses als Übergangslösung für obdachlose Menschen ermöglichen.",
+      "zitat": "Zusätzlich wollen wir als Übergangslösung ausreichend sogenannte Safe Places beispielsweise in Tiny Houses ermöglichen, um obdachlosen Menschen die Möglichkeit zu geben, in Ruhe ihre Lebensverhältnisse zu sortieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "e3400e43d351524b"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Förderprogramme für den sozialen Wohnungsbau reformieren und attraktiver gestalten.",
+      "zitat": "Wir wollen: […] Förderprogramme für den sozialen Wohnungsbau reformieren und attraktiver gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "e644c99dc363c3a0"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Flächendeckender Zugang zu sozialer Schuldnerberatung mit Entschuldungskonzepten",
+      "zitat": "Zudem braucht es flächendeckenden Zugang zu sozialen Schuldnerberatungsangeboten, die zwischen Gläubigern und Schuldnern vermitteln und bei der Erarbeitung realistischer Entschuldungskonzepte helfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "9ff1877afcae9b4c"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "bund",
+      "beschreibung": "Housing First: Wohnungslosen zuerst eine Wohnung vermitteln",
+      "zitat": "Wir wollen den Ansatz „Housing First“ in der Bekämpfung von Obdachlosigkeit verankern: Wohnungslosen wird zuerst eine Wohnung vermittelt, darauf folgen andere Angebote",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "16f07970505b98a6"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Baugenossenschaften und kommunale Wohnungsunternehmen gezielt unterstützen; Leerstände durch Förderung nutzbar machen.",
+      "zitat": "Baugenossenschaften und kommunale Wohnungsunternehmen unterstützen wir gezielt, weil sie seit Jahrzehnten für Stabilität und faire Mieten sorgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "39babfea0ac9df38"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Mehr Plätze in Frauenhäusern und barrierefreie Schutzorte ausbauen.",
+      "zitat": "Wir wollen: […] Mehr Plätze in Frauenhäusern schaffen und barrierefreie Schutzorte ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "99adcd5ee7b3a327"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "bund",
+      "beschreibung": "Ehrenamtlich getragene Anlaufstellen für wohnungslose Menschen stärker unterstützen.",
+      "zitat": "Die zum Teil ehrenamtlich besetzten Anlaufstellen wollen wir ebenfalls stärker unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "2e3cc09aeff2fa81"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Wohngeld um Mietzuschüsse für Inhaber eines Wohnberechtigungsscheins ergänzen",
+      "zitat": "Wir setzen uns deshalb für eine Ergänzung des Wohngeldes um Mietzuschüsse für Inhaber eines Wohnberechtigungsscheins (WBS) ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "676b288eda2dbb05"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "bund",
+      "beschreibung": "Steuergutschriften für niedrige Einkommen, Alleinerziehende und Aufstocker einführen.",
+      "zitat": "Um insbesondere niedrige Einkommen, Alleinerziehende und auch Menschen, die mit Bürgergeld aufstocken müssen, zielgenau und unbürokratisch zu entlasten, führen wir Steuergutschriften ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "4c2bdd5b55826f82"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Housing-First-Programm ausbauen, mehr Wohnungen für wohnungslose Menschen mit den Landeseigenen Wohnungsunternehmen bereitstellen.",
+      "zitat": "Mit dem Programm „Housing First“ ermöglichen wir wohnungslosen Menschen den unmittelbaren Zugang zu eigenem Wohnraum – ohne Vorbedingungen. Wir wollen es ausbauen und gemeinsam mit den Landeseigenen Wohnungsunternehmen mehr Wohnungen bereitstellen.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "334517374953dc66"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Mutter-Kind-Einrichtungen bei häuslicher Gewalt und drohender Wohnungslosigkeit in ihrer Existenz sichern und kostendeckend finanzieren.",
+      "zitat": "Mutter-Kind-Einrichtungen bieten jungen Müttern und Vätern in schwierigen Lebenssituationen einen sicheren Ort nach häuslicher Gewalt, bei drohender Wohnungslosigkeit oder sozialer Isolation. Sie sind ein unverzichtbares Instrument der Kinder- und Jugendhilfe, das wir in seiner Existenz sichern und in seiner Finanzierung stabilisieren wollen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "6ce27f124635eaff"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Frauenhausplätze und Schutzwohnungen ausbauen, besonders im ländlichen Raum.",
+      "zitat": "Ausbau von Frauenhausplätzen und Schutzwohnungen in ganz [Land], insbesondere im ländlichen Raum.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "5207a8d8ca291d5f"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "bund",
+      "beschreibung": "Deckelung des effektiven Jahreszinses gegen Wucher bei Krediten und Kreditkarten.",
+      "zitat": "Die hohen Kosten des Zahlungsverkehrs für deutsche Unternehmen und Verbraucher*innen, etwa bei der Nutzung von Kreditkarten, wollen wir senken – mithilfe innovativer Wettbewerber, des Wettbewerbsrechts und gesetzlicher Maßnahmen gegen Wucher wie einer Deckelung des effektiven Jahreszinses für Verbraucher*innen.",
+      "ursachen_ids": [
+        5603
+      ],
+      "pruefsumme": "8b2c609d0bc78bce"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosengeld für neue Beschäftigte erst nach drei Beitragsjahren und zunächst auf sechs Monate begrenzen",
+      "zitat": "Einen Anspruch auf Leistungen aus der Arbeitslosenversicherung soll nur haben, wer die Arbeitslosigkeit nicht selbst herbeigeführt hat. Grundsätzlich soll der Anspruch auf Arbeitslosengeld für Personen, die ab 2026 erstmalig eine sozialversicherungspflichtige Beschäftigung aufnehmen, erst nach drei vollen Beitragsjahren eintreten und zunächst auf sechs Monate beschränkt werden.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "412d6ced1d807c12"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "bund",
+      "beschreibung": "Rechtsanspruch auf Zugang zu Schutzunterkünften wie Frauenhäusern",
+      "zitat": "Wir wollen einen Anspruch auf Schutz und Beratung: Mit einem bundesweiten Rechtsanspruch stellen wir sicher, dass Betroffene jederzeit Zugang zu Schutzunterkünften wie Frauenhäusern und Beratungsstellen erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "839cce47231c0af0"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn schrittweise anheben und den Referenzwert von 60 Prozent des Medianlohns ins Mindestlohngesetz aufnehmen.",
+      "zitat": "Hierfür verankern wir den Referenzwert von 60 Prozent des Medianlohns aus der EU-Mindestlohnrichtlinie in das deutsche Mindestlohngesetz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "2a60c6f98716f1d7"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "Reform des Umgangsrechts, um häusliche Gewalt nach Trennungen zu verhindern (Grenzfall: kein Wohnbezug)",
+      "zitat": "Wir wollen auf Bundesebene anstoßen: […] eine Reform des Umgangsrechts, um Femizide, Stalking und häusliche Gewalt zu verhindern und den Schutz von Frauen und Kindern zu stärken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "93ebdecdf798b938"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Ausbau von Frauenhäusern und Schutzwohnungen im ganzen Land.",
+      "zitat": "Der Ausbau von Frauenhäusern und Schutzwohnungen wird im gesamten Land vorangetrieben.",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "3d2913923d9aaa31"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Wohnungsunternehmen werden verpflichtet, Antidiskriminierungsstellen aufzubauen und Angebote gegen Wohnungslosigkeit von LSBTIQ+ auszubauen.",
+      "zitat": "Wir verpflichten städtische Wohnungsbaugesellschaften zum Aufbau wirksamerer Antidiskriminierungsstellen und bauen Angebote zur Verhinderung von Wohnungslosigkeit bei LSBTIQ+ aus.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "2125840377c66d1f"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Mehr Beratung, zwei neue Frauenhäuser und mehr Zweite-Stufe-Wohnungen für gewaltbetroffene Frauen und ihre Kinder.",
+      "zitat": "Wir schaffen mehr Beratungsangebote, zwei neue Frauenhäuser, mehr Zweite-Stufe-Wohnungen für gewaltbetroffene Frauen und ihre Kinder.",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "1078bb62a5b6b45e"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Beratungsangebote für Familien bündeln und zu Familienberatungszentren ausbauen.",
+      "zitat": "Beratungsangebote sollen gebündelt und zu Familienberatungszentren weiterentwickelt werden, um Hilfe aus einer Hand zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "3a0283fd74cbba97"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Wohnungsbaugesellschaften stellen Wohnraum für von Wohnungslosigkeit bedrohte Menschen bereit",
+      "zitat": "Die landeseigenen WBG sollen aus ihren Beständen auch Wohnraum für von Wohnungslosigkeit bedrohte Menschen zur Verfügung stellen.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "68bdc988d02d4e26"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Frühzeitige Prävention bei Mietrückständen und Wohnungsverlust.",
+      "zitat": "Wir setzen auf frühzeitige Prävention bei Mietrückständen und Wohnungsverlust, auf […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "d374f0bf90be091d"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Professionelles Übergangsmanagement für Haftentlassene, um den Wiedereinstieg zu erleichtern",
+      "zitat": "Wir wollen: […] ein professionelles Übergangsmanagement für Haftentlassene, um den Wiedereinstieg in die Gesellschaft zu erleichtern",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "d3c66b6426fc8b3a"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "bund",
+      "beschreibung": "Mehr Wohngeld für einkommensschwache Mieter, zusätzlich kommunales Wohngeld bei Bedarf",
+      "zitat": "Es ist besser, einkommensschwache Mieter vermehrt mit Wohngeld zu unterstützen, wodurch eine soziale Durchmischung gewährleistet wird. Reicht das Wohngeld nicht aus, um sich eine Wohnung zu sichern, ist den Bürgern zusätzlich ein kommunales Wohngeld zu zahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5604
+      ],
+      "pruefsumme": "b38e308b822380ab"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Mehr Schutzplätze und ein zehntes Frauenhaus für Gewaltopfer.",
+      "zitat": "Dazu werden wir den Schutz von Gewaltopfern stärken, Maßnahmen ressortübergreifend umsetzen und Unterstützungsstrukturen bedarfsgerecht ausbauen – etwa durch zusätzliche Schutzplätze, Beratungs- und Interventionsangebote sowie die Schaffung eines zehnten Frauenhauses in [Land].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "db0d8978d5117280"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Staatliche Stellen übernehmen Verantwortung für die Wiedereingliederung aus der Haft; freie Träger stärker einbeziehen.",
+      "zitat": "Wir sorgen dafür, dass alle zuständigen staatlichen Stellen Verantwortung für die Wiedereingliederung übernehmen, und werden auch die freien Träger hier noch stärker einbeziehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "cf1a58eb2060c63d"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Soziale Wohnungsbau und Unterbringung enger verzahnen, damit Übergänge in dauerhafte Mietverhältnisse leichter werden.",
+      "zitat": "Sozialen Wohnungsbau und Unterbringung wollen wir enger verzahnen, um Übergänge in dauerhafte Mietverhältnisse zu erleichtern.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "facfee9df5abbb58"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "bund",
+      "beschreibung": "Unabhängige Finanzberatung, Schuldnerberatung und Verbraucherbildung bei Überschuldung stärken.",
+      "zitat": "Wenn es ums Geld geht, sind transparente und einfach verständliche Informationen besonders wichtig. Deshalb bedarf es beim finanziellen Verbraucherschutz besonders hoher Standards und einer fairen und unabhängigen Finanzberatung. Dazu zählen auch Schutz vor unseriösen und diskriminierenden Geschäftspraktiken sowie Hilfe bei Überschuldung, etwa über eine für alle zugängliche, einfache Schuldnerberatung und eine unabhängige Verbraucherbildung.",
+      "ursachen_ids": [
+        5603
+      ],
+      "pruefsumme": "dae90bf3ace8c30e"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "bund",
+      "beschreibung": "Nationale Finanzbildungsstrategie, etwa mit einem bundesweiten Pflichtfach an allgemeinbildenden Schulen.",
+      "zitat": "Wir wollen eine nationale Finanzbildungsstrategie, um die finanzielle Bildung in der Breite der Gesellschaft zu verbessern, beispielsweise durch ein bundesweites Pflichtfach an allgemeinbildenden Schulen.",
+      "ursachen_ids": [
+        5603
+      ],
+      "pruefsumme": "dad09db140520cba"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "bund",
+      "beschreibung": "Frauenhausplätze von Ländern und Kommunen bedarfsgerecht ausfinanzieren und online in Echtzeit anzeigen.",
+      "zitat": "Zur Bekämpfung von häuslicher Gewalt gegen Frauen möchten wir, dass Länder und Kommunen Frauenhausplätze bedarfsgerecht ausfinanzieren und dass durch eine bundesweite Online-Plattform verfügbare Frauenhausplätze in Echtzeit angezeigt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "1770eb6e064a30b0"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "bund",
+      "beschreibung": "Stabile Finanzierung der Bundesagentur für Arbeit und Aufbau einer Rücklage für Krisen.",
+      "zitat": "Stabile Finanzierung der Bundesagentur für Arbeit und der Jobcenter. Es darf keine Verschiebung von steuerfinanzierten Ausgaben in die beitragsfinanzierten Ausgaben geben. Wir wollen einen verlässlichen Aufbau der Rücklage der Bundesagentur für Arbeit, denn nur so kann auf mögliche kommende Krisen reagiert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "21b2d63ea3faef7e"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "land",
+      "beschreibung": "Trennungsfamilien über Familienberatungsstellen bei der Umgangsregelung unterstützen",
+      "zitat": "Über das Angebot der Familienberatungsstellen wollen wir Trennungsfamilien bestärken, eine positive Umgangsregelung für ihre Kinder finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "99e9ac4aeefca2d3"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "Pflegeversicherung reformieren mit gedeckelten Eigenanteilen und Schutz selbstgenutzten Wohneigentums (Bundesebene).",
+      "zitat": "[…] grundlegende Reform der Pflegeversicherung ein, mit gedeckelten Eigenanteilen, fairer Finanzierung und Schutz des selbstgenutzten Wohneigentums.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "f477cb8b93d6daad"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "bund",
+      "beschreibung": "Beiträge für Selbstständige zur gesetzlichen Krankenversicherung an den tatsächlichen Einnahmen ausrichten.",
+      "zitat": "Wir fordern Fairness für Selbstständige. Ungleichbehandlungen wollen wir deshalb abbauen und zum Beispiel die Beiträge für Selbstständige zur gesetzlichen Krankenversicherung an den tatsächlichen Einnahmen orientieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "59e5238104be32bf"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "bund",
+      "beschreibung": "Beratungs-, Weiterbildungs- und Vermittlungsangebote während des Arbeitslosengeldbezugs",
+      "zitat": "Da eine Wiedereingliederung in den Arbeitsmarkt umso schwieriger wird, je länger die Arbeitslosigkeit dauert, soll es auch während des Arbeitslosengeldbezugs intensive Beratungs-, Weiterbildungs- und Vermittlungsangebote geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5601
+      ],
+      "pruefsumme": "f5cbe25d7422b716"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "bund",
+      "beschreibung": "Sperrzeiten beim Arbeitslosengeld abschaffen",
+      "zitat": "Sperrzeiten werden abgeschafft.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "669acdb2ffecd566"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Sozialen Wohnungsbau bedarfsgerecht über Landesförderprogramme ausbauen.",
+      "zitat": "Bedarfsgerechter Ausbau des sozialen Wohnungsbaus durch verlässliche Förderprogramme des Landes.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "912abb4bb5a21b7c"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Entlassungsvorbereitung, Wohnraumsicherung und Übergangsmanagement für Haftentlassene ausbauen.",
+      "zitat": "Wir wollen: […] Entlassungsvorbereitung, Wohnraumsicherung und Übergangsmanagement ausbauen, um Rückfallrisiken zu verringern.",
+      "ursachen_ids": [
+        5605
+      ],
+      "pruefsumme": "2e4d9318ad4b94ae"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "land",
+      "beschreibung": "Mehr Bauen ermöglichen, damit ein größeres Wohnungsangebot die Mieten für Studierende senkt.",
+      "zitat": "Wir werden: […] nicht nur neue staatliche Wohnheimprogramme auflegen, sondern endlich mehr Bauen ermöglichen, damit ein größeres Wohnungsangebot die Mieten auch für Studierende wieder senkt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "368951a3e36212c4"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "land",
+      "beschreibung": "Frauenhäuser und Schutzwohnungen stadtweit ausbauen",
+      "zitat": "Die Istanbul-Konvention setzen wir konsequent um und bauen Frauenhäuser, Schutzwohnungen, Unterstützungsangebote für queere Menschen, Angebote psychosozialer Arbeit mit Täter*innen sowie Gewaltschutzambulanzen stadtweit aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "546862650f328788"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "bund",
+      "beschreibung": "Einkommen bis 7500 Euro brutto steuerlich entlasten",
+      "zitat": "Wir wollen Einkommen bis zu 7500 Euro brutto steuerlich entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "cf0d75ce7addccab"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "land",
+      "beschreibung": "Landesweite Beratungs- und Unterstützungsangebote für Alleinerziehende ausbauen und den Zugang zu Hilfen vereinfachen.",
+      "zitat": "Auf Landesebene werden wir Beratungs-, Unterstützungs- und Vernetzungsangebote gezielt ausbauen und den Zugang zu Hilfen vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "39198f9a49ba65c0"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "bund",
+      "beschreibung": "Allgemeines Gleichbehandlungsgesetz reformieren, auch für Diskriminierung auf dem Wohnungsmarkt, mit Verbandsklagerecht.",
+      "zitat": "Menschen, die zum Beispiel auf dem Wohnungsmarkt, im Gesundheitsbereich oder bei der Arbeit Diskriminierung erfahren, schützt der Rechtsstaat: Wir werden das Allgemeine Gleichbehandlungsgesetz reformieren. Dazu weiten wir Fristen, Diskriminierungsgründe und den Anwendungsbereich aus, führen ein Verbandsklagerecht ein und schließen Schutzlücken.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "e3b46b209dd2400f"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Mit einem Solidarfonds sollen Geflüchtete und Wohnungslose in Genossenschaftswohnungen ziehen können.",
+      "zitat": "Mit einem Solidarfonds ermöglichen wir, dass Geflüchtete und Wohnungslose in Bestands- oder Neubauwohnungen von Genossenschaften ziehen können.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "e0377b16e462400a"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "bund",
+      "beschreibung": "Zinsobergrenze für Dispokredite: höchstens 5 Prozentpunkte über dem EZB-Leitzins",
+      "zitat": "Wir fordern außerdem einen Deckel für Dispozinsen: Der Zinssatz für Dispositions- und Überziehungskredite darf maximal 5 Prozentpunkte über dem Leitzinssatz der EZB liegen",
+      "ursachen_ids": [
+        5603
+      ],
+      "pruefsumme": "875b56c767fce73b"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "land",
+      "beschreibung": "Landes-Antidiskriminierungsgesetz, das die Rechte von Betroffenen von Diskriminierung stärkt.",
+      "zitat": "Mit einem Landes-Antidiskriminierungsgesetz stärken wir die Rechte der Betroffenen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "31ada0d610367c48"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Wirksame Begrenzung von Mietsteigerungen, unter anderem durch einen bundesweiten Mietendeckel.",
+      "zitat": "Um die Belastung der Haushalte zu begrenzen, setzen wir uns für eine wirksame Begrenzung von Mietsteigerungen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "2758384485811fc9"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "bund",
+      "beschreibung": "Längere Rahmenfristen und kürzere Anwartschaftszeiten für den Zugang zur Arbeitslosenversicherung",
+      "zitat": "Mit längeren Rahmenfristen und kürzeren Anwartschaftszeiten verschaffen wir wieder mehr Menschen Zugang zur Arbeitslosenversicherung.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "d2525d23ebb8f4a9"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld zu einer sanktionsfreien individuellen Mindestsicherung umbauen",
+      "zitat": "Wir wollen das Bürgergeld zu einer sanktionsfreien individuellen Mindestsicherung umbauen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "f9d370f91d6b0b61"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "land",
+      "beschreibung": "Mietpreisbremse konsequent anwenden und Zweckentfremdungsverbot kontrollieren",
+      "zitat": "Damit Mieten für alle bezahlbar bleiben, fordern wir: die konsequente Anwendung der Mietpreisbremse in Universitätsstädten sowie in Küsten- und Tourismusregionen und die wirksame Kontrolle des Zweckentfremdungsverbots.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "be26ee37ca88944b"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn auf 15 Euro anheben, an Mindestlohn-Empfehlung der EU-Richtlinie gebunden",
+      "zitat": "Die Höhe des gesetzlichen Mindestlohns muss sich an den Empfehlungen der europäischen Richtlinie orientieren, also an mindestens 60 Prozent des mittleren Einkommens in Deutschland. Wir werden dafür sorgen, dass dieses europäische Recht von der Mindestlohnkommission künftig berücksichtigt wird. Dementsprechend muss der Mindestlohn spätestens ab 2026 bei 15 Euro liegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "cbfecacf8e0a8836"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Finanzierung des Beratungs- und Hilfenetzes stärken, das bei Gewalt und Notlagen berät und schützt.",
+      "zitat": "Wir werden: die Finanzierung des Beratungs- und Hilfenetzes [Land] stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "a588388f90174864"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "bund",
+      "beschreibung": "Gesetzliches Verbot von Strom- und Gassperren",
+      "zitat": "Immer mehr Bürgern fällt es schwer, ihre Strom- und Gasrechnung zu bezahlen. Damit niemand im Winter im Dunkeln sitzen oder frieren muss, wollen wir ein gesetzliches Verbot von Strom- und Gassperren einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "a0ad6b02b3cff2f4"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Landesbodenfonds, damit Kommunen Grundstücke und Gebäude erwerben und Wohnungen bauen können",
+      "zitat": "Für ein [Land], in dem wir gut leben können, fordern wir: […] einen Landesbodenfonds: Wir geben den Kommunen durch ein Landesdarlehen die Handlungsfähigkeit, Grundstücke und Gebäude zu erwerben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "354114cfed5fcea7"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "land",
+      "beschreibung": "Zwangsräumungen sowie Strom- und Heizungssperren verhindern (Grenzfall: Thema Miete)",
+      "zitat": "Wir wollen: […] Zwangsräumungen sowie Strom- und Heizungssperren verhindern",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "57a667eddfddf143"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "bund",
+      "beschreibung": "Mehr Netto vom Brutto durch höheren Grundfreibetrag und Abschaffung des Solidaritätszuschlags",
+      "zitat": "Mehr Netto vom Brutto schaffen wir durch: Senkung der Einkommensteuer durch einen deutlich höheren Grundfreibetrag […] Abschaffung des Solidaritätszuschlags für alle",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "1084e70a7a029cbf"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "land",
+      "beschreibung": "Ein Kautionsfonds soll Menschen mit niedrigem und mittlerem Einkommen einen Zuschuss zur Kaution als Darlehen geben.",
+      "zitat": "Nach dem Vorbild anderer Städte greifen wir Betroffenen mit einem Kautionsfonds unter die Arme.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "6cdb2336c5b6593a"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "land",
+      "beschreibung": "Obdachlosenhilfe umgestalten, mit Fokus auf wirksame Hilfe",
+      "zitat": "Deshalb fordern wir: […] Eine gezielte Umgestaltung der Obdachlosenhilfe – mit klarem Fokus auf wirksame Hilfe statt dauerhafter Verwaltung von Perspektivlosigkeit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "1da790c70f3d63ad"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "bund",
+      "beschreibung": "Housing First und soziale Wohnraumagenturen nutzen, um obdachlose Menschen in Wohnungen zu bringen.",
+      "zitat": "Der Housing-First-Ansatz ist ein zentraler Baustein, bei dem obdachlose Personen in eine Wohnung einziehen können, ohne sich zuvor für Hilfe qualifizieren zu müssen. Auch andere Instrumente wie soziale Wohnraumagenturen werden wir nutzen.",
+      "ursachen_ids": [
+        5606
+      ],
+      "pruefsumme": "3d127ace7b4cf171"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "land",
+      "beschreibung": "Zentralen landeseigenen Akteur für die Unterbringung wohnungsloser Menschen schaffen",
+      "zitat": "Nach [Land] Vorbild schaffen wir einen zentralen landeseigenen Akteur. Er steuert die Unterbringung wohnungsloser Menschen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "255ae19771a3260f"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "land",
+      "beschreibung": "Frauenhäuser und Beratungsstellen gegen geschlechtsspezifische Gewalt dauerhaft absichern",
+      "zitat": "Für ein [Land], in dem Frauen* fair behandelt werden, fordern wir: besseren Schutz: Wir sichern das Beratungs- und Hilfenetz gegen geschlechtsspezifische Gewalt – einschließlich Frauenhäusern und Beratungsstellen – dauerhaft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "aef7db182d42f9b0"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "bund",
+      "beschreibung": "Ende der Inkasso-Abzocke bei Verbraucherschulden",
+      "zitat": "Die Inkasso-Abzocke muss beendet werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5603
+      ],
+      "pruefsumme": "59fcce4ee0f66912"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "land",
+      "beschreibung": "Familienzentren und Erziehungs- und Familienberatungsstellen über das Familienfördergesetz sichern.",
+      "zitat": "Wir werden das FamFöG konsequent umsetzen und weiterentwickeln, um Familienzentren, Familienservicebüros und Erziehungs- und Familienberatungsstellen zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "e42e5b96d58ce24d"
+    },
+    {
+      "kennung": "M184",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosengeld länger zahlen und auf 68 Prozent erhöhen",
+      "zitat": "Das Arbeitslosengeld soll länger gezahlt und auf 68 Prozent erhöht werden.",
+      "ursachen_ids": [
+        5601
+      ],
+      "pruefsumme": "645ede174f17791d"
+    },
+    {
+      "kennung": "M185",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Finanzierung von Beratungsstellen und Frauenhäusern im Opferschutz sichern.",
+      "zitat": "Wir werden den Opferschutz weiter ausbauen und die verlässliche Finanzierung ambulanter Beratungsstellen sowie von Frauenhäusern sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5605
+      ],
+      "pruefsumme": "68a2017ace35ad06"
+    },
+    {
+      "kennung": "M186",
+      "ebene": "land",
+      "beschreibung": "Deutliche Ausweitung des sozialen und gemeinnützigen Wohnungsbaus.",
+      "zitat": "[Partei] [Land] setzt sich für eine deutliche Ausweitung des sozialen und gemeinnützigen Wohnungsbaus ein",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "b2e4dc0fd63fa52b"
+    },
+    {
+      "kennung": "M187",
+      "ebene": "bund",
+      "beschreibung": "Belegungs- und Mietpreisbindungen im sozialen Wohnungsbau nicht mehr befristen.",
+      "zitat": "Mit Investitions- und Baukostenzuschüssen für den sozialen Wohnungsbau und die Neue Wohngemeinnützigkeit sorgen wir dafür, dass die Belegungs- und Mietpreisbindungen nicht mehr befristet sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "ff8bce2040a5cb5d"
+    },
+    {
+      "kennung": "M188",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld grundlegend reformieren, hin zu mehr Aktivierung und Arbeitsanreiz.",
+      "zitat": "Dafür wollen wir das Bürgergeld grundlegend reformieren. Wir wollen eine Reform der Grundsicherung, weg von einem alimentierenden Bürgergeld hin zu mehr Aktivierung, wobei Arbeit den Unterschied macht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "0adc23ff1a300233"
+    },
+    {
+      "kennung": "M189",
+      "ebene": "bund",
+      "beschreibung": "Lohnarbeit für Menschen mit ergänzendem Bürgergeld lohnender machen, damit sich Mehrarbeit stärker auszahlt.",
+      "zitat": "Wenn Menschen trotz Arbeit auf zusätzliche Unterstützung angewiesen sind, soll es sich für sie noch mehr als bisher lohnen, ihren Stundenumfang zu erhöhen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "276358f0fd6906f6"
+    },
+    {
+      "kennung": "M190",
+      "ebene": "bund",
+      "beschreibung": "Zwangsräumungen auf die Straße ausschließen.",
+      "zitat": "Zwangsräumungen auf die Straße darf es nicht geben.",
+      "ursachen_ids": [
+        5604
+      ],
+      "pruefsumme": "6f27b46e9c96a931"
+    },
+    {
+      "kennung": "M191",
+      "ebene": "land",
+      "beschreibung": "Bundesweiten Mietendeckel für angespannte Wohnungsmärkte unterstützen und Mietpreisbremse reformieren.",
+      "zitat": "Wir wollen: […] Einen bundesweiten Mietendeckel für Orte mit angespanntem Wohnungsmarkt unterstützen und eine wirksame Reform der Mietpreisbremse anstoßen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "e71411a8a45b3715"
+    },
+    {
+      "kennung": "M192",
+      "ebene": "bund",
+      "beschreibung": "Zuweisung von Wohnungen an Asylberechtigte in angespannten Wohnungsmärkten begrenzen",
+      "zitat": "Um die Wohnungsnot in Gebieten mit angespannten Wohnungsmärkten insbesondere auch für junge Familien zu begrenzen, ist die Zuweisung von Wohnungen an Asylberechtigte und erst recht an Asylbewerber in diese Wohnquartiere maximal zu begrenzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5606
+      ],
+      "pruefsumme": "53a7617048a355c7"
+    },
+    {
+      "kennung": "M193",
+      "ebene": "bund",
+      "beschreibung": "Überstundenzuschläge bei Vollzeitarbeit steuerfrei stellen, damit Mehrarbeit sich lohnt.",
+      "zitat": "Wir stellen Überstundenzuschläge bei Vollzeitarbeit steuerfrei. Wer freiwillig mehr arbeiten will, soll mehr Netto vom Brutto haben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5602
+      ],
+      "pruefsumme": "fbec78f8bd5a1464"
+    }
+  ]
+}

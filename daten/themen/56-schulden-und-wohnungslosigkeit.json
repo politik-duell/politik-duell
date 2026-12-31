@@ -1,0 +1,1707 @@
+{
+  "id": 56,
+  "name": "Schulden und Wohnungslosigkeit",
+  "beschreibung": "Menschen kommen mit Schulden nicht mehr zurecht, verlieren ihre Wohnung oder finden keine neue.",
+  "ziel": "Menschen können ihre Rechnungen dauerhaft bezahlen oder ihre Schulden wieder abbauen und haben eine eigene, sichere Wohnung.",
+  "schlagwoerter": ["schulden", "ueberschuldung", "inkasso", "pleite", "privatinsolvenz", "mietschulden", "wohnungslos", "obdachlos", "auf der strasse", "wohnung verloren"],
+  "ursachen": [
+    {
+      "id": 5601,
+      "beschreibung": "Jobverlust, Krankheit, Sucht, Unfall, Trennung, Todesfall oder gescheiterte Selbstständigkeit führen dazu, dass Verpflichtungen nicht mehr bezahlbar sind.",
+      "alltag": "Jobverlust, Krankheit, Sucht, Unfall, Trennung, ein Todesfall oder eine gescheiterte Selbstständigkeit haben mich in Schulden gebracht",
+      "quelle_url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html",
+      "ebene": "bund",
+      "schlagwoerter": ["arbeitslos", "job verloren", "krank", "unfall", "trennung", "scheidung", "selbststaendigkeit"]
+    },
+    {
+      "id": 5602,
+      "beschreibung": "Das Einkommen ist über längere Zeit so niedrig, dass laufende Verpflichtungen nicht gedeckt werden und Schulden entstehen.",
+      "alltag": "Mein Einkommen ist seit Langem so niedrig, dass ich Rechnungen nicht bezahlen kann und Schulden mache",
+      "quelle_url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html",
+      "ebene": "bund",
+      "schlagwoerter": ["geld reicht nicht", "niedriges einkommen", "dispo", "rechnungen"]
+    },
+    {
+      "id": 5603,
+      "beschreibung": "Ausgaben und Zahlungsverpflichtungen passen über längere Zeit nicht zum Einkommen (amtlich: unwirtschaftliche Haushaltsführung).",
+      "alltag": "Ich habe länger mehr ausgegeben, als mein Geld hergibt, und sitze deshalb auf Schulden",
+      "quelle_url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/Tabellen/ueberschuldung.html",
+      "ebene": "bund",
+      "schlagwoerter": ["ratenkauf", "kredit", "ueber die verhaeltnisse", "zu viel ausgegeben"]
+    },
+    {
+      "id": 5604,
+      "beschreibung": "Mietschulden führen zum Verlust der Wohnung. 2024 hatten 37 % der befragten Wohnungslosen ihre Wohnung deswegen verloren.",
+      "alltag": "Ich habe wegen Mietschulden meine Wohnung verloren",
+      "quelle_url": "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1",
+      "ebene": "bund",
+      "schlagwoerter": ["mietschulden", "raeumung", "zwangsraeumung", "kuendigung", "wohnung verloren"]
+    },
+    {
+      "id": 5605,
+      "beschreibung": "Trennung, Haft, Krankheit oder das Ende eines Arbeitsverhältnisses, an das die Wohnung gebunden war, führen zum Verlust der Wohnung.",
+      "alltag": "Durch Trennung, Haft, Krankheit oder das Ende eines Jobs, an dem meine Wohnung hing, habe ich mein Zuhause verloren",
+      "quelle_url": "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1",
+      "ebene": "land",
+      "schlagwoerter": ["trennung", "haft", "entlassen", "werkswohnung", "dienstwohnung", "sofa bei freunden"]
+    },
+    {
+      "id": 5606,
+      "beschreibung": "Wer wohnungslos ist, kommt schwer an eine neue Wohnung: 2024 gaben 53 % an, bei der Suche wegen ihrer Wohnungslosigkeit diskriminiert zu werden.",
+      "alltag": "Ich habe keine Wohnung, und bei der Suche werde ich benachteiligt, weil ich wohnungslos bin",
+      "gilt_fuer": "Menschen ohne eigene Wohnung, nicht Wohnungssuche aus einem bestehenden Mietverhältnis",
+      "quelle_url": "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=1",
+      "ebene": "land",
+      "schlagwoerter": ["wohnungslos", "obdachlos", "keine wohnung", "sofa", "notunterkunft", "diskriminierung"]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Ich habe Schulden und weiß nicht mehr weiter",
+      "ursachen_ids": [5601, 5602, 5603],
+      "ki_entwurf": true
+    },
+    {
+      "nr": 2,
+      "alltag": "Ich habe meine Wohnung verloren",
+      "ursachen_ids": [5604, 5605],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 12429,
+      "name": "Housing First ausbauen: zuerst eine Wohnung, dann Hilfen (Land)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Vier kontrollierte Studien zeigen deutlich mehr Menschen in stabiler Wohnung als bei üblicher Hilfe (75 statt 37 von 100 nach zwei Jahren), allerdings nur aus Nordamerika und mit methodischen Schwächen. Es braucht freie Wohnungen, Personal und dauerhaftes Geld.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6581117/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12430,
+      "name": "Housing First verankern: zuerst eine Wohnung, dann Hilfen (Bund)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Kontrollierte Studien zeigen deutlich mehr Menschen in stabiler Wohnung als bei üblicher Hilfe, allerdings nur aus Nordamerika und mit methodischen Schwächen. Zuständig sind vor allem Länder und Kommunen; der Bund kann mit Geld und Programmen beitragen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6581117/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12431,
+      "name": "Wohnungen aus öffentlichem oder genossenschaftlichem Bestand an Wohnungslose vermitteln (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt direkt beim Zugang zur Wohnung an und kann ihn laut britischer Auswertung beschleunigen. Die Wirkung auf Wohnungslosigkeit ist dort nicht gemessen; bei knappem Bestand warten andere Gruppen länger.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.gov.uk/government/publications/systems-wide-evaluation-of-homelessness-and-rough-sleeping/systems-wide-evaluation-of-homelessness-and-rough-sleeping-social-housing-allocations",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12432,
+      "name": "Unterkünfte und Unterbringung für Wohnungslose ausbauen oder besser steuern (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Bietet Schutz und kann ein erster Schritt sein, ersetzt aber keine eigene Wohnung. In einer großen US-Studie führten Mietzuschüsse zu weit weniger Wohnungslosigkeit als die übliche Hilfe aus Notunterkünften.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://archives.hud.gov/news/2016/pr16-160.cfm",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12433,
+      "name": "Beratung und persönliche Hilfen für Wohnungslose stärken (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Intensive persönliche Begleitung senkt laut Überblick über 43 Studien Wohnungslosigkeit wahrscheinlich deutlich. Einfache Beratung ist schwächer belegt und schafft keine Wohnungen; Fachpersonal ist knapp.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v14y2018i1p1-281.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12434,
+      "name": "Anonymisierte Wohnungsbewerbungen und Kontrollen gegen Diskriminierung (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt an der Benachteiligung bei der Vergabe an. Erfahrungen mit anonymen Bewerbungen am Arbeitsmarkt zeigen bessere Chancen in der ersten Auswahl; später kann weiter benachteiligt werden, und für Wohnungen fehlen Studien.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://wol.iza.org/articles/anonymous-job-applications-and-hiring-discrimination/v2/lang/de",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12435,
+      "name": "Leitbilder, Monitoring und Anlaufstellen gegen Diskriminierung bei Wohnungsunternehmen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Macht ungleiche Vergabe sichtbar und gibt Betroffenen eine Anlaufstelle, ändert die Vergabe selbst aber nur indirekt. Bei landeseigenen Unternehmen kann das Land dies vorgeben; Wirkungsstudien sind kaum zu finden.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12436,
+      "name": "Gleichbehandlungsgesetz erweitern: mehr Merkmale, längere Fristen, Verbandsklage (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Stärkt Rechte bei Benachteiligung auf dem Wohnungsmarkt. In den USA gehen ähnliche Verbote mit besserem Zugang für Zuschussempfänger einher; Benachteiligung ist aber schwer nachzuweisen, und Wohnungen bleiben knapp.",
+      "evidenz": "gemischt",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12437,
+      "name": "Höhere Richtwerte für anerkannte Mietkosten bei Sozialleistungen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Mehr Wohnungen werden für Leistungsbeziehende anmietbar, und teure Unterbringung kann entfallen. US-Erfahrungen zeigen: Höhere Grenzen halten mit Mieten Schritt, kosten aber mehr je Haushalt und schaffen keine Wohnungen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ternercenter.berkeley.edu/?p=6599",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12438,
+      "name": "Frauenhäuser und Schutzwohnungen ausbauen und verlässlich finanzieren (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Verhindert, dass Betroffene nach einer Trennung wegen Gewalt ohne Unterkunft sind. Der Platz ist vorübergehend; eine US-Studie zeigt stabileres Wohnen vor allem mit Begleitung in eine eigene Wohnung. Plätze und Personal fehlen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9900683",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12439,
+      "name": "Frauenhäuser und Schutzwohnungen: Rechtsanspruch, Ausbau und Finanzierung (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Verhindert, dass Betroffene nach einer Trennung wegen Gewalt ohne Unterkunft sind, ersetzt aber keine eigene Wohnung. Der Bund kann Ansprüche regeln und mitfinanzieren; Plätze und Personal müssen Länder und Kommunen aufbauen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9900683",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12440,
+      "name": "Wohnraumsicherung und Hilfen gegen Obdachlosigkeit nach der Haft (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt gezielt am Wohnungsverlust durch Haft an. Britische Programme berichten von weniger Wohnungslosigkeit nach der Entlassung, die Studien sind aber klein, und knapper Wohnraum begrenzt die Wirkung.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.gov.uk/government/publications/systems-wide-evaluation-of-homelessness-and-rough-sleeping/criminal-justice-system-and-homelessness-a-rapid-evidence-assessment",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12441,
+      "name": "Allgemeines Übergangsmanagement und Betreuung nach der Haft (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Begleitung kann helfen, nach der Entlassung unterzukommen. Ohne ausdrückliche Hilfe beim Wohnen bleibt die Wirkung auf Wohnungslosigkeit unsicher; britische Auswertungen sehen Lücken nach kurzen Programmen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.gov.uk/government/publications/systems-wide-evaluation-of-homelessness-and-rough-sleeping/criminal-justice-system-and-homelessness-a-rapid-evidence-assessment",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12442,
+      "name": "Betreutes Wohnen bei psychischer Erkrankung ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Ein Forschungsüberblick findet, dass dauerhaft betreutes Wohnen wohnungslosen Menschen mit schwerer psychischer Erkrankung hilft, die Wohnung zu halten. Für andere Erkrankte ist die Lage unklarer; Personal und Plätze sind knapp.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ifp.nyu.edu/2018/meta-analyses-systematic-reviews/s12888-018-1725-8/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12443,
+      "name": "Wohnungsverlust früh verhindern: Fachstellen, Beratung, Mietschuldenübernahme (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Frühe Hilfe kann den Verlust der Wohnung verhindern; in Chicago senkte finanzielle Nothilfe Wohnungslosigkeit deutlich. Sie muss gefährdete Haushalte rechtzeitig erreichen und braucht Personal in den Kommunen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://leo.nd.edu/blog/leo-study-on-homelessness-prevention-published-in-science",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12444,
+      "name": "Zwangsräumungen ohne Ersatzwohnung ausschließen oder aussetzen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Räumungsstopps in den USA senkten die Zahl der Räumungsklagen, danach stieg sie wieder; Mietrückstände bleiben bestehen. Miet- und Vollstreckungsrecht ist Bundesrecht, ein Land kann es nicht selbst ändern.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.federalreserve.gov/econres/notes/feds-notes/how-effective-were-national-state-and-local-eviction-moratoria-20220621.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12445,
+      "name": "Zwangsräumungen in die Obdachlosigkeit verbieten (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt direkt am Wohnungsverlust an; US-Räumungsstopps senkten die Zahl der Räumungsklagen, danach stieg sie wieder. Mietschulden bleiben bestehen, und das Eigentumsrecht verlangt einen Ausgleich für Vermietende.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.federalreserve.gov/econres/notes/feds-notes/how-effective-were-national-state-and-local-eviction-moratoria-20220621.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12446,
+      "name": "Schuldnerberatung kostenfrei und für alle zugänglich machen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Studien aus Deutschland und Österreich berichten von weniger Schulden und besserer Lage nach der Beratung, meist ohne Vergleichsgruppe. Beratung hebt das Einkommen nicht direkt; Länder und Kommunen tragen die Stellen, Personal fehlt.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.wu.ac.at/npocompetence/forschung/projekte/archiv/sroi-analyse-schuldnerberatungen-in-oesterreich",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12447,
+      "name": "Obergrenzen für Zinsen bei Verbraucherkrediten und Dispo (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Senkt die Kosten laufender Schulden. In Großbritannien wurden Kurzzeitkredite nach einem Preisdeckel billiger, und weniger Menschen hatten damit Schuldenprobleme; zu enge Grenzen können den Zugang zu Krediten erschweren.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.fca.org.uk/firms/high-cost-credit-consumer-credit/high-cost-short-term-credit",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12448,
+      "name": "Strom-, Gas- und Wärmesperren verbieten oder begrenzen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Schützt vor den Folgen unbezahlter Rechnungen; Frankreich, Irland und Spanien haben solche Regeln. Die Schulden selbst sinken dadurch nicht, und offen ist, wer die Ausfälle trägt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.rmit.edu.au/news/all-news/2026/feb/energy-disconnections",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12449,
+      "name": "Arbeitslosengeld höher oder länger zahlen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt am Einkommensausfall bei Jobverlust an; in den USA verhinderten höhere Leistungen viele Kreditausfälle. Längerer Bezug kann die Arbeitssuche verzögern, und die Mehrkosten müssen über Beiträge oder Steuern gedeckt werden.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www2.nber.org/digest/dec14/w20353.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 12450,
+      "name": "Zugang Selbstständiger zur freiwilligen Arbeitslosenversicherung erleichtern (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Sichert bei gescheiterter Selbstständigkeit ein Einkommen; eine IAB-Studie sieht die Versicherung als sinnvolle Ergänzung. Weil sie freiwillig ist, erreicht sie nur einen Teil, und viele steigen wegen der Beiträge wieder aus.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://idw-online.de/de/news540292",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [5601, 5602, 5603, 5604, 5605, 5606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 32, 3, 31, 73) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 11,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12451,
+          "instrument": 12443,
+          "beschreibung": "Schuldner- und Sozialberatung ausbauen, Mietschuldenübernahmen beschleunigen, damit Wohnungslosigkeit gar nicht erst entsteht.",
+          "ursachen_ids": [5605],
+          "zitat": "Wohnungslosigkeit wollen wir verhindern, bevor sie überhaupt entsteht. Deshalb wollen wir Schuldner- und Sozialberatungen ausbauen, Prävention ermöglichen, behördliche Entscheidungszeiten bei Mietschuldenübernahmen verkürzen und für schnelle, mehrsprachige und niedrigschwellige Hilfsangebote sorgen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=103",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12452,
+          "instrument": 12438,
+          "beschreibung": "Mehr Schutzplätze und ein zehntes Frauenhaus für Gewaltopfer.",
+          "ursachen_ids": [5605],
+          "zitat": "Dazu werden wir den Schutz von Gewaltopfern stärken, Maßnahmen ressortübergreifend umsetzen und Unterstützungsstrukturen bedarfsgerecht ausbauen – etwa durch zusätzliche Schutzplätze, Beratungs- und Interventionsangebote sowie die Schaffung eines zehnten Frauenhauses in Berlin.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=11",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12453,
+          "instrument": 12432,
+          "beschreibung": "Mehr niedrigschwellige, sichere und betreute Unterbringungsformen für Wohnungslose schaffen, die reguläre Angebote nicht nutzen können.",
+          "ursachen_ids": [5606],
+          "zitat": "Wir wollen mehr niedrigschwellige, sichere und betreute Unterbringungsformen für Menschen schaffen, die reguläre Angebote nicht nutzen können.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=103",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12454,
+          "instrument": 12441,
+          "beschreibung": "Betreuung entlassener Gefangener flächendeckend sicherstellen und Übergangsmanagement verbessern",
+          "ursachen_ids": [5605],
+          "zitat": "Darüber hinaus werden wir flächendeckende Strukturen zur Betreuung von entlassenen Gefangenen sicherstellen, um ihren Weg in ein selbstbestimmtes Leben ohne Straftaten zu gewährleisten.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=35",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12455,
+          "beschreibung": "Pflegeversicherung reformieren mit gedeckelten Eigenanteilen und Schutz selbstgenutzten Wohneigentums (Bundesebene).",
+          "ursachen_ids": [5605],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Begrenzte Eigenanteile können verhindern, dass bei Pflegebedürftigkeit das eigene Heim verkauft werden muss. Das betrifft vor allem Eigentümer; entscheiden muss der Bund, und die Finanzierung ist ungeklärt.",
+          "zitat": "[…] grundlegende Reform der Pflegeversicherung ein, mit gedeckelten Eigenanteilen, fairer Finanzierung und Schutz des selbstgenutzten Wohneigentums.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=29",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12456,
+          "instrument": 12438,
+          "beschreibung": "Verlässliche Finanzierung von Beratungsstellen und Frauenhäusern im Opferschutz sichern.",
+          "ursachen_ids": [5605],
+          "zitat": "Wir werden den Opferschutz weiter ausbauen und die verlässliche Finanzierung ambulanter Beratungsstellen sowie von Frauenhäusern sichern.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=59",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [5601, 5602, 5603, 5604, 5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12457,
+          "beschreibung": "Arbeitslosengeld stärken und Qualifizierungszeiten nicht auf die Bezugsdauer anrechnen",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verlängert die Absicherung für Arbeitslose, die sich weiterbilden. Das hilft gegen Zahlungsprobleme, erreicht aber nur diese Gruppe; längerer Bezug kann die Arbeitssuche verzögern.",
+          "zitat": "Die Versicherungsleistung des Arbeitslosengelds muss wieder gestärkt werden. Wir wollen mehr Sicherheit für die arbeitende Mitte, die sich gerade in den transformationsbetroffenen Branchen um ihre Zukunft sorgt. Deshalb werden wir Zeiten einer Qualifizierung während der Arbeitslosigkeit nicht mehr auf die Bezugsdauer des Arbeitslosengelds anrechnen, sodass sich der Anspruch auf Unterstützung durch die Arbeitslosenversicherung entsprechend verlängert.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=12",
+          "beleg_studie_url": "https://www2.nber.org/digest/dec14/w20353.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12458,
+          "beschreibung": "Selbstständige in die gesetzliche Absicherung einbeziehen, mit Altersabsicherung und Schutz bei Erwerbsminderung",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Sichert Selbstständige ab, wenn sie durch Krankheit nicht mehr arbeiten können. Laut DIW sorgen die meisten schon fürs Alter vor, Lücken gibt es vor allem bei niedrigen Einkommen; Pflichtbeiträge können gerade diese Gruppe belasten.",
+          "zitat": "Wir wollen zunächst alle Selbstständigen absichern, die oft ein hohes Schutzbedürfnis haben. Dabei kommt es auf gute Lösungen an, die auch bei zunehmenden Wechseln der Beschäftigungsform eine grundlegende Altersabsicherung und eine Versicherung gegen das Risiko der Erwerbsminderung bieten.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.1003055.de/nur_ein_bruchteil_der_selbststaendigen_sorgt_nicht_fuer_das_alter_vor.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12459,
+          "beschreibung": "Hinterbliebenenrenten verbessern, durch eine neue Anrechnung von Einkommen",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Lässt Hinterbliebenen mit eigenem Einkommen nach einem Todesfall mehr Geld. Wer wenig verdient, liegt oft unter dem Freibetrag und hat nichts davon; Studien zur Wirkung auf Schulden fehlen, die Kosten trägt die Rentenkasse.",
+          "zitat": "Die Hinterbliebenenrenten wollen wir verbessern, indem wir die Anrechnung von Einkommen anpassen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12460,
+          "beschreibung": "Arbeitsplatzerhalt in schwierigen Phasen durch Regelungen für Kurzarbeit",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kurzarbeit rettet laut Studien Arbeitsplätze und verhindert so Einkommensausfall. Sie gilt aber seit Jahrzehnten (heute §§ 95 ff. SGB III); eine konkrete Erweiterung wird nicht genannt.",
+          "zitat": "Sozialdemokratische Arbeitsmarktpolitik setzt dabei auf die Förderung der Qualifizierung und in schwierigen Phasen auf Arbeitsplatzerhalt, zum Beispiel durch gute Regelungen für Kurzarbeit.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=12",
+          "beleg_studie_url": "https://www.iza.org/publications/dp/5635/short-time-work-benefits-revisited-some-lessons-from-the-great-recession",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12461,
+          "instrument": 12439,
+          "beschreibung": "Rechtsanspruch auf Zugang zu Schutzunterkünften wie Frauenhäusern",
+          "ursachen_ids": [5605],
+          "zitat": "Wir wollen einen Anspruch auf Schutz und Beratung: Mit einem bundesweiten Rechtsanspruch stellen wir sicher, dass Betroffene jederzeit Zugang zu Schutzunterkünften wie Frauenhäusern und Beratungsstellen erhalten.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12462,
+          "instrument": 12429,
+          "beschreibung": "Ein SozialWohnWerk schaffen, das obdachlosen Menschen Wohnungen verschafft, nach dem Ansatz Housing First",
+          "ursachen_ids": [5606],
+          "zitat": "Wir gründen deshalb ein SozialWohnWerk für neuen Wohnraum. Es soll obdachlosen Menschen Wohnungen verschaffen. […] Unser Ziel sind 2.500 Wohnungen im geschützten Wohnungsmarkt. Wir verfolgen dabei den Ansatz „Housing First“.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12463,
+          "instrument": 12434,
+          "beschreibung": "Diskriminierungsfreie Vergabe von Wohnungen durch anonymisierte Bewerbungsverfahren und Anti-Diskriminierungsstandards sichern",
+          "ursachen_ids": [5606],
+          "zitat": "Wir stellen diskriminierungsfreie Vergabe- und Vermietungsmodelle sicher, in dem wir anonymisierte Bewerbungsverfahren einführen, verbindliche Anti-Diskriminierungsstandards schaffen und systematische Testverfahren zur Aufdeckung von Benachteiligung ausbauen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12464,
+          "instrument": 12432,
+          "beschreibung": "Zentralen landeseigenen Akteur für die Unterbringung wohnungsloser Menschen schaffen",
+          "ursachen_ids": [5606],
+          "zitat": "Nach Hamburger Vorbild schaffen wir einen zentralen landeseigenen Akteur. Er steuert die Unterbringung wohnungsloser Menschen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12465,
+          "instrument": 12433,
+          "beschreibung": "Beratungs- und Versorgungsangebote für Wohnungslose ausbauen, dazu Clearingstellen",
+          "ursachen_ids": [5606],
+          "zitat": "Parallel bauen wir Beratungs- und Versorgungsangebote aus und verstetigen sie. Dazu zählen psychosoziale Beratung und Suchtberatung sowie Clearingstellen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12466,
+          "instrument": 12438,
+          "beschreibung": "Frauenhäuser und Schutzwohnungen stadtweit ausbauen",
+          "ursachen_ids": [5605],
+          "zitat": "Die Istanbul-Konvention setzen wir konsequent um und bauen Frauenhäuser, Schutzwohnungen, Unterstützungsangebote für queere Menschen, Angebote psychosozialer Arbeit mit Täter*innen sowie Gewaltschutzambulanzen stadtweit aus.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12467,
+          "instrument": 12429,
+          "beschreibung": "Förderung neuer fachlicher Ansätze wie Housing First in der Obdach- und Wohnungslosenhilfe",
+          "ursachen_ids": [5606],
+          "zitat": "Wir möchten die aktuelle Entwicklung der Obdach - und Wohnungslosenhilfe aufgreifen und neue fachliche Ansätze (z.B. Housing - First) in unserem Bundesland fördern.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12468,
+          "instrument": 12438,
+          "beschreibung": "Modernisierung und bedarfsgerechter Ausbau von Frauenhäusern",
+          "ursachen_ids": [5605],
+          "zitat": "Unser Ziel ist darüber hinaus, die Situation der Frauenschutzhäuser […] zu verbessern. Dazu werden wir auch die zusätzlichen Investitionsmöglichkeiten nutzen, um bspw. Frauenhäuser zu modernisieren und bedarfsgerecht auszubauen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=38",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12469,
+          "instrument": 12438,
+          "beschreibung": "Ausbau von Frauenhäusern und Schutzwohnungen im ganzen Land.",
+          "ursachen_ids": [5605],
+          "zitat": "Der Ausbau von Frauenhäusern und Schutzwohnungen wird im gesamten Land vorangetrieben.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12470,
+          "beschreibung": "Land übernimmt die Tagessätze in Frauenschutzhäusern für Frauen ohne Anspruch auf Unterstützung.",
+          "ursachen_ids": [5605],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Beseitigt eine Kostenhürde, damit Frauen ohne Leistungsanspruch nach Gewalt eine Unterkunft finden. Die Gruppe ist klein, und der Schutzplatz ersetzt keine eigene Wohnung; das Land kann die Kosten selbst übernehmen.",
+          "zitat": "Die Aufnahme von Frauen ohne Anspruch auf sozialgesetzliche oder asylrechtliche Unterstützung darf nicht an finanziellen Hürden scheitern. Das Land soll die Tagessätze übernehmen, die Betroffene in Frauenschutzhäusern bislang selbst leisten müssen.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=32",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [5601, 5602, 5603, 5604, 5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12471,
+          "beschreibung": "Erwerbsminderungsrente verbessern für Menschen, die aus gesundheitlichen Gründen nicht mehr arbeiten können.",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt am Einkommensverlust durch Krankheit an; laut DIW senkte die jüngste Erhöhung das Armutsrisiko Betroffener um etwa acht Prozent. Es bleibt aber überdurchschnittlich hoch, und höhere Renten müssen dauerhaft finanziert werden.",
+          "zitat": "Menschen, die lange in die Rentenkasse eingezahlt haben, aber aus gesundheitlichen Gründen nicht länger arbeiten können, verdienen unsere solidarische Unterstützung. Deshalb wollen wir die Erwerbsminderungsrente verbessern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=99",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.870961.de/reform_der_erwerbsminderungsrente_senkt_armutsrisiko_nur_unzureichend.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12472,
+          "instrument": 12450,
+          "beschreibung": "Zugang für Selbstständige zur freiwilligen Arbeitslosenversicherung vereinfachen.",
+          "ursachen_ids": [5601],
+          "zitat": "Zu den staatlichen Sozialversicherungssystemen sollen alle Zugang haben – unabhängig davon, ob sie selbstständig oder abhängig beschäftigt arbeiten. Für Selbstständige vereinfachen wir daher den Zugang zur freiwilligen Arbeitslosenversicherung.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=100",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12473,
+          "instrument": 12446,
+          "beschreibung": "Unabhängige Finanzberatung, Schuldnerberatung und Verbraucherbildung bei Überschuldung stärken.",
+          "ursachen_ids": [5603],
+          "zitat": "Wenn es ums Geld geht, sind transparente und einfach verständliche Informationen besonders wichtig. Deshalb bedarf es beim finanziellen Verbraucherschutz besonders hoher Standards und einer fairen und unabhängigen Finanzberatung. Dazu zählen auch Schutz vor unseriösen und diskriminierenden Geschäftspraktiken sowie Hilfe bei Überschuldung, etwa über eine für alle zugängliche, einfache Schuldnerberatung und eine unabhängige Verbraucherbildung.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12474,
+          "instrument": 12447,
+          "beschreibung": "Deckelung des effektiven Jahreszinses gegen Wucher bei Krediten und Kreditkarten.",
+          "ursachen_ids": [5603],
+          "zitat": "Die hohen Kosten des Zahlungsverkehrs für deutsche Unternehmen und Verbraucher*innen, etwa bei der Nutzung von Kreditkarten, wollen wir senken – mithilfe innovativer Wettbewerber, des Wettbewerbsrechts und gesetzlicher Maßnahmen gegen Wucher wie einer Deckelung des effektiven Jahreszinses für Verbraucher*innen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12475,
+          "beschreibung": "Stärkeren Kündigungsschutz bei Kündigungen wegen Mietschulden.",
+          "ursachen_ids": [5604],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt an einer Hauptursache des Wohnungsverlusts an und gibt Zeit, Rückstände zu begleichen. US-Räumungsstopps senkten die Zahl der Räumungsklagen; die Schulden bleiben aber, und Vermietende tragen ein höheres Risiko.",
+          "zitat": "Mieter*innen wollen wir besser schützen. Wir wollen einen deutlich stärkeren Schutz bei […] Kündigungen wegen Mietschulden sowie eine Entfristung der Umwandlungsbremse.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "beleg_studie_url": "https://www.federalreserve.gov/econres/notes/feds-notes/how-effective-were-national-state-and-local-eviction-moratoria-20220621.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12476,
+          "instrument": 12445,
+          "beschreibung": "Zwangsräumungen auf die Straße ausschließen.",
+          "ursachen_ids": [5604],
+          "zitat": "Zwangsräumungen auf die Straße darf es nicht geben.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12477,
+          "instrument": 12430,
+          "beschreibung": "Housing First und soziale Wohnraumagenturen nutzen, um obdachlose Menschen in Wohnungen zu bringen.",
+          "ursachen_ids": [5606],
+          "zitat": "Der Housing-First-Ansatz ist ein zentraler Baustein, bei dem obdachlose Personen in eine Wohnung einziehen können, ohne sich zuvor für Hilfe qualifizieren zu müssen. Auch andere Instrumente wie soziale Wohnraumagenturen werden wir nutzen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12478,
+          "instrument": 12436,
+          "beschreibung": "Allgemeines Gleichbehandlungsgesetz reformieren, auch für Diskriminierung auf dem Wohnungsmarkt, mit Verbandsklagerecht.",
+          "ursachen_ids": [5606],
+          "zitat": "Menschen, die zum Beispiel auf dem Wohnungsmarkt, im Gesundheitsbereich oder bei der Arbeit Diskriminierung erfahren, schützt der Rechtsstaat: Wir werden das Allgemeine Gleichbehandlungsgesetz reformieren. Dazu weiten wir Fristen, Diskriminierungsgründe und den Anwendungsbereich aus, führen ein Verbandsklagerecht ein und schließen Schutzlücken.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=116",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12479,
+          "beschreibung": "Nationalen Aktionsplan gegen Wohnungs- und Obdachlosigkeit weiterentwickeln.",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "In Finnland senkte eine nationale Strategie langjährige Wohnungslosigkeit deutlich, allerdings mit Wohnungen und Geld. Hier ist nur die Weiterentwicklung des Plans zugesagt, ohne konkrete Schritte.",
+          "zitat": "Deshalb wollen wir den Nationalen Aktionsplan zur Vermeidung und Bewältigung von Wohnungs- und Obdachlosigkeit weiterentwickeln.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "beleg_studie_url": "https://eprints.whiterose.ac.uk/213242",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12480,
+          "beschreibung": "Ehrenamtlich getragene Anlaufstellen für wohnungslose Menschen stärker unterstützen.",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Anlaufstellen lindern Not und können in weitere Hilfen führen, verschaffen aber selbst keine Wohnung. Zuständig sind vor allem Kommunen, der Bund kann fördern; die Wirkung auf Wohnungslosigkeit ist kaum untersucht.",
+          "zitat": "Die zum Teil ehrenamtlich besetzten Anlaufstellen wollen wir ebenfalls stärker unterstützen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=94",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12481,
+          "beschreibung": "Gleichberechtigten Zugang zum Hilfesystem unabhängig von Staatsbürgerschaft und Aufenthaltsstatus sichern.",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Öffnet Hilfen für Menschen, die bisher ausgeschlossen sind, und kann so den Weg aus der Wohnungslosigkeit erleichtern. Eine Wohnung ist damit nicht verbunden; Umfang und Kosten sind offen, Wirkungsstudien fehlen weitgehend.",
+          "zitat": "Unabhängig von ihrer Staatsbürgerschaft und ihrem Aufenthaltsstatus müssen Menschen einen gleichberechtigten Zugang zum Hilfesystem erhalten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12482,
+          "instrument": 12439,
+          "beschreibung": "Rechtsanspruch auf Schutz und Beratung sowie kostenfreie Frauenhäuser und Schutzwohnungen bei Partnerschaftsgewalt.",
+          "ursachen_ids": [5605],
+          "zitat": "Um Betroffene bei Partnerschaftsgewalt, häuslicher und geschlechtsspezifischer Gewalt besser zu schützen, sollen alle Betroffenen und ihre Kinder einen Rechtsanspruch auf Schutz und Beratung erhalten. Durch eine Bundesbeteiligung stellen wir gemeinsam mit den Ländern kostenfreie Hilfen wie Frauenhäuser, Beratungsstellen und Schutzwohnungen flächendeckend sicher.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=118",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12483,
+          "instrument": 12429,
+          "beschreibung": "Housing-First-Programm ausbauen, mehr Wohnungen für wohnungslose Menschen mit den Landeseigenen Wohnungsunternehmen bereitstellen.",
+          "ursachen_ids": [5606],
+          "zitat": "Mit dem Programm „Housing First“ ermöglichen wir wohnungslosen Menschen den unmittelbaren Zugang zu eigenem Wohnraum – ohne Vorbedingungen. Wir wollen es ausbauen und gemeinsam mit den Landeseigenen Wohnungsunternehmen mehr Wohnungen bereitstellen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=74",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12484,
+          "beschreibung": "Städtische Akquiseeinheit gewinnt Vermieter*innen für wohnungslose Mieter*innen; Mietausfallgarantie auf zehn Jahre verlängert.",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Garantien und Vermittlung nehmen Vermietenden das Risiko und öffnen Wohnungen für Wohnungslose. In Frankreich blieb ein ähnlicher Weg wegen zurückhaltender Vermietender weit unter dem Ziel; die Garantie kostet laufend Geld.",
+          "zitat": "Den Profit mit Wohnungslosigkeit beenden wir, indem wir den Geschützten Wohnungsmarkt ausbauen: Eine städtische Akquiseeinheit soll mehr Vermieter*innen gewinnen und vermitteln. Die Mietausfallgarantie wird auf zehn Jahre verlängert, damit jede an wohnungslose Menschen vermietete Wohnung abgesichert ist.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=73",
+          "beleg_studie_url": "https://www.socialeurope.eu/can-rental-intermediation-improve-the-right-to-housing-in-france",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12485,
+          "beschreibung": "Soziale Wohnungsbau und Unterbringung enger verzahnen, damit Übergänge in dauerhafte Mietverhältnisse leichter werden.",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bessere Abstimmung kann den Wechsel aus der Unterkunft in eine eigene Wohnung erleichtern. Zahl der Wohnungen und Vorrechte sind nicht genannt, und bei knappem Angebot bleibt die Wirkung begrenzt; Studien fehlen.",
+          "zitat": "Sozialen Wohnungsbau und Unterbringung wollen wir enger verzahnen, um Übergänge in dauerhafte Mietverhältnisse zu erleichtern.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=73",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12486,
+          "instrument": 12435,
+          "beschreibung": "Diskriminierungsarme Vermietung: Landesantidiskriminierungsgesetz anwenden, Leitbild „Berlin vermietet fair!“ bei den Landeseigenen Wohnungsunternehmen umsetzen.",
+          "ursachen_ids": [5606],
+          "zitat": "Die entsprechende Anwendung des Landesantidiskriminierungsgesetzes stellen wir sicher und setzen uns dafür ein, dass die Landeseigenen Wohnungsunternehmen das Leitbild „Berlin vermietet fair!“ für diskriminierungsarmes Vermieten umsetzen, das von der Fachstelle gegen Diskriminierung auf dem Wohnungsmarkt gemeinsam mit Akteur*innen der Zivilgesellschaft und der Wohnungswirtschaft erarbeitet wurde.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12487,
+          "instrument": 12432,
+          "beschreibung": "Safe Places wie Tiny Houses als Übergangslösung für obdachlose Menschen ermöglichen.",
+          "ursachen_ids": [5606],
+          "zitat": "Zusätzlich wollen wir als Übergangslösung ausreichend sogenannte Safe Places beispielsweise in Tiny Houses ermöglichen, um obdachlosen Menschen die Möglichkeit zu geben, in Ruhe ihre Lebensverhältnisse zu sortieren.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=73",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12488,
+          "instrument": 12444,
+          "beschreibung": "Zwangsräumungen nur noch mit Ersatzwohnungen, Zwangsräumungsmoratorium im Winter und für vulnerable Personen.",
+          "ursachen_ids": [5605],
+          "zitat": "Zwangsräumungen dürfen künftig nur noch mit Ersatzwohnungen erfolgen. Zudem setzen wir uns zumindest im Winter sowie für vulnerable Personen für ein Zwangsräumungsmoratorium ein.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=72",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12489,
+          "beschreibung": "Mehr Beratung, zwei neue Frauenhäuser und mehr Zweite-Stufe-Wohnungen für gewaltbetroffene Frauen und ihre Kinder.",
+          "ursachen_ids": [5605],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Neben neuen Schutzplätzen erleichtern Übergangswohnungen den Schritt in eigenes Wohnen; eine US-Studie zeigt mit Hilfe beim Wohnen kleine, anhaltende Verbesserungen. Bau, Wohnungen und Personal brauchen Zeit und Geld.",
+          "zitat": "Wir schaffen mehr Beratungsangebote, zwei neue Frauenhäuser, mehr Zweite-Stufe-Wohnungen für gewaltbetroffene Frauen und ihre Kinder.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=131",
+          "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9900683",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12490,
+          "instrument": 12441,
+          "beschreibung": "Staatliche Stellen übernehmen Verantwortung für die Wiedereingliederung aus der Haft; freie Träger stärker einbeziehen.",
+          "ursachen_ids": [5605],
+          "zitat": "Wir sorgen dafür, dass alle zuständigen staatlichen Stellen Verantwortung für die Wiedereingliederung übernehmen, und werden auch die freien Träger hier noch stärker einbeziehen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=239",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12491,
+          "instrument": 12429,
+          "beschreibung": "Landesweite Förderung von Housing-First-Modellen gegen Wohnungslosigkeit",
+          "ursachen_ids": [5606],
+          "zitat": "Damit Mieten für alle bezahlbar bleiben, fordern wir: […] die landesweite Förderung von Housing-First-Modellen zur nachhaltigen Bekämpfung von Wohnungslosigkeit.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12492,
+          "instrument": 12442,
+          "beschreibung": "Ausbau von Wohn- und Betreuungsangeboten für psychisch schwer Erkrankte und Vermeidung von Entlassungen in Obdachlosigkeit",
+          "ursachen_ids": [5605],
+          "zitat": "Für eine moderne Politik zum Erhalt der seelischen Gesundheit setzen wir auf: […] den Ausbau von Wohn- und Betreuungsangeboten für Menschen mit schweren psychischen Erkrankungen, die Vermeidung von Entlassungen in Obdachlosigkeit […]",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=59",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12493,
+          "instrument": 12438,
+          "beschreibung": "Frauenhäuser und Beratungsstellen gegen geschlechtsspezifische Gewalt dauerhaft absichern",
+          "ursachen_ids": [5605],
+          "zitat": "Für ein Mecklenburg-Vorpommern, in dem Frauen* fair behandelt werden, fordern wir: besseren Schutz: Wir sichern das Beratungs- und Hilfenetz gegen geschlechtsspezifische Gewalt – einschließlich Frauenhäusern und Beratungsstellen – dauerhaft.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=81",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12494,
+          "instrument": 12429,
+          "beschreibung": "Housing-First-Ansatz bevorzugen, um Wohnungslosen schnell und dauerhaft ein sicheres Zuhause zu geben",
+          "ursachen_ids": [5606],
+          "zitat": "Dabei soll der Ansatz „Housing First“ bevorzugt werden, um Menschen schnell und dauerhaft ein sicheres Zuhause zu geben.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=92",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12495,
+          "instrument": 12438,
+          "beschreibung": "Bedarfsgerechter Ausbau von Frauenhäusern und anderen Schutzräumen",
+          "ursachen_ids": [5605],
+          "zitat": "Zugleich braucht es einen bedarfsgerechten Ausbau von Frauenhäusern und anderen Schutzräumen, damit ausreichend Plätze in allen Regionen zur Verfügung stehen.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [5601, 5602, 5603, 5604, 5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12496,
+          "beschreibung": "Arbeitslosenversicherung flexibler gestalten: Wahl zwischen geringeren Beiträgen und einem geringeren Anspruch auf Arbeitslosengeld.",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bringt etwas mehr Netto, senkt aber die Absicherung bei Jobverlust, die laut US-Studie vor Kreditausfällen schützt. Das Ziel wird so nicht vorangebracht; der Umbau des Beitragssystems ist aufwendig.",
+          "zitat": "Deshalb wollen wir die Möglichkeit schaffen, sich für geringere Beitragszahlungen und in der Folge einen geringeren Anspruch auf Arbeitslosengeld zu entscheiden.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=20",
+          "beleg_studie_url": "https://www2.nber.org/digest/dec14/w20353.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12497,
+          "beschreibung": "Nationale Finanzbildungsstrategie, etwa mit einem bundesweiten Pflichtfach an allgemeinbildenden Schulen.",
+          "ursachen_ids": [5603],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Finanzbildung verbessert laut 76 Studien Wissen und Verhalten im Schnitt; ob sie Schulden verhindert, ist weniger klar. Sie hebt kein Einkommen und wirkt erst langfristig; über Schulfächer entscheiden die Länder.",
+          "zitat": "Wir wollen eine nationale Finanzbildungsstrategie, um die finanzielle Bildung in der Breite der Gesellschaft zu verbessern, beispielsweise durch ein bundesweites Pflichtfach an allgemeinbildenden Schulen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=16",
+          "beleg_studie_url": "https://www.iza.org/publications/dp/13178",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12498,
+          "instrument": 12439,
+          "beschreibung": "Frauenhausplätze von Ländern und Kommunen bedarfsgerecht ausfinanzieren und online in Echtzeit anzeigen.",
+          "ursachen_ids": [5605],
+          "zitat": "Zur Bekämpfung von häuslicher Gewalt gegen Frauen möchten wir, dass Länder und Kommunen Frauenhausplätze bedarfsgerecht ausfinanzieren und dass durch eine bundesweite Online-Plattform verfügbare Frauenhausplätze in Echtzeit angezeigt werden.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12499,
+          "instrument": 12429,
+          "beschreibung": "Housing-First-Ansatz konsequent umsetzen, um wohnungslose Drogenkonsumierende in sichere Wohnverhältnisse zu bringen",
+          "ursachen_ids": [5606],
+          "zitat": "Wir wollen den Housing-First-Ansatz konsequent umsetzen, um wohnungslose Drogenkonsumierende dauerhaft in sichere Wohnverhältnisse zu bringen und so den Kreislauf von Sucht und Obdachlosigkeit zu durchbrechen. Ein besonderer Fokus soll dabei auf die Unterversorgung von betroffenen Frauen gelegt werden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=118",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12500,
+          "instrument": 12431,
+          "beschreibung": "Landeseigene Wohnungsbaugesellschaften stellen Wohnraum für von Wohnungslosigkeit bedrohte Menschen bereit",
+          "ursachen_ids": [5606],
+          "zitat": "Die landeseigenen WBG sollen aus ihren Beständen auch Wohnraum für von Wohnungslosigkeit bedrohte Menschen zur Verfügung stellen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=38",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12501,
+          "beschreibung": "Betroffenen aktiv alternative Wohnmöglichkeiten aufzeigen",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Hinweise auf andere Wohnmöglichkeiten können den Weg in eine Unterkunft erleichtern. Ohne zusätzliche Wohnungen oder feste Begleitung ist wenig Wirkung zu erwarten; für reine Hinweise fehlen Studien.",
+          "zitat": "Zudem soll der Bau von Obdachlosencamps konsequent verhindert und Betroffenen sollen aktiv alternative Wohnmöglichkeiten aufgezeigt werden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=67",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 53, 113) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12502,
+          "instrument": 12441,
+          "beschreibung": "Verbindliches Übergangsmanagement zur Entlassung aus der Haft bei der Planung einer neuen Justizvollzugsanstalt",
+          "ursachen_ids": [5605],
+          "zitat": "Sozial- und Therapieräume, Arbeits- und Ausbildungsbereiche sowie ein verbindliches Übergangsmanagement zur Entlassung müssen bei der Planung ebenso Einfluss finden.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=47",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [5601, 5602, 5603, 5604, 5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12503,
+          "beschreibung": "Arbeitslosengeld für neue Beschäftigte erst nach drei Beitragsjahren und zunächst auf sechs Monate begrenzen",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verkürzt die Absicherung bei Jobverlust, die laut US-Studie vor Kreditausfällen schützt. Kürzerer Bezug kann zwar die Arbeitssuche beschleunigen, das Risiko unbezahlter Rechnungen steigt aber für neue Beschäftigte.",
+          "zitat": "Einen Anspruch auf Leistungen aus der Arbeitslosenversicherung soll nur haben, wer die Arbeitslosigkeit nicht selbst herbeigeführt hat. Grundsätzlich soll der Anspruch auf Arbeitslosengeld für Personen, die ab 2026 erstmalig eine sozialversicherungspflichtige Beschäftigung aufnehmen, erst nach drei vollen Beitragsjahren eintreten und zunächst auf sechs Monate beschränkt werden.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=22",
+          "beleg_studie_url": "https://www2.nber.org/digest/dec14/w20353.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12504,
+          "beschreibung": "Unterhaltspflichten nach Trennung an den Umfang der Betreuung binden",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Entlastet nach einer Trennung zahlende Eltern, die viel betreuen. Zugleich kann im anderen Haushalt Geld fehlen, sodass sich die Belastung teils nur verschiebt; Studien zur Wirkung auf Schulden fehlen.",
+          "zitat": "Wegen starrer Betreuungsregeln im Gesetz wird die Barunterhaltspflicht abweichend von der tatsächlichen Betreuungszeit einseitig zugeteilt. Dies ist nicht zeitgemäß und führt oft zu finanzieller Überforderung des zahlenden Elternteils und zu unnötigen Konflikten. […] Wir wollen Unterhaltspflichten gleichmäßig an die zeitliche Intensität der Betreuung binden und so Kosten und Lasten gerechter aufteilen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=154",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12505,
+          "beschreibung": "Existenzminimum von Eltern und Kindern im Wechselmodell in beiden Haushalten sichern",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Gleicht nach einer Trennung Mehrkosten zweier Haushalte aus und kann Zahlungsprobleme verhindern. Nur ein kleiner Teil der getrennten Eltern lebt das Wechselmodell; Umfang und Finanzierung sind offen, Studien fehlen.",
+          "zitat": "Beim Wechselmodell muss das Existenzminimum von Eltern und Kindern in beiden Haushalten gesichert werden.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=155",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 61, 52, 5, 6, 7, 8, 9, 23) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 11,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12506,
+          "beschreibung": "Mutter-Kind-Einrichtungen bei häuslicher Gewalt und drohender Wohnungslosigkeit in ihrer Existenz sichern und kostendeckend finanzieren.",
+          "ursachen_ids": [5605],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Gibt jungen Eltern bei Gewalt oder drohender Wohnungslosigkeit einen sicheren Ort auf Zeit. Gesichert wird ein bestehendes Angebot für eine kleine Gruppe, keine eigene Wohnung; Wirkungsstudien dazu fehlen.",
+          "zitat": "Mutter-Kind-Einrichtungen bieten jungen Müttern und Vätern in schwierigen Lebenssituationen einen sicheren Ort nach häuslicher Gewalt, bei drohender Wohnungslosigkeit oder sozialer Isolation. Sie sind ein unverzichtbares Instrument der Kinder- und Jugendhilfe, das wir in seiner Existenz sichern und in seiner Finanzierung stabilisieren wollen.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=23",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5605, 5606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 190) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [5601, 5602, 5603, 5604, 5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12507,
+          "instrument": 12449,
+          "beschreibung": "Arbeitslosengeld länger zahlen und auf 68 Prozent erhöhen",
+          "ursachen_ids": [5601],
+          "zitat": "Das Arbeitslosengeld soll länger gezahlt und auf 68 Prozent erhöht werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12508,
+          "beschreibung": "Sperrzeiten beim Arbeitslosengeld abschaffen",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Vermeidet Wochen ohne Arbeitslosengeld direkt nach dem Jobverlust, betrifft aber nur einen Teil der Fälle. Eine Schweizer Studie zeigt: Kürzungen beschleunigen die Arbeitsaufnahme, senken aber das spätere Einkommen.",
+          "zitat": "Sperrzeiten werden abgeschafft.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=28",
+          "beleg_studie_url": "https://www.iza.org/publications/dp/4509/how-effective-are-unemployment-benefit-sanctions-looking-beyond-unemployment-exit",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12509,
+          "beschreibung": "Längere Rahmenfristen und kürzere Anwartschaftszeiten für den Zugang zur Arbeitslosenversicherung",
+          "ursachen_ids": [5601],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Menschen mit kurzen Beschäftigungen bekommen bei Jobverlust Arbeitslosengeld. Das IAB erwartete von einer längeren Rahmenfrist nur überschaubare Effekte; kürzere Anwartschaften erreichen mehr, kosten aber Beiträge.",
+          "zitat": "Mit längeren Rahmenfristen und kürzeren Anwartschaftszeiten verschaffen wir wieder mehr Menschen Zugang zur Arbeitslosenversicherung.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=28",
+          "beleg_studie_url": "https://ideas.repec.org/p/iab/iabkbe/201909.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12510,
+          "instrument": 12446,
+          "beschreibung": "Kostenfreie Schuldnerberatung",
+          "ursachen_ids": [5601],
+          "zitat": "Wir fordern eine kostenfreie Schuldnerberatung.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12511,
+          "instrument": 12447,
+          "beschreibung": "Zinsobergrenze für Dispokredite: höchstens 5 Prozentpunkte über dem EZB-Leitzins",
+          "ursachen_ids": [5603],
+          "zitat": "Wir fordern außerdem einen Deckel für Dispozinsen: Der Zinssatz für Dispositions- und Überziehungskredite darf maximal 5 Prozentpunkte über dem Leitzinssatz der EZB liegen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12512,
+          "beschreibung": "Ende der Inkasso-Abzocke bei Verbraucherschulden",
+          "ursachen_ids": [5603],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Niedrigere Inkassokosten bremsen das Anwachsen bestehender Schulden, beheben aber nicht, warum Rechnungen offen bleiben. Der Bund kann dies regeln; konkrete Schritte sind nicht genannt, unabhängige Wirkungsstudien fehlen.",
+          "zitat": "Die Inkasso-Abzocke muss beendet werden",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12513,
+          "instrument": 12445,
+          "beschreibung": "Verbot von Zwangsräumungen in die Obdachlosigkeit",
+          "ursachen_ids": [5604],
+          "zitat": "Wir wollen Zwangsräumungen in die Obdachlosigkeit verbieten!",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12514,
+          "instrument": 12430,
+          "beschreibung": "Housing First: Wohnungslosen zuerst eine Wohnung vermitteln",
+          "ursachen_ids": [5606],
+          "zitat": "Wir wollen den Ansatz „Housing First“ in der Bekämpfung von Obdachlosigkeit verankern: Wohnungslosen wird zuerst eine Wohnung vermittelt, darauf folgen andere Angebote",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12515,
+          "beschreibung": "Recht auf eine eigene Wohnung im Grundgesetz; regulärer Wohnraum für Wohnungslose statt Massenunterkünften",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein Grundrecht kann den Anspruch auf Wohnen stärken, schafft aber allein keine Wohnungen; Fachleute bewerten den Nutzen unterschiedlich. Nötig ist eine Zweidrittelmehrheit in Bundestag und Bundesrat.",
+          "zitat": "Jeder Mensch hat das Recht auf eine eigene Wohnung! Dies wollen wir im Grundgesetz klar verankern",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=10",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12516,
+          "instrument": 12436,
+          "beschreibung": "Reform des AGG mit Verbandsklage und zusätzlichen Diskriminierungsmerkmalen, etwa sozialer Status",
+          "ursachen_ids": [5606],
+          "zitat": "Zudem fordern wir eine grundlegende Reform des Allgemeinen Gleichbehandlungsgesetzes (AGG), die insbesondere die Klagefristen verlängert, ein Verbandsklagerecht vorsieht, die Diskriminierungsformen „Staatsangehörigkeit“, „Aufenthaltsstatus“, „familiärer Status“ und „sozialer Status“ umfasst",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=53",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12517,
+          "beschreibung": "Bessere Hilfsangebote und Stärkung der Sozialarbeit für Obdachlose statt Verdrängung",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Intensive Sozialarbeit senkt laut Überblick über 43 Studien Wohnungslosigkeit wahrscheinlich deutlich, einfache Angebote sind schwächer belegt. Zuständig sind vor allem Kommunen und Länder; der Bund kann mit Geld beitragen.",
+          "zitat": "Obdachlosen und Suchtabhängigen ist nicht mit einer Verdrängung aus den Innenstädten geholfen, vielmehr benötigen sie bessere Hilfsangebote und eine Stärkung der Sozialarbeit",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=48",
+          "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v14y2018i1p1-281.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12518,
+          "instrument": 12439,
+          "beschreibung": "Frauenhäuser bedarfsgerecht, einzelfallunabhängig und verlässlich finanzieren",
+          "ursachen_ids": [5605],
+          "zitat": "Frauenhäuser müssen bedarfsgerecht, einzelfallunabhängig und verlässlich finanziert werden",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=47",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12519,
+          "instrument": 12440,
+          "beschreibung": "Hilfen für ehemalige Häftlinge schaffen, damit sie nach der Haft nicht obdachlos werden.",
+          "ursachen_ids": [5605],
+          "zitat": "Wir möchten deshalb geeignete Strukturen schaffen, damit ehemalige Häftlinge nicht in der Obdachlosigkeit landen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=306",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12520,
+          "instrument": 12442,
+          "beschreibung": "Ausbau von betreutem Wohnen und psychiatrischer Einzelfallhilfe, damit Wohnen bei psychischer Krankheit gesichert ist.",
+          "ursachen_ids": [5605],
+          "zitat": "Wohnen, Teilhabe und Arbeit sollen durch den Ausbau von betreutem Wohnen und psychiatrischer Einzelfallhilfe gesichert werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=137",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12521,
+          "instrument": 12431,
+          "beschreibung": "Zehn Prozent der landeseigenen und geförderten Neuvermietungen belegungsgebunden an Wohnungslose vergeben.",
+          "ursachen_ids": [5606],
+          "zitat": "An Menschen, die von Wohnungslosigkeit betroffen sind, sollen zudem 10 Prozent der neu bzw. wieder zu vermietenden Wohnungen der landeseigenen und geförderten Wohnungen mietpreis- und belegungsgebunden vermietet werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12522,
+          "instrument": 12429,
+          "beschreibung": "Das Prinzip Housing First, zuerst eine Wohnung zu vermitteln, soll Leitmotiv der Wohnungsnotfallpolitik sein.",
+          "ursachen_ids": [5606],
+          "zitat": "Das Prinzip Housing First – zuerst eine Wohnung – soll dabei Leitmotiv sein.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=118",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12523,
+          "instrument": 12437,
+          "beschreibung": "Die Ausführungsvorschriften Wohnen sollen so geändert werden, dass Wohnungen auch dann mietbar sind, wenn die Miete unter den Unterbringungskosten liegt.",
+          "ursachen_ids": [5606],
+          "zitat": "Die Ausführungsvorschriften Wohnen (AV Wohnen) sind so zu ändern, dass Menschen auch eine Wohnung mieten können, wenn die Miete geringer ist als die Kosten für die Unterbringung in einer Gemeinschaftsunterkunft.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=283",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12524,
+          "instrument": 12431,
+          "beschreibung": "Mit einem Solidarfonds sollen Geflüchtete und Wohnungslose in Genossenschaftswohnungen ziehen können.",
+          "ursachen_ids": [5606],
+          "zitat": "Mit einem Solidarfonds ermöglichen wir, dass Geflüchtete und Wohnungslose in Bestands- oder Neubauwohnungen von Genossenschaften ziehen können.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=283",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12525,
+          "instrument": 12435,
+          "beschreibung": "Anonymisierte, diskriminierungssensible Monitorings bei den landeseigenen Wohnungsunternehmen zur Sichtbarmachung ungleicher Vergabe.",
+          "ursachen_ids": [5606],
+          "zitat": "Wir wollen anonymisierte, diskriminierungssensible Monitorings bei Landeseigenen Wohnungsunternehmen einrichten, um ungleiche Vergabepraktiken sichtbar zu machen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12526,
+          "instrument": 12434,
+          "beschreibung": "Strengere Kontrollen und anonymisierte Bewerbungsverfahren gegen Diskriminierung bei der Wohnraumvergabe.",
+          "ursachen_ids": [5606],
+          "zitat": "Wir wollen rassistische und familienfeindliche Diskriminierung bei der Wohnraumvergabe konsequent bekämpfen. Dazu gehören strengere Kontrollen bei Landeseigenen Wohnungsunternehmen und geförderten Projekten sowie der Einsatz anonymisierter Bewerbungsverfahren.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12527,
+          "instrument": 12435,
+          "beschreibung": "Wohnungsunternehmen werden verpflichtet, Antidiskriminierungsstellen aufzubauen und Angebote gegen Wohnungslosigkeit von LSBTIQ+ auszubauen.",
+          "ursachen_ids": [5606],
+          "zitat": "Wir verpflichten städtische Wohnungsbaugesellschaften zum Aufbau wirksamerer Antidiskriminierungsstellen und bauen Angebote zur Verhinderung von Wohnungslosigkeit bei LSBTIQ+ aus.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=217",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12528,
+          "instrument": 12433,
+          "beschreibung": "Zugang zu den 67er-Hilfen erleichtern, um Wohnungslosigkeit zu vermeiden oder zu beenden.",
+          "ursachen_ids": [5606],
+          "zitat": "Um Wohnungslosigkeit zu vermeiden bzw. zu beenden, müssen die Hilfen zur Überwindung besonderer sozialer Schwierigkeiten (sogenannte 67er-Hilfen) gestärkt werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=120",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12529,
+          "instrument": 12433,
+          "beschreibung": "Sozialen Wohnhilfen in den Bezirken mehr Personal und bessere digitale Verfahren geben.",
+          "ursachen_ids": [5606],
+          "zitat": "Die sozialen Wohnhilfen in den Bezirken brauchen mehr Personal und bessere digitale Verfahren, um wohnungslosen und von Wohnungslosigkeit bedrohten Menschen schnell und wirksam helfen zu können.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=120",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12530,
+          "instrument": 12431,
+          "beschreibung": "Kooperationsverträge zwischen Wohnungsunternehmen, Land und Bezirken, um Menschen aus Geflüchtetenunterkünften in Wohnraum zu vermitteln.",
+          "ursachen_ids": [5606],
+          "zitat": "Außerdem wollen wir durch Kooperationsverträge zwischen landeseigenen Wohnungsbaugesellschaften, dem Land und den Bezirken mehr Menschen aus Geflüchtetenunterkünften in eigenen Wohnraum vermitteln.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=283",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12531,
+          "instrument": 12437,
+          "beschreibung": "Die Richtwerte der AV Wohnen sollen an das reale Mietgeschehen angepasst werden.",
+          "ursachen_ids": [5606],
+          "zitat": "Um Wohnungslosigkeit zu vermeiden und auch das Zuhause für sozialleistungsbeziehende Menschen zu erhalten, werden wir die Richtwerte in der sogenannten AV Wohnen dem realen Mietgeschehen anpassen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=119",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12532,
+          "beschreibung": "Housing-First-Erkenntnisse aus dem Rostocker Modellprojekt nutzen, um Wohnungs- und Obdachlosigkeit anzugehen.",
+          "ursachen_ids": [5606],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Der Ansatz, zuerst eine Wohnung zu vermitteln, ist gut belegt. Zugesagt wird hier nur, Erkenntnisse aus einem Modellprojekt zu nutzen, kein Ausbau; wie viele Wohnungen entstehen, bleibt offen.",
+          "zitat": "Wir wollen: […] Die Rostocker Erkenntnisse aus dem Modellprojekt „Housing First“ nutzen und engagiert gegen Wohnungs- und Obdachlosigkeit angehen.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=11",
+          "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6581117/",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12533,
+          "instrument": 12440,
+          "beschreibung": "Entlassungsvorbereitung, Wohnraumsicherung und Übergangsmanagement für Haftentlassene ausbauen.",
+          "ursachen_ids": [5605],
+          "zitat": "Wir wollen: […] Entlassungsvorbereitung, Wohnraumsicherung und Übergangsmanagement ausbauen, um Rückfallrisiken zu verringern.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12534,
+          "instrument": 12438,
+          "beschreibung": "Mehr Plätze in Frauenhäusern und barrierefreie Schutzorte ausbauen.",
+          "ursachen_ids": [5605],
+          "zitat": "Wir wollen: […] Mehr Plätze in Frauenhäusern schaffen und barrierefreie Schutzorte ausbauen.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12535,
+          "instrument": 12441,
+          "beschreibung": "Professionelles Übergangsmanagement für Haftentlassene, um den Wiedereinstieg zu erleichtern",
+          "ursachen_ids": [5605],
+          "zitat": "Wir wollen: […] ein professionelles Übergangsmanagement für Haftentlassene, um den Wiedereinstieg in die Gesellschaft zu erleichtern",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=140",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12536,
+          "instrument": 12432,
+          "beschreibung": "Unterstützung der Kommunen bei der Unterbringung wohnungsloser Menschen",
+          "ursachen_ids": [5606],
+          "zitat": "Wir wollen: […] Kommunen bei der Unterbringung wohnungsloser Menschen angemessen unterstützen",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=83",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [5601, 5602, 5603, 5604, 5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12537,
+          "instrument": 12449,
+          "beschreibung": "Bürgergeld durch eine Arbeitslosenversicherung mit 60 % des letzten Nettogehalts für langjährig Versicherte ersetzen",
+          "ursachen_ids": [5601],
+          "zitat": "Das Bürgergeld wollen wir durch eine leistungsstarke und leistungsgerechte Arbeitslosenversicherung und eine faire Grundsicherung ersetzen. […] Um das Abrutschen in die Grundsicherung zu verhindern, sollen langjährig Versicherte so lange 60 Prozent ihres letzten Nettogehalts erhalten, bis ihnen eine zumutbare Beschäftigung angeboten wird oder sie eigenständig eine gefunden haben.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12538,
+          "instrument": 12450,
+          "beschreibung": "Zugang zur Arbeitslosenversicherung für Selbstständige öffnen",
+          "ursachen_ids": [5601],
+          "zitat": "Für Selbstständige möchten wir den Zugang zur Arbeitslosenversicherung öffnen",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12539,
+          "instrument": 12446,
+          "beschreibung": "Flächendeckender Zugang zu sozialer Schuldnerberatung mit Entschuldungskonzepten",
+          "ursachen_ids": [5601],
+          "zitat": "Zudem braucht es flächendeckenden Zugang zu sozialen Schuldnerberatungsangeboten, die zwischen Gläubigern und Schuldnern vermitteln und bei der Erarbeitung realistischer Entschuldungskonzepte helfen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12540,
+          "instrument": 12448,
+          "beschreibung": "Gesetzliches Verbot von Strom- und Gassperren",
+          "ursachen_ids": [5602],
+          "zitat": "Immer mehr Bürgern fällt es schwer, ihre Strom- und Gasrechnung zu bezahlen. Damit niemand im Winter im Dunkeln sitzen oder frieren muss, wollen wir ein gesetzliches Verbot von Strom- und Gassperren einführen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12541,
+          "instrument": 12439,
+          "beschreibung": "Ausbau der Frauenhausplätze und Schutzwohnungen",
+          "ursachen_ids": [5605],
+          "zitat": "Bundesweit fehlen über 12.000 Frauenhausplätze. Wir setzen uns das Ziel, die Gewaltschutz- und Hilfesysteme auszubauen, und die Zahl an Schutzwohnungen und Frauenhausplätzen signifikant zu erhöhen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=33",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12542,
+          "instrument": 12429,
+          "beschreibung": "Housing First als verstetigte, flächendeckende Regelmaßnahme verbindlich verankern, mit Belegungsrechten.",
+          "ursachen_ids": [5606],
+          "zitat": "Wir wollen „Housing First“ als verstetigte und flächendeckende Regelmaßnahme in Berlin verbindlich verankern. Die öffentliche Hand muss dazu alle Instrumente nutzen: Leerstand erfassen und beheben, Zweckentfremdung verhindern, Mietwucher bekämpfen und Belegungsrechte ausweiten.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12543,
+          "instrument": 12432,
+          "beschreibung": "Not- und Übergangsunterkünfte mit menschenwürdigen Standards ausbauen.",
+          "ursachen_ids": [5606],
+          "zitat": "Wir setzen auf […] den Ausbau von Not- und Übergangsunterkünften mit menschenwürdigen Standards.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=11",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 12544,
+          "instrument": 12443,
+          "beschreibung": "Frühzeitige Prävention bei Mietrückständen und Wohnungsverlust.",
+          "ursachen_ids": [5605],
+          "zitat": "Wir setzen auf frühzeitige Prävention bei Mietrückständen und Wohnungsverlust, auf […]",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=11",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12545,
+          "instrument": 12438,
+          "beschreibung": "Frauenhausplätze und Schutzwohnungen ausbauen, besonders im ländlichen Raum.",
+          "ursachen_ids": [5605],
+          "zitat": "Ausbau von Frauenhausplätzen und Schutzwohnungen in ganz Mecklenburg-Vorpommern, insbesondere im ländlichen Raum.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=72",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [5605, 5606],
+      "massnahmen": [
+        {
+          "id": 12546,
+          "instrument": 12438,
+          "beschreibung": "Frauenhäuser und Schutzwohnungen dauerhaft und auskömmlich finanzieren.",
+          "ursachen_ids": [5605],
+          "zitat": "Frauenhäuser, Beratungsstellen und Schutzwohnungen benötigen eine dauerhafte und auskömmliche Finanzierung.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=37",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

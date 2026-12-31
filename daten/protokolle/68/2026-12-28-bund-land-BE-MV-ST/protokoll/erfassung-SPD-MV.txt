@@ -1,0 +1,71 @@
+{
+  "partei_id": 12,
+  "land": "MV",
+  "massnahmen": [
+    {
+      "beschreibung": "Kommunen erhalten die nötigen Mittel, wenn Bund oder Land ihnen zusätzliche Aufgaben übertragen",
+      "ursachen_ids": [6802],
+      "zitat": "Der Grundsatz „Wer bestellt, bezahlt“ bleibt Leitlinie: Wenn Bund oder Land Kommunen zusätzliche Aufgaben übertragen, müssen sie die dafür die nötigen Mittel bereitstellen.",
+      "seite": 51
+    },
+    {
+      "beschreibung": "Unterstützung der Kommunen bei Entschuldung und Konsolidierung fortsetzen",
+      "ursachen_ids": [6802],
+      "zitat": "Eine Überprüfung der kommunalen Aufgabenverteilung gehört ebenso zur sozialdemokratischen DNA kommunaler Politik wie die Fortsetzung der Unterstützung bei Entschuldung und Konsolidierung.",
+      "seite": 51
+    },
+    {
+      "beschreibung": "Schlanke Förderrichtlinien, damit auch finanzschwache Kommunen Mittel umsetzen können",
+      "ursachen_ids": [],
+      "ursachen_offen": [6802],
+      "zitat": "Wir wollen die Umsetzung mit möglichst schlanken Förderrichtlinien verknüpfen und damit insbesondere auch finanzschwachen Kommunen die Umsetzung und den Mitteleinsatz ermöglichen.",
+      "seite": 62
+    },
+    {
+      "beschreibung": "Digitale Bauanträge im ganzen Land einführen",
+      "ursachen_ids": [],
+      "ursachen_offen": [6806],
+      "zitat": "Wir streben ein schnellstmögliches Ausrollen digitaler Bauanträge im ganzen Land an.",
+      "seite": 14
+    },
+    {
+      "beschreibung": "Landesbauordnung vereinfacht: mehr Bauvorhaben genehmigungsfrei oder im vereinfachten Verfahren",
+      "ursachen_ids": [6807],
+      "buendel": "Ausnahmen von der Genehmigungspflicht",
+      "zitat": "Wir haben außerdem zum Kosten- und Bürokratieabbau die Landesbauordnung umfassend überarbeitet, um das Schaffen von Wohnraum günstiger und schneller zu ermöglichen und die Verfahren zu vereinfachen, vor allem viel mehr Bauprojekte genehmigungsfrei oder im vereinfachten Baugenehmigungsverfahren zuzulassen.",
+      "seite": 54
+    },
+    {
+      "beschreibung": "Land unterstützt Kommunen bei der Nutzung des Bau-Turbos des Bundes für weniger Bürokratie beim Wohnungsbau",
+      "ursachen_ids": [6807],
+      "zitat": "Das Land unterstützt Kommunen bei der Nutzung des Bau - Turbo des Bundes, um mit wesentlich weniger […] bürokratischem Aufwand Wohnraumschaffung in Städten, Gemeinden und im ländlichen Raum zu ermöglichen.",
+      "seite": 53
+    },
+    {
+      "beschreibung": "Wirtschaftsbezogene Genehmigungen beschleunigen: klare Zuständigkeiten, verbindliche Zeitpläne, weniger Doppelprüfungen",
+      "ursachen_ids": [],
+      "ursachen_offen": [6807],
+      "zitat": "Wirtschaftsbezogene Planungs - und Genehmigungsprozesse werden wir deshalb auch mit Hilfe der Digitalisierung deutlich beschleunigen. Dem dienen klare Zuständigkeiten, verbindliche Zeitpläne, Vermeidung von Doppelprüfungen, standardisierte Unterlagen und transparente Verfahrensstände.",
+      "seite": 14
+    }
+  ],
+  "neue_buendel": [
+    { "ursache": 6807, "name": "Vereinfachte Genehmigungsverfahren (Bau-Turbo)", "seite": 53 }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 6801,
+      "seiten": [51, 62, 63],
+      "grund": "Kein Text zur Grundsteuer (Grundsteuerwerte, Messzahlen, Bewertungsmodell, Hebesätze oder Umlage). Kommunalkapitel (S. 51–53) und Finanzkapitel (S. 62–63) gelesen; dort nur Vermögensteuer, Investitionen und Konnexität."
+    }
+  ]
+}
+
+Protokoll (Thema 68, SPD MV, Regierungsprogramm 2026–2031):
+- Gelesen: vollständig S. 2–75 (Wirtschaft S. 7–23, Finanzen S. 62–63, Kommunen S. 50–53, Wohnen und Bauen S. 53–56, Verwaltung und Digitales S. 56–58, Gesundheit und Soziales S. 27–36); S. 76–95 per Suche (Begriffe Grundsteuer, Hebesatz, Genehmigung, Bauamt, Bauordnung, Verwaltung, Kommunen). Keine weiteren passenden Stellen.
+- Ursache 6801 (Grundsteuerreform): keine Maßnahme. Das Programm enthält keine Aussage zur Grundsteuer; Nicht erfasst siehe JSON.
+- Ursache 6802: aufgenommen Konnexität (S. 51) und Entschuldung (S. 51); Förderrichtlinien für finanzschwache Kommunen (S. 62) als Grenzfall offen. Nicht erfasst: Hebesätze regeln (kein Text); Ausgaben und Aufgaben begrenzen: S. 51 sichert freiwillige Aufgaben bei Haushaltskonsolidierung (Gegenteil), S. 51 und 53 nur Überprüfungen der Aufgabenverteilung (Prüfauftrag); S. 62–63 Sparkurs betrifft den Landeshaushalt. Nicht erfasst: MV-Plan 2035 mit 50.000 Euro je Gemeinde (S. 63), dort als Rückblick formuliert.
+- Ursache 6806 (Fachpersonal Bauverwaltung): keine Stelle mit Bezug zu Bauverwaltungen gefunden. Digitaler Bauantrag (S. 14) als Grenzfall offen, weil die Entlastung des Amts nicht ausdrücklich genannt ist. Rückblick zum digitalen Bauantrag (S. 55) nicht erfasst. Allgemeine Nachbesetzung im öffentlichen Dienst (S. 50) ist Zielsatz ohne konkrete Maßnahme und nicht erfasst.
+- Ursache 6807 (Vorschriften und Prozesse): Bündel „Ausnahmen von der Genehmigungspflicht“ mit Landesbauordnung (S. 54). Grenzfall: die Formulierung ist ein Rückblick („haben … überarbeitet“); aufgenommen, weil die Regelung als geltende Landespolitik beschrieben wird und das Bündel genau dieses Instrument benennt. Bau-Turbo (S. 53–54) als eigenes Instrument, neues Bündel. Wirtschaftsbezogene Genehmigungsprozesse (S. 14) als Planungsrecht offen. Prüfauftrag zur Landesbauordnung (S. 54, „prüfen … nachsteuern“) nicht erfasst. Standards (Barrierefreiheit, Brandschutz) bewusst nicht erfasst, da sie dem Gegenteil dienen.
+- Seiten ohne Text: 1, 95 (nicht betroffen).
+- Beschlussdatum: Auftrag 2026-06-13; im PDF kein abweichendes Datum gefunden.

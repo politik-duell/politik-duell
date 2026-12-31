@@ -190,6 +190,16 @@ describe('Liste ohne Parteinamen', () => {
     expect(liste.massnahmen.map((m) => m.kennung)).toEqual(fest.map((x) => x.kennung))
   })
 
+  it('tauscht Kennungen nicht, wenn zwei Maßnahmen dasselbe Zitat haben', () => {
+    const e = erfassung()
+    const erste = e.programme[0].massnahmen[0]
+    for (const n of [1, 2, 3, 4]) e.programme[0].massnahmen.push({ ...erste, beschreibung: `Weitere Zusage ${n}` })
+    const fest = kennungen(e)
+    const a = ordneKennungen(e, fest)
+    expect(a.geaendert).toEqual([])
+    expect(a.kennungen).toEqual(fest)
+  })
+
   it('vergibt beim Einfügen nur der neuen Maßnahme eine neue, fortlaufende Kennung', () => {
     const e = erfassung()
     const fest = kennungen(e)
@@ -322,6 +332,13 @@ describe('Erfassung und Bewertung prüfen', () => {
     expect(fehler).toMatch(/Wirksamkeit 3 nur mit evidenz/)
     expect(fehler).toMatch(/Wirksamkeit 3 nur mit beleg_studie_url/)
     expect(fehler).toMatch(/nicht bewertet/)
+  })
+
+  it('verlangt https bei Studienlinks', () => {
+    const e = erfassung()
+    const b = bewertung(e)
+    b.neue_instrumente[0].beleg_studie_url = 'http://example.org/studie'
+    expect(pruefeBewertung(katalog(), e, b).join('\n')).toMatch(/muss mit https/)
   })
 
   it('lehnt eine Bewertung ab, wenn sich die Blindliste danach geändert hat', () => {
@@ -496,6 +513,31 @@ describe('Nachtrag eines Lösungswegs', () => {
     // Land ohne Fund: unverändert.
     expect(neu.abdeckung[2]).toEqual((vorher as { abdeckung: unknown[] }).abdeckung[2])
     expect(vergleicheStand(k, r.katalog)).toEqual([])
+  })
+
+  it('trägt eine nachträgliche Ursache nach: durchsucht_fuer auch ohne Fund, schon erfasste Stelle zählt zusätzlich', () => {
+    const vorher = eintragen(katalog(), themaInhalt(), erfassung(), bewertung(erfassung()), '2026-10-01') as { ursachen: object[] }
+    const mit = { ...vorher, ursachen: [...vorher.ursachen, { id: 1703, beschreibung: 'Neu', quelle_url: 'https://destatis.de/c', ebene: 'land', nachtraeglich: '2026-10-05: Lücke' }] }
+    const k = katalog(mit)
+    const lf: Leitfaden = { ...leitfaden, suchbegriffe: { '1703': { 'Ferienbetreuung ausbauen': ['ferien'] } } }
+    const neu = { forderung: 'Ursache 1703', richtungen: { '1703': ['Ferienbetreuung ausbauen'] }, neue_ursachen: [1703] }
+    const e: Erfassung = {
+      thema_id: 17, suchbegriffe: lf.suchbegriffe!, nachtrag: neu,
+      programme: [
+        { partei_id: 1, land: null, massnahmen: [{ beschreibung: 'Schon erfasst', ursachen_ids: [1703], zitat: 'Wir Freie Demokraten fördern Kitaplätze.', seite: 12 }] },
+        { partei_id: 2, land: null, massnahmen: [], keine_massnahme: 'Nichts.' },
+        { partei_id: 2, land: 'ST', massnahmen: [], keine_massnahme: 'Nichts.' },
+      ],
+    }
+    expect(pruefeNachtrag(k, e, lf)).toEqual([])
+    expect(pruefeNachtrag(k, { ...e, nachtrag: { ...neu, neue_ursachen: [1701] } }, lf).join()).toMatch(/nicht als „nachtraeglich“/)
+    const b: Bewertung = { neue_instrumente: [], zuordnung: [{ kennung: kennungen(e)[0].kennung, instrument: 1, ursachen: [1703] }] }
+    const r = pruefeKatalog(PARTEIEN, [{ pfad: 'themen/17-kita.json', inhalt: eintragen(k, mit, e, b, '2026-10-05') }], { pfad: 'ids.json', inhalt: { stillgelegt: [] } })
+    expect(r.fehler).toEqual([])
+    expect(r.katalog.abdeckung.map((a) => a.durchsucht_fuer)).toEqual([[1701, 1702, 1703], [1701, 1702, 1703], [1701, 1703]])
+    const m = r.katalog.massnahmen.filter((x) => x.zitat === 'Wir Freie Demokraten fördern Kitaplätze.')
+    expect(m).toHaveLength(1)
+    expect(m[0].ursachen_ids).toEqual([1701, 1703])
   })
 })
 
@@ -703,6 +745,12 @@ describe('Leitfaden und Bündel', () => {
     const f = pruefeProgramm(k, e, p).join('\n')
     expect(f).toMatch(/Bündel „Vergütung“ schon bei Maßnahme 2/)
     expect(f).toMatch(/Bündel „Gehälter“ steht im Leitfaden nicht.*„Neue Bündel“/)
+    // Eine Lösungsrichtung als Bündel fasst verschiedene Zusagen zusammen – Fehler, keine Meldung an die Koordination.
+    p.massnahmen[p.massnahmen.length - 1].buendel = 'Fachkräfte gewinnen'
+    const e2 = { ...e, leitfaden: { ...e.leitfaden!, suchbegriffe: { '1702': { 'Fachkräfte gewinnen': ['fachkraft'] } } } }
+    const f2 = pruefeProgramm(k, e2, p).join('\n')
+    expect(f2).toMatch(/„Fachkräfte gewinnen“ ist eine Lösungsrichtung/)
+    expect(f2).not.toMatch(/„Neue Bündel“/)
     // Ungebündelt viele Maßnahmen an einer Ursache mit Bündelliste.
     const viele = { ...erfassung(), leitfaden: LEITFADEN }
     viele.programme[0].massnahmen = Array.from({ length: BUENDEL_OHNE + 1 }, (_, i) => ({ beschreibung: `Zusage ${i}`, ursachen_ids: [1702], zitat: `Zusage ${i}.`, seite: 13 }))
@@ -736,6 +784,20 @@ describe('Leitfaden und Bündel', () => {
     expect(pruefeProgramm(k, e, e.programme[0]).join()).toMatch(/Ursache doppelt/)
     expect(zitatHinweise({ beschreibung: 'x', ursachen_ids: [1701], zitat: '[…] mehr Kitaplätze schaffen.', seite: 1 })).toHaveLength(1)
     expect(zitatHinweise({ beschreibung: 'x', ursachen_ids: [1701], zitat: 'Wir schaffen mehr Kitaplätze.', seite: 1 })).toEqual([])
+  })
+
+  it('interne Notizen in der Beschreibung sind Fehler, gewöhnliche Klammern nicht', () => {
+    const k = katalog()
+    const e = erfassung()
+    const mit = (beschreibung: string) => {
+      const p = e.programme.find((x) => x.massnahmen.length)!
+      return pruefeProgramm(k, e, { ...p, massnahmen: [{ ...p.massnahmen[0], beschreibung }] }).join()
+    }
+    expect(mit('Mehr Busse einsetzen (Grenzfall: Zuordnung offen)')).toMatch(/interne Notiz/)
+    expect(mit('Mehr Busse einsetzen (Grenzfall, kein Bahnbezug).')).toMatch(/interne Notiz/)
+    expect(mit('Mehr Busse einsetzen (allgemein, ohne Bezug zur Schule).')).toMatch(/interne Notiz/)
+    expect(mit('Mehr Busse einsetzen (Zuordnung offen).')).toMatch(/interne Notiz/)
+    expect(mit('Mehr Busse einsetzen (Deutschlandtakt)')).not.toMatch(/interne Notiz/)
   })
 })
 

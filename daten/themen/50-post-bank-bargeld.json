@@ -1,0 +1,317 @@
+{
+  "id": 50,
+  "name": "Post, Bankfiliale und Bargeld",
+  "beschreibung": "Briefe und Pakete kommen spät oder gar nicht an, Filialen und Geldautomaten verschwinden, und nicht überall kann man bar bezahlen.",
+  "ziel": "Menschen bekommen Briefe und Pakete zuverlässig und zügig, erreichen Post, Bank und Bargeld mit vertretbarem Aufwand und können bar bezahlen, wenn sie das möchten.",
+  "schlagwoerter": ["post", "paket", "brief", "zustellung", "postfiliale", "bank", "bankfiliale", "sparkasse", "geldautomat", "bargeld", "nur kartenzahlung"],
+  "ursachen": [
+    {
+      "id": 5001,
+      "beschreibung": "In der Zustellung passen Personal und Menge oft nicht zusammen: Leute fehlen oder wechseln häufig, wachsende Paketmengen und Wettbewerb erhöhen den Druck auf die Beschäftigten.",
+      "alltag": "Briefe oder Pakete kommen spät oder gar nicht, weil in der Zustellung Leute fehlen, oft wechseln und unter hohem Druck arbeiten",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Vportal/Post/AufgabenMassnahmen/start.html",
+      "ebene": "bund",
+      "schlagwoerter": ["paket kommt nicht an", "zustellung faellt aus", "keine post", "zusteller", "personalmangel", "paketbote"]
+    },
+    {
+      "id": 5002,
+      "beschreibung": "Weil immer weniger Briefe verschickt werden und jeder einzelne mehr kostet, erlaubt das Gesetz seit 2025 längere Laufzeiten: Die meisten dürfen bis zum dritten Werktag unterwegs sein.",
+      "alltag": "Weil immer weniger Briefe verschickt werden, darf die Post sich laut Gesetz mehr Zeit lassen, und mein Brief ist tagelang unterwegs",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Post/Qualitaetsmonitoring/artikel.html",
+      "ebene": "bund",
+      "schlagwoerter": ["brief dauert lange", "post langsam", "brief eine woche", "brieflaufzeit", "porto"]
+    },
+    {
+      "id": 5003,
+      "beschreibung": "Die gesetzliche Mindestversorgung mit Postfilialen wird nicht überall eingehalten: 2026 gibt es vorgeschriebene Standorte ohne Filiale oder zugelassene Station, viele nur vorübergehend.",
+      "alltag": "Bei uns fehlt die Postfiliale, obwohl es nach dem Gesetz eine geben müsste",
+      "gilt_fuer": "Postfilialen an gesetzlich vorgeschriebenen Standorten, nicht Bankfilialen",
+      "quelle_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Post/Qualitaetsmonitoring/artikel.html",
+      "ebene": "bund",
+      "schlagwoerter": ["postfiliale geschlossen", "keine post im ort", "postamt", "poststelle"]
+    },
+    {
+      "id": 5004,
+      "beschreibung": "Banken und Sparkassen schließen Filialen, weil mehr online erledigt wird, Kunden sich anders verhalten und der Kostendruck hoch ist. 2025 sank die Zahl der Zweigstellen um 6 Prozent.",
+      "alltag": "Meine Bankfiliale hat geschlossen, weil viele online erledigen und sich der Standort für die Bank nicht mehr rechnet",
+      "quelle_url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bankstellenentwicklung-im-jahr-2025-951792",
+      "ebene": "bund",
+      "schlagwoerter": ["bankfiliale geschlossen", "sparkasse macht zu", "kein bankschalter", "nur noch online banking"]
+    },
+    {
+      "id": 5005,
+      "beschreibung": "Geldautomaten werden gesprengt. Nach Einschätzung der Bundesbank (2025) dürfte das dazu beigetragen haben, dass es weniger Automaten gibt.",
+      "alltag": "Bei uns verschwinden Geldautomaten auch deshalb, weil sie immer wieder gesprengt werden",
+      "quelle_url": "https://www.bundesbank.de/de/aufgaben/themen/zugang-zu-bargeld-in-deutschland-weiterhin-gewaehrleistet-953912",
+      "ebene": "bund",
+      "schlagwoerter": ["geldautomat gesprengt", "automat weg", "sprengung"]
+    },
+    {
+      "id": 5006,
+      "beschreibung": "Bargeld wird nicht überall angenommen: Händler dürfen die Zahlung mit Scheinen und Münzen vorab ausschließen, und 2025 war manche Behördenleistung in Testkäufen nicht bar zu bezahlen.",
+      "alltag": "Ich will bar bezahlen, aber im Laden oder Amt heißt es nur Karte, weil Bargeld nicht überall angenommen werden muss oder wird",
+      "quelle_url": "https://www.bundesbank.de/dynamic/action/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zum-bargeld/859222/haeufig-gestellte-fragen-zum-bargeld",
+      "ebene": "bund",
+      "schlagwoerter": ["nur kartenzahlung", "bar bezahlen nicht moeglich", "bargeld abgelehnt", "kein bargeld"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-27",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 11768,
+      "name": "Öffentliche Stellen zur Annahme von Bargeld verpflichten (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Schließt Lücken bei Behörden, wo Barzahlung teils nicht möglich ist; für Läden ändert sich kaum etwas. Dänemarks Notenbank erwartet von einer Annahmepflicht mehr Barzahlung, gemessen ist das nicht. EU-Recht und Zuständigkeit der Länder setzen Grenzen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/analysis/2023/the-role-of-cash-in-a-society-with-low-usage-of-cash",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11769,
+      "name": "Allgemeines Eintreten für den Erhalt des Bargelds ohne konkrete Regelung (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Stützt die Wahlfreiheit beim Bezahlen, nennt aber keine Pflicht zur Annahme und kein anderes Mittel. Eine Wirkung auf Läden oder Behörden, die Bargeld ablehnen, ist daher kaum absehbar.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11770,
+      "name": "Digitalen Euro nur als Ergänzung zum Bargeld einführen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "begruendung": "Die Zusage, Bargeld nicht zu ersetzen, schützt es am Rand, verpflichtet aber niemanden zur Annahme. Eine EZB-Auswertung sieht Bargeld als engsten Ersatz, misst eine Verdrängung aber nicht. Entschieden wird auf EU-Ebene.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.ecb.europa.eu/press/research-publications/resbull/2025/html/ecb.rb251219~ecc26e145b.en.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11771,
+      "name": "Drei-Säulen-System und eigene Sicherungsverbünde der Banken erhalten (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "begruendung": "Kann regional verankerte Institute stützen, sichert aber keine Filiale: Auch Sparkassen und Genossenschaftsbanken bauen Zweigstellen ab. Ein Effekt auf das Filialnetz ist kaum untersucht. Die Regeln werden überwiegend in der EU entschieden.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [5001, 5002, 5003, 5004, 5005, 5006],
+      "massnahmen": [
+        {
+          "id": 11772,
+          "instrument": 11771,
+          "beschreibung": "Belastung der Banken bei Regulierungsänderungen begrenzen, Wettbewerbsfähigkeit sichern und das Drei-Säulen-System erhalten",
+          "ursachen_ids": [5004],
+          "zitat": "Belastung der deutschen Banken verhindern. Bei allen Änderungen auf nationaler und europäischer Ebene achten wir darauf, dass Kreditinstitute nicht über Gebühr belastet werden und international wettbewerbsfähig bleiben. Vor allem müssen die Besonderheiten unseres bewährten Drei-Säulen-Systems aus Privatbanken, öffentlich-rechtlichen Banken und Genossenschaftsbanken erhalten bleiben.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11773,
+          "instrument": 11769,
+          "beschreibung": "Erhalt des Bargelds unterstützen, damit jeder selbst entscheiden kann, wie er im Alltag bezahlt",
+          "ursachen_ids": [5006],
+          "zitat": "Vielfalt der Zahlungsmethoden erhalten. Wir möchten, dass jeder selbst entscheiden kann, wie er bei Geschäften des Alltags bezahlt. Wir setzen uns für den Erhalt des Bargelds ein.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [5001, 5002, 5003, 5004, 5005, 5006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel „Staat, der besser funktioniert“ (S. 37–39) und „Starke Kommunen … Daseinsvorsorge vor Ort“ (S. 52–53) gelesen; nichts zu Briefzustellung, Postfilialen, Bankfilialen, Geldautomaten oder Bargeldannahme.",
+        "stand": "2026-12-28",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [5001, 5002, 5003, 5004, 5005, 5006],
+      "massnahmen": [
+        {
+          "id": 11774,
+          "beschreibung": "Kleine Banken und Finanzmarktakteure von kleinteiliger Bürokratie entlasten.",
+          "ursachen_ids": [5004],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann Kostendruck kleiner Institute etwas senken, verpflichtet aber nicht zu Filialen. Eine Studie mit deutschen Bankdaten findet keinen größenabhängigen Kosteneffekt der Regulierung. Viele Vorgaben stammen aus EU-Recht, national bleibt Spielraum.",
+          "zitat": "Gerade kleine Banken und Finanzmarktakteure wollen wir von unnötig kleinteiliger Bürokratie entlasten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=21",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.888698.de/publikationen/vierteljahrshefte/2023_03_6/proportionalitaet_in_der_bankenregulierung__brauchen_wir_eine_small_banking_box__eine_empirische_analyse.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [5001, 5002, 5003, 5004, 5005, 5006],
+      "massnahmen": [
+        {
+          "id": 11775,
+          "instrument": 11769,
+          "beschreibung": "Erhalt des Bargelds, breite Akzeptanz von Kartenzahlungen neben dem Bargeld",
+          "ursachen_ids": [5006],
+          "zitat": "Wir Freie Demokraten stehen für den Erhalt des Bargelds. Wir befürworten, wenn es neben dem Bargeld eine breite Akzeptanz von Kartenzahlungen gibt.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11776,
+          "instrument": 11770,
+          "beschreibung": "Digitaler Euro nur als Ergänzung zum Bargeld, ohne Nutzungszwang",
+          "ursachen_ids": [5006],
+          "zitat": "Ein das Bargeld ergänzender digitaler Euro muss die Privatsphäre der Nutzer respektieren und sowohl online als auch offline nutzbar sein. Es darf keinen Zwang zur Nutzung des digitalen Euro geben",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [5001, 5002, 5003, 5004, 5005, 5006],
+      "massnahmen": [
+        {
+          "id": 11777,
+          "beschreibung": "Bargeld als unbeschränktes gesetzliches Zahlungsmittel im Grundgesetz verankern",
+          "ursachen_ids": [5006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Stärkt Bargeld symbolisch und gegenüber dem Staat; gesetzliches Zahlungsmittel ist es nach EU-Recht schon seit 2002, Läden könnten es weiter vorab ausschließen. Nötig ist eine Grundgesetzänderung, für Währungsfragen ist die EU zuständig.",
+          "zitat": "Die AfD fordert, den dauerhaften Erhalt des Bargeldes als uneingeschränktes gesetzliches Zahlungsmittel und dessen Nutzung als wichtiges bürgerliches Freiheitsrecht im Grundgesetz zu verankern.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=68",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11778,
+          "instrument": 11768,
+          "beschreibung": "Staatliche Stellen müssen Bargeld weiterhin annehmen",
+          "ursachen_ids": [5006],
+          "zitat": "Staatliche Stellen dürfen die Annahmepflicht von Bargeld nicht abbedingen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=68",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11779,
+          "beschreibung": "Gegen einen von der EZB herausgegebenen Digitalen Euro, der Bargeld verdrängen könnte",
+          "ursachen_ids": [5006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Könnte einer Verdrängung des Bargelds vorbeugen; ob ein digitaler Euro sie auslöst, ist nicht geklärt. Dass Läden oder Behörden Bargeld heute ablehnen, ändert sich nicht. Deutschland kann darüber nicht allein entscheiden.",
+          "zitat": "Die AfD spricht sich gegen eine von der EZB herausgegebene digitale Währung aus, die ein Einfallstor für die schleichende Abschaffung des Bargeldes wäre.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=69",
+          "beleg_studie_url": "https://www.ecb.europa.eu/press/research-publications/resbull/2025/html/ecb.rb251219~ecc26e145b.en.html",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11780,
+          "instrument": 11771,
+          "beschreibung": "Regional verankerte Sparkassen und Genossenschaftsbanken durch begrenzte Haftung und eigene Sicherungsverbünde erhalten",
+          "ursachen_ids": [5004],
+          "zitat": "Die AfD verlangt, dass deutsche Banken Haftungen auf die nationale Ebene begrenzen und auch weiterhin eigene bankengruppenspezifische Instituts-, Haftungs- und Einlagensicherungs-Verbundlösungen unterhalten können, wie die ausschließlich regional tätigen und örtlich verankerten Sparkassen und Genossenschaftsbanken.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=66",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [5001, 5002, 5003, 5004, 5005, 5006],
+      "massnahmen": [
+        {
+          "id": 11781,
+          "beschreibung": "Soziale Zentren in allen Gemeinden mit Bank- und Postdienstleistungen sowie Internetzugang",
+          "ursachen_ids": [5003, 5004],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bringt Post- und Bankdienste gebündelt in die Orte. Britische Banking Hubs ersetzen Filialen teilweise, haben aber Lücken bei Angebot und Abdeckung. Zentren in allen Gemeinden brauchen viel Geld und Personal, die Finanzierung ist offen.",
+          "zitat": "Wir wollen soziale Zentren in allen Gemeinden schaffen, die Unterstützung und Services wie Bank- und Postdienstleitungen sowie Internetzugang bieten",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=46",
+          "beleg_studie_url": "https://www.which.co.uk/news/article/could-community-hubs-replace-bank-branches-a0AIJ0L5YdWn",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11782,
+          "instrument": 11770,
+          "beschreibung": "Einführung eines digitalen Euro, der Bargeld nicht ersetzen soll",
+          "ursachen_ids": [5006],
+          "zitat": "Die Linke befürwortet die Einführung des digitalen Euro durch die EZB. […] Er soll Bargeld nicht ersetzen, sondern als weitere bequeme Form des Zentralbankgelds ergänzen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [5001, 5002, 5003, 5004, 5005, 5006],
+      "massnahmen": [
+        {
+          "id": 11783,
+          "instrument": 11768,
+          "beschreibung": "Ein Gesetz soll Behörden und öffentlich beauftragte Dienstleister verpflichten, Bargeld diskriminierungsfrei anzunehmen.",
+          "ursachen_ids": [5006],
+          "zitat": "Als einen ersten Schritt zur Bewahrung des Bargelds drängen wir auf ein Gesetz, das alle deutschen Ämter und Behörden verpflichtet, diskriminierungsfrei Bargeld anzunehmen. Dasselbe soll für alle Unternehmen gelten, die in öffentlichem Auftrag Dienstleistungen erbringen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11784,
+          "beschreibung": "Das Bargeld soll erhalten und Einschränkungen seiner Nutzung sollen zurückgenommen werden.",
+          "ursachen_ids": [5006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Erleichtert Barzahlung dort, wo sie rechtlich begrenzt ist, etwa bei hohen Beträgen. Dass Läden oder Behörden Bargeld im Alltag ablehnen, bleibt unberührt. Die EU-weite Obergrenze ab 2027 kann Deutschland nicht allein aufheben.",
+          "zitat": "Wir wollen das Bargeld erhalten und Einschränkungen seiner Nutzung zurücknehmen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=44",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

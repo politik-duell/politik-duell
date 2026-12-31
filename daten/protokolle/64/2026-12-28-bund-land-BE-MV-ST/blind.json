@@ -1,0 +1,1651 @@
+{
+  "pruefsumme": "6272fb2023011b9570e1932b1d3d5dc454b0a5b6388cb3b0758d32d896af206c",
+  "thema": {
+    "id": 64,
+    "name": "Verkehr und Parken vor Ort",
+    "ziel": "Menschen kommen vor Ort sicher und ungehindert voran, auch zu Fuß und als Kind, und können ein benötigtes Fahrzeug zu tragbaren Kosten nutzen und abstellen."
+  },
+  "ursachen": [
+    {
+      "id": 6401,
+      "beschreibung": "Immer mehr Autos brauchen Abstellplatz: 2026 kamen 593 Pkw auf 1.000 Einwohner, so viele wie nie. Der Platz in den Straßen wird knapp.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6402,
+      "beschreibung": "In manchen dicht bebauten Altbauvierteln kommen auf eine Straßenlänge für vier parkende Autos 30 bis 40 Wohnungen (Difu, 2020).",
+      "ebene": "land"
+    },
+    {
+      "id": 6403,
+      "beschreibung": "Anwohnerparken ist oft sehr billig. Der Preis steuert dann nicht, wer den knappen Platz belegt, und günstiges Parken erhöht laut Forschung den Autobesitz.",
+      "ebene": "land"
+    },
+    {
+      "id": 6404,
+      "beschreibung": "Seit 2020 gilt der Höchstbetrag von 30,70 Euro im Jahr nicht mehr. Länder und Städte legen die Gebühr fest; 360 Euro hielt das Bundesverwaltungsgericht 2023 der Höhe nach für zulässig.",
+      "ebene": "land"
+    },
+    {
+      "id": 6405,
+      "beschreibung": "Viele fahren schneller als erlaubt: Bei Messungen der Unfallforschung der Versicherer (bis 2017) fuhr in Hamburg bei Tempo 50 fast jeder Fünfte (18 Prozent) über 55 km/h.",
+      "ebene": "land"
+    },
+    {
+      "id": 6406,
+      "beschreibung": "Tempo 30 darf innerorts oft nur bei besonderer Gefahr oder in gesetzlich genannten Fällen angeordnet werden, etwa vor Schulen. Gemeinden können es nicht frei festlegen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6407,
+      "beschreibung": "Für E-Roller fehlen klare Regeln und Sammelplätze, sie stehen oft im Weg. Etwa jede sechste Person zu Fuß ist schon über einen gestolpert oder gefallen (Difu, 2022).",
+      "ebene": "land"
+    },
+    {
+      "id": 6408,
+      "beschreibung": "Ältere Diesel stoßen auf der Straße viel mehr Stickoxid aus als erlaubt, Euro 5 etwa fünfmal so viel. Deshalb gibt es dort, wo die Luft Grenzwerte riss, teils Fahrverbote.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6401
+      ],
+      "text": "Zu 1 gehört, was Zahl oder Größe der Autos am Ort verändert: Alternativen zum Zweitwagen, Carsharing, Regeln zu Fahrzeuggröße. Nicht dazu: allgemeiner Ausbau von Bus und Bahn ohne Bezug zu Autobesitz oder Parken (nur als ursachen_offen), Spritpreise."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6402
+      ],
+      "text": "Zu 2 gehört das Angebot an Abstellplätzen: Stellplatzpflicht (Beibehalten oder Abschaffen), Quartiersgaragen, Mehrfachnutzung, Erhalt oder Wegfall von Straßenparkplätzen. Nicht dazu: Preise (3, 4)."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6403,
+        6404
+      ],
+      "text": "Gebühren: Wer höhere Preise oder Bewirtschaftung zur Lenkung will, zählt zu 3. Wer Gebühren deckeln, senken, staffeln oder kostenlos parken lassen will, zählt zu 4. Kostenloses Parken für Kunden in Innenstädten ohne Bezug zum Anwohnerausweis: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6405,
+        6406
+      ],
+      "text": "Zu 5 gehören Kontrolle, Bußgelder, bauliche Verkehrsberuhigung. Zu 6 gehören Regeln, wer wo welches Tempo anordnen darf, auch Regeltempo 30 oder 50 innerorts. Tempolimit auf Autobahnen gehört zu keiner. Tempo 30 nur wegen Lärm oder Klima: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6407
+      ],
+      "text": "Zu 7 gehören Abstellregeln, Abstellflächen, Vorgaben für Verleiher, Bußgelder und Lockerungen für E-Roller. Nicht dazu: Helm- oder Alterspflicht, Unfälle, allgemeines Falschparken von Autos (nur als ursachen_offen)."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6408
+      ],
+      "text": "Zu 8 gehören Fahrverbote, Umweltzonen, Nachrüstung, Herstellerhaftung, Abgasprüfung und Luftgrenzwerte für Stickoxid. Nicht dazu: Verbrenner-Aus bei Neuwagen, CO2-Preis, Kaufprämien. Allgemeine Luftreinhaltung ohne Bezug zu Diesel: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Sichere Fahrradabstellplätze flächendeckend bauen; Förderprogramm für Radstationen und Fahrradparkhäuser an Bahnhöfen.",
+      "zitat": "Wir setzen uns dafür ein, flächendeckend sichere Fahrradabstellplätze zu bauen und ein Förderprogramm für die Errichtung von Radstationen und Fahrradparkhäusern an Bahnhöfen ins Leben zu rufen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "ed2da20c4deac188"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Initiativen für Verkehrsberuhigung in Kiezen unterstützen und auf Navigationsanbieter einwirken, um Durchgangsverkehr zu vermeiden.",
+      "zitat": "Wir unterstützen Initiativen der Anwohner*innen und wirken auf Navigationsanbieter ein, um Durchgangsverkehr zu vermeiden.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "6ceb33d65ce37233"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Gehwege von parkenden Autos und E-Scootern freihalten; Verstöße konsequent ahnden.",
+      "zitat": "Gehwege dürfen nicht durch parkende Autos, E-Scooter oder andere Hindernisse blockiert werden. Wir setzen auf konsequente Ahndung von Verstößen.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "f81ba34af1e7efde"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "bund",
+      "beschreibung": "Flexible Nutzung von Seitenstreifen und digitale Echtzeiterfassung von Parkplätzen als Bausteine eines KI-gestützten Verkehrsmanagements.",
+      "zitat": "Ein KI-gestütztes Verkehrsmanagement soll Verkehrsströme intelligent steuern und die Infrastrukturnutzung optimieren. Die flexible Nutzung von Seitenstreifen und digitale Echtzeiterfassung von Parkplätzen sind dabei wichtige Bausteine.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "b6bba4979f147403"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Autofreie Innenstädte, mit Ausnahmen für besondere Bedarfe und den Lieferverkehr.",
+      "zitat": "Wir setzen uns für autofreie Innenstädte ein – selbstverständlich mit Ausnahmen für Menschen mit besonderen Bedarfen oder für den Lieferverkehr",
+      "ursachen_ids": [
+        6401
+      ],
+      "pruefsumme": "cedc9d639bb1aa5d"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Tempo 30 auf [Land] Straßen umsetzen (Bundesinitiative für Tempo 30 als Regelgeschwindigkeit)",
+      "zitat": "Wir setzen uns im Bund für Tempo 30 als innerörtliche Regelgeschwindigkeit ein und nutzen unabhängig davon alle Möglichkeiten, um Tempo 30 auch auf [Land] Straßen umzusetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "5a2d92ea58375716"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Niedrigere Preise bei Bus und Bahn und dauerhafter Erhalt des Deutschlandtickets.",
+      "zitat": "Wir setzen uns für niedrigere Preise bei Bus und Bahn und für den dauerhaften Erhalt des Deutschland-Tickets zum bezahlbaren Preis ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "f49d71bbde2f2300"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Kreuzungen entschärfen und Querungen sichern, besonders für Kinder und ältere Menschen",
+      "zitat": "Wir entschärfen Kreuzungen, sichern Querungen und verbessern Wegweisungen – besonders wichtig für Kinder sowie Seniorinnen und Senioren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "f7ca38eb50e6256f"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "In Stellplatzsatzungen geeignete Plätze für Lastenräder vorsehen.",
+      "zitat": "Wir wollen […] für Lastenräder ein Förderprogramm einführen und in Stellplatzsatzungen geeignete Plätze für sie vorsehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "c37c1851f9f5e99d"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Viele neue Schulzonen ohne Durchgangsverkehr in allen Bezirken einrichten, mit verbindlichem Leitfaden.",
+      "zitat": "Für mehr Schulwegsicherheit sorgen wir in allen Bezirken durch viele neue Schulzonen ohne Durchgangsverkehr nach Pariser Vorbild.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "a0c098cba87a3894"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Lärmaktionsplan mit mehr Tempo 30 und weiteren Maßnahmen gegen Straßenlärm umsetzen.",
+      "zitat": "Dafür setzen wir den Lärmaktionsplan mit mehr Tempo 30 und weiteren Maßnahmen gegen Straßen- und Schienenlärm um.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "41207e23659ae49e"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "bund",
+      "beschreibung": "Den motorisierten Individualverkehr unterstützen und fördern.",
+      "zitat": "[Partei] unterstützt und fördert den motorisierten Individualverkehr als beliebteste Möglichkeit der Fortbewegung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "265499cacd58d66b"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Ausbau der Verkehrsinfrastruktur unter der Erde, unter anderem mit unterirdischen Parkplätzen.",
+      "zitat": "Wir werden den Ausbau von Verkehrsinfrastrukturen unter der Erde vorantreiben, zum Beispiel durch neue U-Bahn-Linien und unterirdische Parkplätze.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "5ebb4ec47d53834a"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Poller und Kiezblocks sollen gestoppt und deren Finanzierung gestrichen werden",
+      "zitat": "Wir stoppen den Poller-Irrsinn und streichen die Gelder für immer mehr Poller und Kiezblocks.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "be63cdb39f16ce6c"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Landesweite Mobilitäts-App, die auch Car-, Bike- und Scooter-Sharing über alle Verkehrsmittel verbindet",
+      "zitat": "Mobility-as-a-Service wird zum Standard: Eine landesweite Mobilitäts-App mit Echtzeitdaten, Bezahlung und Check-in/out über alle Verkehrsmittel hinweg – inklusive Car-/Bike-/Scooter-Sharing und On-Demand-Verkehren über Verbundgrenzen hinaus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6407
+      ],
+      "pruefsumme": "a76a7869fca59719"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Schwerpunktkontrollen der Ordnungsämter zur ordnungsgemäßen Nutzung von E-Scootern",
+      "zitat": "Zudem soll es Schwerpunktkontrollen der Ordnungsämter geben, die die ordnungsgemäße Benutzung von E-Scootern kontrollieren.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "022cd7305e73f8ca"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Digitale Parkraumbewirtschaftung; mehr Spielraum für Parkgebühren und Anwohnerparken, kleine und klimaneutrale Fahrzeuge bevorzugt.",
+      "zitat": "Um die Parkplatznutzung effizienter zu gestalten, fordern wir eine digitale Parkraumbewirtschaftung und Flächensparsamkeit, sodass Parkplätze per App bezahlbar und reservierbar sind und wir den Spielraum für Parkgebühren sowie das Anwohnerparken erweitern, dabei aber kleine und klimaneutrale Fahrzeuge bevorzugen.",
+      "ursachen_ids": [
+        6403
+      ],
+      "ursachen_offen": [
+        6404
+      ],
+      "pruefsumme": "83aff2badcccd51f"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Parkraumüberwachung umsetzen, perspektivisch per Scan Cars",
+      "zitat": "Wir werden daher eine konsequente Parkraumüberwachung umsetzen. Die Parkraumüberwachung soll so bald wie möglich über Scan Cars erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6403
+      ],
+      "pruefsumme": "3e4ddf1dc9688aca"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Handy-Blitzer einführen, um die Handynutzung am Steuer zu ahnden",
+      "zitat": "Um die Nutzung des Handys beim Autofahren konsequenter zu ahnden, werden wir Handy-Blitzer einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "3de110a9d137c8ab"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Bahnhöfe sollen zu Mobilitätsknoten mit Park-&-Ride-Anlagen weiterentwickelt werden.",
+      "zitat": "Bahnhöfe werden zu leistungsfähigen Mobilitätsknoten weiterentwickelt – barrierefrei, sicher, mit Echtzeitinformationen, Park-&-Ride-Anlagen und guten Umsteigemöglichkeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "83f14def274aad07"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Digitale Parkausweise für Handwerk, Lieferdienste und Pflegedienste im gesamten Stadtgebiet",
+      "zitat": "Für Handwerker, Lieferdienste, Pflegedienste und weitere Dienstleister werden wir digitale Parkausweise für das gesamte Stadtgebiet schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6403
+      ],
+      "pruefsumme": "8104ddf39fac8fc5"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Parkraumbewirtschaftung soll vereinfacht, transparenter und digital werden, mit angepasster Gebührenordnung",
+      "zitat": "Die Parkraumbewirtschaftung werden wir radikal vereinfachen und transparenter machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6403,
+        6404
+      ],
+      "pruefsumme": "5738758793f87b38"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Innerorts soll Tempo 30 gelten, außer auf Hauptverkehrsachsen.",
+      "zitat": "Um Menschen und Klima zu schützen, brauchen wir endlich ein Tempolimit von 120 km/h auf Autobahnen und innerorts Tempo 30 – außer auf Hauptverkehrsachsen",
+      "ursachen_ids": [
+        6406
+      ],
+      "pruefsumme": "13f782c01dcf7d87"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Bußgeldkatalog für schwere Verkehrsverstöße auf europäisches Niveau bringen",
+      "zitat": "Den Bußgeldkatalog für schwere Verkehrsverstöße wollen wir auf europäisches Niveau bringen.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "467adfa4172fa4f1"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Anwohnerparken preisgünstig halten und Verwaltungskosten durch digitalisierte Antragsbearbeitung senken.",
+      "zitat": "Anwohnerparken muss preisgünstig bleiben: Durch digitalisierte Antragsbearbeitung müssen Verwaltungskosten gesenkt werden.",
+      "ursachen_ids": [
+        6404
+      ],
+      "pruefsumme": "7be4fd80dbb41bb1"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "[Land] stellt Bezirken einen verbindlichen Baukasten zu Verkehrsberuhigung und Verkehrssicherheit bereit",
+      "zitat": "Polizei und Feuerwehr wie Müllabfuhr müssen schnell überall hin gelangen, wohnungsnaher Einzelhandel und Supermärkte erreichbar für Kunden wie Lieferanten sein. Um das sicherzustellen, nutzen wir das neue Landesorganisationsgesetz und geben als [Land] den Bezirken einen einheitlichen und verbindlichen Baukasten von Möglichkeiten sinnvoller Verkehrsberuhigung und Verkehrssicherheit an die Hand.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "53c8fe1a74a2b268"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Straßenverkehrsrecht reformieren und Vision Zero im Recht verankern",
+      "zitat": "Für eine echte Gleichberechtigung der Verkehrsteilnehmenden werden wir das Straßenverkehrsrecht weiter reformieren und die Vision Zero fest verankern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6406
+      ],
+      "pruefsumme": "4984627ce6abc2fe"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Ausbau sicherer Fußgängerüberwege, Mittelinseln und Gehwegvorstreckungen",
+      "zitat": "Wir werden den Ausbau sicherer und gut sichtbarer Überquerungsmöglichkeiten in unserer Stadt konsequent fortsetzen. Dazu gehören Fußgängerüberwege, Mittelinseln und modulare Gehwegvorstreckungen.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "e56000bc1cf11d22"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Photovoltaik auf Parkplätzen und anderen Flächen zur Mehrfachnutzung fördern.",
+      "zitat": "Für Energieunabhängigkeit und günstigen Strom wollen wir: […] Photovoltaik auf Dächern, öffentlichen Liegenschaften und Flächen zur Mehrfachnutzung, wie beispielsweise Parkplätze, Radwege und Agri-PV, durch klare Rahmensetzung fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "11dc2e73f1499f0c"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Ausbau von Zufahrtstraßen und Parkinfrastruktur, damit touristische Ziele erreichbar bleiben.",
+      "zitat": "Wir wollen zweigleisige Bahnverbindungen aus den Metropolregionen, den Ausbau von Fährverbindungen, Zufahrtstraßen und Parkinfrastruktur sowie die Wiedererrichtung der Zecheriner Brücke.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "c82cf2589291c546"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Schwerpunktkontrollen an Kreuzungen zur Sicherung der Querungsrechte von Fußgängern und Radfahrern",
+      "zitat": "Ergänzend sollen Schwerpunktkontrollen an Kreuzungen durchgeführt werden, um die Querungsrechte von Fußgängern sowie Radfahrern gegenüber abbiegenden Fahrzeugen zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "ab1b93d74f6abd37"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "bund",
+      "beschreibung": "Das Dienstwagenprivileg für Luxusautos soll abgeschafft werden.",
+      "zitat": "Das Dienstwagenprivileg für reiche Menschen, die sich Luxusautos (ob elektrisch oder nicht) damit kaufen, schaffen wir hingegen ab",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "71e247fda07ae818"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Ausbau von Park-and-Ride-Angeboten an Bahnhöfen und wichtigen Verkehrsknoten",
+      "zitat": "Ausbau von Park-and-Ride-Angeboten an Bahnhöfen und wichtigen Verkehrsknoten.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "b0330f02753119e0"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Bußgeldstelle personell stärken und Abläufe bei Verstößen beschleunigen.",
+      "zitat": "Damit Verstöße auch wirklich geahndet werden, stärken wir die Bußgeldstelle personell und sorgen für schnellere Abläufe.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "7300fc0b924c39cd"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Sharing-Angebote auch in den Außenbezirken verfügbar machen.",
+      "zitat": "Wir stellen außerdem sicher, dass Sharing-Angebote nicht nur in der Innenstadt, sondern auch in den Außenbezirken verfügbar sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6407
+      ],
+      "pruefsumme": "76a60682abdf638c"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Park-and-Ride-Anlagen für Pendelnde mit Beleuchtung, Wetterschutz, Ladepunkten und Toiletten aufwerten.",
+      "zitat": "Für Pendler*innen werten wir Park-and-Ride-Anlagen mit Beleuchtung, Wetterschutz, Ladepunkten, Toiletten und Jelbi-Verknüpfung auf.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "7836967d4dd6261f"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Scan-Cars sollen Parkkontrollen effizienter machen",
+      "zitat": "Darüber hinaus sprechen wir uns für den Einsatz von Scan-Cars aus, um Kontrollen effizienter und weniger personalintensiv zu machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "dbaa0b4c248f36ac"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "PV-Anlagen auf öffentlichen Gebäuden und Parkplätzen fördern.",
+      "zitat": "Wir wollen die Errichtung von PV-Anlagen auf öffentlichen Gebäuden, auf Parkplätzen, […] Ställen und Werkshallen fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "6be2e358dd8369d4"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Anwohnerparken soll zu bezahlbaren Kosten erhalten bleiben",
+      "zitat": "Wir setzen uns dafür ein, dass das Anwohnerparken zu bezahlbaren und dem Verwaltungsaufwand angemessenen Kosten erhalten bleibt.",
+      "ursachen_ids": [
+        6404
+      ],
+      "pruefsumme": "a52916c06cfaa090"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Auf Bundesebene für eine Neuregelung eintreten, die die Nutzung von Blitzer-Warn-Apps ermöglicht",
+      "zitat": "Auf Bundesebene werden wir uns dafür einsetzen, die Nutzung von sogenannten Blitzer-Warn-Apps neu zu regeln und zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "6fe238a90030bc9e"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Anreize für Anbieter und Nutzende von Bike- und E-Roller-Sharing zur geordneten Abstellung im Straßenraum.",
+      "zitat": "Allerdings dürfen sie andere Verkehrsteilnehmerinnen und Verkehrsteilnehmer wie beispielsweise Fußgängerinnen und Fußgänger nicht beeinträchtigen. Daher schaffen wir Anreize für Anbieter sowie Nutzerinnen und Nutzer zur geordneten Abstellung im Straßenraum.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "7b86fbc740463487"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Anbieterneutrale Abstellflächen für Mietfahrzeuge (Sharing, E-Roller) stadtweit ausweisen",
+      "zitat": "Dazu gehört auch, stadtweit anbieterneutrale Abstellflächen für Mietfahrzeuge auszuweisen.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "239fb0c72e6a9ff6"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Vorhandene Parkplätze im öffentlichen Straßenraum sollen erhalten bleiben",
+      "zitat": "Wir wollen die Parkplätze im öffentlichen Raum [Land] erhalten.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "5d57e3a2fe32b092"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Straßenverkehrsrecht nutzen, um innerorts mehr Verkehrsberuhigung zu erreichen.",
+      "zitat": "Für den Weg zur Vision Zero werden wir: […] die neuen Möglichkeiten des Straßenverkehrsrechts konsequent nutzen, um innerorts eine verbesserte Verkehrsberuhigung zu erreichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "1030ca677dd40df9"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Parkplätze des Einzelhandels verstärkt für Kieztage nutzen",
+      "zitat": "Es sollen verstärkt Parkplätze vom Einzelhandel für die Durchführung von Kieztagen verwendet werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "58fc86e2418f8219"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "bund",
+      "beschreibung": "Integriertes und getaktetes Bahn- und ÖPNV-Konzept nach Schweizer Vorbild.",
+      "zitat": "Wir fordern ein integriertes und getaktetes Bahn- und ÖPNV-Konzept nach Schweizer Vorbild.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "0307ead470e7319d"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Mehr sichere und diebstahlhemmende Fahrradabstellplätze in der Stadt, auch an S- und U-Bahnhöfen",
+      "zitat": "Wer mit dem Fahrrad unterwegs ist, braucht gute und sichere Abstellmöglichkeiten. Deshalb werden wir sichere, alltagstaugliche und diebstahlhemmende Fahrradparkplätze in der ganzen Stadt weiter ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "4b509cd0a7079765"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "bund",
+      "beschreibung": "Öffentlichen Nahverkehr durch flexible, bedarfsgerechte Angebote ergänzen, damit weniger Haushalte auf ein eigenes Auto angewiesen sind.",
+      "zitat": "Starre Linienverkehre werden wir durch flexible, bedarfsgerechte Angebote ergänzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "1a9b9757337b5af2"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "E-Scooter und Leihräder in dicht bebauten Kiezen nur noch an festen Stationen abstellen.",
+      "zitat": "Wir beenden außerdem das E-Scooter-Chaos. Insbesondere in Kiezen, wo wenig öffentlicher Raum zur Verfügung steht, dürfen E-Scooter und Leihräder nur noch an festen Stationen abgestellt werden.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "3f3eb3cf8a906223"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Abstellen von E-Scootern und Leih-Fahrrädern nur noch an fest definierten Abstellanlagen",
+      "zitat": "Das Abstellen von Elektrokleinstfahrzeugen und Leih-Fahrrädern soll entsprechend der von uns aufgelegten Sharing-Strategie nur noch an fest definierten Abstellanlagen möglich sein.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "af0982f1f3945c84"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Tempo 30 als innerörtliche Regelgeschwindigkeit, Kommunen entscheiden über passende Ausnahmen.",
+      "zitat": "Wir stärken Sicherheit und Lebensqualität mit Tempo 30 als innerörtliche Regelgeschwindigkeit – und geben den Kommunen Entscheidungsmöglichkeit für passende Ausnahmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "16ecca8083631934"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Konsequenzen für Anbieter, wenn Leihräder und E-Scooter außerhalb der Stationen falsch abgestellt werden.",
+      "zitat": "Aber auch außerhalb dieser Bereiche werden wir dafür sorgen, dass nicht ordnungsgemäß abgestellte Leihräder und E-Scooter für die Anbieter*innen nicht ohne Konsequenzen bleiben",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "3e4f077c74f691f6"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Sondernutzungsgebühren für elektrische Mikromobilitäts-Mietfahrzeuge schrittweise erhöhen",
+      "zitat": "Die von uns eingeführten Sondernutzungsgebühren für elektrifizierte Mietfahrzeuge der Mikromobilität werden wir sukzessive und angemessen erhöhen und die Anbieter damit an den entstehenden Kosten beteiligen.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "c826c3a65c258410"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Gewerbekurzzeitparkplätze und Ladezonen für Lieferdienste und Handwerk massiv ausbauen.",
+      "zitat": "Für den Wirtschaftsverkehr bauen wir Gewerbekurzzeitparkplätze und Ladezonen massiv aus, damit Lieferdienste, Handwerker*innen und Pflegekräfte sichere Stellflächen finden.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "7bfc24270e716b11"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Ordnungsamt und Polizei personell stärken, gefährliches Verhalten im Verkehr umfassender ahnden.",
+      "zitat": "Ordnung und Sicherheit auf den Straßen setzen wir durch die personelle Stärkung von Ordnungsamt und Polizei durch, auch um der Vision Zero näherzukommen und gefährliches Verhalten im Verkehr umfassender zu ahnden.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "8d4b3f2fdd878372"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "bund",
+      "beschreibung": "Fahrverbote für Innenstädte ablehnen.",
+      "zitat": "Anti-Auto-Haltung, Fahrverbote für Innenstädte, das Umwidmen von Parkplätzen und ein generelles Tempolimit auf deutschen Autobahnen lehnen wir ab.",
+      "ursachen_ids": [
+        6408
+      ],
+      "pruefsumme": "a84a6d3dbe5a617f"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Mobilitätsstationen für den Umstieg auf Bus und Bahn schaffen, etwa mit Park and Ride und Carsharing.",
+      "zitat": "Daran arbeiten wir und vernetzen das ganze Land: […] mit Mobilitätsstationen, die einen einfachen Umstieg zwischen Bus, Bahn und weiteren Verkehrsmitteln ermöglichen, etwa durch Park and Ride, Bike and Ride und Carsharing-Angebote.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "e07943c66fc7dee2"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Autoarme Quartiere durch Begrenzung des Durchgangsverkehrs und Erleichterungen für autofreie Zonen.",
+      "zitat": "Wir fördern autoarme Quartiere durch Begrenzung des Durchgangsverkehrs sowie Erleichterungen zur Einrichtung autofreier Zonen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402,
+        6405
+      ],
+      "pruefsumme": "adde119b816d6d68"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Emissionsvorgaben für Autos grundlegend überarbeiten, mit Blick auf den gesamten Lebenszyklus statt nur die Abgase während der Fahrt.",
+      "zitat": "Wir möchten die Emissionsvorgaben für Autos grundlegend überarbeiten. Der Fokus soll nicht nur auf den Abgasen während der Fahrt liegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6408
+      ],
+      "pruefsumme": "1ea6d24c80181131"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Umweltstandards in Deutschland und Europa zusammenführen, wobei Grenzwerte und Technikvorgaben für die Industrie neu geregelt werden sollen.",
+      "zitat": "Wir werden die Umweltstandards in Deutschland und Europa zusammenführen und es unserer Industrie so ermöglichen, weltweit nachgefragte Produkte zu entwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6408
+      ],
+      "pruefsumme": "e0c1f2fb3ecf3dcd"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Digitale Parkraumkontrolle per Scan-Car einführen.",
+      "zitat": "Mit digitaler Parkraumkontrolle durch Scan-Cars entlasten wir die Ordnungsämter und schaffen eine gerechtere Nutzung öffentlicher Flächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6403
+      ],
+      "pruefsumme": "62aff916c7e993f4"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Sicherere Kreuzungsbereiche durch getrennte Ampelphasen, Haltelinien und freie Sichtachsen",
+      "zitat": "Um Kreuzungsbereiche für Radfahrerinnen und Radfahrer sicherer zu machen, setzen wir auf getrennte Ampelphasen, vorgezogene Haltelinien, freie Sichtachsen und eine übersichtliche Verkehrsführung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "e4dcf4cbf0c1d6ce"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Mehr Park-and-Ride-Parkplätze in den Außenbezirken an Bahnhöfen und Einfallstraßen",
+      "zitat": "Park-&-Ride-Parkplätze wollen wir in den Außenbezirken insbesondere an S-Bahn- und Regionalbahnhöfen sowie an zentralen Einfallstraßen weiter gezielt ausbauen und bestehende Standorte erweitern.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "0f00f71530607a85"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Querungshilfen, Mittelinseln und Gehwegvorstreckungen für Fußgänger*innen ausbauen",
+      "zitat": "Gemeinsam mit den Bezirken werden wir die Schaffung von Querungshilfen wie Fußgängerüberwegen (Zebrastreifen) und Mittelinseln sowie Gehwegvorstreckungen und durch Poller abgesicherte Flächen ausbauen.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "529c76d5002340c8"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Landesgefördertes Schulwegsicherungsprogramm, das Kommunen bei der Schulwegplanung unterstützt und berät.",
+      "zitat": "Hierfür haben wir uns die Einführung eines Schulwegsicherungsprogramms als Ziel gesetzt, welches durch das Land gefördert wird, um Kommunen aktiv bei der Schulwegplanung zu unterstützen und zu beraten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "92176e096fc30a03"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Geschwindigkeitszonen an allen Bushaltestellen außerorts einführen und dort auf Tempo 80 begrenzen, wo keine sichere Radführung besteht.",
+      "zitat": "Für den Weg zur Vision Zero werden wir: […] Geschwindigkeitszonen an allen Bushaltestellen außerorts einführen, wo noch keine Tempo-70-Zone vorhanden ist und dort, wo keine sichere Führung für den Radverkehr besteht, auf Tempo 80 begrenzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "ce6817f049c8415f"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Anwohnerparken: Preise an ein angemessenes Niveau anheben.",
+      "zitat": "Deshalb wollen wir die Preise für das Anwohner*innenparken an ein angemessenes Niveau anpassen, um endlich für mehr Gerechtigkeit zu sorgen. Es kann nicht sein, dass ein halbes Jahr Parken kaum mehr kostet als ein Einzelticket der BVG.",
+      "ursachen_ids": [
+        6403
+      ],
+      "pruefsumme": "8f551b075610b120"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Mehrfachnutzung bereits versiegelter Flächen ausbauen und Brachflächen reaktivieren.",
+      "zitat": "Flächenverbrauch wirksam begrenzen: Boden ist eine endliche Ressource. Wir werden die Mehrfachnutzung bereits versiegelter Flächen ausbauen und die Reaktivierung von Brachflächen fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "3b799e314ce9014c"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "In Ballungsräumen dem öffentlichen Verkehr, wo immer möglich, Vorrang geben",
+      "zitat": "In Ballungsräumen soll der öffentliche Verkehr, wo immer möglich, Vorrang erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "2b2c11751c401887"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Verkehrssicherheit für Kinder verstärken, etwa durch Verkehrsberuhigung und Schulstraßen",
+      "zitat": "Die Maßnahmen zur Erhöhung der Verkehrssicherheit für Kinder und Jugendliche werden wir verstärken, bspw. durch Verkehrsberuhigung, Schulstraßen […]",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "6b554b71b52bcff8"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Lizenzvergabe an Sharing-Anbieter an ein flächendeckendes Angebot knüpfen",
+      "zitat": "Nach dem Auslaufen der Sondernutzungsrechte werden wir die Vergabe von Lizenzen für Sharing-Anbieter an die Bedingung knüpfen, im gesamten Stadtgebiet ein ausreichendes qualitatives Angebot zur Verfügung zu stellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6407
+      ],
+      "pruefsumme": "6151f3ccb4bced88"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Handwerks-Parkausweise zu Parkberechtigungen für ausgewählte Berufsgruppen wie Pflegedienste und Hebammen weiterentwickeln.",
+      "zitat": "Die bestehenden Parkausweise für das Handwerk, mit denen man in allen Parkraumzonen unbürokratisch parken kann, wollen wir zu Parkberechtigungen für ausgewählte Berufsgruppen wie Pflegedienste und Hebammen weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6403
+      ],
+      "pruefsumme": "e2601abebe92206c"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Shared Mobility als Zukunftsmarkt stärken.",
+      "zitat": "„Shared Mobility“ als Zukunftsmarkt stärken wir.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "ee24c2a2b4caaa17"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Schulungen der oberen Verkehrsbehörde zur StVO-Novelle, unter anderem einfachere Anordnung von Zebrastreifen.",
+      "zitat": "Zudem wollen wir, dass Schulungen und Weiterbildungen durch die obere Verkehrsbehörde gezielt auf die Möglichkeiten der StVO-Novelle aufmerksam machen. Dazu gehört insbesondere die einfachere Anordnung von Zebrastreifen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "c3fd1209739ac7b9"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Park-and-Ride-Standorte am Stadtrand ausbauen.",
+      "zitat": "Park-and-Ride-Standorte am Stadtrand sind auszubauen.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "fdac07bd53872c5d"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Landesweites Unterstützungsprogramm für sichere Schulwege bis 2030.",
+      "zitat": "Ein landesweites Unterstützungsprogramm „Sichere Schulwege 2030“.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "5e11acfb0fe5391e"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Sicherheitsaudit für Straßen (RSAS) landesweit verbindlich umsetzen.",
+      "zitat": "Die Richtlinien für das Sicherheitsaudit an Straßen (RSAS) im Land [Land] flächendeckend und verbindlich umzusetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "00d77ac8a675da21"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Carsharing und Rufbusse als Alternative zum eigenen Auto auf dem Land stärken, Modellprojekte",
+      "zitat": "Rufbusse und andere Konzepte wie digital vernetzte Kleinbusse und Carsharing-Angebote können den Taktverkehr in der Fläche ergänzen. […] Wir möchten solche Konzepte stärken und als Modellprojekte in möglichst vielen unterschiedlichen Regionen Deutschlands verwirklichen.",
+      "ursachen_ids": [
+        6401
+      ],
+      "pruefsumme": "659e55f3b3c8e88b"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Eine Absage an pauschale Verkehrsberuhigung.",
+      "zitat": "[Partei] fordert: […] Eine Absage an pauschale Verkehrsberuhigung.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "1241b719876f9771"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Beseitigung von Unfallschwerpunkten im Rahmen von Straßen- und Brückenprojekten.",
+      "zitat": "Dazu gehören unter anderem neue Elbbrücken bei Havelberg, Barby und Aken, zentrale Bundesstraßenprojekte wie A 14, A 143 und A 38, die Ostumfahrung [Land] sowie Ortsumfahrungen und die Beseitigung von Unfallschwerpunkten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "f3681e058d224ccf"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Verkehr von der Straße auf Schiene und Wasserstraße verlagern",
+      "zitat": "Wir werden Verkehr von der Straße vor allem auf die Schiene und auch auf die Wasserstraße lenken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "abdfe4f20c28fe1e"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "bund",
+      "beschreibung": "Förderangebote für kleine E-Fahrzeuge, sozial gestaffelt, für Betriebe und Menschen im ländlichen Raum, die auf ein Auto angewiesen sind.",
+      "zitat": "Für Handwerksbetriebe, Pflegedienste oder Menschen im ländlichen Raum, die auf ein Auto zum Pendeln angewiesen sind, wollen wir sozial gestaffelte Förderangebote für kleine E-Fahrzeuge einführen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "0fab01879f962531"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "P&R-Mobility-Hubs mit reservierbaren Pkw-Stellplätzen an Regional- und S-Bahn-Standorten im Umland.",
+      "zitat": "An geeigneten Standorten entlang der Regionalbahnstrecken sowie S-Bahnen im [Land] Umland müssen mit dem Pkw gut erreichbare „P&R Mobility Hubs“ eingerichtet werden, an denen auch Radfahrerinnen und Radfahrer Stellplätze vorfinden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "dc57dd3b44437afd"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "In jeder Straße Liefer- und Wirtschaftsparkzonen einrichten",
+      "zitat": "In jeder Straße wollen wir Liefer- und Wirtschaftsparkzonen einrichten, um Handwerker*innen, Liefer- und Pflegediensten eine rechtskonforme Möglichkeit zum Parken zu bieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "b8145a981b15727e"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Abstellflächen (Jelbi-Stationen) für E-Scooter und Leihräder einrichten; Nutzung auf Gehwegen unterbinden.",
+      "zitat": "Um das Chaos mit E-Scootern und Leihrädern zu beenden, richten wir verbindliche Abstellflächen ein, sogenannte Jelbi-Stationen. Wir sorgen dafür, dass sie nicht mehr auf Gehwegen genutzt werden können.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "6f338ada14508b4c"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Parkraumbewirtschaftung auf das notwendige Maß zurückführen.",
+      "zitat": "Beseitigte Parkplätze wiederherstellen, […] und die Parkraumbewirtschaftung auf das notwendige Maß zurückführen.",
+      "ursachen_ids": [
+        6403
+      ],
+      "ursachen_offen": [
+        6404
+      ],
+      "pruefsumme": "1cd06b0037951546"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Verleiher verpflichten, Fahrzeuge nur auf vorgesehenen Flächen abzustellen und außerhalb abgestellte schnell zu entfernen",
+      "zitat": "Die Anbieter müssen vor allem zum Schutz von Gewässern und Grünflächen sowie von mobilitätseingeschränkten Personen dazu verpflichtet werden, das Abstellen von Fahrzeugen ausschließlich auf den dafür vorgesehenen Flächen zu erlauben und außerhalb abgestellte Fahrzeuge schnellstmöglich zu entfernen.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "8a5b08fc53d72245"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Verkehrsberuhigte Quartiere ohne Durchgangsverkehr gestalten, die für Anwohnende und Rettungsdienste erreichbar bleiben.",
+      "zitat": "Wir gestalten verkehrsberuhigte Quartiere ohne Durchgangsverkehr, die trotzdem für Anwohnende, Feuerwehr, Polizei und Rettungsdienste erreichbar bleiben.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "cdd6f0f92f48e5bb"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Kommunen mehr Spielräume geben, um innerorts flächendeckend Tempo 30 anzuordnen",
+      "zitat": "In einem nächsten Schritt wollen wir unseren Kommunen noch mehr Spielräume einräumen, etwa um flächendeckend innerorts Tempo 30 zu ermöglichen.",
+      "ursachen_ids": [
+        6406
+      ],
+      "pruefsumme": "3df55a7e732dc433"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Rechtliche Grundlage für temporäre Schulstraßen schaffen, Straßen vor Schulen und Kitas per Absperrung sichern.",
+      "zitat": "Nach dem Pariser Modell der „temporären Schulstraßen“ werden wir die rechtlichen Voraussetzungen schaffen, geeignete Straßen vor Schulen und Kitas auch durch Absperrungen zu sichern.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "5fbc80c87ced4051"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Blitzer: Zahl der stationären und mobilen Blitzer verdoppeln, zusätzlich Ampel-Blitzer einsetzen.",
+      "zitat": "Darum wollen wir mit einer Blitzeroffensive für mehr Verkehrssicherheit die Zahl der stationären und mobilen Blitzer in [Land] verdoppeln und zusätzlich Ampel-Blitzer einsetzen.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "74a4d79e19b701d0"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Vorhandene Lkw-Parkkapazitäten bedarfsorientiert ausbauen; halbjährlich über den Umsetzungsstand berichten.",
+      "zitat": "Deshalb werden wir die vorhandenen Parkkapazitäten bedarfsorientiert ausbauen und dafür sorgen, dass in einem […] halbjährlichen Monitoring über den Umsetzungsstand berichtet wird.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "69829fa0195fd140"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "bund",
+      "beschreibung": "ÖPNV attraktiver und zuverlässiger machen, bedarfsgerechtes Angebot in Stadt und Land.",
+      "zitat": "ÖPNV attraktiver und zuverlässiger machen. Wichtig ist ein bedarfsgerechter und zukunftsfester öffentlicher Personennahverkehr.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "f39ee4c97d5e1739"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Verkehrsrecht ändern, um barrierefreie Mobilität mit E-Kleinfahrzeugen zu ermöglichen",
+      "zitat": "Wir bringen das Verkehrsrecht auf die Höhe der Zeit, um allen Menschen in Stadt und Land barrierefreie Mobilität, etwa mit E-Kleinfahrzeugen, zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6407
+      ],
+      "pruefsumme": "9e1c95b577d3eebd"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Gesetzliche Ermächtigung für Studierendenschaften zu Mikromobilitätsangeboten schaffen",
+      "zitat": "Darüber hinaus werden wir eine gesetzliche Ermächtigung für die Studierendenschaften für Mikromobilitätsangebote schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6407
+      ],
+      "pruefsumme": "e44aa54b47cc9464"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Bußgeldstellen zusammenlegen und Polizei-Ressourcen (u. a. Hubschrauber) gemeinsam nutzen",
+      "zitat": "Ressourcen bündeln und effizient einsetzen. Dazu gehören die verstärkte Kooperation bei der Nutzung von Polizeihubschraubern mit der Bundespolizei und anderen Landespolizeien sowie die Zusammenlegung von Bußgeldstellen.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "c96e67fe0d30e530"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Bezirke, die Mittel für Verkehrssicherheit erhalten, sollen unter anderem Kreuzungen in Nebenstraßen umbauen.",
+      "zitat": "Mit einer bezirklichen Sicherheitsoffensive stärken wir die Bezirke für mehr Verkehrssicherheit und Inklusion. Wir unterstützen sie mit zusätzlichen Mitteln für die Verkehrssicherheit – für attraktive Gehwege, sichere Schulwege, Kreuzungsumbau in Nebenstraßen, Bordsteinabsenkungen –",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "3ddcbac3ee7c1496"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Parkraummanagement, Quartiersgaragen und Ladezonen statt Parkplatzabbau; ruhenden Verkehr besser ordnen",
+      "zitat": "Stattdessen setzen wir auf ausgewogene Lösungen mit Parkraummanagement, Quartiersgaragen, Ladezonen und einer besseren Organisation des ruhenden Verkehrs.",
+      "ursachen_ids": [
+        6402
+      ],
+      "ursachen_offen": [
+        6403
+      ],
+      "pruefsumme": "3454abea9e97fd09"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Parkgebühren für SUVs erhöhen",
+      "zitat": "Um der Klimakrise Rechnung zu tragen, erhöhen wir die Parkgebühren für SUVs nach dem Pariser Vorbild",
+      "ursachen_ids": [
+        6403
+      ],
+      "ursachen_offen": [
+        6404
+      ],
+      "pruefsumme": "d05760ef90b910d7"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Parkraumbewirtschaftungszonen ausweiten und die Gebühren für Anwohnerparkausweise erhöhen.",
+      "zitat": "Wir weiten Parkraumbewirtschaftungszonen aus, entlasten Anwohnende bei der Parkplatzsuche und kontrollieren effizienter mit Scan-Cars. Die Gebühren für Anwohnerparkausweise erhöhen wir.",
+      "ursachen_ids": [
+        6403
+      ],
+      "pruefsumme": "63a4f54e3ef53cfb"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Schulwegeplanung einführen, um die Sicherheit von Kindern auf dem Schulweg zu erhöhen",
+      "zitat": "Um die Sicherheit von Kindern auf ihrem täglichen Weg zur Schule zu erhöhen, werden wir eine verbindliche Schulwegeplanung einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "05ec760f0edc5dae"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Sichere Abstellanlagen für Fahrräder werden gefördert, vom Fahrradparkhaus bis zum einfachen Stellplatz.",
+      "zitat": "Sichere Abstellanlagen werden gefördert – vom Fahrradparkhaus bis zum einfachen Stellplatz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "de802ebc7816f650"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Stellflächen für den Autoverkehr reduzieren, besonders in Einkaufsstraßen, Flaniermeilen und Kiezblocks, um mehr Platz für Fußgänger*innen zu schaffen",
+      "zitat": "Mehr Platz und mehr Aufenthaltsqualität für Fußgänger*innen schaffen wir durch die Reduzierung von Fahr- und Stellflächen für den Autoverkehr, besonders in großen lebendigen Einkaufsstraßen, Flaniermeilen und Kiezblocks.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "d883cb935b8afdd8"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Ausbau von Quartiersgaragen, um in dicht bebauten Kiezen zusätzlichen Anwohnerparkraum zu schaffen",
+      "zitat": "Wir setzen auf den Ausbau von Quartiersgaragen, um insbesondere in dicht bebauten Kiezen zusätzlichen Parkraum für Anwohnerinnen und Anwohner zu schaffen.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "dc8e9d6819deff1c"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Versiegelte Flächen wie Parkplätze zusätzlich für Solarenergie erschließen.",
+      "zitat": "Neben alternativen Nutzungskonzepten sollen versiegelte Flächen wie Parkplätze auch für die Gewinnung von Solarenergie erschlossen werden.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "e6c6f755fb0c7a1b"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Smartphone-gestützte Parkleit- und Parkbuchungssysteme mit nachfrageabhängigen Parkgebühren.",
+      "zitat": "Über Smart-City-Technologien ermöglichen wir intelligente, Smartphone-gestützte Parkleit- und Parkbuchungssysteme mit […] nachfrageabhängigen Parkgebühren.",
+      "ursachen_ids": [
+        6403
+      ],
+      "pruefsumme": "1e3f68b5c2f958ef"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Bezirke finanziell unterstützen, die Parkraumbewirtschaftung auszuweiten",
+      "zitat": "Alle Bezirke sollen finanziell dabei unterstützt werden, die Parkraumbewirtschaftung auszuweiten.",
+      "ursachen_ids": [
+        6403
+      ],
+      "pruefsumme": "bfb770858ebb16e8"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Ausweisung von Schwerbehindertenparkplätzen vereinfachen und beschleunigen.",
+      "zitat": "Die Ausweisung von Schwerbehindertenparkplätzen wollen wir vereinfachen und beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "6bd762537f80c4ec"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Sondernutzungsgebühr für E-Scooter-Betreiber verdoppeln und die Gebührenpflicht auf ganz [Land] ausweiten.",
+      "zitat": "Wir verdoppeln die Sondernutzungsgebühr für die Nutzung des öffentlichen Straßenraums für E-Scooter Betreiberfirmen innerhalb des S-Bahn-Rings und weiten die Gebührenpflicht auf ganz [Land] aus.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "15c688d780f5ab35"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Anwohnerparken soll gestärkt werden",
+      "zitat": "Das Anwohnerparken werden wir stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6403
+      ],
+      "pruefsumme": "dce846e65c3e4173"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Mehr reservierte Parkplätze für Lieferverkehr, Handwerk und Menschen mit Mobilitätseinschränkungen, auch Behindertenparkplätze.",
+      "zitat": "Und für die, die auf ein Auto angewiesen sind – beispielsweise Handwerker*innen, Lieferverkehr oder Menschen mit Mobilitätseinschränkungen –, gibt es mehr reservierte Parkplätze wie Lieferbereiche und Behindertenparkplätze.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "11c50693fab8e894"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Kostenfreies Parken für Handwerksbetriebe und ortsgebundene Dienstleistende berlinweit.",
+      "zitat": "Handwerksbetriebe und andere ortsgebundene Dienstleisterinnen und Dienstleister sollen berlinweit kostenfrei parken dürfen.",
+      "ursachen_ids": [
+        6404
+      ],
+      "pruefsumme": "35375c939735fe0a"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Anzahl mobiler Blitzer erhöhen und Bußgeldstelle personell stärken",
+      "zitat": "Wir werden ebenso die Zahl der mobilen „Blitzer“ erhöhen und die Bußgeldstelle personell stärken.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "d85ecbf7392afbc2"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Tempo 30 rund um Kitas, Schulen, Spielplätze und Seniorenheime einrichten und die neuen Spielräume der Straßenverkehrsordnung nutzen.",
+      "zitat": "Tempo 30 richten wir besonders rund um Kitas, Schulen, Spielplätze und Seniorenheime ein und nutzen die neuen Spielräume der Straßenverkehrsordnung konsequent.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "5badf7356f5397d2"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Unfallschwerpunkte an gefährlichen Kreuzungen beseitigen und Kreuzungen stärker auf Zufußgehende und Radfahrende ausrichten.",
+      "zitat": "Unfallschwerpunkte an gefährlichen Kreuzungen werden beseitigt und die Kreuzungen stärker auf die Bedürfnisse der Fußgängerinnen und Fußgänger sowie Radfahrerinnen und Radfahrer ausgerichtet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "8d90f2585c89e20c"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Investitionen in Rasthöfe und Autohöfe unterstützen und Rastplätze an Autobahnen gezielt ausbauen.",
+      "zitat": "Der Bedarf an Stellplätzen für LKW und Reisebusse wächst. Wir wollen Investitionen in Rasthöfe und Autohöfe gezielt unterstützen. […] Wir setzen uns daher für den gezielten Ausbau von Rastplätzen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "c6287761161ad4fd"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Sichere Fahrradabstellanlagen mit Lademöglichkeiten für Pendelnde schaffen.",
+      "zitat": "Fahrradpendler unterstützen wir durch sichere Abstellanlagen mit Lademöglichkeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "809953fc54385bb2"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Privat finanzierte Tiefgaragen bauen; Genehmigungsverfahren dafür verkürzen und erleichtern.",
+      "zitat": "Das Angebot an Parkplätzen wird von uns entsprechend der Nachfrage ausgerichtet und nicht künstlich verknappt. Daher unterstützen wir den Bau von privatwirtschaftlich finanzierten Tiefgaragen und verkürzen sowie erleichtern die dafür erforderlichen Genehmigungsverfahren.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "de558128976f5d4c"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Konsequente Kontrollen und mehr stationäre und mobile Überwachung von Tempo, Lärm und Rotlichtverstößen.",
+      "zitat": "Wir setzen auf konsequente Kontrollen sowie den Ausbau stationärer und mobiler Überwachung von Tempo, Lärm und Rotlichtverstößen.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "07beeb5e99f32497"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche und gemeinnützige Car-Sharing-Plattformen sollen gefördert werden, damit ein Leben ohne eigenes Auto möglich ist.",
+      "zitat": "Wir wollen öffentliche und gemeinnützige Car-Sharing-Plattformen fördern, um ein Leben ohne eigenes Auto zu ermöglichen",
+      "ursachen_ids": [
+        6401
+      ],
+      "pruefsumme": "da6dd6f6e0dddbf4"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Bei Baumpflanzungen nach dem BaumEntscheid Parkplätze heranziehen, wenn andere Flächen fehlen",
+      "zitat": "Für die effektive Umsetzung des BaumEntscheids sind auch Parkplätze heranzuziehen, wenn andere Flächen nicht zur Verfügung stehen.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "0bbf89cf4c429a51"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Umwidmung von Parkplätzen ablehnen.",
+      "zitat": "Anti-Auto-Haltung, Fahrverbote für Innenstädte, das Umwidmen von Parkplätzen und ein generelles Tempolimit auf deutschen Autobahnen lehnen wir ab.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "ab1c2aa83725624d"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Neue Stadtteile autoarm planen, Carsharingparkplätze priorisieren und Kiezparkhäuser errichten, wo möglich auch in bestehenden Quartieren.",
+      "zitat": "Neue Stadtteile planen wir autoarm, priorisieren Carsharingparkplätze und errichten Kiezparkhäuser – wo möglich auch in bestehenden Quartieren.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "4a4246877fb7cd36"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "bund",
+      "beschreibung": "Verkehrsräume mit Aufenthaltsqualität und mehr Verkehrssicherheit, insbesondere Schulwege",
+      "zitat": "Um Verkehrsräume zu Stadträumen mit Aufenthaltsqualität zu entwickeln, werden wir öffentliche Räume attraktiver gestalten, Barrierefreiheit ausweiten und die Verkehrssicherheit – insbesondere von Schulwegen – erhöhen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "977ee2d6d7226f57"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Bußgelder und Parkgebühren an Preisentwicklungen anpassen (Erhöhung).",
+      "zitat": "Zudem führen wir eine Verpackungssteuer ein (→ siehe Kapitel MÜLL VERMEIDEN UND RECYCELN) und passen Bußgelder sowie Parkgebühren an aktuelle Preisentwicklungen an (→ siehe Kapitel PARKPLÄTZE).",
+      "ursachen_ids": [
+        6405
+      ],
+      "ursachen_offen": [
+        6404
+      ],
+      "pruefsumme": "00d6331c82f033e3"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Vermeidung von Engstellen durch abgestellte E-Scooter, Fahrräder oder Stadtmöbel.",
+      "zitat": "Die Vermeidung von Engstellen durch abgestellte E-Scooter, Fahrräder oder durch Stadtmöbel.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "d90ff71d14345120"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "bund",
+      "beschreibung": "Kauf von E-Autos mit einem befristeten Steuerabzug stärker fördern",
+      "zitat": "Wir werden außerdem den Kauf von E-Autos stärker ankurbeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "b5121e3630601b8c"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Elektrokleinstfahrzeuge sollen auf Gehwegen technisch verhindert und in Fußgängerzonen langsam gefahren werden",
+      "zitat": "Die Benutzung von Elektrokleinstfahrzeugen wie E-Scootern und Leih-Fahrrädern auf Gehwegen wollen wir durch geeignete Maßnahmen wie Geofencing schon technisch verhindern. In Fußgängerzonen soll die Geschwindigkeit der Fahrzeuge technisch auf Schrittgeschwindigkeit begrenzt werden.",
+      "ursachen_ids": [
+        6407
+      ],
+      "pruefsumme": "ec9f0a518d0202e7"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Beseitigte Parkplätze wiederherstellen und ein digital vernetztes Parkplatzmanagement einführen.",
+      "zitat": "Beseitigte Parkplätze wiederherstellen, ein digital vernetztes Parkplatzmanagement einführen […]",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "ea9ddf82b4e32423"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "bund",
+      "beschreibung": "Verkehrssicherheit auf dem Schulweg verbessern, unter anderem durch das Modell der Schulstraße.",
+      "zitat": "Wir wollen die Verkehrssicherheit auf dem Weg zur Schule verbessern und unterstützen daher […] das Modell der Schulstraße",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "e17abf107b0e96b8"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Kfz-Durchgangsverkehr in Kiezblocks mindern, etwa durch Durchfahrtssperren oder Einbahnstraßen",
+      "zitat": "In den Kiezblocks werden wir den Kfz-Durchgangsverkehr durch geeignete Maßnahmen, z. B. Durchfahrtssperren oder Einbahnstraßen, mindern.",
+      "ursachen_ids": [
+        6405
+      ],
+      "pruefsumme": "1b16cc6cd1fba84a"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Parkleitsysteme sollen Besucherverkehr zu Parkhäusern lenken, damit mehr Parkraum für Anwohnende bleibt",
+      "zitat": "Wir setzen uns dafür ein, dass das Parkraummanagement digitalisiert wird und z.B. smarte Parkleitsysteme die Verkehrsströme von [Land]-Besuchern zu den Parkhäusern leiten, damit mehr Parkraum den Anwohnern vorbehalten bleibt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "ba9e89f3f2d19d0d"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Stellplätze von Supermärkten, Behörden und Parkhäusern außerhalb der Öffnungszeiten für Anwohnende nutzbar machen.",
+      "zitat": "Wir ermöglichen außerdem, dass Anwohner*innen Stellplätze von Supermärkten, Behörden oder Parkhäusern außerhalb der Öffnungszeiten nutzen können.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "bf7bec90280f8579"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "land",
+      "beschreibung": "Landesgesetze auf Innovationshemmnisse prüfen und überflüssige Hürden abbauen, u. a. in der Sharing Economy",
+      "zitat": "Wir werden: […] Alle Landesgesetze werden darauf geprüft, ob sie Innovationen behindern – etwa in der Sharing Economy, bei Künstlicher Intelligenz oder autonomer Mobilität. Überflüssige Hürden bauen wir ab",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6407
+      ],
+      "pruefsumme": "14c5227651b34040"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Bahnhöfe zu Mobilitätszentren mit guten Abstellmöglichkeiten für Auto und Rad ausbauen; Fahrradstellplätze landesweit digital buchbar machen",
+      "zitat": "Bahnhöfe sollen zu Mobilitätszentren werden: […] Gute Abstellmöglichkeiten für Auto und Rad gehören dazu; Fahrradstellplätze sollen landesweit digital buchbar werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "801abd49e21625d7"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "bund",
+      "beschreibung": "Leasingprogramm für kleine, verbrauchsarme Fahrzeuge mit Einkommensgrenzen, vor allem für Regionen mit wenig öffentlichem Verkehr.",
+      "zitat": "Mit einem „Volksleasing“ für umweltfreundliche Fahrzeuge aus europäischer Produktion, einschließlich verbrauchsarmer Verbrenner (unter 5l), wollen wir Menschen in Regionen mit geringen öffentlichen Verkehrsangeboten angemessene Mobilität ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "b31f9817cf82b893"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Auslastung der Behindertenparkplätze landesweit prüfen; langfristig ungenutzte Überkapazitäten reduzieren, Kommunen dabei unterstützen.",
+      "zitat": "Wir werden deshalb landesweit die Auslastung der Behindertenparkplätze überprüfen und, wenn Überkapazitäten langfristig ungenutzt bleiben, diese reduzieren bzw. die Kommunen anregen und dabei unterstützen, in diesem Sinne zu handeln.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "18d7fa53be01c2e8"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Bezirke sollen im Straßennetz ausreichend Lade- und Lieferzonen vorhalten",
+      "zitat": "Wir werden die Bezirke dazu verpflichten, im Straßennetz ausreichend Lade- und Lieferzonen vorzuhalten.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "2ea2389921c278c2"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Stellplatzpflicht für Autos flexibilisieren und reduzieren, um den Wohnungsbau zu verbilligen.",
+      "zitat": "Um Baukosten zu senken, wollen wir: […] die Stellplatzpflicht für Autos flexibilisieren und reduzieren.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "efddd6336e62e1ae"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Mehr Tempo-30-Abschnitte in Städten und Dörfern unterstützen.",
+      "zitat": "Wir wollen […] in Städten und Dörfern mehr Tempo-30-Abschnitte unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "710b30e34c7641b3"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Digitale Parkleitsysteme mit Bezahlfunktion in die Verkehrssteuerung einbinden",
+      "zitat": "Wir werden: […] die Digitalisierung für eine moderne und intelligente Verkehrssteuerung nutzbar machen, bspw. für […] vernetzte Ampeln und digitale Parkleitsysteme, die gleichzeitig mit Bezahlfunktion versehen sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6402
+      ],
+      "pruefsumme": "31071661ea195b7a"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "bund",
+      "beschreibung": "Jede Ortschaft soll tagsüber mindestens stündlich an Bus und Bahn angebunden sein.",
+      "zitat": "Wir setzen uns für ein Recht auf nachhaltige Mobilität ein. Das heißt: Jede Ortschaft braucht tagsüber eine mindestens stündliche Anbindung an Bus und Bahn",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6401
+      ],
+      "pruefsumme": "3656155d90766bea"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "bund",
+      "beschreibung": "Große und schwere Autos sollen bei der KfZ-Steuer deutlich stärker belastet werden.",
+      "zitat": "Wir wollen die KfZ-Steuer neugestalten und große und schwere Autos deutlich stärker besteuern",
+      "ursachen_ids": [
+        6401
+      ],
+      "pruefsumme": "564f1cea361316ef"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "bund",
+      "beschreibung": "Erhalt und Ausbau von innerstädtischen Fahrspuren und Parkraum fordern.",
+      "zitat": "Gleichzeitig fordert [Partei] den Erhalt und Ausbau von innerstädtischen Fahrspuren und Parkraum zur Vermeidung von wachsendem Verkehrschaos sowie zum Schutz der Attraktivität des Einzelhandels.",
+      "ursachen_ids": [
+        6402
+      ],
+      "pruefsumme": "ff85b7dd4fb659e9"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Flächendeckendes Tempo-30-Netz schaffen, begründet mit Verkehrssicherheit.",
+      "zitat": "Wir schaffen sichere Straßen für alle – mit einem flächendeckenden Tempo-30-Netz, sicheren Kreuzungen und konsequenten Maßnahmen für null Verkehrstote.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "b6367e90bc44ba51"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Sich auf Bundesebene dafür einsetzen, dass Kommunen selbst über Geschwindigkeitssenkungen entscheiden können.",
+      "zitat": "Wir wollen […] uns auf der Bundesebene dafür einsetzen, dass Kommunen selbstständig über Geschwindigkeitssenkungen entscheiden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6405
+      ],
+      "pruefsumme": "9c8fa1e2849dafc0"
+    }
+  ]
+}

@@ -1,0 +1,1487 @@
+{
+  "pruefsumme": "3347806a321e4a41298acce9f7dc9e685d5269719525f1edeb5f08ff0ad9fb95",
+  "thema": {
+    "id": 54,
+    "name": "Mietverhältnis und Wohnraumnutzung",
+    "ziel": "Wer zur Miete wohnt, bleibt sicher und gesund in der Wohnung, kann die Kosten nachvollziehen und tragen und sein Recht durchsetzen; vorhandener Wohnraum wird zum Wohnen genutzt."
+  },
+  "ursachen": [
+    {
+      "id": 5401,
+      "beschreibung": "Vermieter dürfen wegen Bedarfs für sich oder Angehörige auch vertragstreuen Mietenden kündigen. Umwandlung in Eigentumswohnungen und Verkauf erhöhen dieses Risiko.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5402,
+      "beschreibung": "Mietende zahlen Heiz- und Betriebskosten, bestimmen aber nicht über Heizung und Dämmung. Teurere Energie (2020 bis 2025: plus 46,9 %) kommt als Nachzahlung an.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5403,
+      "beschreibung": "Feuchte und Schimmel (2018: 13 % der Bevölkerung): Ob Bau oder Nutzung schuld ist, kann strittig sein. Sanierungen zahlt der Vermieter, den Nutzen haben vor allem die Mietenden.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5404,
+      "beschreibung": "Nach einer Modernisierung darf die Jahresmiete um 8 % der Kosten steigen, begrenzt durch eine Kappung. Maßgeblich sind die Kosten, nicht die gesparten Heizkosten.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5405,
+      "beschreibung": "Mietende müssen ihre Rechte meist selbst gegenüber dem Vermieter durchsetzen. Viele kennen sie nicht oder scheuen Streit, um Mietverhältnis und Wohnung nicht zu gefährden.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5406,
+      "beschreibung": "Wohnungen werden an Kurzzeitgäste statt dauerhaft an Mietende vermietet. Behörden fehlten lange verlässliche Angaben dazu, wer wo wie lange vermietet.",
+      "ebene": "land"
+    },
+    {
+      "id": 5407,
+      "beschreibung": "Viele leere Wohnungen helfen Suchenden nicht: 2022 waren nur 38 % binnen drei Monaten beziehbar, viele stehen lange leer oder in Gegenden mit wenig Nachfrage.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5401
+      ],
+      "text": "Zu 1: Eigenbedarf, Sperrfristen, Umwandlung in Eigentum, Vorkaufsrecht und Härtefallschutz bei Eigenbedarf. Nicht: Kündigung wegen Mietschulden, allgemeine Eigentumsförderung. Allgemeiner Kündigungsschutz oder Milieuschutz ohne Bezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5402
+      ],
+      "text": "Zu 2: Umlage und Abrechnung von Betriebs- und Heizkosten, CO2-Kostenteilung, Teilwarmmiete. Nicht: allgemeine Strom-, Gas- oder Steuerpreise (Thema Energiepreise), Heizungstausch. Grundsteuer nur, wenn es um die Umlage auf Mietende geht."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5403
+      ],
+      "text": "Zu 3: Mängel, Schimmel, Instandhaltungspflicht, Wohnungsaufsicht, Anreize zur Instandsetzung. Abgrenzung zu 4: Regeln zur Mieterhöhung nach Modernisierung gehören zu 4. Allgemeine Klimasanierung ohne Bezug zu Mietwohnungen: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5404
+      ],
+      "text": "Zu 4: Modernisierungsumlage, Kappung, Härtefall, Warmmietenneutralität, Rücknahme von Sanierungspflichten mit Bezug zu Mietkosten. Nicht: Mietpreisbremse, Kappungsgrenze ohne Modernisierung, Mietendeckel (Thema Miete). Sanierungsförderung ohne Bezug zur Miete: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5405
+      ],
+      "text": "Zu 5: Beratung, Klagewege, Prozesskosten, Verfahrensdauer in Mietsachen, Bußgelder und Kontrollen zum Schutz von Mietrechten, Vereinfachung des Mietrechts. Nicht: neue materielle Rechte ohne Durchsetzungsteil (dann zur Sachursache). Bußgeld nur zur Miethöhe: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5406,
+        5407
+      ],
+      "text": "Zweckentfremdungsverbot: Kurzzeit- und Ferienvermietung zu 6, Regeln gegen Leerstehenlassen zu 7, ohne Angabe zu beiden. Zu 6 auch Registrierung und gewinnbringende Untervermietung. Allgemeine Tourismusförderung gehört nicht dazu."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5407
+      ],
+      "text": "Zu 7: Aktivierung, Meldung, Sanierung oder Nutzung leerer Wohnungen, Belebung schrumpfender Orte mit Bezug zu Wohnungsleerstand. Nicht: Neubau (Thema Miete), leere Läden (Innenstädte). Umbau von Büros zu Wohnungen: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "bund",
+      "beschreibung": "Mieterbeiräte in Immobilienunternehmen mit mehr als zehn Wohnungen",
+      "zitat": "Um der Vereinzelung von Mieter*innen entgegenzuwirken, wollen wir Immobilienunternehmen mit mehr als zehn Wohnungen verpflichten, Mieterbeiräte einzurichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5405
+      ],
+      "pruefsumme": "1c53c6fe8412e625"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Umbau leer stehender Wohnungen zu günstigem Wohnraum stärker fördern",
+      "zitat": "Wir wollen den Kauf und den Neubau des ersten, selbst genutzten Wohneigentums […] sowie den Umbau leer stehender Wohnungen und Ausbauten zu günstigem Wohnraum stärker und sozial gerecht fördern.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "12a2b98d68942914"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "bund",
+      "beschreibung": "Mehr Personal in den Justizbehörden und weniger Verfahren, um Verfahrensdauern zu verkürzen",
+      "zitat": "Wir wollen deutlich mehr Personal in den Justizbehörden und eine Reduzierung der Verfahrenszahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5405
+      ],
+      "pruefsumme": "3b1ab37704972bca"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Einen Zukunftspakt für starke ländliche Räume schließen, um gleichwertige Chancen im ganzen Land zu schaffen",
+      "zitat": "Wir werden: […] einen Zukunftspakt für starke ländliche Räume schließen, um gleichwertige Chancen im gesamten Land zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "ec58a8ab67e256d2"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Langfristig leere Wohnungen vorübergehend beschlagnahmen, instandsetzen und vermieten",
+      "zitat": "In Fällen von langfristigem Leerstand muss die Wohnung im Sinne der Allgemeinheit vorübergehend beschlagnahmt, auf Kosten der Eigentümer instandgesetzt und wieder vermietet werden.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "27156ffa185f0e47"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Kommunales Vorkaufsrecht wieder einführen und stärken",
+      "zitat": "Wir wollen das kommunale Vorkaufsrecht wieder einführen und stärken.",
+      "ursachen_ids": [
+        5401
+      ],
+      "pruefsumme": "e2da7bf94846d7e3"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Abriss von Wohnhäusern nur in engen Ausnahmen, Verdrängung von Mietenden verbieten",
+      "zitat": "Ein Abriss soll nur noch dann erlaubt sein, wenn die Gebäudesubstanz nicht mehr zu retten ist oder wenn durch Neubau ein Vielfaches des bisherigen Wohnraums entsteht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5401
+      ],
+      "pruefsumme": "f19f6c27ea1a0772"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Bau-Auflagen abbauen und Mindeststandards bei Gebäudeenergie, Brand- und Gesundheitsschutz sowie Statik reduzieren.",
+      "zitat": "Wir werden überzogene Bau-Auflagen abbauen und auf sinnvolle Mindeststandards bei Gebäudeenergie, Brand- und Gesundheitsschutz sowie Statik reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5403
+      ],
+      "pruefsumme": "da5e115d54cd0881"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Die Kappungsgrenzen bei energetischen Sanierungen lockern, damit die Modernisierung vorankommt.",
+      "zitat": "Zudem werden wir die starren Kappungsgrenzen bei energetischen Sanierungen lockern, damit die Modernisierung des Gebäudebestands vorankommt.",
+      "ursachen_ids": [
+        5404
+      ],
+      "pruefsumme": "9f8183037e6376c8"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Klare Anreize setzen, damit Vermietende verfügbare öffentliche Fördermittel zur Sanierung auch nutzen",
+      "zitat": "Damit diese positiven Effekte auch bei Mieter*innen ankommen, wollen wir klare Anreize dafür setzen, dass Vermieter*innen verfügbare öffentliche Fördermittel zur Sanierung auch tatsächlich nutzen.",
+      "ursachen_ids": [
+        5403
+      ],
+      "pruefsumme": "cfaa957383fb09e5"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Mieten- und Wohnungskataster auf Landesebene: Transparenz über Eigentum und Leerstand.",
+      "zitat": "Wir führen ein Mieten- und Wohnungskataster auf Landesebene ein. Es schafft Transparenz über Eigentumsverhältnisse, hilft beim Erfassen von Leerstand und verbreitert die Grundlage für die ortsübliche Vergleichsmiete.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5406,
+        5407
+      ],
+      "pruefsumme": "3bbfe5ce8d58080b"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "bund",
+      "beschreibung": "Überzogene Heizkostenabrechnungen unter Strafe stellen",
+      "zitat": "Immobilien und Energiekonzerne machen Extraprofite, indem sie überzogene Heizkostenrechnungen an ihre Mieter*innen schicken und hoffen, dass es niemand merkt. Das wollen wir unter Strafe stellen.",
+      "ursachen_ids": [
+        5402
+      ],
+      "pruefsumme": "6c3234d0ade759ce"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Leerstehende Gewerbe-, Büro- und Ladenflächen freiwillig in Wohnraum umwandeln.",
+      "zitat": "Wir ermöglichen es, leer stehende Gewerbe-, Büro- und Ladenflächen freiwillig in Wohnraum umzuwandeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "54f42d8ebf62affa"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Leerstand soll durch Förderung von Sanierungen und Umbauten wieder nutzbar werden.",
+      "zitat": "Leerstände machen wir durch Förderung von Sanierungen und Umbauten nutzbar, so entsteht neuer Wohnraum ohne zusätzlichen Flächenfraß.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "8aeac6f4238ca10d"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Gegen spekulativen Leerstand konsequenter vorgehen",
+      "zitat": "Auch gegen spekulativen Leerstand muss [Land] konsequenter vorgehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "a0c497f638c968eb"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Spekulationsfrist von zehn Jahren für den steuerfreien Verkauf privater Immobilien ändern.",
+      "zitat": "Wenn eine nicht selbst genutzte Immobilie privat verkauft wird, ist der Gewinn nach Ablauf einer Spekulationsfrist von zehn Jahren aktuell steuerfrei. Das wollen wir ändern […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "16e0772a7d0698ec"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "bund",
+      "beschreibung": "Mieterinnen und Mieter besser über ihre Rechte aufklären",
+      "zitat": "Wir wollen Mieter*innen besser über ihre Rechte aufklären",
+      "ursachen_ids": [
+        5405
+      ],
+      "pruefsumme": "6adae8a469de7b5e"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "bund",
+      "beschreibung": "Kommunen befähigen, Mietende bei der Rechtsdurchsetzung zu unterstützen",
+      "zitat": "Wir wollen […] gleichzeitig die Kommunen befähigen, die Mieter*innen bei der Rechtsdurchsetzung zu unterstützen.",
+      "ursachen_ids": [
+        5405
+      ],
+      "pruefsumme": "fa19c5cc37d85933"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Neues Stadtumbauprogramm bis 2035 gegen Wohnungsleerstand, für Rückbau und Aufwertung im Bestand.",
+      "zitat": "Wir wollen: […] gegen den Leerstand die Auflage eines neuen Stadtumbauprogramms bis 2035 für den Rückbau und Aufwertung im Bestand finanzieren.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "7eed21c21abc141a"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "SozialWohnWerk für Wohnungen für obdachlose Menschen, auch in leerstehenden Bürogebäuden.",
+      "zitat": "Wir gründen deshalb ein SozialWohnWerk für neuen Wohnraum. Es soll obdachlosen Menschen Wohnungen verschaffen. Dazu nutzen wir auch […] Bürogebäude.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "636ea9707abae60b"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Kommunale und gemeinnützige Wohnungsunternehmen finanziell stärken, damit Wohnraum erhalten und Leerstand verringert wird.",
+      "zitat": "Stärkung kommunaler und gemeinnütziger Wohnungsgesellschaften sowie Wohnungsgenossenschaften durch gezielte finanzielle Entlastung, vereinfachte Vorschriften und zinsvergünstigte Kredite, um bezahlbaren Wohnraum zu schaffen, zu erhalten und Leerstand entgegenzuwirken.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "205ea55de2a6825c"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Nutzung von Wohnraum als Ferienwohnung unterbinden und ein Mindestbußgeld von 50.000 Euro bei Zweckentfremdung einführen.",
+      "zitat": "Die Nutzung von Wohnraum als Ferienwohnung werden wir weiter unterbinden und einen Bußgeldkatalog mit einem Mindestbußgeld von 50.000 Euro bei Zweckentfremdungen einführen.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "e85d6db1af332682"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Gesamtkonzept zur stadtweiten Steuerung des Tourismus und Hotelentwicklungsplan mit den Bezirken statt Hotelneubauten.",
+      "zitat": "Statt Hotelneubauten an den überlasteten Hotspots wollen wir ein Gesamtkonzept für die stadtweite Steuerung des Tourismus und einen mit den Bezirken abgestimmten Hotelentwicklungsplan.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5406
+      ],
+      "pruefsumme": "6fe38269f678b39d"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Leerstehende Geisterhäuser nutzbar machen; blockierende Eigentümerinnen und Eigentümer durch finanziellen Druck zu Verkauf oder Sanierung bewegen.",
+      "zitat": "Wir wollen mit einem landesweiten Ansatz die Nutzbarmachung sogenannter Geisterhäuser zügig vorantreiben. Wir entwickeln ein effizientes Modell, um blockierende/untätige Eigentümerinnen und Eigentümer durch finanziellen Druck zu veranlassen, ihre Objekte abzugeben oder zu sanieren.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "7eac3dfa3e218709"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Neue Spezialeinheit Wohnraumschutz beim [Land], die Bezirke bei der Durchsetzung unterstützt.",
+      "zitat": "Wir bündeln die Durchsetzung des Wohnraumschutzes in einer neuen Spezialeinheit beim [Land], die Bezirke unterstützt und Verfahren beschleunigt.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "4b2dc28ef5fa4e6f"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Kaltmiete plus eingesparte Energiekosten bei Sanierung gleich lassen (warmmietenneutral, Drittelmodell)",
+      "zitat": "Die Summe aus der Kaltmiete und der durch die Sanierung tatsächlich eingesparten Energiekosten muss gleichbleiben.",
+      "ursachen_ids": [
+        5404
+      ],
+      "pruefsumme": "108949adbf625a4c"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Umwandlung geeigneter Gewerbeflächen in Mischgebieten zu Wohnraum soll grundsätzlich zulässig sein.",
+      "zitat": "In Mischgebieten soll die Umwandlung geeigneter Gewerbeflächen zu Wohnraum grundsätzlich zulässig sein, solange nicht-störende Gewerbe erhalten bleiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "7440de639f3db36b"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Zweckentfremdungsverbot für Gewerbe auf Bundesebene fordern, um Leerstand zu sanktionieren.",
+      "zitat": "Wir fordern außerdem auf Bundesebene ein Zweckentfremdungsverbotsgesetz für Gewerbe, um Leerstand konsequent zu sanktionieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "04fdb0d29819a5d7"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Fonds für unbürokratische Übernahme von Heizkosten für Mietende",
+      "zitat": "Wir wollen einen Fonds einrichten, aus dem unbürokratisch die Heizkosten übernommen werden können, wenn sich Mieter*innen keine warme Wohnung leisten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5402
+      ],
+      "pruefsumme": "f6557ca35b46e41b"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Umwandlung von Wohnraum in Ferienwohnungen deutlich begrenzen, besonders in touristisch geprägten Regionen.",
+      "zitat": "Die Umwandlung von Wohnraum in Ferienwohnungen wollen wir deutlich begrenzen, insbesondere in touristisch geprägten Regionen [Land], damit Wohnen wieder bezahlbar wird.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "6cd376e025e3eb60"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Besetzung von mindestens ein Jahr leerem Wohnraum führt zu dauerhaftem Wohnrecht",
+      "zitat": "Die Besetzung von Wohnraum, der seit mindestens einem Jahr leer steht, muss zu einem dauerhaften Wohnrecht führen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "280ff0f7bbc1d96b"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "[Land] Linie abschaffen; Besetzungen von mindestens ein Jahr leer stehendem Wohnraum können zu dauerhaftem Wohnrecht führen.",
+      "zitat": "Wir wollen die sogenannte [Land] Linie abschaffen und durch ein Leerstandsgesetz ersetzen. Besetzungen von seit mindestens einem Jahr leer stehendem Wohnraum sollen zu einem dauerhaften Wohnrecht führen, es sei denn, die Eigentümer*innen verpflichten sich verbindlich, in einem begrenzten Zeitraum den Wohnraum zu sozialverträglichen Mieten zur Verfügung zu stellen.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "a0fb0b67864c80c6"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Verbot von möbliertem Kurzzeitwohnen in allen Milieuschutzgebieten durchsetzen; für den Neubau Richtlinien gegen spätere möblierte Vermietung.",
+      "zitat": "Wir werden in allen [Land] Milieuschutzgebieten ein Verbot von möbliertem Kurzzeitwohnen durchsetzen.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "9559dda45fb8703e"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "bund",
+      "beschreibung": "Klimakomponente im Wohngeld weiter stärken",
+      "zitat": "Zudem wollen wir die Klimakomponente im Wohngeld weiter stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5402
+      ],
+      "pruefsumme": "9937ea6f986fbda4"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Gemeinden sollen früh eingreifen können, damit verfallende historische Gebäude wieder genutzt werden.",
+      "zitat": "Mit gezielten Förderungen für Sanierungen und klaren Eingriffsmöglichkeiten für Gemeinden bewahren wir historische Gebäude, damit sie wieder genutzt werden und nicht als Ruinen enden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "710756b69e68c412"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Ausgewogenes Mietrecht; staatliche Überregulierung und Mietpreisbremse oder Mietendeckel ablehnen",
+      "zitat": "[Partei] steht für ein ausgewogenes Mietrecht und lehnt staatliche Überregulierungen sowie Investitionshemmnisse wie die Mietpreisbremse oder den Mietendeckel ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5405
+      ],
+      "pruefsumme": "2d54c8905b42588e"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Grundsteuer abschaffen; Mieter sollen dadurch entlastet werden",
+      "zitat": "Grundsteuer abschaffen und Steuerausfälle kompensieren Die Erhebung der den Städten und Gemeinden zugutekommenden Grundsteuer ist äußerst kompliziert und mit sehr hohem Verwaltungsaufwand verbunden. […] Deshalb wird sie gänzlich abgeschafft. […] Für Mieter ergibt sich dadurch ebenfalls eine Entlastung.",
+      "ursachen_ids": [
+        5402
+      ],
+      "pruefsumme": "b19cefccc4647df6"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Sanierungskosten sollen die Vermieter tragen",
+      "zitat": "Kosten für Sanierungen haben die Vermieter zu tragen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5404
+      ],
+      "pruefsumme": "e3d2873976910952"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "bund",
+      "beschreibung": "Preisaufsicht und Preisregulierung für Fernwärme einführen, von der vor allem Miethaushalte versorgt werden",
+      "zitat": "Durch die kurzfristige Einführung einer Preisaufsicht und langfristig einer Preisregulierung wollen wir den Verbraucherschutz bei der Fernwärme, die vor allem von Miethaushalten bezogen wird, weiter stärken.",
+      "ursachen_ids": [
+        5402
+      ],
+      "pruefsumme": "592f3e80651dfc82"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Modernisierungsumlage abschaffen",
+      "zitat": "Wir wollen die Modernisierungsumlage abschaffen!",
+      "ursachen_ids": [
+        5404
+      ],
+      "pruefsumme": "9efcda7c5750400a"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Umlagefähigkeit der Grundsteuer auf Mietende beenden",
+      "zitat": "Zudem wollen wir die Umlagefähigkeit der Grundsteuer beenden, damit diese nicht mehr auf Mieter*innen umgewälzt werden kann.",
+      "ursachen_ids": [
+        5402
+      ],
+      "pruefsumme": "a7a9a749cb8efc55"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Leerstand erfassen und beheben, als Teil einer Housing-First-Strategie",
+      "zitat": "Die öffentliche Hand muss dazu alle Instrumente nutzen: Leerstand erfassen und beheben, Zweckentfremdung verhindern, Mietwucher bekämpfen und Belegungsrechte ausweiten.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "e3199648777e740b"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Wohnraum nach sechs Monaten Leerstand unter Zwangsverwaltung stellen können.",
+      "zitat": "Mit einem schärferen Gesetz gegen spekulativen Leerstand sorgen wir dafür, dass Wohnraum nach sechs Monaten Leerstand unter Zwangsverwaltung gestellt und in letzter Konsequenz vergesellschaftet werden kann.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "d8eaaa08e246142e"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Umwandlungsbremse entfristen, um Umwandlungen von Mietwohnungen in Eigentum zu begrenzen",
+      "zitat": "Wir wollen einen deutlich stärkeren Schutz bei Eigenbedarfskündigungen und bei Kündigungen wegen Mietschulden sowie eine Entfristung der Umwandlungsbremse.",
+      "ursachen_ids": [
+        5401
+      ],
+      "pruefsumme": "30c8e26da603f087"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Umwandlung von Wohnungen in Ferienunterkünfte oder ähnliche Nutzungen wirksam unterbinden; Bezirksämter dafür personell umorganisieren",
+      "zitat": "Deshalb muss die Umwandlung von Wohnungen in Ferienunterkünfte oder vergleichbare Nutzungen wirksam unterbunden werden. Dafür sind die entsprechenden Personalressourcen in den Bezirksämtern entsprechend umzuorganisieren.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "a4feea6b96c20105"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "bund",
+      "beschreibung": "Heizungsgesetz abschaffen und durch andere Regelungen ersetzen",
+      "zitat": "Habecks Heizungsgesetz wollen wir sofort abschaffen und durch sinnvolle Regelungen ersetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5404
+      ],
+      "pruefsumme": "be5e61df891c2885"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Grunderwerbsteuer beim ersten selbstgenutzten Wohneigentum im ländlichen Raum erlassen, um Käufe dort anzuregen.",
+      "zitat": "Das erste Eigenheim auf dem Land steuerlich entlasten: Wir setzen uns für eine Grunderwerbsteuerbefreiung beim erstmaligen Erwerb selbstgenutzten Wohneigentums im ländlichen Raum ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "ca4b2939af49a8eb"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "bund",
+      "beschreibung": "Vermietung möblierter Wohnungen streng regulieren",
+      "zitat": "Staffelmieten und Indexmietverträge wollen wir verbieten und die Vermietung möblierter Wohnungen streng regulieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5406
+      ],
+      "pruefsumme": "6c5d124cbd124490"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Förderung kombinierter Wohn-Arbeits-Projekte und Genossenschaften mit Wohnraum und Atelier in Leerstand im ländlichen Raum",
+      "zitat": "[Land] hat eine Ressource, die Städte wie [Land] und [Land] nicht mehr haben: bezahlbaren Leerstand. Daher möchten wir kombinierte Wohn-Arbeits-Projekte fördern, sowie Genossenschaften, die Wohnraum und Atelier unter einem Dach anbieten.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "941a81eaeb938fcb"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Stromzählermethode gesetzlich verankern und mit Stromversorgern spekulative Leerstände aufdecken und ahnden.",
+      "zitat": "Wir wollen die Stromzählermethode gesetzlich verankern und dazu mit Stromversorgern kooperieren, um spekulative Leerstände aufzudecken und zu ahnden.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "bcd0e2b8369d4ee3"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "bund",
+      "beschreibung": "Modernisierungskosten nur warmmietenneutral auf Mietende umlegen",
+      "zitat": "Sanierungen müssen warmmietenneutral umgelegt werden.",
+      "ursachen_ids": [
+        5404
+      ],
+      "pruefsumme": "b290ade2f496fcb1"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "bund",
+      "beschreibung": "Kündigungsschutz ausweiten und Dauermietverträge für alle",
+      "zitat": "Wir wollen den Kündigungsschutz ausweiten und fordern Dauermietverträge für alle.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5401
+      ],
+      "pruefsumme": "e6c6a9c6aa8b7df1"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Zweckentfremdungssatzungen in besonders belasteten Tourismusregionen einsetzen, um Wohnraum vor Ort zu sichern und die Umwandlung in Ferienwohnungen zu begrenzen.",
+      "zitat": "In besonders belasteten Tourismusregionen setzen wir weiterhin auf Zweckentfremdungssatzungen, um Wohnraum für die Menschen vor Ort zu sichern und die Umwandlung in Ferienwohnungen zu begrenzen.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "48e156cc140245d2"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Leerstand im ländlichen Raum wird durch gezielte Abrissprogramme reduziert.",
+      "zitat": "Leerstand im ländlichen Raum wird durch gezielte Abrissprogramme reduziert, um kommunale und genossenschaftliche Wohnungsunternehmen zu stabilisieren.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "3e05bd4d7f4a7c8b"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Kreditvergabe zu Sonderkonditionen für die Sanierung von Altbausubstanz ermöglichen (Bezug zu Leerstand nicht genannt).",
+      "zitat": "Eine [Partei]-geführte Landesregierung wird die Kreditvergabe zu Sonderkonditionen für die Sanierung dieser Altbausubstanz […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "f47d5d4a843be536"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Einsatz gegen Zweckentfremdung von Wohnraum verstärken; Bezirke durch ein zentrales Auswertungsverfahren unterstützen.",
+      "zitat": "Wir werden auch unseren Einsatz gegen die Zweckentfremdung von Wohnraum weiter stärken. Aufbauend auf den bisherigen Erfolgen sollen die Bezirke durch ein zentrales Auswertungsverfahren der zuständigen [Land] unterstützt werden.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "fc09faf86c358edf"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Zweckentfremdungsverbot verschärfen: weniger Tage im Jahr für Ferienwohnungen in Neben- und Zweitwohnungen.",
+      "zitat": "Wir verschärfen das Zweckentfremdungsverbot und reduzieren die zulässige Zahl von Tagen pro Jahr für die Nutzung von Neben- und Zweitwohnungen als Ferienwohnungen.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "844e8a924676fbec"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Landesfonds für Ersatzvornahmen bei unzumutbaren Wohnverhältnissen; Kosten an Eigentümer, bei Säumnis Beschlagnahme.",
+      "zitat": "Mit einem Landesfonds für Ersatzvornahmen sollen die Bezirke gezielt unzumutbare Wohnverhältnisse verbessern, die Kosten den Eigentümern in Rechnung stellen und bei Säumnis beschlagnahmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "6450ee3fd0ab2f94"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Förderprogramme und Anreize, damit Kommunen und Eigentümer leerstehende Immobilien im ländlichen Raum nutzen.",
+      "zitat": "Um leerstehende Gebäude im ländlichen Raum wieder nutzbar zu machen und damit die Attraktivität und Wirtschaftskraft dieser Regionen zu stärken, brauchen wir eine umfassende Leerstand-Strategie für den ländlichen Raum. Durch gezielte Förderprogramme und Anreize sollen Kommunen und private Eigentümer motiviert werden, leerstehende Immobilien in Wohn- oder Gewerberaum umzuwandeln.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "fa5cc1cddf47e689"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Abrissverbot für Mehrfamilienhäuser einführen.",
+      "zitat": "Wir werden daher neben einem Monitoring auch ein Abrissverbot für Mehrfamilienhäuser einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "5942862db1b331e4"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "bund",
+      "beschreibung": "Nebenkosten für Mieterinnen und Mieter transparenter und leichter nachvollziehbar machen.",
+      "zitat": "Die Nebenkosten für Mieterinnen und Mieter sollen transparenter und einfacher nachvollziehbar sein.",
+      "ursachen_ids": [
+        5402
+      ],
+      "pruefsumme": "615dac37c8be398f"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Recht der Eigenbedarfskündigung reformieren und auf die Kernfamilie beschränken.",
+      "zitat": "Zugleich wollen wir das Recht der Eigenbedarfskündigung reformieren und es auf die Wohnnutzung durch die Kernfamilie beschränken.",
+      "ursachen_ids": [
+        5401
+      ],
+      "pruefsumme": "cc4d8b46c4fe5b05"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Kostenlose Onlineplattform macht Mietpreisbremse-Ansprüche für Azubis und Studierende geltend.",
+      "zitat": "Indem wir in Kooperation mit Studierenden- und Azubi-Werken eine Onlineplattform schaffen, die als Rechtsdienstleister kostenlos und unkompliziert die Ansprüche von Azubis und Studierenden aus der Mietpreisbremse geltend macht, stellen wir sicher, dass die Mietpreisbremse auch durchgesetzt wird.",
+      "ursachen_ids": [
+        5405
+      ],
+      "pruefsumme": "9cfdbcf69508698d"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "bund",
+      "beschreibung": "Gebäudeenergiegesetz mit Förderung für fossilfreie Heizungen als Planungssicherheit für Eigentümer und Mietende",
+      "zitat": "Wir geben mit dem Gebäudeenergiegesetz und einer Förderung von bis zu 70 Prozent für den Einbau von fossilfreien Heizungen den Eigenheimbesitzer*innen, der Wirtschaft sowie den Mieter*innen und Vermieter*innen bis 2045 die nötige Planungssicherheit für Kauf und Einbau einer modernen klimafreundlichen Heizung wie der Wärmepumpe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5404
+      ],
+      "pruefsumme": "6e69da49e86cfa92"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "bund",
+      "beschreibung": "Zweckentfremdung und Leerstand durch Kurzzeitvermietung unterbinden.",
+      "zitat": "Zweckentfremdung und Leerstand von Wohnraum durch Kurzzeitvermietung sind zu unterbinden.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "70a8f3e4a54a1fad"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Vermittlungsprogramm „Wohnen für Hilfe“: Senior*innen mit ungenutzten Zimmern und junge Menschen als Wohnpartnerschaften.",
+      "zitat": "Mit dem neuen Vermittlungsprogramm „Wohnen für Hilfe“ schaffen wir neue Wege für bezahlbares und generationenübergreifendes Wohnen. Wir bringen Senior*innen mit ungenutzten Zimmern mit jungen Menschen zusammen, die im Alltag unterstützen und dafür eine entsprechend verringerte Miete zahlen müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "b65de44df0c85d76"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Mieter beim Kauf von selbstgenutztem Wohneigentum durch Eigenkapitalersatz unterstützen",
+      "zitat": "Mieter sollen beim Kauf von selbstgenutztem Wohneigentum z. B. durch Eigenkapitalersatz unterstützt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5401
+      ],
+      "pruefsumme": "89f11e98580ce938"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Leerstehende Häuser instand setzen lassen; Ersatzvornahme und Treuhänder vereinfachen.",
+      "zitat": "J ahrelang leerstehende Geisterhäuser müssen endlich instand gesetzt werden. Dafür wollen wir die Ersatzvornahme und die Einsetzung von Treuhändern vereinfachen.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "3aa279550426318f"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Abschreibungen im Wohnungsbau verbessern, um Investitionen attraktiver zu machen.",
+      "zitat": "Wir werden die steuerlichen Abschreibungen im Wohnungsbau verbessern – das macht Investitionen attraktiver und schafft schneller neuen Wohnraum.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5403
+      ],
+      "pruefsumme": "f9d1e7b2220e9ef1"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Kosten energetischer Sanierungen von der Erbschaft- und Schenkungsteuer abzugsfähig machen.",
+      "zitat": "Wir machen Kosten für energetische Sanierungen von der Erbschaft- und Schenkungsteuer abzugsfähig. So fördern wir die effiziente energetische Sanierung des Immobilienbestands.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5403
+      ],
+      "pruefsumme": "354296f494f64f7f"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Leerstand und öffentliche Gebäude für Kultur nutzen (Grenzfall: keine Wohnungen)",
+      "zitat": "Die Nutzung von Leerständen und öffentlichen Gebäuden für Kultur fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "2f6f07c1fe7e0f61"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Vorhandenen Leerstand besser nutzen",
+      "zitat": "Gleichzeitig muss vorhandener Leerstand besser genutzt werden.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "d63bfd0925da44e2"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "land",
+      "beschreibung": "Kommunen beim Abbau von Leerstand unterstützen und alternative Zwischennutzungen ermöglichen",
+      "zitat": "Kommunen sollen beim Abbau von Leerstand unterstützt werden und intelligente, alternative Zwischennutzungen ermöglichen, z. B. durch Start-ups, Pop-up-Stores oder nichtkommerzielle Treffpunkte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "009706fc874c0739"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "bund",
+      "beschreibung": "Mietwucher bekämpfen, indem der Nachweis für Mietende durch die Stärkung eines Straftatbestands erleichtert wird",
+      "zitat": "Mietwucher muss durch die Stärkung des […] bekämpft werden, um den Nachweis für Mieter*innen zu erleichtern und somit Verstöße gegen die Mietpreisbremse stärker zu ahnden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5405
+      ],
+      "pruefsumme": "2b54d3a5c8e44f2f"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "bund",
+      "beschreibung": "Strukturpolitik und Infrastruktur, um ländliche Regionen gegen Verödung zu stärken",
+      "zitat": "Wir wollen eine aktive Strukturpolitik und Infrastrukturinvestitionen, um Regionen außerhalb der Metropolen attraktiver zu machen und der Verödung ländlicher Regionen entgegenzuwirken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "de807795e979c1ac"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "bund",
+      "beschreibung": "CO2-Preise im Wärmebereich ablehnen, weil Mietende ihre Heizung nicht wechseln können",
+      "zitat": "Mieter*innen können ihre Heizungen nicht wechseln, deshalb lehnen wir CO2-Preise im Wärmebereich ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5402
+      ],
+      "pruefsumme": "e21873d8fcd2fbe6"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Landesprogramme „Neuer Schwung für alte Orte“ und „Jung kauft Alt“ für Bestandsimmobilien, Dorfkerne und Sanierung.",
+      "zitat": "Wir fördern bezahlbares Wohnen, indem wir: […] ein Landesprogramm „Neuer Schwung für alte Orte“ sowie „Jung kauft Alt“ aufsetzen, um Bestandsimmobilien für junge Familien zu erschließen, Dorfkerne zu beleben und die Sanierung alter Gebäude zu unterstützen.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "22d2fe3a02d0a4fb"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Gesetz gegen Mietwucher und gesetzliches Vorgehen gegen überhöhte Mieten bei möblierten Zimmern",
+      "zitat": "Wir werden uns für die Verabschiedung eines Gesetzes zur besseren Bekämpfung von Mietwucher stark machen und gesetzlich gegen stark überhöhte Mieten bei möblierten Zimmern vorgehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5405
+      ],
+      "pruefsumme": "8706e97e2028d6fa"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Förderprogramm „Jung kauft Alt“ verstetigen und ausbauen.",
+      "zitat": "Das Programm „Jung kauft Alt“ wollen wir verstetigen und ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "4a082b246e0ebd65"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Eigenbedarfskündigungen nur für Verwandte ersten Grades",
+      "zitat": "Eigenbedarfskündigungen müssen auf Verwandte ersten Grades beschränkt werden.",
+      "ursachen_ids": [
+        5401
+      ],
+      "pruefsumme": "94ee189dcd1aaa21"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Einbau von Wärmepumpen fördern, ohne andere Heiztechnologien zu diskriminieren",
+      "zitat": "Den Einbau von Wärmepumpen wollen wir fördern, ohne den Betrieb anderer Technologien zu diskriminieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5404
+      ],
+      "pruefsumme": "8d618f3dec6a71f2"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Geschäftsmodelle, die Wohnraum dem regulären Markt entziehen, wirksam begrenzen",
+      "zitat": "Geschäftsmodelle, die Wohnraum verteuern, verknappen oder dem regulären Markt entziehen, müssen wirksam begrenzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5406
+      ],
+      "pruefsumme": "0099775a68b4486d"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für den Umbau leerstehender Bürogebäude zu Wohnraum, gekoppelt an Mietpreisbindung.",
+      "zitat": "Gemeinsam mit der IBB starten wir ein Förderprogramm, das u.a. auch auf Bundesförderungen zurückgreift. Es unterstützt den Umbau leerstehender Bürogebäude und -flächen und hilft Eigentümer*innen beim zügigen Umbau zu Wohnraum. Die Förderung koppeln wir an die Mietpreisbindung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "d8017d0d8bea18f9"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Das Nebenkostenrecht vereinfachen, damit Vermieten attraktiver wird und Umlagen überschaubarer sind.",
+      "zitat": "Wir vereinfachen daher das Nebenkostenrecht.",
+      "ursachen_ids": [
+        5402
+      ],
+      "pruefsumme": "894389e2330942b0"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "bund",
+      "beschreibung": "Modernisierungsumlage zeitlich befristen, um Mietende zu entlasten",
+      "zitat": "Da die Investitionen der Vermieter*innen nur zeitlich befristet umgelegt werden dürfen, entlasten wir die Mieter*innen.",
+      "ursachen_ids": [
+        5404
+      ],
+      "pruefsumme": "fee0352d9014fa58"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "bund",
+      "beschreibung": "Das Heizungsgesetz vollständig auslaufen lassen.",
+      "zitat": "Das Heizungsgesetz mit seinen überzogenen Vorgaben muss vollständig auslaufen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5404
+      ],
+      "pruefsumme": "14e4dc9f86990344"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Kommunale Vorkaufsrechte gegen Leerstand und Spekulation konsequent nutzen",
+      "zitat": "[Partei] setzt auf eine ganzheitliche Gemeindeentwicklung und die Stärkung lokaler Handlungsfähigkeit, etwa durch die konsequente Nutzung kommunaler Vorkaufsrechte gegen Leerstand und Spekulation.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "658909dee262c437"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "bund",
+      "beschreibung": "Vermietung möblierter Wohnungen streng regulieren",
+      "zitat": "Die Vermietung möblierter Wohnungen muss streng reguliert […]",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "1ae4de69f0844e37"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Klare, verbindliche Regeln für die Untervermietung in angespannten Wohnungsmärkten schaffen, um Missbrauch zu verhindern.",
+      "zitat": "Wir werden klare und verbindliche Regeln für die Untervermietung in angespannten Wohnungsmärkten schaffen, um Missbrauch wirksam zu verhindern und Transparenz zu erhöhen.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "d15132a1617e6760"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Vermietende verpflichten, Fördermittel für Sanierungen zu nutzen und Vorteile an Mietende weiterzugeben",
+      "zitat": "Wir wollen Vermieter*innen dazu verpflichten, Fördermittel in Anspruch zu nehmen und die finanziellen Vorteile weiterzureichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5404
+      ],
+      "pruefsumme": "d6343ba11c047b57"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Innenentwicklung vor Außenentwicklung und Sanierung vor Neubau fördern (Grenzfall: kein ausdrücklicher Bezug zu leeren Wohnungen)",
+      "zitat": "Innenentwicklung vor Außenentwicklung, Sanierung vor Neubau fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "9d9b04149473db31"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Gesetz gegen die Zweckentfremdung von Wohnraum, das Kommunen mehr Handlungsspielraum gegen Spekulation gibt.",
+      "zitat": "Wir wollen: […] ein Gesetz, das die Zweckentfremdung von Wohnraum sanktioniert, um den Kommunen mehr Handlungsspielraum bei Spekulationen zu geben.",
+      "ursachen_ids": [
+        5406,
+        5407
+      ],
+      "pruefsumme": "fbf9107fac821a49"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "bund",
+      "beschreibung": "Grundsteuer nicht auf Mietende umlegen",
+      "zitat": "Die Grundsteuer darf nicht mehr als Teil der Betriebskosten auf die Mieter*innen umgelegt werden.",
+      "ursachen_ids": [
+        5402
+      ],
+      "pruefsumme": "892b548e3b30bbc8"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "EEG-Umlage, CO₂-Steuer und Gebäudeenergiegesetz abschaffen",
+      "zitat": "Ideologiegetriebene Kosten wie EEG-Umlage, CO₂-Steuer und das Gebäudeenergiegesetz (GEG) werden wir abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5404
+      ],
+      "pruefsumme": "eb83b4f51aef9212"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Kommunen mit Wohnungsleerstand unterstützen, unter anderem durch Engagement [Land] Wohnungsunternehmen im Umland.",
+      "zitat": "Das bedeutet die Nutzung des [Land] Siedlungssterns, ein Engagement von [Land] Wohnungsunternehmen in kleineren Kommunen bei Neubau und Sanierung von Wohnungsbeständen sowie die Unterstützung von Kommunen mit Wohnungsleerstand.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "2cc56540c64497ce"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für den Umbau leerstehender Büros zu bezahlbaren Wohnungen.",
+      "zitat": "Deshalb wollen wir den Umbau in Wohnraum mit einem neuen Förderprogramm unterstützen. Wo es möglich ist, wollen wir leerstehende Büros zu bezahlbaren Wohnungen umbauen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "75f6aee0263054c1"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "bund",
+      "beschreibung": "Initiativen gegen die Umwandlung von Wohnungen in gewerbliche Ferienwohnungen und gegen Wohnungsleerstand unterstützen",
+      "zitat": "In Bund, Ländern und Kommunen befürworten wir Initiativen zur strengeren Regulierung der Umwandlung von Wohnungen in gewerbliche Ferienwohnungen sowie gegen den Leerstand von Wohnraum.",
+      "ursachen_ids": [
+        5406,
+        5407
+      ],
+      "pruefsumme": "08f3a9eb9d8162a2"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Landeseigener, befristeter Altschuldenfonds für kommunale Wohnungsunternehmen und Genossenschaften",
+      "zitat": "Wir wollen einen landeseigenen, befristeten Altschuldenfonds auflegen, der kommunale Wohnungsunternehmen und Genossenschaften gleichbehandelt und verbliebene Altlasten schrittweise abbaut.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "791f90ba5421bce1"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Zweckentfremdung von Wohnraum ahnden",
+      "zitat": "Die Zweckentfremdung von […] geahndet werden.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "ee8dd3e1829916dc"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Öffentlich einsehbare Karte und App für die Meldung und Verfolgung von Verdachtsfällen illegaler Ferienwohnungen.",
+      "zitat": "Mit einer öffentlich einsehbaren, interaktiven Karte und einer entsprechenden App erleichtern wir die Meldung, Dokumentation und Verfolgung von Verdachtsfällen für illegale Ferienwohnungen.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "e1255dc1dd8177d8"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Flächendeckende Sanierungsberatung für sanierungsbedürftige Häuser",
+      "zitat": "Es braucht flächendeckende Beratungsangebote mit Sanierungsbeauftragten für alle sanierungsbedürftigen Häuser.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5403
+      ],
+      "pruefsumme": "9e62f73390f032d1"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Leerstand aktiv managen durch kommunales Leerstands- und Brachflächenmanagement sowie Zwischennutzungen fördern.",
+      "zitat": "Für mehr Tempo bei der Schaffung von Wohnraum wollen wir: […] Leerstand aktiv managen, etwa durch kommunales Leerstands- und Brachflächenmanagement sowie die Förderung temporärer Zwischennutzungen.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "7ae625abbff4cb03"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Integrierte ländliche Entwicklung soll unter anderem die Revitalisierung von Leerstand mit Wohnen und Freizeit verbinden.",
+      "zitat": "Wir fördern eine integrierte ländliche Entwicklung, die partizipative Beteiligung der Bevölkerung und regionale Kooperationen, um Wohnen, Freizeit, Naherholung und die Revitalisierung von Leerstand zu verbinden.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "3a39b945b3569f50"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Kommunale Wohnungsgesellschaften sollen mit Landesfördermitteln bezahlbare Wohnungen sanieren und Leerstände zurückbauen.",
+      "zitat": "Das werden wir ändern und dazu die 1:1 Kofinanzierung der Bundesmittel für den sozialen Wohnungsbau wiederbeleben und entsprechende Fördermittel für die Wohnungsbau- und Städtebauförderung zur Verfügung stellen. […] Auf diese Weise helfen wir, dass, neben anderen Anbietern von Wohnraum, die kommunalen Wohnungsgesellschaften bezahlbare Wohnungen sanieren, Leerstände zurückbauen und barrierereduzierten/-freien Wohnraum schaffen.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "36f3ffcc2f4c2900"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "bund",
+      "beschreibung": "Verbot der Umwandlung von Miet- in Eigentumswohnungen über 2025 hinaus verlängern.",
+      "zitat": "Die Möglichkeit zum Verbot der Umwandlung von Miet- in Eigentumswohnungen im BauGB wollen wir über 2025 hinaus verlängern.",
+      "ursachen_ids": [
+        5401
+      ],
+      "pruefsumme": "8d1894547ee0e26a"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "bund",
+      "beschreibung": "Belastungsmoratorium bei der Grundsteuer für Eigenheimbesitzer und Mieter",
+      "zitat": "Wir fordern ein Belastungsmoratorium für normale Eigenheimbesitzer und Mieter.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5402
+      ],
+      "pruefsumme": "0404063e205a82dd"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Inserate ohne Registrierung auf Vermietungsplattformen konsequent unterbinden.",
+      "zitat": "Inserate ohne Registrierung auf Plattformen werden wir konsequent unterbinden.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "56dbed81a8b128c4"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Regulierung der Plattformen (etwa Airbnb) mit Datenzugang, Transparenzpflichten und Schnittstellen verbindlich regeln.",
+      "zitat": "Regulierung bedeutet daher auch, Datenzugang, Transparenzpflichten und Schnittstellenanforderungen verbindlich zu regeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5406
+      ],
+      "pruefsumme": "7b75f7dff3cda3eb"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "bund",
+      "beschreibung": "Grundsteuer nicht vollständig auf Mietende umlegbar machen.",
+      "zitat": "Mieterinnen und Mieter wollen wir bei der Grundsteuer entlasten. Die Umlagefähigkeit der Grundsteuer darf deshalb nicht so weit gehen, dass der Eigentümer sämtliche Lasten auf die Mietparteien umlegen darf.",
+      "ursachen_ids": [
+        5402
+      ],
+      "pruefsumme": "de48430fbef1411d"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Digitale Tools, damit Behörden illegale Ferienangebote leichter finden und unterbinden können.",
+      "zitat": "[…] illegale Angebote zu finden, zu unterbinden und die betreffenden Apartments den Berlinerinnen und [Land] wieder als Wohnraum zur Verfügung zu stellen.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "e494fa6585b28c43"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für den Umbau von Handelsimmobilien zu Wohnnutzungen auflegen.",
+      "zitat": "Wir werden gemeinsam mit dem Bund das Programm „Lebendige Zentren“ um- und ausbauen und ein Programm für den Umbau von Handelsimmobilien für Wohn-, Büro- und Kulturnutzungen auflegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "972c5882ed41429b"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Einführung eines Leerstandskatasters zur systematischen Erfassung von Leerstand.",
+      "zitat": "Außerdem wollen wir die Einführung eines Leerstandskatasters zur systematischen Bestandserfassung von Leerstand.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "cf88576cfa6b54d8"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "bund",
+      "beschreibung": "Mietwucher durch Verschärfung des Wirtschaftsstrafrechts wirksam unterbinden.",
+      "zitat": "Mietwucher muss wirksam unterbunden werden, unter anderem durch Verschärfung des Wirtschaftsstrafrechts.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5405
+      ],
+      "pruefsumme": "843bdbb23fe8e324"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "bund",
+      "beschreibung": "Generelles Umwandlungsverbot für Mietwohnungen",
+      "zitat": "Mietwohnungen müssen durch ein generelles Umwandlungsverbot geschützt werden.",
+      "ursachen_ids": [
+        5401
+      ],
+      "pruefsumme": "fb857355b0d09fec"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Wirksame Kontrolle des Zweckentfremdungsverbots, zusammen mit der Mietpreisbremse.",
+      "zitat": "Damit Mieten für alle bezahlbar bleiben, fordern wir: […] die konsequente Anwendung der Mietpreisbremse in Universitätsstädten sowie in Küsten- und Tourismusregionen und die wirksame Kontrolle des Zweckentfremdungsverbots.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "06af3e23e500eb75"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Leerstandsmeldepflicht für Eigentümer und progressive Leerstandssteuer.",
+      "zitat": "Zusätzlich führen wir eine Leerstandsmeldepflicht für Eigentümer und eine progressive Leerstandssteuer ein, um langanhaltenden und spekulativen Leerstand unattraktiv zu machen.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "c0086c14cae24f2f"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Marktforschung und statistische Erfassung ausbauen, unter anderem durch Erhebungen über Privatübernachtungen.",
+      "zitat": "Wir wollen die Anstrengungen bei der Marktforschung und der statistischen Erfassung deutlich erhöhen, zum Beispiel durch Erhebungen über Privatübernachtungen (Sharing Economy), Gästezufriedenheit, Herkunft der Besucherinnen und Besucher etc.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5406
+      ],
+      "pruefsumme": "db279a31fec451ce"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "bund",
+      "beschreibung": "Zweckentfremdung von Wohnraum verbieten",
+      "zitat": "Wir wollen Zweckentfremdung von Wohnraum verbieten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5406,
+        5407
+      ],
+      "pruefsumme": "28250e6edfcc239e"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Baupolitik priorisiert Umnutzung von Büroflächen und Sanierung leer stehender Immobilien gegenüber Neubau.",
+      "zitat": "Wir werden eine Baupolitik umsetzen, die Aufstockung von Bestandsbauten, Umnutzung von Büroflächen und Sanierung leer stehender Immobilien gegenüber flächenintensivem Neubau priorisiert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "6f80cff35659046e"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Maßnahmen zur Aktivierung von Wohnungsbeständen und zur Reduzierung von Leerstand sollen gezielt ausgebaut werden.",
+      "zitat": "Neben der Förderung des Wohneigentums werden wir ein eigenständiges Programm zur Förderung des Mietwohnungsbaus auflegen. […] Gleichzeitig werden Maßnahmen zur Aktivierung von Beständen, zur Nachverdichtung und zur Reduzierung von Leerständen gezielt ausgebaut.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "4abc5db11c9e022b"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Konzepte und Landesförderprogramm, um leer stehende Gewerbeeinheiten zu bezahlbarem Wohnraum umzubauen.",
+      "zitat": "Dazu wollen wir Konzepte entwickeln, um verstärkt leer stehende Gewerbeeinheiten zu bezahlbarem Wohnraum umzubauen, und ein Landesförderprogramm auflegen, um den Umbau mit dem Aufbau von Mietpreis- und Belegungsbindungen zu verknüpfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "5636e2205f9f1e1d"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "land",
+      "beschreibung": "Auflagen für Beherbergung abbauen; Genehmigungen sowie Melde- und Nachweispflichten digital, einfach und schnell machen",
+      "zitat": "Wir werden: unnötige Auflagen für Beherbergung und Gastronomie abbauen und Genehmigungen sowie Melde- und Nachweispflichten digital, einfach und schnell machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5406
+      ],
+      "pruefsumme": "8a2d982142f3058b"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Wohnungsaufsicht durch mehr Personal, klare Zuständigkeiten und verbesserte Instrumente stärken, auch gegen illegale Zweckentfremdung.",
+      "zitat": "[…] durch mehr Personal, klare Zuständigkeiten und verbesserte rechtliche Instrumente stärken, um konsequent gegen Missstände wie Verwahrlosung, Überbelegung und illegale Zweckentfremdung vorzugehen.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "b298682c84b71794"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "bund",
+      "beschreibung": "Vorkaufsrecht für Kommunen stärken.",
+      "zitat": "Das Vorkaufsrecht für Kommunen muss gestärkt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5401
+      ],
+      "pruefsumme": "2ca184fe1e0123a3"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Erleichterte Dachaufstockungen und Umwandlung leerstehender Gewerberäume in Wohnraum.",
+      "zitat": "Für mehr Tempo bei der Schaffung von Wohnraum wollen wir: […] den Gebäudebestand und die vorhandene Infrastruktur effizienter nutzen, etwa durch erleichterte Dachaufstockungen und -ausbauten sowie die Umwandlung leerstehender Gewerberäume in Wohnraum.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "7e706643816680b9"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "bund",
+      "beschreibung": "Leerstandsabgabe von 10 Euro je Quadratmeter nach systematischer Erfassung",
+      "zitat": "Wohnungsleerstände müssen systematisch erfasst werden und dann mit einer Leerstandsabgabe von 10 Euro pro Quadratmeter belegt werden.",
+      "ursachen_ids": [
+        5407
+      ],
+      "pruefsumme": "6afb7b77e6151b3e"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "bund",
+      "beschreibung": "Stärkerer Schutz bei Eigenbedarfskündigungen für Mietende",
+      "zitat": "Wir wollen einen deutlich stärkeren Schutz bei Eigenbedarfskündigungen […]",
+      "ursachen_ids": [
+        5401
+      ],
+      "pruefsumme": "1321c293907a6abf"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "bund",
+      "beschreibung": "Zwangsräumungen in die Obdachlosigkeit verbieten",
+      "zitat": "Wir wollen Zwangsräumungen in die Obdachlosigkeit verbieten!",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5405
+      ],
+      "pruefsumme": "c431c6508eb6b4a6"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Generelles Verbot der Untervermietung von Sozialwohnungen, um Missbrauch zu verhindern.",
+      "zitat": "Um den Missbrauch zu verhindern, setzen wir uns für ein generelles Verbot der Untervermietung von Sozialwohnungen ein.",
+      "ursachen_ids": [
+        5406
+      ],
+      "pruefsumme": "278059777479836b"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Leer stehende Hotels, Hostels, Büroflächen und Unterkünfte für die temporäre Nutzung aktivieren.",
+      "zitat": "Es müssen zudem weitere leer stehende Hotels, Hostels, Büroflächen sowie Unterkünfte mit freien Kapazitäten für die temporäre Nutzung aktiviert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5407
+      ],
+      "pruefsumme": "d147fc98b9ca8781"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "bund",
+      "beschreibung": "Das Heizungsgesetz (Gebäudeenergiegesetz) abschaffen.",
+      "zitat": "Das Heizungsgesetz der Ampel schaffen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5404
+      ],
+      "pruefsumme": "18849fcb52e6261a"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "bund",
+      "beschreibung": "Hemmnisse für die Umwandlung von Mietwohnungen in Eigentum aufheben",
+      "zitat": "Eigentum ist Freiheit, schützt vor Altersarmut und vor Mietsteigerungen. Umwandlungshemmnisse wollen wir aufheben.",
+      "ursachen_ids": [
+        5401
+      ],
+      "pruefsumme": "2dd7d6e8a0499803"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "partei_id": 15,
+  "land": "ST",
+  "massnahmen": [
+    { "beschreibung": "Kommunale Wohnungsgesellschaften sollen mit Landesfördermitteln bezahlbare Wohnungen sanieren und Leerstände zurückbauen.", "ursachen_ids": [5407], "zitat": "Das werden wir ändern und dazu die 1:1 Kofinanzierung der Bundesmittel für den sozialen Wohnungsbau wiederbeleben und entsprechende Fördermittel für die Wohnungsbau- und Städtebauförderung zur Verfügung stellen. […] Auf diese Weise helfen wir, dass, neben anderen Anbietern von Wohnraum, die kommunalen Wohnungsgesellschaften bezahlbare Wohnungen sanieren, Leerstände zurückbauen und barrierereduzierten/-freien Wohnraum schaffen.", "seite": 190 },
+    { "beschreibung": "Kreditvergabe zu Sonderkonditionen für die Sanierung von Altbausubstanz ermöglichen (Bezug zu Leerstand nicht genannt).", "ursachen_ids": [], "ursachen_offen": [5407], "zitat": "Eine AfD-geführte Landesregierung wird die Kreditvergabe zu Sonderkonditionen für die Sanierung dieser Altbausubstanz […]", "seite": 58 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 5406, "seiten": [14, 56, 58, 157, 190, 228], "grund": "Wohnen- und Miet-Kapitel sowie Fundstellen gelesen; keine Regel gegen Kurzzeit- oder Ferienvermietung, keine Registrierung, keine Regelung zur Untervermietung. Wohneigentumsförderung (S. 14, 228) und Heizungsregeln für Vermieter (S. 157) ohne Bezug." }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 1–7); Kapitel „Ländlicher Raum und Kommunales“ (S. 188–192) vollständig; Kapitel „Kultur und Integration“ S. 55–59 (Altbau S. 58); Wohneigentum S. 14 und S. 228 (Familie und Finanzen); Fundstellen zu „ländlicher Raum“ S. 61, 84, 147, 159, 177, 188, 190–192, 200, 236, 238, 246, 249, 253; Tourismus-Kapitel S. 142–151 (Überschriften).
+
+Nicht erfasst (Stelle gelesen, nicht aufgenommen):
+- S. 190, Sozialer Wohnungsbau und barrierefreier Wohnraum: Neubau- und Mietthema, kein Leerstandsbezug.
+- S. 14, 228, Wohneigentumsförderung und Grunderwerbssteuer: Eigentumserwerb, nicht Vermietung oder Leerstand.
+- S. 142–151, Tourismusförderung: ausgeschlossen (allgemeine Tourismusförderung gehört nicht zu 5406).
+- S. 157, Vermieter bei der Wärmeversorgung: Energiethema, kein Ursachenbezug.
+- S. 61, Brauchtum im ländlichen Raum; S. 84, jahrgangsübergreifender Unterricht; S. 147, Führerschein-Zuschuss; S. 177, Landwirtschaft; S. 192, Dorfläden und Nahversorgung; S. 200, Fährverbindungen; S. 236–238, 246, Gesundheit und Hospiz: Belebung des ländlichen Raums ohne Wohnungsleerstand-Bezug (R7).
+- S. 159, Rückbau von Windkraft- und Solaranlagen: kein Wohnungsbezug (kein Rückbau von Leerstand).
+- S. 191, Infrastruktur und Verkehr: keine Wohnungsleerstand-Zusage.
+
+Richtungen ohne Maßnahme:
+- 5406 Kurzzeitvermietung begrenzen, Daten und Kontrolle, Vermietung freigeben: keine Stelle gefunden (Suchbegriffe ohne Treffer, Wohnkapitel und Fundstellen gelesen).
+- 5407 Leerstand sanktionieren (Leerstandsabgabe, Meldung): keine Zusage gefunden.
+- 5407 Leerstand durch Förderung aktivieren: nur die Altbau-Sanierung (S. 58) als offene Zuordnung, siehe JSON.
+
+Seiten ohne Text: S. 52, 53, 68, 69 (Trennseiten Kapitel Familie/Kultur), kein Inhaltsverlust.
+
+Grenzfälle: Leerstände-Rückbau in kommunalen Wohnungsgesellschaften (S. 190–191) als 5407 gewertet (R7 nennt Rückbau nicht ausdrücklich); Altbau-Sanierung (S. 58) als offen 5407 (kein Leerstandsbezug im Text).

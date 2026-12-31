@@ -1,0 +1,827 @@
+{
+  "pruefsumme": "dd2fed49676032b7050c224a9ce6df3d119d7d3e0fbf80b073e0190a6659c40b",
+  "thema": {
+    "id": 65,
+    "name": "Stress, Klima und Gleichbehandlung bei der Arbeit",
+    "ziel": "Beschäftigte bleiben bei der Arbeit gesund, werden respektvoll behandelt, für gleiche Arbeit gleich bezahlt und haben Arbeitsbedingungen, die zu ihrem Leben passen."
+  },
+  "ursachen": [
+    {
+      "id": 6501,
+      "beschreibung": "Vielen Betrieben fehlt Personal, die Arbeit verteilt sich auf weniger Menschen. 2023 erlebten rund 6 von 10 Beschäftigten Engpässe im Umfeld; Betroffene sind häufiger gestresst.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6502,
+      "beschreibung": "Viele Betriebe prüfen Belastungen nicht: 2023/24 machte rund ein Drittel keine Gefährdungsbeurteilung. Von den übrigen berücksichtigten nur rund zwei Drittel die Psyche.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6503,
+      "beschreibung": "Einen gesetzlichen Anspruch auf Homeoffice gibt es nicht. Arbeitgeber müssen die Ablehnung eines Wunsches nach mobiler Arbeit nicht begründen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6504,
+      "beschreibung": "Viele Arbeitgeber sehen Nachteile im Homeoffice: 2025 rund zwei Drittel der befragten Firmen bei Teamarbeit und Kommunikation, 41 Prozent bei der Innovationsfähigkeit.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6505,
+      "beschreibung": "Mobbing-Betroffenen fehlt oft Hilfe im Betrieb: 45 Prozent verneinten eine Anlaufstelle (andere: 32), 30 Prozent ein mögliches offenes Gespräch (andere: 6).",
+      "ebene": "bund"
+    },
+    {
+      "id": 6506,
+      "beschreibung": "Mobbing gilt als rechtlich schwer nachweisbar: In einer Studie hielt die Mehrheit von 13 befragten Fachleuten die Gesetzeslage für Betroffene für unzureichend (Einschätzung Befragter).",
+      "ebene": "bund"
+    },
+    {
+      "id": 6507,
+      "beschreibung": "Gehaltsunterschiede bleiben oft verborgen: Der Auskunftsanspruch gilt nur in Betrieben mit mehr als 200 Beschäftigten und wird dort in vielen Betrieben nicht genutzt.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6508,
+      "beschreibung": "Ohne Tarifvertrag ist der Lohnabstand größer: 2023 lag er bei Vollzeit im verarbeitenden Gewerbe bei 16 Prozent, mit Branchentarif bei 13. Ein Kausalnachweis ist das nicht.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6501
+      ],
+      "text": "Zu 1: Personal gewinnen oder halten, Personalvorgaben, Aufgaben abbauen, um Überlastung zu senken. Nicht: Pflege und Kliniken (eigenes Thema), Überstunden und Arbeitszeitgrenzen (Thema Arbeitszeit). Allgemeine Fachkräftezuwanderung ohne Bezug zur Belastung: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6502
+      ],
+      "text": "Zu 2: Pflichten der Betriebe zu psychischer Belastung (Gefährdungsbeurteilung, Anti-Stress-Regeln, Beratung) samt Kontrollen, Personal der Arbeitsschutzaufsicht und Sanktionen dazu, auch deren Lockerung. 'Arbeitsschutz stärken' oder 'entbürokratisieren' ohne Bezug zu Belastung oder Beurteilung: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6503,
+        6504
+      ],
+      "text": "Zu 3: Rechte auf Homeoffice oder mobiles Arbeiten und deren Ablehnung. Zu 4: was die Vorbehalte der Arbeitgeber betrifft (Führung, hybride Modelle, Ausstattung, Präsenzvorgaben). Steuerpauschalen und Coworking-Orte: nur als ursachen_offen. Homeoffice allein im öffentlichen Dienst: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6505,
+        6506
+      ],
+      "text": "Zu 5: Hilfe im Betrieb (Anlaufstellen, Vertrauenspersonen, Führungsschulung, Vorbeugung). Zu 6: Rechtslage (Mobbinggesetz, Straftatbestand, Beweislast, Klagerechte), auch deren Ablehnung. Nicht: sexuelle Belästigung (Thema Sexismus), Diskriminierung nach Merkmalen (Thema Diskriminierung), Mobbing ohne Arbeitsbezug. 'Gegen Mobbing' ohne Näheres: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6507
+      ],
+      "text": "Zu 7: Auskunftsrechte, Berichtspflichten, Gehaltsangaben, Umsetzung der EU-Transparenzrichtlinie, auch deren Begrenzung. Reine Klagerechte ohne Bezug zur Transparenz: nur als ursachen_offen. Nicht: Teilzeit, Elternzeit, Sorgearbeit (Thema Sexismus)."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6508
+      ],
+      "text": "Zu 8: Tarifbindung und Tarifverträge, etwa Allgemeinverbindlichkeit oder Vergabe an Tarifbetriebe, auch deren Ablehnung. Nicht: Mindestlohn und allgemeine Lohnhöhe ohne Tarifbezug. Aufwertung frauentypischer Berufe: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Polizeibeauftragten als Anlaufstelle für Polizist*innen stärken und weiterentwickeln",
+      "zitat": "Mit dem Polizeibeauftragten des Bundes haben wir eine Anlaufstelle für Polizist*innen und Bürger*innen geschaffen, die wir stärken und weiterentwickeln wollen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6505
+      ],
+      "pruefsumme": "8acca0bb1272ce25"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Fachkräfteoffensive für Kitas und Schulen mit Ausbau der Ausbildungskapazitäten und entlohnter Erzieherausbildung vereinbaren",
+      "zitat": "Wir wollen daher eine Fachkräfteoffensive für Kitas und Schulen verbindlich zwischen allen Bundesländern vereinbaren, die unter anderem den Ausbau von Ausbildungskapazitäten, eine entlohnte Ausbildung für Erzieherinnen und Erzieher, multiprofessionelle Teams […] umfasst.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "e1528cae6f28138b"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Tarifverträge sollen leichter für allgemeinverbindlich erklärt werden können, auch ohne Zustimmung der Arbeitgeberseite.",
+      "zitat": "Die Arbeitsministerien des Bundes und der Länder sollen Tarifverträge deutlich leichter für allgemeinverbindlich für alle Beschäftigten einer Branche erklären können – auch ohne Zustimmung der Arbeitgeberseite",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "7f2197016751acb1"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Das Entgelttransparenzgesetz soll zu einem Entgeltgleichheitsgesetz werden, das gleiche Bezahlung für gleichwertige Arbeit durchsetzt.",
+      "zitat": "Das Entgelttransparenzgesetz muss ein Entgeltgleichheitsgesetz werden, um gleiche Bezahlung für gleichwertige Arbeit durchzusetzen",
+      "ursachen_ids": [
+        6507
+      ],
+      "pruefsumme": "b30c4f72f2a8c274"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Mitbestimmung der Betriebsräte bei Personalbemessung und Gesundheitsschutz zu echten Mitbestimmungsrechten ausbauen",
+      "zitat": "Wir reformieren das Betriebsverfassungsgesetz und werden die Mitbestimmung der Betriebsräte bei strategischer Personalplanung und -bemessung, bei der Einführung von Künstlicher Intelligenz sowie bei Gesundheitsschutz und Weiterbildung im Betrieb zu echten Mitbestimmungsrechten mit Einigungserfordernis ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501,
+        6502
+      ],
+      "pruefsumme": "b3af15e33c44b0a3"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Arbeits- und Gesundheitsschutz ausbauen, mit Blick auf psychische Gesundheit",
+      "zitat": "Den Arbeits- und Gesundheitsschutz in der sich wandelnden Arbeitswelt bauen wir aus und passen ihn neuen Herausforderungen an – insbesondere mit Blick auf die psychische Gesundheit.",
+      "ursachen_ids": [
+        6502
+      ],
+      "pruefsumme": "9faae9d26fd3d36a"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Änderungen im Tarifvertragsgesetz, um die Bereitschaft zur Bindung an Tarifverträge zu stützen.",
+      "zitat": "Positive und negative Koalitionsfreiheit schützen. Wir stützen durch Änderungen im Tarifvertragsgesetz die Bereitschaft, sich an Tarifverträge zu binden.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "2ee9ed22ff97ad94"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Eine Ausbildungsumlage soll Ausbildungsbetriebe entlasten und Betriebe, die nicht selbst ausbilden, an den Kosten beteiligen.",
+      "zitat": "Eine Ausbildungsumlage muss Ausbildungsbetriebe entlasten und Betriebe, die nicht selbst ausbilden, an den Kosten der Ausbildung beteiligen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "9e75d9750f33a2eb"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Schutz vor Mobbing verbessern",
+      "zitat": "Den Schutz vor Mobbing werden wir verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6505,
+        6506
+      ],
+      "pruefsumme": "6c704d760d37e39b"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Pflicht zur bestellten Betriebsbeauftragten abschaffen und Schwellenwerte vereinheitlichen.",
+      "zitat": "Schluss mit immer mehr Betriebsbeauftragten. Die Pflicht zur Bestellung von Betriebsbeauftragten […] belastet kleine und mittlere Unternehmen sehr. Wir befreien sie davon und vereinheitlichen die Schwellenwerte, ab denen Beauftragte berufen werden müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6502
+      ],
+      "pruefsumme": "afd02c8bc80682b3"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Berichts- und Dokumentationspflichten für kleine und mittlere Unternehmen verringern.",
+      "zitat": "Wir wollen Schwellenwerte so gestalten, dass kleine und mittlere Unternehmen (KMU) stärker von Berichts- und Dokumentationspflichten befreit werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "36a47ab3e8ef40aa"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "EU-Entgelttransparenzrichtlinie umsetzen und das Entgelttransparenzgesetz zu einem wirksamen Lohngerechtigkeitsgesetz weiterentwickeln",
+      "zitat": "Wir wollen die Ungerechtigkeit beenden, dass Frauen immer noch weniger verdienen als Männer, und deswegen die EU-Entgelttransparenzrichtlinie bis 2026 in nationales Recht umsetzen. Wir werden das deutsche Entgelttransparenzgesetz zu einem wirksamen Lohngerechtigkeitsgesetz weiterentwickeln.",
+      "ursachen_ids": [
+        6507
+      ],
+      "pruefsumme": "d08fe6c86efcc1d4"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Ungelernte Erwerbsfähige, die legal in Deutschland leben, qualifizieren.",
+      "zitat": "Bei ungelernten Personen sind in erster Linie Erwerbsfähige zu qualifizieren, die bereits heute legal in Deutschland leben.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "1a6f54b9b52cd090"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche Aufträge und Subventionen nur an Unternehmen vergeben, die Tariflöhne zahlen.",
+      "zitat": "Öffentliche Aufträge und Subventionen sollen nur noch an Unternehmen vergeben werden, die Tariflöhne zahlen.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "2c7a21dad8f9a907"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Unnötige Stellen in Ministerien abbauen und in bürgernahen Diensten aufbauen.",
+      "zitat": "Um den Teufelskreislauf zu durchbrechen, wollen wir unnötige Stellen in Ministerien abbauen und dafür dort aufbauen, wo Bürger und Wirtschaft mehr Service und Unterstützung brauchen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "59a8925848f3c053"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Steuergrundfreibetrag für Rentner, damit Senioren im Arbeitsmarkt bleiben.",
+      "zitat": "Schaffung von Arbeitsanreizen für Rentner durch einen zusätzlichen Steuergrundfreibetrag in Höhe von 12.000 €",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "4813771c76696a5c"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "bund",
+      "beschreibung": "Dokumentations- und Berichtspflichten für Unternehmen abbauen, vereinfachen und digitalisieren",
+      "zitat": "Auch auf nationaler und EU-Ebene werden wir den Abbau von Bürokratie etwa durch Zusammenführung, Vereinfachung und Digitalisierung von Dokumentations- und Berichtspflichten vorantreiben.",
+      "ursachen_ids": [
+        6507
+      ],
+      "pruefsumme": "8eed793f87a1ccb6"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "bund",
+      "beschreibung": "Umfassendes Informations- und Beratungsangebot zu Gesundheit bei der Arbeit aufbauen",
+      "zitat": "Zudem brauchen wir ein umfassendes Informations- und Beratungsangebot.",
+      "ursachen_ids": [
+        6502
+      ],
+      "pruefsumme": "256099fd306b762c"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "bund",
+      "beschreibung": "Polizei personell so besetzen, dass sie Opfer unterstützen und Straftaten verfolgen kann.",
+      "zitat": "Es ist ein unhaltbarer Zustand, dass in manchen Städten die Polizei aufgrund akuten Personalmangels Kriminalitätsopfer nicht mehr wirklich unterstützen kann und selbst schwere Straftaten nicht mehr verfolgt werden. Das wollen wir ändern.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "a5a8328a031608c0"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "bund",
+      "beschreibung": "Dokumentationspflichten in Handwerk, Einzelhandel, Gastronomie und Hotellerie abbauen: Nachweise durch Anzeigerecht ersetzen.",
+      "zitat": "Wir kehren in Handwerk, Einzelhandel, Gastronomie oder Hotellerie bei Dokumentationspflichten die Beweislast um und ersetzen die regelmäßigen Nachweise durch ein Anzeigerecht von Verstößen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "ec6790b37783df96"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "bund",
+      "beschreibung": "Bessere Arbeitsschutzverordnungen gegen berufliche Überlastung und erzwingbare Mitbestimmung der Betriebsräte bei Personalbemessung und Vorbeugung von Belastungen.",
+      "zitat": "Wir brauchen bessere Arbeitsschutzverordnungen gegen berufliche Überlastung und erzwingbare Mitbestimmung für Betriebsräte bei Personalbemessung und der Vorbeugung von Belastungen",
+      "ursachen_ids": [
+        6502
+      ],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "85cfed308073d429"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "bund",
+      "beschreibung": "Tariftreuegesetz: größere öffentliche Aufträge des Bundes nur an Unternehmen mit Tarifbezahlung",
+      "zitat": "Durch ein Tariftreuegesetz werden wir größere öffentliche Aufträge des Bundes an Unternehmen vergeben, die nach Tarif bezahlen.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "4b5731d5785ade23"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "bund",
+      "beschreibung": "Das Tarifeinheitsgesetz soll abgeschafft werden; Arbeitgeberverbände sollen keine tariflosen Mitgliedschaften anbieten dürfen.",
+      "zitat": "Das Tarifeinheitsgesetz muss weg Arbeitgeberverbände dürfen keine tariflosen Mitgliedschaften anbieten",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "6ab3cd2f1ab0592d"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Bessere Betreuungsschlüssel in den Kitas, mit einer Fachkraft für höchstens 3 Kinder unter 3 Jahren und 7,5 Kinder ab 3 Jahren.",
+      "zitat": "Bessere Betreuungsschlüssel: mindestens eine*n Erzieher*in für maximal 3 Kinder unter 3 Jahren und für 7,5 Kinder ab 3 Jahren",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "28d49ab598855128"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "bund",
+      "beschreibung": "Gewerkschaften sollen ein Verbandsklagerecht erhalten, damit Betroffene nicht allein klagen müssen.",
+      "zitat": "Gewerkschaften brauchen ein Verbandsklagerecht, damit Betroffene nicht allein klagen müssen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6506
+      ],
+      "pruefsumme": "8b6c17b503a0fc39"
+    },
+    {
+      "kennung": "M26",
+      "ebene": "bund",
+      "beschreibung": "Fachkräfteeinwanderungsgesetz weiterentwickeln",
+      "zitat": "Wir werden das Fachkräfteeinwanderungsgesetz weiterentwickeln und die Digitalisierung der Verwaltungsentscheidungen vorantreiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "64db7362ede2414c"
+    },
+    {
+      "kennung": "M27",
+      "ebene": "bund",
+      "beschreibung": "Allgemeinverbindlicherklärung von Tarifverträgen erleichtern und Verbandsklagerecht für Gewerkschaften einführen",
+      "zitat": "Wir werden die Allgemeinverbindlicherklärung von Tarifverträgen erleichtern und ein Verbandsklagerecht für Gewerkschaften einführen.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "f440d5a85d7890e6"
+    },
+    {
+      "kennung": "M28",
+      "ebene": "bund",
+      "beschreibung": "Länder und Kommunen bei der Ausbildung von mehr Lehrkräften und Erziehern unterstützen.",
+      "zitat": "Um den Fachkräftemangel in pädagogischen Berufen aufzulösen, sind Länder und Kommunen bei der Ausbildung von mehr Lehrern und Erziehern zu unterstützen.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "78c67636d5cfb37b"
+    },
+    {
+      "kennung": "M29",
+      "ebene": "bund",
+      "beschreibung": "Allgemeinverbindlichkeit von Tarifverträgen erleichtern",
+      "zitat": "Deshalb wollen wir die Allgemeinverbindlichkeitserklärung von Tarifverträgen erleichtern.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "1b2f20c9af5790db"
+    },
+    {
+      "kennung": "M30",
+      "ebene": "bund",
+      "beschreibung": "Die Tarifbindung soll bei Produktionsstätten, die vergesellschaftet werden, beibehalten oder neu aufgenommen werden.",
+      "zitat": "Die Belegschaften sind dabei einzubeziehen und die Tarifbindung ist beizubehalten oder aufzunehmen",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "1db4e64a6dc399e0"
+    },
+    {
+      "kennung": "M31",
+      "ebene": "bund",
+      "beschreibung": "Modernisierung des Streikrechts: in kritischen Bereichen Schlichtung zu Beginn von Tarifverhandlungen, Ankündigungsfristen und Notbetrieb.",
+      "zitat": "In kritischen Bereichen wie Transport, Gesundheits- und Sozialversorgung, Kindertagesstätten, Energie, Brand- und Zivilschutz sowie Abfallentsorgung braucht es jedoch eine verpflichtende Schlichtungsvereinbarung zu Beginn von Tarifverhandlungen sowie Mindestankündigungsfristen sowie die Sicherstellung eines Notbetriebs.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6508
+      ],
+      "pruefsumme": "490b200d732f2764"
+    },
+    {
+      "kennung": "M32",
+      "ebene": "bund",
+      "beschreibung": "Abwanderung einheimischer Fachkräfte verhindern und Rückgewinnungsprogramme auflegen.",
+      "zitat": "Die Abwanderung von einheimischen, meist hochqualifizierten Arbeitskräften muss genauso wie die Abwanderung ganzer Unternehmen mit aller Kraft verhindert werden. Statt solcher Abwanderungen brauchen wir Rückgewinnungsprogramme für abgewanderte Leistungsträger.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "1959cfc5eeae33c4"
+    },
+    {
+      "kennung": "M33",
+      "ebene": "bund",
+      "beschreibung": "Ausbau von Homeoffice-Optionen als Begleitung von Arbeitszeitmodellen mit kürzerer Wochenarbeitszeit.",
+      "zitat": "Begleitet wird dies durch den Ausbau von flexiblen Betreuungsangeboten und Homeoffice-Optionen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6503
+      ],
+      "pruefsumme": "f4e62312f72db292"
+    },
+    {
+      "kennung": "M34",
+      "ebene": "bund",
+      "beschreibung": "Bei Transformationsförderung Tarifbindung als Bedingung festlegen",
+      "zitat": "Wenn öffentliche Gelder und Fördermittel für die Bewältigung der Transformation von Unternehmen eingesetzt werden, sollen sie konsequent an die Kriterien Tarifbindung, Standortentwicklung, Beschäftigungssicherung und Qualifizierungsstrategien gebunden werden.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "bdd8dda2f59577a2"
+    },
+    {
+      "kennung": "M35",
+      "ebene": "bund",
+      "beschreibung": "Künstliche Intelligenz, Robotik und Digitalisierung konsequent einsetzen, um Fachkräftemangel zu bekämpfen.",
+      "zitat": "Auch technologische Lösungen wie Künstliche Intelligenz (KI), Robotik und Digitalisierung oder ökonomische Produktivitätssteigerungen sind zur Bekämpfung eines etwaigen Fachkräftemangels konsequent umzusetzen.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "8aadef9a74de0461"
+    },
+    {
+      "kennung": "M36",
+      "ebene": "bund",
+      "beschreibung": "Refinanzierung der Tarifverträge in den Sozial- und Erziehungsdiensten sichern.",
+      "zitat": "Dafür muss die Refinanzierung der Tarifverträge insbesondere für den kommunalen wie den freigemeinnützigen Bereich gesichert werden",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "8097f7c3a00a7669"
+    },
+    {
+      "kennung": "M37",
+      "ebene": "bund",
+      "beschreibung": "Aktivierende Grundsicherung, um arbeitsfähige Bürgergeldempfänger in den Arbeitsmarkt zu bringen.",
+      "zitat": "Mehr kluge Köpfe und Ideen gewinnen wir durch: […] unser Konzept „Aktivierende Grundsicherung“, mit dem wir hunderttausende arbeitsfähige Bürgergeldempfänger in den Arbeitsmarkt zurückbringen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "7d102cfc0e7d654c"
+    },
+    {
+      "kennung": "M38",
+      "ebene": "bund",
+      "beschreibung": "Mehr Tariföffnungsklauseln, damit Regelungen für Betriebe vor Ort passender sein können.",
+      "zitat": "Mehr Tariföffnungsklauseln. So ermöglichen wir Regelungen, die sowohl für Mitarbeiterinnen und Mitarbeiter als auch für Betriebe vor Ort passender sein können als unflexible Pauschalregelungen in der Fläche.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "3b29f630f0ac3210"
+    },
+    {
+      "kennung": "M39",
+      "ebene": "bund",
+      "beschreibung": "Allgemeinverbindlichkeit von Tarifverträgen stärken.",
+      "zitat": "Allgemeinverbindlichkeit von Tarifverträgen stärken. Die zentrale Rolle im Tarifausschuss müssen weiter die Sozialpartner spielen.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "090a5437d7f8881a"
+    },
+    {
+      "kennung": "M40",
+      "ebene": "bund",
+      "beschreibung": "Koordinierungsstellen für betriebliche Gesundheitsförderung ausbauen",
+      "zitat": "Das Angebot der Koordinierungsstellen für betriebliche Gesundheitsförderung wollen wir weiter ausbauen.",
+      "ursachen_ids": [
+        6502
+      ],
+      "pruefsumme": "00a63d5015b841fa"
+    },
+    {
+      "kennung": "M41",
+      "ebene": "bund",
+      "beschreibung": "Staat als Arbeitgeber mit flächendeckendem Homeoffice attraktiver machen",
+      "zitat": "Wir wollen den Staat als Arbeitgeber attraktiver machen – mit flächendeckendem Homeoffice, Job-Sharing und Teilzeitmodellen im öffentlichen Dienst.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6503
+      ],
+      "pruefsumme": "3e0f56d357f39051"
+    },
+    {
+      "kennung": "M42",
+      "ebene": "bund",
+      "beschreibung": "Rechtssicherheit für Homeoffice und mobiles Arbeiten schaffen, Homeoffice als Unterfall mobilen Arbeitens definieren.",
+      "zitat": "Auch für das Homeoffice schaffen wir Rechtssicherheit und fördern damit mobile Arbeitsformen: Sofern freiwillig gewählt, definieren wir es unabhängig vom zeitlichen Umfang als einen Unterfall des mobilen Arbeitens.",
+      "ursachen_ids": [
+        6503
+      ],
+      "pruefsumme": "412d21c48483cbec"
+    },
+    {
+      "kennung": "M43",
+      "ebene": "bund",
+      "beschreibung": "Gehaltsangaben in Stellenausschreibungen grundsätzlich transparent machen",
+      "zitat": "Um mit marktwirtschaftlichen Mitteln die Gehälter am unteren Ende zu erhöhen, wollen wir Gehaltsangebote in Stellenausschreibungen grundsätzlich transparent machen.",
+      "ursachen_ids": [
+        6507
+      ],
+      "pruefsumme": "676590450586c101"
+    },
+    {
+      "kennung": "M44",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche Verwaltungen und öffentliche Betriebe sollen mit den Gewerkschaften Schritte für Entlastung vereinbaren, um den Personalmangel zu beheben.",
+      "zitat": "Öffentliche Verwaltungen und Betriebe in öffentlichem Eigentum müssen mit den Gewerkschaften realistische Schritte für Entlastung und gute Arbeit vereinbaren, um den Personalmangel zu beheben",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "ff1d2c7ddc65488b"
+    },
+    {
+      "kennung": "M45",
+      "ebene": "bund",
+      "beschreibung": "Maßnahmenpaket zur Fachkräftesicherung mit schulgeldfreien, vergüteten Ausbildungen und attraktiveren Arbeitsplätzen",
+      "zitat": "Wir setzen ein Maßnahmenpaket zur Fachkräftesicherung um. Darin machen wir uns für schulgeldfreie, vergütete Ausbildungen, einen attraktiven Arbeitsplatz […].",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "79837c0cce01ac3d"
+    },
+    {
+      "kennung": "M46",
+      "ebene": "bund",
+      "beschreibung": "Punktesystem für die Fachkräfteeinwanderung aus Nicht-EU-Staaten einführen.",
+      "zitat": "Für außereuropäische Fachkräfte ist das Fachkräfteeinwanderungsrecht zu reformieren. Im Rahmen eines Auswahlverfahrens werden wir ein Punktesystem mit klaren Auswahlkriterien, wie z. B. Berufserfahrung […] einführen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "bad3bf9ad83371be"
+    },
+    {
+      "kennung": "M47",
+      "ebene": "bund",
+      "beschreibung": "Betreuungsgehalt soll den Fachkräftemangel in Kitas verringern.",
+      "zitat": "Der bestehende Fachkräftemangel kann vor allem durch das von uns geforderte Betreuungsgehalt reduziert werden, das die Nachfrage nach Kita-Plätzen deutlich senken wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "9ef9307acdab0b87"
+    },
+    {
+      "kennung": "M48",
+      "ebene": "bund",
+      "beschreibung": "Ausbildungsgarantie fortsetzen",
+      "zitat": "Wir setzen unseren Weg der Ausbildungsgarantie fort.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "15a003f14309f4e2"
+    },
+    {
+      "kennung": "M49",
+      "ebene": "bund",
+      "beschreibung": "Bundeseinheitliche Kita-Qualitätsstandards mit bedarfsgerechtem Betreuungsschlüssel und multiprofessionellen Teams zur Entlastung des Personals.",
+      "zitat": "Wir wollen die frühkindliche Bildung durch bundeseinheitliche Kita-Qualitätsstandards fördern. Diese umfassen insbesondere einen bedarfsgerechten Betreuungsschlüssel, der pädagogische Arbeit, administrative Aufgaben und Ausfallzeiten einberechnet, den Abbau überflüssiger Bürokratie und den Einsatz von multiprofessionellen Teams zur Entlastung des Erziehungspersonals.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "586aaaaa09247726"
+    },
+    {
+      "kennung": "M50",
+      "ebene": "bund",
+      "beschreibung": "Einen Tarifvertrag für alle in der Weiterbildung Beschäftigten, mit dafür bereitgestellten Mitteln.",
+      "zitat": "Wir fordern einen Tarifvertrag für alle in der Weiterbildung Beschäftigten",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "3815358bd8def9d2"
+    },
+    {
+      "kennung": "M51",
+      "ebene": "bund",
+      "beschreibung": "Möglichkeit zu Homeoffice und mobiler Arbeit mit klaren Regeln",
+      "zitat": "Dazu gehört auch die Möglichkeit, im Homeoffice und mobil zu […] arbeiten – mit klaren Regeln und fairen Absprachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6503,
+        6504
+      ],
+      "pruefsumme": "288d34be7d02c158"
+    },
+    {
+      "kennung": "M52",
+      "ebene": "bund",
+      "beschreibung": "Arbeitsschutzbehörden sollen mehr Personal erhalten und Bußgelder deutlich erhöht werden.",
+      "zitat": "Arbeitsschutzbehörden brauchen mehr Personal und Bußgelder müssen empfindlich erhöht werden",
+      "ursachen_ids": [
+        6502
+      ],
+      "pruefsumme": "9702354d0449e17a"
+    },
+    {
+      "kennung": "M53",
+      "ebene": "bund",
+      "beschreibung": "Personalpartnerschaften zwischen Unternehmen erleichtern: freie Personalkapazitäten mit Zustimmung der Betriebsräte teilen.",
+      "zitat": "Personalpartnerschaften erleichtern und rechtssicherer machen. So können sich zwei Unternehmen im Rahmen einer Kooperation freie Personalkapazitäten mit Zustimmung der Betriebsräte untereinander zur Verfügung stellen.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "11395039c16c2b8a"
+    },
+    {
+      "kennung": "M54",
+      "ebene": "bund",
+      "beschreibung": "Homeoffice und Teilzeit, Jobsharing und flexible Arbeitszeiten sollen Frauen wie Männern die Vereinbarkeit von Beruf und Familie erleichtern.",
+      "zitat": "Flexible Arbeitszeiten, Teilzeit, Jobsharing, bzw. Topsharing und Homeoffice soll es Frauen wie Männern ermöglichen, Beruf und Familie besser zu vereinbaren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6503
+      ],
+      "pruefsumme": "52b2c61dae6729ca"
+    },
+    {
+      "kennung": "M55",
+      "ebene": "bund",
+      "beschreibung": "Bürokratiefreies Jahr für Betriebe, in dem sie keine Berichtspflichten erfüllen müssen; dazu Moratorium und jährlicher Abbau von Regularien.",
+      "zitat": "Wir wollen ein bürokratiefreies Jahr für Betriebe, in dem sie keine Berichtspflichten erfüllen müssen.",
+      "ursachen_ids": [
+        6501
+      ],
+      "ursachen_offen": [
+        6502
+      ],
+      "pruefsumme": "1e280d0da4c6a10a"
+    },
+    {
+      "kennung": "M56",
+      "ebene": "bund",
+      "beschreibung": "Gefährdungsbeurteilungen deutlich steigern, psychische Belastungen im Arbeitsschutz stärker beachten",
+      "zitat": "Deswegen werden wir eine deutliche Steigerung der durchgeführten ganzheitlichen Gefährdungsbeurteilungen vorantreiben, das betriebliche Eingliederungsmanagement (BEM) stärken und verbindlicher machen sowie Reha und Prävention ausbauen und Zugänge vereinfachen und verbessern.",
+      "ursachen_ids": [
+        6502
+      ],
+      "pruefsumme": "1ac96487d033f7cf"
+    },
+    {
+      "kennung": "M57",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Erwerbsanreize, Bürgergeld unattraktiver machen, um Fachkräftemangel zu verringern.",
+      "zitat": "Weitere Bausteine, die die Rente langfristig stabilisieren […] Reduzierung von Fachkräftemangel durch höhere Erwerbsanreize, indem Einkommensteuern gesenkt werden und das Bürgergeld unattraktiver gemacht wird",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "912bec172a896fd8"
+    },
+    {
+      "kennung": "M58",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Arbeitstagepauschale, die die Regeln zum häuslichen Arbeitszimmer und zur Homeoffice-Pauschale ersetzt.",
+      "zitat": "Eine großzügige Arbeitstagepauschale ersetzt und vereinfacht die bisherigen Regelungen zum häuslichen Arbeitszimmer, zur Homeoffice- und Entfernungskostenpauschale.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6503,
+        6504
+      ],
+      "pruefsumme": "b9906e0d8de332e7"
+    },
+    {
+      "kennung": "M59",
+      "ebene": "bund",
+      "beschreibung": "Verwaltung als Arbeitgeber attraktiver machen, durch flexible Arbeitszeitmodelle und schlankere Führung.",
+      "zitat": "Die Attraktivität der Verwaltungen als Arbeitgeber wollen wir durch flexible Arbeitszeitmodelle, kompetente und schlanke Führungsstrukturen sowie die frühzeitige Förderung von Leistungsträgern erhöhen.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "cd588e1206985727"
+    },
+    {
+      "kennung": "M60",
+      "ebene": "bund",
+      "beschreibung": "Einwanderung in den Arbeitsmarkt erleichtern: Blue Card für weitere Fachkräfte öffnen, Verdienstuntergrenzen abschaffen.",
+      "zitat": "Hochqualifizierten Fachkräften wollen wir die Einwanderung in den Arbeitsmarkt weiter erleichtern. Die Europäische Blue Card wollen wir für weitere nicht-akademische Fachkräfte öffnen und die unpraktikablen Verdienstuntergrenzen abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "a6fb1cb1626fa000"
+    },
+    {
+      "kennung": "M61",
+      "ebene": "bund",
+      "beschreibung": "EU-Entgelttransparenzrichtlinie zügig und vollständig umsetzen, Regeln zu Lohngefälle einklagbarer machen",
+      "zitat": "Deshalb werden wir die EU-Entgelttransparenzrichtlinie zügig und vollständig umsetzen.",
+      "ursachen_ids": [
+        6507
+      ],
+      "pruefsumme": "18eb2e24fbc2a3a6"
+    },
+    {
+      "kennung": "M62",
+      "ebene": "bund",
+      "beschreibung": "Allgemeinverbindlichkeitserklärung von Tarifverträgen erleichtern.",
+      "zitat": "Zudem wollen wir die Allgemeinverbindlichkeitserklärung von Tarifverträgen erleichtern.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "e968bf2402546dbe"
+    },
+    {
+      "kennung": "M63",
+      "ebene": "bund",
+      "beschreibung": "Bundesaufträge nur an Unternehmen vergeben, die nach Tarif bezahlen (Bundestariftreuegesetz)",
+      "zitat": "Wir werden mit einem Bundestariftreuegesetz dafür sorgen, dass öffentliche Aufträge des Bundes nur an Unternehmen gehen, die ihre Beschäftigten nach Tarif bezahlen.",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "bd0e53133fb4ef34"
+    },
+    {
+      "kennung": "M64",
+      "ebene": "bund",
+      "beschreibung": "Lehrkräfte von fachfremden Aufgaben entlasten, etwa durch Unterstützungsteams.",
+      "zitat": "Die Lehrer müssen von fachfremden Aufgaben entlastet werden und sich wieder auf das Unterrichten konzentrieren können.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "09383ea533de3d93"
+    },
+    {
+      "kennung": "M65",
+      "ebene": "bund",
+      "beschreibung": "Lehr- und Erziehungspersonal soll so ausreichend sein, dass an Schulen eine Vertretungsreserve von 10 Prozent aufgebaut werden kann.",
+      "zitat": "Um das zu ändern, braucht es genügend Lehr- und Erziehungspersonal, damit eine Vertretungsreserve von 10 Prozent an den Schulen aufgebaut werden kann",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "b40d58f1721df555"
+    },
+    {
+      "kennung": "M66",
+      "ebene": "bund",
+      "beschreibung": "Mehr Personal in den Justizbehörden und weniger Verfahren.",
+      "zitat": "Wir wollen deutlich mehr Personal in den Justizbehörden und eine Reduzierung der Verfahrenszahlen.",
+      "ursachen_ids": [
+        6501
+      ],
+      "pruefsumme": "9d2e25c8836a97e6"
+    },
+    {
+      "kennung": "M67",
+      "ebene": "bund",
+      "beschreibung": "Vorschriften und Berichts- sowie Dokumentationspflichten für Mittelstand und Landwirte drastisch reduzieren.",
+      "zitat": "Strangulierende Bürokratie und wettbewerbsverzerrende Vorschriften reduzieren wir durch: […] drastische Reduzierung von Vorschriften, Berichts- und Dokumentationspflichten für Mittelstand und Landwirte",
+      "ursachen_ids": [
+        6501
+      ],
+      "ursachen_offen": [
+        6502
+      ],
+      "pruefsumme": "e1814d350d5e80d1"
+    },
+    {
+      "kennung": "M68",
+      "ebene": "bund",
+      "beschreibung": "Digitale Bundesagentur für Einwanderung (Work-and-Stay-Agentur) für ausländische Fachkräfte einrichten.",
+      "zitat": "Dazu richten wir eine digitale Bundesagentur für Einwanderung („Work-and-Stay-Agentur“) ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6501
+      ],
+      "pruefsumme": "09a33d700586d85b"
+    },
+    {
+      "kennung": "M69",
+      "ebene": "bund",
+      "beschreibung": "Ein Bundestariftreuegesetz soll öffentliche Aufträge nur an Unternehmen vergeben, die tarifvertragliche Standards einhalten; dazu ein Aktionsplan zur Tarifbindung.",
+      "zitat": "In einem Bundestariftreuegesetz muss festgeschrieben werden, dass öffentliche Aufträge nur noch diejenigen Unternehmen bekommen, die tarifvertragliche Standards einhalten",
+      "ursachen_ids": [
+        6508
+      ],
+      "pruefsumme": "2e170ae7115dbbdc"
+    }
+  ]
+}

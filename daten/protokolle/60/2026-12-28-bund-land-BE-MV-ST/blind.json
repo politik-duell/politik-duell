@@ -1,0 +1,4627 @@
+{
+  "pruefsumme": "15858153591ddc0260e8893a2ca5d948655b0b77753126eac6f3e0b73387d0ae",
+  "thema": {
+    "id": 60,
+    "name": "Natur, Wald und Wasser",
+    "ziel": "Menschen erleben vor Ort vielfältige Natur und gesunde Wälder, können in Seen baden und sich darauf verlassen, dass ihr Trinkwasser sauber bleibt."
+  },
+  "ursachen": [
+    {
+      "id": 6001,
+      "beschreibung": "Höfe wirtschaften unter Preis- und Kostendruck intensiv; Vögeln und Insekten fehlen Brachen, Hecken und Nahrung, auch durch Dünger und Pflanzenschutz. Vogelindex Agrarland 2024: 79 % vom Ziel.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6002,
+      "beschreibung": "Schutzgebiete sichern die Natur nicht verlässlich: Laut EuGH (2023) fehlten für 737 von 4606 FFH-Gebieten die nötigen Erhaltungsmaßnahmen (Stand 2020).",
+      "ebene": "land"
+    },
+    {
+      "id": 6003,
+      "beschreibung": "Neue Fläche wird für Gewerbe und Wohnen belegt, während Ortskerne teils leer stehen; Gemeinden konkurrieren um Firmen und Einwohner. 2022–2025: +48 ha Siedlung und Verkehr pro Tag.",
+      "ebene": "land"
+    },
+    {
+      "id": 6004,
+      "beschreibung": "Dünger aus der Landwirtschaft und Abwasser tragen zu viele Nährstoffe ein: Seen veralgen (Wärme fördert Blaualgen), Nitrat belastet Grundwasser. 2021 waren nur 24,7 % der großen Seen gut.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6005,
+      "beschreibung": "Arzneimittel, Industriechemikalien und andere Spurenstoffe gelangen ins Wasser; übliche Kläranlagen entfernen sie nicht oder nur unvollständig, manche bauen sich kaum ab.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6006,
+      "beschreibung": "Dürre, Hitze und Borkenkäfer treffen Wälder, die dafür oft schlecht gerüstet sind, etwa reine Fichtenbestände; Wildverbiss gefährdet mancherorts den Nachwuchs. Stand 2025: nicht erholt.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6001
+      ],
+      "text": "Zu 1: Pflanzenschutz, Brachen, Hecken, Blühflächen, Agrarförderung und Vergütung für Naturleistungen, Entlastung der Höfe mit Naturbezug, Ökolandbau mit Naturbezug, auch Lockerungen dieser Vorgaben. Nicht dazu: Tierhaltung, Wolf (eigenes Thema). Reines Düngerecht gehört zu 4. Höfehilfe oder Preisfragen ohne Naturbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6002
+      ],
+      "text": "Zu 2: Ausweisung, Pflege, Personal und Geld für Schutzgebiete, Biotopverbund, Vertragsnaturschutz in Gebieten, auch Lockerung oder Stopp von Schutzgebieten. Nicht dazu: Pestizidregeln außerhalb (1), Artenschutz nur als Hürde für Bauvorhaben: nur als ursachen_offen. Renaturierung allgemein: 2; Moore nur für den Klimaschutz: nicht hier."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6003
+      ],
+      "text": "Zu 3: Flächensparziel, Innenentwicklung, Brachen nutzen, Entsiegelung mit Naturziel, Gemeindefinanzen mit Flächenbezug, auch mehr Bauland und gelockerte Außenbereichsregeln. Nicht dazu: Wohnungsbau ohne Aussage zur Fläche (Miete), Stadtgrün und Starkregen (Hitze und Unwetter). Gewerbeförderung ohne Flächenbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6004
+      ],
+      "text": "Zu 4: Düngerecht, Nitrat, Gülle, Gewässerrandstreifen, Phosphor, Kanalisation und Kläranlagen wegen Nährstoffen, Seensanierung, auch Lockerung von Düngeauflagen. Nicht dazu: Ammoniak in der Luft (Lärm und Luft), Hochwasser. Ausbau von Kläranlagen ohne Stoffangabe: 4 und 5 nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6005
+      ],
+      "text": "Zu 5: PFAS, Arzneimittel, Mikroplastik im Wasser, vierte Reinigungsstufe, Herstellerbeteiligung an Reinigungskosten, Stoffverbote und deren Ablehnung. Nicht dazu: Nitrat und Phosphor (4), Verpackungsmüll. Wasserversorgung in öffentlicher Hand ohne Bezug zur Belastung: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6006
+      ],
+      "text": "Zu 6: Waldumbau, Mischwald, Wiederbewaldung, Jagd und Verbiss, Wasserrückhalt im Wald, Hilfe für Waldbesitzer, Nutzung oder Stilllegung von Wald. Nicht dazu: Treibhausgase senken (Klimaschutz), Holz als Brennstoff ohne Waldbezug. Rodung für Windräder oder Gewerbe: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Schnelle Umsetzung der EU-Wiederherstellungsverordnung",
+      "zitat": "Die Bewahrung und Entwicklung naturnaher Lebensräume sind für eine gesunde Zukunft essenziell. Um sie zu erhalten, setzen wir uns für eine schnelle Umsetzung der EU-Wiederherstellungsverordnung ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "ebd3ab5251ff1530"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Leer gefallene Shoppingcenter in die öffentliche Hand überführen und gemeinschaftlich betreiben.",
+      "zitat": "Insbesondere leer gefallene Shoppingcenter wollen wir dafür in die öffentliche Hand überführen und gemeinschaftlich und demokratisch über Quartiers-Sorgeräte betreiben.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "ed97590f94c277ed"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Parks, Wälder, Friedhöfe, Kleingärten und Wasserflächen sollen nicht bebaut werden.",
+      "zitat": "Parks, Wälder, Friedhöfe, Kleingärten und Wasserflächen sind für das Leben in der sommerlichen Stadt essenziell wichtig. Sie dürfen nicht bebaut werden.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "e107b2f0bdd9e589"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Bauland aktivieren und neue Wohngebiete durch Kommunen entwickeln, mit Unterstützung des Landes",
+      "zitat": "Aktivierung und Bereitstellung von Bauland sowie Entwicklung neuer Wohngebiete durch die Kommunen, unterstützt durch das Land.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "179d2eb17d6a67cf"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Grundsteuer C auf unbebaute, aber baureife Grundstücke einführen",
+      "zitat": "Wir führen eine Grundsteuer C für unbebaute, aber baureife Grundstücke ein, um Anreize zu schaffen, diese Flächen schneller zu bebauen oder zu verkaufen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "ce81b2368a3532c1"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Direktförderungen und Zuschüsse für Investitionen in Infrastruktur, Maschinen und Digitalisierung",
+      "zitat": "Investitionsanreize werden gebündelt: Mit Direktförderungen und Zuschüssen erleichtern wir Investitionen in Infrastruktur, Maschinen und Digitalisierung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "96e82a7149581d31"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Finanzausstattung der Kommunen verbessern, ohne sie zu Windrad- und Solarflächen zu drängen",
+      "zitat": "Wir werden die Kommunen nicht mit Steuergeld dazu drängen, immer neue Windrad- und Solaranlagen zu erlauben, sondern auch […] ohne Errichtung solcher Anlagen die Finanzausstattung der Kommunen verbessern.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "041dd4eff61fdde1"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Jagdrecht modernisieren, um Wildbestände zu steuern und die Waldverjüngung zu sichern.",
+      "zitat": "Ein modernisiertes Jagdrecht ist zudem notwendig, um Wildbestände effektiv zu managen und die Waldverjüngung zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "84167f1efe71ffb4"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für den Umbau leerstehender Büros zu Wohnraum, mit IBB und Bundesförderung",
+      "zitat": "Gemeinsam mit der IBB starten wir ein Förderprogramm, das u.a. auch auf Bundesförderungen zurückgreift. Es unterstützt den Umbau leerstehender Bürogebäude und -flächen und hilft Eigentümer*innen beim zügigen Umbau zu Wohnraum.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "7c03ad504430f0e0"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Bodenschonende, naturverträgliche Landwirtschaft leichter machen und Planungssicherheit schaffen.",
+      "zitat": "Wir sind sicher, dass man auch im konventionellen Bereich mit kluger Landwirtschaft gut und nachhaltig arbeiten kann: bodenschonend, tierwohlgerecht, klimaangepasst. Wir wollen es leichter machen, das zu tun, und Planungssicherheit schaffen.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "719c3b7c08113cab"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Natur- und Prozessschutzflächen bedarfsgerecht ausweisen.",
+      "zitat": "Wir wollen: […] Natur- und Prozessschutzflächen bedarfsgerecht ausweisen.",
+      "ursachen_ids": [
+        6002,
+        6006
+      ],
+      "pruefsumme": "e20b8536fbec2bd8"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Erhalt und Sicherung von Kleingartenanlagen und Grünflächen durch Bebauungspläne",
+      "zitat": "Hierfür wollen wir die im Flächennutzungsplan ausgewiesenen Grünflächen/Kleingartenanlagen der Schutzkategorie 2 nach dem Kleingartenentwicklungsplan langfristig erhalten und durch festgesetzte Bebauungspläne weiter sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "7b9f0b582fa55e05"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "bund",
+      "beschreibung": "Mittel aus Naturschutzfonds und Aktionsprogramm flächendeckend einsetzen, um Wälder, Moore und Flussauen zu schützen.",
+      "zitat": "Mittel aus dem Aktionsprogramm Natürlicher Klimaschutz und dem Naturschutzfonds sollen flächendeckend eingesetzt werden, um Wälder, Moore, Flussauen oder Stadtgrün zu schützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "324d94a6ff22daba"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Vertragsnaturschutz über Mittel der zweiten Säule honorieren, mit Einkommenskomponente für Landwirte",
+      "zitat": "Wir werden: […] vertraglich abgesicherte Maßnahmen zugunsten des Natur- und Umweltschutzes über die Mittel aus der zweiten Säule honorieren.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "021deb54405e74a6"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Keine neuen Bauprojekte auf bisherigen Grün-, Wald- oder Wasserflächen",
+      "zitat": "Neue Bauprojekte dürfen nicht auf bisherigen Grün-, Wald- oder Wasserflächen entstehen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "b0fcc4b3fdc6652b"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Windanlagen im Wald grundsätzlich ablehnen",
+      "zitat": "Um ein wichtiges Ökosystem zu schützen, lehnen wir Windanlagen im Wald grundsätzlich ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "cfa19a42fa02587c"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "bund",
+      "beschreibung": "Initiativen gegen Leerstand von Wohnraum und gegen Umwandlung in Ferienwohnungen unterstützen.",
+      "zitat": "In Bund, Ländern und Kommunen befürworten wir Initiativen zur strengeren Regulierung der Umwandlung von Wohnungen in gewerbliche Ferienwohnungen sowie gegen den Leerstand von Wohnraum.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "49e15ae9a8d9df31"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Umweltverträglichkeitsprüfungen bei Windkraftprojekten deutlich verschärfen.",
+      "zitat": "Ergänzend werden wir die Umweltverträglichkeitsprüfungen deutlich verschärfen, damit die tatsächlichen ökologischen Folgen von Windkraftprojekten nicht länger im Genehmigungsverfahren marginalisiert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "4cef481d9cf2dcfc"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Förderanträge für Wald digitalisieren und vereinfachen.",
+      "zitat": "Förderanträge digitalisieren und vereinfachen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "913df60055a12ffc"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "bund",
+      "beschreibung": "Pflanzenschutz-Zulassung beschleunigen; das Zukunftsprogramm Pflanzenschutz abschaffen.",
+      "zitat": "Für besseren Pflanzenschutz. Wir bekennen uns zum Einsatz chemisch-synthetischer Pflanzenschutzmittel. Das sogenannte „Zukunftsprogramm Pflanzenschutz“ schaffen wir ab. Das Zulassungsverfahren passen wir an, damit innovative Produkte schneller verfügbar sind und die Nutzung und Förderung biologischer und risikoreduzierter Mittel vereinfacht wird.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "c6918ec3ef3f6fa3"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Wettbewerbsnachteile privater Forstbetriebe gegenüber dem Landesforstbetrieb abbauen",
+      "zitat": "Wettbewerbsnachteile für privatwirtschaftliche Betriebe gegenüber der Landesforstanstalt abbauen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "46b610a33bcf545b"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Keine weitere militärische Erweiterung von Truppenübungsplätzen, unter anderem in der Letzlinger Heide und im Zeitzer Forst.",
+      "zitat": "Wir lehnen jede weitere militärische Erweiterung von Truppenübungsplätzen in [Land] ab – insbesondere in der Letzlinger Heide und im Zeitzer Forst.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "8327f806a3d10bb1"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Spekulation mit Bauland eindämmen und aktive, langfristige Bodenpolitik fördern.",
+      "zitat": "Wir wollen die Spekulation mit Bauland eindämmen sowie eine aktive, langfristige Bodenpolitik und eine nachhaltige Stadtentwicklungspolitik mit gemischten Quartieren fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "fabeddf15b002bb1"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Grün- und Erholungsflächen zwischen den Siedlungsachsen dauerhaft schützen.",
+      "zitat": "Zwischen den Achsen schützen wir dauerhaft Grün- und Erholungsflächen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "c4bbe34b587e62b6"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Innenentwicklung vor Außenentwicklung und Sanierung vor Neubau fördern.",
+      "zitat": "Innenentwicklung vor Außenentwicklung, Sanierung vor Neubau fördern.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "4c6a96470dfa072b"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "In Tegel auf den ehemaligen Flughafenflächen bis zu 12.000 Wohnungen schaffen",
+      "zitat": "Neben der Entwicklung des Wirtschafts- und Wissenschaftsstandortes treiben wir in Tegel mit landeseigenen Wohnungsbaugesellschaften und gemeinwohlorientierten Genossenschaften den Wohnungsbau zügig voran. […] So schaffen wir dort insgesamt bis zu 12.000 neue Wohnungen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "237c1adb0e3fa9a9"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Abschussplanung mit Grundbesitzern abstimmen, möglichst auf Basis von Verbissgutachten.",
+      "zitat": "Bei der Festlegung der Abschusspläne setzen wir auf eine enge Abstimmung zwischen Grundbesitzern und Jägern – nach Möglichkeit auf Basis wissenschaftlicher Erkenntnisse, etwa durch Verbissgutachten und die Bewertung von Schälschäden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "88777a6448e4ad32"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung weiterentwickeln, mehr Spielräume für bezahlbares Bauen.",
+      "zitat": "Die Landesbauordnung weiterentwickeln – weniger Bürokratie, mehr Nachhaltigkeit, mehr Spielräume für bezahlbares Bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "32c6cd563b62d6a4"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Bestehende Naturschutzräume aufwerten und vernetzen, bedrohte Arten gezielt schützen, statt pauschal immer mehr Fläche aus der Produktion zu nehmen.",
+      "zitat": "Wir setzen uns dafür ein, bestehende Naturschutzräume qualitativ aufzuwerten und zu vernetzen, sowie bedrohte Tier- und Pflanzenarten gezielt zu schützen, statt pauschal immer mehr Fläche aus der Produktion zu nehmen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "6817f400cfdb570d"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Naturwälder und alte Wälder als Rückzugsräume erhalten",
+      "zitat": "Um unsere Wälder klimaresilient und zukunftsfest zu machen, werden wir: […] Naturwälder und alte Wälder als letzte Rückzugsräume erhalten.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "4a7abcff5885940d"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Überflüssige Bauvorschriften abschaffen; Waldgesetz so reformieren, dass Wildwuchs nicht vorschnell als Wald gilt.",
+      "zitat": "Wir werden überflüssige Bauvorschriften abschaffen. So werden wir das Waldgesetz grundlegend reformieren, damit Wildwuchs auf Grundstücken nicht vorschnell zu Wald deklariert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "d97cbb98bf2db635"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "bund",
+      "beschreibung": "Agroforstsysteme in der Fläche ausbauen, also Bäume und Ackerkultur kombinieren",
+      "zitat": "Wir bringen Agroforstsysteme raus aus der Nische und rein in die Fläche.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "750625e7543c3410"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Langfristige, auskömmliche Finanzierung [Partei] Bandes",
+      "zitat": "Wir wollen dieses Naturmonument langfristig und auskömmlich finanzieren und die Errichtung eines Besucherzentrums vorantreiben.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "33b068db40d01e50"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Öffentliches Gewerbeflächenkataster und aktives Standortmarketing",
+      "zitat": "Ein öffentliches Gewerbeflächenkataster und ein aktives Standortmarketing sollen Investitionen in [Land] erleichtern.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "2f19ff5aae6abb5d"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "bund",
+      "beschreibung": "Unterstützung von Landwirten beim Übergang auf nasse Bewirtschaftung von Mooren",
+      "zitat": "Wir unterstützen Landwirt*innen beim Übergang auf nasse Bewirtschaftung und werden die Rahmenbedingungen so gestalten, dass Genehmigungsverfahren für den Umstieg einfacher und schneller funktionieren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "228d1ae30e813395"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Gezielte Förderung von Weidetierhaltung für naturschutzfachliche Ziele.",
+      "zitat": "Die gezielte Förderung von Weidetierhaltung auch zur Erreichung von naturschutzfachlichen Zielstellungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "463cde29c032c160"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "EU-Wiederherstellungsverordnung vollständig aufheben; keine zusätzliche Unterschutzstellung landwirtschaftlich genutzter Flächen.",
+      "zitat": "Wir sprechen uns dafür aus, die Wiederherstellungsverordnung vollständig aufzuheben, […] Zusätzliche Unterschutzstellung von heute land- und forstwirtschaftlich genutzten Flächen lehnen wir ab.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "127e8f1d27ab9e11"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Wirtschaftliche Freiheitszonen in strukturschwachen Regionen mit schnelleren Planungsverfahren und steuerlichen Anreizen",
+      "zitat": "In besonders strukturschwachen Regionen wollen wir wirtschaftliche Freiheitszonen einrichten. Dort schaffen wir befristet einen vereinfachenden regulatorischen Rahmen, beschleunigen wir Planungs- und Genehmigungsverfahren deutlich, reduzieren Dokumentationspflichten und begünstigen Investitionen steuerlich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "45552c98675e8885"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Professionelles Wildtiermanagement und Schutz der Naturverjüngung",
+      "zitat": "Ein professionelles Wildtiermanagement ist unerlässlich für gesunde Wälder. Deshalb setzen wir auf den Schutz von Naturverjüngung und Neupflanzungen, um Waldökosysteme zu stützen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "ece73af48039a8f3"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Umwidmung von Kleingartenflächen zu Bauland verhindern.",
+      "zitat": "Kleingartenanlagen sichern, Umwidmungen zu Bauland verhindern und Vereine beim Reaktivieren leerstehender Parzellen unterstützen,",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "fc12ba45c304fd30"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Differenziertes Wildtiermanagement, damit natürliche Waldverjüngung möglich wird",
+      "zitat": "Damit eine natürliche Waldverjüngung auf der gesamten Waldfläche möglich wird, ist ein differenziertes Wildtiermanagement notwendig.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "281e063e189634a9"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Anreize für private Eigentümer zur teilweisen Entsiegelung",
+      "zitat": "Private Eigentümer sollen gezielt Anreize erhalten, ihre Flächen teilweise zu entsiegeln.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "1436fccd1bc65008"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Landwirtschaftliche Nutzflächen für andere Zwecke deutlich begrenzen.",
+      "zitat": "Die Inanspruchnahme landwirtschaftlicher Nutzflächen für andere Zwecke – etwa Versiegelung, Industrieansiedlungen auf der „grünen Wiese“, Zersiedelung oder Ausgleichsmaßnahmen – wollen wir deutlich begrenzen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "c2ce8293878ec29b"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Für Gleichrangigkeit von Forst-, Jagd- und Naturschutzrecht eintreten, damit Jagd ihren Auftrag erfüllen kann",
+      "zitat": "Wir werden: […] für die Gleichrangigkeit von Forst-, Jagd- und Naturschutzgesetzgebungen einstehen, damit Jäger ihrem Auftrag zur nachhaltigen Nutzung von natürlichen Ressourcen zum Erhalt der biologischen Vielfalt nachkommen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "27c84ca9a8b71f13"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "bund",
+      "beschreibung": "Schnellere und unbürokratische Ausweisung von Naturschutzgebieten, Übertragung von Flächen ins Nationale Naturerbe",
+      "zitat": "Dazu wollen wir einen Schub für den Naturschutz: wirksame Maßnahmen gegen weiteren Flächenverbrauch, unbürokratische und schnellere Ausweisung von Naturschutzgebieten und die Übertragung von weiteren geeigneten Flächen ins Nationale Naturerbe",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "27349c3a223a249d"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "bund",
+      "beschreibung": "Bezahlbaren Boden zum Erhalt land- und forstwirtschaftlicher Flächen sichern.",
+      "zitat": "Wir fordern bezahlbaren Boden zum Erhalt land- und forstwirtschaftlicher Flächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "7e3090b5655674be"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Biotopverbünde ausbauen, damit Lebensräume vernetzt werden.",
+      "zitat": "Wir wollen: […] Biotopverbünde ausbauen, damit Tiere wandern können und Lebensräume vernetzt werden,",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "7b7b4f37d445fdc9"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Retentionsräume und Rückhalteflächen werden geschaffen oder reaktiviert",
+      "zitat": "Retentionsräume und Rückhalteflächen werden geschaffen oder reaktiviert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "b24bbdb15bec220f"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Revitalisierung degradierter Moorflächen auf freiwilliger Basis mit langfristigen Vereinbarungen und Einkommensausgleich",
+      "zitat": "Revitalisierung geeigneter degradierter Moorflächen auf freiwilliger Basis und mit langfristigen Vereinbarungen inklusive verlässlicher Einkommensausgleiche.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "dd824b21ee45fb09"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Tempelhofer Feld als Ganzes freihalten; das Volksentscheid-Gesetz erhalten.",
+      "zitat": "Das Tempelhofer Feld ist als Ganzes frei zu halten und das per Volksentscheid beschlossene Gesetz muss erhalten bleiben.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "de18e0e49ae4399b"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Kommunale Vorkaufsrechte gegen Leerstand und Spekulation konsequent nutzen.",
+      "zitat": "[Partei] setzt auf eine ganzheitliche Gemeindeentwicklung und die Stärkung lokaler Handlungsfähigkeit, etwa durch die konsequente Nutzung kommunaler Vorkaufsrechte gegen Leerstand und Spekulation.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "b7d9d9f4fb11dbbe"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Schutz von Alleen und Baumreihen auf die Erhaltung historischer Baumalleen zurücknehmen",
+      "zitat": "Den Schutz von Alleen und Baumreihen werden wir auf das ursprüngliche Ziel der Erhaltung historischer Baumalleen in unserem Land zurücknehmen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "170f29acd1bd0b04"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "bund",
+      "beschreibung": "Zur Reinhaltung der Gewässer auf das Verursacherprinzip setzen.",
+      "zitat": "Zur Reinhaltung unserer Gewässer setzen wir auf das Verursacherprinzip.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6004,
+        6005
+      ],
+      "pruefsumme": "1dff2593a124f168"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Aufforstung und Baumpflanzungen als Option in Emissionshandels- und Abgabesysteme einbinden.",
+      "zitat": "Zusätzliche Aufforstung und Baumpflanzungen sollen als Option in Emissionshandel- und Abgabesysteme eingebunden werden, damit Klimaschutz konkret sichtbar wird",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "48b73a40ce6b0066"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "bund",
+      "beschreibung": "Landwirte bei Umweltauflagen einbeziehen und Kompromisse mit Übergangszeiten und unbürokratischen Förderungen finden.",
+      "zitat": "Bei Umweltauflagen sind Landwirte einzubeziehen und Kompromisse durch angemessene Übergangszeiträume und unbürokratische Förderungen zu finden.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "fd92747610fab884"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Tempelhofer Feld in seiner heutigen Funktion erhalten; keine Wohnungen am Feldrand, solange Flächen in [Land] ungenutzt sind",
+      "zitat": "Wir erhalten es in seiner heutigen Funktion und entwickeln es behutsam weiter. […] Wohnungen am Feldrand kommen nicht in Frage, solang die bisherigen Flächen in [Land] ungenutzt sind – Vorrang haben bestehende Baupotenziale.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "8197090946e2111c"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Umwelt- und Naturschutzbehörden personell und fachlich stärken",
+      "zitat": "Umwelt- und Naturschutzbehörden personell und fachlich stärken, damit Genehmigungen, Prüfungen und Beratung zügig und kompetent erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "90f6d79b5e3ec811"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Fördermittel zur Renaturierung von Seen, Mooren und Fließgewässern, auch Entrohrung",
+      "zitat": "Wir werden uns für weitere Fördermittel zur Renaturierung von Seen, Mooren und Fließgewässern sowie die Entrohrung von Fließgewässern auch in urbanen Gebieten einsetzen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "cb576f640358851f"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Ungenutzte Flächen wie Brachen, alte Industrieanlagen und Baulücken einer neuen Nutzung zuführen und Umnutzung fördern.",
+      "zitat": "Ungenutzte Flächen aktivieren: Brachflächen, alte Industrieanlagen und Baulücken wollen wir einer neuen Nutzung zuführen. Wir fördern die Umnutzung und das Recycling nicht mehr genutzter Flächen",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "bf41d8d8b2dfe222"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Innenentwicklung vor zusätzlichem Flächenverbrauch: Ortskerne beleben, Brachflächen aktivieren, Wege verkürzen.",
+      "zitat": "Innenentwicklung hat für uns Vorrang vor zusätzlichem Flächenverbrauch: Ortskerne beleben, Brachflächen aktivieren, Wege verkürzen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "b70efe1294dc8c77"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Täglichen Flächenverbrauch bis 2030 deutlich senken, 30-Hektar-Ziel einhalten",
+      "zitat": "Der tägliche Flächenverbrauch soll bis 2030 deutlich gesenkt werden, wobei das 30-Hektar-Ziel der Bundesregierung eingehalten und gegenüber Kommunen stärker eingefordert wird.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "39eeb4fb7a9b4b0e"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Hersteller von wassergefährdenden Stoffen stärker in die Verantwortung für Gewässerverschmutzung nehmen",
+      "zitat": "Für die Folgen der Verschmutzung von Wasser sollen die Verschmutzer aufkommen. Dafür wollen wir die Hersteller von wassergefährdenden Stoffen stärker in die Verantwortung nehmen.",
+      "ursachen_ids": [
+        6005
+      ],
+      "pruefsumme": "ec1104084bb004a2"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Frühzeitiges Erkennen und Zurückdrängen invasiver Arten mit mehr Personal",
+      "zitat": "Wir setzen uns dafür ein, dass invasive Arten frühzeitig identifiziert und wirksam zurückgedrängt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "4b89db9a7565c517"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Naturschutzstrategie mit Aktionsplan",
+      "zitat": "Um Natur und Artenvielfalt zu schützen, setzen wir uns für eine verbindliche Naturschutzstrategie mit einem Aktionsplan ein.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "deca9af108a7370c"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Mehr Wald in Bewirtschaftung bringen, um Stilllegungen zu vermeiden.",
+      "zitat": "Dazu wollen wir die Voraussetzungen schaffen, um Stilllegungen unbedingt zu vermeiden, das heißt: • mehr Wald in Bewirtschaftung bringen",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "74fbce083642d387"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Renaturierung von Uferzonen als Teil der Wasserversorgungsvorsorge",
+      "zitat": "Zusätzlich setzen wir auf die Renaturierung von Uferzonen und die Entwicklung neuer Wasserversorgungsquellen, um auf veränderte Zuflüsse aus der Spree vorbereitet zu sein.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "580538f3684e18c6"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Besetzung von mindestens ein Jahr leerem Wohnraum führt zu dauerhaftem Wohnrecht",
+      "zitat": "Die Besetzung von Wohnraum, der seit mindestens einem Jahr leer steht, muss zu einem dauerhaften Wohnrecht führen, es sei denn, die Eigentümer*innen verpflichten sich, den Wohnraum zu sozialverträglichen Mieten zur Verfügung zu stellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "481dbf938da09445"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Flächen für 24 neue Stadtquartiere schneller verfügbar machen und Erschließung rechtzeitig schaffen",
+      "zitat": "Viele neue Wohnungen entstehen in den 24 neuen Stadtquartieren. Einige entstehen am Stadtrand. Andere entstehen in großen Entwicklungsgebieten in Innenlagen. Viele dieser Flächen gehören dem Land. Wir machen sie künftig schneller verfügbar.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "63249a69d9f116dc"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Verbandsklagerecht bei Infrastrukturvorhaben abschaffen.",
+      "zitat": "Wir sind für die Abschaffung des Verbandsklagerechts bei Infrastrukturvorhaben. Dafür setzen wir uns auf europäischer Ebene ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "e7882bf172bc4dcb"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Ländliche Räume über eine stärkere Nutzung der Raumplanung entwickeln.",
+      "zitat": "Ländliche Räume entwickeln, gleichwertige Lebensverhältnisse realisieren. Dazu nutzen wir die Raumplanung stärker.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "a9c257f9c832dffa"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Pauschale Zuweisungen an Kommunen erhöhen (Infrastrukturpauschale, Regionalbudgets).",
+      "zitat": "Eine Erhöhung der pauschalen Zuweisungen an Kommunen, z. B. der Infrastrukturpauschale oder der Regionalbudgets.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "4bdb01acc0484939"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Landesweiter Investitionsfonds zur Erschließung von Industrie- und Gewerbeflächen, besonders für finanzschwache Kommunen",
+      "zitat": "Dafür wird ein landesweiter Investitionsfonds zur Erschließung von Industrie- und Gewerbeflächen eingerichtet. Damit werden gezielt Flächen mit hohem Ansiedlungspotenzial gefördert und insbesondere finanzschwache Kommunen bei den Erschließungskosten unterstützt.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "1639cf67970697b7"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Agrarförderung soll Leistungen von Familienbetrieben und Genossenschaften berücksichtigen und die Hofnachfolge vereinfachen",
+      "zitat": "Die Agrarförderung muss die Leistungen von Familienbetrieben und Genossenschaften berücksichtigen sowie die Hofnachfolge vereinfachen.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "414c18d377839d55"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "bund",
+      "beschreibung": "UN-Hochseeschutzabkommen ratifizieren, 30 Prozent der Meeresflächen schützen",
+      "zitat": "Deutschland hat im September 2024 das UN-Hochseeschutzabkommen unterzeichnet, das Hochseegewässer unter Schutz stellt. […] Bis 2030 müssen 30 Prozent der weltweiten Meeresflächen geschützt sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "5a6c21561f89bd9b"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Jäger beim Waldumbau anerkennen und unterstützen",
+      "zitat": "Jäger als wichƟge Schlüsselakteure beim Waldumbau anerkennen und unterstützen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "bb3a1678bcfbc33f"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Moratorium für den Neubau von Bürogebäuden; kein weiteres Baurecht für neue Bürogebäude.",
+      "zitat": "[Land] braucht derzeit keine neuen Bürogebäude, sondern die bessere Nutzung der bestehenden Bauten. Daher werden wir ein Moratorium für den Neubau von Bürogebäuden verhängen und kein weiteres Baurecht für neue Bürogebäude erteilen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "6c6314c7b1c71ce4"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Landesforstanstalt mit mehr Personal und fairen Einkommen stärken.",
+      "zitat": "Die Landesforstanstalt mit besserer Personalausstattung und fairen Einkommen stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "4ff5a6de9119cb15"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Raschen Umbau zu klimaresilienten, schwer entzündlichen Laub- und Mischwäldern.",
+      "zitat": "Den raschen Umbau zu klimaresilienten und schwer entzündlichen Laub- und Mischwäldern.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "d36f5665afbcb58e"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Holz als regionalen Baustoff fördern",
+      "zitat": "Um unsere Wälder klimaresilient und zukunftsfest zu machen, werden wir: […] Holz als regionaler, klimafreundlicher Baustoff und dadurch die regionale Wertschöpfung fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "bdbbcca512b10e09"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Flächensparziele und Flächenkontingente in der Raumordnung einführen.",
+      "zitat": "Die Einführung von Flächensparzielen und Flächenkontingenten in der Raumordnung, sowie eine dem Klimaschutz angepasste Entwicklung von Industrie- und Gewerbeflächen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "93567cf6ad880328"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Flächenverbrauch reduzieren (Ziel ohne Zahl oder Frist).",
+      "zitat": "Wir wollen: den Flächenverbrauch reduzieren,",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "5718404063c9a3a4"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Landes- und Regionalplanung mit kommunaler Bauleitplanung verzahnen, um Flächen für Ansiedlungen schneller bereitzustellen",
+      "zitat": "Dazu sind die Landes- und Regionalplanung sowie die kommunale Bauleitplanung besser miteinander zu verzahnen, um die Komplexität der Planungs- und Genehmigungsverfahren zu reduzieren und die Flächenbereitstellung zu beschleunigen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "91db6e917d7e2bb8"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Reform des Verbandsklagerechts gegenüber dem Bund einsetzen",
+      "zitat": "Wir werden uns daher gegenüber dem Bund für eine Reform des Verbandsklagerechts mit klarer Ausrichtung auf tatsächliche Betroffenheit einsetzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "32f2926888f032e6"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Artenschutzprüfung und Umweltgutachten für Windkraftanlagen verpflichtend machen.",
+      "zitat": "Die Aufhebung des Waldschutzes für Windkraft gefährdet Flora und Fauna und muss rückgängig gemacht werden. Stattdessen sind eine verpflichtende Artenschutzprüfung und verbindliche Umweltgutachten für jede Anlage erforderlich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "73d1c42f11c5789e"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Forststrukturreform: Trennung von Hoheit, Betrieb und Dienstleistung im Forst aufheben.",
+      "zitat": "Eine kluge Forststrukturreform muss die Trennung zwischen Hoheit, Betrieb und Dienstleistung aufheben; dies ist nicht mehr zeitgemäß.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "d713f91ee6eb0c10"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm, um Büros in Wohnraum umzubauen.",
+      "zitat": "Wir werden den Umbau von Büros in Wohnraum durch ein Förderprogramm ankurbeln.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "1b73041aee00602d"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Agrar-Umwelt-Maßnahmen mehrerer Betriebe gemeinsam durchführen und dieses Angebot in der neuen GAP-Förderperiode verstetigen.",
+      "zitat": "Eine Lösung dafür ist die gemeinsame Durchführung von Agrar-Umwelt-Maßnahmen durch mehrere Betriebe. […] Genügend Gründe für uns, diesen Ansatz zu verstetigen und in der neuen Förderperiode der GAP anzubieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "0a411211e368ee9b"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Artenschutzleitfaden neu aufsetzen.",
+      "zitat": "Wir werden den seit Jahren überfälligen Artenschutzleitfaden neu aufsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "5082316eeeb58655"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Klimagründungsgeld soll zukunftstaugliche Branchen ins Land holen",
+      "zitat": "Ein Klimagründungsgeld holt zukunftstaugliche Branchen ins Land.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "cd3ec7d8ff06c5f4"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Städtebauförderung aufstocken und Innenentwicklungsmaßnahmen vereinfachen",
+      "zitat": "Hierfür wollen wir die Mittel für die Städtebauförderung aufstocken und die Anwendung der Innenentwicklungsmaßnahmen vereinfachen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "23a457cc280c7393"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Flächensparprogramme und verpflichtende Entsiegelung, wo sinnvoll",
+      "zitat": "Wir setzen dagegen auf Flächensparprogramme und verpflichtende Entsiegelung, wo dies sinnvoll und mit geringem Aufwand möglich ist.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "1c43c0ccb80868e2"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Programm zum Umbau von Handelsimmobilien für Wohn-, Büro- und Kulturnutzung auflegen, um Leerstand in den Zentren zu nutzen.",
+      "zitat": "Wir werden gemeinsam mit dem Bund das Programm „Lebendige Zentren“ um- und ausbauen und ein Programm für den Umbau von Handelsimmobilien für Wohn-, Büro- und Kulturnutzungen auflegen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "3ed32813d0e7f5a0"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Biotopvernetzung stärken und wassergebundene Ökosysteme vorrangig renaturieren.",
+      "zitat": "Biotopvernetzung stärken und vorrangig wassergebundene Ökosysteme renaturieren.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "6da369d671248054"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Freiflächen-Photovoltaik auf Brach- und Konversionsflächen statt auf Ackerböden ausbauen.",
+      "zitat": "Bei Freiflächenanlagen steuern wir den Ausbau nachhaltig: Hochwertige Ackerböden bleiben der Ernährungssicherung vorbehalten. Wir fokussieren uns stattdessen auf Brach- und Konversionsflächen, ertragsschwache Böden sowie die kluge Doppelnutzung durch Agri-PV.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "b735246064be85c3"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "bund",
+      "beschreibung": "Nährstoffbilanz einführen, um Düngereinsatz gezielter zu machen und zu senken",
+      "zitat": "Die Einführung einer Nährstoffbilanz unterstützt den gezielteren Düngereinsatz und kann helfen, ihn zu senken.",
+      "ursachen_ids": [
+        6004
+      ],
+      "pruefsumme": "8c2058ddd8777b09"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Landesdarre für Forstsaatgut zukunftsorientiert ausbauen",
+      "zitat": "Um den Waldumbau in [Land] zu sichern, muss die Landesdarre zukunftsorientiert ausgebaut werden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "3f5b3bccb639acb3"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Soforthilfen für Waldschäden und Waldumbau zur Klimaanpassung bereitstellen",
+      "zitat": "Soforthilfen für Waldschäden und Waldumbau zur Klimaanpassung bereitstellen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "7e363a9fc5dc45a0"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Aktivierung von Beständen, Nachverdichtung und Reduzierung von Leerständen ausbauen",
+      "zitat": "Gleichzeitig werden Maßnahmen zur Aktivierung von Beständen, zur Nachverdichtung und zur Reduzierung von Leerständen gezielt ausgebaut.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "c809ab85687da6db"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Ökokonten für naturschutz- oder baurechtliche Ausgleichsmaßnahmen unterstützen",
+      "zitat": "Wir werden: die Nutzung von Ökokonten unterstützen, um naturschutz- oder baurechtlich erforderliche Ausgleichsmaßnahmen sinnvoll und flexibel zu erreichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "85486b78c5bac3af"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "bund",
+      "beschreibung": "Waldbesitzende unterstützen und Forstbehörden stärken für ein Waldmanagement im Sinne von Natur-, Klima- und Tierschutz",
+      "zitat": "Wir unterstützen die Waldbesitzenden und stärken die Forstbehörden für ein Waldmanagement, das den Anforderungen von Natur-, Klima- und Tierschutz gerecht wird.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "27a815d5342f55e0"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Innenstädte als lebendige Orte sichern und Stadt-Umland-Kooperationen ausbauen.",
+      "zitat": "Stadtprofile stärken, Innenstädte als lebendige Orte sichern und Stadt-Umland-Kooperationen ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "b2c2b3f8e2cff322"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Aktionsprogramm für beschleunigten, ökologischen Waldumbau vorlegen",
+      "zitat": "Um unsere Wälder klimaresilient und zukunftsfest zu machen, werden wir: ein Aktionsprogramm zum beschleunigten, ökologisch orientierten Waldumbau vorlegen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "9250c34bc41e6f8d"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Beratung zur Wohnraum-Suffizienz gegen den Pro-Kopf-Flächenverbrauch",
+      "zitat": "Wir fördern Beratungsangebote für Wohnraum-Suffizienz, um den Pro-Kopf-Flächenverbrauch zu senken […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "a720583e6312fc4f"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht von Umweltverbänden abschaffen",
+      "zitat": "Wir werden deshalb alles daran setzen, das Verbandsklagerecht wieder abzuschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "95f56a1864b596f4"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Randbebauung des Tempelhofer Feldes sofort beginnen.",
+      "zitat": "Wir wollen sofort, ohne erneute Abstimmung, mit der Randbebauung des Tempelhofer Feldes beginnen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "9dda5902ec872ef7"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Konsequent die weitere Flächenversiegelung reduzieren",
+      "zitat": "Wir setzen uns für eine konsequente Reduzierung der weiteren Flächenversiegelung im Interesse des Bodenschutzes ein.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "0713e89a8df7d770"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Mehr Waldgebiete unter strikten, rechtlich gesicherten Schutz stellen; mehr und größere Naturschutzgebiete schaffen.",
+      "zitat": "Mehr Waldgebiete sollen unter strikten und rechtlich gesicherten Schutz gestellt werden, und wir schaffen mehr und größere Naturschutzgebiete.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "3527838c1754bd5a"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Waldbesitzern die Freiheit geben, ihre Bewirtschaftung an den Klimawandel anzupassen.",
+      "zitat": "Waldbesitzern die Freiheit geben, ihre Bewirtschaftung an den Klimawandel anpassen zu können",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "493761f5a4601758"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "bund",
+      "beschreibung": "Neue Züchtungsmethoden (Gentechnik) in der Landwirtschaft nutzen.",
+      "zitat": "Die Möglichkeiten von neuen Züchtungsmethoden wie der Genschere CRISPRCas9 wollen wir nutzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "5aa4a353e81e03d1"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Landes- und kommunale Flächen vor Privatisierung schützen und für sozialen Wohnungsbau sichern.",
+      "zitat": "Landes- und kommunale Flächen vor Privatisierung schützen und für sozialen Wohnungsbau sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "daf35fdd2aca4c8e"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Moore renaturieren und Paludikulturen fördern.",
+      "zitat": "Wir wollen: […] Moore renaturieren und Paludikulturen fördern, die Klimaschutz, Wasserhaushalt und regionale Wertschöpfung verbinden,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "0d2378d5f832dc2d"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Naturverjüngung stärken, Aufforstung ergänzen, Douglasienanteil begrenzen und Mindeststandards für Wiederbewaldung setzen.",
+      "zitat": "Naturverjüngung stärken und sie durch standortgerechte Aufforstung ergänzen, den Anteil der Douglasie auf höchstens 30 Prozent begrenzen und klare ökologische Mindeststandards für Wiederbewaldung verankern, um neue Monokulturen zu verhindern.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "52cff44ffdff260b"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Inanspruchnahme land- und forstwirtschaftlicher Flächen als Ausgleichsflächen bei Planungen reduzieren",
+      "zitat": "Wir werden: […] die starke Inanspruchnahme landwirtschaftlicher und forstwirtschaftlicher Flächen als Ausgleichsflächen bei öffentlichen und privaten Planungsvorhaben reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "b820738d61265ed9"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Kiefernreinbestände schrittweise in strukturreiche Laubmischwälder umbauen, um Schadensrisiko und Kühlwirkung zu verbessern.",
+      "zitat": "Auch die Wälder [Land] wollen wir klimaresilient weiterentwickeln. Kiefernreinbestände sollen schrittweise in strukturreiche Laubmischwälder umgebaut werden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "d1a10f970b408ded"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "bund",
+      "beschreibung": "Ausnahmen vom geltenden Planungsrecht für Wohnungsbauvorhaben in angespannten Märkten (befristet).",
+      "zitat": "Mit einer befristeten Sonderregelung für angespannte Wohnungsmärkte erlauben wir bei Wohnungsbauvorhaben Ausnahmen vom geltenden Planungsrecht.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "e622e038057ae9ae"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Nachhaltige Holznutzung durch Weiterentwicklung der holzverarbeitenden Wirtschaft und Holzforschung",
+      "zitat": "Für eine nachhaltige Holznutzung setzen wir auf eine Weiterentwicklung der holzverarbeitenden Wirtschaft hin zu langlebigen Produkten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "dec399304636db00"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Löschwasserentnahmestellen für die Waldbrandvorbeugung deutlich erhöhen",
+      "zitat": "Zur Waldbrandvorbeugung muss die Anzahl der Löschwasserentnahmestellen deutlich erhöht […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "8b686e443024deec"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Vergütung von CO₂-Bindung und Trinkwasserschutz für gesunde Wälder",
+      "zitat": "Durch eine angemessene Vergütung von Leistungen wie CO₂-Bindung und Trinkwasserschutz soll die Pflege und Erhaltung gesunder Wälder wirtschaftlich attraktiver gestaltet werden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "cdcb268687480fef"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Alle Flächen des Nationalen Naturerbes als Naturschutzgebiete ausweisen",
+      "zitat": "Um die biologische Vielfalt in [Land] zu erhalten, werden wir alle Flächen des Nationalen Naturerbes (NNE) als Naturschutzgebiete ausweisen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "8d17fff876246435"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Landesjagd- und Naturschutzgesetz novellieren, Wildtiere schützen und Koexistenz sichern.",
+      "zitat": "Schließlich wollen wir das Landesjagd- und Naturschutzgesetz novellieren, um einerseits Wildtiere besser zu schützen und andererseits dort, wo sich Mensch und Tier begegnen, eine möglichst konfliktfreie Koexistenz zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "3dd445447026e937"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "In allen Förderprogrammen von heimischen auf standortangepasste Baumarten umstellen.",
+      "zitat": "Dazu wollen wir die Voraussetzungen schaffen, um Stilllegungen unbedingt zu vermeiden, das heißt: […] konsequent in allen Förderprogrammen von heimischen auf standortangepasste Arten umstellen",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "db76110dadbc5317"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "land",
+      "beschreibung": "Programm „Blaue Perlen“ zur Stabilisierung und ökologischen Verbesserung der [Land] Gewässer ausbauen.",
+      "zitat": "Wir wollen das Programm „Blaue Perlen“ zur Stabilisierung unserer Gewässer weiter ausbauen und stärken, um die ökologische Qualität der [Land] Gewässer zu verbessern, die Biodiversität zu stärken und sie als wertvolle Lebens- und Erholungsräume zu erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "d033424c1122ab37"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "bund",
+      "beschreibung": "Pflanzenschutzmittel nur nach unabhängiger, transparenter Genehmigung ohne Einfluss der Hersteller zulassen.",
+      "zitat": "Wir wollen eine verlässliche Herkunftskennzeichnung und bezahlbare Pflanzenschutzmittel, deren Sicherheit durch ein unabhängiges und transparentes Genehmigungsverfahren ohne Einfluss der Hersteller festgestellt wurde.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "0670e075e0a1e039"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Wasser in der Landschaft durch Stauanlagen und Rückbau von Entwässerungen zurückhalten.",
+      "zitat": "Wasser durch Stauanlagen und,wo möglich, durch den Rückbau landwirtschaftlicher Entwässerungssysteme in der Landschaft zurückhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "26339a9882b56d0a"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Jagdrecht spürbar modernisieren; invasive Arten ins Jagdrecht aufnehmen und ihre Bestände managen.",
+      "zitat": "Das Jagdrecht wollen wir weiter spürbar modernisieren. Um auf invasive Arten reagieren zu können, sind sie ins Jagdrecht aufzunehmen und deren Bestände zu managen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "387288778bdc3077"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "bund",
+      "beschreibung": "Klimaresilienten Waldumbau mit standortgerechten Baumarten unterstützen.",
+      "zitat": "Den klimaresilienten Waldumbau mit standortgerechten, auch nicht-heimischen Baumarten unterstützen wir.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "0c58083d36943717"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "bund",
+      "beschreibung": "Flächenversiegelung reduzieren, Doppel- und Mehrfachnutzung von Flächen unterstützen.",
+      "zitat": "Flächen besser nutzen. Wir nutzen Flächen an Land und Gewässer nachhaltig. Dazu reduzieren wir die Flächenversiegelung, unterstützen die kluge Flächennutzung durch Doppel- und Mehrfachnutzungen und verbessern die Ausgleichsmaßnahmen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "2aa44044187174e7"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Schutz von Mooren und wertvollen Biotopen sowie Wiedervernässung weiter vorantreiben",
+      "zitat": "Wir werden: […] den Schutz von Moorflächen und wertvollen Biotopen und die Wiedervernässung im Einvernehmen mit den Eigentümern und Nutzern weiter vorantreiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "dae6515006241a34"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Mindestens ein Landschaftspflegehof pro Landkreis zur Biotopentwicklung",
+      "zitat": "Mit dem Aufbau von mindestens einem Landschaftspflegehof pro Landkreis zur Biotopentwicklung möchten wir sicherstellen, dass Naturschutzmaßnahmen vor Ort besser organisiert und umgesetzt werden können.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "39a05e159a64ef0b"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Waldumbau: Naturverjüngung, Altbäume erhalten, Totholz im Wald belassen.",
+      "zitat": "Wir setzen auf die Naturverjüngung, den konsequenten Erhalt von Altbäumen und das Belassen von Totholz im Wald.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "4a908b5172fcc417"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Bezirke am Verkaufserlös landeseigener Baugrundstücke beteiligen, damit sie Neubau schneller genehmigen.",
+      "zitat": "Um Anreize für die Bezirke zu schaffen, einen Neubau schneller zu genehmigen, werden wir die Bezirke am Verkaufserlös von landeseigenen Baugrundstücken beteiligen, sobald der Bau fertiggestellt ist.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "97977f45b7658904"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Wasserrückhalt im Wald durch Rückbau zwecklos gewordener Entwässerungsgräben stärken.",
+      "zitat": "Wasserrückhalt im Wald durch den Rückbau von zwecklosen Entwässerungsgräben stärken.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "6e9c0aa42c61f511"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Flächenfaktor in einer Reform der Kommunalfinanzierung",
+      "zitat": "Wir fordern eine Reform der Kommunalfinanzierung, die einen Flächenfaktor, eine kommunale Grundsicherung und verlässliche Finanzausstattung umfasst, damit Städte und Gemeinden ihre Aufgaben zuverlässig erfüllen können.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "3c15fa03bf26783c"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "land",
+      "beschreibung": "Vorrang für Dachflächen-Photovoltaik und Nutzung bereits versiegelter Flächen statt Freiflächen.",
+      "zitat": "Unser Ansatz setzt auf Priorität für Dachflächen-PV auf privaten, gewerblichen und öffentlichen Gebäuden sowie auf die Nutzung bereits versiegelter oder vorbelasteter Flächen wie Konversionsflächen, Parkplätze und Gewerbeflächen - ohne dauerhaftes Subventionsmodell.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "929028c0d6fecf40"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Waldumbau zu klimaresilienten Dauerwäldern und Aufforstungsprogramm weiter unterstützen",
+      "zitat": "Wir unterstützen weiterhin das Aufforstungsprogramm und den Waldumbau zu klimaresilienten Dauerwäldern.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "d202e23e9991f9b3"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "bund",
+      "beschreibung": "Mindesterzeugerpreise für Landwirtschaft, wo nötig",
+      "zitat": "Wo es nötig ist, wollen wir mit Mindesterzeugerpreisen Landwirt*innen schützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "7592131b99fe35f2"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Verzicht auf Kahlschlag und naturnahe Forstwirtschaft im landeseigenen Wald",
+      "zitat": "Wir fordern, dass für den landeseigenen Wald naturnahe Forstwirtschaft und ökologische Standards eingeführt werden, […] unter anderem durch den Verzicht auf Kahlschlag.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "efe337d5618d56f2"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Wohnungsunternehmen mit Eigenkapital für den Bau kommunaler Wohnungen ausstatten.",
+      "zitat": "Wir wollen den Landeseigenen Wohnungsunternehmen jährlich bis zu 2 Milliarden Euro Eigenkapital zuführen, um damit den Bau von 7.500 kommunalen Wohnungen jährlich zu finanzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "985c71d1e542473f"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Ökosystemleistungen des Waldes stärker honorieren; dazu sollen Leistungen definiert werden.",
+      "zitat": "Ökosystemleistungen des Waldes stärker honorieren: Dazu sollen Leistungen mit der Nordwestdeutschen Forstlichen Versuchsanstalt definiert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "e6fb423154c7cf10"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "bund",
+      "beschreibung": "Reform der Gewerbesteuer mit höherem Mindesthebesatz, damit Kommunen sich nicht unterbieten",
+      "zitat": "[Partei] tritt für eine Reform der Gewerbesteuer und ihre Umwandlung in eine Gemeindewirtschaftsteuer ein. Es soll einen höheren Mindesthebesatz für die Kommunen geben (350 Prozent), um Steuerdumping einzelner Kommunen auf Kosten der Allgemeinheit zu vermeiden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "2fd1de394c891d03"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "bund",
+      "beschreibung": "Dokumentationspflichten und Auflagen für Landwirte abschaffen.",
+      "zitat": "Zwecklose und unverhältnismäßige Dokumentationspflichten und Auflagen schaffen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "3cff80425efb8a3a"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Kompetenzzentrum für forstliche Nebenproduktion stärken",
+      "zitat": "Kompetenzzentrum für forstliche NebenprodukƟon stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "6fe2a505fa1da747"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Hauptamtlichen Naturschutz allgemein personell besser ausstatten.",
+      "zitat": "Generell eine bessere personelle Ausstattung im hauptamtlichen Naturschutz.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "5ec639ff600087da"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "bund",
+      "beschreibung": "Ökologische Anreize: Vertragsnaturschutz und Honorierung von Natur- und Umweltschutz für die Landwirtschaft; keine zwangsweise Flächenstilllegung.",
+      "zitat": "Ökologische Ziele erreichen. Wir setzen auf Anreize, Vertragsnaturschutz, die Honorierung von Natur- und Umweltschutz sowie Innovationen. Das zwangsweise Stilllegen von Flächen lehnen wir ab.",
+      "ursachen_ids": [
+        6001,
+        6002
+      ],
+      "pruefsumme": "257abd4ee9047466"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Anerkennung der Sternenparks als länderübergreifendes Lichtschutzgebiet",
+      "zitat": "Als weiteres Ziel möchten wir die Anerkennung der Sternenparks in der [Land] und im angrenzenden Wendland als länderübergreifendes Lichtschutzgebiet voranbringen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "fbd92b39242e728d"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Ein zusätzlicher Flächenverbrauch soll nur bei tatsächlichem Mehrbedarf erfolgen",
+      "zitat": "Ein zusätzlicher Flächenverbrauch darf nur erfolgen, wenn ein tatsächlicher Mehrbedarf besteht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "3a60347da131d0e8"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Innenentwicklung hat Vorrang vor Neubaugebieten; leerstehende Gebäude sollen neu genutzt werden",
+      "zitat": "Die ortstypische Innenentwicklung muss Vorrang vor der Neuausweisung von Baugebieten haben. Durch geeignete Maßnahmen müssen über lange Zeiträume leerstehende Gebäude eine neue Nutzung erfahren.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "68b092f66a9ddc6a"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "bund",
+      "beschreibung": "Zweckentfremdung von Wohnraum verbieten",
+      "zitat": "Wir wollen Zweckentfremdung von Wohnraum verbieten und dem Profitstreben mit Grund und Boden entgegenwirken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "5dc4b72b96a0c084"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "bund",
+      "beschreibung": "Pestizide, die in Deutschland und der EU verboten sind, nicht mehr exportieren",
+      "zitat": "In Deutschland und EU verbotene Pestizide dürfen nicht weiter exportiert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "ddb2d92869f94fd7"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Kahle Flächen mit heimischen Baumarten aufforsten",
+      "zitat": "Neuer Wald kommt nicht von allein. Wir setzen uns dafür ein, dass die kahlen Flächen in unserer Heimat mit heimischen Baumarten aufgeforstet werden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "9777a16dfd4b4b5d"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "land",
+      "beschreibung": "Bundesprogramm zur Waldschadensminimierung vollständig kofinanzieren",
+      "zitat": "Das Bundesprogramm zur Waldschadensminimierung wollen wir als Land vollständig kofinanzieren.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "2b5e20de9d57efe1"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "bund",
+      "beschreibung": "Aktives Bestandsmanagement von Wolf und Kormoran durch Bejagung einführen.",
+      "zitat": "Wir werden ein aktives Bestandsmanagement von unter anderem Wolf und Kormoran durch Bejagung einführen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "a9b6d984484a63d5"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "bund",
+      "beschreibung": "Flüsse und Auen durch Renaturierung mehr Raum geben, auch für den Hochwasserschutz",
+      "zitat": "Flüsse und ihre natürlichen Auen werden wir im Interesse des Hochwasserschutzes stärken und ihnen, wo immer möglich, durch Renaturierungen mehr Raum geben.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "362c461a6732ab96"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "land",
+      "beschreibung": "Einsatz dafür, dass der Nationalpark Harz ein jährliches Waldbrand- und Borkenkäfermonitoring vorlegt.",
+      "zitat": "Uns dafür einsetzen, dass der Nationalpark Harz ein verlässliches, jährliches Waldbrand- und Borkenkäfermonitoring vorlegt",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "6fa2db0ee0c5956c"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "land",
+      "beschreibung": "Holzeinschlag nur, wenn er der Entwicklung zu einem naturnahen Dauerwald dient.",
+      "zitat": "Ein begrenzter Holzeinschlag soll nur dann stattfinden, wenn er der Entwicklung zu einem naturnahen Dauerwald dient.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "b19aa125b2ef8378"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Landesfonds für Entsiegelung, der Kommunen und Eigentümer beim Rückbau versiegelter Flächen unterstützt.",
+      "zitat": "Wir wollen: […] einen Landesfonds für Entsiegelung schaffen, der Kommunen und Eigentümer:innen beim Rückbau versiegelter Flächen unterstützt und so mehr Grün in die Städte und Dörfer bringt.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "8d57d0c7e93014fe"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Baugrundstücke veräußern, damit mehr Bauland auf den Markt kommt.",
+      "zitat": "Dafür werden wir ab sofort wieder landeseigene Baugrundstücke veräußern, die nicht für öffentliche Belange benötigt werden",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "13d08e952f06a17c"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Gewerbe- und Industrieflächen in der Regel für Windenergieprojekte nutzen.",
+      "zitat": "Deshalb wollen wir in der Regel Gewerbe- und Industrieflächen für Windenergieprojekte nutzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "0b8b67cf8999e8d9"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "land",
+      "beschreibung": "Pestizide und chemisch-synthetische Dünger in Natura-2000-Gebieten untersagen",
+      "zitat": "Damit Naturschutz verbindet, wollen wir: […] den Einsatz von Pestiziden und chemisch-synthetischen Düngern in Natura-2000-Gebieten untersagen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "a2dfe9c1bd0ffc59"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "land",
+      "beschreibung": "Managementpläne und Monitoring für geschützte Arten voranbringen.",
+      "zitat": "Managementpläne und Monitoring für geschützte Arten, insbesondere für Wolf und Biber, voranbringen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "a8becd3c784b114d"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Praxisorientierte Interessenausgleiche beim Waldumbau zwischen Waldbesitzern und Jägerschaft fördern",
+      "zitat": "Praxisorientierte Interessenausgleiche beim Waldumbau zwischen Waldbesitzern und Jägerschaft werden wir deshalb fördern",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "801ec03ad75ba53a"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "land",
+      "beschreibung": "Förderung von Agri-Photovoltaik statt zusätzlicher Flächenversiegelung",
+      "zitat": "Förderung von Agri-Photovoltaik statt zusätzlicher Flächenversiegelung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "69d9b9aefe95bb63"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "bund",
+      "beschreibung": "Mittel für natürlichen Klimaschutz verdoppeln, Wiederherstellung von Ökosystemen",
+      "zitat": "Die Mittel für natürlichen Klimaschutz müssen verdoppelt werden. Damit investieren wir in die Wiederherstellung von Ökosystemen und verbinden Klima- mit Naturschutz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "d252ef3081c754d3"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Verkehrsinfrastruktur verstärkt unter der Erde ausbauen; Verkehrskonzepte sollen den Flächenverbrauch senken (Grenzfall).",
+      "zitat": "Kluge Verkehrskonzepte in drei Dimensionen reduzieren den Flächenverbrauch deutlich und schaffen Raum für Grünanlagen, Aufenthaltsflächen und Begegnung. Wir werden den Ausbau von Verkehrsinfrastrukturen unter der Erde vorantreiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "6b6c8ac096c09ad8"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Keine neuen Windkraftanlagen in Waldgebieten des Landes",
+      "zitat": "Eine [Partei]-geführte Landesregierung wird forstliche Regelungen auf Landesebene dahingehend anpassen, dass der Bau neuer Windkraftanlagen in Waldgebieten des Landes verhindert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "3b1c769eb4ef5cc3"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "land",
+      "beschreibung": "Entsiegelung nicht genutzter Asphaltflächen und Entsiegelungskataster",
+      "zitat": "Weiterhin fordern wir die Entsiegelung nicht genutzter Asphaltflächen und die Einführung eines Entsiegelungskatasters zur Erfassung versiegelter Flächen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "aa1c77b1604b26ca"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "bund",
+      "beschreibung": "Bürokratie bei der Dokumentation in der Forstwirtschaft abbauen",
+      "zitat": "Wir werden den Abbau der ausufernden Bürokratie bei der Dokumentation in der Forstwirtschaft umsetzen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "5eeae5846747155d"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "land",
+      "beschreibung": "Schutz von Laichgebieten und wissenschaftsbasierte Fangmengen in der Ostsee",
+      "zitat": "Dafür setzen wir auf wissenschaftsbasierte Fangmengen, den Schutz von Laichgebieten und schonende Fangmethoden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "acf35f6bf815ccfe"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "land",
+      "beschreibung": "Regionale Naturschutzberatung fördern",
+      "zitat": "Dafür setzen wir auf Kooperation statt Konfrontation, bauen den Vertragsnaturschutz weiter aus und fördern regionale Naturschutzberatung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "6ee40502036e8a8c"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "land",
+      "beschreibung": "Leerstände durch Förderung von Sanierung und Umbau nutzbar machen, statt neue Flächen zu belegen.",
+      "zitat": "Leerstände machen wir durch Förderung von Sanierungen und Umbauten nutzbar, so entsteht neuer Wohnraum ohne zusätzlichen Flächenfraß.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "7b44c16d96bde2fe"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "land",
+      "beschreibung": "Naturnahen Waldumbau mit Mischbeständen zusammen mit Waldeigentümern",
+      "zitat": "Ein Baustein für zukunftsfähige Wälder ist die enge Zusammenarbeit der Landesbehörden mit Flächeneigentümer*innen und Naturschutzorganisationen beim Umbau von Wäldern in naturnahe, gesunde, vielfältige und klimaangepasste Mischbestände",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "31a221a11b490bf4"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Vereine beim Reaktivieren leerstehender Kleingartenparzellen unterstützen.",
+      "zitat": "Kleingartenanlagen sichern, […] Vereine beim Reaktivieren leerstehender Parzellen unterstützen,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "99435402bfa6fa93"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "bund",
+      "beschreibung": "Schutzgebiete qualitativ aufwerten und die Vernetzung der Lebensräume stärken.",
+      "zitat": "Arten und Lebensräume erhalten. Wir schützen bedrohte Arten und deren Lebensräume. Hierfür werten wir Schutzgebiete qualitativ auf und stärken die Vernetzung der Lebensräume.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "e834862c8a2d3d0e"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht auf Bundesebene abschaffen, um Investitionsblockaden auszuschließen.",
+      "zitat": "Zugleich wollen wir auf Bundesebene das diesbezügliche Verbandsklagerecht abschaffen, um oft rein ideologisch motivierte Investitionsblockaden zukünftig auszuschließen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "bddc49d43bb2d1be"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "land",
+      "beschreibung": "Leerstand aktiv managen, mit kommunalem Leerstands- und Brachflächenmanagement",
+      "zitat": "Für mehr Tempo bei der Schaffung von Wohnraum wollen wir: […] Leerstand aktiv managen, etwa durch kommunales Leerstands- und Brachflächenmanagement sowie die Förderung temporärer Zwischennutzungen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "26e9eb014717fcb6"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "bund",
+      "beschreibung": "Strenges Regelwerk und Transparenz bei der Zulassung von Pflanzenschutzmitteln",
+      "zitat": "Wir wollen Transparenz und ein strenges Regelwerk für die Zulassung von Pflanzenschutzmitteln.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "485e93d8da4a8953"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "bund",
+      "beschreibung": "Pestizidabgabe als marktwirtschaftliches Instrument, mit dem umweltschonender Pflanzenschutz gefördert wird",
+      "zitat": "Und wir setzen auf marktwirtschaftliche Lösungen wie eine Pestizidabgabe, die wirksam und unbürokratisch ist und zur Förderung umweltschonender Methoden des Pflanzenschutzes genutzt werden kann.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "cbbc4e0c6d0c2c2e"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "land",
+      "beschreibung": "Natürliche Gewässerpuffer wie Randstreifen, Feuchtgebiete und Auen stärken",
+      "zitat": "Wir verbessern die Wasserqualität unserer Gewässer durch die konsequente Umsetzung der Wasserrahmenrichtlinie und stärken natürliche Puffer wie Gewässerrandstreifen, Feuchtgebiete und Auen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "04df6498c9805939"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "bund",
+      "beschreibung": "Ersatzgeldzahlungen statt Kompensation durch Ausgleichsflächen als Standard; Gelder für großflächige Schutzmaßnahmen.",
+      "zitat": "Wir wollen Ersatzgeldzahlungen statt die reale Kompensation durch Ausgleichsflächen zum Standard machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002,
+        6003
+      ],
+      "pruefsumme": "c210e397f9b2f690"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "land",
+      "beschreibung": "Forstbetriebsgemeinschaften und private Waldbauern bei der Finanzierung der Aufforstung unterstützen",
+      "zitat": "Dazu wollen wir die Forstbetriebsgemeinschaften und die privaten Waldbauern unterstützen, damit auch diese finanzielle Mittel für eine Aufforstung aufbringen können.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "d145af8b99209ce6"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "land",
+      "beschreibung": "Innenstädte und Ortskerne stärken, Leerstand reduzieren",
+      "zitat": "Lebendigkeit der Innenstädte und Ortskerne erhalten und fördern durch eine aktive Standort- und Innenstadtpolitik, die inhabergeführte Geschäfte stärkt, Leerstand reduziert und kleinteilige Versorgungsstrukturen erhält.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "eb18775d68e5a6d7"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "land",
+      "beschreibung": "Waldflächen für Windkraft nur dort nutzen, wo es ökologisch vertretbar ist.",
+      "zitat": "Waldflächen nur dort für Windkraft nutzen, wo es ökologisch vertretbar ist, etwa auf Kahlflächen und Flächen mit geringer ökologischer Wertigkeit,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "07067ca300f9e19c"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "bund",
+      "beschreibung": "Biotope: Pflege und Bewirtschaftung ausgleichsfähig machen (Bundesnaturschutzgesetz).",
+      "zitat": "Das Bundesnaturschutzgesetz ändern wir dahingehend, dass Pflege und Bewirtschaftung von Biotopen ausgleichsfähig sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "648b0079759f3819"
+    },
+    {
+      "kennung": "M184",
+      "ebene": "land",
+      "beschreibung": "Ausbreitung invasiver Arten wie Asiatischer Hornisse verhindern",
+      "zitat": "Wir werden: […] uns dafür einsetzen, dass die Ausbreitung von Neozoen verhindert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "fe6484f5c4db5c9c"
+    },
+    {
+      "kennung": "M185",
+      "ebene": "land",
+      "beschreibung": "Mehr Naturflächen schaffen, bestehende unter Schutz stellen und den gesetzlichen Schutz von Grünflächen verbessern.",
+      "zitat": "Wir wollen dafür mehr Naturflächen schaffen und bereits existierende unter Schutz stellen. In diesem Sinne werden wir gesetzliche Regelungen für einen besseren Schutz von Grünanlagen und -flächen weiterentwickeln, um Grünflächen dauerhaft zu sichern.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "b53ff79017ab1b09"
+    },
+    {
+      "kennung": "M186",
+      "ebene": "land",
+      "beschreibung": "Leerstehende Büro- und Gewerbeflächen umbauen statt abreißen; Landesförderprogramm für den Umbau.",
+      "zitat": "Der Vorrang von Umbau vor Neubau ist aus klimapolitischer Sicht unumgänglich, doch bisher werden die Umbaupotenziale viel zu wenig genutzt, obwohl Millionen Quadratmeter Büro- und Gewerbeflächen leer stehen. Wir wollen Abrisse von Büro- und Gewerbeflächen durch eine Novelle der Bauordnung weitgehend unterbinden und den Umbau von leer stehenden und nicht genutzten Büro- und Gewerbeflächen deutlich ausbauen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "08c6c94a4670d51c"
+    },
+    {
+      "kennung": "M187",
+      "ebene": "land",
+      "beschreibung": "Photovoltaik auf Dächern, öffentlichen Liegenschaften und versiegelten Flächen ausbauen",
+      "zitat": "Photovoltaik auf Dächern, öffentlichen Liegenschaften und versiegelten Flächen bauen wir deutlich aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "ad995b4cce3a3c3e"
+    },
+    {
+      "kennung": "M188",
+      "ebene": "land",
+      "beschreibung": "Verantwortungsvolle Bewirtschaftung von Wald, Boden und Gewässern erleichtern und fördern",
+      "zitat": "Wir werden: […] eine verantwortungsvolle Bewirtschaftung von Boden, Wald und Gewässern erleichtern und fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "237a3b6522e35968"
+    },
+    {
+      "kennung": "M189",
+      "ebene": "bund",
+      "beschreibung": "Ausweisung neuer Bauflächen vereinfachen.",
+      "zitat": "Neben der Nachverdichtung und Aufstockung vereinfachen wir auch die Ausweisung neuer Bauflächen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "00646866ef0148c2"
+    },
+    {
+      "kennung": "M190",
+      "ebene": "bund",
+      "beschreibung": "Einklagbares ökologisches Menschenrecht auf natürliche Umwelt und Ausweitung der Verbandsklagerechte",
+      "zitat": "Wir fordern ein einklagbares ökologisches Menschenrecht auf eine natürliche Umwelt ohne ökologische Schäden und eine Erweiterung der bisherigen Verbandsklagerechte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "59e57e1d35d54906"
+    },
+    {
+      "kennung": "M191",
+      "ebene": "bund",
+      "beschreibung": "Wälder mit klimaangepassten Baumarten aufforsten.",
+      "zitat": "Wir wollen den Katastrophenschutz stärken, […] und Wälder mit Baumarten aufforsten, die besser mit den Klimaveränderungen zurechtkommen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "9bcb577dc1e54e66"
+    },
+    {
+      "kennung": "M192",
+      "ebene": "bund",
+      "beschreibung": "Förderung von Holz als Bau- und Energieträger für die Bewirtschaftung und Sicherung der Wälder",
+      "zitat": "[Partei] setzt sich für eine Förderung des Baumaterials und Energieträgers Holz ein, um eine nachhaltige Bewirtschaftung und Sicherung der Wälder zu erreichen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "7ba368d7923ee2f0"
+    },
+    {
+      "kennung": "M193",
+      "ebene": "land",
+      "beschreibung": "Jagdschneisen und Abstandsflächen zu Feldrändern finanziell vergüten",
+      "zitat": "Ebenso sollen die Landwirte Jäger unterstützen, indem Jagdschneisen und Abstandsflächen zu Feldrändern finanziell vergütet […]",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "5530dd2dfa616de2"
+    },
+    {
+      "kennung": "M194",
+      "ebene": "land",
+      "beschreibung": "Landesforstverwaltung mit mehr Personal und besserer Bezahlung stärken.",
+      "zitat": "Wir wollen: […] die Landesforstverwaltung mit mehr Personal und guter Bezahlung stärken,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "4cb59303de4308db"
+    },
+    {
+      "kennung": "M195",
+      "ebene": "land",
+      "beschreibung": "Sofort verfügbare Industriestandorte für neue Ansiedlungen bereitstellen.",
+      "zitat": "Durch sofort verfügbare Industriestandorte, beschleunigte und verlässliche Genehmigungsverfahren sowie eine aktive Fachkräftepolitik schaffen wir die Voraussetzungen für nachhaltiges Wachstum und neue Wertschöpfung im Land.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "e3b0fe85024ea8e4"
+    },
+    {
+      "kennung": "M196",
+      "ebene": "land",
+      "beschreibung": "Brandschutz im Wald stärken: bessere Wege, Löschwasserstellen und Feuerwehr-Ausstattung.",
+      "zitat": "Wir wollen: […] den Brandschutz im Wald stärken: bessere Wege, Löschwasserstellen und moderne Ausstattung der Feuerwehren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "61ebe72c05daa495"
+    },
+    {
+      "kennung": "M197",
+      "ebene": "bund",
+      "beschreibung": "Junglandwirte besserstellen, die ihre Agrarflächen selbst bewirtschaften",
+      "zitat": "Um unsere vielfältigen Agrarstrukturen zu erhalten, werden wir Junglandwirte besserstellen, die ihre Agrarflächen selbst bewirtschaften.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "8c944b2f998f17fd"
+    },
+    {
+      "kennung": "M198",
+      "ebene": "land",
+      "beschreibung": "Naturparks, Umweltbildung und Artenkenntnis-Programme ausbauen.",
+      "zitat": "Wir wollen: […] Naturparks, Umweltbildung und Programme zur Artenkenntnis ausbauen,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "ae1b408f6c6fc87c"
+    },
+    {
+      "kennung": "M199",
+      "ebene": "bund",
+      "beschreibung": "Schonender Umgang mit Pestiziden: weniger Einsatz, Verzicht auf besonders schädliche Wirkstoffe wie Glyphosat und Neonikotinoide, neues Bodenschutzgesetz",
+      "zitat": "Dies bedeutet weniger […] giftige Stoffeinträge in den Boden, weniger Pestizideinsatz – inklusive eines Komplettverzichts auf besonders schädliche Substanzen wie Glyphosat und Neonikotinoide.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "a358e9a0fc1e7481"
+    },
+    {
+      "kennung": "M200",
+      "ebene": "land",
+      "beschreibung": "Drei weitere kommunale Gewerbehöfe bis zum Ende der nächsten Legislaturperiode bauen",
+      "zitat": "Mit aktiver Flächenpolitik treiben wir städtische Gewerbehöfe voran – mit klarer Zeitplanung und auskömmlicher Finanzierung. Bis zum Ende der nächsten Legislaturperiode bauen wir drei weitere kommunale Gewerbehöfe",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "3685e659a0a01a6e"
+    },
+    {
+      "kennung": "M201",
+      "ebene": "land",
+      "beschreibung": "Naturschutzräume durch Pflege- und Managementpläne langfristig sichern.",
+      "zitat": "Naturschutzräume werden nicht nur ausgewiesen, sondern durch Pflege- und Managementpläne langfristig gesichert.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "01ab3222ac51ce43"
+    },
+    {
+      "kennung": "M202",
+      "ebene": "bund",
+      "beschreibung": "Kommunen beim Aufbau von Bodenfonds unterstützen, um Stadtentwicklung zu ermöglichen.",
+      "zitat": "Um eine langfristige und nachhaltige Stadtentwicklung zu ermöglichen, müssen Kommunen beim Aufbau von Bodenfonds unterstützt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "7a3a19884fd2bfb6"
+    },
+    {
+      "kennung": "M203",
+      "ebene": "land",
+      "beschreibung": "Umwelt-, Arten- und Denkmalschutz auf das nach Bundes- und Europarecht zwingend erforderliche Maß zurückführen.",
+      "zitat": "Auch angrenzende Rechtsbereiche wie Umwelt-, Arten- und Denkmalschutz werden wir konsequent auf das zwingend erforderliche Maß nach Bundes- und Europarecht zurückführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "c7f178d82331d346"
+    },
+    {
+      "kennung": "M204",
+      "ebene": "land",
+      "beschreibung": "Moorschutzprogramm und Förderprogramm für Auen entwickeln",
+      "zitat": "Mit der Entwicklung eines Moorschutzprogramms sowie eines Förderprogramms für Auen können wertvolle Lebensräume erhalten und wiederhergestellt werden",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "da4a351ba500f134"
+    },
+    {
+      "kennung": "M205",
+      "ebene": "land",
+      "beschreibung": "Rückkaufsrecht für ehemalige landeseigene Grundstücke, die spekulativ gehortet werden.",
+      "zitat": "Für ehemalige landeseigene Grundstücke, die spekulativ gehortet oder zweckentfremdet werden, schaffen wir ein Rückkaufsrecht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "9f4b87b763e65ae0"
+    },
+    {
+      "kennung": "M206",
+      "ebene": "land",
+      "beschreibung": "Leer stehende Gewerbe-, Büro- und Ladenflächen freiwillig in Wohnraum umwandeln.",
+      "zitat": "Wir ermöglichen es, leer stehende Gewerbe-, Büro- und Ladenflächen freiwillig in Wohnraum umzuwandeln.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "08f42c362116a8bf"
+    },
+    {
+      "kennung": "M207",
+      "ebene": "land",
+      "beschreibung": "Abrissverbot für Mehrfamilienhäuser einführen.",
+      "zitat": "Wir werden daher neben einem Monitoring auch ein Abrissverbot für Mehrfamilienhäuser einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "29d8f079a76673a2"
+    },
+    {
+      "kennung": "M208",
+      "ebene": "bund",
+      "beschreibung": "Flächenverbrauch senken: Flächenzertifikatehandel oder Baulandabgabe, Ziel 30 Hektar pro Tag bis 2030 und langfristig Nettonull",
+      "zitat": "Mit Raumordnung, Stadt- und Regionalplanung allein ließ sich der Flächenverbrauch nicht wirksam reduzieren. Deshalb setzen wir auf neue Instrumente wie den Flächenzertifikatehandel oder ein Baulandabgabemodell. So setzen wir Anreize, den Flächenverbrauch bis 2030 auf 30 Hektar pro Tag und langfristig auf Nettonull zu senken.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "964aa9512646cedc"
+    },
+    {
+      "kennung": "M209",
+      "ebene": "land",
+      "beschreibung": "Rückbau von Buhnen und Steinschüttungen an der Elbe",
+      "zitat": "Aus diesem Grund setzen wir uns dafür ein, dass gezielte Maßnahmen zur Sohlstabilisierung vorgenommen und Eingriffe wie Buhnen und Steinschüttungen rückgebaut werden.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "67e2d6906681fde4"
+    },
+    {
+      "kennung": "M210",
+      "ebene": "land",
+      "beschreibung": "Jagd so regeln, dass sie vorrangig den Waldumbau unterstützt",
+      "zitat": "Um unsere Wälder klimaresilient und zukunftsfest zu machen, werden wir: […] die Jagd so regeln, dass sie vorrangig den Waldumbau unterstützt.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "3a2703ab0623a0a5"
+    },
+    {
+      "kennung": "M211",
+      "ebene": "land",
+      "beschreibung": "Reviere im Landesforstbetrieb schrittweise verkleinern",
+      "zitat": "Deshalb wollen wir die Reviere im Landesforstbetrieb schrittweise verkleinern, um eine intensivere und qualitätsorientierte Bewirtschaftung zu ermöglichen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "d9df441e6ca1286f"
+    },
+    {
+      "kennung": "M212",
+      "ebene": "land",
+      "beschreibung": "Waldbesitzer-Maßnahmen für den Waldumbau besonders honorieren",
+      "zitat": "Um den schrittweisen Waldumbau voranzutreiben und wirtschaftlich attraktiv zu machen, wollen wir, dass diesem Ziel entsprechende Maßnahmen, die die Waldbesitzer erbringen, besonders honoriert werden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "e468a0bb0da70033"
+    },
+    {
+      "kennung": "M213",
+      "ebene": "land",
+      "beschreibung": "Gewerbesteuer-Hebesatz dem Niveau anderer Großstädte anpassen, höchstens 460 Prozent.",
+      "zitat": "[Partei] setzt sich daher dafür ein, den Gewerbesteuer-Hebesatz in [Land] dem Niveau der anderen Großstädte anzupassen, allerdings höchstens auf 460 Prozent festzulegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "4bd2267a6d0acad1"
+    },
+    {
+      "kennung": "M214",
+      "ebene": "land",
+      "beschreibung": "Geisternetze in der Ostsee konsequent bergen",
+      "zitat": "Wir setzen uns weiterhin dafür ein, dass Geisternetze in der Ostsee konsequent geborgen werden, da sie eine Gefahr vor allem für Meeressäugetiere und Vögel darstellen, letztlich aber ebenfalls eine Quelle von Mikroplastik sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "9bfa126d1dfd5ef9"
+    },
+    {
+      "kennung": "M215",
+      "ebene": "land",
+      "beschreibung": "Netto-Null-Versiegelung bis 2030; wo versiegelt wird, muss in gleicher Größe innerhalb [Land] entsiegelt werden.",
+      "zitat": "Wir treten für eine Netto-Null-Versiegelung bis 2030 ein. Wo versiegelt wird, muss innerhalb [Land] in gleicher Größe entsiegelt werden.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "934363c4c157dd6c"
+    },
+    {
+      "kennung": "M216",
+      "ebene": "land",
+      "beschreibung": "Biotopverbünde und ökologische Korridore ausbauen, um Lebensräume zu vernetzen",
+      "zitat": "Ausbau vernetzter Lebensräume durch Biotopverbünde und ökologische Korridore.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "bd1605e5126bee1f"
+    },
+    {
+      "kennung": "M217",
+      "ebene": "bund",
+      "beschreibung": "Starkes Verbandsklagerecht für Umwelt- und Naturschutz (Durchsetzung statt Ausweisung)",
+      "zitat": "Deshalb braucht es für einen funktionierenden Umwelt- und Naturschutz ein starkes Verbandsklagerecht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "3f5558f1a4d5998b"
+    },
+    {
+      "kennung": "M218",
+      "ebene": "land",
+      "beschreibung": "Maßnahmen zum Wasserrückhalt im Wald, etwa Wiedervernässung von Mooren.",
+      "zitat": "Zugleich sind Maßnahmen zur Wasserrückhaltung im Wald, wie die Wiedervernässung von Mooren, essenziell für die Klimaanpassung und den Brandschutz.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "6249851c38a22387"
+    },
+    {
+      "kennung": "M219",
+      "ebene": "land",
+      "beschreibung": "Förderung regionaler Klimaanpassungsmaßnahmen, unter anderem im Waldbereich",
+      "zitat": "Förderung regionaler Klimaanpassungsmaßnahmen, insbesondere im Küsten-, Wald- und Wasserbereich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "273bd5e8f39b1a10"
+    },
+    {
+      "kennung": "M220",
+      "ebene": "bund",
+      "beschreibung": "Nährstoffeinträge durch Abwassermanagement und Reduktion verringern, Eutrophierung bekämpfen",
+      "zitat": "Der Eutrophierung und der Vermüllung von Flüssen und Meeren wollen wir durch Abwassermanagement entgegentreten sowie Nährstoffeinträge reduzieren.",
+      "ursachen_ids": [
+        6004
+      ],
+      "pruefsumme": "8d1ce66899c0b88f"
+    },
+    {
+      "kennung": "M221",
+      "ebene": "bund",
+      "beschreibung": "Förderanträge für Landwirtschaft EU-weit vereinfachen und digitalisieren",
+      "zitat": "Wir wollen die Beantragung von Fördermitteln EU-weit vereinfachen und digitalisieren, damit Landwirt*innen weniger Zeit am Schreibtisch verbringen müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "9ec8da2d54485cbc"
+    },
+    {
+      "kennung": "M222",
+      "ebene": "land",
+      "beschreibung": "Jagdgenossenschaften erhalten die Daten für die Verwaltung eines Jagdkatasters.",
+      "zitat": "Zur Erfüllung ihrer gesetzlichen Aufgabe stellen wir den Jagdgenossenschaften die Daten für die Verwaltung eines Jagdkatasters zur Verfügung.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "4b099e1954ed24b2"
+    },
+    {
+      "kennung": "M223",
+      "ebene": "bund",
+      "beschreibung": "Großflächige Naturzerstörung durch Windkraft- und PV-Anlagen in Wäldern, Feldern und auf Äckern beenden",
+      "zitat": "Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen sofort beenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "1f331bf44e08f029"
+    },
+    {
+      "kennung": "M224",
+      "ebene": "bund",
+      "beschreibung": "Verbot des Exports von Pestiziden, die bei uns nicht zugelassen sind (Auslandsbezug)",
+      "zitat": "Wir wollen das Recht auf Wasser und Nahrung verwirklichen. Dafür fördern wir beispielsweise agrarökologische Ansätze, beenden den Export von Pestiziden und Pestizidwirkstoffen, die bei uns aufgrund von Umwelt- und Gesundheitsrisiken nicht zugelassen oder verboten sind",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "b658ad634fca9916"
+    },
+    {
+      "kennung": "M225",
+      "ebene": "land",
+      "beschreibung": "Umbau der Wälder zu klimaresilienten Dauerwäldern wird vorangetrieben",
+      "zitat": "Der Umbau zu klimaresilienten Dauerwäldern wird vorangetrieben.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "bb910089406f5646"
+    },
+    {
+      "kennung": "M226",
+      "ebene": "land",
+      "beschreibung": "Kulturelle Nutzung leer stehender Immobilien erleichtern und Zwischennutzungen ausweiten.",
+      "zitat": "Wir wollen die kulturelle Nutzung leer stehender Immobilien erleichtern und Zwischennutzungen ausweiten.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "96892ce319a26cc0"
+    },
+    {
+      "kennung": "M227",
+      "ebene": "land",
+      "beschreibung": "Biodiversität in der Fläche außerhalb der Schutzgebiete fördern (Hecken, Feldraine, Kleingewässer)",
+      "zitat": "Biodiversität in der Fläche fördern, nicht nur in Schutzgebieten (Hecken, Feldraine, Kleingewässer, strukturreiche Landschaften).",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "83950dc8044230ad"
+    },
+    {
+      "kennung": "M228",
+      "ebene": "bund",
+      "beschreibung": "Wohnungsleerstand erfassen und mit einer Abgabe pro Quadratmeter belegen",
+      "zitat": "Wohnungsleerstände müssen systematisch erfasst werden und dann mit einer Leerstandsabgabe von 10 Euro pro Quadratmeter belegt werden.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "747633926d810fb8"
+    },
+    {
+      "kennung": "M229",
+      "ebene": "land",
+      "beschreibung": "Jagdgenossenschaften und Jagdpachten reformieren und vereinfachen",
+      "zitat": "Das gesamte System der Jagdgenossenschaften und Jagdpachten muss dringend reformiert und vereinfacht werden, damit diese Genossenschaften auch in Zukunft ihrem Hege- und Pflegeauftrag nachkommen können.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "9a11ac48a4c2ac9e"
+    },
+    {
+      "kennung": "M230",
+      "ebene": "bund",
+      "beschreibung": "Agrarförderung ab 2027 auf Produktivität und Technologien ausrichten; Mittel prioritär für nachhaltige Intensivierung.",
+      "zitat": "In der neuen Förderperiode der Gemeinsamen EU-Agrarpolitik ab 2027 sollen Produktivität und Technologien stärker gefördert werden. Knappe Haushaltsmittel müssen prioritär zur nachhaltigen Intensivierung eingesetzt werden.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "18ff94bb16ff760f"
+    },
+    {
+      "kennung": "M231",
+      "ebene": "land",
+      "beschreibung": "Gemeinwohlleistungen der Landwirtschaft für Biodiversität sollen einkommenswirksam honoriert werden",
+      "zitat": "Gemeinwohlleistungen der Landwirtschaft – etwa für Umwelt, Klima, Tierwohl und Biodiversität – müssen einkommenswirksam honoriert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "b46183161307bbe7"
+    },
+    {
+      "kennung": "M232",
+      "ebene": "land",
+      "beschreibung": "Landeskofinanzierung von EU- und Bundes-Naturschutzprogrammen sichern",
+      "zitat": "Wir stellen die Kofinanzierung des Landes für von der Europäischen Union und vom Bund finanzierte Naturschutzprogramme sicher, sodass diese Projekte vollständig umgesetzt werden können.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "8aac056dcafa8bd4"
+    },
+    {
+      "kennung": "M233",
+      "ebene": "land",
+      "beschreibung": "Bezirksämter finanziell und personell in die Lage versetzen, Grünflächen naturnah zu pflegen",
+      "zitat": "Wir versetzen die Bezirksämter dauerhaft finanziell und personell in die Lage, naturnah zu pflegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "149702bef4f5ea22"
+    },
+    {
+      "kennung": "M234",
+      "ebene": "land",
+      "beschreibung": "Die EU-Verordnung zur Wiederherstellung der Natur aktiv umsetzen.",
+      "zitat": "[Land] wird die Vorgaben der EU-Verordnung zur Wiederherstellung der Natur aktiv umsetzen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "3381b8b5f2d68efe"
+    },
+    {
+      "kennung": "M235",
+      "ebene": "bund",
+      "beschreibung": "Wasserrückhaltefähigkeit von Forsten und Flächen spürbar verbessern",
+      "zitat": "Insbesondere wollen wir die […] Wasserrückhaltefähigkeit von landwirtschaftlichen Flächen und Forsten spürbar verbessern.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "a1205133397fe064"
+    },
+    {
+      "kennung": "M236",
+      "ebene": "land",
+      "beschreibung": "Alleenschutz mit einheitlichem Baumkataster für Land und Kreise verbessern",
+      "zitat": "Auch den Alleenschutz verbessern wir mit einem einheitlichen Baumkataster für Land und Kreise.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "d83543b53bb15560"
+    },
+    {
+      "kennung": "M237",
+      "ebene": "land",
+      "beschreibung": "Flächen frühzeitig sichern und Baulandvorsorge treffen, damit für den Wohnungsbau ausreichend Flächen bereitstehen.",
+      "zitat": "[Land] muss Flächen frühzeitig sichern, statt Wohnungsbau immer erst dann zu diskutieren, wenn der Druck bereits zu groß geworden ist.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "0959521e826b64e6"
+    },
+    {
+      "kennung": "M238",
+      "ebene": "land",
+      "beschreibung": "In dürregeplagten Waldgebieten Pflichten zur Unterhaltung historischer Entwässerungsgräben entfallen lassen, wenn sie den Wasserrückhalt schädigen.",
+      "zitat": "In dürregeplagten Waldgebieten sollen Pflichten zur Unterhaltung von Entwässerungsgräben entfallen, wenn diese historisch der Absenkung dienten und heute den Wasserrückhalt schädigen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "9d4d5a3851eef550"
+    },
+    {
+      "kennung": "M239",
+      "ebene": "land",
+      "beschreibung": "Schutzgebiete und Grünes Band zu einem lückenlosen, länderübergreifenden Biotopverbund ausbauen",
+      "zitat": "Schutzgebiete und [Partei] Band zu einem lückenlosen Biotopverbund weiterentwickeln und länderübergreifend vernetzen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "23b6fa34c0e93f9a"
+    },
+    {
+      "kennung": "M240",
+      "ebene": "land",
+      "beschreibung": "Neubauflächen nur mit ÖPNV-Anbindung vorsehen",
+      "zitat": "Flächen für Neubauten sollen nur vorgesehen werden, wenn eine ÖPNV-Anbindung vorhanden ist oder sichergestellt werden kann.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "0f6d5408d21b2f94"
+    },
+    {
+      "kennung": "M241",
+      "ebene": "land",
+      "beschreibung": "Artenschutzgutachten für Bauvorhaben mit festen, kurzen Fristen versehen.",
+      "zitat": "Im Naturschutz wollen wir die Erbringung erforderlicher Artenschutzgutachten mit festen, kurzen Fristen versehen, um Baumaßnahmen nicht zu lange aufzuhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "0c3fbe53e6ac15b7"
+    },
+    {
+      "kennung": "M242",
+      "ebene": "land",
+      "beschreibung": "Kommunale Wohnungsgesellschaften sollen Leerstände zurückbauen",
+      "zitat": "Auf diese Weise helfen wir, dass, neben anderen Anbietern von Wohnraum, die kommunalen Wohnungsgesellschaften bezahlbare Wohnungen sanieren, Leerstände zurückbauen und barrierereduzierten/-freien Wohnraum schaffen",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "91345121b5d1f697"
+    },
+    {
+      "kennung": "M243",
+      "ebene": "land",
+      "beschreibung": "Naturschutzbehörden personell und finanziell stärken.",
+      "zitat": "Wir wollen: die Naturschutzbehörden personell und finanziell stärken,",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "a14f8b7ad537937f"
+    },
+    {
+      "kennung": "M244",
+      "ebene": "land",
+      "beschreibung": "Auen und Feuchtgebiete in Kooperation mit Landwirten und Gemeinden renaturieren",
+      "zitat": "Auen und Feuchtgebiete werden in Kooperation zwischen Landwirten und Gemeinden renaturiert.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "f3181023567a005a"
+    },
+    {
+      "kennung": "M245",
+      "ebene": "bund",
+      "beschreibung": "Nationale Biodiversitätsstrategie und Biodiversitätsgesetz, um 30 Prozent effektiven Schutz bis 2030 umzusetzen",
+      "zitat": "Wir setzen uns für eine schnelle Umsetzung des vereinbarten Ziels von 30 Prozent effektivem Schutz der Land- und Meeresfläche bis 2030 ein. Mit einer verbindlichen Nationalen Biodiversitätsstrategie und einem Biodiversitätsgesetz werden wir diese Ziele national verwirklichen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "95fe03f99784fe9f"
+    },
+    {
+      "kennung": "M246",
+      "ebene": "land",
+      "beschreibung": "Ökowertpapiere zum Sichern wertvoller Biotope weiterführen",
+      "zitat": "Die MoorFutures, die Streu - Obst - Genussscheine, der Heckenscheck, die Waldaktien sind erfolgreiche Ökowertpapiere, die den Bestand wertvoller Biotope sichern und in der Zukunft weitergeführt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "24c6e6296cdf943d"
+    },
+    {
+      "kennung": "M247",
+      "ebene": "land",
+      "beschreibung": "Regionale Naturschutzprojekte und Landschaftspflegeprogramme stärken",
+      "zitat": "Stärkung regionaler Naturschutzprojekte und Landschaftspflegeprogramme in Kooperation mit Kommunen, Landnutzern und Naturschutzverbänden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "d95bb18acb624d6d"
+    },
+    {
+      "kennung": "M248",
+      "ebene": "land",
+      "beschreibung": "Meeresschutzgebiete wirksam vor zerstörerischen Einflüssen schützen",
+      "zitat": "Für einen wirksamen Meeresschutz werden wir: Meeresschutzgebiete effektiv vor zerstörerischen Einflüssen schützen, damit Artenvielfalt und Lebensräume dauerhaft erhalten bleiben und Fischbestände sich erholen können.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "9986fac9ec267073"
+    },
+    {
+      "kennung": "M249",
+      "ebene": "land",
+      "beschreibung": "Holzverbrennung in Holzheizkraftwerken ablehnen, um die Wälder nicht zu plündern.",
+      "zitat": "Wir lehnen die Verbrennung von Holz in Holzheizkraftwerken ab, da sie in der Realität nicht klimaneutral ist. Aufgrund des enormen Holzbedarfs würde sie zudem zu einer Plünderung der Wälder aus unserer Region oder anderen Waldgebieten führen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "2d150eb8de65f875"
+    },
+    {
+      "kennung": "M250",
+      "ebene": "land",
+      "beschreibung": "Förderung von Waldstilllegungen mit öffentlichen Mitteln beenden; Steuergeld für aktive Bewirtschaftung, Umbau und Wiederaufforstung einsetzen.",
+      "zitat": "Die Förderung von Waldstilllegungen durch öffentliche Mittel sind zu beenden. Steuergeld soll stattdessen für die aktive, nachhaltige Waldbewirtschaftung eingesetzt werden, insbesondere für: […] den Umbau in klimastabile Mischwälder",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "88eb6434f72b52cc"
+    },
+    {
+      "kennung": "M251",
+      "ebene": "land",
+      "beschreibung": "Bebauungsplanverfahren schlanker gestalten",
+      "zitat": "Dafür beschleunigen wir Planungs- und Bauverfahren durch schlankere Bebauungsplanverfahren und digitale Bauanträge.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "d233ca43e0288628"
+    },
+    {
+      "kennung": "M252",
+      "ebene": "land",
+      "beschreibung": "Der Landesforstbetrieb wird personell und fachlich gestärkt",
+      "zitat": "Der Landesforstbetrieb wird personell und fachlich gestärkt.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "84957b00e0f3105b"
+    },
+    {
+      "kennung": "M253",
+      "ebene": "land",
+      "beschreibung": "Schadensausgleich für geschützte Arten wie Saatkrähe und Biber ausweiten.",
+      "zitat": "Wir werden den Schadensausgleich, der bei geschützten Arten wie dem Wolf bereits existiert, auf weitere Arten wie die Saatkrähe und den Biber ausweiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "11e1b453fab7f5aa"
+    },
+    {
+      "kennung": "M254",
+      "ebene": "land",
+      "beschreibung": "Ausgleichsleistungen für Naturschutz verlässlich und klar gestalten",
+      "zitat": "Ausgleichsleistungen werden wir verlässlich und klar gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "2d789dcb48a0e939"
+    },
+    {
+      "kennung": "M255",
+      "ebene": "land",
+      "beschreibung": "Auf Teilen des Tempelhofer Feldes einen neuen Stadtwald entwickeln.",
+      "zitat": "Wir wollen auf Teilen des Tempelhofer Feldes einen neuen Stadtwald entwickeln, der als zweite „[Partei] Lunge“ [Land] – analog zum Tiergarten – nachhaltig das Stadtklima verbessern und so die Lebensqualität der Berlinerinnen und [Land] steigern soll.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "762a94c44f14a8e0"
+    },
+    {
+      "kennung": "M256",
+      "ebene": "land",
+      "beschreibung": "Keine neuen Autobahnen (nur als Überschrift genannt, ohne weiteren Text).",
+      "zitat": "Keine neuen Autobahnen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "d46e576179130b3e"
+    },
+    {
+      "kennung": "M257",
+      "ebene": "bund",
+      "beschreibung": "Besonders gefährliche und schlecht abbaubare Schadstoffe sollen nicht mehr in den Wasserkreislauf gelangen",
+      "zitat": "Besonders gefährliche und schlecht abbaubare Schadstoffe dürfen nicht mehr in den Wasserkreislauf gelangen.",
+      "ursachen_ids": [
+        6005
+      ],
+      "pruefsumme": "d86e4c18412f559d"
+    },
+    {
+      "kennung": "M258",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht der Umweltverbände sicherstellen",
+      "zitat": "Wir werden zudem das Verbandsklagerecht der anerkannten Umweltverbände sicherstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "8ff8d4474924f44b"
+    },
+    {
+      "kennung": "M259",
+      "ebene": "land",
+      "beschreibung": "EU-Wiederherstellungsverordnung konsequent umsetzen, um degradierte Lebensräume aufzuwerten.",
+      "zitat": "Wir wollen: […] die EU-Wiederherstellungsverordnung konsequent umsetzen, um degradierte Lebensräume aufzuwerten und unsere zu stärken,",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "9d5ce7202f752bc8"
+    },
+    {
+      "kennung": "M260",
+      "ebene": "land",
+      "beschreibung": "Nationalparke, Biosphärenreservate und Naturparke werden weiter unterstützt und in ihrer Entwicklung begleitet.",
+      "zitat": "Unsere Schutzgebiete stärken: Nationalparke, Biosphärenreservate und Naturparke – bleiben wichtige Schutzgebiete, die erlebbar bleiben sollen. Sie werden weiterhin unterstützt und in ihrer Entwicklung aktiv begleitet.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "1ef0dc729e5c2c86"
+    },
+    {
+      "kennung": "M261",
+      "ebene": "bund",
+      "beschreibung": "Biotope verbinden, etwa durch Tierkorridore",
+      "zitat": "Wir schützen wilde Tiere, indem wir Biotope verbinden. Durch Tierkorridore, Zäune und Geschwindigkeitsbegrenzungen reduzieren wir Wildunfälle.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "0de9eaeb41d9da3c"
+    },
+    {
+      "kennung": "M262",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht auf das rechtlich notwendige Mindestmaß reduzieren (Fristen, Präklusion, Gerichtskonzentration).",
+      "zitat": "Späte Klagen verzögern Genehmigungsverfahren unnötig. Wir streben eine grundlegende Reform des Verbandsklagerechts an […] Als Zwischenschritt wird das Verbandsklagerecht durch klare Fristen/Präklusion und Gerichts-Konzentration auf ein rechtlich notwendiges Mindestmaß reduziert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "32f68a9060dddab1"
+    },
+    {
+      "kennung": "M263",
+      "ebene": "land",
+      "beschreibung": "Beschleunigung von Planungs- und Genehmigungsverfahren beim Bauen",
+      "zitat": "Planungs- und Genehmigungsverfahren werden beschleunigt. Planfeststellungen werden reduziert, Vergaberecht vereinfacht, Musterbauten mit Genehmigungsfiktion ermöglicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "1c372adfe1f546f5"
+    },
+    {
+      "kennung": "M264",
+      "ebene": "bund",
+      "beschreibung": "Wasserrahmenrichtlinie konsequent umsetzen, um guten Gewässerzustand zu erreichen (allgemein)",
+      "zitat": "Wir stehen zur EU-Wasserrahmenrichtlinie und setzen sie gemeinsam mit den Ländern konsequent um, um den guten Gewässerzustand zu erreichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6004
+      ],
+      "pruefsumme": "1f23fd73d57a2448"
+    },
+    {
+      "kennung": "M265",
+      "ebene": "land",
+      "beschreibung": "Zentrale-Orte-Prinzip überprüfen: Einwohnerabhängige Finanzzuweisungen führen zu Eingemeindungen; Abkehr von der Hierarchie gefordert.",
+      "zitat": "Da Finanzzuweisungen stark an Einwohnerzahlen gekoppelt sind, hat dies eine Welle von Eingemeindungen ausgelöst. […] [Partei] fordert daher eine Abkehr von dieser Hierarchie.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "c39db4ad5d354556"
+    },
+    {
+      "kennung": "M266",
+      "ebene": "bund",
+      "beschreibung": "Pestizidreduktionsstrategie und Unterstützung der Agrarbetriebe beim ökologischen Umbau, auch mit Düngemittelalternativen",
+      "zitat": "Durch eine ambitionierte Pestizidreduktionsstrategie und die Entwicklung von Düngemittelalternativen unterstützen wir die Agrarbetriebe beim ökologischen Umbau.",
+      "ursachen_ids": [
+        6001
+      ],
+      "ursachen_offen": [
+        6004
+      ],
+      "pruefsumme": "aeddf798cd8a1a80"
+    },
+    {
+      "kennung": "M267",
+      "ebene": "bund",
+      "beschreibung": "Düngeregeln lockern und bürokratischen Aufwand beim Düngen begrenzen",
+      "zitat": "Die derzeitigen Düngeregeln verursachen erhebliche Ertrags- und Qualitätseinbußen sowie massive ökologische Probleme, darunter der Verlust von Bodenfruchtbarkeit und Humus. [Partei] wird deshalb die bedarfsgerechte Nährstoffversorgung von Kulturpflanzen nach guter fachlicher Praxis wieder ermöglichen und den bürokratischen Aufwand auf das absolut notwendige Minimum beschränken.",
+      "ursachen_ids": [
+        6004
+      ],
+      "pruefsumme": "4006e6dc1123200f"
+    },
+    {
+      "kennung": "M268",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Finanzierung und ausreichendes Personal für das Biosphärenreservat Südharz",
+      "zitat": "Gleichzeitig stärken wir das Biosphärenreservat strukturell durch eine verlässliche Finanzierung und ausreichendes Personal.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "ba17484c870637cf"
+    },
+    {
+      "kennung": "M269",
+      "ebene": "land",
+      "beschreibung": "Biotope sollen zu Biotopverbünden vernetzt werden.",
+      "zitat": "Biotope sollen zu Biotopverbünden vernetzt werden.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "e26931e944a866f3"
+    },
+    {
+      "kennung": "M270",
+      "ebene": "land",
+      "beschreibung": "Solarpflicht auf Neubauten und Dachsanierungen, Nutzung versiegelter Flächen",
+      "zitat": "Wir setzen uns dafür ein, eine Pflicht zur Nutzung von Solarenergie auf Neubauten und umfänglichen Dachsanierungen in Industrie, Gewerbe und Infrastruktur anzuwenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "5817339862f8cd36"
+    },
+    {
+      "kennung": "M271",
+      "ebene": "land",
+      "beschreibung": "Landschaftsstrukturen wie Hecken, Baumreihen und Blühstreifen fördern.",
+      "zitat": "Wir wollen: […] Landschaftsstrukturen wie Hecken, Baumreihen und Blühstreifen fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "4451ec4af203fcf7"
+    },
+    {
+      "kennung": "M272",
+      "ebene": "bund",
+      "beschreibung": "Marktmacht von Konzernen in Verarbeitung und Handel begrenzen.",
+      "zitat": "Es braucht eine Begrenzung der Marktmacht von Konzernen in der Verarbeitung und im Handel.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "eb7c56f91d70c9f8"
+    },
+    {
+      "kennung": "M273",
+      "ebene": "land",
+      "beschreibung": "Ökosystemleistungen des Waldes sollen honoriert und Kleinstwaldbesitzer unterstützt werden",
+      "zitat": "Die Ökosystemleistungen der Wälder werden anerkannt und honoriert. Kleinstwaldbesitzerinnen und -waldbesitzer werden für eine effektive Waldbewirtschaftung unterstützt.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "eea23bf3732656e2"
+    },
+    {
+      "kennung": "M274",
+      "ebene": "bund",
+      "beschreibung": "Grundsteuer abschaffen und Kommunen über Zuschlag auf Einkommen- und Körperschaftsteuer entschädigen",
+      "zitat": "Deshalb wird sie gänzlich abgeschafft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "d29b7f56522e3fc9"
+    },
+    {
+      "kennung": "M275",
+      "ebene": "bund",
+      "beschreibung": "Meeresstrategie mit Rückzugsgebieten und unberührter Natur in mindestens einem Zehntel der deutschen Nord- und Ostsee",
+      "zitat": "Wir entwickeln eine ambitionierte Meeresstrategie und schaffen echte Rückzugsgebiete für Fischschwärme und Meeressäuger. In mindestens einem Zehntel der deutschen Nord- und Ostsee soll die Natur völlig unberührt bleiben.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "aa7f8ba2cb12883b"
+    },
+    {
+      "kennung": "M276",
+      "ebene": "land",
+      "beschreibung": "Dauerhaften Schutz von Grünflächen und Kleingärten sichern.",
+      "zitat": "Dazu gehört: Der dauerhafte Schutz von Grünflächen und Kleingärten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "814313878761a52e"
+    },
+    {
+      "kennung": "M277",
+      "ebene": "land",
+      "beschreibung": "Auf Bundesebene keine Steuermittel für die gezielte Stilllegung von Forstflächen einsetzen.",
+      "zitat": "Auf Bundesebene setzen wir uns dafür ein, keine Steuermittel für die gezielte Stilllegung von Forstflächen einzusetzen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "00712db1f1d50da4"
+    },
+    {
+      "kennung": "M278",
+      "ebene": "bund",
+      "beschreibung": "Pauschale Stoffverbote wie für PFAS ablehnen, stattdessen Bewertung einzelner Stoffe nach Risiko",
+      "zitat": "Pauschale Verbote, wie bei Strohhalmen oder das in der EU diskutierte Verbot ganzer Stoffgruppen wie Teflon und PFAS, lehnt [Partei] ab. Stattdessen fordern wir eine evidenzbasierte Bewertung der Risiken einzelner Stoffe.",
+      "ursachen_ids": [
+        6005
+      ],
+      "pruefsumme": "26983be8e4069d33"
+    },
+    {
+      "kennung": "M279",
+      "ebene": "land",
+      "beschreibung": "Bebauungspläne mit einem Zwei-Jahres-Ziel beschleunigen (Bau-Turbo)",
+      "zitat": "Den Wohnungsbau insgesamt kurbeln wir mit dem „Bau-Turbo“ an. Wir setzen ein 2-Jahres-Ziel bei Bebauungsplänen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "6bcfcf90dbf3a361"
+    },
+    {
+      "kennung": "M280",
+      "ebene": "bund",
+      "beschreibung": "Tierhaltung an die Fläche binden und Viehbestände senken, dadurch weniger Überdüngung",
+      "zitat": "Statt Megaställen wollen wir für das Wohl von Menschen und Tieren eine flächengebundene Tierhaltung (maximal 1,5 Großvieheinheiten pro Hektar) und damit die Reduzierung der Viehbestände in der Bundesrepublik. Das verringert Überdüngung und Gewässer werden weniger belastet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6004
+      ],
+      "pruefsumme": "79c735cb6fb6bad6"
+    },
+    {
+      "kennung": "M281",
+      "ebene": "land",
+      "beschreibung": "Landesbodenfonds einrichten, damit Kommunen Flächen strategisch ankaufen können",
+      "zitat": "Für gemeinwohlorientierte Bodenpolitik und Wohnraumentwicklung wollen wir: einen Landesbodenfonds einrichten, um Kommunen zu befähigen, Flächen strategisch anzukaufen und die soziale Wohnraumentwicklung durch kommunale Bodenbevorratung wieder stärker selbst zu steuern.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "5270a84c0a01e21d"
+    },
+    {
+      "kennung": "M282",
+      "ebene": "land",
+      "beschreibung": "Instrumente entwickeln, um den Biotopverbund dauerhaft zu schützen.",
+      "zitat": "Deshalb wollen wir Instrumente entwickeln, um den Biotopverbund endlich dauerhaft zu schützen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "856709beff6b9a09"
+    },
+    {
+      "kennung": "M283",
+      "ebene": "land",
+      "beschreibung": "Wälder klimaresilient umbauen, mehr Mischwald und weniger Monokulturen",
+      "zitat": "Wälder klimaresilient umbauen (mehr Mischwald, weniger Monokulturen).",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "2f1baec80c722325"
+    },
+    {
+      "kennung": "M284",
+      "ebene": "land",
+      "beschreibung": "Gesetzliche Hürden für Umbau und Modernisierung von Dörfern und Gebäuden im Außenbereich abbauen.",
+      "zitat": "Für den Erhalt, den Umbau und die Modernisierung von Dörfern und Gebäuden im Außenbereich müssen gesetzliche Hürden abgebaut werden.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "7c838f50ccaaf294"
+    },
+    {
+      "kennung": "M285",
+      "ebene": "land",
+      "beschreibung": "Landesnaturfonds einrichten, der Naturschutzmaßnahmen langfristig finanziert.",
+      "zitat": "Wir wollen: […] einen Landesnaturfonds nach [Land] Vorbild einrichten, der Naturschutzmaßnahmen langfristig finanziert und strategisch bündelt,",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "55c7fe01d782aa79"
+    },
+    {
+      "kennung": "M286",
+      "ebene": "land",
+      "beschreibung": "Kleingärten stärken und schützen, Erhalt der Biodiversität fördern",
+      "zitat": "Wir stärken und schützen sie, fördern Öffnung für Nachbarschaften und den Erhalt der Biodiversität.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "bffba61f312a3705"
+    },
+    {
+      "kennung": "M287",
+      "ebene": "land",
+      "beschreibung": "Mehrgeschossige Wohnbebauung statt Flachbauten, damit möglichst wenig Fläche neu versiegelt wird.",
+      "zitat": "Um möglichst wenig Fläche neu zu versiegeln, setzen wir auf mehrgeschossige Wohnbebauung anstelle von Flachbauten zum Beispiel von Supermärkten oder Parkplatzflächen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "d17265000ab1dce4"
+    },
+    {
+      "kennung": "M288",
+      "ebene": "land",
+      "beschreibung": "Kooperative Modelle und Vertragsnaturschutz mit wirtschaftlichen Anreizen, auch in Schutzgebieten",
+      "zitat": "Landwirtschaft, wirtschaftliche Tragfähigkeit und Naturschutz werden wir vereinen. Dazu setzen wir auf kooperative Modelle und Vertragsnaturschutz mit wirtschaftlichen Anreizen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "c972ef1b38909a3b"
+    },
+    {
+      "kennung": "M289",
+      "ebene": "bund",
+      "beschreibung": "Förderprogramme und Anreize, damit Kommunen und Eigentümer leerstehende Immobilien wieder nutzen.",
+      "zitat": "Durch gezielte Förderprogramme und Anreize sollen Kommunen und private Eigentümer motiviert werden, leerstehende Immobilien in Wohn- oder Gewerberaum umzuwandeln.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "e698bc020e2379b6"
+    },
+    {
+      "kennung": "M290",
+      "ebene": "land",
+      "beschreibung": "Öffentliche und private Kleingartenflächen sowie Gemeinschaftsgärten per Gesetz sichern.",
+      "zitat": "Wir werden öffentliche und private Kleingartenflächen sowie Gemeinschaftsgärten daher durch ein Gesetz sichern",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "db2de8859cfb5ad6"
+    },
+    {
+      "kennung": "M291",
+      "ebene": "bund",
+      "beschreibung": "Schädliche Einleitungen stoppen und Klärwerke an Nord- und Ostsee ertüchtigen",
+      "zitat": "Darüber hinaus setzen wir uns dafür ein, dass Schifffahrtsrouten – insbesondere an nahen Schutzgebieten – auf den Prüfstand gestellt, schädliche Einleitungen gestoppt, die Klärwerke an Nord- und Ostsee ertüchtigt",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6004
+      ],
+      "pruefsumme": "8574633d2e2d69fe"
+    },
+    {
+      "kennung": "M292",
+      "ebene": "bund",
+      "beschreibung": "Ausbau des Ökolandbaus auf 30 Prozent bis 2030 mit Biostrategie und Mitteln",
+      "zitat": "Um das Ziel 30 Prozent Ökolandbau bis 2030 zu erreichen, setzen wir die Biostrategie 2030 konsequent um und stellen die notwendigen Mittel dafür bereit.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "af552be1d0dabf84"
+    },
+    {
+      "kennung": "M293",
+      "ebene": "land",
+      "beschreibung": "Entwässernde Infrastruktur in und an den Wäldern zurückbauen (Wasserrückhalt im Wald).",
+      "zitat": "Entwässernde Infrastrukturen in und an den Wäldern müssen zurückgebaut werden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "8c1616d5688a33c7"
+    },
+    {
+      "kennung": "M294",
+      "ebene": "land",
+      "beschreibung": "Vereinfachte Genehmigungsverfahren in Schutzgebieten, etwa für Pflanzenschutz und Frostberegnung",
+      "zitat": "Vereinfachte Genehmigungsverfahren in Schutzgebieten, etwa für Frostberegnung oder Pflanzenschutzmittel, werden wir sicherstellen, um wirtschaftliche Schäden zu vermeiden.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "65e0ed46ce86dfc0"
+    },
+    {
+      "kennung": "M295",
+      "ebene": "land",
+      "beschreibung": "Landesweites Flächenregister mit Leerstand und Potenzialflächen.",
+      "zitat": "Wir werden aufbauend auf dem Liegenschaftskataster ein landesweites Flächenregister schaffen, das Informationen zu Eigentum, Nutzung, Leerstand, baulichem Zustand und Potenzialflächen enthält.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "6fb5ccdcea1a6bcf"
+    },
+    {
+      "kennung": "M296",
+      "ebene": "bund",
+      "beschreibung": "Effektive Maßnahmen in bestehenden Schutzgebieten und die Vernetzung ökologisch wertvoller Flächen.",
+      "zitat": "Um Natur und Ökosysteme im Einklang mit europäischen und internationalen Verpflichtungen zu schützen, braucht es effektive Maßnahmen in bestehenden Schutzgebieten und die Vernetzung ökologisch wertvoller Flächen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "bb0eb26bb9702fe7"
+    },
+    {
+      "kennung": "M297",
+      "ebene": "land",
+      "beschreibung": "Förderung nachhaltiger Waldwirtschaft und Nutzung privater Waldflächen unterstützen",
+      "zitat": "Förderprogramme für nachhaltige Waldwirtschaft […] werden wir in enger Zusammenarbeit mit den Betroffenen umsetzen. […] Dabei unterstützen wir die Nutzung privater Waldflächen und Holzbauprojekte.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "f8d01116df505ce3"
+    },
+    {
+      "kennung": "M298",
+      "ebene": "land",
+      "beschreibung": "Umsetzung der EU-Wiederherstellungsverordnung kooperativ mit Landwirtschaft, Verbänden und Kommunen",
+      "zitat": "Die Umsetzung europäischer Vorgaben erfolgt kooperativ gemeinsam mit Landwirtschaft, Naturschutzverbänden und Kommunen. Dabei steht insbesondere die Umsetzung der EU-Wiederherstellungsverordnung im Fokus.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "c8015528886dcf3b"
+    },
+    {
+      "kennung": "M299",
+      "ebene": "bund",
+      "beschreibung": "Den Grundsatz „Wald vor Wild“ bei der Jagd ablehnen.",
+      "zitat": "Der in linksgrünen Kreisen vorherrschenden „Wald vor Wild“-Ideologie, die Wildarten zu Schädlingen degradiert, erteilen wir eine klare Absage.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "0dd9e613bd659aab"
+    },
+    {
+      "kennung": "M300",
+      "ebene": "land",
+      "beschreibung": "Europäische Renaturierungsverordnung konsequent umsetzen, verlorene Natur zurückbringen.",
+      "zitat": "Wir werden die europäische Renaturierungsverordnung konsequent umsetzen und bringen verloren gegangene Natur wieder zurück und in einen guten Zustand, z. B. Moore und Grünflächen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "3d52140665099d4d"
+    },
+    {
+      "kennung": "M301",
+      "ebene": "land",
+      "beschreibung": "Keine neuen Shoppingcenter genehmigen (als Vorschlag formuliert).",
+      "zitat": "Da [Land] schon jetzt ein Überangebot an Shopping-Centern aufweist, die zu einer Verdrängung von Kleingewerbe führen, schlagen wir vor, dass keine solchen neu genehmigt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "63c43126a79dabfa"
+    },
+    {
+      "kennung": "M302",
+      "ebene": "land",
+      "beschreibung": "Förderung des Waldumbaus, von Waldwegebau, Bestandspflege und Brandschutz im Wald, besonders für private Waldeigentümer.",
+      "zitat": "Wir fördern daher den Waldumbau, Forstbetriebsgemeinschaften, Waldwegebau, Bestandspflege, und Brandschutzmaßnahmen im Wald, insbesondere für private Waldeigentümer.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "3184b5b6060c2b69"
+    },
+    {
+      "kennung": "M303",
+      "ebene": "land",
+      "beschreibung": "Ablehnung eines massiven Ausbaus von Freiflächen-PV auf Ackerland, um Ackerflächen zu erhalten.",
+      "zitat": "Einen massiven Ausbau von Freiflächen-PV auf landwirtschaftlichen Flächen lehnen wir deshalb ab. Hochwertige Ackerflächen dürfen dem Nahrungsmittelanbau nicht entzogen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "4b4839234d9d7962"
+    },
+    {
+      "kennung": "M304",
+      "ebene": "land",
+      "beschreibung": "Vereinfachungen im Baurecht und bei Stallgenehmigungen sowie Moratorium bei technischen Standards.",
+      "zitat": "Im Baurecht und bei Stallgenehmigungsverfahren wollen wir Vereinfachungen und ein Moratorium bei technischen Standards umsetzen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "b4f4748c6202be1b"
+    },
+    {
+      "kennung": "M305",
+      "ebene": "land",
+      "beschreibung": "Ausweisung zusätzlicher Bauflächen, insbesondere für Eigenheime für Familien und Erstkäufer.",
+      "zitat": "Ergänzend setzen wir uns für die Ausweisung zusätzlicher Bauflächen ein, insbesondere für den Bau von Eigenheimen für Familien und Erstkäufer, um selbstgenutztes Wohneigentum wieder breiteren Bevölkerungsschichten zugänglich zu machen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "23a379bd5a80cbfa"
+    },
+    {
+      "kennung": "M306",
+      "ebene": "land",
+      "beschreibung": "Renaturierungsmaßnahmen sollen die touristische und sportliche Nutzung von Wasserwegen nicht behindern.",
+      "zitat": "Geplante Renaturierungsmaßnahmen dürfen der touristischen und sportlichen Nutzung der Wasserwege dabei nicht im Wege stehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "ae73fc1b0f4cfa46"
+    },
+    {
+      "kennung": "M307",
+      "ebene": "land",
+      "beschreibung": "Auf den Randflächen des Tempelhofer Feldes mehr als 20.000 Wohnungen bauen.",
+      "zitat": "Wir bekennen uns klar zur Randbebauung des Tempelhofer Feldes. Auf den Randflächen des Feldes sollen mehr als 20.000 neue Wohnungen für etwa 50.000 Menschen entstehen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "fa298ddbd6ef3241"
+    },
+    {
+      "kennung": "M308",
+      "ebene": "land",
+      "beschreibung": "Mittel für Biotopvernetzung (Gewässer, Blühstreifen, Feldhecken, Agroforst) einsetzen",
+      "zitat": "Wir werden die Mittel aus dem Aktionsprogramm natürlicher Klimaschutz und aus dem Sonderrahmenplan für Maßnahmen der Biotopvernetzung durch Gewässer/Fließgewässer, Blühstreifen, Feldhecken und Agroforst einsetzen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "b07a2d0964fcca94"
+    },
+    {
+      "kennung": "M309",
+      "ebene": "bund",
+      "beschreibung": "Förderung mechanischer Unkrautregulierung und schonender Bodenbearbeitung",
+      "zitat": "Die Förderung schonender Bodenbearbeitung und mechanischer Unkrautregulierung im Aktionsprogramm Natürlicher Klimaschutz führen wir weiter.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "e972766aa4c33228"
+    },
+    {
+      "kennung": "M310",
+      "ebene": "land",
+      "beschreibung": "Waldanteil bis 2030 auf mindestens 30 Prozent erhöhen.",
+      "zitat": "Den Waldanteil bis 2030 auf mindestens 30 Prozent erhöhen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "648461b48bd5307f"
+    },
+    {
+      "kennung": "M311",
+      "ebene": "land",
+      "beschreibung": "Grundsteuer C und strenge Baugebote gegen Spekulation mit unbebauten Grundstücken.",
+      "zitat": "Dafür werden wir die Grundsteuer C sowie strenge Baugebote einführen, damit Spekulant*innen ihrer Pflicht zur Bebauung nachkommen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "cf8f69d8da608568"
+    },
+    {
+      "kennung": "M312",
+      "ebene": "land",
+      "beschreibung": "Schutzgebiete und bedrohte Arten konsequent sichern: Moore und Gewässer renaturieren, Rote Listen umsetzen, Bestäuber besonders schützen.",
+      "zitat": "Der Schutz unserer wertvollen Gebiete […] ist Verpflichtung. Dazu zählen die Renaturierung von Mooren und Gewässern, die konsequente Umsetzung der Roten Listen für gefährdete Arten und der besondere Schutz von Bestäubern.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "dbf7c7b043f9ca3e"
+    },
+    {
+      "kennung": "M313",
+      "ebene": "land",
+      "beschreibung": "Leistungen für Tierwohl, Klima-, Natur- und Umweltschutz in der Landwirtschaft honorieren.",
+      "zitat": "Leistungen für Tierwohl, Klima-, Natur- und Umweltschutz honorieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "77b62fa5acb694ec"
+    },
+    {
+      "kennung": "M314",
+      "ebene": "bund",
+      "beschreibung": "Die gesetzlichen Rahmenbedingungen für die Ökosystemleistungen der Wälder anpassen, um sie für kommende Generationen zu sichern.",
+      "zitat": "Angesichts der Klima- und Biodiversitätskrise ist es unerlässlich, die gesetzlichen Rahmenbedingungen anzupassen, um die vielfältigen Ökosystemleistungen unserer Wälder auch für kommende Generationen zu sichern.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "1a9f6aa441d7bbcc"
+    },
+    {
+      "kennung": "M315",
+      "ebene": "land",
+      "beschreibung": "Neue Schutzgebiete ausweisen, um Naturräume besser zu schützen.",
+      "zitat": "Einen besseren Schutz von Naturräumen, auch durch die Neuausweisung von Schutzgebieten.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "330333e1acc824c5"
+    },
+    {
+      "kennung": "M316",
+      "ebene": "land",
+      "beschreibung": "Hotelbau über einen Beherbergungsentwicklungsplan begrenzen.",
+      "zitat": "Dem Flächenfraß durch noch mehr gering ausgelastete Hotels werden wir mit einem […] Beherbergungsentwicklungsplan nach dem Vorbild von Barcelona und Heidelberg begegnen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "e2c400796d8f0c06"
+    },
+    {
+      "kennung": "M317",
+      "ebene": "bund",
+      "beschreibung": "Mehr Bauland ausweisen, Mix aus Verdichtung, Neubaugebieten und Aufstockung.",
+      "zitat": "Schnell für mehr Bauland sorgen. Für mehr Neubau braucht es auch mehr Bauland – gerade in den Metropolen und Wachstumsregionen. Notwendig ist ein Mix aus (Innen-)Verdichtung, Neubaugebieten und Aufstockung von Wohn- und Geschäftsgebäuden.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "94fce01fef1eb04a"
+    },
+    {
+      "kennung": "M318",
+      "ebene": "bund",
+      "beschreibung": "Bundesweit eine vom Bund anteilig finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe einführen.",
+      "zitat": "Zur Anpassung an klimabedingte Wetterextreme wollen wir eine vom Bund anteilig finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe bundesweit etablieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "d1dda48b5e4572a4"
+    },
+    {
+      "kennung": "M319",
+      "ebene": "land",
+      "beschreibung": "Rückzugsgebiete für Tiere und Pflanzen durch bessere Biotopvernetzung sichern.",
+      "zitat": "Wir wollen Rückzugsgebiete für Tiere und Pflanzen […] durch bessere Biotopvernetzung sichern.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "14aa05f8d01933b5"
+    },
+    {
+      "kennung": "M320",
+      "ebene": "land",
+      "beschreibung": "Regelungen zur Regulierung des Wolfsbestandes einsetzen.",
+      "zitat": "Wir setzen uns für wirksame Regelungen zur Regulierung des Wolfsbestandes ein",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "8e92be1c4b4f278e"
+    },
+    {
+      "kennung": "M321",
+      "ebene": "land",
+      "beschreibung": "Natura-2000-Stationen schaffen, die Schutzgebiete professionell begleiten.",
+      "zitat": "Wir wollen: […] Natura-2000-Stationen schaffen, damit Schutzgebiete professionell begleitet und ökologisch weiterentwickelt werden,",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "6b3c38111e4aecdf"
+    },
+    {
+      "kennung": "M322",
+      "ebene": "land",
+      "beschreibung": "Förderung forstlicher Zusammenschlüsse mit dauerhaft besetzten Geschäftsstellen und forstfachlicher Betreuung.",
+      "zitat": "Durch Förderung und Unterstützung forstwirtschaftlicher Zusammenschlüsse nach § 41 Bundeswaldgesetz (BWaldG) wollen wir diese professionellen Organisationsstrukturen mit dauerhaft besetzten Geschäftsstellen ermöglichen und eine verlässliche forstfachliche Betreuung durch das Landeszentrum Wald oder andere Forstdienstleister sicherstellen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "11e9360e5faf676f"
+    },
+    {
+      "kennung": "M323",
+      "ebene": "land",
+      "beschreibung": "Umwandlung geeigneter Gewerbeflächen in Mischgebieten zu Wohnraum grundsätzlich zulassen.",
+      "zitat": "In Mischgebieten soll die Umwandlung geeigneter Gewerbeflächen zu Wohnraum grundsätzlich zulässig sein, solange nicht-störende Gewerbe erhalten bleiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "d059231ffccd0c73"
+    },
+    {
+      "kennung": "M324",
+      "ebene": "land",
+      "beschreibung": "Bundesratsinitiative, damit die EU-Wiederherstellungsverordnung für die Natur so nicht bestehen bleibt",
+      "zitat": "Wir werden daher über den Bundesrat sofort eine Initiative einbringen, um die Bundesregierung aufzufordern, die neuen Mehrheiten im EU-Parlament zu nutzen, damit dieses Gesetz so nicht bestehen bleibt.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "cc02568d692c5f21"
+    },
+    {
+      "kennung": "M325",
+      "ebene": "land",
+      "beschreibung": "Forstverwaltung personell besser ausstatten.",
+      "zitat": "Die Forstverwaltung personell besser ausstatten.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "b29eb5eaf6bccaf4"
+    },
+    {
+      "kennung": "M326",
+      "ebene": "land",
+      "beschreibung": "Zwischennutzung leerstehender Läden und Shoppingcenter fördern und Genehmigungen vereinfachen",
+      "zitat": "Leerstehende Shoppingcenter und Ladenzeilen beleben wir neu und ermöglichen dort Jugend-, Kultur-, Spiel-, Sport- und soziale Angebote. Zwischennutzungen fördern wir gezielt und vereinfachen Genehmigungen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "4086883795ee6749"
+    },
+    {
+      "kennung": "M327",
+      "ebene": "land",
+      "beschreibung": "Durchgängigkeit der Flussläufe wiederherstellen, wo möglich, damit Fische wandern können",
+      "zitat": "Wir werden: […] dort, wo möglich, Maßnahmen ergreifen, um die Durchgängigkeit der Flussläufe wiederherzustellen und Lachsen, Forellen und dem Aal eine Laichwanderung zu ermöglichen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "80781cb1ff7418cc"
+    },
+    {
+      "kennung": "M328",
+      "ebene": "land",
+      "beschreibung": "Asylbewerber bei Aufforstungs- und Waldpflegearbeiten verpflichtend einbinden",
+      "zitat": "Über die Landkreise soll organisiert werden, dass Asylbewerber im Rahmen rechtlich zulässiger Arbeitsgelegenheiten bei Aufforstungs- und Waldpflegearbeiten in [Land] bis zur Aufenthaltsbeendigung verpflichtend eingebunden werden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "4d50dfd0fffa3bad"
+    },
+    {
+      "kennung": "M329",
+      "ebene": "bund",
+      "beschreibung": "Ersatz alter Bestandsbauten im Außenbereich genehmigungsrechtlich ermöglichen",
+      "zitat": "Außerdem muss Ersatz für alte Bestandsbauten genehmigungsrechtlich im Außenbereich ermöglicht werden.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "1c53192ea5dee089"
+    },
+    {
+      "kennung": "M330",
+      "ebene": "land",
+      "beschreibung": "Schutz und Pflege von Quellgebieten und Gewässern",
+      "zitat": "Wir setzen uns dafür ein, dass Trinkwasser und Gewässer umfassend geschützt und ökologisch aufgewertet werden. […] Dazu gehören der Schutz und die Pflege von Quellgebieten, Kleingewässern, Seen, Flüssen und Bächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "ad698de93f8a0864"
+    },
+    {
+      "kennung": "M331",
+      "ebene": "bund",
+      "beschreibung": "Gebot des Kaufs zu kostendeckenden Preisen entlang der Lebensmittelkette (Preisfrage ohne Naturbezug)",
+      "zitat": "Deswegen führen wir das Gebot des Kaufs zu kostendeckenden Preisen entlang der gesamten Lebensmittelkette ein",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "d01568c788ca33c1"
+    },
+    {
+      "kennung": "M332",
+      "ebene": "land",
+      "beschreibung": "Extensive Pflege aufgegebener Landwirtschaftsflächen als Schwerpunkt der Naturschutzmaßnahmen.",
+      "zitat": "An zweiter Stelle wollen wir Maßnahmen auf die extensive Pflege aufgegebener Landwirtschaftsflächen konzentrieren.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "e2b440c095b735d4"
+    },
+    {
+      "kennung": "M333",
+      "ebene": "bund",
+      "beschreibung": "Leerstehendes Gewerbe in kommunale oder genossenschaftliche Hand überführen und umnutzen",
+      "zitat": "Um die Nahversorgung im Wohnumfeld zu sichern, wollen wir leerstehendes Gewerbe (insbesondere große Gewerbeflächen wie Shoppingmalls oder Warenhäuser) in kommunale oder genossenschaftliche Hand überführen und zu Sorgezentren umgestalten.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "18d9ffb58392625a"
+    },
+    {
+      "kennung": "M334",
+      "ebene": "bund",
+      "beschreibung": "Zulassung von Pflanzenschutzmitteln vereinfachen und beschleunigen.",
+      "zitat": "Zulassungsprozesse von Pflanzenschutzmitteln werden wir vereinfachen und beschleunigen.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "336981a4590c2afe"
+    },
+    {
+      "kennung": "M335",
+      "ebene": "land",
+      "beschreibung": "Informationskampagne für Kleinprivatwaldbesitzer und Forstbetriebsgemeinschaften",
+      "zitat": "Eine Informationskampagne des Landeszentrums Wald soll darauf abzielen, Kleinst- und Kleinprivatwaldbesitzer für den Anschluss an Forstbetriebsgemeinschaften zu gewinnen, den Umbau zu klimastabilen Wäldern zu verbessern und diese Wälder besser zu bewirtschaften und zu nutzen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "2266bc67af0e427e"
+    },
+    {
+      "kennung": "M336",
+      "ebene": "land",
+      "beschreibung": "Wald klimafest und naturnah umbauen, Mischwald vorrangig über Naturverjüngung fördern",
+      "zitat": "Mit den [Land] Forsten machen wir den Wald klimafest und gestalten ihn naturnah um. Er bleibt Erholungswald; wirtschaftliche Nutzung bleibt nachrangig. Wir fördern den Umbau zum Mischwald vorrangig über Naturverjüngung.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "7b1c0b1beb30fe9c"
+    },
+    {
+      "kennung": "M337",
+      "ebene": "bund",
+      "beschreibung": "Photovoltaik darf die landwirtschaftliche Nutzung von Flächen nicht verdrängen.",
+      "zitat": "Photovoltaikanlagen dürfen die agrarische Nutzung nicht verdrängen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "1751786ca56978c4"
+    },
+    {
+      "kennung": "M338",
+      "ebene": "bund",
+      "beschreibung": "Bei langfristigem Leerstand Wohnungen vorübergehend beschlagnahmen, instandsetzen und wieder vermieten",
+      "zitat": "In Fällen von langfristigem Leerstand muss die Wohnung im Sinne der Allgemeinheit vorübergehend beschlagnahmt, auf Kosten der Eigentümer instandgesetzt und wieder vermietet werden.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "bdd98cf74225c480"
+    },
+    {
+      "kennung": "M339",
+      "ebene": "land",
+      "beschreibung": "Gemeinwohlleistungen der Wälder marktorientiert honorieren.",
+      "zitat": "Gemeinwohlleistungen der Wälder marktorientiert honorieren",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "3615ac1cefd8ddf4"
+    },
+    {
+      "kennung": "M340",
+      "ebene": "land",
+      "beschreibung": "Neue Stadtquartiere vorrangig planen und bebauen, besonders auf landeseigenen Flächen.",
+      "zitat": "Im Gegensatz zu kleinteiliger und konfliktbeladener Nachverdichtung in bestehenden Quartieren wollen wir die Planung und Bebauung der neuen Stadtquartiere priorisieren, insbesondere auf landeseigenen Flächen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "51d855bedb0fa879"
+    },
+    {
+      "kennung": "M341",
+      "ebene": "land",
+      "beschreibung": "Förderung von Biotopverbünden, Blühstreifen und naturnahen Flächen, wo sie Wirkung entfalten",
+      "zitat": "Biotopverbünde, Blühstreifen, Streuobstwiesen, Feldgehölze und naturnahe Flächen werden dort gefördert, wo sie Wirkung entfalten.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "a7ebcdb231e5e653"
+    },
+    {
+      "kennung": "M342",
+      "ebene": "land",
+      "beschreibung": "Keine Windkraftanlagen im Wald",
+      "zitat": "Unter unserer Regierungsverantwortung wird es keine Windräder im Wald geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "22643f9fd9e298fa"
+    },
+    {
+      "kennung": "M343",
+      "ebene": "land",
+      "beschreibung": "Privat- und Kleinwaldbesitzer beraten und unterstützen",
+      "zitat": "Privat- und Kleinwaldbesitzer beraten und unterstützen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "7cc9b6f8de1aec16"
+    },
+    {
+      "kennung": "M344",
+      "ebene": "bund",
+      "beschreibung": "Pestizide: Glyphosat und Neonikotinoide verbieten, Einsatz von Pflanzenschutzmitteln bis 2030 deutlich senken",
+      "zitat": "Glyphosat und Neonikotinoide verbieten: Bis 2030 soll der Einsatz von Pflanzenschutzmitteln um mindestens 50 Prozent verringert werden.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "fe3335aa2db36231"
+    },
+    {
+      "kennung": "M345",
+      "ebene": "land",
+      "beschreibung": "Vorrangig Innenentwicklung: kommunale Boden- und Gebäudefonds, Nachverdichtung und Sanierung vor Neubau, um den Flächenverbrauch zu begrenzen.",
+      "zitat": "Kommunale Boden- und Gebäudefonds, behutsame Nachverdichtung sowie der Grundsatz „Sanierung vor Neubau“ sollen den Flächenverbrauch begrenzen und vorhandene Strukturen besser nutzen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "6742961ed6fc0c3a"
+    },
+    {
+      "kennung": "M346",
+      "ebene": "land",
+      "beschreibung": "Wildbestände so regulieren, dass Waldumbau möglich bleibt; Landesjagdgesetz weiterentwickeln",
+      "zitat": "Wildbestände müssen so reguliert werden, dass Waldumbau möglich bleibt. Ein wildökologisches Gesamtkonzept bildet die Grundlage. Das Landesjagdgesetz wird im Dialog mit Forst, Jagd, Landwirtschaft und Naturschutz weiterentwickelt.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "b510978eec93d134"
+    },
+    {
+      "kennung": "M347",
+      "ebene": "land",
+      "beschreibung": "Mehr Industrie- und Gewerbeflächen bereitstellen",
+      "zitat": "Um die Ansiedlung von Unternehmen zu erleichtern, werden wir mehr attraktive Industrie- und Gewerbeflächen bereitstellen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "d91cd1ef28075ac6"
+    },
+    {
+      "kennung": "M348",
+      "ebene": "land",
+      "beschreibung": "Wasserrückhalt in der Fläche stärken, mit neuer Beitragsbemessung.",
+      "zitat": "Wir werden die Wasserrückhaltung in der Fläche stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "56df3103efe94d0b"
+    },
+    {
+      "kennung": "M349",
+      "ebene": "land",
+      "beschreibung": "Keine Versiegelung von Acker- und Kulturland durch Solarparks",
+      "zitat": "Deshalb wird eine [Partei]-geführte Landesregierung darauf hinwirken, dass die Versiegelung von wertvollem Kultur- und Ackerland auf dem Altar einer utopischen Energiepolitik gestoppt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "51bd4f8d43fed5d1"
+    },
+    {
+      "kennung": "M350",
+      "ebene": "bund",
+      "beschreibung": "Bürokratie und Überregulierung für landwirtschaftliche Betriebe zurückfahren",
+      "zitat": "Die völlig aus dem Ruder gelaufene Bürokratie und Überregulierung fahren wir Schritt für Schritt zurück, um die bäuerlichen Betriebe umfangreich zu entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "958eb69b562bdf85"
+    },
+    {
+      "kennung": "M351",
+      "ebene": "land",
+      "beschreibung": "Abriss intakter Gebäude verbieten.",
+      "zitat": "Den Abriss intakter Gebäude wollen wir verbieten.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "5797c1505b921c0b"
+    },
+    {
+      "kennung": "M352",
+      "ebene": "bund",
+      "beschreibung": "Naturnahe Renaturierung von Gewässern und Aktionsplan Niedrigwasserschutz, auch Moore und Auwälder",
+      "zitat": "Wir brauchen eine naturnahe Renaturierung von Gewässern und einen Aktionsplan Niedrigwasserschutz, […] Dazu dient auch die Revitalisierung von Mooren und die Wiedereinrichtung von Auwäldern.",
+      "ursachen_ids": [
+        6002
+      ],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "e1deaa43e6f8b002"
+    },
+    {
+      "kennung": "M353",
+      "ebene": "land",
+      "beschreibung": "Dauerwaldwirtschaft als Teil nachhaltiger Wirtschaft in [Land] unterstützen.",
+      "zitat": "Unser Nachhaltigkeitskonzept ist sowohl sozial als auch ökologisch: in [Land] machen wir uns stark für die öffentliche Daseinsvorsorge, ein integriertes Mobilitätssystem, Kreislaufwirtschaft, das Schwammstadtkonzept und die Dauerwaldwirtschaft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "eb937bfc355ca2f4"
+    },
+    {
+      "kennung": "M354",
+      "ebene": "bund",
+      "beschreibung": "Außerlandwirtschaftlichen Investoren den Zugang zum Bodenmarkt erschweren, gegen die Abnahme der Nutzfläche",
+      "zitat": "Flankierend dazu stellen wir uns gegen die Abnahme der landwirtschaftlichen Nutzfläche und werden außerlandwirtschaftlichen Investoren den Zugang zum Bodenmarkt erschweren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001,
+        6003
+      ],
+      "pruefsumme": "7fe53b0e92a5d3db"
+    },
+    {
+      "kennung": "M355",
+      "ebene": "bund",
+      "beschreibung": "Keine pauschalen Verbote von PFAS; Forschung zu Ersatzstoffen und geschlossenen Kreisläufen.",
+      "zitat": "Per- und polyfluorierte Chemikalien (PFAS) nicht grundsätzlich verbieten. Wir schützen Gesundheit und Umwelt und sichern zudem die Verfügbarkeit notwendiger Chemikalien. Dafür verfolgen wir einen risikobasierten Ansatz. Pauschalverbote von aktuell nicht austauschbaren Stoffen […] lehnen wir ab. Wir investieren stattdessen in die Forschung für Ersatzstoffe und geschlossene Kreisläufe.",
+      "ursachen_ids": [
+        6005
+      ],
+      "pruefsumme": "c5fddcc5d67463dd"
+    },
+    {
+      "kennung": "M356",
+      "ebene": "land",
+      "beschreibung": "Nachtsichtgeräte und Schalldämpfer bei der Jagd erlauben",
+      "zitat": "Der Einsatz von montierten Nachtsichtgeräten und Schalldämpfern darf kein Tabu sein, sondern muss erlaubt sein.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "8b62d31324f7b03d"
+    },
+    {
+      "kennung": "M357",
+      "ebene": "bund",
+      "beschreibung": "Verzicht auf die Stoffstrombilanz im Düngerecht, Bürokratie im Düngerecht abbauen.",
+      "zitat": "Konkret wollen wir auf die Stoffstrombilanz im Düngerecht verzichten, ein EU-Bodengesetz dauerhaft abwenden und die EU-Taxonomie auch für die Land- und Forstwirtschaft entschärfen.",
+      "ursachen_ids": [
+        6004
+      ],
+      "pruefsumme": "c4fd684cdb020d3d"
+    },
+    {
+      "kennung": "M358",
+      "ebene": "land",
+      "beschreibung": "Vertragsnaturschutz ausbauen, freiwillig und fair vergütet",
+      "zitat": "Damit Naturschutz verbindet, wollen wir: die Kooperation stärken, indem wir den Vertragsnaturschutz ausbauen, und zwar freiwillig und fair vergütet.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "42879fecc10eb459"
+    },
+    {
+      "kennung": "M359",
+      "ebene": "land",
+      "beschreibung": "Keinen weiteren Ausbau des Flughafens Halle/[Land].",
+      "zitat": "Wir wollen: keinen weiteren Ausbau des Flughafens Halle/[Land],",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "fcae2b6f7147e11f"
+    },
+    {
+      "kennung": "M360",
+      "ebene": "land",
+      "beschreibung": "Gebietsfremde invasive Arten bekämpfen, wenn sie heimische Arten und Lebensräume gefährden.",
+      "zitat": "Wir wollen: […] gebietsfremde invasive Arten bekämpfen, wenn sie heimische Arten und Lebensräume gefährden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "05de4192a5d33293"
+    },
+    {
+      "kennung": "M361",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Schutzgebiete für ein Biotopverbundsystem ausweisen",
+      "zitat": "Aus diesem Grund streben wir die Ausweisung zusätzlicher Schutzgebiete an, um ein umfassendes Biotopverbundsystem zu fördern, insbesondere in überregional bedeutsamen Bergbaufolgelandschaften.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "c389d7fe4cf283f2"
+    },
+    {
+      "kennung": "M362",
+      "ebene": "land",
+      "beschreibung": "Flächenfraß stoppen (Effizienz vor Fläche)",
+      "zitat": "Für uns gilt Effizienz vor Fläche: Wir stoppen den Flächenfraß.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "b26a88e0320a974e"
+    },
+    {
+      "kennung": "M363",
+      "ebene": "land",
+      "beschreibung": "Ausbreitung invasiver Arten konsequent eindämmen und heimische Ökosysteme schützen.",
+      "zitat": "Wir wollen die Ausbreitung invasiver Arten in [Land] konsequent eindämmen und heimische Ökosysteme nachhaltig schützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "7d685f45d6d09b79"
+    },
+    {
+      "kennung": "M364",
+      "ebene": "land",
+      "beschreibung": "Milieuschutzgebiete und ihre Einschränkungen abschaffen (Grenzfall: städtebaulicher Schutz, kein Naturschutz).",
+      "zitat": "Milieuschutzgebiete und die damit verbundenen Einschränkungen werden wir abschaffen, sie haben sich in der Vergangenheit als wirkungslos erwiesen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "1036f9468be5684e"
+    },
+    {
+      "kennung": "M365",
+      "ebene": "land",
+      "beschreibung": "Entsiegelungsprogramm: jedes Jahr einen deutlich größeren Anteil öffentlicher Flächen entsiegeln.",
+      "zitat": "Deshalb müssen wir jedes Jahr den relativen Anteil an Entsiegelung öffentlicher Flächen deutlich weiter steigern.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "0de38b9a948ef0b0"
+    },
+    {
+      "kennung": "M366",
+      "ebene": "land",
+      "beschreibung": "Großschutzgebiete mit mehr Personal ausstatten.",
+      "zitat": "Großschutzgebiete personell stärken.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "aff3dd9f1548dc48"
+    },
+    {
+      "kennung": "M367",
+      "ebene": "bund",
+      "beschreibung": "Geschützte Rückzugsräume in der Agrarlandschaft schaffen, etwa Brachen, Feuchtgebiete und Feldhecken",
+      "zitat": "Außerdem schaffen wir genügend geschützte Rückzugsräume für die Natur – in Brachen, Feuchtgebieten, Feldhecken und anderen Strukturen der Agrarlandschaft.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "c668c5341204793f"
+    },
+    {
+      "kennung": "M368",
+      "ebene": "land",
+      "beschreibung": "Kooperative betriebsübergreifende Naturschutzmaßnahmen mit Landwirtschaft",
+      "zitat": "Wir befürworten kooperative Konzepte, bei denen sich Betriebe zusammenschließen, um gemeinsam Naturschutzmaßnahmen auf betriebsübergreifender Ebene umzusetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "64715c6ee555ab22"
+    },
+    {
+      "kennung": "M369",
+      "ebene": "land",
+      "beschreibung": "Kommunen bei der Nutzung des Bau-Turbo unterstützen, um Wohnraum mit weniger Bürokratie zu schaffen",
+      "zitat": "Das Land unterstützt Kommunen bei der Nutzung des Bau - Turbo des Bundes, um mit wesentlich weniger […] bürokratischem Aufwand Wohnraumschaffung in Städten, Gemeinden und im ländlichen Raum zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "056c045c1772e81f"
+    },
+    {
+      "kennung": "M370",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Wohnungen für den Wechsel von einer größeren in eine kleinere Wohnung und für Wohnungstausch öffnen",
+      "zitat": "Bei landeseigenen Wohnungen unterstützen wir neben dem Wohnungstausch auch den Wechsel von einer größeren in eine kleinere Wohnung",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "a78174b35e400e9d"
+    },
+    {
+      "kennung": "M371",
+      "ebene": "land",
+      "beschreibung": "Verlängerung der Schonzeiten und Verkürzung der Jagdzeiten",
+      "zitat": "Wir fordern eine Verlängerung der Schonzeiten und eine Verkürzung der Jagdzeiten, um Wildtieren mehr Raum zur Reproduktion und Erholung zu geben",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "640dd80ffcd6db1e"
+    },
+    {
+      "kennung": "M372",
+      "ebene": "bund",
+      "beschreibung": "Schutzgebiete wie Natura 2000 und Wildnisflächen ausweiten, 5 Prozent Wildnisflächen fordern",
+      "zitat": "Schutzgebiete wie Natura 2000 und Wildnisflächen […] wollen wir ausweiten: Deutschland gehört in Europa zu den Schlusslichtern bei streng geschützten Flächen. Wir fordern 5 Prozent Wildnisflächen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "52375006c9703d69"
+    },
+    {
+      "kennung": "M373",
+      "ebene": "land",
+      "beschreibung": "Keine Bebauung sensibler Außenbereiche und Vermeidung von Zersiedelung",
+      "zitat": "Schutz von Natur und Landschaft, keine Bebauung sensibler Außenbereiche und Vermeidung von Zersiedelung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "dc5b50d9ec5393a6"
+    },
+    {
+      "kennung": "M374",
+      "ebene": "land",
+      "beschreibung": "Biodiversitätsstrategie umsetzen, am [Land] Urban Nature Pact festhalten und dem Artensterben entgegenwirken",
+      "zitat": "Die Biodiversitätsstrategie setzen wir um, am [Land] Urban Nature Pact halten wir fest und wirken dem Artensterben wirksam entgegen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "8886a0fc1cda8716"
+    },
+    {
+      "kennung": "M375",
+      "ebene": "land",
+      "beschreibung": "Den Erhalt der [Land] Wälder landesgesetzlich absichern und die Waldflächen erhöhen.",
+      "zitat": "Den uneingeschränkten Erhalt der [Land] Wälder wollen wir landesgesetzlich absichern und die Waldflächen erhöhen.",
+      "ursachen_ids": [
+        6002,
+        6006
+      ],
+      "pruefsumme": "d59aa864108d6f20"
+    },
+    {
+      "kennung": "M376",
+      "ebene": "land",
+      "beschreibung": "Ausreichende Gewerbe- und Industrieflächen durch vorausschauende Planung sicherstellen",
+      "zitat": "Wir wollen auch weiterhin durch vorausschauende Planung eine ausreichende Gewerbe - und Industrieflächenkapazität sicherstellen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "31aca147d2e110fa"
+    },
+    {
+      "kennung": "M377",
+      "ebene": "land",
+      "beschreibung": "Waldmonitoring, aktualisierte Waldbrandrisiken und verbesserter Brandschutz als Vorsorge für den Wald.",
+      "zitat": "Ein engmaschiges Waldmonitoring, aktualisierte Waldbrandrisiken und ein deutlich verbesserter Brandschutz […] gehören zur Vorsorge.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "6d1b0b998bec467b"
+    },
+    {
+      "kennung": "M378",
+      "ebene": "land",
+      "beschreibung": "Umbau zu klimaresilienten Mischwäldern beschleunigen.",
+      "zitat": "Wir wollen: den Umbau zu klimaresilienten Mischwäldern beschleunigen,",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "4d5198e68b7c533a"
+    },
+    {
+      "kennung": "M379",
+      "ebene": "land",
+      "beschreibung": "Spekulative Leerstände per Stromzählermethode aufdecken und ahnden.",
+      "zitat": "Wir wollen die Stromzählermethode gesetzlich verankern und dazu mit Stromversorgern kooperieren, um spekulative Leerstände aufzudecken und zu ahnden.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "77c5f0413027cda5"
+    },
+    {
+      "kennung": "M380",
+      "ebene": "land",
+      "beschreibung": "Leerstehenden Wohnraum erfassen und beheben sowie Zweckentfremdung verhindern.",
+      "zitat": "Die öffentliche Hand muss dazu alle Instrumente nutzen: Leerstand erfassen und beheben, Zweckentfremdung verhindern, Mietwucher bekämpfen und Belegungsrechte ausweiten.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "8313049197f648de"
+    },
+    {
+      "kennung": "M381",
+      "ebene": "land",
+      "beschreibung": "Schadflächen im Wald wieder aufforsten oder natürlich verjüngen und dafür Fördermittel bereitstellen.",
+      "zitat": "Um diesen Auftrag zu erfüllen, müssen die in den letzten Jahren entstandenen Schadflächen mit geeigneten Baumarten wieder aufgeforstet oder natürlich verjüngt werden. Dafür müssen Fördermittel bedarfsmäßig bereitgestellt und bürokratische Hürden abgebaut werden.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "db25b65cc6abe2c6"
+    },
+    {
+      "kennung": "M382",
+      "ebene": "land",
+      "beschreibung": "Leerstandsmeldepflicht und progressive Leerstandssteuer einführen",
+      "zitat": "Zusätzlich führen wir eine Leerstandsmeldepflicht für Eigentümer und eine progressive Leerstandssteuer ein, um langanhaltenden und spekulativen Leerstand unattraktiv zu machen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "001a68fbdd63d5e4"
+    },
+    {
+      "kennung": "M383",
+      "ebene": "land",
+      "beschreibung": "Photovoltaik vorrangig auf bereits versiegelten Flächen wie Dächern und Parkplätzen",
+      "zitat": "Vorrang für Photovoltaik auf bereits versiegelten Flächen, etwa auf Dächern, Parkplätzen und Industrieflächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "0bb2785882d88f39"
+    },
+    {
+      "kennung": "M384",
+      "ebene": "land",
+      "beschreibung": "Klein- und Kleinstwaldbesitzer unterstützen, sich Forstgemeinschaften anzuschließen.",
+      "zitat": "Klein- und Kleinstwaldbesitzer:innen unterstützen, sich Forstgemeinschaften anzuschließen,",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "70a90aa609ceecac"
+    },
+    {
+      "kennung": "M385",
+      "ebene": "land",
+      "beschreibung": "Wälder langfristig erhalten, naturgemäß bewirtschaften und entwickeln",
+      "zitat": "Wir werden die Wälder langfristig erhalten und im Sinne einer naturgemäßen Waldwirtschaft pflegen und entwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "e78c8138081dfd07"
+    },
+    {
+      "kennung": "M386",
+      "ebene": "land",
+      "beschreibung": "Gesetz gegen spekulativen Leerstand: Zwangsverwaltung nach sechs Monaten Leerstand.",
+      "zitat": "Mit einem schärferen Gesetz gegen spekulativen Leerstand sorgen wir dafür, dass Wohnraum nach sechs Monaten Leerstand unter Zwangsverwaltung gestellt und in letzter Konsequenz vergesellschaftet werden kann.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "9af26e357172ec7d"
+    },
+    {
+      "kennung": "M387",
+      "ebene": "land",
+      "beschreibung": "Deiche zurückverlegen, wo Kosten-Nutzen es sinnvoll erscheinen lassen.",
+      "zitat": "Deshalb werden wir dort, […] Deiche zurückverlegen und einen Aktionsplan zum Wassermanagement unter Berücksichtigung der Landbewirtschafter und -eigentümer auflegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "1b7fe95adf7b0e56"
+    },
+    {
+      "kennung": "M388",
+      "ebene": "land",
+      "beschreibung": "[Land] soll im Rahmen der EU-Wiederherstellungsverordnung 20 Prozent seiner Fläche renaturieren",
+      "zitat": "Mit der EU-Wiederherstellungsverordnung soll [Land] 20 Prozent seiner Fläche renaturieren.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "fc5510713e42ac5a"
+    },
+    {
+      "kennung": "M389",
+      "ebene": "land",
+      "beschreibung": "Technische Voraussetzungen für die Regulierung von Wasserständen in Mooren schaffen",
+      "zitat": "Wir setzen uns dafür ein, dass die technischen Voraussetzungen für die Regulierung von Wasserständen, um den Wasserrückhalt in der Fläche zu gewährleisten, vorhanden sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "b0303bce5b1f8eb0"
+    },
+    {
+      "kennung": "M390",
+      "ebene": "land",
+      "beschreibung": "Gezielte öffentliche Investitionen unter anderem in neue Wohnquartiere",
+      "zitat": "Gezielte Investitionen in neue Infrastruktur, Digitalisierung, neue Wohnquartiere, Wärme- und Energieversorgung sowie Ladeinfrastruktur.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "76572bb5113b9196"
+    },
+    {
+      "kennung": "M391",
+      "ebene": "land",
+      "beschreibung": "Mehr Überflutungsflächen schaffen und Versiegelungen an Flussläufen abbauen",
+      "zitat": "In diesem Zusammenhang werden wir, um künftige Hochwasserlagen besser beherrschen zu können, mehr Überflutungsflächen schaffen und Versiegelungen oder Einengungen entlang der Flussläufe in [Land] abbauen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "3db63be7383af512"
+    },
+    {
+      "kennung": "M392",
+      "ebene": "bund",
+      "beschreibung": "Mit der neuen Agrarförderung ab 2028 Höfe stärker unterstützen, die Wasser, Boden und Luft schonen und zur Artenvielfalt beitragen.",
+      "zitat": "Mit der neuen GAP-Förderperiode ab 2028 wollen wir all jene stärker unterstützen, die die Ressourcen Wasser, Boden und Luft schonen, zum Erhalt der Artenvielfalt beitragen und Maßnahmen zum Klimaschutz und zur Klimaanpassung durchführen.",
+      "ursachen_ids": [
+        6001
+      ],
+      "pruefsumme": "8e2578002cf06fec"
+    },
+    {
+      "kennung": "M393",
+      "ebene": "land",
+      "beschreibung": "Jagdfreie Gebiete, insbesondere in Natur- und Wildschutzgebieten",
+      "zitat": "Zusätzlich streben wir die Einrichtung jagdfreier Gebiete an, insbesondere in Natur- und Wildschutzgebieten, um diesen sensiblen Ökosystemen die Erholung zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "a79b325ab1265fc3"
+    },
+    {
+      "kennung": "M394",
+      "ebene": "bund",
+      "beschreibung": "Steuerermäßigung für Agrardiesel zurücknehmen.",
+      "zitat": "Die Streichung der Steuerermäßigung für Agrardiesel wollen wir zurücknehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "9b457e839bf2cc9e"
+    },
+    {
+      "kennung": "M395",
+      "ebene": "land",
+      "beschreibung": "Netto-Null-Versiegelung bis 2030 erreichen; vorrangig dort bauen, wo Flächen schon versiegelt sind.",
+      "zitat": "Durch klare ökologische Leitlinien und verbindliche Standards wollen wir bereits bis 2030 das Ziel der Netto-Null-Versiegelung erreichen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "d102945cd8744f0d"
+    },
+    {
+      "kennung": "M396",
+      "ebene": "bund",
+      "beschreibung": "Mehr Freiräume für nachhaltige Waldwirtschaft; keine Eigentumseingriffe und unnötigen Bewirtschaftungsvorschriften.",
+      "zitat": "Wir schaffen Freiräume und Handlungsspielräume für eine nachhaltige Waldwirtschaft. […] Eigentumseingriffe und unnötige Bewirtschaftungsvorschriften wird es mit uns nicht geben.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "1e6c5869b534d5b0"
+    },
+    {
+      "kennung": "M397",
+      "ebene": "land",
+      "beschreibung": "Flächensparsamkeit bei Parkplätzen durch digitale Parkraumbewirtschaftung",
+      "zitat": "Um die Parkplatznutzung effizienter zu gestalten, fordern wir eine digitale Parkraumbewirtschaftung und Flächensparsamkeit, sodass Parkplätze per App bezahlbar und reservierbar sind",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "cf575a422e0663ad"
+    },
+    {
+      "kennung": "M398",
+      "ebene": "land",
+      "beschreibung": "Nationalparks und Naturschutzgebiete konsequenter vor schädlichen Beeinträchtigungen schützen.",
+      "zitat": "Nationalparks und Naturschutzgebiete als Bildungsorte stärken und konsequenter vor schädlichen Beeinträchtigungen schützen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "830b392f4459c4ab"
+    },
+    {
+      "kennung": "M399",
+      "ebene": "land",
+      "beschreibung": "Waldbrandvorbeugung mit Schutzstreifen, Waldbrandriegeln und Beweidung.",
+      "zitat": "Zur Vorbeugung von Waldbränden werden wir neben technischen Maßnahmen und interdisziplinärer Zusammenarbeit auch ökologische Ansätze wie die Anlage von Schutzstreifen und Waldbrandriegeln durch Beweidung einbeziehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "685075fbaf4c9e80"
+    },
+    {
+      "kennung": "M400",
+      "ebene": "land",
+      "beschreibung": "Neues Stadtumbauprogramm bis 2035 gegen Leerstand: Rückbau und Aufwertung im Bestand finanzieren.",
+      "zitat": "Wir wollen: […] gegen den Leerstand die Auflage eines neuen Stadtumbauprogramms bis 2035 für den Rückbau und Aufwertung im Bestand finanzieren.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "9509e00ffe53827c"
+    },
+    {
+      "kennung": "M401",
+      "ebene": "bund",
+      "beschreibung": "Existenzgründer in der Landwirtschaft steuerlich entlasten",
+      "zitat": "Wir werden Existenzgründer steuerlich entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "2d3445a0142e1c22"
+    },
+    {
+      "kennung": "M402",
+      "ebene": "land",
+      "beschreibung": "Gezielter Abbau von Leerstand im ländlichen Raum durch Abrissprogramme",
+      "zitat": "Leerstand im ländlichen Raum wird durch gezielte Abrissprogramme reduziert, um kommunale und genossenschaftliche Wohnungsunternehmen zu stabilisieren.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "06e3d64019c9b775"
+    },
+    {
+      "kennung": "M403",
+      "ebene": "land",
+      "beschreibung": "Gewässer und Uferbereiche nach EU-Wasserrahmenrichtlinie in einen guten Zustand bringen",
+      "zitat": "Wir bringen Gewässer und Uferbereiche gemäß EU - Wasserrahmenrichtlinie in einen guten Zustand und erhalten sie als Lebensräume und Erholungsorte – mit besonderem Fokus auf Kleingewässer.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "8a5dee7919065d8f"
+    },
+    {
+      "kennung": "M404",
+      "ebene": "land",
+      "beschreibung": "Schalenwildbestände an ökologischen Zielen ausrichten, damit sich Wälder natürlich verjüngen.",
+      "zitat": "Wir wollen: […] eine an ökologischen Zielen orientierte Regulierung von Schalenwildbeständen, um die natürliche Verjüngung unserer Wälder zu fördern,",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "fc01d849a56638db"
+    },
+    {
+      "kennung": "M405",
+      "ebene": "land",
+      "beschreibung": "Ausnahmegenehmigungen und Betretungserlaubnisse für Schutzgebiete für Ehrenamtliche",
+      "zitat": "Wir fördern Netzwerke wie das [Land] Netzwerk für Artenkenntnis (BerNA), erleichtern die Kartierung durch Ausnahmegenehmigungen und Betretungserlaubnisse für Schutzgebiete durch Ehrenamtliche […]",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "01386b1bb4b0a3d6"
+    },
+    {
+      "kennung": "M406",
+      "ebene": "land",
+      "beschreibung": "Doppelte Innenentwicklung als Planungsgrundsatz",
+      "zitat": "Wir wollen bauliche Nachverdichtung mit der gleichzeitigen Aufwertung und Sicherung urbaner Grünflächen verbinden. Diese doppelte Innenentwicklung soll Planungsgrundsatz werden, um kompakte und durchmischte Quartiere zu entwickeln.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "6db7fcac0813a1c8"
+    },
+    {
+      "kennung": "M407",
+      "ebene": "land",
+      "beschreibung": "Pflege von Schutzgebieten an Landwirte vergeben",
+      "zitat": "Pflegemaßnahmen in Schutzgebieten an Landwirte vergeben.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "ac1bb6417b6024bd"
+    },
+    {
+      "kennung": "M408",
+      "ebene": "land",
+      "beschreibung": "Waldbrandprävention, Notfallfonds und Einsatzstrukturen für den Wald werden eingerichtet bzw. ausgebaut",
+      "zitat": "Waldbrandprävention, Notfallfonds und abgestimmte Einsatzstrukturen gewinnen angesichts des Klimawandels an Bedeutung und werden von uns eingerichtet bzw. ausgebaut.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "4ebf2a0f204ff4b6"
+    },
+    {
+      "kennung": "M409",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Finanzierung von Naturschutzmaßnahmen statt kurzfristiger Projektförderung",
+      "zitat": "Verlässliche Finanzierung von Naturschutzmaßnahmen statt kurzfristiger Projektförderung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "11fea7b2610e6153"
+    },
+    {
+      "kennung": "M410",
+      "ebene": "land",
+      "beschreibung": "Marine Lebensräume wie Seegraswiesen und Riffe wiederherstellen",
+      "zitat": "Für einen wirksamen Meeresschutz werden wir: […] marine Lebensräume wie Seegraswiesen und Riffe wiederherstellen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "28b9a2ef8a6434b3"
+    },
+    {
+      "kennung": "M411",
+      "ebene": "land",
+      "beschreibung": "Jagdreform für mehr Tier- und Naturschutz; Verbot bleihaltiger Munition; Ende der Jagd auf Fuchs und Marder.",
+      "zitat": "Unser Jagdrecht ist veraltet. Es braucht eine grundsätzliche Jagdreform, die den Fokus auf Tier- und Naturschutz legt. Dementsprechend fordern wir ein vollständiges Verbot der Verwendung bleihaltiger Munition sowie die Beendigung der Jagd auf Beutegreifer wie Fuchs und Marder.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "3f4f0aec3fa9261a"
+    },
+    {
+      "kennung": "M412",
+      "ebene": "bund",
+      "beschreibung": "Wald nachhaltig bewirtschaften und klimastabile, standortangepasste Wälder aufbauen und umbauen.",
+      "zitat": "Den Wald nachhaltig bewirtschaften. Wir unterstützen Forstwirtschaft und Jagd, die mit einer nachhaltigen Bewirtschaftung und Nutzung des Waldes seine vielfältigen Funktionen sichern. Gleichzeitig fördern wir den Auf- und Umbau klimastabiler und standortangepasster Wälder und wollen die vielfältigen Einsatzmöglichkeiten von Holz nutzen und weiterentwickeln.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "c9df339556d135db"
+    },
+    {
+      "kennung": "M413",
+      "ebene": "land",
+      "beschreibung": "Natur wiederherstellen und Artenvielfalt vor Ort stärken, etwa mit Blühflächen und Hecken",
+      "zitat": "Damit Naturschutz verbindet, wollen wir: […] Natur wiederherstellen und die Artenvielfalt im urbanen wie im dörflichen Lebensumfeld stärken, etwa durch Blühflächenprogramme […].",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "872200efdcb8c2b0"
+    },
+    {
+      "kennung": "M414",
+      "ebene": "land",
+      "beschreibung": "Zivilgesellschaftliches Entsiegeln wird gefördert, damit versiegelte Flächen zu Grün- und Versickerungsflächen werden.",
+      "zitat": "Wir fördern zivilgesellschaftliches Entsiegeln, um versiegelte Flächen aktiv in Grün- und Versickerungsflächen umzuwandeln.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "5baf17a0b69825a8"
+    },
+    {
+      "kennung": "M415",
+      "ebene": "land",
+      "beschreibung": "Asphaltflächen wo immer möglich entsiegeln, für Regenwasser, Schatten und Lebensraum.",
+      "zitat": "Entsiegelung statt Versiegelung: Asphaltflächen müssen, wo immer möglich, für Regenwasser, Schatten und Leben weichen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "4192d06ec22be1a4"
+    },
+    {
+      "kennung": "M416",
+      "ebene": "land",
+      "beschreibung": "Flächendeckend sichere Querungsmöglichkeiten für Tiere ausbauen.",
+      "zitat": "Wir wollen flächendeckend sichere Querungsmöglichkeiten ausbauen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "942f20a09c828ee7"
+    },
+    {
+      "kennung": "M417",
+      "ebene": "land",
+      "beschreibung": "Kleingärten und Gemeinschaftsgärten bei größeren Bau- und Infrastrukturprojekten als ökologische Ausgleichsfläche anerkennen.",
+      "zitat": "Wir werden die Voraussetzungen dafür schaffen, dass Kleingärten und Flächen für andere Formen des Gemeinschaftsgärtnerns bei größeren Bau- und Infrastrukturprojekten als ökologische Ausgleichsfläche anerkannt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "dcf2a3ba2541a444"
+    },
+    {
+      "kennung": "M418",
+      "ebene": "land",
+      "beschreibung": "Baugebot nach § 176 BauGB konsequent anwenden, wenn Grundstücke baureif sind und nach zwei Jahren kein Baubeginn erfolgt.",
+      "zitat": "Gleichzeitig werden […] wir im Land [Land] das Instrument des Baugebots nach § 176 BauGB konsequent anwenden, wenn Baureife gegeben ist und zwei Jahre nach Erteilung der Baugenehmigung kein Baubeginn angezeigt wurde.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "fa10fdbbd7a14b26"
+    },
+    {
+      "kennung": "M419",
+      "ebene": "bund",
+      "beschreibung": "Ausstieg aus dauerhaft schädlichen Stoffen wie PFAS, nach und nach aus der Verwendung",
+      "zitat": "Stoffe, die Menschen und Ökosysteme dauerhaft schädigen, wie die sogenannten Ewigkeitschemikalien nehmen wir besonders in den Blick. Wir setzen uns für ein differenziertes Vorgehen ein – mit dem Ziel, nach und nach ganz aus ihrer Verwendung auszusteigen.",
+      "ursachen_ids": [
+        6005
+      ],
+      "pruefsumme": "433cb11218d3d7c1"
+    },
+    {
+      "kennung": "M420",
+      "ebene": "bund",
+      "beschreibung": "Kein Bergbau in Trinkwasserschutzgebieten und der Tiefsee",
+      "zitat": "Wir wollen keinen Bergbau in […], Trinkwasserschutzgebieten oder der Tiefsee.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "153227d574a31d87"
+    },
+    {
+      "kennung": "M421",
+      "ebene": "land",
+      "beschreibung": "Waldflächenprämie bei Wiederaufforstung und Waldumbau verstetigen",
+      "zitat": "Waldflächenprämie bei Wiederaufforstung und Waldumbau versteƟgen.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "9808b4e656b26afe"
+    },
+    {
+      "kennung": "M422",
+      "ebene": "bund",
+      "beschreibung": "Abschöpfung leistungsloser Bodenwertzuwächse gegen Spekulation mit Bauland",
+      "zitat": "Keine Spekulation mit Wohnraum und Bauland! Wir wollen Zweckentfremdung von Wohnraum verbieten und dem Profitstreben mit Grund und Boden entgegenwirken: Leistungslose Bodenwertzuwächse sollen in einem ersten Schritt abgeschöpft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "2c1d5504ecbffa93"
+    },
+    {
+      "kennung": "M423",
+      "ebene": "land",
+      "beschreibung": "Umsetzung der europäischen Wasserrahmenrichtlinie wird beschleunigt und organisatorisch abgesichert",
+      "zitat": "Die Umsetzung der europäischen Wasserrahmenrichtlinie wird beschleunigt und organisatorisch abgesichert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "befabc6bdeaae859"
+    },
+    {
+      "kennung": "M424",
+      "ebene": "land",
+      "beschreibung": "Baugebote einsetzen, damit Eigentümer bebaubarer Grundstücke innerhalb angemessener Fristen bauen",
+      "zitat": "Außerdem setzen wir Baugebote ein: Damit verpflichten wir Eigentümer bebaubarer […] Grundstücke zum Bauen und Fertigstellen innerhalb angemessener Fristen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "0a3a3d463b623c0e"
+    },
+    {
+      "kennung": "M425",
+      "ebene": "land",
+      "beschreibung": "Schwammwald-Konzept: Wasser im Wald halten, Entwässerungsgräben und Drainagen anpassen",
+      "zitat": "Wir möchten auch das Schwammwald-Konzept stärker in [Land] etablieren. Das Halten von Wasser im Wald, etwa durch Maßnahmen wie das Aufweiten, Aufstauen oder Rückbauen von Entwässerungsgräben sowie das Verschließen von Drainagen, stabilisiert den Wasserhaushalt und beugt Trockenheit vor.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "11d78e047c52922d"
+    },
+    {
+      "kennung": "M426",
+      "ebene": "land",
+      "beschreibung": "Waldschutz-Offensive auf Landesflächen: Schadholz bergen, Schädlinge bekämpfen, schnell mit klimaresilienten Baumarten aufforsten",
+      "zitat": "Wir werden: […] um die bestehenden Schäden im Wald zu beseitigen, auf den landeseigenen Flächen eine echte Waldschutz-Offensive starten, die neben der Schadholzbergung und Schädlingsbekämpfung eine schnelle Aufforstung mit klimaresilienten und wirtschaftlich tragfähigen Baumarten forciert.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "d8af9ae4884f4681"
+    },
+    {
+      "kennung": "M427",
+      "ebene": "land",
+      "beschreibung": "Windenergie- und PV-Anlagen in Waldgebieten grundsätzlich ausschließen.",
+      "zitat": "Unser klares Ziel ist es, die Wälder zu schützen, weshalb wir Windenergieanlagen sowie PV-Anlagen in Waldgebieten grundsätzlich ablehnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6006
+      ],
+      "pruefsumme": "e8f028314ca7823e"
+    },
+    {
+      "kennung": "M428",
+      "ebene": "bund",
+      "beschreibung": "Waldumbau mit Bundeswaldgesetz hin zu Mischwäldern mit natürlicher Entwicklung",
+      "zitat": "Um das Ökosystem Wald zu erhalten, setzen wir auf ein modernes Bundeswaldgesetz, das eine möglichst natürliche Entwicklung zu widerstandsfähigeren und artenreichen Mischwäldern vorsieht.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "6b0fddbe46749b56"
+    },
+    {
+      "kennung": "M429",
+      "ebene": "land",
+      "beschreibung": "Abgestufte Instrumente gegen langfristigen Leerstand, etwa Fristen und höhere Abgaben",
+      "zitat": "Kommunen sollen wirksamere, abgestufte Instrumente gegen langfristigen Leerstand erhalten – etwa Nutzungs- oder Sanierungsfristen, höhere Abgaben oder verpflichtende Zwischennutzung.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "6327a63085be93b3"
+    },
+    {
+      "kennung": "M430",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Flächen für Offshore-Wind in der Ostsee sichern, Konflikte mit Schutzgebieten vermeiden",
+      "zitat": "Zusätzliche Flächen für naturverträgliche Offshore-Windenergie in der Ostsee wollen wir sichern, Mehrfachnutzung ermöglichen und Konflikte mit Schutzgebieten vermeiden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6002
+      ],
+      "pruefsumme": "834a37635e6ff9cb"
+    },
+    {
+      "kennung": "M431",
+      "ebene": "bund",
+      "beschreibung": "Landwirtschaftliche Betriebe entlasten: Agrardieselrückvergütung wieder vollständig einführen.",
+      "zitat": "Landwirtschaftliche Betriebe entlasten. Wir führen die Agrardieselrückvergütung wieder vollständig ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6001
+      ],
+      "pruefsumme": "840abd9a6eba3955"
+    },
+    {
+      "kennung": "M432",
+      "ebene": "bund",
+      "beschreibung": "Brach- und Konversionsflächen stärker nutzen (Innenentwicklung).",
+      "zitat": "In enger Zusammenarbeit mit Ländern und Kommunen wollen wir Brach- und Konversionsflächen stärker nutzen.",
+      "ursachen_ids": [
+        6003
+      ],
+      "pruefsumme": "acf39259af5c9ad6"
+    },
+    {
+      "kennung": "M433",
+      "ebene": "bund",
+      "beschreibung": "Ausweitung der Naturschutz-Kernzonen ablehnen",
+      "zitat": "Ein Verbot der Stellnetzfischerei in der Ostsee, die Ausweitung der Naturschutz-Kernzonen und die Bindung der Fangquote an den Kutter lehnen wir ab.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "f723d7b818b755b5"
+    },
+    {
+      "kennung": "M434",
+      "ebene": "land",
+      "beschreibung": "NATURA-2000-Sofortprogramm zur Beschleunigung der Managementpläne",
+      "zitat": "Zudem soll ein NATURA-2000-Sofortprogramm die Erarbeitung aller erforderlichen Managementpläne beschleunigen.",
+      "ursachen_ids": [
+        6002
+      ],
+      "pruefsumme": "85286ec4e7eecbd5"
+    },
+    {
+      "kennung": "M435",
+      "ebene": "land",
+      "beschreibung": "Photovoltaik auf Dächer und bereits versiegelte Flächen lenken, um Acker- und Grünflächen zu schonen.",
+      "zitat": "Photovoltaik ist auf Dächer und bereits versiegelte Flächen zu lenken, um wertvolle Acker- und Grünflächen zu schonen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6003
+      ],
+      "pruefsumme": "d5d20dc291de57e8"
+    },
+    {
+      "kennung": "M436",
+      "ebene": "bund",
+      "beschreibung": "Weitere Stilllegung forstwirtschaftlicher Flächen ablehnen",
+      "zitat": "Die weitere Stilllegung forstwirtschaftlicher Flächen im Sinne eines missverstandenen Schutzgedankens lehnen wir ab.",
+      "ursachen_ids": [
+        6006
+      ],
+      "pruefsumme": "d21a9c7a5cf6201c"
+    }
+  ]
+}

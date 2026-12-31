@@ -1,0 +1,186 @@
+{
+  "thema_id": 53,
+  "stand": "2026-12-27",
+  "herkunft": "Perspektivenprüfung 27. 12. 2026",
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5301
+      ],
+      "text": "Zu 1: Menge und Führung des Straßenverkehrs (verringern, verlagern, umleiten, Umgehungen, Lkw-Routen, Mautausweichverkehr, Verkehrsfluss). Nicht dazu: Fahrzeugtechnik (2), Radsicherheit, Straßensanierung. Verkehrszusagen ohne Bezug zu Wohnorten, Lärm oder Luft (z. B. nur Klima): nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5301,
+        5303
+      ],
+      "text": "Tempo 30 und Lärmschutz: Regeln zu Ansprüchen, Grenzwerten, Sanierung, Tempo aus Lärmschutz und baulichem Schutz an Straßen gehören zu 3. Lenkt oder verringert die Zusage den Verkehr selbst, gehört sie zu 1. Tempolimit auf Autobahnen ohne Lärm- oder Luftbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5302
+      ],
+      "text": "Zu 2: Lärm- und Abgaswerte von Fahrzeugen und Reifen, ihre Kontrolle und die Erneuerung der Flotte, auch Lockerungen. Nicht dazu: Verkehrsmenge (1). Elektroauto- oder Verbrennerzusagen ohne Bezug zu Luft oder Lärm: nur als ursachen_offen (sonst Autofahren oder Klimaschutz)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5303
+      ],
+      "text": "Zu 3 gehören auch Zuständigkeiten der Kommunen für Lärmschutz, Lärmaktionspläne und Geld für Lärmschutz an bestehenden Straßen. Nicht dazu: Lärm von Baustellen, Clubs, Jugendlichen oder Sportanlagen. Allgemeine Planungsbeschleunigung mit Folgen für Lärmschutz: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5304
+      ],
+      "text": "Zu 4: Nacht- und Randstundenflüge, Flugrouten, Betriebszeiten, Schallschutz rund um Flughäfen, auch Ausweitungen. Nicht dazu: Luftverkehrsteuer oder Kurzstreckenflüge ohne Lärmbezug (nur als ursachen_offen)."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5305
+      ],
+      "text": "Zu 5: Holzöfen und Kamine (Grenzwerte, Filter, Verbote, Schutz vor Verboten), Ammoniak und Feinstaub aus der Landwirtschaft. Nicht dazu: Heizungstausch wegen CO2 oder Kosten. Tierhaltungszusagen ohne Bezug zur Luft: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5306
+      ],
+      "text": "Zu 6: Verkauf und Abbrennen von Feuerwerk, Verbotszonen, Kontrolle illegaler Böller, auch die Ablehnung von Verboten. Nicht dazu: Angriffe auf Einsatzkräfte ohne Feuerwerksbezug (Sicherheit, Polizei)."
+    }
+  ],
+  "suchbegriffe": {
+    "5301": {
+      "Verkehr verringern oder verlagern": [
+        "verkehrsberuhig",
+        "autofrei",
+        "güterverkehr auf die schiene",
+        "güter auf die schiene",
+        "durchgangsverkehr"
+      ],
+      "Verkehr um Orte lenken": [
+        "ortsumgehung",
+        "umgehungsstraß",
+        "ortsdurchfahrt",
+        "mautausweich",
+        "lkw-durchfahr"
+      ],
+      "Verkehr flüssiger machen": [
+        "verkehrsfluss",
+        "grüne welle"
+      ],
+      "Beschränkungen ablehnen oder einführen": [
+        "fahrverbot",
+        "umweltzone",
+        "luftreinhalt",
+        "autofeindlich"
+      ]
+    },
+    "5302": {
+      "Fahrzeuge leiser und sauberer": [
+        "abgasnorm",
+        "euro 7",
+        "euro-7",
+        "flüsterreifen",
+        "geräuschgrenzwert",
+        "abgasbetrug"
+      ],
+      "Kontrolle von Lärm im Einzelfall": [
+        "motorradlärm",
+        "lärmblitzer",
+        "autoposer",
+        "auto-poser"
+      ],
+      "Vorgaben lockern": [
+        "abgasvorschrift",
+        "flottengrenzwert"
+      ]
+    },
+    "5303": {
+      "Schutzrechte und Grenzwerte": [
+        "lärmschutz",
+        "lärmsanierung",
+        "lärmaktionsplan",
+        "lärmgrenzwert",
+        "verkehrslärm"
+      ],
+      "Tempo senken": [
+        "tempo 30",
+        "tempo-30"
+      ],
+      "Baulich schützen": [
+        "lärmschutzw",
+        "flüsterasphalt",
+        "lärmarme fahrbahn"
+      ],
+      "Tempovorgaben begrenzen": [
+        "tempo 50",
+        "regelgeschwindigkeit"
+      ]
+    },
+    "5304": {
+      "Flugzeiten beschränken": [
+        "nachtflug",
+        "nachtruhe",
+        "fluglärm"
+      ],
+      "Betrieb sichern oder ausweiten": [
+        "betriebszeit",
+        "flughafenausbau",
+        "luftverkehrsstandort"
+      ],
+      "Routen und Flugzeuge": [
+        "flugrout",
+        "leisere flugzeug"
+      ]
+    },
+    "5305": {
+      "Emissionen begrenzen": [
+        "holzofen",
+        "holzöfen",
+        "kaminofen",
+        "kaminöfen",
+        "holzfeuer",
+        "ammoniak"
+      ],
+      "Holzheizen und Landwirtschaft entlasten": [
+        "heizen mit holz",
+        "holzheiz",
+        "kaminverbot"
+      ]
+    },
+    "5306": {
+      "Feuerwerk beschränken": [
+        "böller",
+        "feuerwerk",
+        "silvester"
+      ],
+      "Vollzug gegen illegales Feuerwerk": [
+        "kugelbombe",
+        "pyrotechnik",
+        "sprengstoffgesetz"
+      ]
+    }
+  },
+  "buendel": {
+    "5301": [
+      "Verkehr verlagern",
+      "Ortsumgehungen",
+      "Lkw-Lenkung",
+      "Gleisanschlüsse fördern",
+      "Autofreie Innenstädte",
+      "ÖPNV-Ticketpreis",
+      "Straßen-Engpässe beseitigen",
+      "Tempolimit",
+      "ÖPNV-Angebot ausbauen"
+    ],
+    "5303": [
+      "Tempolimit"
+    ]
+  }
+}

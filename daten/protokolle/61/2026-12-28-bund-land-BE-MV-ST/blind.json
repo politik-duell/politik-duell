@@ -1,0 +1,1378 @@
+{
+  "pruefsumme": "bb5f4f3895951b91e4277981c2517a352bf8f5f2bc5d8861997d7ce75fefe89d",
+  "thema": {
+    "id": 61,
+    "name": "Müll, Verpackung und Verschwendung",
+    "ziel": "Menschen leben in sauberen Orten, wenig Verpackung und gutes Essen landen im Müll, und die Müllgebühren bleiben tragbar."
+  },
+  "ursachen": [
+    {
+      "id": 6101,
+      "beschreibung": "Herstellung und Vertrieb erzeugen viel Einwegverpackung: kleine Portionen, Zusatzfunktionen, Essen außer Haus, Versandhandel. 2023 fielen 17,9 Mio. Tonnen Verpackungsabfall an.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6102,
+      "beschreibung": "Abfall bleibt draußen liegen: aus Gleichgültigkeit und Bequemlichkeit, bei fehlenden Behältern, Kontrollen oder Strafen. Mehr Aufenthalt draußen und Essen für unterwegs verstärken das.",
+      "ebene": "land"
+    },
+    {
+      "id": 6103,
+      "beschreibung": "Abfuhr und Entsorgung werden teurer, etwa durch Tarifabschlüsse, Kraftstoffpreise, Brandschutz und den CO₂-Preis, der seit 2024 auch für die Müllverbrennung gilt.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6104,
+      "beschreibung": "Viele Kosten der Abfallwirtschaft sind fest. Sinken Müllmenge oder Einwohnerzahl, sinken sie nicht mit, und die Gebührensätze steigen.",
+      "ebene": "land"
+    },
+    {
+      "id": 6105,
+      "beschreibung": "In Haushalten verdirbt Essen oder bleibt übrig. In einer Studie von 2022 nannten 36 % zu viel Gekochtes, 33 % zu große Packungen und 32 % geänderte Pläne.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6106,
+      "beschreibung": "Vorgaben des Handels an Aussehen und Qualität, oft strenger als das Gesetz, führen dazu, dass genießbares Obst und Gemüse nicht verkauft wird und verloren gehen kann.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6107,
+      "beschreibung": "Weggeworfene Lebensmittel sind rechtlich nicht frei verfügbar: Wer sie ungefragt aus Abfallbehältern mitnimmt, kann wegen Diebstahls verurteilt werden.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6108,
+      "beschreibung": "Spenden unverkaufter Lebensmittel scheitern auch an Vorgaben, etwa zur Rückverfolgbarkeit, und an Haftungssorgen. Ein Rechtsgutachten sieht dafür keine relevanten Erleichterungen.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6101
+      ],
+      "text": "Zu 1: Verpackungsvermeidung, Mehrweg, Verpackungsabgaben, Vorgaben für Versand und To-go, auch deren Rücknahme. Nicht dazu: weniger Inhalt bei gleichem Preis (Verbraucherschutz). Einwegabgabe oder Pfand nur gegen Müll im Freien: 2. Allgemeines Recycling ohne Verpackungsbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6102
+      ],
+      "text": "Zu 2: Bußgelder, Kontrollen, Mülleimer, Reinigung, Aufklärung, Kostenbeteiligung der Hersteller an der Reinigung, Pfand gegen Wegwerfen. Nicht dazu: Müll in Gewässern (Natur, Wald und Wasser). Illegale Ablagerung von Sperrmüll oder Bauschutt: nur als ursachen_offen. Verpackungssteuer: 1, zusätzlich 2 nur, wenn Müll im Freien genannt ist."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6103,
+        6104
+      ],
+      "text": "Zu 3: CO2-Preis auf Verbrennung und Kosten der Abfuhr und Entsorgung. Zu 4: Gebührenmodell, Grundgebühr, Leerungsrhythmus, Verteilung fester Kosten. Pauschale Zusagen zu niedrigeren kommunalen Gebühren: 3 und 4 nur als ursachen_offen. Allgemeine CO2-Preis-Positionen ohne Bezug zu Abfall: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6105
+      ],
+      "text": "Zu 5: Information, Bildung, Packungsgrößen, Datumsangaben, soweit sie Abfall im Haushalt betreffen. Nicht dazu: Lebensmittelpreise (Preise und Löhne). Allgemeines Ziel gegen Lebensmittelverschwendung ohne Ansatzpunkt: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6106,
+        6108
+      ],
+      "text": "Zu 6: Vermarktungsnormen, Qualitätsvorgaben und Vertragspraxis des Handels mit Blick auf aussortierte Ware. Nicht dazu: faire Erzeugerpreise ohne Bezug zu Lebensmittelverlusten. Pflichten oder Erleichterungen zur Weitergabe unverkaufter Ware gehören zu 8, nicht zu 6. „Lebensmittelverluste“ allgemein: Regel zu 5; hier nur mit Bezug zu Normen oder Handel."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6107
+      ],
+      "text": "Zu 7: Straffreiheit oder Beibehaltung der Strafbarkeit des Containerns, Freigabe entsorgter Lebensmittel zum Mitnehmen. Nicht dazu: Spendenpflicht, Haftung, Steuer und Tafeln (8)."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        6108
+      ],
+      "text": "Zu 8: Spendenpflicht, Wegwerfverbot mit Weitergabe, Haftungs-, Steuer- und Hygieneregeln für Spenden, Unterstützung der Tafeln bei der Weitergabe, auch Freiwilligkeit und Beibehalten der Schutzstandards. Nicht dazu: Containern (7). Förderung der Tafeln nur als Armutshilfe: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Wettbewerb um die besten Entsorgungslösungen einsetzen",
+      "zitat": "Wir werden: […] uns für einen Wettbewerb um die besten Entsorgungslösungen einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6104
+      ],
+      "pruefsumme": "5da8c5a8843a93fd"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Strafbare Graffiti mit antisemitischem, rassistischem oder extremistischem Inhalt innerhalb von 24 Stunden entfernen.",
+      "zitat": "Gegen strafbare Schmierereien werden wir konsequent vorgehen. Insbesondere antisemitische, rassistische oder extremistische Graffiti müssen schnellstmöglich, spätestens innerhalb von 24 Stunden, entfernt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "be531e92d0bc20bf"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter personell aufstocken, besser ausstatten (etwa mit Bodycams), regelmäßig schulen und mit mehr Befugnissen ausstatten.",
+      "zitat": "Wir setzen uns für eine umfassende Stärkung der Ordnungsämter ein. Dazu gehören eine deutliche personelle Aufstockung, bessere Ausstattung (z.B. mit Bodycams), regelmäßiges Einsatztraining durch die Polizeiakademie [Land] und mehr Befugnisse […]",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "0b6abd7228b09132"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Erfolgreiche Sperrmülltage in den Kiezen ausweiten und verstetigen, um illegale Müllablagerungen zu verringern.",
+      "zitat": "Die erfolgreichen Sperrmülltage in den Kiezen werden wir ausweiten, verstetigen, um illegale Müllablagerungen zu reduzieren und Wohngebiete sauberer zu halten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "82c815d7cd88846a"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Mehr Polizei an Kriminalitätsschwerpunkten und höherer Kontrolldruck im öffentlichen Raum",
+      "zitat": "Wir sorgen für mehr Sicherheit und Ordnung im öffentlichen Raum, durch mehr Polizei in den Innenstädten und an Kriminalitätsschwerpunkten, höheren Kontrolldruck sowie wirksamere Platzverweise und Aufenthaltsverbote.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "6d8c408a6220cd9a"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Moderne Recyclingmethoden statt Produktverbote; gesetzlichen Rahmen für Kreislaufwirtschaft marktwirtschaftlicher gestalten.",
+      "zitat": "Wir wollen moderne Recyclingmethoden statt Produktverbote. Dazu werden wir den bisherigen gesetzlichen Rahmen marktwirtschaftlicher und technologieoffener ausgestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "49e624844367ae4a"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Auf Ernährungsbildung und gute Information setzen statt auf Werbeverbote oder Lenkungssteuern.",
+      "zitat": "Wir setzen auf Ernährungsbildung und gute Information, aber nicht auf unwirksame Werbeverbote oder Lenkungssteuern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6105
+      ],
+      "pruefsumme": "28131ee072a7df10"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Hersteller tragen die Kosten für Rücknahme, Transport, Wiederaufbereitung oder Entsorgung ihrer Produkte",
+      "zitat": "Hersteller müssen für die Kosten für Rücknahme, Transport, Wiederaufbereitung oder Entsorgung ihrer Produkte verantwortlich sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "fe0aeb675821a301"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Konsequentere Reinigung von Verkehrsflächen des ÖPNV; Verkehrsanbieter sollen in die Verantwortung genommen werden.",
+      "zitat": "Einen besonderen Fokus wollen wir auf die konsequentere Reinigung von Verkehrsflächen des ÖPNV legen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "addc269398ce31bc"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Steuer auf Einwegverpackungen einführen, um Verpackungsmüll in Parks und Kiezen zu reduzieren.",
+      "zitat": "Wir wollen nach dem Vorbild von Tübingen eine Steuer auf Einwegverpackungen einführen, um den Verpackungsmüll in unseren Parks und Kiezen zu reduzieren.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "1e36b60f05ba6283"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "bund",
+      "beschreibung": "Ökodesignvorgaben und längere Gewährleistung für langlebige Produkte",
+      "zitat": "Wir wollen neue Ökodesignvorgaben und eine längere Gewährleistungsdauer für nachhaltige Produkte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "3c5fad4a6c327cee"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter rund um die Uhr aktiv, konsequente Ahndung von Verursachern",
+      "zitat": "Die Ordnungsämter müssen rund um die Uhr aktiv sein, um eine konsequente Ahndung von Verursachern zu ermöglichen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "3e3ca611b32128cf"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "BSR soll Straßen und Grünanlagen deutlich häufiger reinigen, künftig auch alle Parks und Spielplätze.",
+      "zitat": "Wir wollen die Reinigung von Straßen und Grünanlagen deutlich ausweiten und setzen uns dafür ein, dass die [Land] Stadtreinigung (BSR) mit ihren hohen Qualitätsstandards zukünftig alle Parks und Spielplätze reinigt",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "1c0aa506bf6ea1f0"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "CO2-Bepreisung zum Leitinstrument ausbauen und die Einnahmen an Verbraucher und Wirtschaft zurückgeben (allgemein, ohne Bezug zu Abfall).",
+      "zitat": "Die CO2-Bepreisung bauen wir im Instrumentenmix zum Leitinstrument aus und geben deren Einnahmen an Verbraucher und Wirtschaft zurück.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "374907b0f80c1bbe"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Zusätzliches Personal, darunter Sozialteams, für mehr Sicherheit und Sauberkeit im ÖPNV",
+      "zitat": "Für mehr Sicherheit und Sauberkeit setzen wir zusätzliches Personal, darunter Sozialteams.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "2db53f20d0c68cfd"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Einheitliches Pfandsystem für Ein- und Mehrweggetränkeflaschen in der EU",
+      "zitat": "In der EU setzen wir uns für ein einheitliches Pfandsystem für Ein- und Mehrweggetränkeflaschen ein.",
+      "ursachen_ids": [
+        6101
+      ],
+      "pruefsumme": "e27f57fa4d30806c"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Taubenmanagement, bei dem Tierwohl mit Stadtsauberkeit verknüpft wird.",
+      "zitat": "Wir wollen ein Taubenmanagement einführen, mit dem das Tierwohl mit Aspekten der Stadtsauberkeit verknüpft wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "7d09afd1f12cdd04"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Ahndung von Parkverstößen schwerer LKW, die wegen fehlender Stellplätze Müll und Schäden verursachen",
+      "zitat": "Wir werden ein einheitliches Verfahren für alle Kommunen schaffen, um Verstöße von LKW ab 7,5 Tonnen im ruhenden Verkehr (Parksünder) ahnden zu können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "a1586893a3113631"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "BSR nimmt an Recyclinghöfen alle Müllarten an und darf dafür Entsorgungsgebühren erheben.",
+      "zitat": "Um der illegalen Entsorgung im öffentlichen Raum zu begegnen, verpflichten wir die BSR, an den Recyclinghöfen alle Arten von Müll anzunehmen, und erlauben ihr im Gegenzug, entsprechende Entsorgungsgebühren zu erheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102,
+        6104
+      ],
+      "pruefsumme": "4639935f46ed18f7"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "bund",
+      "beschreibung": "Mit geeigneten Maßnahmen wie einem Klimageld dafür sorgen, dass niemand durch die Abgabe auf Treibhausgase überfordert wird.",
+      "zitat": "Wenn ab 2027 die europäische Regelung in Kraft tritt, werden wir durch geeignete Maßnahmen auf europäischer und nationaler Ebene (zum Beispiel Klimageld) dafür Sorge tragen, dass niemand überfordert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "d38c93eaac756e33"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Sperrmüll soll gebührenfrei abgeholt werden (Grenzfall: Abfallgebühr und Abfall im Freien).",
+      "zitat": "Sperrmüll jeglicher Art soll nach entsprechender Abstimmung mit der BSR gebührenfrei abgeholt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102,
+        6104
+      ],
+      "pruefsumme": "f60fda38afb5f43a"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Autowracks teurer für Verursacher und schneller entfernen",
+      "zitat": "Autowracks müssen für die Verursacher teurer werden und schneller entfernt werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "02fc915848cb089e"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Unterstützung des europäischen Emissionshandels für Verkehr und Gebäude (allgemeine Klimaschutz-Position ohne Abfallbezug)",
+      "zitat": "Es hängt vom entschiedenen Handeln der nächsten Bundesregierung ab, ob sie diese Chance nutzt und die Ziele auch erreicht – durch konkrete Maßnahmen wie die Unterstützung für den geplanten europäischen Emissionshandel für Verkehr und Gebäude und den Clean Industrial Act.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "ee8c89c7bc72447b"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Pfandboxen an stark frequentierten Orten für eine bessere Sammlung von Pfandflaschen.",
+      "zitat": "Wir wollen Pfandboxen an stark frequentierten Orten einführen, um eine bessere Sammlung von Pfandflaschen zu gewährleisten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "e9f95e79b92009ec"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Müllvermeidung, Recycling und Trennung in Kitas und Schulen verankern, Projekttage mit der BSR als Standard",
+      "zitat": "Damit der Umgang mit Müll und Umwelt wieder mehr ins Bewusstsein gelangt, verankern wir Müllvermeidung, Recycling und richtige Trennung frühzeitig im Kita- und Schulalltag. Projekttage mit der BSR werden an [Land] Schulen zum Standard.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "69b39c2a1f5acb62"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Einnahmen aus dem Emissionshandel pro Kopf an Bürgerinnen und Bürger zurückzahlen (Klimadividende).",
+      "zitat": "Wir wollen eine Klimadividende einführen, um Einnahmen aus dem Emissionshandel direkt und pauschal pro Kopf an die Bürgerinnen und Bürger zurückzuzahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "c2776914259b47fb"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "[Land] Stadtreinigung übernimmt die Reinigung aller Spielplätze und bis 2030 aller Parks und Grünanlagen",
+      "zitat": "Ergänzend arbeiten wir daran, dass die [Land] Stadtreinigung (BSR) die Reinigung aller Spielplätze und bis 2030 aller Parks und Grünanlagen übernimmt.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "430e76459f43a5cc"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Entleerungsfrequenz von Mülleimern und Behältern in Parkanlagen deutlich erhöhen; Unterflursysteme als Standard.",
+      "zitat": "Das Angebot bzw. die Entleerungsfrequenz von Mülleimern, Tonnen und Behältern in Parkanlagen soll deutlich erhöht werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "873b72573a1a226a"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Pilotprojekt „Mein Stück [Land]“: Anwohner*innen übernehmen freiwillige Patenschaften für Straßenabschnitte oder Grünflächen.",
+      "zitat": "Deshalb wollen wir auch neue Formen der […] erproben, etwa durch ein Pilotprojekt „Mein Stück [Land]“, bei dem Anwohner*innen freiwillige Patenschaften für Straßenabschnitte oder Grünflächen übernehmen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "775f53125ad2dc39"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Reinigungszyklen der BSR flexibel an die Bedarfe der Bezirke anpassen",
+      "zitat": "Die Reinigungszyklen der BSR sollen flexibel an die unterschiedlichen Bedarfe der Bezirke angepasst werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "4d616bbc6c0451e7"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Digitale Fahrwegplanung für Reinigungs- und Leerungsintervalle; Füllstandssensoren in Mülltonnen und Mülleimern in Testgebieten.",
+      "zitat": "Wir wollen die Einführung einer digitalen Fahrwegplanung für die Reinigungs- und Leerungsintervalle zunächst an Bahnhöfen vorantreiben. Zusätzlich sollen in Testgebieten Mülltonnen und öffentliche Mülleimer mit digitalen Füllstandssensoren ausgestattet werden",
+      "ursachen_ids": [
+        6102
+      ],
+      "ursachen_offen": [
+        6104
+      ],
+      "pruefsumme": "8365e0778537125f"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Freiwillige kommunale Bürgerwacht, die auch für Sauberkeit und Ordnung sorgen soll",
+      "zitat": "Eine […] solche kommunale Bürgerwacht wird zu mehr Sicherheit, Sauberkeit und Ordnung beitragen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "ba10a31551910caf"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Illegale Müllablagerungen schneller aufklären und konsequent verfolgen",
+      "zitat": "Illegale Ablagerungen klären wir schneller auf und verfolgen sie konsequent.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "8e03fd066876a685"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Arbeitsfähige und nicht erwerbstätige Geflüchtete zur Müllbeseitigung heranziehen",
+      "zitat": "Arbeitsfähige und nicht erwerbstätige Flüchtlinge sollen aktiv in die Müllbeseitigung einbezogen werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "a0df8f4e639f9b5c"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "[Land] Recycling GmbH von der BSR trennen, privatisieren und in den Wettbewerb entlassen (Grenzfall: Kostenseite der Abfallwirtschaft).",
+      "zitat": "Die [Land] Recycling GmbH ist von der [Land] Stadtreinigung (BSR) zu trennen, zu privatisieren und in den Wettbewerb zu entlassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6104
+      ],
+      "pruefsumme": "23718044feb3a4e4"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Mobile Einsatzteams beseitigen illegalen Müll und Verwahrlosung",
+      "zitat": "Mobile Einsatzteams beseitigen illegalen Müll, Graffiti und andere Verwahrlosungen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "1b2781e339dfa483"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Kräfte bei der Stadtreinigung BSR einsetzen, im Rahmen der finanziellen Möglichkeiten.",
+      "zitat": "Wir wollen die [Land] Stadtreinigung stärken und die Sauberkeit im gesamten Stadtgebiet verbessern. Im Rahmen der finanziellen Möglichkeiten setzen wir uns für zusätzliche Kräfte bei der BSR ein.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "5048db0b72e740a1"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Lerninhalte zu Lagerung und Zubereitung von Lebensmitteln in ein Programm zur Ernährungsbildung in Kitas und Schulen aufnehmen.",
+      "zitat": "Die Verpflegung in Kitas und Schulen wollen wir mit einem verstetigten Programm zur Ernährungsbildung verbinden, welches alle Altersgruppen erreicht und an diese angepasst ist. Dabei sollen unter anderem Lerninhalte über den Anbau, die Lagerung und die Zubereitung vermittelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6105
+      ],
+      "pruefsumme": "ee40c7e1f67bade4"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "bund",
+      "beschreibung": "Pauschale Verbote von Einwegprodukten wie Strohhalmen ablehnen",
+      "zitat": "Pauschale Verbote, wie bei Strohhalmen oder das in der EU diskutierte Verbot ganzer Stoffgruppen wie Teflon und PFAS, lehnt [Partei] ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "d3994e47abe8127c"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Höhere gesetzliche Recyclingquoten und Einsatzquoten für wiederverwertete Stoffe",
+      "zitat": "Wir fordern höhere gesetzliche Recyclingquoten und höhere Einsatzquoten für wiederverwertete Stoffe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "33aec291e908c789"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Containern entkriminalisieren",
+      "zitat": "Containern muss endlich entkriminalisiert werden.",
+      "ursachen_ids": [
+        6107
+      ],
+      "pruefsumme": "465bdbe38afe2f2e"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Unterflurcontainer sollen bestehende Wohnsiedlungen sauber halten; in neuen Quartieren priorisiert.",
+      "zitat": "Unterflurcontainer können einen wichtigen Beitrag dazu leisten, bestehende Wohnsiedlungen sauber zu halten, und sollen in den neuen Stadtquartieren priorisiert werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "a776ad9816acacde"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Jeder Haushalt einmal im Jahr kostenfreie Sperrmüllabholung durch die BSR; vierteljährliche Sperrmülltage.",
+      "zitat": "Jeder [Land] Haushalt soll künftig einmal im Jahr Anspruch auf eine kostenfreie Sperrmüllabholung durch die BSR haben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102,
+        6104
+      ],
+      "pruefsumme": "6e7ab8e481fc76a3"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Verpackungsgesetz abschaffen",
+      "zitat": "Strangulierende Bürokratie und wettbewerbsverzerrende Vorschriften reduzieren wir durch: […] Abschaffung des Verpackungsgesetzes",
+      "ursachen_ids": [
+        6101
+      ],
+      "pruefsumme": "255c68e37b7d173d"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "bund",
+      "beschreibung": "Retten von Lebensmitteln entkriminalisieren, Rettung und Weitergabe zum Standard machen",
+      "zitat": "Wir wollen […] deshalb, dass die Rettung und Weitergabe von Lebensmitteln Standard wird, dafür verpflichtende Maßnahmen im Lebensmittelhandel einführen und das Retten von Lebensmitteln entkriminalisieren.",
+      "ursachen_ids": [
+        6107
+      ],
+      "pruefsumme": "52c07b46787a4ab5"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Entschiedener Vorgehen gegen Vermüllung im öffentlichen Raum, mit mehr und härteren Sanktionen",
+      "zitat": "Gemeinsam mit den Kommunen werden wir wesentlich entschiedener gegen Vermüllung, Graffiti und Störungen im öffentlichen Raum vorgehen. […] Dabei stehen wir ausdrücklich auch für mehr und härtere Sanktionierungen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "a6599a949700f61f"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Videoüberwachung an Müll-Hotspots",
+      "zitat": "→ Videoüberwachung an Müll-Hotspots.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "e0390c4e35a97124"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter priorisieren die Überwachung illegaler Müllentsorgung; zusätzliche Stellen im Allgemeinen Ordnungsdienst.",
+      "zitat": "Die Überwachung der illegalen Müllentsorgung soll durch die Ordnungsämter gegenüber anderen Aufgaben priorisiert werden. Dazu sollen zusätzliche Stellen im Allgemeinen Ordnungsdienst geschaffen werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "b0ad9506f0a7288e"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Sicherheitspartnerschaften zwischen Polizei und Ordnungsämtern ausbauen, damit mehr Präsenz im öffentlichen Raum entsteht.",
+      "zitat": "Wir bauen Sicherheitspartnerschaften zwischen Polizei und Ordnungsämtern flächendeckend aus und machen gemeinsame Einsätze zum Regelfall. Klare Zuständigkeiten, feste Absprachen und abgestimmtes Handeln verhindern Kompetenzgerangel, erhöhen die Präsenz im öffentlichen Raum […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "adbd7980ec511f00"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Energiesteuer auf Heiz- und Kraftstoffe abbauen; CO2-Preis soll Strom- und Energiesteuer perspektivisch ersetzen.",
+      "zitat": "Die EU-Mindestsätze für die Energiesteuer auf Heiz- und Kraftstoffe wollen wir angesichts des tendenziell steigenden CO2-Preises sukzessive bis auf null abschmelzen. Damit soll der CO2-Preis die Strom- und Energiesteuer perspektivisch vollständig ersetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "e6f47b898c7342e1"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Projekte mit Wirtschaft und Zivilgesellschaft, um stark belastete Räume sauberer zu halten",
+      "zitat": "Gemeinsam mit Wirtschaft und Zivilgesellschaft starten wir Projekte, um stark belastete Räume sauberer zu halten.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "17c5be37a5d04b00"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "bund",
+      "beschreibung": "Lebensmittelabfälle bis 2030 halbieren, dafür verbindliche Vorgaben für Branchen",
+      "zitat": "Der Umfang der Lebensmittelabfälle soll bis 2030 halbiert werden. Dafür braucht es verbindliche Vorgaben für die unterschiedlichen Branchen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6105
+      ],
+      "pruefsumme": "b0f1e4496a46cead"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Programm der Parkläufer*innen und Kiezmanager*innen fortführen und dauerhaft sichern.",
+      "zitat": "Das Programm der Parkläufer*innen und Kiezmanager*innen wollen wir fortführen und dauerhaft sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "79d10a9f64f1b182"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Verpflichtende Maßnahmen im Lebensmittelhandel, damit Weitergabe unverkaufter Lebensmittel Standard wird",
+      "zitat": "Wir wollen […] deshalb, dass die Rettung und Weitergabe von Lebensmitteln Standard wird, dafür verpflichtende Maßnahmen im Lebensmittelhandel einführen",
+      "ursachen_ids": [
+        6108
+      ],
+      "pruefsumme": "132bfa3b43f4ed12"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Parkläufer*innen in die Regelfinanzierung überführen und ihre Tätigkeiten ausweiten.",
+      "zitat": "Die Parkläufer*innen müssen in die Regelfinanzierung durch den [Land] überführt und ihre Tätigkeiten ausgeweitet werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "b68eac85f4035081"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "bund",
+      "beschreibung": "Aktionsplan Kreislaufwirtschaft und weitere EU-Regeln des Green Deal abschaffen.",
+      "zitat": "Denn Regelungen wie die EU-Taxonomie, die EU-Richtlinie zur Nachhaltigkeitsberichterstattung (Corporate Sustainability Reporting Directive), die EU-Lieferkettenrichtlinie (Corporate Sustainability Due Diligence Directive) oder der Aktionsplan für Kreislaufwirtschaft sorgen nicht für mehr Klimaschutz und Nachhaltigkeit, sondern in erster Linie für Frust in den Betrieben. […] Wir treten für die vollständige Abschaffung der oben genannten Regelungen des Green Deal ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "58fdb2391e61d23c"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "bund",
+      "beschreibung": "Einheitlichen europäischen Emissionshandel als Leitinstrument der Klimapolitik etablieren.",
+      "zitat": "Dafür wollen wir einen einheitlichen europäischen Emissionshandel als Leitinstrument der Klimapolitik etablieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "8dec6a4ed0337c6c"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Das Projekt der Reinigungsstreifen in U-Bahnen (U8) auf weitere Linien ausweiten.",
+      "zitat": "Die von uns eingeführten BVG-Reinigungsstreifen auf der U8 sorgen für mehr Sauberkeit und Sicherheit auch in der U-Bahn. Dieses Projekt möchten wir in Zukunft noch weiter ausbauen und auf weitere Linien ausweiten.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "d1a69f794ce3d697"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Gezielte Kooperationen mit geprüften privaten Sicherheitsdiensten und digitale Technik zur Verfolgung von Ordnungswidrigkeiten einsetzen.",
+      "zitat": "Gezielte Kooperationen mit geprüften seriösen privaten Sicherheitsdiensten sowie der Einsatz digitaler Technologien sollen darüber hinaus zur Entlastung und effektiveren Verfolgung von Ordnungswidrigkeiten beitragen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "559e1aa488ab80f4"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Mehr finanzielle Mittel der Bezirke für Pflege und Sauberkeit von Park- und Grünflächen.",
+      "zitat": "Die Bezirke sollen mit mehr finanziellen Mitteln für die Pflege und Sauberkeit von Park- und Grünflächen ausgestattet werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "359878259d167dde"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Geschlossene Mülltonnen sicherstellen und Nahrungsquellen für Ratten beseitigen (Grenzfall: Zweck Rattenbekämpfung).",
+      "zitat": "Hierzu setzen wir auf die Verringerung von Nahrungsquellen (Sicherstellung geschlossener Mülltonnen, Beseitigung von Essensresten).",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "246b1ead140a3267"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Kapazitäten der Deponie Ihlenberg über 2035 hinaus sichern, solange kein Alternativstandort in Norddeutschland beschlossen ist.",
+      "zitat": "Wir werden den Ausstiegsbeschluss sachlich neu bewerten und die Kapazitäten am Ihlenberg über 2035 hinaus sichern, solange kein Alternativstandort in Norddeutschland beschlossen ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6104
+      ],
+      "pruefsumme": "92c050a673ab2653"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Einbindung von Bürgern und Bildungseinrichtungen in Umwelt- und Sauberkeitsmaßnahmen",
+      "zitat": "→ Die Einbindung von Bürgern und Bildungseinrichtungen in Umwelt- und Sauberkeitsmaßnahmen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "88de1276844acb13"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "In stark verschmutzten Stadtteilen mehr Straßenreinigung und mehr öffentliche Mülleimer.",
+      "zitat": "In Stadtteilen, die besonders von Verschmutzung betroffen sind, werden wir vermehrt Straßenreinigungen durchführen lassen und die Anzahl der öffentlichen Mülleimer erhöhen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "36bc53f022526674"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Eine Task Force „Müll-Ermittler“ soll besonders belastete Bereiche in den Blick nehmen.",
+      "zitat": "Eine eigene Task Force „Müll-Ermittler“ soll besonders belastete Bereiche in den Blick nehmen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "f4cdeba80c81c549"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal und stärkere Struktur für die BSR.",
+      "zitat": "Die BSR muss strukturell gestärkt und gefördert werden. Es braucht mehr Beschäftigte bei der BSR, um den Anforderungen einer wachsenden Stadt gerecht zu werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "88f4080c6d81c945"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Emissionshandel für Wärme und Verkehr (ETS-2) ablehnen, stattdessen verbindliche Klimaziele",
+      "zitat": "Wir lehnen den Emissionshandel in den Sektoren Wärme und Verkehr (ETS-2) ab: Stattdessen müssen verbindliche Klimaziele und Emissionsgrenzen gesetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "fdfd328614f41645"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "bund",
+      "beschreibung": "Recycling technologie- und materialoffen machen: rechtliche Hemmnisse abbauen, Modularität und Produktdesign fördern (ohne Verpackungsbezug).",
+      "zitat": "Technologie- und materialoffen recyceln. Dazu bauen wir rechtliche Hemmnisse ab, setzen auf Modularität und innovatives Produktdesign und ermöglichen einen breiten Technologiemix.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "b9b910ad0ebe4aec"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Abfallwirtschaft aus einer Hand durch öffentliche Stadtreinigung statt zersplitterter privater Anbieter.",
+      "zitat": "[Land] braucht eine Abfallwirtschaft aus einer Hand, die nicht am Profit, sondern am Gemeinwohl orientiert ist.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "26cbe3d059128853"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "BSR-Kieztage zeitlich näher an den Alltag anpassen, insbesondere mit häufigeren Terminen am Wochenende.",
+      "zitat": "Die mehrmals im Jahr stattfindenden BSR-Kieztage wollen wir zeitlich besser an den Alltag der Menschen anpassen, insbesondere durch häufigere Termine an Wochenenden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "401bd20528f56014"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "bund",
+      "beschreibung": "Kennzeichnung von Produkten mit Deklaration über Inhalt und Gewicht im Bezug zum Verkaufspreis",
+      "zitat": "Ferner werden wir die Kennzeichnung von Produkten mit einer klaren Deklaration über Inhalt und Gewicht mit Bezug zum Verkaufspreis umsetzen, um Verbrauchertäuschung zu verhindern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6105
+      ],
+      "pruefsumme": "4d9f58715b45b332"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Kampagne „[Land] räumt auf“ dauerhaft stärken, mit Schulen, Vereinen und Nachbarschaften.",
+      "zitat": "Wir wollen die Kampagne „[Land] räumt auf“ dauerhaft stärken – mit Schulen, Vereinen und Nachbarschaften, unterstützt durch Material und Logistik der BSR.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "9c183ad0b4498db1"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "land",
+      "beschreibung": "Regelmäßige Kieztage und Reinigungsaktionen der BSR für mehr Sauberkeit in Großsiedlungen.",
+      "zitat": "Durch regelmäßige Kieztage für Sperrmüll und Reinigungsaktionen durch die BSR wollen wir die Sauberkeit in den Quartieren verbessern.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "c129c666245e944b"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Illegales Entsorgen härter bestrafen.",
+      "zitat": "Zugleich muss das illegale Entsorgen härter bestraft werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "cfec3403b983f0e2"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Umweltbildung in Schulen intensivieren",
+      "zitat": "Um langfristig Wirkung zu erzielen, wird die Umweltbildung in Schulen intensiviert.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "62d4def0bc8fd85a"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "bund",
+      "beschreibung": "Kreislaufwirtschaft als Ziel technologieoffener Innovationsförderung des Staates.",
+      "zitat": "Der Staat hat eine Verantwortung, Industrien aus strategischen Gründen zu erhalten und umzubauen sowie technologieoffen Innovation für gesellschaftlich erwünschte Ziele (Klima- und Umweltschutz, Einsparung an Ressourcen, Kreislaufwirtschaft) zu fördern und zu unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "b9bbb56a3d5b41e1"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Zweimal jährliche Sperrmüllabholung vor der Haustür für jeden Haushalt, über Hausmüllgebühren finanziert",
+      "zitat": "Wir werden für jeden Haushalt zweimal im Jahr eine Sperrmüllabholung vor der Haustür anbieten. Sie werden über eine digitale Plattform organisiert und über die Hausmüllgebühren finanziert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102,
+        6104
+      ],
+      "pruefsumme": "776be416f98af1ff"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Weitreichende Verbote bei Einwegverpackungen und Abgaben für Hersteller, um das Müllaufkommen zu senken",
+      "zitat": "Das Müllaufkommen wird insgesamt reduziert: Hierfür fordern wir weitreichende Verbote bei Einwegverpackungen und in den verbleibenden Fällen Abgaben für die Hersteller.",
+      "ursachen_ids": [
+        6101
+      ],
+      "pruefsumme": "ca30eac32c6df4c7"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Kunststoffhersteller stärker an den Umweltkosten ihrer Produkte beteiligen",
+      "zitat": "Kunststoffhersteller werden wir stärker an den Umweltkosten ihrer Produkte beteiligen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "4f6353b519b3c9f4"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Öffnungszeiten der BSR-Recyclinghöfe verlängern und für stark belastete Bezirke neue Sammelstellen schaffen",
+      "zitat": "Wir verlängern die Öffnungszeiten der BSR-Recyclinghöfe und Sammelstellen und wollen für stark belastete Bezirke auch neue schaffen. Damit die Entsorgung einfacher und illegalen Ablagerungen besser vorgebeugt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "c98fc941cc4276c6"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Sperrmüll-Kieztage: einmal pro Quartal in jedem Kiez",
+      "zitat": "Sperrmüll - Kieztage weiten wir deutlich aus: In jedem Kiez soll es einmal pro Quartal einen Kieztag geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "17f91dba56244fdb"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Personal der BSR berlinweit nach dem Müllaufkommen verteilen statt nach Bezirksgrenzen",
+      "zitat": "Wir orientieren die Personalverteilung der BSR berlinweit am […], nicht an den Bezirksgrenzen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "8034738014654070"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Feste Sperrmüllabfuhr in allen Bezirken, mindestens zweimal im Jahr und kostenlos für jeden Haushalt.",
+      "zitat": "Wir fordern eine feste Sperrmüllabfuhr in allen Bezirken, mindestens zweimal im Jahr – kostenlos, zuverlässig, für jeden Haushalt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "57f6a8d62cc14e23"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Müll-Sheriffs in den Ordnungsämtern einsetzen und Zusammenarbeit mit Polizei und BSR verbessern",
+      "zitat": "Zur besseren Umsetzung setzen wir „Müll - Sheriffs“ in den Ordnungsämtern ein und verbessern die Zusammenarbeit mit Polizei und BSR.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "c561fed0be282dbe"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Abfallwirtschaft als öffentliche Daseinsvorsorge stärken statt sie dem Profitinteresse privater Konzerne zu überlassen (Kostenbezug offen).",
+      "zitat": "Wir wollen: […] Abfallwirtschaft als öffentliche Daseinsvorsorge stärken statt sie dem Profitinteresse privater Konzerne zu überlassen,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6104
+      ],
+      "pruefsumme": "13ac3f4d3dd27209"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Kommunen flexible und kostengünstige Entsorgungslösungen wählen lassen, wo getrennte Sammlung keinen erkennbaren Mehrwert bringt",
+      "zitat": "Wo getrennte Sammlung und Verwertung ökologisch oder wirtschaftlich keinen erkennbaren Mehrwert bieten, müssen Kommunen flexible und kostengünstige Lösungen wählen können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6104
+      ],
+      "pruefsumme": "8de76e9244cec682"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "Lebensmittelverschwendung verbieten; genießbare Lebensmittel an gemeinnützige Stellen weitergeben oder kostenfrei abgeben",
+      "zitat": "Lebensmittelverschwendung soll verboten werden. Genießbare Lebensmittel sind an gemeinnützige Organisationen weiterzugeben oder direkt kostenfrei abzugeben.",
+      "ursachen_ids": [
+        6108
+      ],
+      "pruefsumme": "bfe6ad82d9f6d101"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Parkläufer dauerhaft absichern und auf weitere Parks ausweiten",
+      "zitat": "Parkläufer*innen sichern wir dauerhaft ab und weiten sie auf weitere Parks aus.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "a762603121694b33"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Kommunen sollen konsequenter gegen Verschmutzungen im öffentlichen Raum vorgehen.",
+      "zitat": "Die Kommunen sollen konsequenter gegen Verschmutzungen im öffentlichen Raum vorgehen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "7970c7b9867bc975"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Bürgerschaftliches Engagement für Sauberkeit fördern und Kehrenbürger-Aktionen unterstützen.",
+      "zitat": "Bürgerschaftliches Engagement für Sauberkeit wollen wir gezielt fördern. Wir unterstützen die Kehrenbürger-Aktionen […]",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "e2cc8515caac5845"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Bußgelder an aktuelle Preisentwicklungen anpassen",
+      "zitat": "Zudem führen wir eine Verpackungssteuer ein (→ siehe Kapitel MÜLL VERMEIDEN UND RECYCELN) und passen Bußgelder sowie Parkgebühren an aktuelle Preisentwicklungen an.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "703f566c830c5fc2"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Kiezweite Aufräumtage am World Cleanup Day (Grenzfall: Chance, keine feste Zusage).",
+      "zitat": "Kiezweite Aufräumtage am Tag des „World Cleanup Day“ (21. September) bieten die Chance, Sauberkeit und Engagement öffentlichkeitswirksam zu stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "1f93d27fe81808e2"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Verstöße gegen die Mehrwegangebotspflicht durch Ordnungsämter ahnden, die dafür gestärkt werden.",
+      "zitat": "Künftig werden Verstöße gegen die Mehrwegangebotspflicht systematisch durch die Ordnungsämter geahndet, die hierfür und entsprechend ihren vielfältigen Aufgaben personell und finanziell gestärkt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "57e1b8aaef124afc"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche, klar getrennte Abfallbehälter an stark frequentierten Orten aufstellen und Unterflurbehälter ausbauen.",
+      "zitat": "Die Abfallentsorgung im öffentlichen Raum werden wir modernisieren. Dazu wollen wir zusätzliche und klar getrennte Abfallbehälter an stark frequentierten Orten aufstellen und insbesondere Unterflurbehälter ausbauen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "5026ed7e15367de4"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Wohnungsbauunternehmen sollen Hausmeister*innen für die Sauberkeit ihrer Quartiere einstellen.",
+      "zitat": "Wohnungsbauunternehmen sollen für ihre Quartiere flächendeckend und an den Bedarf angepasst Hausmeister*innen einstellen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "db82fe6c838e7437"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "bund",
+      "beschreibung": "Abfallvermeidung, Langlebigkeit und Recycling für eine Kreislaufwirtschaft fördern (allgemein, ohne Verpackungsbezug)",
+      "zitat": "Zweitens fördern wir Abfallvermeidung, Langlebigkeit, Wiederverwendung, Reparatur und Recycling für den Aufbau einer effektiven Kreislaufwirtschaft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "41784ec7c60c6f39"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "bund",
+      "beschreibung": "CO2-Preise im Wärmebereich ablehnen",
+      "zitat": "Mieter*innen können ihre Heizungen nicht wechseln, deshalb lehnen wir CO2-Preise im Wärmebereich ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "71425d71b4b72c1b"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Streikregeln für Abfallentsorgung und weitere kritische Bereiche: Schlichtung, Ankündigungsfristen, Notbetrieb.",
+      "zitat": "In kritischen Bereichen wie Transport, Gesundheits- und Sozialversorgung, Kindertagesstätten, Energie, Brand- und Zivilschutz sowie Abfallentsorgung braucht es jedoch eine verpflichtende Schlichtungsvereinbarung zu Beginn von Tarifverhandlungen sowie Mindestankündigungsfristen sowie die Sicherstellung eines Notbetriebs.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "1dbde0248dfbeafc"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Ökologisch vorteilhafte Mehrwegsysteme stärken (zusammen mit einem Reparaturbonus für Elektrogeräte)",
+      "zitat": "Das wollen wir jetzt ambitioniert umsetzen und einen bundesweiten Reparaturbonus für haushaltsübliche Elektro- und Elektronikgeräte einführen sowie ökologisch vorteilhafte Mehrwegsysteme stärken.",
+      "ursachen_ids": [
+        6101
+      ],
+      "pruefsumme": "1d2c2db3aea919fe"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "BSR-Kieztage öfter und an mehr Orten (Grenzfall: Aufklärung).",
+      "zitat": "BSR-Kieztage sollen öfter und an mehr Orten stattfinden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "51f9505f8d05881a"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Feste Kiezreinigungsteams für klar zugeordnete Bereiche, die regelmäßig kontrollieren.",
+      "zitat": "Wir wollen feste Kiezreinigungsteams, die klaren Bereichen zugeordnet sind und regelmäßig kontrollieren.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "2a8b0dbd1d9a7159"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Grünflächen, die noch die Bezirke reinigen, sollen in die Zuständigkeit der BSR wechseln.",
+      "zitat": "Wir setzen uns dafür ein, dass alle Grünflächen, die derzeit noch von den Bezirken gereinigt werden, künftig auch in der Zuständigkeit der BSR liegen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "7478488d2c3f8cae"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Kapazitäten für Abfalldeponien planen, genehmigen und bauen, damit Abfälle nicht außerhalb des Landes entsorgt werden müssen.",
+      "zitat": "Auch bei maximaler Vermeidung und Recycling wird es Abfälle geben, die deponiert werden müssen. [Land] muss rechtzeitig zusätzliche Kapazitäten planen, genehmigen und bauen, damit Unternehmen nicht gezwungen sind, Abfälle außerhalb des Landes zu entsorgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6104
+      ],
+      "pruefsumme": "5ac922eec26b55e2"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Schutz von Erzeugern und Lieferanten vor unlauteren Handelspraktiken stärken.",
+      "zitat": "Missbrauchskontrolle starker Abnehmer verbessern. Wir stärken den Schutz von Erzeugern und Lieferanten vor unlauteren Handelspraktiken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6106
+      ],
+      "pruefsumme": "b5ef5bf04c45c0dc"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Ausreichende Abfallbehälter und Ausbau der Müll-Infrastruktur über BSR-Recyclinghöfe",
+      "zitat": "→ Ausreichende Abfallbehälter und eine funktionierende Müll-Infrastruktur, auch durch den Ausbau und die Weiterentwicklung der bestehenden BSR-Recyclinghöfe.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "8ebe43c47122c8ac"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "bund",
+      "beschreibung": "Den CO2-Preis abschaffen.",
+      "zitat": "Den CO2-Preis, der alles teurer macht, ohne dass es für die meisten Menschen Alternativen gibt, wollen wir abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "a974e25654e591a3"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "bund",
+      "beschreibung": "Einsatz für Verwahrlosung des öffentlichen Raums entgegentreten (ohne konkrete Maßnahme gegen Müll).",
+      "zitat": "Einer Verwahrlosung des öffentlichen Raums treten wir entgegen, denn sie ist oft der Anfangs[…]punkt für Kriminalität.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "930715347c11a4cb"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "bund",
+      "beschreibung": "Vielfliegersteuer statt pauschaler Mehrbesteuerung von Flügen über den CO2-Preis",
+      "zitat": "Anstatt pauschaler Mehrbesteuerung von Flügen über den CO2-Preis fordern wir eine Vielfliegersteuer.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "9d85e3d9d013b2ff"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Kieztage für Sperrmüll und Recycling durch die BSR ausweiten.",
+      "zitat": "Die sogenannten Kieztage für Sperrmüll und Recycling durch die BSR weiten wir aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6102
+      ],
+      "pruefsumme": "279a93dbf7ccbf33"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Straßenreinigungsgesetz ändern, damit die BSR Sauberkeit über Meldungen, Sensoren und Nutzerfeedback steuert",
+      "zitat": "Wir ändern das Straßenreinigungsgesetz, damit die BSR Sauberkeit besser über Meldungen, Sensoren und Nutzerfeedback steuern kann.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "ea65da60505618d5"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Aufräumaktionen in den Kiezen fördern.",
+      "zitat": "Wir fördern Aufräumaktionen in den Kiezen, um das öffentliche Bewusstsein für die saubere Stadt zu stärken.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "dab5d6b69fd23cd5"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Illegale Müllentsorgung zur Verantwortung ziehen, mit klaren Regeln und konsequenter Kontrolle.",
+      "zitat": "Wer Müll illegal entsorgt, muss zur Verantwortung gezogen werden, aber mit Augenmaß. Wir wollen klare, nachvollziehbare Regeln und konsequente Kontrolle",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "288b4885df63c353"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "bund",
+      "beschreibung": "Abfallbehandlung und Abfallentsorgung als Daseinsvorsorge in die öffentliche Hand zurückführen",
+      "zitat": "Abfallbehandlung und Abfallentsorgung müssen als Bestandteile der Daseinsvorsorge zurück in die öffentliche Hand.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "d231fd0209984808"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Ehrenamtliches Müllsammeln mit Ehrenamtskarte anerkennen und Kehrenbürger-Aktionen der BSR ausbauen",
+      "zitat": "Einsätze, wie Müllsammeln, werden wir mit der Ehrenamtskarte anerkennen und durch Gutscheine für Museen, Theater oder Bäder belohnen. Auch die Kehrenbürger-Aktionen der BSR führen wir fort und bauen sie weiter aus.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "e474a40af0cba2a6"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Alle Maßnahmen zu Sauberkeit und Abfallvermeidung öffentlichkeitswirksam und mehrsprachig kommunizieren.",
+      "zitat": "Alle Maßnahmen zur Sauberkeit und Abfallvermeidung müssen öffentlichkeitswirksam, verständlich und mehrsprachig kommuniziert werden.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "4187ea3624c502b9"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Ersatzlose Abschaffung der CO₂-Abgaben",
+      "zitat": "Wir fordern eine ersatzlose Abschaffung der CO₂-Abgaben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6103
+      ],
+      "pruefsumme": "34c6a0d190973874"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "bund",
+      "beschreibung": "Die Kreislaufwirtschaftsstrategie pragmatisch umsetzen, etwa mit Absatzmärkten für recycelte Rohstoffe.",
+      "zitat": "Die Kreislaufwirtschaftsstrategie wollen wir pragmatisch umsetzen, zum Beispiel mit Absatzmärkten für umweltschonend recycelte Rohstoffe und effizienterem Materialeinsatz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6101
+      ],
+      "pruefsumme": "256e3ea1cadff90a"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "bund",
+      "beschreibung": "Kommunen Rechtssicherheit geben, eine Verpackungssteuer zu erlassen, um Müll zu reduzieren",
+      "zitat": "Zur Müllreduktion geben wir den Kommunen Rechtssicherheit zum Erlassen einer Verpackungssteuer.",
+      "ursachen_ids": [
+        6101
+      ],
+      "pruefsumme": "8270cdff9a84eca0"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Sperrmüllabholung soll pro Haushalt zweimal im Jahr kostenlos sein.",
+      "zitat": "Zusätzlich soll die Sperrmüllabholung zukünftig pro Haushalt zweimal pro Jahr kostenlos sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6104
+      ],
+      "pruefsumme": "6eee9322ef9a8a5d"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Reinigungsroboter für Park- und Grünanlagen einsetzen.",
+      "zitat": "Wir fordern den konsequenten Einsatz von Reinigungsrobotern für Park- und Grünanlagen.",
+      "ursachen_ids": [
+        6102
+      ],
+      "pruefsumme": "28498b0d7ffb2ef9"
+    }
+  ]
+}

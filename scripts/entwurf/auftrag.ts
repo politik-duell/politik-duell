@@ -79,7 +79,8 @@ for (const p of auswahl) {
   }
   const nur = nachtragUrsachen(erfassung)
   if (nur && !zulaessigeUrsachen(katalog, themaId, p.land, nur).length) continue
-  const bereits = erfassung.nachtrag
+  // Bei neuen Ursachen zählen auch schon erfasste Stellen: nicht ausschließen.
+  const bereits = erfassung.nachtrag && !erfassung.nachtrag.neue_ursachen?.length
     ? katalog.massnahmen.filter((m) => m.thema_id === themaId && m.partei_id === partei.id && (m.land ?? null) === p.land && m.zitat).map((m) => ({
         seite: Number(/#page=(\d+)/.exec(m.beleg_programm_url)?.[1] ?? 0),
         zitat: m.zitat!,

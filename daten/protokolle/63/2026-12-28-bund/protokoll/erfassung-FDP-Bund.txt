@@ -1,0 +1,23 @@
+{
+  "partei_id": 14,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Leistungsausweitungen der letzten zehn Jahre prüfen; nicht bewährte Leistungen aus dem GKV-Leistungskatalog streichen.", "ursachen_ids": [], "ursachen_offen": [6302], "zitat": "Zusätzlich werden wir alle Leistungsausweitungen der letzten zehn Jahre einem Evidenz-, Effizienz- und Wirtschaftlichkeitscheck unterziehen. Leistungen, die sich nicht bewährt haben, sollen aus dem GKV-Leistungskatalog gestrichen werden.", "seite": 33 },
+    { "beschreibung": "Kostenerstattungsverfahren bei Psychotherapie unbürokratischer und stärker standardisiert machen, bis die Wartezeiten sinken.", "ursachen_ids": [], "ursachen_offen": [6303], "zitat": "Bis zur Verkürzung der Wartezeiten wollen wir das Kostenerstattungsverfahren unbürokratischer machen und stärker standardisieren.", "seite": 34 },
+    { "beschreibung": "Mehr Forschung zu Endometriose, PCOS und Lipödem, um Frauengesundheit durch optimale Diagnosen zu verbessern.", "ursachen_ids": [6308], "zitat": "Wir möchten durch eine geschlechtsspezifische Versorgung und optimale Diagnosen die Frauengesundheit verbessern. So setzen wir uns für eine intensivere Erforschung von Krankheiten wie Endometriose, PCOS, Lipödem, Brustkrebs sowie geschlechtsspezifischer Unterschiede zwischen Männern und Frauen bei Herz-Kreislauf-Erkrankungen sein.", "seite": 29 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6301, "seiten": [31, 32, 33, 34, 35], "grund": "Kapitel Gesundheit (S. 31–35) gelesen: kein Zahnersatz, Festzuschuss oder Eigenanteil genannt." },
+    { "ursache": 6304, "seiten": [34, 35], "grund": "Keine Pflegegrad-Kriterien oder Schwellenwerte; Pflegeabschnitt betrifft Finanzierung, Anbieter und Angehörige." },
+    { "ursache": 6305, "seiten": [34], "grund": "Doppelte Prüfungen von Pflegeanbietern sind keine Begutachtung des Pflegebedarfs." },
+    { "ursache": 6306, "seiten": [10, 33, 34], "grund": "ME/CFS und Long COVID nicht genannt; Corona-Aufarbeitung ohne Bezug zur Erkrankung (R5)." },
+    { "ursache": 6307, "seiten": [19, 33], "grund": "Beweislast nur im Bürgergeld (S. 19); Patientensicherheit (S. 33) nur bei Arzneimittelzulassung, ohne Haftungs- oder Behandlungsfehlerbezug." }
+  ]
+}
+
+Protokoll (Thema 63, Behandlung und Leistungen):
+- Gelesen: gesamte Textdatei (52 PDF-Seiten). Schwerpunkt Kapitel IV g „Beste Gesundheit und Pflege“ (S. 31–35) und Fundstellen S. 13, 19, 29, 33, 44.
+- Erfasst: 6302 (Leistungskatalog, ursachen_offen), 6303 (Kostenerstattung Psychotherapie, Grenzfall ursachen_offen), 6308 (Forschung Endometriose, S. 29).
+- Nicht erfasst: S. 13 und S. 44 (Genehmigungsfiktion für Unternehmen und Bauanträge, kein Kassenbezug); S. 10 (Fokus auf frauenspezifische Gesundheitsbereiche, kein Diagnosebezug und Zitat über Seitenwechsel, daher weggelassen); S. 29 (Schwangerschaftsabbruch, Kostenübernahme: gehört nicht zu R7).
+- Richtungen ohne Maßnahme: 6301, 6304, 6305, 6306, 6307 (siehe nicht_erfasst).
+- Seiten ohne Text (1, 2) spielten keine Rolle.

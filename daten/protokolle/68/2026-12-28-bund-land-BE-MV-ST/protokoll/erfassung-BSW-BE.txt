@@ -1,0 +1,81 @@
+{
+  "partei_id": 17,
+  "land": "BE",
+  "massnahmen": [
+    {
+      "beschreibung": "Gewerbesteuer-Hebesatz in Berlin dem Niveau anderer Großstädte anpassen, höchstens 460 Prozent, für mehr kommunale Einnahmen.",
+      "ursachen_ids": [6802],
+      "zitat": "Das BSW setzt sich daher dafür ein, den Gewerbesteuer-Hebesatz in Berlin dem Niveau der anderen Großstädte anzupassen, allerdings höchstens auf 460 Prozent festzulegen.",
+      "seite": 54
+    },
+    {
+      "beschreibung": "Bund soll bei übertragenen Aufgaben die vollständigen Kosten übernehmen; dafür sollen klare gesetzliche Vorgaben gelten.",
+      "ursachen_ids": [6802],
+      "zitat": "Um Berlins Handlungsfähigkeit wieder herzustellen, fordern wir klare gesetzliche Vorgaben zur vollständigen Kostenübernahme bei Aufgabenübertragungen durch den Bund.",
+      "seite": 53
+    },
+    {
+      "beschreibung": "Gewerbesteuerbefreiung vermögensverwaltender Immobiliengesellschaften abschaffen, Förderung stattdessen gezielt einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6802],
+      "zitat": "Deshalb soll sich Berlin in einer Bundesratsinitiative dafür einsetzen, dass die Befreiung vermögensverwaltender Immobiliengesellschaften von der Gewerbesteuer abgeschafft und durch gezielte Fördermaßnahmen ersetzt wird.",
+      "seite": 55
+    },
+    {
+      "beschreibung": "Öffentlicher Dienst soll für Stadtplaner und Ingenieure attraktiver werden, Ausbildungen sollen gefördert werden.",
+      "ursachen_ids": [6806],
+      "zitat": "Stadtplaner, Gärtner, Ingenieure – all diese Professionen sind Mangelware in der öffentlichen Verwaltung. Die Leitlinie des BSW ist es, den öffentlichen Dienst für diese Berufsgruppen attraktiver zu machen, Ausbildungen zu fördern und die Konkurrenzen zur freien Wirtschaft und der Bundeswehr zu reduzieren.",
+      "seite": 62
+    },
+    {
+      "beschreibung": "Auch duale Studiengänge in der Verwaltung sollen stärker ausgebaut werden, um Fachkräfte zu gewinnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6806],
+      "zitat": "Auch duale Studiengänge in der Verwaltung sollen stärker ausgebaut werden.",
+      "seite": 63
+    },
+    {
+      "beschreibung": "Papierakten sollen durch digital geführte Akten ersetzt werden, um Dienstleistungen der Verwaltung zu beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6806],
+      "zitat": "Papierakten sollen der Vergangenheit angehören und durch digital geführte Akten ersetzt werden.",
+      "seite": 62
+    },
+    {
+      "beschreibung": "Beantragte Genehmigungen sollen nach Ablauf einer festgelegten Frist als erteilt gelten, wenn die Behörde keinen Einspruch erhoben hat.",
+      "ursachen_ids": [6807],
+      "zitat": "Häufig werden beantragte Genehmigungen nicht zeitnah von den zuständigen Behörden bearbeitet. Das Berliner BSW setzt sich für einen stärkeren Gebrauch der Genehmigungsfiktion ein: Eine beantragte Genehmigung gilt nach Ablauf einer festgelegten Frist als erteilt, sofern die Behörde bis dahin keinen Einspruch erhoben hat.",
+      "seite": 42
+    },
+    {
+      "beschreibung": "Planungs- und Bauprozesse für zentrale Straßen- und Schienenprojekte sollen gestrafft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6807],
+      "zitat": "Planungs- und Bauprozesse wollen wir straffen, ohne Bürgerbeteiligung auszuschließen.",
+      "seite": 50
+    },
+    {
+      "beschreibung": "Rechtliche Rahmenbedingungen für Fernwärme-Genehmigungen sollen angepasst werden, damit Verfahren schneller werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6807],
+      "zitat": "Das BSW fordert Vorrang für derartige Projekte. Dazu sind auch die rechtlichen Rahmenbedingungen anzupassen, um die Genehmigungsverfahren zu vereinfachen und beschleunigen zu können.",
+      "seite": 46
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 6801,
+      "seiten": [52, 53, 54, 55],
+      "grund": "Finanzkapitel (S. 52–55) gelesen; nichts zu Grundsteuer, Bewertung, Messzahlen, Grundsteuerwerten oder getrennten Hebesätzen für Wohnen und Gewerbe. Der Gewerbesteuer-Hebesatz betrifft nicht die Grundsteuer."
+    }
+  ]
+}
+
+Protokoll
+
+Gelesen: Einleitung (S. 1–5), Wohnen (S. 6–13), Gesundheit (S. 21–25, Bauthemen nicht betroffen), Verkehr und Infrastruktur (S. 43, 48–51), Wirtschaft und Energie (S. 42–47), Finanzen (S. 52–55), Verwaltung und Digitalisierung (S. 62–66), Umwelt (S. 56–58, Bauwende S. 57), jeweils vollständig; Sportstätten und Schulsanierung (S. 26–27, 53) als Standards-Treffer (barrierefrei) gelesen und nicht erfasst, weil es Standards sichern statt abbauen ist.
+
+Ursache 6802: Gewerbesteuer-Hebesatz mit Obergrenze 460 Prozent (S. 54); Kostenübernahme bei Aufgabenübertragung durch den Bund (S. 53); Gewerbesteuerbefreiung von Immobiliengesellschaften (S. 55, Grenzfall ursachen_offen).
+Ursache 6806: Fachkräfte wie Stadtplaner und Ingenieure (S. 62); duale Studiengänge (S. 63, offen); Digitalisierung der Akten (S. 62, offen). Stellenbesetzung und Leistungsprämien (S. 62–63) nicht erfasst, weil allgemeiner Personalbereich ohne Bauverwaltungsbezug.
+Ursache 6807: Genehmigungsfiktion (S. 42); Planungs- und Bauprozesse (S. 50, offen); Fernwärme-Genehmigungsverfahren (S. 46, offen). Vergaberecht (S. 42) nicht erfasst, weil ohne Bezug zur Bauverwaltung. Barrierefreiheit und Standards (S. 23, 27, 32, 49) nicht erfasst, weil sie Standards sichern statt abzubauen.
+Nicht erfasst: Digitalisierung für Verkehr, Baustellenmanagement per KI (S. 66), weil nicht Bauverwaltung. Erbschafts- und Vermögensteuer (S. 55), weil Landeseinnahmen ohne Kommunalbezug.

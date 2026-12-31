@@ -1,0 +1,30 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Mit der neuen Agrarförderung ab 2028 Höfe stärker unterstützen, die Wasser, Boden und Luft schonen und zur Artenvielfalt beitragen.", "ursachen_ids": [6001], "zitat": "Mit der neuen GAP-Förderperiode ab 2028 wollen wir all jene stärker unterstützen, die die Ressourcen Wasser, Boden und Luft schonen, zum Erhalt der Artenvielfalt beitragen und Maßnahmen zum Klimaschutz und zur Klimaanpassung durchführen.", "seite": 54 },
+    { "beschreibung": "Bodenschonende, naturverträgliche Landwirtschaft leichter machen und Planungssicherheit schaffen.", "ursachen_ids": [6001], "zitat": "Wir sind sicher, dass man auch im konventionellen Bereich mit kluger Landwirtschaft gut und nachhaltig arbeiten kann: bodenschonend, tierwohlgerecht, klimaangepasst. Wir wollen es leichter machen, das zu tun, und Planungssicherheit schaffen.", "seite": 54 },
+    { "beschreibung": "Effektive Maßnahmen in bestehenden Schutzgebieten und die Vernetzung ökologisch wertvoller Flächen.", "ursachen_ids": [6002], "zitat": "Um Natur und Ökosysteme im Einklang mit europäischen und internationalen Verpflichtungen zu schützen, braucht es effektive Maßnahmen in bestehenden Schutzgebieten und die Vernetzung ökologisch wertvoller Flächen.", "seite": 53 },
+    { "beschreibung": "Mittel aus Naturschutzfonds und Aktionsprogramm flächendeckend einsetzen, um Wälder, Moore und Flussauen zu schützen.", "ursachen_ids": [], "ursachen_offen": [6002], "zitat": "Mittel aus dem Aktionsprogramm Natürlicher Klimaschutz und dem Naturschutzfonds sollen flächendeckend eingesetzt werden, um Wälder, Moore, Flussauen oder Stadtgrün zu schützen.", "seite": 53 },
+    { "beschreibung": "Förderprogramme und Anreize, damit Kommunen und Eigentümer leerstehende Immobilien wieder nutzen.", "ursachen_ids": [6003], "buendel": "Innenentwicklung und Brachen", "zitat": "Durch gezielte Förderprogramme und Anreize sollen Kommunen und private Eigentümer motiviert werden, leerstehende Immobilien in Wohn- oder Gewerberaum umzuwandeln.", "seite": 53 },
+    { "beschreibung": "Kommunen beim Aufbau von Bodenfonds unterstützen, um Stadtentwicklung zu ermöglichen.", "ursachen_ids": [], "ursachen_offen": [6003], "buendel": "Ausweisung von Bauland und Gewerbeflächen", "zitat": "Um eine langfristige und nachhaltige Stadtentwicklung zu ermöglichen, müssen Kommunen beim Aufbau von Bodenfonds unterstützt werden.", "seite": 22 },
+    { "beschreibung": "Die gesetzlichen Rahmenbedingungen für die Ökosystemleistungen der Wälder anpassen, um sie für kommende Generationen zu sichern.", "ursachen_ids": [6006], "zitat": "Angesichts der Klima- und Biodiversitätskrise ist es unerlässlich, die gesetzlichen Rahmenbedingungen anzupassen, um die vielfältigen Ökosystemleistungen unserer Wälder auch für kommende Generationen zu sichern.", "seite": 54 }
+  ],
+  "hebel_nicht_gefunden": [
+    { "ursache": 6003, "hebel": "Flächensparziel festlegen oder aufheben", "seiten": [52, 53], "grund": "Kapitel Kommunen und Landwirtschaft (S. 52–53) gelesen; kein Flächensparziel, keine Aussage zu täglichem Flächenverbrauch." },
+    { "ursache": 6003, "hebel": "Gemeindefinanzen und Flächenausweisung", "seiten": [52, 53], "grund": "Städtebauförderung ausbauen (S. 52) hat keinen Flächenbezug; keine Verknüpfung der Gemeindefinanzen mit Flächenausweisung." },
+    { "ursache": 6003, "hebel": "Baurecht im Außenbereich", "seiten": [51, 52, 53], "grund": "Kein Wort zum Bauen im Außenbereich; die Kulturschutzgebiete im Baurecht (S. 51) betreffen Clubs und Kultureinrichtungen." }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6004, "seiten": [53, 54], "grund": "Keine Aussage zu Düngerecht, Nitrat, Gülle, Gewässerrandstreifen, Phosphor oder Kläranlagen. Die Schonung von Wasser in der Agrarförderung (S. 54) ist unter 6001 erfasst." },
+    { "ursache": 6005, "seiten": [53, 54], "grund": "Keine Aussage zu Arzneimitteln, PFAS, Mikroplastik oder Reinigungsstufen im Wasser. Arzneimittel im Kapitel Gesundheit (S. 30) betreffen die Versorgung, nicht das Wasser." }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Inhaltsverzeichnis (S. 3–4); Kapitel 19 Kommunen und Landwirtschaft (S. 52–54, Natur- und Landwirtschaftsabschnitt); Kapitel 6 Wohnen (S. 20–22, Bodenpolitik); Kapitel 18 Kultur (S. 49–51, Kulturschutzgebiete); Fundstelle S. 51 Kulturschutzgebiete. Suchbegriffe Natur, Wald, Wasser, Gewässer, Boden, Fläche, Landwirtschaft, Schutzgebiet, Dünger, Nitrat, Pflanzenschutz, PFAS, Arzneimittel, Jagd, Wolf, Versiegelung ohne Treffer außer den oben genannten.
+Nicht erfasst: S. 53 Meeresschutzgebiete, die echte Rückzugsräume für Arten sind (6002, zweite Stelle zum selben Schutzgebiets-Hebel, nicht erfasst). S. 53 Flächenplanung für Wildnis- und Kulturlandschaften (Ziel ohne Instrument). S. 53 Kleingärten weiter unterstützen (kein Ursachenbezug). S. 20 Leerstand von Wohnraum durch Kurzzeitvermietung unterbinden (Wohnungsmarkt, kein Flächenbezug). S. 21–22 Einheimischen-Modelle und Konzeptvergabe bei Bauland (Vergabe, nicht Ausweisung). S. 53 Agrarförderung für Leistungen zugunsten Arbeitskräfte, ländlicher Regionen und Tierschutz (kein Naturbezug). S. 53 „Regularien der GAP vereinfachen“ und „bürokratiearm“ (Entlastung ohne Naturbezug). S. 46 Vorsorge gegen Klimafolgen wie Dürre (Katastrophenschutz, Thema Hitze).
+Grenzfälle: Maßnahme 6002 Naturschutzfonds (S. 53) und 6003 Bodenfonds (S. 22) sind nicht eindeutig zugeordnet; Bodenfonds betrifft Bodenpolitik, nicht die Ausweisung selbst. Die Aussage „wir wollen es leichter machen“ (S. 54) ist allgemein gehalten.
+Richtungen ohne Maßnahme: 6004 (Nährstoffe), 6005 (Spurenstoffe) – siehe nicht_erfasst. 6002 Verbandsklage (S. 23, 44) betrifft Gewerkschaften und digitale Betroffene, nicht Schutzgebiete.
+Seiten ohne Text: 1, 2, 67, 68 nicht betroffen.
+Beschlussdatum: 11. Januar 2025 (S. 68), wie im Auftrag.

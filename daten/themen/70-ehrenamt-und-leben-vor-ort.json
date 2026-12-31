@@ -1,0 +1,3257 @@
+{
+  "id": 70,
+  "name": "Ehrenamt, Vereine und Leben vor Ort",
+  "beschreibung": "Vereine und Feuerwehr suchen Leute, Feste sind mühsam, und im Ort fehlen Läden, heile Spielplätze oder bezahlbare Kultur.",
+  "ziel": "Ich kann vor Ort mitmachen, mich im Notfall auf Hilfe verlassen und Einkauf, öffentliche Orte und Kultur erreichen und bezahlen.",
+  "schlagwoerter": ["ehrenamt", "verein", "vereinsfest", "feuerwehr", "dorfladen", "spielplatz", "theater", "konzert", "vorstand", "dorfleben", "keine zeit"],
+  "ursachen": [
+    {
+      "id": 7001,
+      "beschreibung": "Viele Organisationen können Leitungsämter schwer besetzen. Ein Grund ist, dass Engagierte sich immer weniger binden wollen (ZiviZ-Survey 2023).",
+      "alltag": "Für Vorstand oder feste Aufgaben findet unser Verein kaum jemanden, weil sich viele nicht mehr auf Dauer binden wollen",
+      "quelle_url": "https://www.ziviz.de/publikationen/ziviz-survey-2023-hauptbericht",
+      "ebene": "bund",
+      "schlagwoerter": ["vorstand", "nachwuchs", "mitmachen", "binden", "verein"]
+    },
+    {
+      "id": 7002,
+      "beschreibung": "Die Vereinsführung ist mit viel Bürokratie verbunden. Knapp drei Viertel der Organisationen nennen die Verwaltungsarbeit des Leitungsgremiums besonders zeitintensiv (ZiviZ-Survey 2023).",
+      "alltag": "Die Verwaltungsarbeit im Verein frisst so viel Zeit, dass kaum jemand ein Amt übernehmen will",
+      "quelle_url": "https://www.ziviz.de/publikationen/ziviz-survey-2023-hauptbericht",
+      "ebene": "bund",
+      "schlagwoerter": ["buerokratie", "papierkram", "steuer", "datenschutz", "vereinsverwaltung"]
+    },
+    {
+      "id": 7003,
+      "beschreibung": "Auflagen bei Veranstaltungen zählen neben Datenschutz und Steuerrecht zu den besonderen Belastungen für Vereine (Studie für den Normenkontrollrat Baden-Württemberg, 2019).",
+      "alltag": "Für unser Vereinsfest gibt es so viele Auflagen, dass die Organisation für Ehrenamtliche zur großen Last wird",
+      "quelle_url": "https://www.baden-wuerttemberg.de/fileadmin/redaktion/dateien/PDF/191204_NKR_BW_Entbuerokratisierung_bei_Vereinen_und_Ehrenamt.pdf#page=25",
+      "ebene": "land",
+      "schlagwoerter": ["vereinsfest", "genehmigung", "auflagen", "veranstaltung", "ausschank"]
+    },
+    {
+      "id": 7004,
+      "beschreibung": "In untersuchten ländlichen Regionen sind tagsüber zu wenige freiwillige Einsatzkräfte da, vor allem wegen Schichtarbeit, Montage und fehlender Arbeit am Wohnort (BBSR-Projekt 2024–2026).",
+      "alltag": "Tagsüber fehlen bei uns Feuerwehrleute, weil sie auswärts, auf Montage oder im Schichtdienst arbeiten",
+      "gilt_fuer": "Freiwillige Feuerwehr und Katastrophenschutz in ländlichen Regionen, tagsüber",
+      "quelle_url": "https://www.region-gestalten.bund.de/Region/DE/vorhaben/grossraeumige_ak_mobilit%C3%A4et/grossraeumige_ak_mobilitaet.html",
+      "ebene": "land",
+      "schlagwoerter": ["feuerwehr", "pendler", "schichtarbeit", "tagsueber", "einsatz"]
+    },
+    {
+      "id": 7005,
+      "beschreibung": "Freiwillige, die ihr Engagement einschränken oder beenden könnten, nennen am häufigsten zeitliche Gründe (62 Prozent), auch Beruf und Familie (je 27 Prozent). Freiwilligensurvey 2024.",
+      "alltag": "Neben Beruf und Familie fehlt mir die Zeit fürs Ehrenamt, deshalb denke ich ans Kürzertreten oder Aufhören",
+      "gilt_fuer": "Menschen, die schon ehrenamtlich aktiv sind",
+      "quelle_url": "https://www.bundestag.de/resource/blob/1127166/251213_sechster_freiwilligensurvey.pdf#page=5",
+      "ebene": "bund",
+      "schlagwoerter": ["keine zeit", "beruf", "familie", "aufhoeren", "ehrenamt"]
+    },
+    {
+      "id": 7006,
+      "beschreibung": "Der Lebensmittelhandel setzt auf weniger, größere Geschäfte, eingekauft wird meist mit dem Auto. Kleine Orte verlieren so oft die Versorgung in Fußnähe (Thünen-Institut, 2019).",
+      "alltag": "Im Dorf hält sich kein Laden mehr, weil der Handel auf große Märkte setzt, zu denen viele mit dem Auto fahren",
+      "gilt_fuer": "Lebensmittelläden in kleinen ländlichen Orten, nicht Gaststätten",
+      "quelle_url": "https://www.econstor.eu/handle/10419/201423",
+      "ebene": "land",
+      "schlagwoerter": ["dorfladen", "supermarkt", "einkaufen", "nahversorgung", "dorf"]
+    },
+    {
+      "id": 7007,
+      "beschreibung": "19 Prozent der befragten Kommunen können sich den Unterhalt ihrer Infrastruktur nur noch eingeschränkt oder gar nicht leisten (KfW-Kommunalpanel 2025).",
+      "alltag": "Meiner Gemeinde fehlt das Geld, deshalb werden Spielplätze und andere öffentliche Anlagen schlecht gepflegt",
+      "gilt_fuer": "Anlagen der Stadt oder Gemeinde",
+      "quelle_url": "https://difu.de/presse/pressemitteilungen/2025-07-01/kfw-kommunalpanel-2025-investitionsstau-in-kommunen-weiter-angestiegen",
+      "ebene": "land",
+      "schlagwoerter": ["spielplatz", "kaputt", "gesperrt", "kommune", "haushalt"]
+    },
+    {
+      "id": 7008,
+      "beschreibung": "2025 konnten sich in Deutschland 11,7 Prozent der Menschen ab 16 keine regelmäßige Freizeitaktivität leisten, unter Armutsgefährdeten 28,8 Prozent (Eurostat).",
+      "alltag": "Theater, Konzerte oder andere Freizeit mit Eintritt kann ich mir nicht leisten, weil das Geld nicht reicht",
+      "quelle_url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes11a/default/table?lang=de",
+      "ebene": "land",
+      "schlagwoerter": ["theater", "konzert", "eintritt", "zu teuer", "kultur"]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "In unserem Verein will niemand mehr den Vorsitz oder ein anderes Amt übernehmen",
+      "ursachen_ids": [7001, 7002],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 13901,
+      "name": "Kommunalen Finanzausgleich aufstocken und Kommunen dauerhaft mehr Mittel geben (Land)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Freie, dauerhafte Mittel setzen direkt an der Finanzlücke an; Studien zeigen, dass Kommunen bei höheren Zuweisungen mehr ausgeben und investieren. Dagegen: Die volle Wirkung braucht rund fünf Jahre, und der Landeshaushalt muss das Geld aufbringen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.iza.org/publications/dp14369/1/citations/ris",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13902,
+      "name": "Kommunalen Finanzausgleich nach Bedarf neu verteilen, ohne zugesagte Mehrmittel (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Eine Verteilung nach tatsächlichen Aufgaben hilft Kommunen mit besonders großen Lücken, und das Land kann sie selbst regeln. Ohne zusätzliches Geld gewinnen aber nur einige, andere verlieren.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.iza.org/publications/dp14369/1/citations/ris",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13903,
+      "name": "Aufgaben nur mit voller Finanzierung an Kommunen übertragen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Verhindert, dass neue Pflichten das Geld für Unterhalt und freiwillige Aufgaben aufzehren. Bestehende Lücken schließt es nicht; der Grundsatz gilt vielerorts schon, strittig ist die Kostenberechnung. Die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13904,
+      "name": "Bund zur vollen Finanzierung der von ihm veranlassten Aufgaben verpflichten (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Bundesrecht treibt vor allem die Sozialausgaben der Kommunen; voller Ausgleich würde sie spürbar entlasten. Das Land kann das nur fordern, nötig wären Bundesgesetze oder eine Grundgesetzänderung. Die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13905,
+      "name": "Höheren Anteil der Kommunen am Steueraufkommen über den Bund erreichen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Mehr eigene Einnahmen stärken die Kommunen dauerhaft, wie Studien zu Mehreinnahmen zeigen. Die Verteilung bliebe ungleich, und das Land braucht dafür Bund und andere Länder, teils eine Grundgesetzänderung.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.iza.org/publications/dp14369/1/citations/ris",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13906,
+      "name": "Gewerbesteuer zur Gemeindewirtschaftssteuer weiterentwickeln (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Eine breitere Bemessungsgrundlage macht die stark schwankende Gewerbesteuer stetiger. Andere Fachleute raten eher zu einem höheren Umsatzsteueranteil; nötig wäre ein Bundesgesetz, das Land kann nur dafür werben.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.iwkoeln.de/studien/martin-beznoska-tobias-hentze-bjoern-kauder-eine-reform-der-gewerbesteuer-fuer-tragfaehige-kommunalfinanzen.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13907,
+      "name": "Eigene Einnahmequellen für Landkreise und Bezirke schaffen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Eigene Einnahmen machen Landkreise oder Bezirke unabhängiger von Umlagen und Zuweisungen. Ergiebige Steuern sind im Grundgesetz aber bereits verteilt, und die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13908,
+      "name": "Pauschale Zuweisungen statt einzelner Förderprogramme für Kommunen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Pauschalen sparen Anträge, Nachweise und oft Eigenanteile, an denen gerade finanzschwache Kommunen scheitern. Die Geldmenge steigt dadurch nicht automatisch; Wirkungsdaten zu Pauschalmodellen fehlen noch.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://idw-online.de/de/news868090",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13909,
+      "name": "Kommunen bei Altschulden entlasten und Entschuldungsprogramme fortführen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Landesprogramme stoppten das Wachstum der Kassenkredite und glichen Haushalte aus. Zugleich sanken in teilnehmenden Städten die Investitionen; ohne bessere laufende Finanzierung entstehen neue Schulden.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2018/heft/8/beitrag/konsolidierungsprogramme-der-laender-fuer-finanzschwache-kommunen.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13910,
+      "name": "Weitgehende Entschuldung der Kommunen mit Beteiligung des Bundes (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Ein Schuldenschnitt senkt Zinslast und Risiko hoch verschuldeter Kommunen. Die Ursachen neuer Defizite bleiben, frühere Programme wirkten gemischt; das Land ist auf den Bund angewiesen, die Finanzierung ist offen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2018/heft/9/beitrag/kommunaler-altschuldenfonds-verringerung-der-effektiven-schuldenlast-anstreben.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13911,
+      "name": "Sanierung kommunaler Infrastruktur mit Investitionsmitteln fördern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Zweckgebundene Mittel erhöhten in einer Studie zum Konjunkturpaket 2009 die kommunalen Investitionen. Der laufende Unterhalt bleibt damit ungedeckt, und fehlendes Baupersonal bremst die Umsetzung.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://econpapers.repec.org/RePEc:ces:ceswps:_11457",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13912,
+      "name": "Mehr Mittel für Pflege und Sanierung von Spielplätzen, Parks und Plätzen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt direkt am fehlenden Unterhalt öffentlicher Orte an. Die Wirkung hängt von dauerhaftem Geld und Personal ab und ist für solche Pflegemittel kaum gesondert untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13913,
+      "name": "Reinigung von Spielplätzen und Parks an die Stadtreinigung übertragen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Eine große Fachorganisation kann Orte regelmäßiger pflegen und die Bezirke entlasten. Reparatur und Finanzierung sind damit nicht gelöst, zusätzliche Kosten fallen an; die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13914,
+      "name": "Zusätzliche Pauschalen für freiwillige Aufgaben der Kommunen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Kleine frei nutzbare Beträge sichern einzelne Angebote auch bei knapper Kasse. Gemessen an der Finanzlücke der Kommunen ist der Umfang gering, und die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13915,
+      "name": "Kommunale Altschulden mit Bundesbeteiligung abbauen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Entlastet hoch verschuldete Kommunen von Zinsen und Zinsrisiken. Kassenkredite sind aber eher Folge als Ursache der Finanznot; für eine Übernahme durch den Bund gilt eine Grundgesetzänderung als nötig.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2018/heft/9/beitrag/kommunaler-altschuldenfonds-verringerung-der-effektiven-schuldenlast-anstreben.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13916,
+      "name": "Grundsatz „Wer bestellt, bezahlt“ zwischen den staatlichen Ebenen einhalten (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Verhindert neue ungedeckte Lasten der Kommunen durch Bundesgesetze. Bestehende Lücken bleiben, und der Bund kann Kommunen meist nur über die Länder ausgleichen; die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13917,
+      "name": "Kommunen von Sozial- und Pflichtaufgaben durch volle Kostenübernahme entlasten (Bund)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 1,
+      "begruendung": "Setzt am größten Kostentreiber an; Studien zeigen, dass frei werdende Mittel in Ausgaben und Investitionen fließen. Die Kosten für den Bund wären sehr hoch, die Finanzierung ist offen und die Verfassung setzt Grenzen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.iza.org/publications/dp14369/1/citations/ris",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13918,
+      "name": "Kommunale Investitionen mit Bundesmitteln langfristig finanzieren (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Bundesmittel erhöhten 2009 nachweislich die kommunalen Investitionen. Der laufende Unterhalt bleibt meist ungedeckt, und der Bund darf nur in bestimmten Bereichen über die Länder fördern.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://econpapers.repec.org/RePEc:ces:ceswps:_11457",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13919,
+      "name": "Dorfläden und multifunktionale Nahversorger fördern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Bringt Einkauf zurück in Orte ohne Laden und ist über bestehende Förderwege möglich. Laut Thünen-Studie tragen sich Dorfläden aber vor allem ab etwa 1.500 Einwohnern; kleinere Orte erreicht das seltener.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://taz.de/!6189850/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13920,
+      "name": "Neue Einkaufszentren und Handel auf der grünen Wiese begrenzen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Soll kleine Geschäfte vor Verdrängung schützen. In Großbritannien wichen Ketten nach strengeren Regeln auf kleine Filialen aus, was unabhängigen Läden schadete; neue Läden in Orten ohne Versorgung entstehen so nicht.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://econpapers.repec.org/RePEc:nbr:nberwo:19797",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13921,
+      "name": "Grundversorgung in jedem Ort staatlich garantieren, auch Einkauf (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Eine Garantie zielt direkt auf Orte ohne Laden. Offen bleibt, wer die Läden betreibt und bezahlt; zuständig sind vor allem Länder und Kommunen, und Erfahrungen mit einer solchen Garantie sind kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13922,
+      "name": "Freistellung und Lohnersatz für ehrenamtliche Einsatzkräfte sichern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Berufliche Pflichten sind laut Befragung der häufigste Grund für fehlende Verfügbarkeit; klare Regeln erleichtern das Ausrücken. Wer weit entfernt arbeitet, fehlt trotzdem, und die Wirkung selbst ist kaum untersucht.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://cris.fau.de/publications/350627147",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13923,
+      "name": "Helfende der Hilfsorganisationen der Feuerwehr rechtlich gleichstellen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Gibt weiteren Einsatzkräften Anspruch auf Freistellung und Ersatz und vergrößert so den Kreis der Verfügbaren. Weite Arbeitswege bleiben ein Hindernis; Kosten und Abgrenzung sind zu klären, die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://cris.fau.de/publications/350627147",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13924,
+      "name": "Mehr hauptamtliches Personal bei der Feuerwehr (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Hauptamtliche sind auch tagsüber sicher da und entlasten Freiwillige. Stellen helfen vor allem in Städten, kosten dauerhaft Geld und sind bei Fachkräftemangel schwer zu besetzen; Wirkungsstudien fehlen weitgehend.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13925,
+      "name": "Lkw-Führerschein für ehrenamtliche Einsatzkräfte fördern oder erleichtern (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Mehr Fahrberechtigte erhöhen die Chance, dass ein Fahrzeug auch tagsüber ausrücken kann. Mehr Menschen am Ort bringt das nicht, und die Wirkung auf die Verfügbarkeit ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13926,
+      "name": "Verwaltungs-, Nachweis- und Haftungspflichten für Vereine abbauen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Setzt direkt an der Belastung an: Ein mittlerer Verein wendet laut Befragung rund 42 Arbeitstage im Jahr für Bürokratie auf. Welche Pflichten entfallen, bleibt meist offen; gemessene Wirkungen gibt es kaum.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.schwaebische.de/regional/baden-wuerttemberg/vereine-hoffen-auf-weniger-buerokratie-229460",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13927,
+      "name": "Gemeinnützige Zwecke erweitern oder klarstellen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Schafft Rechtssicherheit und Steuervorteile für weitere Vereine und Zwecke. Den laufenden Verwaltungsaufwand bestehender Vereine senkt es kaum; Wirkungen sind kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13928,
+      "name": "Steuerfreie Pauschalen für Ehrenamtliche erhöhen oder vereinheitlichen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Erkennt Engagement an und ist einfach umzusetzen. Es nutzt nur, wer eine Vergütung erhält; eine Studie zu Feuerwehrleuten zeigt, dass Geld manche motiviert, bei anderen aber den inneren Antrieb schwächt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://econpapers.repec.org/RePEc:iza:izadps:dp3021",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13929,
+      "name": "Freiwilligendienste ausbauen und besser ausstatten (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Mehr Plätze und bessere Bedingungen binden Menschen für längere Zeit an eine Aufgabe. Ob sie danach häufiger engagiert bleiben, ist uneindeutig: Teils steigt die Bereitschaft, teils sinkt das Engagement nach dem Dienst.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bpb.de/shop/zeitschriften/apuz/59669/freiwilligendienste-und-ihre-wirkung-vom-nutzen-des-engagements/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13930,
+      "name": "Bestimmte Gruppen gezielt fürs Ehrenamt gewinnen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Ansprache und Programme können Jüngere, Ältere oder bisher wenig Beteiligte erreichen. Ob daraus feste Ämter entstehen, ist kaum untersucht; Umfang und Mittel der Programme bleiben offen.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13931,
+      "name": "Regelmäßigen eintrittsfreien Museumssonntag anbieten (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Freie Tage ziehen viele Besuche an und senken an diesen Tagen die Kosten. Das gilt nur für Museen an einzelnen Tagen; ob Menschen mit wenig Geld dadurch häufiger kommen, ist umstritten.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.colleendilen.com/?p=9226",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13932,
+      "name": "Freier Eintritt für Kinder, junge Menschen und Familien (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Nimmt die Eintrittskosten für junge Menschen und Familien dauerhaft weg. Eine US-Auswertung findet bei freiem Eintritt kaum mehr Besuch aus ärmeren Haushalten; den Häusern müssen Einnahmen ersetzt werden.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.colleendilen.com/?p=9226",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13933,
+      "name": "Vergünstigte Kultur- und Freizeitangebote gezielt für Menschen mit wenig Geld (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Senkt Preise dort, wo Geld am häufigsten fehlt, und baut auf bestehenden Angeboten auf. Fachleute halten gezielte Programme für wirksamer als freien Eintritt für alle, Preis ist aber nicht die einzige Hürde.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.colleendilen.com/?p=9226",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13934,
+      "name": "Pässe, Jahreskarten und Ermäßigungen ohne Bezug zum Einkommen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Senkt Preise für einzelne Gruppen und ist leicht umzusetzen. Es hilft nicht gezielt Menschen mit wenig Geld, und viele Häuser gewähren schon Ermäßigungen; die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13935,
+      "name": "Kulturguthaben für junge Menschen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Ein Guthaben macht Kultur für Jugendliche zeitweise bezahlbar; in Frankreich nutzten es Millionen. Beim deutschen Kulturpass blieb die Nutzung hinter den Erwartungen, und nur bestimmte Jahrgänge profitieren.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.beck-aktuell.de/daily/meldung/detail/brh-kulturpass-jugendliche-verfassungswidrig-weimer-haushalt-regierung",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13936,
+      "name": "Kostenfreie Freizeit- und Begegnungsangebote ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Schafft Angebote, die unabhängig vom Einkommen nutzbar sind. Sie brauchen dauerhaft Räume, Personal und Geld; wie stark sie ärmere Menschen erreichen, ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13937,
+      "name": "Kommunale Sportanlagen für Vereine kostenlos oder günstig bereitstellen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Hält Kosten der Vereine und damit Beiträge niedrig. Menschen mit wenig Geld profitieren nur mittelbar, den Kommunen entgehen Einnahmen; die Wirkung auf Beiträge ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13938,
+      "name": "Bezuschusste Ferien- und Erholungsangebote sichern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Zuschüsse ermöglichen Kindern und Familien mit wenig Geld Erholung, die sie sich sonst nicht leisten. Reichweite und Plätze sind begrenzt, und Wirkungen sind kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13939,
+      "name": "Vergünstigte Sozialtickets für Bus und Bahn (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Senkt die Fahrtkosten zu Ausflügen und Kultur für Menschen mit geringem Einkommen. Eintritt und Beiträge bleiben, und das Land muss dauerhaft zuzahlen; die Wirkung auf Freizeitbesuche ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13940,
+      "name": "Freiluftveranstaltungen leichter genehmigen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Einfachere Verfahren senken eine Hürde, die Vereine neben Datenschutz und Steuerrecht besonders belastet. Sicherheit und Lärmschutz setzen Grenzen; gemessene Wirkungen gibt es kaum.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.schwaebische.de/regional/baden-wuerttemberg/vereine-hoffen-auf-weniger-buerokratie-229460",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 13941,
+      "name": "GEMA-Gebühren für Vereinsveranstaltungen übernehmen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Entlastet Vereine bei Festen von einem festen Kostenpunkt. Es ist ein Zuschuss; Genehmigungen, Meldungen und Sicherheitsauflagen bleiben, und die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 13942,
+          "instrument": 13928,
+          "beschreibung": "Ehrenamts- und Übungsleiterpauschale spürbar erhöhen.",
+          "ursachen_ids": [7001],
+          "zitat": "Ehrenamt steuerlich entlasten. Wir erhöhen die Ehrenamts- und die Übungsleiterpauschale spürbar.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=57",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13943,
+          "beschreibung": "Perspektivisch ein verpflichtendes Gesellschaftsjahr mit der aufwachsenden Wehrpflicht einführen.",
+          "ursachen_ids": [7001],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bringt ganze Jahrgänge mit gemeinnützigen Aufgaben in Kontakt. Ob daraus freiwillige Ämter entstehen, ist kaum untersucht; Pflicht kann auch abschrecken, und eine Grundgesetzänderung gilt als nötig.",
+          "zitat": "Wir setzen perspektivisch auf ein verpflichtendes Gesellschaftsjahr, das wir mit der aufwachsenden Wehrpflicht zusammendenken.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=57",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13944,
+          "instrument": 13929,
+          "beschreibung": "Bis zu einem Gesellschaftsjahr die Freiwilligendienste und den Bundesfreiwilligendienst stärken.",
+          "ursachen_ids": [7001],
+          "zitat": "Bis zu einer Umsetzung eines Gesellschaftsjahres wollen wir die Freiwilligendienste und den Bundesfreiwilligendienst stärken.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=52",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13945,
+          "instrument": 13926,
+          "beschreibung": "Vereinspaket für das Ehrenamt, das Bürokratie, Datenschutz und Haftungsfragen angeht.",
+          "ursachen_ids": [7002],
+          "zitat": "Freiwilliges Engagement stärken. Wir setzen ein Vereinspaket für unser Ehrenamt um, mit dem wir Bürokratie, Datenschutz und Haftungsfragen angehen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=57",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13946,
+          "beschreibung": "Notarielle Beglaubigung von Satzungsänderungen und Vorstandswechseln entfällt.",
+          "ursachen_ids": [7002],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Spart bei Vorstandswechseln und Satzungsänderungen Wege und Gebühren; Vereine haben das gefordert. Der Aufwand fällt nur gelegentlich an, die laufende Verwaltung bleibt; die Wirkung ist kaum untersucht.",
+          "zitat": "Die notarielle Beglaubigung von Anträgen auf Satzungsänderung oder Vorstandswechsel soll entfallen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=57",
+          "beleg_studie_url": "https://www.schwaebische.de/regional/baden-wuerttemberg/vereine-hoffen-auf-weniger-buerokratie-229460",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13947,
+          "beschreibung": "Gemeinnützige Vereine müssen keinen Datenschutzbeauftragten mehr bestellen.",
+          "ursachen_ids": [7002],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Nimmt Vereinen eine Pflicht ab, das Bundesrecht lässt das zu. Kleine Vereine sind oft schon ausgenommen, und die übrigen Datenschutzregeln bleiben; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir ändern die Datenschutzauflagen für gemeinnützige Vereine. Sie sollen keinen Datenschutzbeauftragten mehr bestellen müssen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=57",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13948,
+          "instrument": 13927,
+          "beschreibung": "Gemeinnützigkeit für E-Sport anerkennen.",
+          "ursachen_ids": [7002],
+          "zitat": "Breite E-Sport-Landschaft fördern. E-Sport ist in Deutschland so etabliert, dass wir nun die Gemeinnützigkeit anerkennen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=61",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13949,
+          "instrument": 13926,
+          "beschreibung": "Hindernisse im Vereinsrecht beseitigen.",
+          "ursachen_ids": [7002],
+          "zitat": "Hindernisse im Vereinsrecht beseitigen wir und passen das Haushaltsrecht durch Experimentierklauseln an.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=68",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13950,
+          "beschreibung": "Genehmigungen und Auflagen für öffentliche Veranstaltungen vereinfachen.",
+          "ursachen_ids": [7003],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt direkt an den Auflagen an, die Vereine bei Festen belasten. Viele Regeln liegen bei Ländern und Kommunen, der Bund kann nur Teile wie Lärm- oder Baurecht ändern; gemessene Wirkungen gibt es kaum.",
+          "zitat": "Genehmigungen und Auflagen für öffentliche Veranstaltungen machen wir einfacher.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=57",
+          "beleg_studie_url": "https://www.schwaebische.de/regional/baden-wuerttemberg/vereine-hoffen-auf-weniger-buerokratie-229460",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13951,
+          "instrument": 13916,
+          "beschreibung": "Konnexität: Wer eine Leistung veranlasst oder ausweitet, muss für ihre Finanzierung aufkommen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wer bestellt, bezahlt. Wir orientieren uns am Grundsatz der Konnexität. Für uns ist klar: Wer eine Leistung veranlasst oder ausweitet, muss für ihre Finanzierung aufkommen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 13952,
+          "beschreibung": "Rechtssichere Regeln für Spätis, die als Nahversorger im Kiez gelten.",
+          "ursachen_ids": [7006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Klare Regeln sichern kleine Läden, die in Wohngebieten Waren in Fußnähe bieten. Sie ergänzen den Einkauf nur und helfen kleinen Orten nicht; der Sonntagsschutz setzt Grenzen, die Wirkung ist kaum untersucht.",
+          "zitat": "Spätis gehören für uns zu Berlin – als Treffpunkte im Kiez und wichtige Nahversorger. Deshalb wollen wir rechtssichere Regelungen schaffen, die ihrem besonderen Charakter gerecht werden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=37",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13953,
+          "instrument": 13913,
+          "beschreibung": "Zuständigkeit der BSR für Grünflächen und Spielplätze erweitern; regelmäßige Kontrollen von Spielplätzen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir sprechen uns dafür aus, die Zuständigkeiten der BSR zu erweitern, insbesondere bei der Reinigung von Grünflächen und Spielplätzen. Spielplätze und Grünanlagen müssen sichere und gepflegte Orte für alle, insbesondere für Familien, sein. Deshalb wollen wir für regelmäßige Kontrollen und die schnelle Entfernung gefährlicher Gegenstände sorgen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13954,
+          "instrument": 13901,
+          "beschreibung": "Bezirke auskömmlich und verlässlich finanzieren; Konnexität auch im Verhältnis zum Bund verankern.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir setzen uns für eine auskömmliche, transparente und verlässliche Finanzierung der Bezirke ein, die ihre Handlungsfähigkeit und Eigenverantwortlichkeit dauerhaft stärkt. Das Konnexitätsausführungsgesetz ist hierfür die Grundlage. Wir setzen uns dafür ein, dass eine solche Konnexitätsregelung auch im Verhältnis zur Bundesebene verankert wird.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=89",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13955,
+          "instrument": 13923,
+          "beschreibung": "Einsatzkräfte der Hilfsorganisationen bei der Heranziehung rechtlich der Feuerwehr gleichstellen.",
+          "ursachen_ids": [7004],
+          "zitat": "Außerdem setzen wir uns dafür ein, dass Einsatzkräfte der Hilfsorganisationen den Kräften der Feuerwehr bei Heranziehung zu Einsätzen und Übungen rechtlich vollständig gleichgestellt werden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13956,
+          "instrument": 13925,
+          "beschreibung": "Feuerwehrführerschein für Hilfsorganisationen einführen, damit mehr Ehrenamtliche schwere Fahrzeuge führen dürfen.",
+          "ursachen_ids": [7004],
+          "zitat": "Viele ehrenamtliche Einsatzkräfte können ihre Aufgaben derzeit nur eingeschränkt wahrnehmen, weil ihnen die Fahrerlaubnis für schwere Einsatzfahrzeuge fehlt. Wir werden daher die landesrechtlichen Voraussetzungen für die Einführung des Feuerwehrführerscheins für Hilfsorganisationen schaffen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13957,
+          "instrument": 13933,
+          "beschreibung": "Vergünstigte Kulturtickets, etwa über KulturLeben Berlin, insbesondere für Kinder und Jugendliche erweitern.",
+          "ursachen_ids": [7008],
+          "zitat": "Wir unterstützen die Teilhabe an Kultur für alle und schätzen Programme wie „KulturLeben Berlin“, die bestimmten Personengruppen den Kauf von erheblich vergünstigten Tickets ermöglichen. Dieses Angebot möchten wir insbesondere auf Kinder und Jugendliche erweitern.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=120",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13958,
+          "instrument": 13933,
+          "beschreibung": "Mit Fairgnügen Zugang zu kostenlosen oder vergünstigten Angeboten; eintrittsfreien Museumssonntag wieder einführen.",
+          "ursachen_ids": [7008],
+          "zitat": "Mit Fairgnügen schafft Berlin deshalb Zugang zu mehr als 400 kostenlosen oder vergünstigten Angeboten für Menschen mit geringem Einkommen – auch den eintrittsfreien Museumssonntag wollen wir noch in dieser Legislatur zurück ins Leben rufen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=96",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 13959,
+          "instrument": 13941,
+          "beschreibung": "Landesprogramm übernimmt GEMA-Gebühren für ehrenamtliche, eintrittsfreie Veranstaltungen gemeinnütziger Vereine und Feuerwehren.",
+          "ursachen_ids": [7003],
+          "zitat": "Ehrenamtliche Tätigkeiten werden wir weiter fördern, bspw. indem wir mit einem Landesprogramm die GEMA-Gebühren für ehrenamtlich durchgeführte und eintrittsfreie Veranstaltungen von gemeinnützigen Vereinen und Feuerwehren übernehmen.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=99",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13960,
+          "instrument": 13925,
+          "beschreibung": "Landeszuschuss für den LKW-Führerschein (Klasse C oder CE) für Freiwillige Feuerwehren.",
+          "ursachen_ids": [7004],
+          "zitat": "Um die Einsatzbereitschaft der Freiwilligen Feuerwehren zu gewährleisten, werden wir einen Landeszuschuss für den Erwerb des LKW-Führerscheins (Klasse C oder CE) einführen.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13961,
+          "instrument": 13919,
+          "beschreibung": "Förderung multifunktionaler Nahversorgungs- und Servicepunkte fortsetzen.",
+          "ursachen_ids": [7006],
+          "zitat": "Darüber hinaus werden wir die Förderung multifunktionaler Nahversorgungs- und Servicepunkte […] fortsetzen, um die soziale Infrastruktur vor Ort zu stärken.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=123",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13962,
+          "instrument": 13901,
+          "beschreibung": "Kommunen finanziell stärken: Aufgaben vollständig finanzieren und Finanzausgleich novellieren.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir stehen dafür ein, dass Aufgabenübertragungen an die Kommunen zukünftig vollständig finanziert werden. […] Mit einer Novellierung des Finanzausgleichsgesetzes werden wir die kommunale Finanzausstattung strukturell und dauerhaft stärken.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=41",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13963,
+          "instrument": 13909,
+          "beschreibung": "Entschuldungsprogramme für hoch verschuldete Kommunen fortführen und weiterentwickeln.",
+          "ursachen_ids": [7007],
+          "zitat": "Für hoch verschuldete Kommunen werden wir nachhaltige Entschuldungsprogramme fortführen und weiterentwickeln.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 13964,
+          "beschreibung": "Kennzeichnungspflichten bei Vereinsfesten auf das notwendige Maß reduzieren",
+          "ursachen_ids": [7003],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Weniger Kennzeichnung erleichtert den Verkauf von Speisen bei Vereinsfesten. Es ist nur eine von vielen Auflagen, und vieles gibt EU-Recht vor; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir werden […] Führungszeugnisse, Statistikpflichten und Kennzeichnungspflichten bei Vereinsfesten müssen auf das notwendige Maß reduziert werden.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=70",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13965,
+          "instrument": 13925,
+          "beschreibung": "Erleichterungen beim Feuerwehrführerschein",
+          "ursachen_ids": [7004],
+          "zitat": "Förderung und Beschaffung von Feuerwehrfahrzeugen und Erleichterungen beim Feuerwehrführerschein.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=6",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13966,
+          "instrument": 13902,
+          "beschreibung": "Kommunalen Finanzausgleich weiterentwickeln, strukturelle Finanzschwäche ausgleichen",
+          "ursachen_ids": [7007],
+          "zitat": "Wir sichern eine verlässliche und faire kommunale Finanzausstattung und entwickeln den kommunalen Finanzausgleich weiter. Ab 2027 setzen wir die Ergebnisse des durch uns initiierten Gutachtens zur gerechten Verteilung der Mittel auf die kommunalen Ebenen in einem neuen Finanzausgleichsgesetz um.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13967,
+          "instrument": 13911,
+          "beschreibung": "Unterstützungsfonds für kleinere Kommunen in Haushaltskonsolidierung",
+          "ursachen_ids": [7007],
+          "zitat": "Für kleinere Kommunen in Haushaltskonsolidierung soll über einen Unterstützungsfonds die Möglichkeit geschaffen werden, finanzielle Unterstützung für kleinere Investitionsmaßnahmen zu erhalten.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13968,
+          "instrument": 13908,
+          "beschreibung": "Kommunen mehr Pauschalzahlungen für die Mittelverwendung geben",
+          "ursachen_ids": [7007],
+          "zitat": "Dazu gehört eine Vereinfachung von Förderverfahren, die Stärkung der Mittelverwendung durch mehr Pauschalzahlungen",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 13969,
+          "instrument": 13929,
+          "beschreibung": "Finanzierung der Freiwilligendienste auf Grundlage einer Bund-Länder-Vereinbarung weiterentwickeln",
+          "ursachen_ids": [7001],
+          "zitat": "Derzeit gibt es vielerorts mehr Interessentinnen und Interessenten als Plätze. Wir wollen daher die Finanzierung der Freiwilligendienste auf Grundlage einer Bund-Länder-Vereinbarung weiterentwickeln.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13970,
+          "instrument": 13927,
+          "beschreibung": "Gemeinnützigkeitsrecht modernisieren",
+          "ursachen_ids": [7002],
+          "zitat": "Das Gemeinnützigkeitsrecht wollen wir modernisieren.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=41",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13971,
+          "instrument": 13915,
+          "beschreibung": "Lösung der kommunalen Altschulden und systematische Verbesserung der Kommunalfinanzen",
+          "ursachen_ids": [7007],
+          "zitat": "Es bedarf endlich einer Lösung des spezifischen Problems der kommunalen Altschulden. […] Wir wollen eine systematische Verbesserung der Kommunalfinanzen erreichen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=18",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13972,
+          "instrument": 13918,
+          "beschreibung": "Langfristige Finanzierungsvereinbarungen zwischen Bund, Ländern und Kommunen für Infrastruktur und Aufgaben",
+          "ursachen_ids": [7007],
+          "zitat": "Darüber hinaus setzen wir uns für langfristige Unterstützungs- und Finanzierungsvereinbarungen zwischen den staatlichen Ebenen, vor allem für die Bereiche Bildung, Verkehrs- und Versorgungsinfrastruktur, Städtebau, Wärmeplanung und Energieeffizienz ein.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=18",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13973,
+          "beschreibung": "Kulturelle Infrastruktur stärker unterstützen, damit bezahlbare Kulturangebote für alle zugänglich werden",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Geld für Kulturträger kann Preise niedrig halten. Eine Preisbindung ist nicht vorgesehen, und für Kultur sind vor allem Länder und Kommunen zuständig; die Wirkung auf Preise ist kaum untersucht.",
+          "zitat": "Wir wollen, dass die Trägerinnen und Träger kultureller Infrastruktur finanziell und organisatorisch stärker unterstützt werden, dass bezahlbare kulturelle Angebote für alle Bürgerinnen und Bürger zugänglich gemacht werden.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=50",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 13974,
+          "instrument": 13923,
+          "beschreibung": "Rechtliche Gleichstellung ehrenamtlicher Helfer in Hilfsorganisationen mit der Freiwilligen Feuerwehr (Forderung an den Bund)",
+          "ursachen_ids": [7004],
+          "zitat": "Wir setzen uns auf Bundesebene für die rechtliche Gleichstellung ehrenamtlicher Helfer*innen in Hilfsorganisationen mit den Einsatzkräften der Freiwilligen Feuerwehr und des Technischen Hilfswerk ein.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13975,
+          "instrument": 13912,
+          "beschreibung": "Bezirksämter finanziell und personell in die Lage versetzen, Grünanlagen zu pflegen",
+          "ursachen_ids": [7007],
+          "zitat": "Wir versetzen die Bezirksämter dauerhaft finanziell und personell in die Lage, naturnah zu pflegen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13976,
+          "instrument": 13913,
+          "beschreibung": "Berliner Stadtreinigung übernimmt die Reinigung der Spielplätze und später der Parks",
+          "ursachen_ids": [7007],
+          "zitat": "Ergänzend arbeiten wir daran, dass die Berliner Stadtreinigung (BSR) die Reinigung aller Spielplätze und bis 2030 aller Parks und Grünanlagen übernimmt.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13977,
+          "instrument": 13912,
+          "beschreibung": "Spielplatzsanierungsprogramme verstärken",
+          "ursachen_ids": [7007],
+          "zitat": "Wir schützen diese Orte und verstärken die Spielplatzsanierungsprogramme, damit gute Spielplätze überall in Berlin zum verlässlichen Standard werden.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=38",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13978,
+          "instrument": 13902,
+          "beschreibung": "Finanzierungsmodell der Bezirke reformieren und das Konnexitätsprinzip umsetzen",
+          "ursachen_ids": [7007],
+          "zitat": "Dafür reformieren wir das Finanzierungsmodell der Bezirke, setzen das Konnexitätsprinzip konsequent um und streben ein Budgetierungssystem an, das einer wachsenden Stadt gerecht wird.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=61",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13979,
+          "instrument": 13904,
+          "beschreibung": "Bund soll die Aufgaben finanzieren, die er den Ländern vorgibt (Konnexität, Forderung an den Bund)",
+          "ursachen_ids": [7007],
+          "zitat": "Gemeinsam mit anderen Ländern setzen wir uns dafür ein, dass der Bund seine finanzielle Verantwortung umfassender wahrnimmt. Das Konnexitätsprinzip muss gelten: Wer Aufgaben bestellt, finanziert sie vollständig.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=64",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13980,
+          "instrument": 13931,
+          "beschreibung": "Museumssonntag wieder einführen und kostengünstige oder kostenlose Kulturangebote schaffen",
+          "ursachen_ids": [7008],
+          "zitat": "Damit alle teilhaben können, muss Kultur niedrigschwellig zugänglich sein. Kostengünstige oder kostenlose Angebote wie den Museumssonntag führen wir deshalb wieder ein.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=53",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13981,
+          "instrument": 13935,
+          "beschreibung": "Jugendkulturkarte mit jährlichem Kulturguthaben für junge Erwachsene einführen",
+          "ursachen_ids": [7008],
+          "zitat": "Mit der „Jugendkulturkarte“ führen wir das 50-Euro-Kulturguthaben pro Jahr für alle Berliner*innen zwischen 18 und 23 Jahren […] wieder ein.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=38",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13982,
+          "instrument": 13934,
+          "beschreibung": "Familienpass ausbauen, damit Familien leichter Freizeitangebote nutzen können",
+          "ursachen_ids": [7008],
+          "zitat": "Den Familienpass wollen wir ausbauen und so allen Familien in Berlin den Zugang zu den tausenden von Angeboten, Freizeitaktivitäten und Ferienprogrammen in Berlin erleichtern.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=47",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13983,
+          "instrument": 13936,
+          "beschreibung": "Orte in allen Kiezen schaffen, an denen man ohne Geld auszugeben verweilen kann",
+          "ursachen_ids": [7008],
+          "zitat": "Wir sorgen dafür, dass es in allen Kiezen Orte gibt, an denen sich alle Generationen ohne den Zwang, Geld auszugeben, aufhalten können.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=47",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13984,
+          "instrument": 13937,
+          "beschreibung": "Sportstätten für Vereine gebührenfrei zur Verfügung stellen",
+          "ursachen_ids": [7008],
+          "zitat": "Sportstätten stellen wir Vereinen weiterhin gebührenfrei zur Verfügung.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 13985,
+          "instrument": 13941,
+          "beschreibung": "Erstattung der GEMA-Gebühren für Vereine, Karneval und Kapellen bei bis zu drei Veranstaltungen im Jahr",
+          "ursachen_ids": [7003],
+          "zitat": "Viele kleine Vereine drücken gerade bei Veranstaltungen vor allem die GEMA - Gebühren. Um sie zu entlasten, werden wir Vereinen, dem Karneval und (Schalmeien - )Kapellen für […] öffentliche Auftritte und Veranstaltungen für bis zu drei Veranstaltungen im Jahr die GEMA - Gebühren erstatten.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=5",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13986,
+          "instrument": 13919,
+          "beschreibung": "Förderung von Dorfläden, oft kombiniert mit sozialen Einrichtungen",
+          "ursachen_ids": [7006],
+          "zitat": "Wir unterstützen und investieren in innovative Orte, die Begegnung und Daseinsvorsorge verbinden. Dabei ist ein Schwerpunkt die Förderung von Dorfläden in Kombination mit anderen sozialen Einrichtungen an geeigneten Standorten.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=82",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13987,
+          "instrument": 13903,
+          "beschreibung": "Kommunen erhalten die nötigen Mittel, wenn Bund oder Land ihnen zusätzliche Aufgaben übertragen",
+          "ursachen_ids": [7007],
+          "zitat": "Der Grundsatz „Wer bestellt, bezahlt“ bleibt Leitlinie: Wenn Bund oder Land Kommunen zusätzliche Aufgaben übertragen, müssen sie die dafür die nötigen Mittel bereitstellen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13988,
+          "instrument": 13909,
+          "beschreibung": "Unterstützung der Kommunen bei Entschuldung und Konsolidierung fortsetzen",
+          "ursachen_ids": [7007],
+          "zitat": "Eine Überprüfung der kommunalen Aufgabenverteilung gehört ebenso zur sozialdemokratischen DNA kommunaler Politik wie die Fortsetzung der Unterstützung bei Entschuldung und Konsolidierung.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13989,
+          "instrument": 13911,
+          "beschreibung": "Land unterstützt Kommunen beim Erhalt ihrer Straßen, Gehwege und Infrastruktur",
+          "ursachen_ids": [7007],
+          "zitat": "Bei der Sanierung von Straßen und Gehwegen behalten wir die Alltagssicherheit der Menschen im Blick und unterstützen Kommunen dabei, ihre Infrastruktur verlässlich instand zu halten.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=27",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13990,
+          "instrument": 13934,
+          "beschreibung": "Ermäßigter Eintritt in landeseigene Kultureinrichtungen für Auszubildende und Studierende",
+          "ursachen_ids": [7008],
+          "zitat": "Wir werden Angebote für kulturelle Teilhabe für Auszubildende und Studierende wie einen ermäßigten Eintritt für den Besuch von landeseigenen Einrichtungen einführen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=77",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 13991,
+          "beschreibung": "Zuständigkeiten für Sicherheitskonzepte bei Großveranstaltungen sollen gesetzlich geregelt werden, um Veranstalter rechtssicher zu entlasten.",
+          "ursachen_ids": [7003],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Klare Zuständigkeiten nehmen Veranstaltern Haftungsrisiken und Abstimmung ab, das Land kann sie selbst regeln. Der Schwerpunkt liegt auf Großveranstaltungen; die Kosten der Sicherheit bleiben, Wirkungen sind kaum untersucht.",
+          "zitat": "Zuständigkeiten für Sicherheitskonzepte und Schutzmaßnahmen werden gesetzlich klar geregelt, um Kommunen, Veranstalter und Einsatzkräfte rechtssicher zu entlasten.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=30",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13992,
+          "instrument": 13923,
+          "beschreibung": "Ehrenamtliche Helfende anderer Organisationen sollen bei Freistellungs- und Erstattungsansprüchen den Feuerwehren gleichgestellt werden.",
+          "ursachen_ids": [7004],
+          "zitat": "Unterhalb der Katastrophenschwelle sind ehrenamtliche Helferinnen und Helfer anderer Organisationen im Unterschied zu Angehörigen der Feuerwehren oder des THW nicht entsprechend sozial abgesichert. Nach dem Vorbild anderer Bundesländer sollen sie bei Freistellungs- und Erstattungsansprüchen gleichgestellt werden.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13993,
+          "instrument": 13919,
+          "beschreibung": "Multifunktionshäuser sowie automatisierte und genossenschaftliche Nahversorger sollen die Versorgung vor Ort sichern.",
+          "ursachen_ids": [7006],
+          "zitat": "Multifunktionshäuser sowie automatisierte und genossenschaftliche Nahversorger sichern Versorgung vor Ort.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13994,
+          "instrument": 13902,
+          "beschreibung": "Ein bedarfsgerechter kommunaler Finanzausgleich soll die tatsächlichen Aufgaben der Gemeinden abbilden.",
+          "ursachen_ids": [7007],
+          "zitat": "Die SPD Sachsen-Anhalt fordert einen bedarfsgerechten kommunalen Finanzausgleich (FAG), der die tatsächlichen Aufgaben der Gemeinden abbildet.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=60",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13995,
+          "instrument": 13903,
+          "beschreibung": "Neue Aufgaben sollen Kommunen nur übertragen werden, wenn sie vollständig finanziert sind.",
+          "ursachen_ids": [7007],
+          "zitat": "Neue Aufgaben dürfen Kommunen nur übertragen werden, wenn sie vollständig finanziert sind. Das Prinzip „Wer bestellt, bezahlt“ gilt uneingeschränkt.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=49",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13996,
+          "instrument": 13905,
+          "beschreibung": "Die Bund-Länder-Finanzbeziehungen sollen so neu geordnet werden, dass die kommunale Ebene gestärkt wird.",
+          "ursachen_ids": [7007],
+          "zitat": "Kommunen erhalten bislang einen zu geringen Anteil an den öffentlichen Einnahmen. Die SPD Sachsen-Anhalt setzt sich deshalb für eine Neuordnung der Bund-Länder-Finanzbeziehungen ein, die die kommunale Ebene stärkt.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=60",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13997,
+          "beschreibung": "Ein kommunaler Steuerschwankungsfonds soll Einnahmeeinbrüche in Krisen ausgleichen.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Gleicht Einbrüche der stark schwankenden Gewerbesteuer aus und schützt so den Unterhalt in Krisen. Eine dauerhafte Lücke schließt er nicht, und der Fonds muss erst gefüllt werden; die Wirkung ist kaum untersucht.",
+          "zitat": "Um Einnahmeschwankungen abzufedern, setzt sich die SPD Sachsen-Anhalt für einen kommunalen Steuerschwankungsfonds ein.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=61",
+          "beleg_studie_url": "https://www.iwkoeln.de/studien/martin-beznoska-tobias-hentze-bjoern-kauder-eine-reform-der-gewerbesteuer-fuer-tragfaehige-kommunalfinanzen.html",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13998,
+          "instrument": 13911,
+          "beschreibung": "Ein dauerhaftes kommunales Infrastrukturprogramm soll Investitionen in Schulen, Kitas, Straßen und öffentliche Einrichtungen ermöglichen.",
+          "ursachen_ids": [7007],
+          "zitat": "Darüber hinaus fordern wir ein dauerhaftes kommunales Infrastruktur- und Investitionsprogramm. Es soll unabhängig von akuten Krisen bestehen und Investitionen in Schulen, Kitas, Straßen und öffentliche Einrichtungen ermöglichen.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=61",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 13999,
+          "instrument": 13914,
+          "beschreibung": "Ein lokales Bürgerbudget soll Städten und Gemeinden Mittel für freiwillige Aufgaben bereitstellen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir setzen uns für die Einführung eines lokalen Bürgerbudgets in Höhe von 20,00 Euro ein.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14000,
+          "instrument": 13933,
+          "beschreibung": "Modelle zur Erleichterung von Teilhabe sollen weiterentwickelt werden, etwa mit ermäßigten Eintrittspreisen und sozial ausgewogener Preisgestaltung.",
+          "ursachen_ids": [7008],
+          "zitat": "Modelle zur Erleichterung von Teilhabe werden weiterentwickelt – etwa durch ermäßigte Eintrittspreise, Fahrtkostenzuschüsse und sozial ausgewogene Preisgestaltung für Familien, Seniorinnen und Senioren, Schülerinnen und Schüler sowie Studierende und Auszubildende.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=37",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14001,
+          "beschreibung": "Musikschulen sollen auskömmlich finanziert werden, damit Beiträge stabil bleiben und Zugänge wachsen.",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Geld hält die Beiträge stabil und schafft Plätze. Günstiger als heute wird der Unterricht dadurch nicht, und es geht nur um Musikschulen; die Wirkung auf ärmere Familien ist kaum untersucht.",
+          "zitat": "Musikschulen werden auskömmlich finanziert, um Beiträge stabil zu halten und Zugänge zu erweitern.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=39",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14002,
+          "instrument": 13934,
+          "beschreibung": "Freiwilligendienstleistende sollen bei Ermäßigungen, etwa für Eintritt und Fahrkarten, anerkannt werden.",
+          "ursachen_ids": [7008],
+          "zitat": "So sollen Freiwilligendienste auch bei Ermäßigungen (Eintrittsgelder, Fahrkarten, etc.) anerkannt werden.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=35",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14003,
+          "instrument": 13928,
+          "beschreibung": "Aufwandsentschädigungen für Ehrenämter einheitlich pauschal steuerfrei stellen",
+          "ursachen_ids": [7001],
+          "zitat": "Wenn für Ehrenämter Aufwandsentschädigungen gezahlt werden, sollen sie einheitlich pauschal steuerfrei sein.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=111",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14004,
+          "beschreibung": "Bundesweite Engagementkarte mit Vergünstigungen für Schwimmbad, Kultur und ÖPNV einführen",
+          "ursachen_ids": [7001, 7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Vergünstigungen erkennen Engagement an und senken Freizeitkosten für Engagierte. Menschen mit wenig Geld erreicht das nicht gezielt, und Länder wie Kommunen müssen mitmachen; die Wirkung ist kaum untersucht.",
+          "zitat": "Zusammen mit Ländern und Kommunen wollen wir eine bundesweite Engagementkarte einführen, um den Besuch von Schwimmbädern und Kultureinrichtungen oder die Nutzung des öffentlichen Personennahverkehrs (ÖPNV) zu vergünstigen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=111",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14005,
+          "instrument": 13930,
+          "beschreibung": "Zugänge zum freiwilligen Engagement für Menschen mit wenig Einkommen, Migrationsgeschichte oder Behinderung verbessern",
+          "ursachen_ids": [7001],
+          "zitat": "Wir werden die Zugänge zum freiwilligen Engagement auch für Menschen mit geringem Einkommen, Migrationsgeschichte oder Behinderungen verbessern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=111",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14006,
+          "instrument": 13929,
+          "beschreibung": "Recht auf Freiwilligendienst verankern und Plätze im Bundesfreiwilligendienst ausbauen",
+          "ursachen_ids": [7001],
+          "zitat": "Wir wollen ein Recht auf einen Freiwilligendienst verankern und die Plätze im Bundesfreiwilligendienst entsprechend ausbauen und verlässlich finanzieren.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=111",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14007,
+          "instrument": 13929,
+          "beschreibung": "Bedingungen für Freiwilligendienstleistende verbessern und sozial gestaffelte Unterstützung schaffen",
+          "ursachen_ids": [7001],
+          "zitat": "Dafür wollen wir die Bedingungen für diese Personengruppen verbessern und sozial gestaffelte Unterstützungsmöglichkeiten schaffen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=112",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14008,
+          "beschreibung": "Lösungen für Freiwilligendienstleistende beim ÖPNV-Ticket finden",
+          "ursachen_ids": [7001],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein günstiges Ticket macht Freiwilligendienste etwas attraktiver. Zusätzliche Plätze oder eine längere Bindung entstehen nicht, und die Länder müssen mitzahlen; die Wirkung ist kaum untersucht.",
+          "zitat": "Neben dem Deutschland-Semesterticket wollen wir auch Lösungen für Auszubildende und Freiwilligendienstleistende finden",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=49",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14009,
+          "instrument": 13930,
+          "beschreibung": "Anerkennung ehrenamtlicher Arbeit für jugendliches Engagement mit Förderprogrammen und Vernetzung",
+          "ursachen_ids": [7001],
+          "zitat": "Wir setzen uns für mehr Freiräume und Ressourcen für jugendliches Engagement ein. Dazu gehören Förderprogramme, Vernetzungsangebote und die Anerkennung ehrenamtlicher Arbeit.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=85",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14010,
+          "instrument": 13930,
+          "beschreibung": "Engagementstrukturen für ältere Menschen ausbauen",
+          "ursachen_ids": [7001],
+          "zitat": "Engagementstrukturen für Ältere wollen wir ausbauen, damit sich auch diejenigen einbringen können, die bislang schwerer Zugang finden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=86",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14011,
+          "instrument": 13926,
+          "beschreibung": "Zivilgesellschaftliche Organisationen von überflüssiger Bürokratie entlasten",
+          "ursachen_ids": [7002],
+          "zitat": "Zivilgesellschaftliche Organisationen tragen das gemeinnützige Engagement. Ihre Arbeit wollen wir von überflüssiger Bürokratie entlasten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=112",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14012,
+          "instrument": 13927,
+          "beschreibung": "Katalog gemeinnütziger Zwecke erweitern",
+          "ursachen_ids": [7002],
+          "zitat": "Zudem erweitern wir den Katalog gemeinnütziger Zwecke.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=112",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14013,
+          "instrument": 13927,
+          "beschreibung": "Gesetzlich klarstellen, dass gemeinnützige Zwecke auch durch politische Willensbildung verfolgt werden können",
+          "ursachen_ids": [7002],
+          "zitat": "Wir werden zudem gesetzlich klarstellen, dass gemeinnützige Zwecke auch durch Teilnahme an der politischen und öffentlichen Willensbildung verfolgt werden können",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=112",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14014,
+          "instrument": 13927,
+          "beschreibung": "Digitales Ehrenamt und Open-Source-Software als gemeinnützig anerkennen",
+          "ursachen_ids": [7002],
+          "zitat": "Wir wollen Digitales Ehrenamt und Entwicklung, Betrieb und Pflege von nicht gewinnorientierter Open-Source-Software als gemeinnützig anerkennen und institutionell unterstützen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=112",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14015,
+          "instrument": 13927,
+          "beschreibung": "E-Sport als gemeinnützig anerkennen",
+          "ursachen_ids": [7002],
+          "zitat": "Wir wollen, dass der E-Sport stärkere Beachtung findet und als gemeinnützig anerkannt wird.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=113",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14016,
+          "instrument": 13915,
+          "beschreibung": "Kommunen Altschuldenfonds von Bund und Ländern einrichten",
+          "ursachen_ids": [7007],
+          "zitat": "Um ihnen wieder eine Perspektive zu geben, setzen wir uns für einen von Bund und Ländern finanzierten Altschuldenfonds ein.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=108",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14017,
+          "instrument": 13917,
+          "beschreibung": "Pflichtaufgaben der Kommunen von Bund und Ländern übernehmen und Finanzausstattung erhöhen",
+          "ursachen_ids": [7007],
+          "zitat": "An die Kommunen übertragene Aufgaben wie die Bereitstellung von Rettungsdiensten, die Unterbringung und Integration von Geflüchteten oder beispielsweise die Jugendsozialarbeit müssen vollständig von Bund und Ländern übernommen werden – mit steigenden Kosten für solche Pflichtaufgaben der öffentlichen Daseinsvorsorge muss folglich auch die Finanzausstattung für die Kommunen steigen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=108",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14018,
+          "instrument": 13918,
+          "beschreibung": "Auskömmlichere Finanzierung der Kommunen und den Deutschlandfonds für Investitionen nutzen",
+          "ursachen_ids": [7007],
+          "zitat": "Durch eine auskömmlichere Finanzierung der Kommunen und den Deutschlandfonds geben wir Kommunen endlich die Möglichkeit, diese dringend notwendigen Investitionen zu finanzieren.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=108",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14019,
+          "beschreibung": "Förderprogramme für Kommunen zugunsten der Grundfinanzierung reduzieren",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Freie Grundmittel statt Programme sparen Anträge und helfen finanzschwachen Kommunen. Die Geldmenge steigt nicht automatisch, und der Bund kann Kommunen nur über die Länder erreichen; Wirkungsdaten fehlen noch.",
+          "zitat": "Förderprogramme für die Kommunen werden wir daher zugunsten der Grundfinanzierung der Städte und Gemeinden reduzieren",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=109",
+          "beleg_studie_url": "https://idw-online.de/de/news868090",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14020,
+          "beschreibung": "Kulturpass verstetigen und Ausbau prüfen",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein Guthaben macht Kultur für 18-Jährige zeitweise bezahlbar. Die Nutzung blieb hinter den Erwartungen, nur ein Jahrgang profitiert, und der Bundesrechnungshof sieht keine Zuständigkeit des Bundes für die Finanzierung.",
+          "zitat": "Deshalb werden wir den Kulturpass verstetigen und prüfen, ihn auszubauen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=125",
+          "beleg_studie_url": "https://www.beck-aktuell.de/daily/meldung/detail/brh-kulturpass-jugendliche-verfassungswidrig-weimer-haushalt-regierung",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14021,
+          "beschreibung": "Fairere Bedingungen auf dem Ticketmarkt für Kulturveranstaltungen erreichen",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Wettbewerb im Ticketmarkt kann Gebühren und Preise dämpfen. Es geht vor allem um große Popkonzerte, und EU-Recht setzt Grenzen; die Wirkung auf Menschen mit wenig Geld ist kaum untersucht.",
+          "zitat": "Der zunehmenden Marktkonzentration in der Popkultur wollen wir durch Dialog und Regulierung begegnen, um fairere Bedingungen auf dem Ticketmarkt sowie bei der Verteilung von Streamingeinnahmen zu erreichen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=125",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14022,
+          "instrument": 13913,
+          "beschreibung": "Die Berliner Stadtreinigung soll alle Parks und Spielplätze reinigen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir Bündnisgrüne wollen die Reinigung von Straßen und Grünanlagen deutlich ausweiten und setzen uns dafür ein, dass die Berliner Stadtreinigung (BSR) mit ihren hohen Qualitätsstandards zukünftig alle Parks und Spielplätze reinigt.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=27",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14023,
+          "instrument": 13911,
+          "beschreibung": "Investitionsoffensive, um die Sanierung öffentlicher und sozialer Infrastruktur spürbar auszuweiten.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir werden eine Investitionsoffensive für Berlin starten, um die öffentlichen Investitionen in die Erreichung der Klimaneutralität sowie die Sanierung öffentlicher und sozialer Infrastruktur spürbar auszuweiten.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=122",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14024,
+          "instrument": 13903,
+          "beschreibung": "Konnexitätsgesetz: Wer Aufgaben bestellt, bezahlt auch; Finanzierung der Bezirke wird damit gesichert.",
+          "ursachen_ids": [7007],
+          "zitat": "Um dieses Ziel zu erreichen, werden wir das in der Berliner Verfassung verankerte Konnexitätsgesetz im Rahmen der Finanzierung der Bezirke etablieren.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=245",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14025,
+          "beschreibung": "Nahversorgung wird in neuen Quartieren von Anfang an mitgeplant und umgesetzt.",
+          "ursachen_ids": [7006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Früh eingeplante Flächen erleichtern Läden in Fußnähe. Das hilft nur neuen Quartieren, bestehende Lücken bleiben, und Betreiber lassen sich nicht verpflichten; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir Grüne stellen sicher, dass Kitas, Schulen und ÖPNV, aber auch Grünflächen, Kultur, Sport, Jugendorte, Treffpunkte für Jung und Alt, Nahversorgung und soziale Infrastruktur von Anfang an mitgeplant und umgesetzt werden.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=62",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14026,
+          "instrument": 13940,
+          "beschreibung": "Vereinfachte Genehmigungsverfahren für Clubs, kleine Musikspielstätten und Open-Air-Formate.",
+          "ursachen_ids": [7003],
+          "zitat": "Neben dem von uns eingeführten Schallschutzfonds und der Unterstützung der Arbeit der Clubcommission nutzen wir sämtliche Instrumente, um Clubs, kleine Musikspielstätten und Open-Air-Formate langfristig zu sichern: von einer besseren Absicherung durch planungsrechtliche Vorgaben und Auflagen durch Land und Bezirke über vereinfachte Genehmigungsverfahren […]",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14027,
+          "beschreibung": "Keine Unterstützung für überteuerte Konzerte und Veranstaltungen auf landeseigenen Flächen.",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt bei Veranstaltungen auf Landesflächen einen Anreiz für faire Preise. Betroffen sind nur wenige Großveranstaltungen, die auf andere Flächen ausweichen können; die Wirkung ist kaum untersucht.",
+          "zitat": "Überteuerte Konzerte und Veranstaltungen werden wir auf landeseigenen Flächen genauso wenig unterstützen wie Sportveranstaltungen ohne fair kalkulierte Eintrittskartenkontingente, insbesondere wenn sie geförderte Infrastrukturen nutzen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=68",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14028,
+          "instrument": 13931,
+          "beschreibung": "Kostenfreien Museumssonntag wieder einführen und schrittweise ausweiten.",
+          "ursachen_ids": [7008],
+          "zitat": "Deshalb wollen wir den kostenfreien Museumssonntag wieder einführen und schrittweise ausweiten.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=165",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14029,
+          "instrument": 13935,
+          "beschreibung": "Landesalternative zum vom Bund gestrichenen KulturPass für junge Erwachsene entwickeln.",
+          "ursachen_ids": [7008],
+          "zitat": "Da der Bund den KulturPass für junge Erwachsene gestrichen hat, wollen wir ein alternatives Angebot durch das Land Berlin entwickeln.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=165",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14030,
+          "beschreibung": "Digitales Konnexitätsprinzip: Wer digitale Aufgaben bestellt, zahlt auch dafür.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Schützt Kommunen vor ungedeckten Kosten neuer digitaler Aufgaben. Das ist nur ein kleiner Teil der Belastung, bestehende Lücken beim Unterhalt bleiben; die Wirkung ist kaum untersucht.",
+          "zitat": "Neu eingeführt wird ein „digitales Konnexitätsprinzip“, um sicherzustellen, dass auch bei der Zuweisung digitaler Aufgaben derjenige zahlt, der bestellt.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=249",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14031,
+          "instrument": 13908,
+          "beschreibung": "Kommunen durch mehr direkte Zuweisungen statt komplizierter Förderprogramme finanziell stärken.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir sorgen dafür, dass unsere Kommunen funktionieren, indem wir: die finanzielle Handlungsfähigkeit der Kommunen stärken. Durch mehr direkte Zuweisungen statt komplizierte Förderprogramme.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=104",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14032,
+          "instrument": 13903,
+          "beschreibung": "Konnexität umsetzen: Wer Aufgaben bestellt, muss zwischen Land und Kommunen auch bezahlen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir sorgen dafür, dass unsere Kommunen funktionieren, indem wir: […] eine echte Umsetzung von Konnexität zwischen Land und den Kommunen fördern: Wer bestellt, muss auch bezahlen.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=104",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14033,
+          "instrument": 13936,
+          "beschreibung": "Nachbarschaftstreffs: Veranstaltungen für Menschen unter 25 und über 65 Jahren kostenlos.",
+          "ursachen_ids": [7008],
+          "zitat": "Für ein Mecklenburg-Vorpommern, in dem alle gut leben können, fordern wir: […] in jeder Kommune und jedem Stadtteil ein Ort der Gemeinschaft: Diese Nachbarschaftstreffs bieten Raum für Veranstaltungen, Geselligkeit und gemeinsames Arbeiten. Für Menschen unter 25 und über 65 sind Veranstaltungen kostenlos.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14034,
+          "instrument": 13922,
+          "beschreibung": "Vollständige, unbürokratische Erstattung von Verdienstausfall für Arbeitgeber, deren Beschäftigte während der Arbeitszeit zu Einsätzen ausrücken.",
+          "ursachen_ids": [7004],
+          "zitat": "Zudem fordern wir […] die vollständige und unbürokratische Erstattung von Verdienstausfall für Arbeitgeber, deren Beschäftigte während der Arbeitszeit zu Einsätzen ausrücken.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=48",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14035,
+          "beschreibung": "Landesweite Informationskampagne für Arbeitgeber, damit sie das Ehrenamt in der Feuerwehr unterstützen.",
+          "ursachen_ids": [7004],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann Betriebe für die Lage ihrer Einsatzkräfte gewinnen und ist günstig. Weite Arbeitswege, Ausfallkosten und Schichtarbeit ändert eine Kampagne nicht; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir fordern deshalb eine landesweite Informations- und Sensibilisierungskampagne für Arbeitgeber, um Betriebe zu motivieren, das Ehrenamt aktiv zu unterstützen.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=48",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14036,
+          "instrument": 13919,
+          "beschreibung": "Dorfzentren ermöglichen, die mehrere Angebote, darunter Einkaufen, unter einem Dach bündeln.",
+          "ursachen_ids": [7006],
+          "zitat": "Einkaufen im […] arbeiten an Co-Working-Plätzen, feiern in Veranstaltungsräumen",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14037,
+          "instrument": 13920,
+          "beschreibung": "Ortskerne durch Handel und Dienstleistungen stärken, statt Flächen auf der grünen Wiese zu versiegeln.",
+          "ursachen_ids": [7006],
+          "zitat": "Lebendige Ortskerne sollen durch Handel und Dienstleistungen gestärkt werden, statt neue Flächen auf der grünen Wiese zu versiegeln.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=93",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14038,
+          "instrument": 13902,
+          "beschreibung": "Reform der Kommunalfinanzierung mit Flächenfaktor, kommunaler Grundsicherung und verlässlicher Finanzausstattung; Steuerkraftzahl künftig nach dem Mittel der letzten drei Jahre.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir fordern eine Reform der Kommunalfinanzierung, die einen Flächenfaktor, eine kommunale Grundsicherung und verlässliche Finanzausstattung umfasst, damit Städte und Gemeinden ihre Aufgaben zuverlässig erfüllen können.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=97",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14039,
+          "instrument": 13909,
+          "beschreibung": "Altschuldenfonds einrichten, um strukturell überschuldete Kommunen zu entlasten.",
+          "ursachen_ids": [7007],
+          "zitat": "Zur Entlastung strukturell überschuldeter Kommunen wollen wir einen Altschuldenfonds einrichten.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=97",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14040,
+          "instrument": 13903,
+          "beschreibung": "Konnexitätsprinzip strikt einhalten: Wer Aufgaben an Kommunen überträgt, muss auch die Finanzierung sicherstellen.",
+          "ursachen_ids": [7007],
+          "zitat": "Das Konnexitätsprinzip ist strikt einzuhalten: Wer Aufgaben an die Kommunen überträgt, muss dementsprechend auch die Finanzierung sicherstellen.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=97",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14041,
+          "instrument": 13905,
+          "beschreibung": "Höherer Anteil der Kommunen an der Umsatzsteuer und Reform der Gewerbesteuer zugunsten ostdeutscher Kommunen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir werden die kommunalen Einnahmestrukturen verbessern, indem wir uns für einen höheren Anteil der Kommunen an der Umsatzsteuer einsetzen, einschließlich einer Reform der Gewerbesteuer zugunsten ostdeutscher Kommunen",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=97",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14042,
+          "instrument": 13907,
+          "beschreibung": "Transparente Verfahren für die Kreisumlage einführen und den Landkreisen eine eigene, unabhängige Einnahmebasis schaffen.",
+          "ursachen_ids": [7007],
+          "zitat": "Schließlich wollen wir transparente Verfahren für die Kreisumlage einführen und den Landkreisen eine eigene, unabhängige Einnahmebasis schaffen.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=97",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14043,
+          "instrument": 13931,
+          "beschreibung": "Kostenloser Museumssonntag einmal im Monat, an dem Museen ohne Eintritt besucht werden können.",
+          "ursachen_ids": [7008],
+          "zitat": "Deswegen kämpfen wir für ein Förderprogramm […] genauso wie für die Einführung des kostenlosen Museumssonntags einmal im Monat, an dem man ohne Eintritt Museen besuchen kann.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14044,
+          "instrument": 13935,
+          "beschreibung": "KulturPass 2.0 mit 200 Euro Guthaben für 18-Jährige in Sachsen-Anhalt einführen.",
+          "ursachen_ids": [7008],
+          "zitat": "Wir fordern, dass der KulturPass 2.0 in Sachsen-Anhalt eingeführt wird. Mit diesem sollen 18-jährige Sachsen-Anhalter*innen 200 Euro Guthaben für kulturelle Angebote erhalten.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=71",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14045,
+          "instrument": 13928,
+          "beschreibung": "Übungsleiter- und Ehrenamtspauschalen sowie relevante Einnahmegrenzen im Ehrenamt anpassen.",
+          "ursachen_ids": [7001],
+          "zitat": "Wir passen rechtliche Rahmen, Übungsleiter- und Ehrenamtspauschalen, sowie relevante Einnahmegrenzen an.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14046,
+          "instrument": 13929,
+          "beschreibung": "Auf attraktive, berufsvorbereitende Freiwilligendienste setzen.",
+          "ursachen_ids": [7001],
+          "zitat": "Wir setzen stattdessen auf attraktive und berufsvorbereitende Freiwilligendienste.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14047,
+          "instrument": 13930,
+          "beschreibung": "Engagement der Babyboomer-Generation gezielt fürs Ehrenamt einbinden.",
+          "ursachen_ids": [7001],
+          "zitat": "Um diese Potenziale zu heben, wollen wir neben einer generellen Stärkung des Ehrenamts insbesondere das Engagement der Babyboomer-Generation gezielt einbinden.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14048,
+          "beschreibung": "Digitale Angebote und Plattformen für Ehrenamtliche ausbauen.",
+          "ursachen_ids": [7001],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Plattformen erleichtern es, passende und zeitlich begrenzte Aufgaben zu finden. Leitungsämter und langfristige Bindung verlangen mehr als Vermittlung; die Wirkung ist kaum untersucht.",
+          "zitat": "Digitale Angebote und Plattformen für Ehrenamtliche sollen weiter ausgebaut werden.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=32",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14049,
+          "instrument": 13926,
+          "beschreibung": "Vereine bei Haftungsrisiken und Bürokratie deutlich entlasten.",
+          "ursachen_ids": [7002],
+          "zitat": "Damit sich Ehrenamtliche auf ihr Engagement konzentrieren können, wollen wir Vereine bei Haftungsrisiken und Bürokratie deutlich entlasten.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14050,
+          "instrument": 13926,
+          "beschreibung": "Dokumentations- und Aufbewahrungspflichten im Ehrenamt reduzieren.",
+          "ursachen_ids": [7002],
+          "zitat": "Insbesondere schlagen wir eine Reduzierung von Dokumentations- und Aufbewahrungspflichten vor.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14051,
+          "beschreibung": "Steuer- und registerrechtliche Abläufe rund ums Ehrenamt zunehmend digitalisieren.",
+          "ursachen_ids": [7002],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Digitale Wege zu Finanzamt und Vereinsregister sparen Zeit bei wiederkehrenden Pflichten. Die Pflichten bleiben bestehen, und Länder und Register müssen umstellen; gemessene Wirkungen gibt es kaum.",
+          "zitat": "Zudem streben wir eine zunehmende Digitalisierung der das Ehrenamt umgebenden steuer- und registerrechtlichen Abläufe an.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=32",
+          "beleg_studie_url": "https://www.schwaebische.de/regional/baden-wuerttemberg/vereine-hoffen-auf-weniger-buerokratie-229460",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14052,
+          "beschreibung": "Zentraler Vereinslotse führt durch alle Auflagen, Register- und Berichtspflichten.",
+          "ursachen_ids": [7002],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eine zentrale Anlaufstelle spart Suchaufwand und wird von Vereinen gewünscht. Die Pflichten selbst werden nicht weniger; die Wirkung ist kaum untersucht.",
+          "zitat": "Ein zentraler Vereinslotse führt übersichtlich durch alle Auflagen, Register- und Berichtspflichten.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=32",
+          "beleg_studie_url": "https://www.schwaebische.de/regional/baden-wuerttemberg/vereine-hoffen-auf-weniger-buerokratie-229460",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14053,
+          "beschreibung": "Einheitliche, digitale Genehmigungsstandards mit Fristen für Außengastronomie, Schankvorgärten und temporäre Nutzungen.",
+          "ursachen_ids": [7003],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Einheitliche digitale Verfahren mit Fristen erleichtern auch zeitlich begrenzte Nutzungen. Im Kern geht es um Gastronomie und Handel, Vereinsfeste profitieren nur am Rand; die Wirkung ist kaum untersucht.",
+          "zitat": "Für Außengastronomie, Schankvorgärten, Warenauslagen und temporäre Nutzungen schaffen wir berlinweit einheitliche, digitale und rechtssichere Genehmigungsstandards mit verbindlichen Fristen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=28",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14054,
+          "instrument": 13924,
+          "beschreibung": "Mehr hauptamtliche Fachkräfte und Stellen im technischen Feuerwehrdienst.",
+          "ursachen_ids": [7004],
+          "zitat": "Wir brauchen mehr Fachkräfte bei der Feuerwehr und werden uns für einen deutlichen Stellenzuwachs im technischen Feuerwehrdienst einsetzen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14055,
+          "beschreibung": "Ehrenamtsstrategie für bessere Vereinbarkeit von Beruf und freiwilligem Katastrophenschutzdienst verbessern.",
+          "ursachen_ids": [7004],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Nimmt die Vereinbarkeit mit dem Beruf in den Blick, den häufigsten Grund für fehlende Verfügbarkeit. Eine Strategie allein ändert noch keine Ansprüche oder Arbeitswege; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir verbessern die Ehrenamtsstrategie des Senats für bessere Vereinbarkeit von Beruf und freiwilligem Katastrophenschutzdienst.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=75",
+          "beleg_studie_url": "https://cris.fau.de/publications/350627147",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14056,
+          "beschreibung": "Größenbegrenzung für großflächigen Einzelhandel auf Bundesebene deutlich anheben.",
+          "ursachen_ids": [7006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Größere Märkte lassen sich leichter ansiedeln, was Orte mit Interesse des Handels stützt. Zugleich fördert es den Trend zu weniger, größeren Läden; eine britische Studie zeigt, dass Größenregeln anders wirken können als gedacht.",
+          "zitat": "Für die Neugestaltung moderner Einzelhandelsstandorte ist es außerdem notwendig, die Quadratmetergrenzen für großflächigen Einzelhandel in der Baunutzungsverordnung auf Bundesebene deutlich anzuheben.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=28",
+          "beleg_studie_url": "https://econpapers.repec.org/RePEc:nbr:nberwo:19797",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14057,
+          "instrument": 13912,
+          "beschreibung": "Mittel für die Pflege von Parks, Straßen und Plätzen im Landeshaushalt und in den Bezirken erhöhen.",
+          "ursachen_ids": [7007],
+          "zitat": "Im Haushalt des Landes Berlin, aber auch in allen Bezirken sollen die Mittel für die Pflege von Parks, Straßen und Plätzen erhöht werden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14058,
+          "beschreibung": "Grund- und Gewerbesteuer langfristig durch einen kommunalen Zuschlag mit eigenem Hebesatzrecht und höheren Umsatzsteueranteil ersetzen.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Zuschläge und Umsatzsteueranteil schwanken weniger als die Gewerbesteuer. Insgesamt wäre der Tausch nach IW-Rechnung aufkommensneutral, einzelne Städte verlören; das Land ist auf Bundesgesetze angewiesen.",
+          "zitat": "Langfristig wollen wir die Grund- und Gewerbesteuer abschaffen und durch einen kommunalen Zuschlag mit eigenem Hebesatzrecht auf die Körperschaftsteuer und auf die Einkommensteuer sowie ggf. einen höheren Anteil der Kommunen an der Umsatzsteuer ersetzen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=50",
+          "beleg_studie_url": "https://www.iwkoeln.de/studien/martin-beznoska-tobias-hentze-bjoern-kauder-eine-reform-der-gewerbesteuer-fuer-tragfaehige-kommunalfinanzen.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14059,
+          "instrument": 13934,
+          "beschreibung": "Jahreskarte für möglichst viele Berliner Museen und günstiger Museumszugang.",
+          "ursachen_ids": [7008],
+          "zitat": "Insbesondere für Berlinerinnen und Berliner, aber auch für EU-Bürgerinnen und EU-Bürger wollen wir dauerhaft einen günstigen Zugang zu Museen ermöglichen. Dazu gehört neben den bereits bestehenden Ermäßigungen für bestimmte Besuchergruppen und zusätzlich zu bestehenden Angeboten für Touristinnen und Touristen eine Jahreskarte für möglichst viele Berliner Museen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=103",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14060,
+          "instrument": 13922,
+          "beschreibung": "Landesweit einheitliche Regeln für Freistellung, Lohnfortzahlung und Entschädigung von Einsatzkräften schaffen.",
+          "ursachen_ids": [7004],
+          "zitat": "Wir Freie Demokraten werden: […] landesweit einheitliche Regeln für Freistellung, Lohnfortzahlung und Entschädigung schaffen – für anerkannte Hilfsorganisationen ebenso wie für Feuerwehr/THW, auch außerhalb formaler Katastrophenlagen.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=128",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14061,
+          "instrument": 13903,
+          "beschreibung": "Konzentration auf Kernaufgaben: keine zusätzlichen Aufgaben an die Kommunen übertragen, bestehende Aufgaben kritisch hinterfragen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir Freie Demokraten werden keine zusätzlichen Aufgaben an die Kommunen übertragen, sondern bestehende Aufgaben kritisch hinterfragen.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14062,
+          "instrument": 13902,
+          "beschreibung": "Konnexität strikt einhalten und den kommunalen Finanzausgleich transparenter und aufgabengerechter machen.",
+          "ursachen_ids": [7007],
+          "zitat": "Die Konnexität, also die Verantwortung des Auftraggebers für die Finanzierung, muss strikt eingehalten werden. Wir entflechten die Finanzströme zwischen Land und Kommunen und richten den kommunalen Finanzausgleich transparenter, einfacher und stärker an den tatsächlichen Aufgaben und Belastungen aus.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=77",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14063,
+          "instrument": 13908,
+          "beschreibung": "Kommunen über den Finanzausgleich statt über kleinteilige Förderprogramme mit Investitionsmitteln ausstatten.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir Freie Demokraten werden: […] Kommunen stärker entlasten, indem Investitionsmittel über den kommunalen Finanzausgleich ohne kleinteilige Förderprogramme ausgereicht werden.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=66",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14064,
+          "beschreibung": "Mindestumfang freiwilliger kommunaler Leistungen wie Spielplätze im Finanzausgleichsgesetz festschreiben.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Schützt Spielplätze, Kultur und Vereine auch bei Sparzwang vor Kürzungen. Ohne zusätzliche Mittel fehlt das Geld an anderer Stelle, und die Abgrenzung ist schwierig; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir Freie Demokraten werden: […] einen Mindestumfang an freiwilligen Leistungen der Kommune im Finanzausgleichsgesetz festschreiben, damit Vereine, Kultur, Sport und Spielplätze auch in schwierigen Zeiten gesichert sind.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=79",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14065,
+          "beschreibung": "Präventive Kommunalaufsicht, die schon vor finanziellen Notlagen beratend unterstützt.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Frühe Beratung kann Haushaltskrisen in einzelnen Kommunen abmildern. Mehr Geld für den Unterhalt entsteht dadurch nicht; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir Freie Demokraten werden: […] eine präventive Kommunalaufsicht einfordern, die nicht erst bei finanziellen Notlagen aktiv wird, sondern beratend unterstützt und Auswege aufzeigt.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=79",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14066,
+          "instrument": 13905,
+          "beschreibung": "Kommunen stärker an Einkommen- und Umsatzsteuer beteiligen; Gewerbesteuer als kommunale Einnahmequelle sichern.",
+          "ursachen_ids": [7007],
+          "zitat": "Gleichzeitig setzen wir uns dafür ein, die Einnahmebasis der Kommunen strukturell zu stärken. Kommunen müssen stärker an der Einkommensteuer und Umsatzsteuer beteiligt werden, zugleich muss die Gewerbesteuer als zentrale kommunale Einnahmequelle gesichert und weiterentwickelt werden.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14067,
+          "instrument": 13903,
+          "beschreibung": "Echte Konnexität: Kommunen bei übertragenen Aufgaben die tatsächlichen Kosten über eine Spitzabrechnung ausgleichen.",
+          "ursachen_ids": [7007],
+          "zitat": "Außerdem fordern wir echte Konnexität in Form einer Spitzabrechnung für kommunale Leistungen.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14068,
+          "beschreibung": "Einwohnerzahlen für Finanzzuweisungen stärker an den Melderegistern ausrichten.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kommunen, deren Einwohnerzahl zu niedrig angesetzt ist, bekämen mehr Geld. Andere verlieren entsprechend, die Gesamtsumme bleibt gleich; Melderegister sind zudem teils ungenau, die Wirkung ist kaum untersucht.",
+          "zitat": "Darüber hinaus setzen wir uns dafür ein, dass die für Finanzzuweisungen und kommunale Lastenverteilung maßgeblichen Einwohnerzahlen künftig stärker an den Melderegistern ausgerichtet werden.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=50",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14069,
+          "instrument": 13908,
+          "beschreibung": "Fördermittel für Kommunen möglichst in pauschalierte investive Zuweisungen überführen.",
+          "ursachen_ids": [7007],
+          "zitat": "Fördermittel sollen, wo immer möglich, ganz oder teilweise in pauschalierte investive Zuweisungen überführt werden, insbesondere in die Investitionspauschale.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14070,
+          "instrument": 13916,
+          "beschreibung": "Konnexitätsprinzip strikt einhalten: wer eine Aufgabe bestellt, zahlt auch dafür.",
+          "ursachen_ids": [7007],
+          "zitat": "Das Konnexitätsprinzip wird im Artikel 104a des Grundgesetzes geregelt. […] Wir fordern die strikte Einhaltung des verfassungsrechtlich geregelten Prinzips.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=56",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14071,
+          "beschreibung": "Grundsteuer abschaffen und die Kommunen über einen Zuschlag auf Einkommen- und Körperschaftsteuer entschädigen.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bei voller Entschädigung haben Kommunen nicht mehr Geld als vorher. Dafür entfiele eine stetige eigene Einnahme zugunsten einer, die stärker mit der Konjunktur schwankt; die Umstellung ist aufwendig und kaum untersucht.",
+          "zitat": "Deshalb wird sie gänzlich abgeschafft. Die Kommunen werden durch einen Zuschlag auf die Einkommensteuer […] vollumfänglich entschädigt.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=59",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14072,
+          "instrument": 13924,
+          "beschreibung": "Erhöhung des Personals bei Polizei, Justiz und Feuerwehr sowie ausreichende Ausbildung des Nachwuchses.",
+          "ursachen_ids": [7004],
+          "zitat": "Die Erhöhung des Personals bei der Polizei, der Justiz und der Feuerwehr und die Sicherstellung einer ausreichenden Ausbildung des Nachwuchses.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14073,
+          "instrument": 13911,
+          "beschreibung": "Investitionsrückstand bei Schulen, Verkehr, Verwaltung und öffentlicher Infrastruktur schrittweise abbauen.",
+          "ursachen_ids": [7007],
+          "zitat": "35 Mrd. Euro Investitionsrückstand bei Schulen, Verkehr, Verwaltung und öffentlicher Infrastruktur müssen gezielt und Schritt für Schritt abgebaut werden.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=47",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14074,
+          "instrument": 13907,
+          "beschreibung": "Bezirke mit eigenen Einnahmequellen und eigenem Klagerecht stärken.",
+          "ursachen_ids": [7007],
+          "zitat": "Darüber hinaus setzten wir uns für eine Stärkung der Rechtsstellung der Bezirke etwa durch eigene Einnahmequellen und ein eigenes Klagerecht ein.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14075,
+          "instrument": 13938,
+          "beschreibung": "Bezuschusste Angebote der Familienerholung für Familien mit geringem Einkommen sichern.",
+          "ursachen_ids": [7008],
+          "zitat": "Für Familien mit geringem Einkommen sichern wir die bezuschussten Angebote der Familienerholung.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=59",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14076,
+          "instrument": 13923,
+          "beschreibung": "Ehrenamtliche Einsatzkräfte der Hilfsorganisationen bei Freistellung, Ersatzleistungen und sozialer Absicherung weitgehend der Feuerwehr gleichstellen.",
+          "ursachen_ids": [7004],
+          "zitat": "Wir streben die Helfergleichstellung an. Ehrenamtliche Einsatzkräfte von Hilfsorganisationen sollen bei Freistellung, Ersatzleistungen und sozialer Absicherung der Feuerwehr weitgehend gleichgestellt werden.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14077,
+          "instrument": 13925,
+          "beschreibung": "Förderung des Führerscheinerwerbs für Feuerwehrkameraden zu Einsatzzwecken.",
+          "ursachen_ids": [7004],
+          "zitat": "Wir fördern den Führerscheinerwerb durch Kameraden der Feuerwehr für Einsatzzwecke",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14078,
+          "instrument": 13908,
+          "beschreibung": "Kommunen erhalten Finanzmittel vorrangig über den allgemeinen kommunalen Finanzausgleich, u. a. die Infrastrukturpauschale.",
+          "ursachen_ids": [7007],
+          "zitat": "Deshalb stellen wir Finanzmittel vorrangig über den allgemeinen kommunalen Finanzausgleich, insbesondere die Infrastrukturpauschale, bereit.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=57",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14079,
+          "instrument": 13903,
+          "beschreibung": "Konnexitätsprinzip: Kommunen werden die Kosten neuer Pflichten oder Standards vollständig ausgeglichen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wer Aufgaben bestellt, muss sie auch bezahlen. Das ist das Konnexitätsprinzip, und wir nehmen es ernst. Überträgt das Land oder der Bund den Kommunen neue Pflichten oder höhere Standards, gleicht es die entstehenden Kosten vollständig aus.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=57",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14080,
+          "instrument": 13922,
+          "beschreibung": "Anspruch auf Freistellung und Kostenerstattung für Feuerwehr-Einsätze einheitlich regeln, Anreize für Arbeitgeber schaffen.",
+          "ursachen_ids": [7004],
+          "zitat": "Dazu zählt neben einer Erhöhung der Entschädigungen der Feuerwehrleute auch ein entsprechender Anreiz für die Arbeitgeber, die bei einem Einsatz mitunter für Stunden auf diese Mitarbeiter verzichten müssen. Der Anspruch auf Freistellung und Kostenerstattung muss für alle Helfer im Brand- und Katastrophenschutz einheitlich geregelt werden!",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=113",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14081,
+          "instrument": 13925,
+          "beschreibung": "Erwerb des Feuerwehrführerscheins für Mitglieder kommunaler Feuerwehren aus Landesmitteln fördern.",
+          "ursachen_ids": [7004],
+          "zitat": "Darüber hinaus fördern wir den Erwerb von Fahrerlaubnissen ab 7,5 t für Mitglieder der kommunalen Feuerwehren aus Landesmitteln.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=114",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14082,
+          "instrument": 13919,
+          "beschreibung": "Sonderprogramme für Nahversorgung, Dorfläden und Seniorenangebote im ländlichen Raum auflegen.",
+          "ursachen_ids": [7006],
+          "zitat": "Sonderprogramme für den Aufbau von Nahversorgung, Dorfläden und Seniorenangeboten im ländlichen Raum werden aufgesetzt.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=192",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14083,
+          "instrument": 13901,
+          "beschreibung": "Gemeindehäuser und Kindergärten durch bedarfsgerechte Landesmittel und einen echten Finanzausgleich sanierbar halten.",
+          "ursachen_ids": [7007],
+          "zitat": "Jedes Gemeindehaus und jeder Kindergarten muss sanierbar sein – das garantieren wir durch bedarfsgerechte Mittel des Landes und einen echten Finanzausgleich.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=189",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14084,
+          "instrument": 13901,
+          "beschreibung": "Verbindliche Mindestfinanzausstattung für jede Kommune und Sonderprogramm zum Abbau alter Kassenkredite.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir fordern deshalb eine verbindliche Mindestfinanzausstattung für jede Kommune sowie ein Sonderprogramm zum Abbau alter Kassenkredite.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=189",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14085,
+          "instrument": 13907,
+          "beschreibung": "Landkreise sollen wieder über eigene Steuern verfügen.",
+          "ursachen_ids": [7007],
+          "zitat": "Die Landkreise sollen wieder über eigene Steuern verfügen",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=189",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14086,
+          "instrument": 13904,
+          "beschreibung": "Bund soll die Kosten übertragener Aufgaben tragen (Konnexität).",
+          "ursachen_ids": [7007],
+          "zitat": "Das Ende der Entmündigung heißt für uns: Wenn Berlin neue Aufgaben verteilt, muss es auch die Kosten dafür tragen.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=190",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14087,
+          "instrument": 13902,
+          "beschreibung": "Kommunalen Finanzausgleich neu gewichten, damit jede Kommune ihre Pflichtaufgaben erfüllen kann.",
+          "ursachen_ids": [7007],
+          "zitat": "Gleichzeitig werden wir den kommunalen Finanzausgleich neu gewichten, damit jede Kommune – ob Dorf oder Stadt – ihre Pflichtaufgaben erfüllen kann.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=192",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14088,
+          "instrument": 13901,
+          "beschreibung": "Finanzausgleichsgesetz reformieren: Finanzausgleichsmasse anheben und automatischen Konnexitätsausgleich verankern.",
+          "ursachen_ids": [7007],
+          "zitat": "Die Finanzausgleichsmasse wird über das geltende Mindestniveau hinaus angehoben und stärker als bisher über allgemeine Schlüsselzuweisungen statt über kleinteilige Fördertöpfe verteilt. Dabei verankern wir einen automatischen Konnexitätsausgleich, der neue oder erweiterte Aufgaben der Kommunen vollständig und dauerhaft kompensiert.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=232",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14089,
+          "instrument": 13932,
+          "beschreibung": "Kostenfreier Zugang zu Burgen, Schlössern und Museen für Familien mit mindestens einem Kind.",
+          "ursachen_ids": [7008],
+          "zitat": "Wir werden im Rahmen der #deutschdenken-Imagekampagne mit dem Stolz-Pass den Familien kostenlosen Zugang zu bedeutsamen Kulturstätten schaffen. Alle in Sachsen-Anhalt lebenden Familien mit mindestens einem Kind sollen Burgen, Schlösser, Museen kostenfrei besuchen können.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14090,
+          "beschreibung": "Landesprogramm: kostenfreie sportliche Betätigung im Verein für jedes Kind bis 18 Jahre.",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Nimmt Familien die Vereinsbeiträge dauerhaft ab. Befristete Gutscheine in Sachsen erhöhten die Mitgliedschaft nicht messbar, viele Kinder waren schon Mitglied; die Kosten fallen jedes Jahr an.",
+          "zitat": "Um dieser negativen Tendenz entgegenzuwirken, gleichzeitig die Familien finanziell zu entlasten und dem Vereinssport Nachwuchs zu verschaffen, werden wir im Rahmen eines Landesprogramms jedem Kind bis zur Vollendung des 18. Lebensjahres die Möglichkeit bieten, sich in einem Verein seiner Wahl kostenfrei sportlich zu betätigen.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=19",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.819299.de/s_12833.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14091,
+          "instrument": 13927,
+          "beschreibung": "Reform des Gemeinnützigkeitsrechts mit klar benannten Zwecken; politische Mitwirkung ausdrücklich möglich.",
+          "ursachen_ids": [7002],
+          "zitat": "Wir brauchen eine Reform des Gemeinnützigkeitsrechts mit einer Klarstellung der als gemeinnützig anerkannten Zwecke",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14092,
+          "beschreibung": "Leerstehendes Gewerbe in kommunale oder genossenschaftliche Hand überführen und zu Sorgezentren mit Nahversorgung umgestalten.",
+          "ursachen_ids": [7006],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Schafft Räume für Nahversorgung im Wohnumfeld, unabhängig von großen Ketten. Ankauf und Betrieb sind teuer, zuständig sind vor allem Kommunen, und die Finanzierung ist offen; Erfahrungen sind kaum untersucht.",
+          "zitat": "Um die Nahversorgung im Wohnumfeld zu sichern, wollen wir leerstehendes Gewerbe […] in kommunale oder genossenschaftliche Hand überführen und zu Sorgezentren umgestalten",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=45",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14093,
+          "instrument": 13921,
+          "beschreibung": "Infrastrukturgarantie: Bus, Bäcker, Geldabheben und Arztpraxen müssen in jedem Ort vorhanden sein.",
+          "ursachen_ids": [7006],
+          "zitat": "Hierfür brauchen wir eine Infrastrukturgarantie: Bus, Bäcker, eine Möglichkeit zum Geldabheben, Arztpraxen und Begegnungsorte müssen in jedem Ort vorhanden sein",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14094,
+          "instrument": 13915,
+          "beschreibung": "Bundesweites Kommunalentschuldungspaket; Kommunen von Haushaltssicherung und Konsolidierung befreien.",
+          "ursachen_ids": [7007],
+          "zitat": "Es braucht ein bundesweites Kommunalentschuldungspaket",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14095,
+          "instrument": 13917,
+          "beschreibung": "Kommunale Haushalte von Sozialleistungen entlasten, die der Bund voll tragen soll.",
+          "ursachen_ids": [7007],
+          "zitat": "Die kommunalen Haushalte müssen von den Sozialleistungen entlastet werden",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14096,
+          "instrument": 13915,
+          "beschreibung": "Gemeindefinanzreform mit voller Anrechnung der Finanzkraft im Länderfinanzausgleich und Altschuldenfonds.",
+          "ursachen_ids": [7007],
+          "zitat": "Um die Kommunen zu unterstützen, brauchen wir eine Gemeindefinanzreform, die 100-prozentige Anrechnung der kommunalen Finanzkraft im Länderfinanzausgleich und einen Altschuldenfonds für überschuldete Kommunen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14097,
+          "beschreibung": "Gewerbesteuerumlage der Gemeinden abschaffen, damit Städte und Gemeinden finanziell entlastet werden.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kommunen behalten mehr von ihrer Gewerbesteuer. Vor allem steuerstarke Orte profitieren, finanzschwache wenig; Bund und Länder verlieren Einnahmen und müssten zustimmen, die Wirkung ist kaum untersucht.",
+          "zitat": "Die Gewerbesteuerumlage wird abgeschafft, was Städte und Gemeinden finanziell entlastet",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=12",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14098,
+          "beschreibung": "Bundesprogramme für Kommunen verstetigen und Hürden abbauen, auch ohne kommunale Eigenanteile.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verlässliche Programme ohne Eigenanteil sind auch für finanzschwache Kommunen nutzbar. Es bleibt zweckgebundenes Geld mit Antragsaufwand, der laufende Unterhalt ist nicht gedeckt; Wirkungsdaten fehlen weitgehend.",
+          "zitat": "Wir wollen Bundesprogramme für Kommunen verstetigen und bürokratische Hürden abbauen!",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=44",
+          "beleg_studie_url": "https://idw-online.de/de/news868090",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14099,
+          "instrument": 13920,
+          "beschreibung": "Keine neuen Shoppingcenter genehmigen, um Kleingewerbe und Nahversorgung zu schützen.",
+          "ursachen_ids": [7006],
+          "zitat": "Da Berlin schon jetzt ein Überangebot an Shopping-Centern aufweist, die zu einer Verdrängung von Kleingewerbe führen, schlagen wir vor, dass keine solchen neu genehmigt werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14100,
+          "beschreibung": "Eigene Landesbestände für die Nahversorgung im täglichen Bedarf nutzen.",
+          "ursachen_ids": [7006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eigene Gebäude können Läden zu tragbaren Mieten Platz bieten, das Land entscheidet selbst. Es wirkt nur dort, wo passende Flächen frei sind, und Betreiber müssen sich finden; die Wirkung ist kaum untersucht.",
+          "zitat": "Wo immer möglich, sollen eigene Bestände für eine gute Nahversorgung für den täglichen Bedarf und soziale Angebote genutzt werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=15",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14101,
+          "instrument": 13940,
+          "beschreibung": "Nutzung öffentlicher Räume für unkommerzielle Freiluftveranstaltungen deutlich erleichtern.",
+          "ursachen_ids": [7003],
+          "zitat": "Die Nutzung öffentlicher Räume für unkommerzielle Freiluftveranstaltungen werden wir deutlich erleichtern.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=237",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14102,
+          "instrument": 13924,
+          "beschreibung": "Berufsfeuerwehr so aufstellen, dass vorgegebene Zeitrahmen und Personalstärken eingehalten werden.",
+          "ursachen_ids": [7004],
+          "zitat": "Die Berufsfeuerwehr muss so aufgestellt werden, dass die vorgegebenen Zeitrahmen und Personalstärken im Rettungsdienst und im Brandschutz eingehalten werden können.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=297",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14103,
+          "instrument": 13902,
+          "beschreibung": "Bezirksfinanzierung neu ordnen: Globalsumme bedarfsgerecht und transparent ermitteln.",
+          "ursachen_ids": [7007],
+          "zitat": "In einem neuen Bezirksfinanzierungssystem muss die in der Verfassung vorgesehene Globalsumme bedarfsgerecht und auf transparente Weise ermittelt werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=263",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14104,
+          "instrument": 13903,
+          "beschreibung": "Konnexität für alle Bereiche: Wer Aufgaben bestellt, bezahlt auch.",
+          "ursachen_ids": [7007],
+          "zitat": "Dabei muss «Konnexität» für alle Bereiche gelten: Wer bestellt, bezahlt.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=238",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14105,
+          "instrument": 13911,
+          "beschreibung": "Bezirken einen größeren Anteil aus dem Sondervermögen des Bundes geben.",
+          "ursachen_ids": [7007],
+          "zitat": "Die Bezirke erhalten von uns einen größeren Anteil aus dem Sondervermögen des Bundes.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=77",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14106,
+          "instrument": 13935,
+          "beschreibung": "Dauerhafter Landes-KulturPass für junge Menschen mit jährlichem Guthaben.",
+          "ursachen_ids": [7008],
+          "zitat": "Wir setzen uns für die dauerhafte Einführung des Landes-KulturPasses für junge Menschen von 16 bis 21 Jahren ein; das Guthaben soll 100 Euro pro Person und Jahr betragen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=239",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14107,
+          "beschreibung": "Verbindliches günstiges Ticket in allen öffentlichen Kulturinstitutionen einführen.",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein einheitlich niedriger Preis in allen öffentlichen Häusern macht Kultur für viele bezahlbar. Einnahmeausfälle müssen dauerhaft ersetzt werden; ob niedrige Preise mehr Ärmere erreichen, ist umstritten.",
+          "zitat": "Wir wollen ein verbindliches 3-Euro-Ticket in allen öffentlichen Kulturinstitutionen einführen – online erhältlich.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=239",
+          "beleg_studie_url": "https://www.colleendilen.com/?p=9226",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14108,
+          "instrument": 13932,
+          "beschreibung": "Eintritt in die Berliner Bäder für Kinder und Jugendliche unter 18 Jahren kostenlos.",
+          "ursachen_ids": [7008],
+          "zitat": "Der Eintritt in die Berliner Bäder wird für alle Kinder und Schüler*innen unter 18 Jahren kostenlos.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=318",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14109,
+          "instrument": 13939,
+          "beschreibung": "Deutschland-Sozialticket für Menschen mit geringem Einkommen einführen, damit Ausflüge möglich sind.",
+          "ursachen_ids": [7008],
+          "zitat": "Wir werden für Berlin ein Deutschland-Sozialticket einführen, damit sich auch Berliner*innen mit geringem Einkommen den Ausflug nach Brandenburg oder die Ostsee und den Familienbesuch leisten können.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=57",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14110,
+          "beschreibung": "Berlinpass-Antrag über die Bürgerämter wieder ermöglichen.",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein Antrag vor Ort erleichtert Menschen ohne digitalen Zugang den Weg zu Ermäßigungen. Die Vergünstigungen selbst werden nicht größer, und die Bürgerämter haben mehr Aufwand; die Wirkung ist kaum untersucht.",
+          "zitat": "Der Senat wird aufgefordert, neben der Schaffung einer digitalen Option zum Erwerb des Berechtigungsnachweises das alte Verfahren für die Beantragung des Berlinpasses über die Bürgerämter wieder einzuführen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=116",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14111,
+          "instrument": 13906,
+          "beschreibung": "Kommunale Finanzausstattung stärken; Gewerbesteuer zu einer konjunkturunabhängigeren Gemeindewirtschaftssteuer weiterentwickeln.",
+          "ursachen_ids": [7007],
+          "zitat": "Die kommunale Finanzausstattung stärken und stabilisieren und uns auf Bundesebene für eine Weiterentwicklung der Gewerbesteuer hin zu einer konjunkturunabhängigeren Gemeindewirtschaftssteuer einsetzen.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14112,
+          "instrument": 13904,
+          "beschreibung": "Mehrkosten und Steuerausfälle der Kommunen durch Bundesgesetze vollständig ausgleichen (Konnexität).",
+          "ursachen_ids": [7007],
+          "zitat": "Dass Steuerausfälle oder Mehrkosten des Landes und seiner Kommunen durch Bundesgesetze auch durch die Bundesebene vollständig ausgeglichen werden (Konnexitätsprinzip).",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14113,
+          "instrument": 13909,
+          "beschreibung": "Kommunen bei Projektbürokratie und Altschulden entlasten.",
+          "ursachen_ids": [7007],
+          "zitat": "Kommunen bei Projektbürokratie und Altschulden entlasten.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14114,
+          "instrument": 13901,
+          "beschreibung": "Pauschale Zuweisungen an Kommunen erhöhen, etwa Infrastrukturpauschale und Regionalbudgets.",
+          "ursachen_ids": [7007],
+          "zitat": "Eine Erhöhung der pauschalen Zuweisungen an Kommunen, z. B. der Infrastrukturpauschale oder der Regionalbudgets.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14115,
+          "beschreibung": "Kinderkarte von 50 Euro monatlich für alle Kinder bis 18 Jahre für Sport, Kultur und Bildung.",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "600 Euro im Jahr machen Sport und Kultur für Kinder spürbar bezahlbarer. Sportgutscheine in Sachsen änderten die Teilnahme aber nicht messbar; für alle Kinder ist der Betrag sehr teuer, die Finanzierung offen.",
+          "zitat": "Eine Kinderkarte von 50 Euro monatlich für alle Kinder bis 18 Jahre, um Sport, Kultur und Bildung zu ermöglichen.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=11",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.819299.de/s_12833.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14116,
+          "beschreibung": "Möglichkeiten für eigenwirtschaftliche Tätigkeiten von Kommunen verbessern.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eigene wirtschaftliche Tätigkeit kann Kommunen zusätzliche Einnahmen bringen, das Land regelt den Rahmen selbst. Erträge sind unsicher und mit Risiken verbunden; die Wirkung auf den Unterhalt ist kaum untersucht.",
+          "zitat": "Die Möglichkeiten für eigenwirtschaftliche Tätigkeiten und Beteiligungsmöglichkeiten von Kommunen verbessern.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=25",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14117,
+          "instrument": 13922,
+          "beschreibung": "Verlässliche Arbeitgeberfreistellung für ehrenamtliche Einsatzkräfte, voller Lohnersatz bei Einsätzen und unbürokratische Kostenerstattung.",
+          "ursachen_ids": [7004],
+          "zitat": "Wir garantieren verlässliche Arbeitgeberfreistellung für ehrenamtliche Kamerad:innen, vollen Lohnersatz bei Einsätzen – auch für Selbstständige – und unbürokratische Kostenerstattung.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=132",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14118,
+          "instrument": 13901,
+          "beschreibung": "Aufgabengerechte Finanzausstattung der Kommunen durch Bund und Land, damit Pflicht- und übertragene Aufgaben finanziert werden können.",
+          "ursachen_ids": [7007],
+          "zitat": "Dafür braucht es: eine aufgabengerechte Finanzausstattung der Kommunen durch Bund und Land, damit Pflicht- und übertragene Aufgaben zuverlässig finanziert werden können.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14119,
+          "instrument": 13905,
+          "beschreibung": "Echte Umverteilung zugunsten der Städte und Gemeinden.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir setzen uns ein für: eine echte Umverteilung zugunsten der Städte und Gemeinden,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14120,
+          "instrument": 13910,
+          "beschreibung": "Einen Schuldenschnitt für kommunale Schulden auf Bundesebene.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir setzen uns ein für: […] einen Schuldenschnitt auf Bundesebene für mehr „Beinfreiheit“ in den Kommunen.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14121,
+          "instrument": 13906,
+          "beschreibung": "Weiterentwicklung der Gewerbesteuer zur Gemeindewirtschaftssteuer auf Bundesebene.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir setzen uns ein für: […] die Einführung einer Gemeindewirtschaftssteuer auf Bundesebene,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14122,
+          "beschreibung": "Klimaschutz als Pflichtaufgabe der Kommunen dauerhaft über den Finanzausgleich finanzieren.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Die dauerhafte Finanzierung deckt eine Aufgabe, die Kommunen sonst selbst tragen. Zugleich entsteht eine neue Pflicht; Geld für den Unterhalt von Orten und Anlagen kommt kaum hinzu, Wirkungen sind kaum untersucht.",
+          "zitat": "Wir wollen: […] Klimaschutz zur Pflichtaufgabe der Kommunen machen und über das Finanzausgleichsgesetz dauerhaft finanzieren,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=121",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14123,
+          "beschreibung": "Bundesratsinitiative zur Wiedereinführung der Vermögenssteuer; die Einnahmen sollen Städten und Gemeinden zugutekommen.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Zusätzliche Einnahmen könnten Kommunen zugutekommen. Die Steuer fließt zunächst den Ländern zu, Ertrag und Ausweichreaktionen sind umstritten; nötig wären ein Bundesgesetz und eine verfassungsfeste Bewertung der Vermögen.",
+          "zitat": "Eine Bundesratsinitiative zur Wiedereinführung der Vermögenssteuer – Große Vermögen müssen endlich wieder ihren gerechten Beitrag zur Finanzierung öffentlicher Aufgaben leisten. […] Geld, das unseren Städten, Gemeinden und der sozialen Infrastruktur zugutekommt.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=17",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14124,
+          "instrument": 13914,
+          "beschreibung": "Kulturpauschale im ländlichen Raum für soziokulturelle Angebote in Kommunen unter 25.000 Einwohnern, auch in Haushaltskonsolidierung.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir wollen: […] eine Kulturpauschale im ländlichen Raum installieren, die als Landespauschale für soziokulturelle Einrichtungen im ländlichen Raum, die Kommunen (Städte unter 25.000 Einwohnern) über die Allgemeinen Kommunalfinanzen zusätzlich erhalten, um sicherzustellen, dass Kommunen, die sich in der Haushaltskonsolidierung befinden, niedrigschwellige soziokulturelle Angebote und Vereine vor Ort etc. unterstützen können,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14125,
+          "instrument": 13908,
+          "beschreibung": "Kommunale Pauschalförderung mit klar definierten objektiven Kriterien statt vieler Fördertöpfe.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir wollen eine kommunale Pauschalförderung mit klar definierten objektiven Kriterien.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14126,
+          "instrument": 13932,
+          "beschreibung": "Kostenfreier Eintritt in Museen für Kinder durch ein Landesmuseumskonzept.",
+          "ursachen_ids": [7008],
+          "zitat": "Wir wollen: […] Ein Landesmuseumskonzept soll künftig Kindern freien Eintritt in Museen gewähren.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14127,
+          "beschreibung": "Bibliotheken als kostenfreien Basiszugang für Lesen, Lernen und digitale Angebote verankern.",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Sichert ein kostenloses Angebot für alle Einkommen. Der Besuch vieler Bibliotheken ist schon heute frei, die zusätzliche Entlastung daher klein; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir wollen: […] Bibliotheken als kostenfreien Basiszugang für Lesen, Lernen, Digitales verankern,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=64",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14128,
+          "instrument": 13938,
+          "beschreibung": "Schullandheime und Ferienangebote als feste Säule sichern, Teilnahme unabhängig vom Geldbeutel.",
+          "ursachen_ids": [7008],
+          "zitat": "Wir wollen: […] Schullandheime und Ferien als feste Säule sichern – Teilnahme unabhängig vom Geldbeutel,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14129,
+          "instrument": 13921,
+          "beschreibung": "Einkaufsmöglichkeiten für den täglichen Bedarf vom Staat gewährleisten.",
+          "ursachen_ids": [7006],
+          "zitat": "Wir wollen eine Infrastruktur-Garantie für Deutschland: […] Einkaufsmöglichkeiten für den täglichen Bedarf, Freizeittreffs insbesondere für die Jugend und ältere Mitbürger sowie schnelles Internet sind vom Staat zu gewährleisten.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=16",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14130,
+          "instrument": 13915,
+          "beschreibung": "Gerechte Altschuldenlösung für die Kommunen.",
+          "ursachen_ids": [7007],
+          "zitat": "Wir setzen uns dafür ein, dass die kommunale Selbstverwaltung wieder gestärkt wird. Ein wichtiger Hebel wäre eine gerechte Altschuldenlösung für die Kommunen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=16",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14131,
+          "instrument": 13918,
+          "beschreibung": "Investitionsprogramm „Kinder und Bildung“ für die Sanierung von Einrichtungen in Städten und Gemeinden.",
+          "ursachen_ids": [7007],
+          "zitat": "Die Mittel des Investitionsprogramms sollen in die Bildungs- und Betreuungsinfrastruktur in Städten und Gemeinden fließen, deren teils marode Einrichtungen unter dem langjährigen Sanierungs- und Investitionsstau leiden.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14132,
+          "beschreibung": "Der Bund bezahlt Kindern das erste Jahr im Sportverein (Zuschuss bis 150 Euro).",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Entlastet Familien im ersten Vereinsjahr. Ein fast gleiches Programm in Sachsen hatte weder kurz- noch langfristig messbare Effekte auf Mitgliedschaft und Bewegung; danach fallen die Beiträge wieder an.",
+          "zitat": "Der Bund soll für alle Kinder das erste Jahr im Sportverein bezahlen (Zuschuss von bis zu 150 Euro im Jahr).",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=24",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.819299.de/s_12833.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14133,
+          "beschreibung": "Ganztagsbetreuung mit kostenlosen Angeboten in Sport, Kunst und Musik.",
+          "ursachen_ids": [7008],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kostenlose Sport-, Kunst- und Musikangebote im Ganztag erreichen Kinder unabhängig vom Einkommen. Schule ist Ländersache, Personal fehlt vielerorts, und Erwachsene profitieren nicht; die Wirkung hier ist kaum untersucht.",
+          "zitat": "Kinderbetreuung ist allerdings nicht nur in den Ferienzeiten unverzichtbar – sie muss auch in den Schulzeiten verlässlich und ausreichend lang garantiert sein, idealerweise durch eine Ganztagsbetreuung, die u. a. kostenlose Angebote im Bereich Sport, Kunst und Musik sowie eine Schulspeisung beinhaltet.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=33",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14134,
+          "instrument": 13924,
+          "beschreibung": "Einstellungsoffensive bei Polizei und Feuerwehr, Auswahl nach Eignung statt nach Quoten.",
+          "ursachen_ids": [7004],
+          "zitat": "Wir fordern eine Einstellungsoffensive bei Polizei und Feuerwehr – mit Fokus auf qualitativ hochwertiger Auswahl, basierend auf Sprachkenntnissen, körperlicher und charakterlicher Eignung, statt auf Quoten.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14135,
+          "beschreibung": "Besoldung von Polizei und Feuerwehr an das Bundesniveau angleichen, um Abwanderung zu stoppen.",
+          "ursachen_ids": [7004],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bessere Bezahlung kann hauptamtliche Kräfte halten. Zusätzliche Einsatzkräfte am Tag entstehen dadurch kaum, freiwillige Wehren profitieren nicht, und die Kosten sind dauerhaft hoch; die Wirkung hier ist kaum untersucht.",
+          "zitat": "Wir gleichen die Besoldung an das Bundesniveau an, um die Abwanderung von Personal zu stoppen.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=39",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14136,
+          "instrument": 13904,
+          "beschreibung": "Bund soll die vollständigen Kosten übertragener Aufgaben tragen; dafür sollen klare gesetzliche Vorgaben gelten.",
+          "ursachen_ids": [7007],
+          "zitat": "Um Berlins Handlungsfähigkeit wieder herzustellen, fordern wir klare gesetzliche Vorgaben zur vollständigen Kostenübernahme bei Aufgabenübertragungen durch den Bund.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=53",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14137,
+          "beschreibung": "Gewerbesteuer-Hebesatz in Berlin dem Niveau anderer Großstädte anpassen, höchstens 460 Prozent.",
+          "ursachen_ids": [7007],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein höherer Hebesatz kann Mehreinnahmen bringen. Laut IW gehen höhere Sätze aber mit weniger kommunalen Investitionen einher, die Obergrenze begrenzt den Ertrag, und eine Bindung für den Unterhalt fehlt.",
+          "zitat": "Das BSW setzt sich daher dafür ein, den Gewerbesteuer-Hebesatz in Berlin dem Niveau der anderen Großstädte anzupassen, allerdings höchstens auf 460 Prozent festzulegen.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=54",
+          "beleg_studie_url": "https://www.iwkoeln.de/studien/martin-beznoska-tobias-hentze-bjoern-kauder-eine-reform-der-gewerbesteuer-fuer-tragfaehige-kommunalfinanzen.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14138,
+          "instrument": 13911,
+          "beschreibung": "Bundesmittel aus den Sondervermögen konsequent für den Abbau des Sanierungsstaus der Infrastruktur einsetzen.",
+          "ursachen_ids": [7007],
+          "zitat": "Die vom Bund bereitgestellten Sondervermögen sind konsequent zur Beseitigung des Sanierungsstaus in der Berliner Infrastruktur einzusetzen.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=43",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14139,
+          "instrument": 13931,
+          "beschreibung": "Eintrittsfreien Museumssonntag wieder einführen.",
+          "ursachen_ids": [7008],
+          "zitat": "Wir setzen uns für die Wiedereinführung des eintrittsfreien Museumssonntags ein.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14140,
+          "instrument": 13935,
+          "beschreibung": "Jugendliche von 15 bis 18 Jahren erhalten pro Schulhalbjahr ein Guthaben für kulturelle Angebote.",
+          "ursachen_ids": [7008],
+          "zitat": "Alle Jugendlichen zwischen 15 und 18 Jahren sollen pro Schulhalbjahr ein festes Guthaben erhalten, das sie für kulturelle Angebote nutzen können, vom Theaterbesuch über Bücher bis zu Musik- oder Kunstkursen.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14141,
+          "instrument": 13937,
+          "beschreibung": "Kommunale Sportanlagen für Vereine kostenlos oder stark vergünstigt nutzbar machen, freier Zugang für Kinder und Jugendliche.",
+          "ursachen_ids": [7008],
+          "zitat": "Kostenlose oder stark vergünstigte Nutzung kommunaler Anlagen für Vereine. Freier Zugang für Kinder und Jugendliche.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=27",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14142,
+          "instrument": 13922,
+          "beschreibung": "Freistellung und Absicherung von Ehrenamtlichen im Einsatzdienst verbessern, damit sie im Alltag verfügbar sind.",
+          "ursachen_ids": [7004],
+          "zitat": "Rahmenbedingungen für Ehrenamtliche verbessern und Schutz vor beruflichen Nachteilen (Freistellung, Absicherung, Anerkennung).",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=68",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14143,
+          "instrument": 13901,
+          "beschreibung": "Ausreichende und verlässliche Finanzierung kommunaler Aufgaben statt eines bürokratischen Förderwesens.",
+          "ursachen_ids": [7007],
+          "zitat": "Ausreichende und verlässliche Finanzierung kommunaler Aufgaben statt eines immer weiter ausufernden, bürokratischen Förderwesens.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=75",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14144,
+          "instrument": 13903,
+          "beschreibung": "Neue Aufgaben nur an Kommunen übertragen, wenn sie vollständig gegenfinanziert sind (Konnexitätsprinzip).",
+          "ursachen_ids": [7007],
+          "zitat": "Solide Finanzierung statt Verschiebebahnhöfe: Neue Aufgaben dürfen Kommunen nur übertragen werden, wenn sie vollständig gegenfinanziert sind. Das Konnexitätsprinzip („Wer bestellt, bezahlt.“) muss konsequent gelten.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=94",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14145,
+          "instrument": 13911,
+          "beschreibung": "Regelmäßige Sanierung und Modernisierung kommunaler Infrastruktur wie Straßen, Schulen, Schwimmbäder und Kitas.",
+          "ursachen_ids": [7007],
+          "zitat": "Regelmäßige Sanierung und Modernisierung bestehender Infrastruktur, etwa Straßen, Brücken, Schulen, Sporthallen, Schwimmbäder und Kitas.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14146,
+          "instrument": 13936,
+          "beschreibung": "Ausbau kostenfreier und niedrigschwelliger Freizeitangebote für Kinder und Jugendliche.",
+          "ursachen_ids": [7008],
+          "zitat": "Ausbau kostenfreier und niedrigschwelliger Freizeitangebote für Kinder und Jugendliche.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7003, 7004, 7006, 7007, 7008],
+      "massnahmen": [
+        {
+          "id": 14147,
+          "beschreibung": "Anreize für Unternehmen schaffen, die Feuerwehrkameraden einstellen.",
+          "ursachen_ids": [7004],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Arbeitsplätze für Einsatzkräfte in der Nähe erhöhen die Zahl der tagsüber Verfügbaren. Mitnahmeeffekte sind möglich, und wo es kaum Betriebe gibt, hilft es wenig; die Wirkung ist kaum untersucht.",
+          "zitat": "Zudem müssen Anreize für Unternehmen bei der Einstellung von Feuerwehrkameraden geschaffen werden […]",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=69",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14148,
+          "beschreibung": "Freiwillige Feuerwehren von Einsätzen wie Ölspuren, Straßensperrungen oder Fehlalarmen entlasten.",
+          "ursachen_ids": [7004],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Weniger Nebeneinsätze schonen die Zeit der Freiwilligen und ihrer Arbeitgeber. Bei Bränden und Unfällen fehlen tagsüber weiter Kräfte, und andere Stellen müssen übernehmen; die Wirkung ist kaum untersucht.",
+          "zitat": "Die zunehmende Einsatzbreite der Feuerwehren muss sich wieder auf die direkte Gefahrenabwehr konzentrieren. Hierzu sind die Freiwilligen Feuerwehren von Einsätzen zur Beseitigung von Ölspuren, Straßensperrungen oder Fehlalarmen zu entlasten.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=69",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14149,
+          "instrument": 13910,
+          "beschreibung": "Vollständige Entschuldung der Kommunen durch Bund und Land.",
+          "ursachen_ids": [7007],
+          "zitat": "Notwendig ist daher eine vollständige Entschuldung der Kommunen durch Bund und Land […]",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14150,
+          "instrument": 13901,
+          "beschreibung": "Kommunalfinanzausgleich stärken und eigene Investitionsprogramme des Landes auflegen.",
+          "ursachen_ids": [7007],
+          "zitat": "Das Land Sachsen-Anhalt muss dazu eigene Investitionsprogramme auflegen, den Kommunalfinanzausgleich stärken […]",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14151,
+          "instrument": 13905,
+          "beschreibung": "Reform der Finanzbeziehungen zwischen Bund, Land und Kommunen und höherer kommunaler Anteil an den Steuereinnahmen.",
+          "ursachen_ids": [7007],
+          "zitat": "Dazu braucht es eine Reform der Finanzbeziehungen zwischen Bund, Land und Kommunen sowie eine Erhöhung des kommunalen Anteils an den Steuereinnahmen.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14152,
+          "instrument": 13903,
+          "beschreibung": "Grundsatz „Wer bestellt, bezahlt“ konsequent durchsetzen: Aufgaben nur mit Finanzierung übertragen.",
+          "ursachen_ids": [7007],
+          "zitat": "Das Prinzip „Wer bestellt, bezahlt“ muss konsequent durchgesetzt werden.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=75",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14153,
+          "instrument": 13901,
+          "beschreibung": "Ständige Grundfinanzierung des Landes für Investitionen in die Daseinsvorsorge, auch für verschuldete Kommunen.",
+          "ursachen_ids": [7007],
+          "zitat": "Daher muss das Land eine ständige Grundfinanzierung für Investitionen in die Daseinsvorsorge mit dem Ziel gleichwertiger Lebensverhältnisse in Sachsen-Anhalt vorhalten. Dies gilt auch für verschuldete Kommunen und solcher in Haushaltskonsolidierung.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=76",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14154,
+          "instrument": 13932,
+          "beschreibung": "Eintrittsfreier Zugang zu Museen und Bibliotheken für Schüler, Auszubildende und Studierende.",
+          "ursachen_ids": [7008],
+          "zitat": "Eintrittsfreier Zugang zu Museen und Bibliotheken für Schüler, Auszubildende und Studierende ist ein wichtiges Ziel.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=40",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14155,
+          "instrument": 13939,
+          "beschreibung": "Bezahlbare Sozialtickets für Menschen mit geringem Einkommen, damit Kultur nicht am Ticketpreis scheitert.",
+          "ursachen_ids": [7008],
+          "zitat": "Ergänzend braucht es bezahlbare Sozialtickets für Menschen mit geringem Einkommen. Bildung, Kultur und soziale Teilhabe dürfen nicht am Ticketpreis scheitern.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=33",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

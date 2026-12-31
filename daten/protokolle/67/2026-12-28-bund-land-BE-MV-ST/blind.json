@@ -1,0 +1,1642 @@
+{
+  "pruefsumme": "b857c8c9bdca7618f8fa8e4c9ccb5551256c31db761d261b3daaea295a8859ba",
+  "thema": {
+    "id": 67,
+    "name": "Einbürgerung, Familiennachzug und Zusammenleben im Viertel",
+    "ziel": "Menschen erfahren in absehbarer Zeit, ob sie eingebürgert werden oder ihre Familie nachkommen kann, und können sich mit ihren Nachbarn verständigen."
+  },
+  "ursachen": [
+    {
+      "id": 6701,
+      "beschreibung": "Antragszahl und Kapazität der Einbürgerungsbehörden (Personal, digitale Abläufe) passen nicht zusammen. 2026 waren in großen Städten ohne Berlin mindestens 320.000 Anträge in Bearbeitung.",
+      "ebene": "land"
+    },
+    {
+      "id": 6702,
+      "beschreibung": "Die Rechtslage bei der Einbürgerung ist komplex. Das trägt dazu bei, dass sich Anträge bei den Behörden stauen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6703,
+      "beschreibung": "Beim Familiennachzug treffen viele Anträge auf hohen Prüfaufwand. Laut Bundesregierung (2026) wartet man deshalb an der Botschaft Dhaka länger als bei anderen Visa.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6704,
+      "beschreibung": "Für subsidiär Schutzberechtigte ist der Familiennachzug seit 2025 für zwei Jahre gesetzlich ausgesetzt. Möglich bleibt er nur in Härtefällen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6705,
+      "beschreibung": "Beim Ehegattennachzug muss die nachziehende Person in der Regel schon vor der Einreise einfaches Deutsch können. Das ist eine Voraussetzung vor dem Visum.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6706,
+      "beschreibung": "In ost- und norddeutschen Städten und im Ruhrgebiet zog Zuwanderung ab 2013 besonders in von Armut geprägte Stadtteile (WZB 2023).",
+      "ebene": "land"
+    },
+    {
+      "id": 6707,
+      "beschreibung": "Der Zugang zu geförderten Integrationskursen ist seit 2026 eingeschränkt. Seit August 2026 können nur manche Gruppen wieder zugelassen werden, Asylsuchende und Geduldete nicht.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6708,
+      "beschreibung": "In kurzer Zeit sind viele Menschen zugewandert, und Deutschlernen braucht Zeit. 2021 bis 2024 stieg die Zahl der Eingewanderten im Schnitt um 888.000 pro Jahr.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6701
+      ],
+      "text": "Zu 1: Personal, Organisation, Digitalisierung, Zentralisierung, Fristen für Einbürgerungsbehörden. Auch weniger Anträge durch engeren Zugang, wenn mit Einbürgerung begründet. Nicht: Behörden allgemein ohne Bezug zur Einbürgerung."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6702
+      ],
+      "text": "Zu 2: Voraussetzungen, Nachweise, Sicherheitsabfragen und Prüfschritte der Einbürgerung, vereinfachend wie verschärfend. Reine Änderung von Fristen oder Doppelpass ohne Bezug zum Prüfaufwand: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6703
+      ],
+      "text": "Zu 3: Termine, Personal, Digitalisierung der Visastellen beim Familiennachzug und der Prüfaufwand (Urkunden, Identität, Ausländerbehörde), vereinfachend wie gründlicher prüfend. Weniger Anträge, wenn mit Visaverfahren begründet. Nicht: Fachkräftevisa allein. Visabeschleunigung ohne Nennung der Familie: nur als ursachen_offen. Deutschnachweis zu 5, Aussetzung zu 4."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6704
+      ],
+      "text": "Zu 4: Aussetzung, Kontingent, Abschaffung oder Wiederherstellung des Nachzugs zu subsidiär Schutzberechtigten. Allgemeines 'Familiennachzug begrenzen' zählt zu 4, wenn diese Gruppe erfasst ist; Ehegattensprache gehört zu 5."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6705
+      ],
+      "text": "Zu 5: Sprachnachweis oder andere Deutschvorgaben vor dem Ehegattennachzug, auch Streichen, Verschärfen oder Kursangebote im Ausland. Deutschkurse nach der Einreise gehören zu 7."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6706
+      ],
+      "text": "Zu 6: Wohnraum, Belegung, Verteilung, Wohnsitzauflagen, Quartiersförderung mit Bezug zu Zuzug oder sozialer Mischung. Allgemeiner Wohnungsbau ohne diesen Bezug nicht. Unterbringung in Sammelunterkünften: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        6707
+      ],
+      "text": "Zu 7: Zugang, Finanzierung, Pflicht und Plätze von Deutsch- und Integrationskursen für Erwachsene. Nicht: Deutschförderung in Schule und Kita. Sanktionen ohne Kursbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 8,
+      "ursachen": [
+        6708
+      ],
+      "text": "Zu 8: Maßnahmen, die Umfang oder Tempo des Zuzugs ausdrücklich mit Integration oder Zusammenleben verbinden, oder Integrationsangebote für viele Neuankommende. Asylverfahren und Rückführung allein: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Quartiersmanagement, LEADER-Programme und Dorfmanagement sollen gestärkt werden.",
+      "zitat": "Quartiersmanagement, LEADER-Programme und Dorfmanagement werden gestärkt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "a819db261a6e0d91"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Zuweisung von Wohnungen an Asylberechtigte und Asylbewerber in angespannten Wohnquartieren maximal begrenzen.",
+      "zitat": "Um die Wohnungsnot in Gebieten mit angespannten Wohnungsmärkten insbesondere auch für junge Familien zu begrenzen, ist die Zuweisung von Wohnungen an Asylberechtigte und erst recht an Asylbewerber in diese Wohnquartiere maximal zu begrenzen.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "6eb585a0a05aabc3"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "bund",
+      "beschreibung": "Ausländerbehörden und Gerichte vorrangig auf noch nicht Integrierte konzentrieren.",
+      "zitat": "Ausländerbehörden und Gerichte sollen sich vorrangig auf diejenigen konzentrieren, die noch nicht integriert sind oder sich gar nicht integrieren wollen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "5937ed9a0e90ec06"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Geflüchtete nach der tatsächlichen Leistungsfähigkeit der Kommunen verteilen.",
+      "zitat": "Gerechte Verteilung von Geflüchteten nach der tatsächlichen Leistungsfähigkeit von Kommunen.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "f9a3a67cb1c05db0"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Wohnsitzauflage stärker nutzen, um die Verteilung von Geflüchteten auf Kommunen zu steuern.",
+      "zitat": "Um die Rahmenbedingungen für Integration zu verbessern, wollen wir unter anderem das Instrument der Wohnsitzauflage stärker […]",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "314d8a7a9a31922e"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Migration konsequenter steuern, unter anderem durch Rückführungen bei fehlendem Bleiberecht.",
+      "zitat": "Wir werden Migration konsequenter steuern, indem Rückführungen bei fehlendem Bleiberecht umgesetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "02ccd2a67105720a"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Einbürgerung nur noch als Ermessensentscheidung und nur bei loyalen Neubürgern; Voraussetzungen wieder wie bis 1990.",
+      "zitat": "[Partei] wird die immer laxeren Voraussetzungen zur Erlangung der deutschen Staatsangehörigkeit umkehren und stattdessen zu dem Rechtszustand zurückkehren, wie er bis 1990 bestanden hat […]. Bei der Ermessenseinbürgerung muss die einbürgernde Behörde im Rahmen von Einzelfallentscheidungen davon geleitet sein, dass nur solche Einbürgerungen vorzunehmen sind, durch die das Gemeinwesen durch Hinzufügung eines loyalen Neubürgers gestärkt wird.",
+      "ursachen_ids": [
+        6701,
+        6702
+      ],
+      "pruefsumme": "60fe6f4d60b54ea2"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Einbürgerungsrechtsberatung personell stärken.",
+      "zitat": "Die Beratungsangebote im Willkommenszentrum sind zu stärken, neben den Beratungen zum Migrationsrecht braucht es dringend eine personelle Stärkung der Einbürgerungsrechtsberatung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "4333328d4dd5cf0f"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Einbürgerung nur bei eigenem Lebensunterhalt; Ausschluss bei Vorstrafen, Ablehnung des Grundgesetzes und antisemitischen oder rassistischen Motiven.",
+      "zitat": "Wir haben durchgesetzt, dass Menschen nur dann eingebürgert werden können, wenn sie ihren eigenen Lebensunterhalt verdienen. […] Antisemitische, rassistische, fremdenfeindliche Handlungen oder Motive stellen einen strengen Ausschlussgrund dar. Auch wer vorbestraft ist oder die Werte unseres Grundgesetzes nicht teilt, darf nicht eingebürgert werden.",
+      "ursachen_ids": [
+        6702
+      ],
+      "pruefsumme": "c2072f0d1fdcde1e"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Einbürgerungsverfahren digitalisieren und das Einbürgerungszentrum bürgernäher aufstellen",
+      "zitat": "Dafür stellen wir das Einbürgerungszentrum interkulturell und bürgernah auf. Das Antragsverfahren und die Beratungsstrukturen digitalisieren wir bestmöglich.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "558047bbacf3bf6c"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Sekundärmigrationszentren und Ausgangssperren für Geflüchtete ablehnen",
+      "zitat": "Die Einrichtung von Sekundärmigrationszentren und die Anwendung von Ausgangssperren von Geflüchteten lehnen wir ab und werden sie in [Land] nicht anwenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "532b3d2178fb6c57"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "bund",
+      "beschreibung": "Verpflichtende Integrationsvereinbarungen mit Etappenzielen und gemeinnütziger integrativer Dienst für Schutzberechtigte.",
+      "zitat": "Mit verpflichtenden Integrationsvereinbarungen zeigen wir anerkannt Schutzberechtigten Schritte für eine gelingende Integration auf, setzen ihnen Etappenziele und kontrollieren, dass sie auf diese hinarbeiten. […] Wir schaffen für diese Gruppe einen gemeinnützigen integrativen Dienst, um diejenigen an den Arbeitsmarkt heranzuführen, die keine Beschäftigung finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6707,
+        6708
+      ],
+      "pruefsumme": "f0f0bdcc154fd89c"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Großwohnsiedlungen ausbauen und mit dem Quartiersmanagement verzahnen",
+      "zitat": "Wir stärken Großwohnsiedlungen als lebenswerte und sichere Kieze. Dafür bauen wir das Landesprogramm Großwohnsiedlungen aus und verzahnen es gezielt mit Programmen wie dem Quartiersmanagement, um soziale Infrastruktur, Teilhabe und Lebensqualität dauerhaft zu verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "8a13ddab5ab80661"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Sonderbaurecht für Einheimische in angespannten Wohnungsmärkten schaffen.",
+      "zitat": "Wir setzen uns deshalb für eine Neufassung des § 246 BauGB mit dem Ziel ein, ein Sonderbaurecht speziell für Einheimische in angespannten Wohnungsmärkten zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "237a871edd21058d"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Zentrale Unterbringung abgelehnter Asylbewerber und Personen mit geringen Anerkennungschancen.",
+      "zitat": "Die zentrale Unterbringung von abgelehnten Asylbewerbern und Personen mit geringen Anerkennungschancen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "132e156e9c654b20"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Flächendeckende kostenlose Sprachkurse für Geflüchtete.",
+      "zitat": "Geflüchtete wollen wir bundesweit dezentral und in Wohnungen unterbringen und ihnen flächendeckend kostenlose Sprachkurse anbieten.",
+      "ursachen_ids": [
+        6707
+      ],
+      "pruefsumme": "ad987168e022565d"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Mehr Einbürgerungen durch Ausschöpfen landesrechtlicher Spielräume und Härtefallregelungen.",
+      "zitat": "…Spielräume, Ausnahme- und Härtefallregelungen nutzen, um mehr Einbürgerungen zu ermöglichen …",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "74fbb1f4657d2227"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "bund",
+      "beschreibung": "Faktischen Aufnahmestopp an den Grenzen durchsetzen.",
+      "zitat": "Wir setzen einen faktischen Aufnahmestopp sofort durch.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "2b89fe0782fcf3ad"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Landesweiter Aufnahmestopp als letztes Mittel, wenn die Aufnahmekapazität erschöpft ist.",
+      "zitat": "Im akuten Notfall wird eine [Partei]-geführte Landesregierung zur Abwendung einer institutionellen Notlage als Ultima Ratio einen Aufnahmestopp für das Land verhängen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "6835fd2ba4a36d24"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Mieter landeseigener Wohnungen sollen ihre Wohnung kaufen können; das soll soziale Durchmischung fördern.",
+      "zitat": "Wir wollen, dass Mieter der landeseigenen Wohnungsbaugesellschaften die Möglichkeit erhalten, Eigentümer ihrer Mietwohnung zu werden. Das fördert die soziale Durchmischung und ist zugleich Altersvorsorge.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "187e8178ea304ac3"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "bund",
+      "beschreibung": "Rechtsanspruch auf Einbürgerung nach fünf Jahren Aufenthalt; Einbürgerung soll nicht mehr vom Geldbeutel abhängen.",
+      "zitat": "Wir wollen, dass die Einbürgerung nicht mehr vom Geldbeutel abhängt. Nach fünf Jahren Aufenthalt in der Bundesrepublik soll jeder einen Rechtsanspruch auf Einbürgerung haben.",
+      "ursachen_ids": [
+        6702
+      ],
+      "pruefsumme": "93b8c25eaaf45863"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "bund",
+      "beschreibung": "Gute Deutschkenntnisse, dauerhafte Arbeitsmarktintegration und Straffreiheit als Einbürgerungsvoraussetzungen.",
+      "zitat": "Wir machen sie rückgängig. Für uns sind gute Deutschkenntnisse, die dauerhafte Integration in den Arbeitsmarkt und Straffreiheit unabdingbare Voraussetzungen für die Einbürgerung.",
+      "ursachen_ids": [
+        6702
+      ],
+      "pruefsumme": "675e1d592712c76d"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Soziale Mischung in Quartieren über gefördertes Wohnen, Belegungsrechte und Wohngeld.",
+      "zitat": "Soziale Ziele erreichen wir über gemischte Quartiere auch: mit gefördertem Wohnungsbau (in Nachbarschaft mit nicht gefördertem Wohnungsbau), Belegungsrechten und dem Wohngeld.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "f00a9e29c80800da"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Städte sollen Zugewanderte gleichmäßig in allen Stadtvierteln unterbringen; Obergrenze für die Belegung von Wohnungen mit Zuwanderern in Wohnvierteln.",
+      "zitat": "Stattdessen müssen die Städte verpflichtet werden, Migranten in allen Stadtvierteln gleichmäßig unterzubringen. Dazu muss es eine Obergrenze für die Belegung von Wohnungen mit Zuwanderern in den Wohnvierteln geben.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "10bab46487fae6d0"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Keine bevorzugte Wohnraumvergabe an Asylbewerber mehr.",
+      "zitat": "Auch die bevorzugte Wohnraumvergabe an Asylbewerber muss beendet werden.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "4ce575b1d018c66a"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Geflüchtete aus Gemeinschaftsunterkünften zügig in private Wohnungen vermitteln.",
+      "zitat": "Wo immer möglich, wollen wir zügig in private Wohnungen vermitteln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "42cd7e940532d1ae"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Visavergabe digitalisieren, um Wartezeiten zu verkürzen",
+      "zitat": "Damit sich Fach- und Arbeitskräfte für unser Land entscheiden, stellen wir […] endlich die Digitalisierung der Visavergabe vom Kopf auf die Füße.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6703
+      ],
+      "pruefsumme": "20f9bd84f086e725"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Zentrale, staatlich beaufsichtigte Stelle für Sprachprüfungen im Deutschen einrichten.",
+      "zitat": "Die Einrichtung einer zentralen und staatlich beaufsichtigten Stelle für Sprachprüfungen im Deutschen, um Qualität sicherzustellen und Missbrauchskontrolle zu ermöglichen.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "1b1f050a6a676017"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Strikte Begrenzung des Zuzugs, damit die Integrationsfähigkeit wiederhergestellt wird.",
+      "zitat": "Die Integrationsfähigkeit ist durch eine strikte Begrenzung des Zuzugsgeschehens wieder herzustellen",
+      "ursachen_ids": [
+        6708
+      ],
+      "pruefsumme": "30d829851f3667ef"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Verfahren des Familiennachzugs beschleunigen",
+      "zitat": "Die Verfahren des Familiennachzugs wollen wir beschleunigen […].",
+      "ursachen_ids": [
+        6703
+      ],
+      "pruefsumme": "645bccf5cd52338f"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Sprach- und Integrationskurse trennen; Sprachkurse modular und leistungsdifferenziert, beide berufsbegleitend durchführbar.",
+      "zitat": "Insbesondere müssen wir Sprach- und Integrationskurse voneinander trennen, denn der derzeitige Ansatz hat sich als ineffektiv und kostspielig erwiesen. Sprachkurse sollen modular und leistungsdifferenziert ablaufen. […] Beide Kurse müssen berufsbegleitend durchführbar sein.",
+      "ursachen_ids": [
+        6707
+      ],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "31c43e7475cb92c5"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "In jeder Kommune und jedem Stadtteil Nachbarschaftstreffs als Orte der Gemeinschaft schaffen.",
+      "zitat": "Für ein [Land], in dem alle gut leben können, fordern wir: […] in jeder Kommune und jedem Stadtteil ein Ort der Gemeinschaft: Diese Nachbarschaftstreffs bieten Raum für Veranstaltungen, Geselligkeit und gemeinsames Arbeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "5106f4d3f2ad7c22"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Kosten abgebrochener Integrationsmaßnahmen wie Sprachkurse sind zurückzuerstatten.",
+      "zitat": "Kosten für selbstverschuldet fehlgeschlagene Integrationsmaßnahmen (z. B. abgebrochene Sprachkurse) sind zurückzuerstatten.",
+      "ursachen_ids": [
+        6707
+      ],
+      "pruefsumme": "aa058839c82e9486"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "bund",
+      "beschreibung": "Familiennachzug zu subsidiär Schutzberechtigten aussetzen und Aufnahmeprogramme pausieren.",
+      "zitat": "Den Familiennachzug zu subsidiär Schutzberechtigten wollen wir aussetzen und Aufnahmeprogramme pausieren.",
+      "ursachen_ids": [
+        6704
+      ],
+      "pruefsumme": "a497487ea2c1e497"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "bund",
+      "beschreibung": "Zuständigkeit für Abschiebungen auf Bundesebene zentralisieren.",
+      "zitat": "Deswegen wollen wir die Zuständigkeit für Abschiebungen auf der Bundesebene zentralisieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "03075dae11fa51c4"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Mehrfache Staatsangehörigkeiten wieder ausschließen.",
+      "zitat": "Mehrfache Staatsangehörigkeiten, abgesehen von begründeten Ausnahmen, insbesondere des gemeinsamen Unionsrechts, bergen die Gefahr von Loyalitätskonflikten und sind daher zukünftig wieder auszuschließen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6702
+      ],
+      "pruefsumme": "7d9171ed9294dd54"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Fehlbelegungsabgabe für Sozialwohnungen wieder einführen.",
+      "zitat": "Um die Belegung dieser Wohnungen sozial gerecht zu gestalten, wollen wir die Fehlbelegungsabgabe wieder einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "2d5a0ac891df437b"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Bei Neuvermietung von Sozialwohnungen regelmäßige Einkommensprüfungen, bei Überschreitung ein Mietzuschlag.",
+      "zitat": "Sozialwohnungen sollen gezielt denjenigen zugutekommen, die sie wirklich benötigen. Deshalb werden wir bei Neuvermietungen regelmäßige Einkommensprüfungen für Mieter einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "06cfeb156168e975"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Zentrale Erstaufnahme und Ausländerbehörden dauerhaft absichern",
+      "zitat": "Leistungsfähige Ausländerbehörden, beschleunigte Verfahren, eine zentrale Erstaufnahme und wirksame Instrumente wie die Bezahlkarte sichern wir dauerhaft ab und entwickeln sie gezielt weiter.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "57f9cae70a24a2ee"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Menschen ohne Bleibeperspektive sollen nicht erst auf die Kommunen verteilt werden, wenn sie ohnehin abgeschoben werden müssen.",
+      "zitat": "Menschen ohne Bleibeperspektive sollen nicht erst auf die Kommunen verteilt werden, wenn sie ohnehin abgeschoben werden müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "28c3569da18cca72"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Wohnsitzauflagen für geflüchtete Frauen bei Gewalt aussetzen (Empfehlung an den Bund).",
+      "zitat": "Wir werden der Bundesregierung empfehlen, die Wohnsitzauflagen für geflüchtete Frauen bei Gewalt auszusetzen.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "1f3e455d3fdc3c40"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "bund",
+      "beschreibung": "Aktive Beteiligung der Migranten an der Integration, Spracherwerb auf B2-Niveau in der Regel innerhalb von 2 Jahren.",
+      "zitat": "Aktive Beteiligung aller Migranten an einer gelingenden Integration. Dazu gehört der angemessene Spracherwerb, mindestens auf B2-Niveau, in angemessener Zeit, in der Regel innerhalb von 2 Jahren, in Ausnahmefällen innerhalb von 5 Jahren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6707
+      ],
+      "pruefsumme": "0a6d9c6c0fd1ea6e"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Erwachsenenbildung für Zugewanderte: Schulabschlüsse nachholen und Nachqualifizierung ermöglichen, damit sie in den Arbeitsmarkt kommen.",
+      "zitat": "Voraussetzung für Integration ist das Erlernen der deutschen Sprache und die Eingliederung in das Arbeitsleben. Dafür brauchen wir ein System der Erwachsenenbildung, in dem Schulabschlüsse nachgeholt werden können und Nachqualifikationen möglich sind, falls vorhandene Berufsausbildungen nicht dem deutschen System entsprechen und neue Berufsausbildungen erfolgen, um diesen Zuwanderern den Zugang zum Arbeitsmarkt zu gewährleisten.",
+      "ursachen_ids": [
+        6708
+      ],
+      "ursachen_offen": [
+        6707
+      ],
+      "pruefsumme": "1ca448c8244921f3"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Bekenntnis zum Existenzrecht Israels als Einbürgerungsvoraussetzung.",
+      "zitat": "Das Bekenntnis zum Existenzrecht Israels machen wir zu einer Einbürgerungsvoraussetzung.",
+      "ursachen_ids": [
+        6702
+      ],
+      "pruefsumme": "c8a8da84a1142f27"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Geflüchtete vorrangig dezentral unterbringen.",
+      "zitat": "Die Dezentrale Unterbringung von Geflüchteten priorisieren […]",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "82d52305311e29c4"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "bund",
+      "beschreibung": "Integrationskurse ausbauen und mit angemessenen Haushaltsmitteln finanzieren, damit sie die Erstintegration tragen",
+      "zitat": "Wir werden die Integrationskurse ausbauen und sicherstellen, dass sie mit angemessenen Haushaltsmitteln finanziert werden, damit sie ihre zentrale Rolle bei der Erstintegration weiterhin erfüllen können.",
+      "ursachen_ids": [
+        6707,
+        6708
+      ],
+      "pruefsumme": "caf2cd4a4f30c52b"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "bund",
+      "beschreibung": "Einbürgerungsanspruch nach längerem Aufenthalt und Geburtserwerb für Kinder ausländischer Eltern abschaffen.",
+      "zitat": "Den Erwerb der deutschen Staatsangehörigkeit durch Geburt im Inland für Kinder ausländischer Eltern werden wir ebenso wie den Einbürgerungsanspruch wegen längeren Aufenthalts im Inland wieder abschaffen.",
+      "ursachen_ids": [
+        6702
+      ],
+      "pruefsumme": "64ca76803962286b"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Mehr Mitsprache der Kommunen bei der Unterbringung von Asylbewerbern.",
+      "zitat": "Wir wollen den Kommunen in unserem Land zukünftig echte Mitsprache bei der Unterbringung von Asylbewerbern ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "7b43aad140d2f31c"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Geflüchtete dezentral wohnen lassen, alle Bezirke tragen gerecht bei",
+      "zitat": "Wir wollen stattdessen menschenwürdiges, dezentrales Wohnen. Hierbei müssen alle Bezirke einen gerechten Beitrag leisten.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "7deb44b3202776dc"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Einbürgerungsverfahren weiterentwickeln; Versagungsgründe sorgfältig prüfen und konsequent anwenden.",
+      "zitat": "Wir werden Einbürgerungsverfahren konsequent weiterentwickeln. Die deutsche Staatsbürgerschaft darf nur erhalten, wer unsere freiheitlich-demokratische Grundordnung anerkennt, sich zu Recht und Gesetz bekennt, die gesetzlichen Voraussetzungen vollständig erfüllt […] Die Versagungsgründe der §§ 10, 11 Staatsangehörigkeitsgesetz sind sorgfältig zu prüfen und konsequent anzuwenden.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "357359df9f58b3f6"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Werbekampagne in [Land] und [Land], die junge Familien für das Wohnen auf dem Land gewinnen soll.",
+      "zitat": "Wir wollen daher insbesondere in [Land] und [Land] eine Werbekampagne initiieren, die gezielt junge Familien anspricht und die Vorteile des Wohnens und Lebens in unseren ländlichen Räumen aufzeigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "b1d0cc37bdbaf7f1"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "bund",
+      "beschreibung": "Anspruch auf Asylverfahren nach schweren Straftaten entfallen lassen und Abschiebeschutz begrenzen.",
+      "zitat": "Wir fordern, Gesetze und nötigenfalls das Grundgesetz so zu ändern, dass Flüchtlinge nach schweren Straftaten ihren Anspruch auf ein Asylverfahren in Deutschland verlieren und der Schutz vor Abschiebung auf Fälle begrenzt wird, in denen klare Indizien vorliegen, dass dem Betroffenen im Herkunftsstaat die Todesstrafe droht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "5edfaf9e98d345f6"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Gemeinschaftsunterkünfte für Geflüchtete reduzieren und dezentrales Wohnen stärken.",
+      "zitat": "Für eine humane Asylpolitik werden wir: […] die Unterbringung von Geflüchteten menschenwürdig reformieren, indem wir Gemeinschaftsunterkünfte reduzieren, dezentrales Wohnen stärken […].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "a717d5426dc5da30"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Nachzugsanspruch für Familienangehörige subsidiär Schutzberechtigter wegfallen lassen.",
+      "zitat": "[Partei] wird diesem Missstand mit einem umfassenden Maßnahmenkatalog zur Wiederherstellung geordneter Verhältnisse begegnen. […] Wegfall des grundsätzlichen Nachzugsanspruches für Familienangehörige subsidiär Schutzberechtigter",
+      "ursachen_ids": [
+        6704
+      ],
+      "pruefsumme": "bc053d494cf14315"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Sofortiger Aufnahmestopp für Asylbewerber in [Land].",
+      "zitat": "Einen sofortigen Aufnahmestopp für Asylbewerber in [Land].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "579f55ad30817f6b"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Wohnungsbauförderung nur für dauerhaft gebundenen sozialen Mietwohnungsbau, damit bezahlbares Wohnen auch in attraktiven Lagen gesichert wird.",
+      "zitat": "Die bisherige Wohnungsbauförderung ist nicht geeignet, bezahlbares Wohnen auch in attraktiven Lagen für Menschen mit geringem Einkommen abzusichern. In einigen Kommunen schwindet die Durchmischung in den Quartieren. Wir wollen: Fördermittel für den Wohnungsbau nur für unbefristet gebundenen sozialen Mietwohnungsbau verwenden und nicht für die Förderung von Eigentum",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "2e3718cb5eda0777"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Landesamt für Einwanderung zu einer serviceorientierten Willkommensbehörde mit digitalem Antragssystem weiterentwickeln.",
+      "zitat": "Wir werden das Landesamt für Einwanderung zu einer modernen und serviceorientierten Willkommensbehörde weiterentwickeln. Dazu etablieren wir ein digitales Antragssystem für alle Aufenthaltstitel und deren Verlängerung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "7f16648027e8cf00"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "bund",
+      "beschreibung": "Einheimischen-Modelle und Konzeptvergaben beim Bauland stärken, mit Blick auf soziale Durchmischung",
+      "zitat": "Um eine soziale und demografische Stabilität in den Gemeinden zu gewährleisten, sollen außerdem Einheimischen-Modelle und Konzeptvergaben bei der Vergabe von Bauland gestärkt werden. […] Soziale Durchmischung, nachhaltiges Bauen und innovative Wohnformen sollen besonders berücksichtigt werden.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "543715a11fff6686"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Das neue Staatsangehörigkeitsrecht soll konsequent umgesetzt werden; wer eine Ausbildung begonnen hat oder arbeitet, soll bleiben können.",
+      "zitat": "Wer eine Ausbildung begonnen hat oder einer lebensunterhaltssichernden Beschäftigung nachgeht, soll bleiben können. Das neue Staatsangehörigkeitsrecht schafft dafür die Grundlage und muss konsequent umgesetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "5454f2d1d81e63d8"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Zurückweisungen an den deutschen Außengrenzen modellhaft erproben, um irreguläre Migration zu begrenzen.",
+      "zitat": "Als [Partei] unterstützen wir die modellhafte Erprobung von Zurückweisungen an den deutschen Außengrenzen, um alle rechtlichen Möglichkeiten zur Begrenzung der irregulären Migration auszuschöpfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "2d57c0b3ddb9ce1b"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Vorhandene Unterbringungsstruktur für Asylbewerber zurückbauen; Unterbringung in wenigen großen Unterkünften.",
+      "zitat": "In Regierungsverantwortung wollen wir die vorhandene Unterbringungsstruktur für Asylbewerber schnellstmöglich zurückbauen und dadurch umfassend Kosten einsparen. Wir streben die Unterbringung in wenigen großen Unterkünften an.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "d1a2b166acbfaf15"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Zwangsunterbringung von Geflüchteten in Massenunterkünften beenden; regulärer Wohnraum bereitstellen.",
+      "zitat": "Wir werden die Zwangsunterbringung von Geflüchteten in Massenunterkünften beenden und dafür sorgen, dass für Wohnungslose, Saison- und Wanderarbeiter*innen und geflüchtete Menschen regulärer Wohnraum bereitsteht",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "1249ae8661e826f1"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Bei der Vergabe geförderten Wohnraums Punkte nach Wohnsitzdauer und sozialen Kriterien, Vorrang für [Land].",
+      "zitat": "Hierzu werden wir ein Punktesystem einführen, das die Wohnsitzdauer mit sozialen Kriterien wie Einkommenshöhe, Kinderzahl, Pflegeverantwortung und Tätigkeit in systemrelevanten Bereichen (Polizei, Feuerwehr […] kombiniert.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "c3d8975261a62756"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Kinder mit Zuwanderungshintergrund sollen möglichst gleichmäßig auf Kitas und Grundschulen eines Einzugsgebiets verteilt werden.",
+      "zitat": "Wir setzen uns dafür ein, Kinder mit Zuwanderungshintergrund möglichst gleichmäßig auf Kitas und Grundschulen innerhalb eines Einzugsgebiets bzw. unmittelbar benachbarter Einzugsgebiete verteilen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "b6ef889fec4269e1"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Gezielte prozentuale Verteilung ausländischer Kinder in Kindergärten und Schulen, Quote 30 Prozent, mit Transport in andere Stadtviertel.",
+      "zitat": "Zur Verhinderung eines weiteren Absinkens unseres Bildungsniveaus ist zudem eine gezielte prozentuale Verteilung der Ausländerkinder auch in den Kindergärten […] erforderlich, wobei eine Quote von 30 % nicht überschritten werden sollte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "242d9174b59463ab"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Asylbewerber sollen nach Sozialraum und Infrastruktur der Bezirke verteilt werden, stark belastete Bezirke entlastet und Ansiedlung mit Infrastrukturzuschuss verbunden werden.",
+      "zitat": "Bei der Unterbringung von Asylbewerbern innerhalb [Land] müssen die Bezirke, die bislang am meisten geleistet haben, entlastet werden. Die Verteilung der Asylbewerber darf nicht weiterhin ohne Ansehen der sozialräumlichen und demographischen Merkmale der Bezirke und der vorhandenen Infrastruktur erfolgen. Wir unterstützen die Idee, die Ansiedlung mit einem Infrastrukturzuschuss für den betroffenen Bezirk zu verbinden.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "7845107f6bd0e537"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Unbürokratischen Zugang zur Staatsangehörigkeit für weitere Gruppen schaffen",
+      "zitat": "Wir wollen, dass zum Beispiel auch Alleinerziehende, pflegende Angehörige und Menschen mit Behinderung und schweren Erkrankungen gleichberechtigten und unbürokratischen Zugang dazu erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6702
+      ],
+      "pruefsumme": "e2746852170bbf88"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Moratorium für laufende und neue Einbürgerungsanträge, bis die zentralisierten Verfahren überprüft sind.",
+      "zitat": "In [Land] sind alle laufenden Einbürgerungsverfahren und alle neu gestellten Anträge einem Moratorium zu unterstellen, bis alle seit dem 1. Januar 2024 zentralisierten Einbürgerungsverfahren im LEA auf Unregelmäßigkeiten […] überprüft und alle unrechtmäßigen und betrügerisch erlangten Einbürgerungen gemäß § 35 StAG zurückgenommen worden sind.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "4caefcd86a0f60cc"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Asylbewerber in zentralen Unterkünften unterbringen, nicht in Wohnungen.",
+      "zitat": "Eine [Partei]-geführte Landesregierung wird Asylanten in zentralen Unterkünften einquartieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "2ddb54829720896d"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Spekulation mit Bauland eindämmen und Stadtentwicklung mit gemischten Quartieren fördern.",
+      "zitat": "Wir wollen die Spekulation mit Bauland eindämmen sowie eine aktive, langfristige Bodenpolitik und eine nachhaltige Stadtentwicklungspolitik mit gemischten Quartieren fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "28fa45304e8afdab"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Wohnraum aus kooperativer Baulandentwicklung bevorzugt Einheimischen nach Punktesystem zur Verfügung stellen.",
+      "zitat": "Dazu ist das Modell der kooperativen Baulandentwicklung dahingehend anzupassen, dass der geschaffene Wohnraum grundsätzlich bevorzugt Einheimischen nach dem Punktesystem zur Verfügung gestellt wird.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "eb0a0ea8b370f091"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Höhere Vermietungsquoten für Geflüchtete und Wohnungslose im mietpreis- und belegungsgebundenen Wohnraum.",
+      "zitat": "Wir wollen die Quoten für die mietpreis- und belegungsgebundene Vermietung deutlich erhöhen und höhere Kontingente für wohnungslose Menschen einrichten, zu denen auch viele Geflüchtete gehören.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "68f308a13e059eb9"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "land",
+      "beschreibung": "Jeder Bezirk muss Grundstücke oder Immobilien für Gemeinschaftsunterkünfte bereitstellen.",
+      "zitat": "Jeder Bezirk wird zudem verpflichtet, Grundstücke oder Immobilien für Gemeinschaftsunterkünfte zur Verfügung zu stellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "ef3eab1964c36c6c"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Geflüchtete aus Unterkünften über Kooperationsverträge in eigenen Wohnraum vermitteln.",
+      "zitat": "Außerdem wollen wir durch Kooperationsverträge zwischen landeseigenen Wohnungsbaugesellschaften, dem Land und den Bezirken mehr Menschen aus Geflüchtetenunterkünften in eigenen Wohnraum vermitteln.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "6d36389a1391ceef"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "bund",
+      "beschreibung": "Jobturbo für Ukrainer und andere Flüchtlinge mit Schutzstatus umsetzen.",
+      "zitat": "Der versprochene Jobturbo für Ukrainer und andere Flüchtlingsgruppen mit Schutzstatus muss endlich umgesetzt werden.",
+      "ursachen_ids": [
+        6708
+      ],
+      "pruefsumme": "4e38eee8b8de513d"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Förderung von Quartierslösungen, Mehrgenerationenhäusern und genossenschaftlichem Wohnen als Beitrag zum sozialen Zusammenhalt.",
+      "zitat": "Förderung innovativer Wohnkonzepte, von Quartierslösungen, Mehrgenerationenhäusern und genossenschaftlichem Wohnen als Beitrag zum sozialen Zusammenhalt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "84fcefb7b20a2055"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "bund",
+      "beschreibung": "Verschärfung der Visa-Verfahren gegen Missbrauch legal erteilter Visa.",
+      "zitat": "Bekämpfung des Missbrauchs legal erteilter Visa zum Zweck der Asylantragstellung durch eine Verschärfung der VISA-Verfahren mit den entsprechenden Staaten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6703
+      ],
+      "pruefsumme": "63543c7ce3af50f6"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Unkontrollierte Einwanderung beenden.",
+      "zitat": "Gleichzeitig wollen wir die unkontrollierte Einwanderung beenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "9c9aa4420e9de933"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Verwaltung geht aktiv auf Berechtigte zu und informiert sie über das Einbürgerungsverfahren.",
+      "zitat": "Wir setzen uns dafür ein, dass die Verwaltung aktiv auf diejenigen Menschen zugeht, die die Voraussetzungen für die Einbürgerung erfüllen, um sie über das Einbürgerungsverfahren zu informieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "7ffb262804eac8ff"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Unterbringung von Asylsuchenden in zentralen Aufnahmeeinrichtungen für die Dauer des Asylverfahrens.",
+      "zitat": "Unterbringung in zentralen Aufnahmeeinrichtungen für die Dauer des Asylverfahrens",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "302043ef481966ba"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Gemeinschaftsunterkünfte für Geflüchtete schrittweise abbauen",
+      "zitat": "Danach bauen wir Gemeinschaftsunterkünfte schrittweise ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "56c0cd3bb4419f3c"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Aussetzung des Familiennachzugs, vom Bund gefordert.",
+      "zitat": "Hierzu fordern wir die grundsätzliche Aussetzung des Familiennachzugs",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "1a1a2169b232520c"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "bund",
+      "beschreibung": "Digitale Angebote zum Spracherwerb vom ersten Tag an schaffen",
+      "zitat": "Ergänzend wollen wir digitale Angebote zum Spracherwerb vom ersten Tag an schaffen.",
+      "ursachen_ids": [
+        6707,
+        6708
+      ],
+      "pruefsumme": "36c322bb144f1702"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Familiennachzug zu subsidiär Schutzbedürftigen weiterhin ermöglichen",
+      "zitat": "Wir werden die Familienzusammenführung für subsidiär Schutzbedürftige weiterhin ermöglichen, da sie eine entscheidende Voraussetzung für eine gelungene Integration darstellt.",
+      "ursachen_ids": [
+        6704
+      ],
+      "pruefsumme": "de5e5b5143512e08"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Landeseigene Wohnungsunternehmen erhalten mehr Spielraum bei der Vergabe, um die [Land] Mischung in Quartieren zu sichern.",
+      "zitat": "Wir werden die [Land] Mischung in den Quartieren sichern und stärken. Dazu wollen wir den landeseigenen Wohnungsunternehmen mehr Spielraum bei der Vergabe von Wohnungen geben, um ein ausgewogenes Verhältnis zwischen WBS-gebundenen und frei finanzierten Wohnungen sicherzustellen.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "81be31e6b12a63e2"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "bund",
+      "beschreibung": "Bewährte Integrationskurse für Familien mit Zuwanderungsgeschichte fortführen.",
+      "zitat": "Familien bei Integration unterstützen. Für Familien mit Zuwanderungsgeschichte führen wir bewährte Programme fort. Dazu zählen die speziellen Integrationskurse oder die Förderung von Müttern mit Zuwanderungsgeschichte, um deren Berufseinstieg zu ebnen.",
+      "ursachen_ids": [
+        6707
+      ],
+      "pruefsumme": "f84bc9211f58aae1"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "Integrationsaufgaben der Kommunen vollständig von Bund und Ländern übernehmen lassen",
+      "zitat": "An die Kommunen übertragene Aufgaben wie die Bereitstellung von Rettungsdiensten, die Unterbringung und Integration von Geflüchteten oder beispielsweise die Jugendsozialarbeit müssen vollständig von Bund und Ländern übernommen werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "7d1cebc906450e08"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Finanzierung von Unterbringung, Betreuung und Integration durch Land und Bund.",
+      "zitat": "Verlässliche Finanzierung von Unterbringung, Betreuung und Integration durch Land und Bund.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "42f97e6d3fa53c29"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Ankunftsstrukturen durch Zentralisierung und Digitalisierung optimieren, Ausländerbehörden stärken",
+      "zitat": "Wir werden durch mehr Zentralisierung, Digitalisierung und Entbürokratisierung die Ankunftsstrukturen optimieren, um Verfahren zu beschleunigen und klare Perspektiven zu schaffen. Dazu stärken wir die Ausländerbehörden, verbessern den Datenaustausch und etablieren One-Stop-Government-Verfahren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6703
+      ],
+      "pruefsumme": "b4ad4a97933684ac"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Asylverfahren auch in Drittstaaten ermöglichen, wenn dort sichere, rechtsstaatliche Verfahren gewährleistet sind.",
+      "zitat": "Asylverfahren sollen zudem auch in Drittstaaten stattfinden, wenn Schutzsuchende dort sicher und rechtstaatliche Verfahren gewährleistet sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "5561abe65c3e961e"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Freie Plätze in bestehenden Unterkünften vollständig belegen.",
+      "zitat": "Freie Plätze in bestehenden Unterkünften vollständig zu belegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "5ed2310c2da5f791"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Asylbehörden und Gerichte vorrangig mit Personal ausstatten und Verfahren auf drei Monate straffen.",
+      "zitat": "Die für Asylverfahren zuständigen Behörden und Gerichte müssen vorrangig mit Personal ausgestattet und die Verfahren so gestrafft werden, dass sie im Normalfall in drei Monaten abgeschlossen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "ce88695e1d2fcea2"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Einbürgerungsrückstau beenden; zusätzlich nicht-digitale Antragstellung ermöglichen.",
+      "zitat": "Neben der digitalen Antragstellung muss im Sinne der Barrierefreiheit auch eine nicht-digitale Antragstellung ermöglicht werden und der Einbürgerungsrückstau beendet werden.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "d1f245d60efcb119"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Klares Bekenntnis zu Freiheit, Gleichberechtigung, Demokratie und Rechtsstaat von Zuwandernden verlangen.",
+      "zitat": "Wir verlangen ein klares Bekenntnis zu Freiheit, Gleichberechtigung, Demokratie und Rechtsstaat.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6702
+      ],
+      "pruefsumme": "97519face7e9fbf8"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "bund",
+      "beschreibung": "Ausländerbehörden sollen zu Einwanderungsbehörden werden",
+      "zitat": "Die bisherigen Ausländerbehörden werden so zu Einwanderungsbehörden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "c167dfcfbf3f15f1"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Integrative Stadtteilarbeit, Nachbarschaftsprojekte und interkulturelle Feste in den [Land] Kommunen sollen finanziert werden, um Menschen mit und ohne Migrationshintergrund zusammenzubringen.",
+      "zitat": "Deshalb wollen wir kulturelle Begegnungen und integrative Stadtteilarbeit in den [Land] Kommunen fördern. Wir setzen uns für die Finanzierung von Nachbarschaftsprojekten, interkulturelle Festen und Sportvereinen ein, um Menschen mit und ohne Migrationshintergrund zusammenbringen und kulturelle Vorbehalte abzubauen.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "75bed2541833c5eb"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Durchmischung im Wohnungsbestand fördern, Tauschprogramme unterstützen und Gentrifizierung entgegenwirken.",
+      "zitat": "Wir wollen Durchmischung fördern, Tauschprogramme unterstützen und Gentrifizierung entgegenwirken, um Wohnraum für Familien, barrierefreies Wohnen und Senior*innen zu sichern.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "44f94a5c214dd48a"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Migrationsberatungsstellen und Jugendmigrationsdienste stärken, damit sie Neuankommende von Beginn an beraten",
+      "zitat": "Wir stärken die Migrationsberatungsstellen und die Jugendmigrationsdienste, damit sie Menschen von Beginn an beraten können.",
+      "ursachen_ids": [
+        6708
+      ],
+      "pruefsumme": "5a6e193d88f8b2c4"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Bei Familiennachzug im Ehegattenfall auf Sprachnachweise vor der Einreise verzichten",
+      "zitat": "Die Verfahren des Familiennachzugs wollen wir beschleunigen und von Sprachnachweisen im Rahmen der Familienzusammenführung vor der Einreise absehen.",
+      "ursachen_ids": [
+        6705
+      ],
+      "pruefsumme": "37e65ca8017744a9"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Bezirke erhalten Flexibudgets für besonders belastete Nachbarschaften, um soziale Ungleichheiten vor Ort zu bekämpfen.",
+      "zitat": "Um soziale Ungleichheiten vor Ort gezielt zu bekämpfen, wollen wir die Bezirke mit Flexibudgets für besonders belastete Nachbarschaften ausstatten.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "e354e83036fb4c74"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Familiennachzug zu subsidiär Schutzberechtigten aussetzen.",
+      "zitat": "Kein Nachzug. Wir setzen den Familiennachzug zu subsidiär Schutzberechtigten aus und beenden alle freiwilligen Aufnahmeprogramme.",
+      "ursachen_ids": [
+        6704
+      ],
+      "pruefsumme": "97ffa7c8dadaee0f"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Ausländerbehörden personell und organisatorisch stärken, damit Verfahren schneller abgeschlossen werden.",
+      "zitat": "Ausländerbehörden personell und organisatorisch stärken, damit Verfahren schneller abgeschlossen werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "b08bb715fd97d95c"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "bund",
+      "beschreibung": "Geflüchtete dezentral und in Wohnungen statt in Sammelunterkünften unterbringen.",
+      "zitat": "Geflüchtete wollen wir bundesweit dezentral und in Wohnungen unterbringen",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "f723c29b9b7974fc"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Zahl der Rückführungen erhöhen und die Ausreisepflicht durchsetzen.",
+      "zitat": "Zahl der Rückführungen erhöhen. Asylbewerber ohne Schutzberechtigung müssen unser Land wieder verlassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "f2b50693b4edce43"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Einbürgerungstest schwerer machen (Aufsatz statt Multiple Choice) und die Anforderungen an Einbürgerung erhöhen.",
+      "zitat": "Wir werden darauf hinwirken, den Schwierigkeitsgrad der Fragen deutlich anzuheben. […] Die Anforderungen an eine Einbürgerung sind generell zu erhöhen.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "78a055d24021198f"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Milieuschutz-Regeln lockern, damit bauliche Veränderungen und Neubau leichter werden.",
+      "zitat": "Wir streben eine Gesetzesänderung an, so dass bauliche Veränderungen und Neubautätigkeit leichter durchgeführt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "c50fb57df32efc70"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Sozialer Wohnungsbau und gemischte Quartiere, in denen Menschen unterschiedlichen Alters, Einkommens und Herkunft zusammenleben",
+      "zitat": "Sozialer Wohnungsbau ist ein zentrales Instrument gegen Verdrängung und Segregation. Wir setzen auf gemischte Quartiere, in denen Menschen unterschiedlichen Alters, Einkommens und Herkunft zusammenleben.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "2053382cd2ac25a5"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "bund",
+      "beschreibung": "Familiennachzug ermöglichen und bestehende Einschränkungen aufheben",
+      "zitat": "Daher wollen wir weiter den Familiennachzug ermöglichen und existierende Einschränkungen aufheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6704
+      ],
+      "pruefsumme": "5f02da984e156f59"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Einbürgerungen aus den Ausländerbehörden von Kommunen und Landkreisen in eine zentrale Landesbehörde verlagern.",
+      "zitat": "Einbürgerungen werden bisher von den Ausländerbehörden der Kommunen und Landkreise vorgenommen. Wir werden diese Aufgabe in eine zentrale Landesbehörde verlagern.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "3f44146112cd7b9c"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Förderprogramm für lokale Initiativen, die den Zusammenhalt im Quartier stärken (etwa Nachbarschaftsregale).",
+      "zitat": "Ein Förderprogramm schaffen, mit dem wir lokale Initiativen für Nachbarschaftsregale und Plauderbänke unterstützen, um den sozialen Zusammenhalt im Quartier zu stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "ec9819cc3b1fe14b"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "bund",
+      "beschreibung": "Umfassende Visaliberalisierung und offenes Einwanderungsrecht; kein Bezug zur Familie.",
+      "zitat": "Wir setzen uns für eine umfassende Visaliberalisierung sowie für ein offenes und solidarisches Einwanderungsrecht ein",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6703
+      ],
+      "pruefsumme": "7cb18532bf8e588f"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Geflüchtete sollen vor allem in Wohnungen und kleineren Gemeinschaftsunterkünften in allen Bezirken untergebracht werden.",
+      "zitat": "In der Neuaufstellung der Unterbringung setzen wir in erster Linie auf Wohnungen und kleinere Gemeinschaftsunterkünfte in allen Bezirken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "d43f5549aa9ff2c4"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Behörden sollen den Ermessensspielraum bei Einbürgerungen restriktiv nutzen, wenn Integrationsleistungen fehlen.",
+      "zitat": "Eine [Partei]-geführte Landesregierung wird dafür sorgen, dass deutsche Pässe in [Land] nicht mehr wie Ramschware feilgeboten werden. Stattdessen sollen die Behörden angehalten werden, bei beantragten Einbürgerungen den ihnen zustehenden Ermessensspielraum maximal restriktiv zu nutzen, wenn die Antragsteller keine ausreichenden Integrations- bzw. Assimilationsleistungen vorweisen können.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "05e0c461a8e87cfe"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Bei überforderten Städten und Kommunen nach Prüfung Zuzugsstopps für Flüchtlinge verhängen.",
+      "zitat": "Eine [Partei]-geführte Landesregierung wird Anträge überforderter Städte und Kommunen prüfen und nach einem positiven Befund Zuzugsstopps für „Flüchtlinge“ verhängen.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "2d8b0432dea4a3b5"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "bund",
+      "beschreibung": "Berufsbegleitenden Spracherwerb ermöglichen, ohne die Arbeitsvermittlung aufzuschieben.",
+      "zitat": "Berufsbegleitender Spracherwerb. In vielen Branchen und Berufen sind nicht abgeschlossene Integrations- oder Sprachkurse kein Grund, die Arbeitsvermittlung aufzuschieben. Wir sorgen dafür, dass der Spracherwerb auch berufsbegleitend erfolgt.",
+      "ursachen_ids": [
+        6707
+      ],
+      "pruefsumme": "4d4faa234df5335b"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "bund",
+      "beschreibung": "Schnellere Anerkennung von Qualifikationen und Abschlüssen auch von Nicht-EU-Bürger*innen.",
+      "zitat": "Qualifikationen und Abschlüsse auch von Nicht-EU-Bürger*innen müssen schneller anerkannt werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "534b9412d7759c64"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "bund",
+      "beschreibung": "Subsidiären Schutzstatus abschaffen.",
+      "zitat": "Subsidiären Schutzstatus abschaffen. Wir wirken auf europäischer Ebene darauf hin, zum ursprünglichen Geist der Genfer Flüchtlingskonvention zurückzukehren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6704
+      ],
+      "pruefsumme": "4ecb7da95ae0f56c"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "bund",
+      "beschreibung": "Grenzen selbst kontrollieren und illegal Einreisende an der Grenze zurückweisen.",
+      "zitat": "Wir werden stattdessen unsere Grenzen wieder selbst kontrollieren und die Bundespolizei als Grenzbehörde einsetzen, um illegale Einreisen wirksam zu unterbinden und illegal einreisende Personen konsequent an der Grenze zurückweisen zu können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "e855dd7b0bf0c574"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "bund",
+      "beschreibung": "Außengrenzen der EU stärker schützen und kontrollieren",
+      "zitat": "Wir wollen, dass die Außengrenzen der EU stärker geschützt und kontrolliert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6708
+      ],
+      "pruefsumme": "85dfd615af0e954c"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Ausländerbehörden im Land besser ausstatten und zu Migrationszentren weiterentwickeln.",
+      "zitat": "Wir werden die Ausländerbehörden im Land besser ausstatten und zu Migrationszentren konzeptionell weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "650077865897dc42"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Quote für mietpreisgebundene Wohnungen (WBS) bei der kooperativen Baulandentwicklung auf 50 Prozent erhöhen.",
+      "zitat": "Das [Land] Modell der kooperativen Baulandentwicklung entwickeln wir weiter und erhöhen die Quote für mietpreisgebundenen Wohnraum (WBS-Wohnungen) auf 50 Prozent.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "56b9b6c613efc493"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "land",
+      "beschreibung": "Einbürgerungszahlen steigern und eine Einbürgerungskampagne starten",
+      "zitat": "Wir steigern die Einbürgerungszahlen weiter. […] Wir starten eine Einbürgerungskampagne, mit der wir alle Bürger*innen ansprechen, die die Voraussetzungen erfüllen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "c8248ebedeec0a50"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Fonds für Kommunen, die Geflüchtete freiwillig aufnehmen.",
+      "zitat": "Einen Fonds für Willkommenskommunen einrichten, um die freiwillige Aufnahme von Geflüchteten zu unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "92705200522c9745"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Geflüchtete in geordneter, zentraler Unterbringung in Großunterkünften mit Beschulung und Betreuung.",
+      "zitat": "In der Zeit eines ungeklärten Aufenthaltsstatus setzen wir auf eine geordnete und zentrale Unterbringung in leistungsfähigen Großunterkünften, die auch Angebote wie Beschulung und Betreuung umfassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "dc60d23a972a6ea6"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "bund",
+      "beschreibung": "Einbürgerung schon nach drei Jahren und generelle doppelte Staatsbürgerschaft rückgängig machen.",
+      "zitat": "Wir machen die Express-Einbürgerung der Ampel rückgängig, ebenso wie die generelle Möglichkeit der doppelten Staatsbürgerschaft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6702
+      ],
+      "pruefsumme": "b7d81e6327dc5687"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "In Gemeinden keine neuen Asylzentren und keine Quote für Zuweisungen von Migranten zulassen.",
+      "zitat": "In unseren Gemeinden darf es keine neuen Asylzentren und keine Quote für Zuweisungen geben.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "9edc85fc4a897f66"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Förderung des sozialen Wohnungsbaus in Innenstädten nach dem Drittel-Mix-Modell, um Segregation zu verhindern.",
+      "zitat": "Die Förderung des sozialen Wohnungsbaus in den Innenstädten in Anlehnung an das [Land] Drittel-Mix-Modell (ein Drittel öffentlich geförderter Wohnungsbau, ein Drittel Eigentumswohnungen, ein Drittel frei finanzierte Wohnungen) kann Segregation verhindern.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "8de292f666bf6d54"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Bestände in Quartieren mit wenig kommunalem Anteil gezielt ankaufen, um gemischte Bevölkerungsstrukturen zu sichern",
+      "zitat": "Ältere größere Bestände kaufen wir nur noch gezielt an. Das gilt für Quartiere mit niedrigem kommunalem Anteil. So reduzieren wir räumliche […] Ungleichgewichte und sichern gemischte Stadt- und Bevölkerungsstrukturen.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "04f043f75be3730d"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "bund",
+      "beschreibung": "Kommunen für Integrationsoffensive finanziell stärken; Sprach- und Integrationskurse direkt nach der Ankunft anbieten",
+      "zitat": "Dazu zählt das Angebot von ausfinanzierten, bedarfsgerechten und qualifizierten Integrations- und Sprachkursen, die direkt nach der Ankunft zugänglich sind.",
+      "ursachen_ids": [
+        6707,
+        6708
+      ],
+      "pruefsumme": "e80538497fe5c356"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "bund",
+      "beschreibung": "Geflüchtete dezentral unterbringen",
+      "zitat": "Die dezentrale Unterbringung ist zu bevorzugen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "7632bde9fb30abdb"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Kommunen bei der Wohnraumversorgung Geflüchteter unterstützen.",
+      "zitat": "Kommunen bei der Wohnraumversorgung Geflüchteter unterstützen, Hilfe- und Selbsthilfeorganisationen von Geflüchteten stärken.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "7edc8e16dab1d7ac"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Kreis der Wohnberechtigungsschein-Berechtigten eingrenzen, damit Menschen mit besonderem Wohnbedarf eher eine Wohnung erhalten.",
+      "zitat": "Wir werden den Kreis der Wohnberechtigungsschein-(WBS-)Berechtigten eingrenzen, damit die Berechtigten für einen „WBS mit besonderem Wohnbedarf“ wieder eine bessere Chance haben, überhaupt eine WBS-Wohnung zu erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "8a4fb51f0d7fe5ce"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Ausländerbehörden bei der Digitalisierung unterstützen; Aufenthaltstitel für eine Beschäftigung innerhalb von vier Wochen erteilen.",
+      "zitat": "Um die genannten Ziele zu erreichen, wollen wir die Ausländerbehörden in den Landkreisen und kreisfreien Städten bei der Umsetzung von Digitalisierungsvorhaben unterstützen. Ziel ist es, dass Aufenthaltstitel, die zur Aufnahme einer Beschäftigung berechtigen, innerhalb von vier Wochen erteilt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "3e41e4813ae4ca17"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "bund",
+      "beschreibung": "Breites Angebot an Deutsch- und Integrationskursen schaffen.",
+      "zitat": "Wir schaffen bessere Startchancen durch ein breites Angebot an Deutsch- und Integrationskursen.",
+      "ursachen_ids": [
+        6707
+      ],
+      "pruefsumme": "4828efdf4afd0027"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "bund",
+      "beschreibung": "Erleichterungen bei Wohnsitzauflage und Residenzpflicht für Opfer häuslicher Gewalt",
+      "zitat": "Wir wollen auch geflüchtete Frauen besser vor Gewalt schützen. Für Opfer häuslicher Gewalt wollen wir Erleichterungen bei Residenzpflicht und Wohnsitzauflage schaffen.",
+      "ursachen_ids": [
+        6706
+      ],
+      "pruefsumme": "c6756a34efa1b784"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "Kein Neubau und keine Umwidmung von Modularen Unterkünften (MUF) zu Wohnungen.",
+      "zitat": "Kein Neubau von MUF und Umwidmung bestehender MUF zu Wohnungen für alle [Land].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "3234a6a1cfee497b"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Einbürgerung beschleunigen und Mehrstaatlichkeit ermöglichen.",
+      "zitat": "Wir setzen uns für die Ermöglichung von Mehrstaatlichkeit und die Beschleunigung der Einbürgerung ein.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "cf51bf3b130268a2"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Persönliche Vorsprache und Vier-Augen-Prinzip bei der Prüfung von Sprache, Integration und Verfassungstreue.",
+      "zitat": "Die verbindliche persönliche Vorsprache und Anwendung des Vier-Augen-Prinzips zur Überprüfung von Sprachkenntnissen, erfolgter Integration und Verfassungstreue.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "a90452680a19d801"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Quartiersmanagement fortführen und weiterentwickeln.",
+      "zitat": "Deshalb werden wir Volksentscheide umsetzen und das bestehende Quartiersmanagement fortführen und weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "e3f0826da71a5cf4"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Einbürgerungsreform des Bundes über den Bundesrat zurücknehmen, damit die verkürzte Einbürgerung endet.",
+      "zitat": "Eine [Partei]-geführte Landesregierung wird sich im Bundesrat für die Rücknahme des Einbürgerungsgesetzes der Ampelregierung im Bund einsetzen. Die Turbo-Einbürgerung muss beendet werden, und zwar sofort.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "86fd59610a94f723"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Dauerhaftes Bleiberecht an Lebensunterhalt durch Eigenleistung und ein Bekenntnis zur Verfassung knüpfen.",
+      "zitat": "Das dauerhafte Bleiberecht wollen wir daher an zwei wesentliche Bedingungen knüpfen: das Bestreiten des Lebensunterhalts durch Eigenleistung und das glaubhafte Bekenntnis zu den Grundwerten unserer Verfassung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6701
+      ],
+      "pruefsumme": "50611ac9e0ddc5e8"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Entscheidung über Einbürgerungen im Landesamt nur durch einen Beamten.",
+      "zitat": "Aufgrund des besonderen Treueverhältnisses zum Staat sowie der hoheitlichen Verantwortung von Beamten darf im LEA die letztendliche Entscheidung über eine Einbürgerung ausschließlich durch einen Beamten getroffen werden.",
+      "ursachen_ids": [
+        6701
+      ],
+      "pruefsumme": "9c4793458a86270e"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Großsiedlungen sanieren, ohne dass die Mieten steigen (Aktionsprogramm für Aufwertung der Quartiere).",
+      "zitat": "Mit dem Aktionsprogramm „Schöner wohnen im Quartier“ wollen wir die Wohnungsbestände in den Großsiedlungen sanieren, ohne dass die Mieten steigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6706
+      ],
+      "pruefsumme": "dc2f8d564632cc78"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "bund",
+      "beschreibung": "Ausländerzentralregister modernisieren und zur zentralen Informationsplattform im Ausländerrecht machen",
+      "zitat": "Dazu gehört, dass wir das Ausländerzentralregister (AZR) modernisieren und es zur zentralen Informationsplattform im Ausländer- und Asylrecht machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6703
+      ],
+      "pruefsumme": "272724fbdb82b0f5"
+    }
+  ]
+}

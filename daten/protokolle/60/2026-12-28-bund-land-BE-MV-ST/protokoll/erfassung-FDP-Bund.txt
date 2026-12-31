@@ -1,0 +1,31 @@
+{
+  "partei_id": 14,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Zulassung von Pflanzenschutzmitteln vereinfachen und beschleunigen.", "ursachen_ids": [6001], "zitat": "Zulassungsprozesse von Pflanzenschutzmitteln werden wir vereinfachen und beschleunigen.", "seite": 45 },
+    { "beschreibung": "Agrarförderung ab 2027 auf Produktivität und Technologien ausrichten; Mittel prioritär für nachhaltige Intensivierung.", "ursachen_ids": [6001], "zitat": "In der neuen Förderperiode der Gemeinsamen EU-Agrarpolitik ab 2027 sollen Produktivität und Technologien stärker gefördert werden. Knappe Haushaltsmittel müssen prioritär zur nachhaltigen Intensivierung eingesetzt werden.", "seite": 45 },
+    { "beschreibung": "Dokumentationspflichten und Auflagen für Landwirte abschaffen.", "ursachen_ids": [], "ursachen_offen": [6001], "zitat": "Zwecklose und unverhältnismäßige Dokumentationspflichten und Auflagen schaffen wir ab.", "seite": 45 },
+    { "beschreibung": "Neue Züchtungsmethoden (Gentechnik) in der Landwirtschaft nutzen.", "ursachen_ids": [], "ursachen_offen": [6001], "zitat": "Die Möglichkeiten von neuen Züchtungsmethoden wie der Genschere CRISPRCas9 wollen wir nutzen.", "seite": 45 },
+    { "beschreibung": "Ersatzgeldzahlungen statt Kompensation durch Ausgleichsflächen als Standard; Gelder für großflächige Schutzmaßnahmen.", "ursachen_ids": [], "ursachen_offen": [6002, 6003], "zitat": "Wir wollen Ersatzgeldzahlungen statt die reale Kompensation durch Ausgleichsflächen zum Standard machen.", "seite": 41 },
+    { "beschreibung": "Ausweisung neuer Bauflächen vereinfachen.", "ursachen_ids": [6003], "buendel": "Ausweisung von Bauland und Gewerbeflächen", "zitat": "Neben der Nachverdichtung und Aufstockung vereinfachen wir auch die Ausweisung neuer Bauflächen.", "seite": 44 },
+    { "beschreibung": "Klimaresilienten Waldumbau mit standortgerechten Baumarten unterstützen.", "ursachen_ids": [6006], "zitat": "Den klimaresilienten Waldumbau mit standortgerechten, auch nicht-heimischen Baumarten unterstützen wir.", "seite": 46 },
+    { "beschreibung": "Mehr Freiräume für nachhaltige Waldwirtschaft; keine Eigentumseingriffe und unnötigen Bewirtschaftungsvorschriften.", "ursachen_ids": [6006], "zitat": "Wir schaffen Freiräume und Handlungsspielräume für eine nachhaltige Waldwirtschaft. […] Eigentumseingriffe und unnötige Bewirtschaftungsvorschriften wird es mit uns nicht geben.", "seite": 46 },
+    { "beschreibung": "Aktives Bestandsmanagement von Wolf und Kormoran durch Bejagung einführen.", "ursachen_ids": [6006], "zitat": "Wir Freie Demokraten werden ein aktives Bestandsmanagement von unter anderem Wolf und Kormoran durch Bejagung einführen.", "seite": 46 }
+  ],
+  "hebel_nicht_gefunden": [
+    { "ursache": 6003, "hebel": "Flächensparziel festlegen oder aufheben", "seiten": [40, 41, 42, 43, 44, 45], "grund": "Kein Flächensparziel und keine Aussage zu Flächenverbrauch; Umwelt-, Infrastruktur-, Bau- und Landwirtschaftskapitel gelesen." },
+    { "ursache": 6003, "hebel": "Innenentwicklung und Brachen", "seiten": [44], "grund": "Nachverdichtung und Aufstockung nur als Nebensatz genannt (\"Neben der Nachverdichtung ... vereinfachen wir ... die Ausweisung neuer Bauflächen\"), keine eigene Zusage; Brachen und Leerstand nicht erwähnt." },
+    { "ursache": 6003, "hebel": "Gemeindefinanzen und Flächenausweisung", "seiten": [43, 44], "grund": "Gemeindefinanzen und Gemeinden als Akteure der Flächenausweisung nicht erwähnt." },
+    { "ursache": 6003, "hebel": "Baurecht im Außenbereich", "seiten": [44], "grund": "Außenbereich nicht erwähnt; Bauordnung und Genehmigungsfiktion betreffen Bauanträge allgemein, nicht Flächen im Außenbereich." }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6004, "seiten": [41, 45], "grund": "Düngung, Nitrat, Gülle, Gewässerrandstreifen, Kläranlagen und Abwasser werden nicht erwähnt; Pflanzenschutz gehört zu 6001." },
+    { "ursache": 6005, "seiten": [40, 45], "grund": "Spurenstoffe, PFAS, Arzneimittel im Wasser und Reinigungsstufen werden nicht erwähnt; Arzneimittelthemen (S. 33) betreffen Zulassung und Preise, nicht Gewässer." },
+    { "ursache": 6002, "seiten": [41], "grund": "Keine Ausweisung, Pflege oder Personalzusage für Schutzgebiete; Ersatzgeld für Bauvorhaben nur als ursachen_offen." }
+  ]
+}
+
+Protokoll (Thema 60): gelesen Inhaltsverzeichnis S. 2–4, Umwelt- und Klimakapitel S. 39–41, Infrastruktur, Bauen und Wohnen S. 42–45, Landwirtschaft S. 45–46, Wald und Jagd S. 46. Fundstellen S. 40 (Aufforstung im Rahmen der CCS-Zertifikate, Klimaschutz, nicht 6006), S. 45 (Pflanzenschutz, Agrarförderung), S. 46 (Waldumbau, Jagd) gelesen.
+Nicht erfasst: CCS und Negativemissionsziel (S. 40) betreffen Klimaschutz. Holz als klimaneutral (S. 46) betrifft den Klimaschutz. Entwaldungsfreie Lieferketten (S. 46) sind keine Waldzusage zu Dürre oder Borkenkäfer. Biogasanlagen und Ernährungsbildung (S. 45–46) gehören nicht zu den Ursachen. Tierhaltung und Tierwohl (S. 44–46) sind nicht 6001. Bekenntnis zu Natur- und Artenschutz von Landwirten und Jägern (S. 46) ist ohne Handlung.
+Richtungen ohne Maßnahme: Schutzgebiete ausweisen oder pflegen, Vertragsnaturschutz (6002) nicht genannt. Dünger, Nitrat, Gewässer (6004) nicht genannt. Spurenstoffe und Kläranlagen (6005) nicht genannt. Waldbesitzer-Hilfe und Stilllegung von Wald (6006) nicht genannt. Flächensparziel, Brachen, Gemeindefinanzen, Außenbereich (6003) siehe hebel_nicht_gefunden.
+Seiten ohne Text: 1, 2 (Titel, Impressum).

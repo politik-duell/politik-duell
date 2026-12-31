@@ -1,0 +1,38 @@
+{
+  "partei_id": 17,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Landwirte bei Umweltauflagen einbeziehen und Kompromisse mit Übergangszeiten und unbürokratischen Förderungen finden.", "ursachen_ids": [6001], "zitat": "Bei Umweltauflagen sind Landwirte einzubeziehen und Kompromisse durch angemessene Übergangszeiträume und unbürokratische Förderungen zu finden.", "seite": 19 },
+    { "beschreibung": "Pflanzenschutzmittel nur nach unabhängiger, transparenter Genehmigung ohne Einfluss der Hersteller zulassen.", "ursachen_ids": [6001], "zitat": "Wir wollen eine verlässliche Herkunftskennzeichnung und bezahlbare Pflanzenschutzmittel, deren Sicherheit durch ein unabhängiges und transparentes Genehmigungsverfahren ohne Einfluss der Hersteller festgestellt wurde.", "seite": 20 },
+    { "beschreibung": "Wälder mit klimaangepassten Baumarten aufforsten.", "ursachen_ids": [6006], "zitat": "Wir wollen den Katastrophenschutz stärken, […] und Wälder mit Baumarten aufforsten, die besser mit den Klimaveränderungen zurechtkommen.", "seite": 20 },
+    { "beschreibung": "Bundesweit eine vom Bund anteilig finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe einführen.", "ursachen_ids": [], "ursachen_offen": [6001], "zitat": "Zur Anpassung an klimabedingte Wetterextreme wollen wir eine vom Bund anteilig finanzierte Mehrgefahrenversicherung für landwirtschaftliche Betriebe bundesweit etablieren.", "seite": 20 },
+    { "beschreibung": "Steuerermäßigung für Agrardiesel zurücknehmen.", "ursachen_ids": [], "ursachen_offen": [6001], "zitat": "Die Streichung der Steuerermäßigung für Agrardiesel wollen wir zurücknehmen.", "seite": 19 },
+    { "beschreibung": "Marktmacht von Konzernen in Verarbeitung und Handel begrenzen.", "ursachen_ids": [], "ursachen_offen": [6001], "zitat": "Es braucht eine Begrenzung der Marktmacht von Konzernen in der Verarbeitung und im Handel.", "seite": 19 },
+    { "beschreibung": "Bezahlbaren Boden zum Erhalt land- und forstwirtschaftlicher Flächen sichern.", "ursachen_ids": [], "ursachen_offen": [6003], "zitat": "Wir fordern bezahlbaren Boden zum Erhalt land- und forstwirtschaftlicher Flächen.", "seite": 19 },
+    { "beschreibung": "Photovoltaik darf die landwirtschaftliche Nutzung von Flächen nicht verdrängen.", "ursachen_ids": [], "ursachen_offen": [6003], "zitat": "Photovoltaikanlagen dürfen die agrarische Nutzung nicht verdrängen.", "seite": 20 },
+    { "beschreibung": "Initiativen gegen Leerstand von Wohnraum und gegen Umwandlung in Ferienwohnungen unterstützen.", "ursachen_ids": [], "ursachen_offen": [6003], "buendel": "Innenentwicklung und Brachen", "zitat": "In Bund, Ländern und Kommunen befürworten wir Initiativen zur strengeren Regulierung der Umwandlung von Wohnungen in gewerbliche Ferienwohnungen sowie gegen den Leerstand von Wohnraum.", "seite": 28 },
+    { "beschreibung": "Spekulation mit Bauland eindämmen und aktive, langfristige Bodenpolitik fördern.", "ursachen_ids": [], "ursachen_offen": [6003], "zitat": "Wir wollen die Spekulation mit Bauland eindämmen sowie eine aktive, langfristige Bodenpolitik und eine nachhaltige Stadtentwicklungspolitik mit gemischten Quartieren fördern.", "seite": 28 }
+  ],
+  "hebel_nicht_gefunden": [
+    { "ursache": 6003, "hebel": "Flächensparziel festlegen oder aufheben", "seiten": [19, 20, 27, 28], "grund": "Kapitel Umwelt (S. 19–20) und Wohnen (S. 27–28) gelesen; kein Flächensparziel und keine Festlegung oder Aufhebung eines solchen Ziels." },
+    { "ursache": 6003, "hebel": "Gemeindefinanzen und Flächenausweisung", "seiten": [16, 28], "grund": "Kommunalfinanzen (S. 16) und Wohnen (S. 28) gelesen; Kommunen sollen Prioritäten selbst setzen, aber ohne Bezug zu Flächenausweisung." },
+    { "ursache": 6003, "hebel": "Baurecht im Außenbereich", "seiten": [28], "grund": "Abschnitt Wohnen und Bauvorschriften (S. 28) gelesen; nichts zu Bauen im Außenbereich." },
+    { "ursache": 6003, "hebel": "Ausweisung von Bauland und Gewerbeflächen", "seiten": [28, 19], "grund": "S. 28 gelesen: Spekulation mit Bauland soll eingedämmt werden, keine Ausweisung; Gewerbeflächen nicht genannt. S. 19 gelesen ohne Treffer." }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6002, "seiten": [19, 20], "grund": "Kapitel Umwelt- und Tierschutz (S. 19–20) gelesen; keine Zusage zu Schutzgebieten, Pflege oder Biotopverbund." },
+    { "ursache": 6004, "seiten": [11, 19, 20], "grund": "Energie- und Umweltkapitel (S. 11) und Landwirtschaft (S. 19–20) gelesen; keine Zusage zu Düngerecht, Nitrat, Kläranlagen oder Seen. ‚Messstellen‘ betrifft Stromnetze." },
+    { "ursache": 6005, "seiten": [20, 26], "grund": "Landwirtschaft (S. 20) und Gesundheit (S. 26) gelesen; keine Zusage zu Spurenstoffen, PFAS oder Arzneimitteln im Wasser." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Agrardiesel", "ursache": 6001, "richtung": "Steuerermäßigung für Höfe zurücknehmen" }
+  ]
+}
+
+--- Protokoll (Thema 60) ---
+Gelesen: Kapitel Respekt für unsere Landwirte, Umwelt- und Tierschutz (S. 19–20); Kapitel Energie und Umwelt (S. 9–13, ohne Treffer zu Wasser, Schutzgebieten oder Natur); Kommunalfinanzen (S. 16); Wohnen (S. 27–28); Gesundheit (S. 26, nur Arzneimittel-Verfügbarkeit, nicht 6005).
+Nicht erfasst: S. 20 „Der Erhalt von Agrarflächen hat für uns Priorität“ und „Wälder, Grünland und Moore sind durch schonende Nutzung zu erhalten“ – Ziel bzw. Leitbild; S. 20 „Ausgleichsmaßnahmen für Bauvorhaben … umzusetzen“ – Naturausgleich, kein Ansatz an 6001–6006; S. 19 Mindesterzeugerpreise („kann“) und regionale Wirtschaftskreisläufe – Preisfragen ohne Naturbezug, nur Möglichkeit; S. 19 Mercosur-Abkommen „lehnen wir ab“ – Position ohne eigene Handlung; S. 20 Wälder und Tierhaltung (Tierleid, Schlachthöfen) – nicht zu 6001–6006 bzw. Tierhaltung; S. 28 Mietendeckel, gemeinnütziger Wohnungsbau – Miete, nicht Fläche; S. 28 Mietpreis- und Baukostenthemen – kein Flächenbezug.
+Hebel-Checkliste 6003: Innenentwicklung und Brachen → Leerstand-Initiative (S. 28) als Grenzfall mit Bündel; übrige Hebel siehe hebel_nicht_gefunden.
+Richtungen ohne Maßnahme: 6002 (Schutzgebiete), 6004 (Nährstoffe), 6005 (Spurenstoffe) – siehe nicht_erfasst.
+Seiten ohne Text: S. 1 (Titelseite).
+Beschlussdatum: PDF nennt kein abweichendes Datum.

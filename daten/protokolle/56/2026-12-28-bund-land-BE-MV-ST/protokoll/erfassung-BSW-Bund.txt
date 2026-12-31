@@ -1,0 +1,23 @@
+{
+  "partei_id": 17,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Bürgergeld durch eine Arbeitslosenversicherung mit 60 % des letzten Nettogehalts für langjährig Versicherte ersetzen", "ursachen_ids": [5601], "zitat": "Das Bürgergeld wollen wir durch eine leistungsstarke und leistungsgerechte Arbeitslosenversicherung und eine faire Grundsicherung ersetzen. […] Um das Abrutschen in die Grundsicherung zu verhindern, sollen langjährig Versicherte so lange 60 Prozent ihres letzten Nettogehalts erhalten, bis ihnen eine zumutbare Beschäftigung angeboten wird oder sie eigenständig eine gefunden haben.", "seite": 22 },
+    { "beschreibung": "Zugang zur Arbeitslosenversicherung für Selbstständige öffnen", "ursachen_ids": [5601], "zitat": "Für Selbstständige möchten wir den Zugang zur Arbeitslosenversicherung öffnen", "seite": 22 },
+    { "beschreibung": "Flächendeckender Zugang zu sozialer Schuldnerberatung mit Entschuldungskonzepten", "ursachen_ids": [], "ursachen_offen": [5601], "zitat": "Zudem braucht es flächendeckenden Zugang zu sozialen Schuldnerberatungsangeboten, die zwischen Gläubigern und Schuldnern vermitteln und bei der Erarbeitung realistischer Entschuldungskonzepte helfen.", "seite": 31 },
+    { "beschreibung": "Gesetzliches Verbot von Strom- und Gassperren", "ursachen_ids": [], "ursachen_offen": [5602], "zitat": "Immer mehr Bürgern fällt es schwer, ihre Strom- und Gasrechnung zu bezahlen. Damit niemand im Winter im Dunkeln sitzen oder frieren muss, wollen wir ein gesetzliches Verbot von Strom- und Gassperren einführen.", "seite": 31 },
+    { "beschreibung": "Bonitätsauskünfte bei Verbraucherverträgen ohne Kredit untersagen; Auskunfteien streng regulieren", "ursachen_ids": [], "ursachen_offen": [5603], "zitat": "Die SCHUFA und andere private Auskunfteien wollen wir streng regulieren, damit die Rechte der Verbraucher gewahrt bleiben. Das Einholen von Bonitätsauskünften bei Verbraucherverträgen, die nichts mit Krediten zu tun haben, sollte untersagt werden.", "seite": 30 },
+    { "beschreibung": "Gesetzlichen Mindestlohn unverzüglich auf 15 Euro anheben", "ursachen_ids": [], "ursachen_offen": [5602], "zitat": "Wir wollen den gesetzlichen Mindestlohn unverzüglich auf 15 Euro anheben.", "seite": 21 },
+    { "beschreibung": "Einkommen bis 7500 Euro brutto steuerlich entlasten", "ursachen_ids": [], "ursachen_offen": [5602], "zitat": "Wir wollen Einkommen bis zu 7500 Euro brutto steuerlich entlasten.", "seite": 16 },
+    { "beschreibung": "Ausbau der Frauenhausplätze und Schutzwohnungen", "ursachen_ids": [], "ursachen_offen": [5605], "zitat": "Bundesweit fehlen über 12.000 Frauenhausplätze. Wir setzen uns das Ziel, die Gewaltschutz- und Hilfesysteme auszubauen, und die Zahl an Schutzwohnungen und Frauenhausplätzen signifikant zu erhöhen.", "seite": 33 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 5604, "seiten": [27, 28], "grund": "Mietendeckel und Mieterhöhungsstopp betreffen Mietkosten, nicht Zahlungsrückstände; keine Mietschuldenübernahme, Schonfrist, Räumungsschutz oder Direktzahlung im Programm." },
+    { "ursache": 5606, "seiten": [22, 27, 28, 33], "grund": "Keine Wohnungsangebote für Wohnungslose, kein Housing First, keine Diskriminierungsregel bei der Wohnungsvergabe. Mietregeln und Sozialwohnungen gehören zu Miete." }
+  ]
+}
+
+PROTOKOLL
+Gelesen: Kapitel 3 „Für eine gerechte Leistungsgesellschaft“ (S. 20–23: Arbeitslosenversicherung, Mindestlohn, Bürgergeld); Steuern und Finanzen (S. 16–17); Wohnen (S. 27–28); Verbraucher und Schulden (S. 29–31); Bildung (S. 24–25) und Familie (S. 32–33) vollständig gelesen, Verkehr (S. 29) ohne Bezug. Fundstellen S. 28 (Mietwucher bei möblierten Zimmern, Treffer 5603 „Wucher“ – Miete, nicht Kredite, nicht erfasst), S. 31 (Schuldnerberatung, erfasst). Pflichtursachen: keine.
+Nicht erfasst: S. 20–21 Mindestrente und Rentenreform (Altersarmut, kein Bezug zu Schulden oder Wohnen); S. 22 Jobcenter-Ausstattung und Mitwirkungspflichten (Arbeitsmarkt); S. 32 Kinderarmut durch Absicherung bei Krankheit und Arbeitslosigkeit (allgemeine Lagebeschreibung, keine Zusage); S. 30 Verbraucherzentralen, Lebensmittelkennzeichnung, Lebensmittelüberwachung (Verbraucherschutz, kein Schuldenbezug); S. 28 Mietendeckel und Bauland (Miete).
+Hinweis: Mindestlohn und Steuerentlastung sind Grenzfälle nach R3 (allgemeine Lohn- und Steuerpolitik, nur ursachen_offen).

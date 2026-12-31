@@ -125,6 +125,11 @@ export interface Nachtrag {
   forderung: string
   /** Ursache → Lösungsrichtungen (Schlüssel in `suchbegriffe`). */
   richtungen: Record<string, string[]>
+  /**
+   * Nachträgliche Ursachen (docs/methode.md): Das Programm wird nach allen ihren Lösungsrichtungen durchsucht, danach
+   * stehen sie in `durchsucht_fuer` – auch ohne Fund. Schon erfasste Stellen zählen zusätzlich für die neue Ursache.
+   */
+  neue_ursachen?: number[]
 }
 
 /** Ursachen eines Nachtrags (undefined = normale Erfassung, alle Ursachen). */
@@ -142,6 +147,11 @@ export function pruefeNachtrag(k: Katalog, e: Erfassung, leitfaden: Leitfaden | 
     if (!Array.isArray(rs) || !rs.length) f.push(`nachtrag: Ursache ${u} ohne Lösungsrichtung`)
     for (const r of Array.isArray(rs) ? rs : [])
       if (!(leitfaden?.suchbegriffe ?? e.suchbegriffe)?.[u]?.[r]?.length) f.push(`nachtrag: Richtung „${r}“ hat im Leitfaden bei Ursache ${u} keine Suchbegriffe – erst dort eintragen (gilt dann für alle Programme)`)
+  }
+  for (const u of n.neue_ursachen ?? []) {
+    if (!k.ursachen.find((x) => x.id === u)?.nachtraeglich) f.push(`nachtrag: neue Ursache ${u} ist im Thema nicht als „nachtraeglich“ gekennzeichnet`)
+    const fehlt = Object.keys(leitfaden?.suchbegriffe?.[u] ?? {}).filter((r) => !n.richtungen[u]?.includes(r))
+    if (!n.richtungen[u] || fehlt.length) f.push(`nachtrag: neue Ursache ${u} braucht alle Lösungsrichtungen des Leitfadens (fehlt: ${fehlt.join(', ') || 'alle'})`)
   }
   return f
 }
@@ -522,6 +532,8 @@ export function ordneKennungen(e: Erfassung, gespeichert: Kennung[], vergebenBis
       }
     }
   }
+  // Zuerst der ganze Inhalt: Zwei Zusagen aus demselben Satz (gleiches Zitat) dürfen ihre Kennungen nicht tauschen.
+  runde((x, m) => x.inhalt_sha !== undefined && x.inhalt_sha === inhaltSha(m) && (x.seite === undefined || x.seite === m.seite))
   runde((x, m) => x.zitat_sha !== undefined && x.zitat_sha === zitatSha(m.zitat))
   runde((x, m) => x.zitat_sha === undefined && x.zitat === anfang(m.zitat) && x.beschreibung === anfang(m.beschreibung))
   runde((x, m) => !!x.zitat && x.zitat === anfang(m.zitat))
@@ -817,6 +829,7 @@ function pruefeEinzel(was: string, b: Einzelbewertung): string[] {
   if (!EVIDENZ.has(b.evidenz)) f.push(`${was}: evidenz muss belegt, gemischt oder offen sein`)
   if (b.wirksamkeit === 3 && b.evidenz !== 'belegt') f.push(`${was}: Wirksamkeit 3 nur mit evidenz „belegt“`)
   if (b.wirksamkeit === 3 && !b.beleg_studie_url) f.push(`${was}: Wirksamkeit 3 nur mit beleg_studie_url (geöffnete Studie, die die Wirkung belegt)`)
+  if (b.beleg_studie_url && !b.beleg_studie_url.startsWith('https://')) f.push(`${was}: beleg_studie_url muss mit https:// beginnen`)
   if (b.begruendung && b.begruendung.length > 300) f.push(`${was}: begruendung ist länger als 300 Zeichen`)
   return f
 }
@@ -1171,6 +1184,8 @@ export function pruefeProgramm(k: Katalog, e: Pick<Erfassung, 'thema_id' | 'leit
     const was = `${name}, Maßnahme ${j + 1}`
     if (!m.beschreibung?.trim()) f.push(`${was}: beschreibung fehlt`)
     else if (m.beschreibung.length > 200) f.push(`${was}: beschreibung ist länger als 200 Zeichen (${m.beschreibung.length})`)
+    // Die Beschreibung erscheint im Spiel; Zweifel an der Zuordnung gehören in ursachen_offen und den Kurzbericht.
+    if (/\((?:grenzfall|allgemein[,)]|zuordnung|ohne (?:nähere|konkrete|bezug)|[^)]*kein \S*bezug|bedingte zusage)|ohne bezug zu/i.test(m.beschreibung ?? '')) f.push(`${was}: interne Notiz in der Beschreibung („(Grenzfall …)“) – streichen, Zweifel als ursachen_offen führen`)
     if (!m.zitat?.trim()) f.push(`${was}: zitat fehlt`)
     else if (m.zitat.length > 800) f.push(`${was}: zitat ist länger als 800 Zeichen`)
     else if (m.beschreibung) {
@@ -1194,7 +1209,10 @@ export function pruefeProgramm(k: Katalog, e: Pick<Erfassung, 'thema_id' | 'leit
     if (!fehlt.length && fehltOffen.length) f.push(`${was}: Ursachen gehören laut Leitfaden zusammen – auch ${fehltOffen.join(', ')} eintragen (ursachen_ids oder ursachen_offen wie die übrigen)`)
     if (m.buendel !== undefined) {
       const erlaubt = alle.flatMap((u) => buendelVon(e.leitfaden, u))
-      if (!erlaubt.includes(m.buendel))
+      const richtung = Object.values(e.leitfaden?.suchbegriffe ?? {}).some((r) => !Array.isArray(r) && Object.keys(r).includes(m.buendel!))
+      if (!erlaubt.includes(m.buendel) && richtung)
+        f.push(`${was}: „${m.buendel}“ ist eine Lösungsrichtung der Suchbegriffe, kein Bündel – jede Zusage einzeln ohne „buendel“ erfassen, mit eigenem Zitat`)
+      else if (!erlaubt.includes(m.buendel))
         f.push(`${was}: Bündel „${m.buendel}“ steht im Leitfaden nicht bei ihren Ursachen – im Protokoll unter „Neue Bündel“ melden; der Koordinator ergänzt den Leitfaden für alle Programme`)
       const vorher = buendelGesehen.get(m.buendel)
       if (vorher !== undefined) f.push(
@@ -1493,6 +1511,11 @@ export function eintragen(k: Katalog, datei: Json, e: Erfassung, b: Bewertung, h
     const bleiben = p.massnahmen.flatMap((m, j) => (verworfen(m, zuordnungVon(i, j)) ? [] : [j]))
     const alt = e.nachtrag ? vorhanden(p) : -1
     if (e.nachtrag && alt < 0) throw new Error(`Nachtrag: ${partei.kurzname} (${p.land ?? 'Bund'}) hat noch keinen Eintrag – erst das Thema erfassen`)
+    const neueUrsachen = (e.nachtrag?.neue_ursachen ?? []).filter((u) => durchsucht.includes(u))
+    if (alt >= 0 && neueUrsachen.length) {
+      const bisher = (abdeckung[alt].durchsucht_fuer as number[] | undefined) ?? durchsucht.filter((u) => !k.ursachen.find((x) => x.id === u)?.nachtraeglich)
+      abdeckung[alt] = { ...abdeckung[alt], durchsucht_fuer: [...new Set([...bisher, ...neueUrsachen])].sort((a, b) => a - b) }
+    }
     if (e.nachtrag && !bleiben.length) continue
     if (!bleiben.length) {
       // Treffer aller Suchbegriffe im Programm: Anhaltspunkt für die zweite Suche vor „geprueft“.
@@ -1532,10 +1555,14 @@ export function eintragen(k: Katalog, datei: Json, e: Erfassung, b: Bewertung, h
     })
     if (alt >= 0) {
       const eintrag = abdeckung[alt]
-      const bisher = (eintrag.massnahmen as Json[] | undefined) ?? []
+      // Dieselbe Stelle ist schon erfasst: Sie zählt zusätzlich für die neue Ursache, statt doppelt dazustehen.
+      const bisher = ((eintrag.massnahmen as Json[] | undefined) ?? []).map((m) => {
+        const dazu = massnahmen.filter((x) => zitatSchluessel(x.zitat) === zitatSchluessel(m.zitat)).flatMap((x) => x.ursachen_ids).filter((u) => neueUrsachen.includes(u))
+        return dazu.length ? { ...m, ursachen_ids: [...new Set([...((m.ursachen_ids as number[] | undefined) ?? []), ...dazu])] } : m
+      })
       const schon = new Set(bisher.map((m) => zitatSchluessel(m.zitat)))
       const neu = massnahmen.filter((m) => !schon.has(zitatSchluessel(m.zitat)))
-      if (!neu.length) continue
+      if (!neu.length && !neueUrsachen.length) continue
       const { keine_massnahme: _k, massnahmen: _m, ...kopfAlt } = eintrag
       abdeckung[alt] = { ...kopfAlt, massnahmen: [...bisher, ...neu] }
       continue

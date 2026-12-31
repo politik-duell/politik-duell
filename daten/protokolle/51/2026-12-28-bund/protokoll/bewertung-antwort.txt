@@ -1,0 +1,97 @@
+{
+  "blind_pruefsumme": "57b03d2a4acc8a73fb9f0abb997eaf60824d62e5a96d5f339570b5945256276e",
+  "neue_instrumente": [
+    { "kennung": "I1", "name": "Verpflichtende, klare Angaben zu Herkunft und Inhalt von Lebensmitteln (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 1, "begruendung": "Dafür: schließt Lücken, die der Europäische Rechnungshof bei Herkunftsangaben sieht. Dagegen: Angaben werden nicht immer verstanden oder genutzt; Pflichtangaben regelt vor allem die EU, nationale Alleingänge sind nur eng begrenzt möglich.", "evidenz": "gemischt", "beleg_studie_url": "https://www.eca.europa.eu/ECAHTML/SR-2024-23/en/body.html" },
+    { "kennung": "I2", "name": "Verdeckte Preiserhöhungen durch weniger Inhalt unterbinden, ohne genanntes Mittel (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Dafür: setzt direkt am Problem an; Österreich verlangt seit April 2026 Hinweise im Handel. Dagegen: Das Mittel bleibt offen, und die Wirkung solcher Hinweispflichten ist noch kaum ausgewertet.", "evidenz": "offen", "beleg_studie_url": "https://www.sozialministerium.gv.at/Services/Aktuelles/archiv-2026/anti-mogelpackungs-gesetz.html" },
+    { "kennung": "I3", "name": "Bundesweiter Reparaturbonus für Geräte (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Dafür: senkt die Kosten, den häufigsten Hinderungsgrund; in Österreich und Thüringen stark genutzt. Dagegen: Wie viele Reparaturen zusätzlich entstehen, ist unsicher, und der Bonus braucht laufend Haushaltsmittel.", "evidenz": "gemischt", "beleg_studie_url": "https://repair.eu/de/?p=4887" },
+    { "kennung": "I4", "name": "Hochwasser- und Starkregenvorsorge ausbauen oder beschleunigen (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Dafür: Vorsorge vermeidet laut EU-Studie deutlich mehr Schäden, als sie kostet. Dagegen: Ob Versicherungsbeiträge dadurch sinken, ist kaum untersucht; Kfz-Schäden bleiben unberührt. Umsetzung vor allem durch Länder, über viele Jahre.", "evidenz": "offen", "beleg_studie_url": "https://www.forschung-und-lehre.de/forschung/was-bietet-den-effizientesten-schutz-bei-hochwasser-5379" },
+    { "kennung": "I5", "name": "Erstattung und Entschädigung bei Verspätung automatisch auszahlen (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Dafür: Betroffene müssten Ansprüche nicht mehr selbst geltend machen. Dagegen: Die Wirkung ist kaum unabhängig gemessen; nötig sind Buchungs- und Zahlungsdaten, und Fluggastrechte regelt die EU.", "evidenz": "offen" },
+    { "kennung": "I6", "name": "Lebensmittelüberwachung und Kontrollen stärken (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Dafür: Der Europäische Rechnungshof sieht schwache Kontrollen bei freiwilligen Angaben und im Onlinehandel. Dagegen: Pflichtangaben werden bereits gut geprüft; zuständig sind die Länder, der Bund kann nur beitragen, Personal ist knapp.", "evidenz": "gemischt", "beleg_studie_url": "https://www.eca.europa.eu/ECAHTML/SR-2024-23/en/body.html" }
+  ],
+  "zuordnung": [
+    { "kennung": "M01", "instrument": "I1", "ursachen": [5106] },
+    { "kennung": "M02", "instrument": "I2", "ursachen": [5107] },
+    { "kennung": "M03", "ursachen": [] },
+    { "kennung": "M04", "ursachen": [] },
+    { "kennung": "M05", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Dafür: Förderung kann Reparaturen günstiger und leichter zugänglich machen. Dagegen: Reparatur ist nur einer von mehreren Punkten, Mittel und Umfang bleiben offen; Erfahrungen mit Förderungen anderswo fallen unterschiedlich aus.", "evidenz": "gemischt", "beleg_studie_url": "https://repair.eu/de/?p=4887" }, "ursachen": [5103] },
+    { "kennung": "M06", "ursachen": [] },
+    { "kennung": "M07", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Dafür: Geschädigte müssten sich nicht mehr selbst anmelden. Dagegen: Bei Flug und Reise sind Fälle oft verschieden; in Großbritannien kam bisher wenig Geld direkt bei Betroffenen an. Das Prozessrecht müsste umgebaut werden.", "evidenz": "gemischt", "beleg_studie_url": "https://www.which.co.uk/policy-and-insight/article/the-opt-out-collective-actions-regime-review-call-for-evidence-which-response-aTZj24Z0cleJ" }, "ursachen": [5104] },
+    { "kennung": "M08", "instrument": "I4", "ursachen": [5105] },
+    { "kennung": "M09", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Dafür: Viele Versicherte teilen das Risiko; in Frankreich sind bei breiter Abdeckung die Beiträge niedrig. Dagegen: Das dortige System stützt sich auf eine Staatsgarantie und gilt als defizitär; wenig Gefährdete zahlen mit.", "evidenz": "gemischt", "beleg_studie_url": "https://www.cec-zev.eu/de/themen/finanzen-und-versicherung/die-franzoesische-elementarschadenversicherung/studie-elementarschadensversicherung/" }, "ursachen": [5105] },
+    { "kennung": "M10", "ursachen": [] },
+    { "kennung": "M11", "instrument": "I2", "ursachen": [5107] },
+    { "kennung": "M12", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 1, "begruendung": "Dafür: Bei Smartphones verbesserten EU-Vorgaben den Zugang zu Ersatzteilen und Anleitungen. Dagegen: Reparaturen bleiben oft teuer; neue Ökodesign-Vorgaben beschließt die EU, Deutschland kann sie nicht allein einführen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.beuc.eu/press-releases/smartphones-now-easier-repair-according-consumer-study" }, "ursachen": [5103] },
+    { "kennung": "M13", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Dafür: Mehr Versicherte verteilen das Risiko breiter, wie Erfahrungen in Frankreich zeigen. Dagegen: Offen bleibt, wie der Schutz ausgeweitet und sozial abgefedert wird; das französische System gilt auch als defizitär.", "evidenz": "gemischt", "beleg_studie_url": "https://www.cec-zev.eu/de/themen/finanzen-und-versicherung/die-franzoesische-elementarschadenversicherung/studie-elementarschadensversicherung/" }, "ursachen": [5105] },
+    { "kennung": "M14", "ursachen": [] },
+    { "kennung": "M15", "ursachen": [] },
+    { "kennung": "M16", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Dafür: Behörden müssten mehr über Lebensmittel und Verstöße offenlegen; das Gesetz ist Bundesrecht. Dagegen: Angaben auf der Packung ändern sich dadurch nicht, Auskünfte muss man meist selbst anfragen; Wirkung kaum untersucht.", "evidenz": "offen" }, "ursachen": [5106] },
+    { "kennung": "M17", "ursachen": [] },
+    { "kennung": "M18", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Dafür: Defekte würden länger kostenlos behoben, Geräte blieben länger nutzbar. Dagegen: Statt Reparatur ist oft Ersatz möglich, Preise könnten steigen; Wirkung kaum untersucht. Updatepflichten sind stark durch EU-Recht geprägt.", "evidenz": "offen" }, "ursachen": [5103] },
+    { "kennung": "M19", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 3, "begruendung": "Dafür: Die EU-Grundlagen bestehen; bei Smartphones verbesserten sie den Zugang zu Ersatzteilen und Anleitungen. Dagegen: Reparaturen bleiben oft teuer, und für viele Gerätearten fehlen noch Vorgaben.", "evidenz": "gemischt", "beleg_studie_url": "https://www.beuc.eu/press-releases/smartphones-now-easier-repair-according-consumer-study" }, "ursachen": [5103] },
+    { "kennung": "M20", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Dafür: macht eine Eigenschaft erkennbar, die man dem Produkt nicht ansieht. Dagegen: betrifft nur einen kleinen Teil der Angaben und gilt für klassische Gentechnik schon; für neue Verfahren entscheidet die EU. Wirkung kaum untersucht.", "evidenz": "offen", "beleg_studie_url": "https://food.ec.europa.eu/plants/new-genomic-techniques_en" }, "ursachen": [5106] },
+    { "kennung": "M21", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 1, "begruendung": "Dafür: Ohne Vorkasse muss man Geld nicht zurückfordern; der Europäische Rechnungshof empfiehlt, sie einzuschränken. Dagegen: Preise könnten etwas steigen, praktische Erfahrungen fehlen; Flug- und Pauschalreiserecht regelt die EU.", "evidenz": "offen", "beleg_studie_url": "https://op.europa.eu/webpub/eca/special-reports/passenger-rights-15-2021/en/" }, "ursachen": [5104] },
+    { "kennung": "M22", "instrument": "I4", "ursachen": [5105] },
+    { "kennung": "M23", "instrument": "I1", "ursachen": [5106] },
+    { "kennung": "M24", "instrument": "I1", "ursachen": [5106] },
+    { "kennung": "M25", "ursachen": [] },
+    { "kennung": "M26", "instrument": "I3", "ursachen": [5103] },
+    { "kennung": "M27", "ursachen": [] },
+    { "kennung": "M28", "instrument": "I6", "ursachen": [5106] },
+    { "kennung": "M29", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 3, "begruendung": "Dafür: Ohne schriftliche Bestätigung kommt am Telefon kein Vertrag zustande; die Niederlande nutzen das seit 2014. Dagegen: Die Textform bei Energieverträgen seit 2021 verhinderte untergeschobene Verträge laut Verbraucherzentralen nicht.", "evidenz": "gemischt", "beleg_studie_url": "https://www.vzbv.de/pressemitteilungen/untergeschobene-vertraege-klare-regeln-fuer-unternehmen-gefordert" }, "ursachen": [5101] },
+    { "kennung": "M30", "ursachen": [] },
+    { "kennung": "M31", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Dafür: Mit Grundpreisen reagieren Kunden laut US-Studie stärker auf verdeckte Erhöhungen. Dagegen: Füllmenge und Grundpreis sind in Deutschland seit 2000 weitgehend Pflicht; ein Hinweis auf geschrumpften Inhalt ist nicht genannt.", "evidenz": "gemischt", "beleg_studie_url": "https://www.card.iastate.edu/news/2026/harris-lagoudakis-and-crespi-publish-shrinkflation-article-food-policy" }, "ursachen": [5107] },
+    { "kennung": "M32", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Dafür: Programme ließen sich nach dem Marktaustritt weiter pflegen, Geräte blieben nutzbar. Dagegen: betrifft wenige Fälle und braucht Freiwillige; Urheberrechte Dritter und Insolvenzrecht sind hohe Hürden. Wirkung kaum untersucht.", "evidenz": "offen" }, "ursachen": [5103] },
+    { "kennung": "M33", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Dafür: macht die Haltung bei mehr Produkten und in Gaststätten einheitlich erkennbar. Dagegen: Viele nehmen solche Labels nicht bewusst wahr, in einem Versuch änderte mehr Sichtbarkeit den Einkauf nicht; Abstimmung mit der EU nötig.", "evidenz": "gemischt", "beleg_studie_url": "https://www.uni-bonn.de/de/neues/054-2024" }, "ursachen": [5106] },
+    { "kennung": "M34", "ursachen": [] },
+    { "kennung": "M35", "instrument": "I3", "ursachen": [5103] },
+    { "kennung": "M36", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Dafür: Ein staatliches Label kann die Vielzahl der Siegel ordnen. Dagegen: Kombinierte Labels können laut Forschung auch falsche Eindrücke wecken; die Daten sind aufwendig, und national ist eher ein freiwilliges Label möglich.", "evidenz": "gemischt", "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12298846/" }, "ursachen": [5106] },
+    { "kennung": "M37", "ursachen": [] },
+    { "kennung": "M38", "instrument": "I5", "ursachen": [5104] },
+    { "kennung": "M39", "ursachen": [] },
+    { "kennung": "M40", "instrument": "I4", "ursachen": [5105] },
+    { "kennung": "M41", "instrument": "I6", "ursachen": [5106] },
+    { "kennung": "M42", "instrument": "I5", "ursachen": [5104] },
+    { "kennung": "M43", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Dafür: kann Reparaturen etwas günstiger machen. Dagegen: Die Ersparnis ist klein und wird nicht immer weitergegeben; in Schweden blieb die Wirkung laut Fachverband gering. Steuerausfälle müssten Bund und Länder tragen.", "evidenz": "gemischt", "beleg_studie_url": "https://repair.eu/de/?p=4887" }, "ursachen": [5103] },
+    { "kennung": "M44", "instrument": "I4", "ursachen": [5105] },
+    { "kennung": "M45", "ursachen": [] },
+    { "kennung": "M46", "ursachen": [] },
+    { "kennung": "M47", "ursachen": [] },
+    { "kennung": "M48", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Dafür: Eine deutlichere Angabe wäre leichter zu erkennen. Dagegen: Insekten müssen seit ihrer EU-Zulassung (Hausgrille 2022/2023) bereits im Zutatenverzeichnis stehen, samt Allergiehinweis; Weitergehendes regelt vor allem die EU.", "evidenz": "offen", "beleg_studie_url": "https://correctiv.org/faktencheck/2023/01/31/eu-insekten-duerfen-nicht-ohne-kennzeichnung-in-lebensmitteln-enthalten-sein/" }, "ursachen": [5106] },
+    { "kennung": "M49", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Dafür: senkt Beiträge für Betriebe mit Wetterrisiken. Dagegen: hilft nur der Landwirtschaft und senkt keine Schäden; in Bayern fand der Rechnungshof geringe Nachfrage und Mitnahmeeffekte. Braucht dauerhaft Haushaltsmittel.", "evidenz": "gemischt", "beleg_studie_url": "https://www.topagrar.com/betriebsleitung/news/rechnungshof-ruffelt-geforderte-mehrgefahrenversicherung-in-bayern-20015673.html" }, "ursachen": [5105] }
+  ]
+}
+
+Nicht bestätigte vorgeschlagene Ursache
+- M47 (5106): Begrenzung der Transportzeit ist Tierschutz, keine Angabe auf Lebensmitteln.
+
+Offene Ursachen, bestätigt
+- M05 (5103): Reparatur ausdrücklich genannt, aber unbestimmt, daher Wirksamkeit 1.
+- M07 (5104): Alle Geschädigten sollen ohne eigenes Zutun profitieren; das trifft „muss man selbst durchsetzen“. Ohne Reisebezug nur Wirksamkeit 1. Grenzfall.
+- M08, M40, M44 (5105): gleicher Lösungsweg wie M22 (Schäden durch Hochwasser und Starkregen mindern), deshalb gleich behandelt. M40 ist der schwächste Fall (sehr allgemein).
+- M16 (5106): Das Verbraucherinformationsgesetz betrifft vor allem Lebensmittel, wirkt aber nur mittelbar auf Angaben.
+- M20 (5106): Kennzeichnungspflicht für Lebensmittel.
+- M28 (5106): gleicher Lösungsweg wie M41; Lebensmittelkontrollen prüfen auch die Kennzeichnung.
+- M32 (5103): Weiterpflege von Software nach Marktaustritt, Regel 3 nennt Software-Updates.
+
+Ohne Ursache
+- M03: Informationsblätter für Finanzprodukte, kein Bezug zu Telefon- oder Klickabschlüssen.
+- M04: Preisvergleich bei Langzeitverträgen; weder ungewollter Abschluss noch Kündigung. Passt zum Ziel des Themas, aber zu keiner Ursache. Grenzfall.
+- M06: Formabbau für Betriebe, schützt nicht vor ungewollten Verträgen.
+- M10: Erhalt von Werbemöglichkeiten, keine Verbesserung von Angaben.
+- M14, M15: Werbeverbote ohne Informationsziel (Regel 6).
+- M17: Zusammensetzung von Lebensmittelpreisen, nicht weniger Inhalt bei gleichem Preis.
+- M25, M27: Klagerechte für Tierschutz und Gewerkschaften, kein Reisebezug.
+- M30, M37: Provisionen und Datenaustausch; setzen nicht an Schadenkosten an.
+- M34: allgemeiner Abbau von Übererfüllung, kein Bezug zu Kündigung oder Laufzeiten.
+- M39, M46: Haltbarkeit, nicht Reparatur (Regel 3).
+- M45: steuerliche Rücklage für landwirtschaftliche Betriebe, kein Versicherungsbeitrag.
+
+Schwierige Einstufungen
+- I2 gegen M31: I2 nennt kein Mittel, ist aber auf das Problem gerichtet (2). M31 beschreibt im Kern die Grundpreisangabe, die weitgehend gilt (höchstens 1). Diese Rechtslage (Pflicht seit 2000) stammt aus Fachwissen, nicht aus einer geöffneten Quelle.
+- M29: naheliegend wäre 3, aber es gibt keine gefundene Evaluation, und die Verbraucherzentralen halten die Textform bei Energie für wirkungslos. Daher 2.
+- I5: Britische Regierungsberichte zur automatischen Entschädigung gefunden, die PDF-Dateien waren aber nicht lesbar. Deshalb „offen“ ohne Beleg-Link; Nachprüfen lohnt sich.
+- I3: Eine Thüringer Befragung (rund ein Drittel hätte ohne Bonus nicht reparieren lassen) war nur als Suchtreffer sichtbar, nicht im Original, und ist deshalb nicht verwendet. M35 enthält zusätzlich die niedrigere Mehrwertsteuer; der Bonus prägt die Bewertung.
+- M18, M32, M16: keine tragfähige Wirkungsstudie gefunden (zu M18 zwei Suchen, zu M16 und M32 keine gezielte Suche).
+- Mehrere Belege stammen von Verbänden oder Verbraucherorganisationen (repair.eu, BEUC, vzbv, Which?, Zentrum für Europäischen Verbraucherschutz), nicht aus unabhängiger Forschung. M43 und M05 stützen sich auf dieselbe Übersicht von repair.eu.
+- M09: Die Kritik am französischen System (defizitär, Staatsgarantie) stammt vom Versicherungsverband GDV: https://www.cash-online.de/a/gdv-wehrt-sich-gegen-elementarschadenpflichtversicherung-nach-franzoesischem-vorbild-678065/
+- M20: Die EU-Verordnung zu neuen Verfahren wurde im Juni 2026 beschlossen (ohne Kennzeichnung von Lebensmitteln der Kategorie 1). Bewertet mit normalem Maßstab, weil die Abschaffung der Pflicht zur Wahl stand.

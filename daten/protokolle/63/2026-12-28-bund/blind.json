@@ -1,0 +1,370 @@
+{
+  "pruefsumme": "cc5cddd3f01f5b675e16cdb803abdf39c1ed618ae941b3f47fa3e8e827e55d75",
+  "thema": {
+    "id": 63,
+    "name": "Behandlung und Leistungen: abgelehnt oder selbst bezahlt",
+    "ziel": "Menschen bekommen die Behandlung und Leistungen, die sie brauchen, werden ernst genommen und bleiben nicht auf untragbaren Kosten oder Schäden sitzen."
+  },
+  "ursachen": [
+    {
+      "id": 6301,
+      "beschreibung": "Die Kasse zahlt zum Zahnersatz nur einen festen Zuschuss zur Standardversorgung, laut G-BA-Beschluss ab 2027 ohne Bonus 50 statt 60 Prozent. Mehrkosten tragen Versicherte selbst.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6302,
+      "beschreibung": "Erwachsene haben Anspruch auf Brillengläser nur bei schwerer Sehbeeinträchtigung oder über 6 Dioptrien, bei Hornhautverkrümmung über 4. Das Gestell zahlt die Kasse nicht.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6303,
+      "beschreibung": "Erstentscheidungen der Kassen über Reha sind unsicher: 2015 wurde rund jeder fünfte Antrag auf Vorsorge oder Reha abgelehnt, je nach Kasse verschieden. Jeder zweite Widerspruch hatte Erfolg.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6304,
+      "beschreibung": "Einen Pflegegrad gibt es erst ab einer Mindestpunktzahl nach festen Kriterien, nicht jeder Hilfebedarf reicht. Im Dezember 2026 wurde beschlossen, die Voraussetzungen leicht anzuheben.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6305,
+      "beschreibung": "Die Begutachtung erfasst den Bedarf nicht immer richtig: 2025 ergaben 22,7 % der Widerspruchsgutachten in der ambulanten Pflege, dass schon anfangs ein anderer Pflegegrad richtig war.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6306,
+      "beschreibung": "Zu ME/CFS, auch nach Corona, fehlt Wissen: Die Ursache ist ungeklärt, eindeutige Biomarker fehlen. Das IQWiG (2023) sieht Defizite auch in der Versorgung.",
+      "ebene": "bund"
+    },
+    {
+      "id": 6307,
+      "beschreibung": "Patientinnen und Patienten müssen einen Behandlungsfehler grundsätzlich selbst darlegen und beweisen. Bleibt der Vorwurf ungeklärt, gilt der Fehler als unbewiesen (OLG Köln 2025).",
+      "ebene": "bund"
+    },
+    {
+      "id": 6308,
+      "beschreibung": "Viele halten Schmerzen bei der Regelblutung für normal. Oft dauert es Jahre, bis etwa eine Endometriose als Ursache der Beschwerden festgestellt wird (IQWiG, Stand 2024).",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        6301
+      ],
+      "text": "Zu 1 gehören Festzuschuss, Eigenanteil, Härtefall und Bonus bei Zahnersatz. Nicht dazu: Zahnreinigung, Füllungen, Kieferorthopädie. Allgemeine Zuzahlungen oder Zusatzbeitrag gehören zum Thema Krankenkasse. Vollversicherung oder Bürgerversicherung ohne Zahnbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        6302
+      ],
+      "text": "Zu 2 gehören Kassenleistungen für Brillen und Sehhilfen für Erwachsene, auch Zuschüsse oder ihre Ablehnung. Nicht dazu: Augenarzttermine, Brillen für Kinder, andere Hilfsmittel wie Hörgeräte. Allgemeine Erweiterung oder Begrenzung des Leistungskatalogs: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        6303
+      ],
+      "text": "Zu 3 gehören Bewilligung, Begründung, Fristen und Widerspruch bei Kassenleistungen, vor allem Reha und Vorsorge. Nicht dazu: Zahl der Reha-Plätze, Reha der Rentenversicherung ohne Antragsbezug, Pflegegrad (4, 5). Allgemeiner Bürokratieabbau bei Kassen: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        6304,
+        6305
+      ],
+      "text": "Zu 4 gehören Schwellenwerte, Punkte und Kriterien für Pflegegrade. Zu 5 gehören Ablauf und Qualität der Begutachtung, Gutachter, Fristen und Widerspruch. Eine Zusage zu beidem zählt bei beiden. Nicht dazu: Pflegegeld, Eigenanteile im Heim, Personal, Angehörige (Thema Pflege). Kürzung oder Ausweitung von Leistungen ohne Bezug zur Einstufung: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        6306
+      ],
+      "text": "Zu 6 gehören Forschung zu Ursachen, Tests und Therapien bei ME/CFS und Long COVID sowie Ambulanzen, Fortbildung, Versorgungsrichtlinien und Begutachtung dieser Erkrankungen. Corona-Aufarbeitung oder Impfschäden ohne Bezug dazu: nicht zuordnen. Allgemeine Forschungsförderung: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        6307
+      ],
+      "text": "Zu 7 gehören Beweisregeln, Patientenrechte, Härtefallfonds, Gutachten und Einsicht in Patientenakten bei Behandlungsfehlern. Nicht dazu: Impfschäden, allgemeine Qualität der Krankenhäuser. Fehlermeldesysteme und Patientensicherheit ohne Haftungsbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        6308
+      ],
+      "text": "Zu 8 gehören Endometriose, Regelschmerzen, Aufklärung darüber und geschlechtersensible Medizin, auch Forschung dazu. Nicht dazu: Schwangerschaft, Verhütung, Abtreibung, Menstruationsprodukte. Allgemeine Frauengesundheit ohne Bezug zu Diagnose oder Beschwerden: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Geschlechter- und diversitätssensible Forschung fördern, um Unwissen in Diagnostik, Therapie und Prävention zu überwinden",
+      "zitat": "Darüber hinaus wollen wir […] die geschlechter- und diversitätssensible Forschung gezielt fördern, um Unwissenheit in Diagnostik, Therapie, Prävention und Rehabilitation zu überwinden.",
+      "ursachen_ids": [
+        6308
+      ],
+      "pruefsumme": "fffc0c7d087707f3"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Forschungsförderung zu ME/CFS und Long Covid soll der Schwere und dem Forschungsrückstand angemessen sein und die Verfügbarkeit von Behandlungen zum Ziel haben.",
+      "zitat": "Wir setzen uns ein für eine Forschungsförderung, die der Schwere, der Häufigkeit und dem Forschungsrückstand bei ME/CFS und Long Covid angemessen ist und die die Verfügbarkeit von Behandlungen zum Ziel hat",
+      "ursachen_ids": [
+        6306
+      ],
+      "pruefsumme": "43cf339c3815e037"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Einheitliches Antragsverfahren für Reha einführen, medizinische und berufliche Reha besser verzahnen.",
+      "zitat": "Reha-Verfahren vereinfachen. Wir setzen uns für ein einheitliches Antragsverfahren ein.",
+      "ursachen_ids": [
+        6303
+      ],
+      "pruefsumme": "9966a2c276821012"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Enge Verzahnung von Medizinischem Dienst und Heimaufsicht anstreben, Zusammenlegung prüfen.",
+      "zitat": "Wir […] streben die enge Verzahnung von Medizinischem Dienst und Heimaufsicht zur Vermeidung von Doppelstrukturen an und prüfen deren Zusammenlegung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6305
+      ],
+      "pruefsumme": "e2b72a94edfc10c7"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Leistungsausweitungen der letzten zehn Jahre prüfen; nicht bewährte Leistungen aus dem GKV-Leistungskatalog streichen.",
+      "zitat": "Zusätzlich werden wir alle Leistungsausweitungen der letzten zehn Jahre einem Evidenz-, Effizienz- und Wirtschaftlichkeitscheck unterziehen. Leistungen, die sich nicht bewährt haben, sollen aus dem GKV-Leistungskatalog gestrichen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6302
+      ],
+      "pruefsumme": "5e12ead6d6d7441e"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Ausbau von Fachambulanzen und Umsetzung der Long-Covid-Behandlungsangebote",
+      "zitat": "Die in der Long-Covid-Richtlinie geschaffenen Behandlungsangebote wollen wir umsetzen und den Ausbau von Fachambulanzen vorantreiben.",
+      "ursachen_ids": [
+        6306
+      ],
+      "pruefsumme": "0514debcbc35eb65"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Gesetzliche Krankenversicherung zu einer solidarischen Bürgerversicherung umbauen, die allen gleichen Zugang zu Gesundheitsleistungen gibt",
+      "zitat": "Wir setzen auf ein solidarisches System einer Bürgerversicherung, das allen Menschen gleichen Zugang zu Gesundheitsleistungen in gleicher Qualität ermöglicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6301
+      ],
+      "pruefsumme": "f7bba8700a61e47b"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Kostenerstattungsverfahren bei Psychotherapie unbürokratischer und stärker standardisiert machen, bis die Wartezeiten sinken.",
+      "zitat": "Bis zur Verkürzung der Wartezeiten wollen wir das Kostenerstattungsverfahren unbürokratischer machen und stärker standardisieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6303
+      ],
+      "pruefsumme": "fc1ea8aaa76efbd6"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Reha und Prävention ausbauen und die Zugänge zur Reha vereinfachen und verbessern",
+      "zitat": "Deswegen werden wir […] Reha und Prävention ausbauen und Zugänge vereinfachen und verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6303
+      ],
+      "pruefsumme": "b1933da32482361f"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Gesetzliche Krankenversicherung soll alle medizinisch sinnvollen Leistungen abdecken, ausdrücklich Zahnersatz und Brillen; Wettbewerb zwischen den Kassen soll entfallen.",
+      "zitat": "Unsere solidarische Gesundheitsversicherung soll evidenzbasiert alle medizinisch sinnvollen Leistungen wie Zahnersatz, Brillen und Ibuprofen abdecken – erwiesenermaßen nutzlose Leistungen können wir uns hingegen sparen",
+      "ursachen_ids": [
+        6301,
+        6302
+      ],
+      "pruefsumme": "5719d891a4521bb0"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Effektive Lösungen für eine bessere Versorgung bei Endometriose sowie bei Geburt und Wechseljahren entwickeln",
+      "zitat": "Für Erkrankungen wie Endometriose und Themen rund um Geburt und Wechseljahre werden wir effektive Lösungen für eine bessere Versorgung entwickeln.",
+      "ursachen_ids": [
+        6308
+      ],
+      "pruefsumme": "5e39d1df6eb5d933"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "Verordnete Verhütungsmittel sollen Kassenleistung werden",
+      "zitat": "Auch ärztlich verordnete Verhütungsmittel sollen kostenfrei und Teil des GKV-Leistungskatalogs sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6302
+      ],
+      "pruefsumme": "138f121405104221"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Geschlechtsspezifische Medizin als eigenständiges Aufgabenfeld vorantreiben, mit Konzepten für Gesundheitsbildung und Versorgung.",
+      "zitat": "Wir wollen geschlechtsspezifische Medizin stärker als bisher als eigenständiges Aufgabenfeld vorantreiben. Dazu braucht es Konzepte und Maßnahmen, die Frauen in Gesundheitsbildung, -förderung und -versorgung besser erreichen.",
+      "ursachen_ids": [
+        6308
+      ],
+      "pruefsumme": "fc2071e9637b7622"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Pubertätsblocker und nicht medizinisch indizierte Eingriffe zur Geschlechtsänderung sollen verboten werden.",
+      "zitat": "Deshalb werden wir Pubertätsblocker und nicht medizinisch indizierte Eingriffe zur Änderung des Geschlechts verbieten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6308
+      ],
+      "pruefsumme": "7cc7ff185ee32cdf"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Bürgerversicherung als Ziel, die auch Privatversicherte in den Finanzausgleich einbezieht",
+      "zitat": "Unser Ziel ist die Bürgerversicherung, die neben den gesetzlich Krankenversicherten auch die Privatversicherten in den solidarischen Finanzausgleich des Gesundheitssystems einbezieht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6301
+      ],
+      "pruefsumme": "5a8f9ada7cac561e"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Mehr Forschung zu Endometriose, PCOS und Lipödem, um Frauengesundheit durch optimale Diagnosen zu verbessern.",
+      "zitat": "Wir möchten durch eine geschlechtsspezifische Versorgung und optimale Diagnosen die Frauengesundheit verbessern. So setzen wir uns für eine intensivere Erforschung von Krankheiten wie Endometriose, PCOS, Lipödem, Brustkrebs sowie geschlechtsspezifischer Unterschiede zwischen Männern und Frauen bei Herz-Kreislauf-Erkrankungen sein.",
+      "ursachen_ids": [
+        6308
+      ],
+      "pruefsumme": "4debb4a70bb6952d"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "bund",
+      "beschreibung": "Sicherstellen, dass der Reha-Bedarf von Menschen mit psychischen Beeinträchtigungen besser erkannt und bedarfsgerecht adressiert wird",
+      "zitat": "Wir stellen sicher, dass der Bedarf von Menschen mit psychischen Beeinträchtigungen im gegliederten System der Rehabilitation und Teilhabe besser als bisher erkannt und bedarfsorientiert adressiert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6303
+      ],
+      "pruefsumme": "1827f110cae7d643"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "bund",
+      "beschreibung": "Gesundheitsfachkräfte in geschlechts- und diversitätssensibler Versorgung und Kommunikation schulen",
+      "zitat": "Gesundheitsfachkräfte sollen in geschlechts- und diversitätssensibler Versorgung und Kommunikation geschult werden.",
+      "ursachen_ids": [
+        6308
+      ],
+      "pruefsumme": "4c8cfd5ae70787ad"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "bund",
+      "beschreibung": "Versorgung Impfgeschädigter soll auf die Berufsgenossenschaften übergehen, mit besserer Behandlung und Rehabilitation.",
+      "zitat": "Die Verantwortung für eine angemessene Versorgung Impfgeschädigter soll zukünftig auf die Berufsgenossenschaften übergehen, um eine deutlich verbesserte Behandlung und Rehabilitation zur beruflichen Wiedereingliederung sicherzustellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6303
+      ],
+      "pruefsumme": "a7b6a708eafd64da"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "bund",
+      "beschreibung": "Patientenrechtegesetz weiterentwickeln, um Patient*innen nach Behandlungsfehlern zu stärken",
+      "zitat": "Das Patientenrechtegesetz entwickeln wir weiter, um Patient*innen nach Behandlungsfehlern zu stärken und das Personal vor Organisationsfehlern besser zu schützen.",
+      "ursachen_ids": [
+        6307
+      ],
+      "pruefsumme": "a06caca06e5fea8c"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "bund",
+      "beschreibung": "Aufwändige Antragsprozesse für Hilfsmittel vereinfachen, besonders für Kinder mit Behinderungen.",
+      "zitat": "Aufwändige Antragsprozesse für Hilfsmittel, insbesondere für Kinder mit Behinderungen, werden wir vereinfachen.",
+      "ursachen_ids": [
+        6303
+      ],
+      "pruefsumme": "ecdeb78e522ce6d4"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsfiktion, damit Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "zitat": "Mit einer Genehmigungsfiktion sorgen wir dafür, dass Anträge bei Ämtern und Behörden schneller beschieden werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6303
+      ],
+      "pruefsumme": "83c22eb2749659e1"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "bund",
+      "beschreibung": "Zusatzbeiträge abschaffen und eine Bürgerversicherung mit grundsätzlich gleichen Leistungen einführen.",
+      "zitat": "Wir fordern die Abschaffung der Zusatzbeiträge und die Einführung einer Bürgerversicherung, in die alle Bürger nach ihrem Einkommen einzahlen und grundsätzlich gleiche Leistungen auf dem Niveau der höchsten medizinischen Standards erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        6301,
+        6302
+      ],
+      "pruefsumme": "86ef4f7264f75ce2"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Zahnersatz und Sehhilfen wieder vollständig in die gesetzliche Krankenversicherung aufnehmen.",
+      "zitat": "Wir wollen notwendigen Zahnersatz und Sehhilfen vollständig in den Leistungskatalog der gesetzlichen Gesundheitsabsicherung zurückholen.",
+      "ursachen_ids": [
+        6301,
+        6302
+      ],
+      "pruefsumme": "448fcfc7578ddda6"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "bund",
+      "beschreibung": "Geschlechtsspezifische Aspekte in Ausbildung und Praxis verpflichtend berücksichtigen, auch zur Frauengesundheit",
+      "zitat": "Ausbildung und medizinische Praxis müssen geschlechtsspezifische Aspekte zur Verbesserung der Frauengesundheit, einschließlich der Versorgung rund um die Geburt, zwingend berücksichtigen.",
+      "ursachen_ids": [
+        6308
+      ],
+      "pruefsumme": "7752719ec22f1945"
+    }
+  ]
+}

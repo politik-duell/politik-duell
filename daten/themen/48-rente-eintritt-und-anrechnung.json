@@ -1,0 +1,662 @@
+{
+  "id": 48,
+  "name": "Rente: Eintritt, Anrechnung und Erwerbsminderung",
+  "beschreibung": "Menschen erleben, dass sie nicht bis zur Altersgrenze durchhalten, bei Krankheit schlecht abgesichert sind oder von ihrer Rente weniger bleibt als erwartet.",
+  "ziel": "Wer lange gearbeitet hat oder nicht mehr arbeiten kann, kommt zu fairen und verständlichen Bedingungen in die Rente und kann davon auskömmlich leben.",
+  "schlagwoerter": ["rente mit 67", "renteneintritt", "erwerbsminderungsrente", "witwenrente", "rentensteuer", "grundrente", "abschlaege", "fruehrente"],
+  "ursachen": [
+    {
+      "id": 4801,
+      "beschreibung": "Viele, besonders in körperlich oder psychisch belastenden Berufen, erwarten nicht, bis zur Altersgrenze gesund durchzuhalten (2026: rund 40 Prozent). Früher gehen kostet meist dauerhaft Rente.",
+      "alltag": "Meine Arbeit macht mein Körper oder mein Kopf nicht bis zur Altersgrenze mit, und wenn ich früher aufhöre, wird meine Rente gekürzt",
+      "quelle_url": "https://www.boeckler.de/de/boeckler-impuls-viele-halten-nicht-durch-77953.htm",
+      "ebene": "bund",
+      "schlagwoerter": ["rente mit 67", "bis 67 arbeiten", "ruecken", "bau", "pflege", "abschlaege", "frueher in rente", "koerperlich schwere arbeit"]
+    },
+    {
+      "id": 4802,
+      "beschreibung": "Krank zu sein reicht nicht für eine Erwerbsminderungsrente: Geprüft wird meist jede Tätigkeit, nicht der erlernte Beruf. Viele Anträge scheitern (2020: rund 154.000), Verfahren dauern oft lang.",
+      "alltag": "Ich bin zu krank für meinen Beruf, aber mein Antrag auf Erwerbsminderungsrente wird abgelehnt oder zieht sich ewig hin",
+      "quelle_url": "https://www.gesetze-im-internet.de/sgb_6/__43.html",
+      "ebene": "bund",
+      "schlagwoerter": ["erwerbsminderungsrente", "abgelehnt", "berufsunfaehig", "gutachter", "widerspruch", "em-rente"]
+    },
+    {
+      "id": 4803,
+      "beschreibung": "Wer wegen Krankheit früh ausscheidet, bekommt oft eine Rente, die nicht zum Leben reicht, teils mit Abschlägen. Das Armutsrisiko Erwerbsgeminderter lag laut Studie von 2023 bei 26 Prozent.",
+      "alltag": "Ich bekomme eine Erwerbsminderungsrente, aber sie ist so niedrig, dass ich davon nicht leben kann",
+      "gilt_fuer": "Wer bereits eine Erwerbsminderungsrente bezieht",
+      "quelle_url": "https://www.diw.de/de/diw_01.c.870945.de/publikationen/wochenberichte/2023_17_1/reform_der_erwerbsminderungsrente_senkt_armutsrisiko__kommt_aber_spaet.html",
+      "ebene": "bund",
+      "schlagwoerter": ["erwerbsminderungsrente zu niedrig", "krank und arm", "abschlaege", "grundsicherung"]
+    },
+    {
+      "id": 4804,
+      "beschreibung": "Auch nach langem Arbeitsleben kann eine Rente bei niedrigem Verdienst kaum über der Grundsicherung liegen, die es ohne Beiträge gibt. Die Grundrente erreicht nur einen Teil.",
+      "alltag": "Ich habe jahrzehntelang gearbeitet und habe kaum mehr Rente als jemand, der nie gearbeitet hat",
+      "gilt_fuer": "Lange Versicherungszeiten bei niedriger Rente",
+      "quelle_url": "https://www.diw.de/de/diw_01.c.792217.de/publikationen/wochenberichte/2020_26_1/gesetzliche_rente_ueber_dem_grundsicherungsniveau__zahl_der_noetigen_beitragsjahre_stark_gestiegen.html",
+      "ebene": "bund",
+      "schlagwoerter": ["grundrente", "40 jahre gearbeitet", "45 jahre", "lebensleistung", "grundsicherung im alter", "leistung lohnt sich nicht"]
+    },
+    {
+      "id": 4805,
+      "beschreibung": "Renten werden seit 2005 schrittweise stärker besteuert, Erhöhungen voll. 2022 zahlten rund 42 Prozent der Rentenbeziehenden Einkommensteuer.",
+      "alltag": "Auf meine Rente muss ich jetzt auch noch Steuern zahlen, obwohl ich mein Leben lang eingezahlt habe",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_273_73111.html",
+      "ebene": "bund",
+      "schlagwoerter": ["rentensteuer", "rentenbesteuerung", "steuererklaerung rentner", "doppelbesteuerung", "finanzamt"]
+    },
+    {
+      "id": 4806,
+      "beschreibung": "Eigenes Einkommen aus Arbeit oder eigener Rente kürzt die Witwen- oder Witwerrente: Über einem Freibetrag werden 40 Prozent angerechnet (Stand 2026). Die Anrechnung ist fehleranfällig.",
+      "alltag": "Meine Witwen- oder Witwerrente wird gekürzt, weil ich selbst arbeite oder eine eigene Rente habe",
+      "gilt_fuer": "Bezug einer Witwen-, Witwer- oder anderen Rente wegen Todes",
+      "quelle_url": "https://www.gesetze-im-internet.de/sgb_6/__97.html",
+      "ebene": "bund",
+      "schlagwoerter": ["witwenrente", "witwerrente", "hinterbliebenenrente", "anrechnung", "hinzuverdienst"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-27",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 11627,
+      "name": "Abschlagsfreie Rente nach 45 Beitragsjahren in geltender Form beibehalten (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Erhält einen früheren Ausstieg ohne Abschläge, dessen Abschaffung diskutiert wird. Laut DIW war aber weniger als ein Drittel der Begünstigten stark belastet; viele Hochbelastete erreichen keine 45 Jahre.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.928147.de/rente_nach_45_jahren__auch_personen_mit_geringer_arbeitsbelastung_gehen_fruehzeitig_abschlagsfrei_in_ruhestand.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11628,
+      "name": "Abschlagsfreie Rente nach 45 Beitragsjahren früher als nach geltendem Recht (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Ermöglicht nach langem Arbeitsleben einen früheren Ausstieg ohne Abschläge. Laut DIW erreichen viele Hochbelastete aber keine 45 Jahre, während auch gering Belastete profitieren; Mehrkosten für die Rentenkasse.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.928147.de/rente_nach_45_jahren__auch_personen_mit_geringer_arbeitsbelastung_gehen_fruehzeitig_abschlagsfrei_in_ruhestand.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11629,
+      "name": "Weitere Anhebung der Regelaltersgrenze ausschließen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Verhindert zusätzliche Belastung, denn eine höhere Altersgrenze kann laut DIW die Gesundheit verschlechtern. Die geltende Grenze von 67 bleibt aber, für heute Belastete ändert sich nichts.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.856036.de/hoeheres_renteneintrittsalter_beeintraechtigt_offenbar_die_gesundheit.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11630,
+      "name": "Flexiblere Übergänge: Altersteilzeit, Teilrente, freiere Wahl des Rentenbeginns (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Weniger Arbeitszeit oder ein früherer Beginn kann Belastete entlasten. Studien zu Altersteilzeit und Teilrente zeigen je nach Ausgestaltung unterschiedliche Wirkung; Einbußen bei Lohn oder Rente bleiben.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.518575.de/publikationen/roundup/2015_0082/die_flexibilisierung_des_rentenuebergangs_in_deutschland.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11631,
+      "name": "Zuschläge bei späterem und Abschläge bei früherem Rentenbeginn (Bund)",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "begruendung": "Zu- und Abschläge gelten seit den 1990er-Jahren. Sie belohnen längeres Arbeiten und entlasten die Rentenkasse, helfen aber denen nicht, die gesundheitlich nicht durchhalten: Die Einbuße bei frühem Beginn bleibt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/unsere-projekte/beschaeftigung-im-wandel/projektnachrichten/fruehrente-mit-abschlaegen-erst-ab-64-entlastet-die-staatskasse-und-bringt-oft-mehr-rente",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11632,
+      "name": "Allgemeine Präventionsstrategie oder Anreize für gesundes längeres Arbeiten (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Frühe Prävention empfiehlt auch das DIW, weil Gesundheitsschäden sich später schwer beheben lassen. Ohne konkrete Vorgaben, Mittel oder Ansprüche ist nur eine geringe Wirkung zu erwarten.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.856036.de/hoeheres_renteneintrittsalter_beeintraechtigt_offenbar_die_gesundheit.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11633,
+      "name": "Quellenabzug der Einkommensteuer auf Renten statt Steuererklärung (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Erspart vielen Rentenbeziehenden die Steuererklärung, senkt die Steuer selbst aber nicht. Eine Fachkommission empfiehlt den Abzug; die Vereinfachung hängt vom Modell ab, die Vorarbeiten sind umfangreich.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-898870",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11634,
+      "name": "Doppelbesteuerung von Renten vermeiden, ohne konkreten Weg (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Seit 2023 sind Beiträge voll absetzbar und der Steueranteil steigt langsamer. Ob das genügt, beurteilen Sachverständige unterschiedlich; ein weiterer Schritt wird nicht genannt, die laufende Steuer bleibt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-975548",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11635,
+      "name": "Anrechnung eigenen Verdienstes auf Witwen- und Witwerrenten stark senken oder abschaffen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt direkt an der Kürzung an: Mehr Hinterbliebenenrente bleibt neben eigenem Verdienst. Kostet die Rentenkasse Geld; laut Studie aus Österreich senken höhere Hinterbliebenenrenten eher die Beschäftigung.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.iza.org/publications/dp/13994",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [4801, 4802, 4803, 4804, 4805, 4806],
+      "massnahmen": [
+        {
+          "id": 11636,
+          "beschreibung": "Besondere Schutzregeln bei gefahrgeneigten Berufen, da das Unfallrisiko nach acht Stunden steigt",
+          "ursachen_ids": [4801],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Schutz vor langen Arbeitstagen in gefährlichen Berufen kann Unfälle vermeiden. Die Zusage wahrt vor allem bestehende Standards; wie stark Arbeitsschutzkontrollen wirken, ist laut Cochrane unsicher.",
+          "zitat": "Hohe Standards beim Arbeitsschutz wahren. Das gilt vor allem bei gefahrgeneigten Berufen. Hier berücksichtigen wir die besonderen Schutzerfordernisse, weil das Unfallrisiko nach acht Stunden steigt.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=14",
+          "beleg_studie_url": "https://www.cochrane.org/evidence/CD010183_inspections-prevent-occupational-diseases-and-injuries",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11637,
+          "beschreibung": "Reha-Verfahren vereinfachen, einheitliches Antragsverfahren, medizinische und berufliche Reha besser verzahnen",
+          "ursachen_ids": [4802],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Medizinische und berufliche Reha zu verbinden kann laut Übersichtsarbeit Erwerbsminderung vermeiden; ein Antrag verkürzt Wege. Die Belege sind überwiegend schwach, die Prüfregeln der Rente bleiben gleich.",
+          "zitat": "Reha-Verfahren vereinfachen. Wir setzen uns für ein einheitliches Antragsverfahren ein. Medizinische und berufliche «Rehabilitation» müssen besser verzahnt werden.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=70",
+          "beleg_studie_url": "https://www.medicaljournals.se/jrm/content/html/10.2340/16501977-0270",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11638,
+          "instrument": 11634,
+          "beschreibung": "Doppelbesteuerung von Renten vermeiden",
+          "ursachen_ids": [4805],
+          "zitat": "Doppelbesteuerung von Renten vermeiden wir.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=18",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11639,
+          "instrument": 11633,
+          "beschreibung": "Quellenabzug für Renten einführen, damit im Regelfall keine Steuererklärung mehr nötig ist",
+          "ursachen_ids": [4805],
+          "zitat": "Steuererklärungspflichten für Rentner und Pensionäre vereinfachen. Wir führen einen «Quellenabzug» ein, damit im Regelfall keine Steuererklärung mehr abgegeben werden muss.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=18",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11640,
+          "instrument": 11635,
+          "beschreibung": "Hinzuverdienstgrenzen bei Witwen- und Witwerrenten deutlich anheben",
+          "ursachen_ids": [4806],
+          "zitat": "Darüber hinaus heben wir die Hinzuverdienstgrenzen bei Witwenrenten deutlich an.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=35",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [4801, 4802, 4803, 4804, 4805, 4806],
+      "massnahmen": [
+        {
+          "id": 11641,
+          "instrument": 11629,
+          "beschreibung": "Regelaltersgrenze wird nicht angehoben.",
+          "ursachen_ids": [4801],
+          "zitat": "Eine Anhebung der Regelaltersgrenze lehnen wir ab.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11642,
+          "instrument": 11627,
+          "beschreibung": "Abschlagsfreier Renteneintritt nach 45 Beitragsjahren bleibt möglich, zwei Jahre vor der Regelaltersgrenze.",
+          "ursachen_ids": [4801],
+          "zitat": "Ein «abschlagsfrei»er Renteneintritt nach 45 Beitragsjahren wird mit der SPD auch künftig zwei Jahre früher möglich bleiben.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11643,
+          "beschreibung": "Für Polizeivollzugsbeamte des Bundes bleibt die Pensionsaltersgrenze bei 62 Jahren.",
+          "ursachen_ids": [4801],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Hält für einen belastenden Beruf eine niedrigere Altersgrenze, die bereits gilt. Betrifft nur eine kleine Gruppe von Beamten; für andere Belastete ändert sich nichts. Die Wirkung ist kaum untersucht.",
+          "zitat": "Dabei ist für uns klar, dass wir die Pensionsaltersgrenze im Polizeivollzugsdienst des Bundes bei 62 Jahren stabil halten.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=42",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11644,
+          "beschreibung": "Mehr Gefährdungsbeurteilungen, gestärktes betriebliches Eingliederungsmanagement, ausgebaute Reha und Prävention mit vereinfachten Zugängen.",
+          "ursachen_ids": [4801, 4802],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verbindet Vorbeugung im Betrieb, Wiedereingliederung und leichteren Zugang zur Reha. Frühe und kombinierte Reha kann Erwerbsminderung laut Übersichtsarbeit senken, die Belege sind aber überwiegend schwach.",
+          "zitat": "Deswegen werden wir eine deutliche Steigerung der durchgeführten ganzheitlichen Gefährdungsbeurteilungen vorantreiben, das betriebliche Eingliederungsmanagement (BEM) stärken und verbindlicher machen sowie Reha und Prävention ausbauen und Zugänge vereinfachen und verbessern.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=13",
+          "beleg_studie_url": "https://www.medicaljournals.se/jrm/content/html/10.2340/16501977-0270",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11645,
+          "beschreibung": "Grundrente eingeführt und Leistung für Erwerbsgeminderte verbessert; darauf soll aufgebaut werden.",
+          "ursachen_ids": [4803, 4804],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Knüpft an Grundrente und Erwerbsminderungsrente an, die niedrige Renten aufstocken. Welche Verbesserung folgt, bleibt offen; die Grundrente erreicht wegen der Vorversicherungszeit nur einen Teil.",
+          "zitat": "Wir haben die Grundrente eingeführt und die Leistung für Erwerbsgeminderte verbessert. Darauf werden wir aufbauen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/themen/aktuelle-meldungen/2019/september/steigende-altersarmut-nachbesserungen-bei-reformen-des-rentensystems-noetig",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11646,
+          "beschreibung": "Selbstständige sollen gegen Alter und Erwerbsminderung in der gesetzlichen Rentenversicherung abgesichert werden.",
+          "ursachen_ids": [4803],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Schließt für Selbstständige eine Lücke, deren Schutz bei Erwerbsminderung meist freiwillig ist. Die Höhe der Renten für Beschäftigte ändert sich nicht; die Wirkung auf Erwerbsgeminderte ist kaum untersucht.",
+          "zitat": "Wir wollen zunächst alle Selbstständigen absichern, die oft ein hohes Schutzbedürfnis haben. Dabei kommt es auf gute Lösungen an, die auch bei zunehmenden Wechseln der Beschäftigungsform eine grundlegende Altersabsicherung und eine Versicherung gegen das Risiko der Erwerbsminderung bieten.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "beleg_studie_url": "https://www.bpb.de/themen/soziale-lage/rentenpolitik/292316/absicherung-von-selbststaendigen/",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11647,
+          "beschreibung": "Anrechnung von Einkommen auf Hinterbliebenenrenten wird angepasst.",
+          "ursachen_ids": [4806],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt an der Anrechnung an und soll Hinterbliebene besserstellen. Umfang und Richtung der Anpassung bleiben offen; Studien zeigen zudem, dass höhere Hinterbliebenenrenten die Beschäftigung senken können.",
+          "zitat": "Die Hinterbliebenenrenten wollen wir verbessern, indem wir die Anrechnung von Einkommen anpassen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "beleg_studie_url": "https://www.iza.org/publications/dp/13994",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [4801, 4802, 4803, 4804, 4805, 4806],
+      "massnahmen": [
+        {
+          "id": 11648,
+          "instrument": 11630,
+          "beschreibung": "Flexibleren Übergang in die Altersteilzeit schaffen.",
+          "ursachen_ids": [4801],
+          "zitat": "Wir schaffen daher einen flexibleren Übergang in Altersteilzeit […].",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=98",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11649,
+          "instrument": 11632,
+          "beschreibung": "Anreize setzen, damit ältere Beschäftigte gesünder und länger im Erwerbsleben bleiben.",
+          "ursachen_ids": [4801],
+          "zitat": "Und wir schaffen Anreize, um ältere Beschäftigte gesünder und länger im Erwerbsleben zu halten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=97",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11650,
+          "instrument": 11627,
+          "beschreibung": "Rente mit 63 für besonders langjährig Versicherte beibehalten.",
+          "ursachen_ids": [4801],
+          "zitat": "Für besonders langjährig Versicherte wollen wir die sogenannte Rente mit 63 beibehalten, welche insbesondere denjenigen zugutekommt, die nach jahrzehntelanger, anspruchsvoller und körperlicher Arbeit ihre Belastungsgrenze erreicht haben.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=99",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11651,
+          "beschreibung": "Garantierente nach 30 Versicherungsjahren einführen, die mehr Menschen mit geringem Einkommen einbezieht.",
+          "ursachen_ids": [4804],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bezieht mehr Menschen ein als die Grundrente, deren Hürde von 35 Jahren laut Studie die Wirkung stark begrenzt. Wer weniger als 30 Jahre hat, bleibt außen vor; die Höhe ist offen, es entstehen Mehrkosten.",
+          "zitat": "Die Grundrente werden wir zu einer Garantierente nach 30 Versicherungsjahren weiterentwickeln, die deutlich mehr Menschen als bisher einbezieht und finanziell besserstellt.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=97",
+          "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/themen/aktuelle-meldungen/2019/september/steigende-altersarmut-nachbesserungen-bei-reformen-des-rentensystems-noetig",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11652,
+          "beschreibung": "Erwerbsminderungsrente durchlässiger gestalten und Fehlanreize beseitigen.",
+          "ursachen_ids": [4803],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Leichtere Wechsel zwischen Rente und Arbeit können das Einkommen einzelner Betroffener erhöhen. Wer nicht arbeiten kann, bekommt nicht mehr Rente; Arbeitsversuche sind seit 2024 möglich, Wirkung kaum untersucht.",
+          "zitat": "Die Erwerbsminderungsrente wollen wir durchlässiger gestalten und hierbei Fehlanreize beseitigen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=123",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11653,
+          "instrument": 11633,
+          "beschreibung": "Rentenbeziehende müssen wegen automatisch einbehaltener Einkommensteuer keine Steuererklärung mehr abgeben.",
+          "ursachen_ids": [4805],
+          "zitat": "Zudem befreien wir Millionen Rentner*innen von der Steuererklärungspflicht, indem wir deren anfallende Einkommensteuer automatisch durch die Versorgungsträger einbehalten lassen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=74",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [4801, 4802, 4803, 4804, 4805, 4806],
+      "massnahmen": [
+        {
+          "id": 11654,
+          "instrument": 11630,
+          "beschreibung": "Renteneintritt selbst wählen, Teilrenten unkompliziert möglich",
+          "ursachen_ids": [4801],
+          "zitat": "Die Menschen sollen nach schwedischem Vorbild künftig selbst entscheiden, wann der Ruhestand beginnt, sofern dann keine Sozialleistungen beantragt werden müssen. […] Teilrenten sind unkompliziert möglich.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11655,
+          "instrument": 11631,
+          "beschreibung": "Niedrigere Rente bei frühem Renteneintritt",
+          "ursachen_ids": [4801],
+          "zitat": "Je später jemand in Rente geht, desto höher die Rente - wer früher geht, bekommt eine niedrigere Rente.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11656,
+          "instrument": 11631,
+          "beschreibung": "Höhere Rente bei späterem Renteneintritt",
+          "ursachen_ids": [4801],
+          "zitat": "Je später jemand in Rente geht, desto höher die Rente",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11657,
+          "instrument": 11632,
+          "beschreibung": "Aktive Präventionsstrategie, damit Menschen gesund arbeiten können",
+          "ursachen_ids": [4801],
+          "zitat": "Wir Freie Demokraten wollen eine aktive Präventionsstrategie starten.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=34",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11658,
+          "instrument": 11633,
+          "beschreibung": "Einkommensteuer-Vollzug für Renten über eine Rentenabzugsteuer vereinfachen",
+          "ursachen_ids": [4805],
+          "zitat": "Das spart Zeit, Geld und Nerven. Das gelingt unter anderem durch eine Rentenabzugsteuer.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11659,
+          "instrument": 11634,
+          "beschreibung": "Doppelbesteuerung von Renten vermeiden",
+          "ursachen_ids": [4805],
+          "zitat": "Auch eine Doppelbesteuerung von Renten wollen wir vermeiden.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [4801, 4802, 4803, 4804, 4805, 4806],
+      "massnahmen": [
+        {
+          "id": 11660,
+          "instrument": 11628,
+          "beschreibung": "Flexibles Renteneintrittsalter, abschlagsfrei nach 45 Beitragsjahren",
+          "ursachen_ids": [4801],
+          "zitat": "Wir wollen der Rentenversicherung mehr Beitragszahler zuführen, die Verrentung flexibler und gerechter gestalten und Anreize für eine freiwillige Verlängerung der Lebensarbeitszeit setzen, indem wir: […] ein flexibles Renteneintrittsalter, abschlagsfrei nach 45 beitragsberechtigten Arbeitsjahren, ermöglichen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11661,
+          "beschreibung": "Steuerfreibetrag für Rentner, um Arbeit im Rentenalter attraktiver zu machen",
+          "ursachen_ids": [4805],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein zusätzlicher Freibetrag senkt die Steuer im Alter, ist aber als Arbeitsanreiz angelegt. Laut DIW nützen vergleichbare Vorteile vor allem Besserverdienenden; die Wirkung auf Beschäftigung ist unsicher.",
+          "zitat": "Schaffung von Arbeitsanreizen für Rentner durch einen zusätzlichen Steuergrundfreibetrag in Höhe von 12.000 €,",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=21",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.959970.de/aktivrente_entlastet_vor_allem_besserverdienende_rentner_innen.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11662,
+          "instrument": 11635,
+          "beschreibung": "Zuverdienste von Witwen und Witwern nicht auf die Hinterbliebenenrente anrechnen",
+          "ursachen_ids": [4806],
+          "zitat": "Wir wollen der Rentenversicherung mehr Beitragszahler zuführen, die Verrentung flexibler und gerechter gestalten und Anreize für eine freiwillige Verlängerung der Lebensarbeitszeit setzen, indem wir: […] die Zuverdienste von Witwen und Witwern nicht auf die Hinterbliebenenrente anrechnen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [4801, 4802, 4803, 4804, 4805, 4806],
+      "massnahmen": [
+        {
+          "id": 11663,
+          "beschreibung": "Regelaltersgrenze auf 65 Jahre festsetzen statt Rente ab 67",
+          "ursachen_ids": [4801],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Senkt Abschläge und verkürzt den Weg zur Rente, auch ohne 45 Beitragsjahre. Wirkt für alle statt gezielt für Belastete; dauerhaft hohe Mehrkosten der Rentenkasse sind nicht gedeckt.",
+          "zitat": "Die Rente erst ab 67 bedeutet Rentenkürzungen für alle, insbesondere in Berufen, in denen Erwerbstätige nicht so lange durchhalten können. Wir fordern eine Regelaltersgrenze von 65 Jahren.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=15",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.619399.de/rente_mit_67__laengere_lebensarbeitszeit_birgt_sozialpolitische_risiken__die_abgefedert_werden_muessen.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11664,
+          "beschreibung": "Abschlagsfreie Rente ab 60 nach 40 Jahren mit eigenen Beiträgen",
+          "ursachen_ids": [4801],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Früher Ausstieg ohne Abschläge, für mehr Menschen erreichbar als mit 45 Jahren. Beitragsjahre messen Belastung laut DIW aber schlecht; sehr hohe Mehrkosten der Rentenkasse, Finanzierung ungeklärt.",
+          "zitat": "Wer 40 Jahre lang gearbeitet und selbst Beiträge gezahlt hat, soll ab 60 abschlagsfrei in Rente gehen können.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=15",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.928147.de/rente_nach_45_jahren__auch_personen_mit_geringer_arbeitsbelastung_gehen_fruehzeitig_abschlagsfrei_in_ruhestand.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11665,
+          "beschreibung": "Bessere Arbeitsschutzverordnungen gegen berufliche Überlastung; Berufskrankheiten leichter anerkennen",
+          "ursachen_ids": [4801],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Verbindliche Regeln gegen Überlastung setzen an den Arbeitsbedingungen an. Laut Cochrane senken Kontrollen Verletzungen langfristig, die Belege sind aber schwach und für Berufskrankheiten unklar.",
+          "zitat": "Wir brauchen bessere Arbeitsschutzverordnungen gegen berufliche Überlastung […] Berufskrankheiten müssen leichter anerkannt werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=27",
+          "beleg_studie_url": "https://www.cochrane.org/evidence/CD010183_inspections-prevent-occupational-diseases-and-injuries",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11666,
+          "beschreibung": "Solidarische Mindestrente mit Zuschlag bis zur Armutsrisikogrenze für Menschen mit niedrigen Rentenansprüchen",
+          "ursachen_ids": [4804],
+          "wirksamkeit": 3,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Hebt niedrige Renten ohne lange Vorversicherung bis zur Armutsgrenze an; laut DIW wirkt eine Mindestrente nach Vorbild anderer Länder gut gegen Altersarmut. Hohe Kosten, Finanzierung ungeklärt.",
+          "zitat": "Gegen Altersarmut hilft unsere „solidarische Mindestrente“: für diejenigen, die wegen schlechter Jobs, erzwungener Teilzeit oder Erwerbslosigkeit keine auskömmliche Rente bekommen. Sie erhalten einen Zuschlag bis zur Höhe der Armutsrisikogrenze von derzeit rund 1400 Euro.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=15",
+          "beleg_studie_url": "https://www.ipe.com/germany-could-fight-old-age-poverty-with-minimum-pension-diw-berlin/10054770.article",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [4801, 4802, 4803, 4804, 4805, 4806],
+      "massnahmen": [
+        {
+          "id": 11667,
+          "instrument": 11628,
+          "beschreibung": "Wer 45 Jahre gearbeitet und Beiträge gezahlt hat, soll ohne Abschläge mit 63 Jahren in Rente gehen können.",
+          "ursachen_ids": [4801],
+          "zitat": "Wer 45 Jahre gearbeitet und in die Rentenkasse eingezahlt hat, muss abschlagsfrei mit 63 Jahren in Rente gehen können.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11668,
+          "instrument": 11629,
+          "beschreibung": "Eine weitere Anhebung des Renteneintrittsalters wird ausgeschlossen.",
+          "ursachen_ids": [4801],
+          "zitat": "Forderungen, das Renteneintrittsalter weiter zu erhöhen, erteilen wir eine klare Absage.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11669,
+          "beschreibung": "Eine Mindestrente von 1500 Euro nach 40 Versicherungsjahren wird gefordert.",
+          "ursachen_ids": [4804],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Hebt Renten nach langem Arbeitsleben deutlich über die Grundsicherung. Laut Studie scheitern viele Arme schon an 35 Jahren, 40 Jahre schließen noch mehr aus; hohe Kosten, Finanzierung ungeklärt.",
+          "zitat": "Wir fordern eine Mindestrente von 1500 Euro nach 40 Versicherungsjahren.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=22",
+          "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/themen/aktuelle-meldungen/2019/september/steigende-altersarmut-nachbesserungen-bei-reformen-des-rentensystems-noetig",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11670,
+          "beschreibung": "Die gesetzliche Rente bis 2000 Euro soll von der Steuer befreit werden.",
+          "ursachen_ids": [4805],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Senkt die Steuer auf Renten unmittelbar. Wer wegen geringer Rente keine Steuer zahlt, hat nichts davon; Steuerausfälle sind ungedeckt, die Gleichbehandlung mit Löhnen ist rechtlich zu klären. Kaum untersucht.",
+          "zitat": "Außerdem wollen wir Renten bis 2000 Euro von der Steuer befreien.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=3",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

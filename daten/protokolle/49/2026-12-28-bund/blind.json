@@ -1,0 +1,1178 @@
+{
+  "pruefsumme": "48fb4d86401e2aeadc038d94e4d3192858f6a3b0c54dc2791fd475da19a4bb5e",
+  "thema": {
+    "id": 49,
+    "name": "Arbeitsvertrag, Bewerbung und Berufswechsel",
+    "ziel": "Menschen bekommen eine passende, verlässliche und fair bezahlte Stelle, können den Beruf wechseln und ihre Rechte im Betrieb wahrnehmen, und Betriebe finden passende Leute."
+  },
+  "ursachen": [
+    {
+      "id": 4901,
+      "beschreibung": "Ältere finden schwer neue Arbeit: Betriebe trauen ihnen oft weniger zu oder halten Kenntnisse für veraltet. Mit 61/62 hatten nach zwei Jahren unter 15 % wieder Arbeit (IAB 2018).",
+      "ebene": "bund"
+    },
+    {
+      "id": 4902,
+      "beschreibung": "Viele Stellen sind zunächst befristet: zur Erprobung, als Vertretung, wegen unsicherer Planung oder befristeter Gelder. 2025 betraf das 26 % der Neueinstellungen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4903,
+      "beschreibung": "Leiharbeitskräfte verdienen oft weniger als vergleichbare Stammkräfte; Tarifverträge dürfen von gleicher Bezahlung abweichen. 2018 lag ihr Median-Stundenlohn 24 % unter dem aller Jobs.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4904,
+      "beschreibung": "Betriebe finden schwer Fachkräfte: Viele gehen in Rente, und Bewerbungen, Stellen und Bedingungen passen oft nicht zusammen. Bis 2040 erreichen 30 % der Erwerbspersonen das Rentenalter.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4905,
+      "beschreibung": "Umschulungen scheitern oft daran, dass lange Einkommen fehlt, der Ertrag unsicher oder die Förderung unbekannt ist. 2024 kannten über 80 % ohne Berufsabschluss die Geldanreize nicht.",
+      "ebene": "bund"
+    },
+    {
+      "id": 4906,
+      "beschreibung": "Manche Arbeitgeber behindern Betriebsratswahlen, etwa durch Druck auf Kandidierende oder Aufhalten der Wahl. Laut nicht repräsentativer WSI-Umfrage traf das 2020–2022 jede fünfte Erstwahl.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        4901
+      ],
+      "text": "Zu 1: Einstellung, Förderung und Schutz älterer Arbeitsuchender, Altersdiskriminierung im Beruf. Nicht dazu: Rentenalter, Rentenhöhe, abschlagsfreie Rente (Rententhema). Weiterarbeit im Rentenalter: nur als ursachen_offen. Allgemeines Antidiskriminierungsrecht ohne Nennung von Alter oder Arbeit: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        4902
+      ],
+      "text": "Zu 2: Befristungsrecht, Sachgründe, Kettenverträge, Kündigungsschutz bei Neueinstellungen, Dauerstellen in Wissenschaft, Schule und öffentlichem Dienst. Nicht dazu: allgemeine Hochschul- oder Forschungsgelder ohne Bezug zu Verträgen. Allgemeiner Kündigungsschutz ohne Bezug zu Einstellung oder Befristung: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        4903
+      ],
+      "text": "Zu 3: Bezahlung, Einsatzdauer, Zulässigkeit und Regeln der Leiharbeit. Nicht dazu: Werkverträge, Minijobs, Mindestlohn, allgemeine Tarifbindung. Werkverträge zusammen mit Leiharbeit zählen zu 3. Verbote oder Lockerungen nur für einzelne Branchen: zu 3, für die Pflege nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        4904
+      ],
+      "text": "Zu 4: Fachkräftesicherung, Erwerbszuwanderung zur Stellenbesetzung, Aus- und Weiterbildung gegen Engpässe, längeres Arbeiten, Erwerbsbeteiligung. Nicht dazu: Asyl; Pflege- und Gesundheitsberufe; Ausbildungskosten; Stellenabbau. Kinderbetreuung oder Steueranreize ohne Nennung von Fachkräften: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        4904,
+        4905
+      ],
+      "text": "Weiterbildung: Zusagen zu Lebensunterhalt, Kosten, Anspruch oder Beratung für Einzelne gehören zu 5. Zusagen, die Qualifizierung als Mittel gegen Stellenmangel in Betrieben nennen, gehören zu 4. Beides genannt: beide. Studienfinanzierung gehört zum Ausbildungsthema, Meisterausbildung nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        4905
+      ],
+      "text": "Zu 5: Umschulung und berufliche Neuorientierung, Weiterbildungsgeld, Bildungszeit, Förderung und Beratung, auch der Vorrang von Vermittlung oder Qualifizierung. Nicht dazu: Höhe der Grundsicherung oder Sanktionen ohne Bezug zu Qualifizierung (Thema Arbeitsplätze)."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        4906
+      ],
+      "text": "Zu 6: Schutz und Durchsetzung von Betriebsratswahlen, Verfolgung von Behinderung, Kündigungsschutz für Initiatoren, Wahlverfahren. Nicht dazu: Unternehmensmitbestimmung im Aufsichtsrat, Tarifbindung. Mehr oder weniger Rechte bestehender Betriebsräte: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "bund",
+      "beschreibung": "Intensive Beratungs-, Weiterbildungs- und Vermittlungsangebote auch während des Arbeitslosengeldbezugs",
+      "zitat": "Da eine Wiedereingliederung in den Arbeitsmarkt umso schwieriger wird, je länger die Arbeitslosigkeit dauert, soll es auch während des Arbeitslosengeldbezugs intensive Beratungs-, Weiterbildungs- und Vermittlungsangebote geben.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "3d106f9e745296bf"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Menschen ohne Ausbildung erhalten Anspruch auf verlängerte Umschulungen und erleichterte Externenprüfungen",
+      "zitat": "Menschen ohne Ausbildung sollten einen Anspruch auf verlängerte Umschulungen und auf erleichterte Externenprüfungen erhalten, damit sie anerkannte Berufsabschlüsse nachholen können.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "f826999f739aa47b"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "bund",
+      "beschreibung": "Qualifizierungsgeld weiterentwickeln, Weiterbildung für Erwerbstätige sozial absichern.",
+      "zitat": "Wir unterstützen Menschen, die schon im Berufsleben sind und sich neu orientieren oder weiterqualifizieren möchten. Dafür wollen wir das Qualifizierungsgeld weiterentwickeln, für Erwerbstätige mehr Eigeninitiative bei der beruflichen Weiterbildung ermöglichen und diese sozial absichern.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "d1ea3bac8c2da131"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "bund",
+      "beschreibung": "Betriebsratsgründungen nicht verhindern lassen und weiteren Handlungsbedarf prüfen",
+      "zitat": "Betriebsräte schützen. […] Wir prüfen weiteren Handlungsbedarf und stellen sicher, dass Betriebsratsgründungen nicht verhindert werden.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "3c00f6d0fefa29d3"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Jobcenter auf intensive und qualifizierende Unterstützung der Hilfeempfänger ausrichten",
+      "zitat": "Wir legen den Fokus der Jobcenter auf eine intensive und qualifizierende Unterstützung der Hilfeempfänger.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "38050baa57ce2d9e"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "bund",
+      "beschreibung": "Mitbestimmungsrechte der Betriebsräte in mehreren Bereichen erweitern.",
+      "zitat": "Personalräte, Schwerbehinderten-, Jugend- und Ausbildungsvertretungen – stärken, indem wir die Mitbestimmungsrechte in Sachen Klima- und Umweltschutz, Qualifizierungsmaßnahmen, Personalentwicklung sowie Gleichstellung im Betrieb erweitern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4906
+      ],
+      "pruefsumme": "444890ef4fbf1377"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Vermittlungsvorrang im Bürgergeld-Nachfolger wieder einführen",
+      "zitat": "Den Vermittlungsvorrang führen wir wieder ein.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "931102f469ecd970"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "bund",
+      "beschreibung": "Arbeit über digitale Plattformen gilt automatisch als Beschäftigung; Betriebs- und Beschäftigtenbegriff anpassen",
+      "zitat": "Betriebs- und Beschäftigtenbegriff müssen angepasst werden. Arbeit, die über digitale Plattformen organisiert wird, muss automatisch als Beschäftigungsverhältnis gelten, es sei denn, das Gegenteil kann belegt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4906
+      ],
+      "pruefsumme": "be01e31124fbcea3"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "bund",
+      "beschreibung": "Betriebsratsgründungen sollen erleichtert werden, mit besserem Kündigungsschutz für die Initiatoren.",
+      "zitat": "Betriebsratsgründungen wollen wir erleichtern, unter anderem durch einen besseren Kündigungsschutz für die Initiatoren von Betriebsratswahlen.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "13d09967895a882d"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "bund",
+      "beschreibung": "Modernes Altersbild, das die Potenziale Älterer am Arbeitsplatz fördert",
+      "zitat": "Wir setzen uns für ein modernes Altersbild ein, das die Potenziale Älterer am Arbeitsplatz über den Renteneintritt hinaus, bei der Teilhabe am gesellschaftlichen Leben und beim ehrenamtlichen Engagement fördert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4901
+      ],
+      "pruefsumme": "3ff8a4513f12816f"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "bund",
+      "beschreibung": "Fachkräfteeinwanderungsgesetz wird unbürokratisch umgesetzt und weiterentwickelt, damit qualifizierte Arbeitskräfte schneller kommen.",
+      "zitat": "Wir wollen das Fachkräfteeinwanderungsgesetz unbürokratisch umsetzen und beständig weiterentwickeln, damit qualifizierte Arbeitskräfte einfacher und schneller nach Deutschland kommen können.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "42d0addaa22794d9"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "bund",
+      "beschreibung": "Arbeitnehmer über 50 erhalten bei Kündigung einen Berechtigungsschein für private Arbeitsvermittlung",
+      "zitat": "Zudem sollen Arbeitnehmer über 50 Jahre bereits zum Zeitpunkt der Kündigung durch den Arbeitgeber Anspruch auf einen Berechtigungsschein für eine private Arbeitsvermittlung erhalten.",
+      "ursachen_ids": [
+        4901
+      ],
+      "pruefsumme": "217c4885437334e1"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "bund",
+      "beschreibung": "Wahlinitiatorinnen und Wahlinitiatoren von Betriebsratswahlen werden besser geschützt.",
+      "zitat": "Wir werden Wahlinitiator*innen von Betriebsratswahlen besser schützen.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "cd36a0e5d81847df"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "bund",
+      "beschreibung": "Scheinwerkverträge bekämpfen; bei Verdacht auf Verstöße gegen das Arbeitnehmerüberlassungsgesetz liegt die Beweislast bei den Unternehmen",
+      "zitat": "Wir wollen Scheinwerkverträge wirkungsvoll bekämpfen, damit niemand um seine Beschäftigtenrechte betrogen wird: Bei Verdacht auf Verstöße gegen das Arbeitnehmerüberlassungsgesetz muss die Beweislast bei den beteiligten Unternehmen liegen.",
+      "ursachen_ids": [
+        4903
+      ],
+      "pruefsumme": "ce82ff0e74ea4be0"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "bund",
+      "beschreibung": "Zuschläge für Überstunden bei Vollzeit von der Lohnsteuer befreien",
+      "zitat": "Um zusätzliche Arbeitsanreize zu schaffen, wollen wir Zuschläge für Überstunden bei Vollzeitarbeit von der Lohnsteuer befreien.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "278afcb324f1fbe4"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Digitale Zugangsrechte für betriebliche Mitbestimmung klarstellen",
+      "zitat": "Digitales Zutrittsrecht. Wir wollen bei der betrieblichen Mitbestimmung digitale Zugangsrechte in Anlehnung an bestehende analoge Zugangsrechte klarstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4906
+      ],
+      "pruefsumme": "d1a8ae7402857ac1"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "bund",
+      "beschreibung": "Erzieherausbildung modernisieren und Ausbildungskapazitäten erhöhen, gegen den Fachkräftemangel",
+      "zitat": "Zur Bekämpfung des Fachkräftemangels wollen wir die pädagogischen Aus-, Fort- und Weiterbildung grundlegend modernisieren. […] sowie die Ausbildungskapazitäten der Länder erhöhen, ermöglichen wir mehr Menschen den Zugang zur Ausbildung.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "306bd690943dcc72"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "bund",
+      "beschreibung": "Haupt- und Realschulen durch Kooperationen mit Betrieben und Kammern für Ausbildung attraktiver machen",
+      "zitat": "Die Haupt- und Realschulen sollen durch Kooperationen mit Unternehmen sowie den Industrie- und Handwerkskammern attraktiver werden.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "e867efd270f7eaab"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "bund",
+      "beschreibung": "Zugang zum höheren Dienst des Bundes auch für Bachelor-Absolventen mit Promotion oder Berufserfahrung öffnen",
+      "zitat": "Wir öffnen den Zugang zum höheren Dienst des Bundes auch für Bachelor-Absolventen mit Promotion oder mehrjähriger beruflicher Erfahrung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "240a60fefc7f68d9"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "bund",
+      "beschreibung": "Mitbestimmung der Betriebsräte wird im Betriebsverfassungsgesetz ausgebaut, mit Einigungserfordernis.",
+      "zitat": "Wir reformieren das Betriebsverfassungsgesetz und werden die Mitbestimmung der Betriebsräte bei strategischer Personalplanung und -bemessung, bei der Einführung von Künstlicher Intelligenz sowie bei Gesundheitsschutz und Weiterbildung im Betrieb zu echten Mitbestimmungsrechten mit Einigungserfordernis ausbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4906
+      ],
+      "pruefsumme": "ed23c7a0155ea828"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "bund",
+      "beschreibung": "Jedem jungen Menschen soll ein Recht auf einen Ausbildungsplatz garantiert werden.",
+      "zitat": "Jedem jungen Menschen ist das Recht auf einen Ausbildungsplatz zu garantieren.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "8525ed9220369617"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "bund",
+      "beschreibung": "Gute Kita- und Ganztagsplätze sollen überall ausreichen, auch um Frauen die Erwerbsarbeit zu ermöglichen.",
+      "zitat": "Gute Kita- und Ganztagsschulplätze müssen überall ausreichend zur Verfügung stehen, auch um Frauen in ihrer Erwerbsarbeit zu unterstützen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "9ed4103e9b28c09c"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Eine Woche Bildungsurlaub in allen Bundesländern; Unternehmen informieren jährlich über den Anspruch",
+      "zitat": "Wir setzen uns für eine Woche Bildungsurlaub in allen Bundesländern ein und wollen Unternehmen verpflichten, ihre Beschäftigten jährlich über ihren Anspruch zu informieren.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "e6d3633b5095b75b"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Brückenteilzeit und Rückkehrrecht in Vollzeit weiten und individueller gestalten.",
+      "zitat": "Die Brückenteilzeit und das damit verbundene Rückkehrrecht in Vollzeit wollen wir weiten und individueller gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "f8c68efdf9c336a6"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "bund",
+      "beschreibung": "Aufstiegs-BAföG für Meisterausbildung reformieren und Unterhaltszuschuss auch in Teilzeit ermöglichen.",
+      "zitat": "Für Berufstätige, die beispielsweise einen Meister machen wollen, reformieren wir das Aufstiegs-BAföG und ermöglichen den Bezug des Unterhaltszuschusses auch in Teilzeit",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4905
+      ],
+      "pruefsumme": "2bda58dd0b6836c4"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Behinderung der demokratischen Mitbestimmung künftig als Offizialdelikt einstufen.",
+      "zitat": "Wir schaffen ein digitales Zugangsrecht der Gewerkschaften im Betrieb und stufen die Behinderung der demokratischen Mitbestimmung künftig als Offizialdelikt ein.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "d20c8728638b9733"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Leiharbeit abschaffen",
+      "zitat": "Um Sicherheit und Planbarkeit des Lebens zu ermöglichen, wollen wir Leiharbeit und sachgrundlose Befristungen abschaffen.",
+      "ursachen_ids": [
+        4903
+      ],
+      "pruefsumme": "18596ba52e26a27a"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "bund",
+      "beschreibung": "Schutz und Arbeitsbedingungen für Berufskraftfahrende, etwa Aufnahme der Lkw-Fahrkabine in die Arbeitsstättenverordnung.",
+      "zitat": "Wir treten dem Mangel an Fahrerinnen und Fahrern im Straßengütertransport aktiv entgegen und setzen menschenwürdige, faire und attraktive Arbeitsbedingungen für Berufskraftfahrerinnen und -fahrer innerhalb und außerhalb ihres Fahrzeugs durch, zum Beispiel die Aufnahme der Lkw-Fahrkabine in den Schutz der Arbeitsstättenverordnung.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "c1099d20d0b2b800"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Anspruch auf Weiterbildung und beruflichen Neustart in allen Lebensphasen.",
+      "zitat": "Unser Ziel ist ein Recht auf Weiterbildung und beruflichen Neustart in allen Lebensphasen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4905
+      ],
+      "pruefsumme": "f774d9a5454c219e"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Weg aus Minijobs in sozial abgesicherte Arbeit wird geöffnet.",
+      "zitat": "Wir wollen Missbrauch bekämpfen und Beschäftigten den Weg aus Mini-Jobs in sozial gut abgesicherte Arbeit öffnen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "5ec93c61fc7fc51c"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "bund",
+      "beschreibung": "Einkommensteuer mit einem linear-progressiven Chancentarif, der den Mittelstandsbauch beseitigt",
+      "zitat": "Der Anreiz, zusätzliche Arbeit aufzunehmen, ist zu gering. […] Dazu wollen wir stufenweise einen linear-progressiven Chancentarif in der Einkommensteuer einführen, der den Mittelstandsbauch vollständig beseitigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "bb22ced7296ca20e"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "bund",
+      "beschreibung": "Qualifikationen und Abschlüsse auch von Nicht-EU-Bürger*innen schneller anerkennen",
+      "zitat": "Qualifikationen und Abschlüsse auch von Nicht-EU-Bürger*innen müssen schneller anerkannt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "6a7f1dee51b928eb"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "bund",
+      "beschreibung": "Fachkräfteoffensive für Kitas und Schulen mit mehr Ausbildungskapazitäten und entlohnter Ausbildung für Erzieherinnen und Erzieher.",
+      "zitat": "Wir wollen daher eine Fachkräfteoffensive für Kitas und Schulen verbindlich zwischen allen Bundesländern vereinbaren, die unter anderem den Ausbau von Ausbildungskapazitäten, eine entlohnte Ausbildung für Erzieherinnen und Erzieher […] umfasst.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "8de6c0affed53df5"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "bund",
+      "beschreibung": "Einsatz von Automatisierung und KI in der Verwaltung ermöglichen, wo sinnvoll.",
+      "zitat": "Wir ermöglichen den Einsatz von Automatisierung und KI-Anwendungen überall, wo sie hilfreich, sinnvoll, diskriminierungsarm und ethisch verantwortbar sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "cd88ad7359192f59"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "bund",
+      "beschreibung": "Finanzielle Anreize bei Sozialversicherungsbeiträgen bieten, damit Menschen länger arbeiten.",
+      "zitat": "Daher müssen wir für ältere Arbeitnehmer*innen und Rentner*innen, die länger arbeiten möchten, finanzielle Anreize bei den Sozialversicherungsbeiträgen bieten.",
+      "ursachen_ids": [
+        4904
+      ],
+      "ursachen_offen": [
+        4901
+      ],
+      "pruefsumme": "4c9b3532ac472d2e"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "bund",
+      "beschreibung": "Visavergabe für Fach- und Arbeitskräfte digitalisieren und Wartezeiten verkürzen.",
+      "zitat": "Damit sich Fach- und Arbeitskräfte für unser Land entscheiden, stellen wir nach Jahrzehnten der Abschottung unseres Arbeitsmarktes endlich die Digitalisierung der Visavergabe vom Kopf auf die Füße.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "ab7095a18e07e674"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Neues Lebenschancen-BAföG für Kursgebühren, Auszeiten und Kinderbetreuung bei Weiterbildung",
+      "zitat": "Zur Finanzierung von Kursgebühren, bildungsbedingten Auszeiten und Kinderbetreuung wollen wir ein neues „Lebenschancen-BAföG“ einführen.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "defd33468d3ad24d"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Betriebliche Mitbestimmung auf die Höhe der Zeit bringen",
+      "zitat": "Deshalb bringen wir die betriebliche Mitbestimmung auf die Höhe der Zeit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4906
+      ],
+      "pruefsumme": "6a032534f4a085e6"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "bund",
+      "beschreibung": "Duale Ausbildung voranbringen: Berufsschulen stärken, Berufsbildung zukunftsfest machen",
+      "zitat": "«Duale Ausbildung» weiter voranbringen. Wir unterstützen die Entwicklung der Berufsschulen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "0a4c492783539dd5"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "bund",
+      "beschreibung": "Aufstiegs-BAföG an den technologischen Wandel anpassen und Fachkräfte in Fortbildung stärker unterstützen",
+      "zitat": "Aufstiegs-BAföG dem technologischen Wandel anpassen. […] Wir unterstützen Fachkräfte noch stärker in ihren Fortbildungsaktivitäten.",
+      "ursachen_ids": [
+        4904,
+        4905
+      ],
+      "pruefsumme": "0f0c5bb98fa9f93c"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Wer Qualifizierungsangebote ohne triftigen Grund ablehnt, soll mit Konsequenzen rechnen; Mitwirkung bei Qualifizierung wird vorausgesetzt.",
+      "zitat": "Mitwirkungspflichten bei Qualifizierungsangeboten sind notwendig, um Perspektiven zu schaffen. Wer Maßnahmen ohne triftige Gründe ablehnt, muss mit Konsequenzen rechnen.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "12511a7e1b02a26e"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "bund",
+      "beschreibung": "Aufstiegs-BAföG ausbauen und die Förderung einer zweiten Fortbildung ermöglichen",
+      "zitat": "Das Aufstiegs-BAföG bauen wir zielgerichtet aus und ermöglichen die Förderung einer zweiten Fortbildung auf derselben Stufe.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "d6fda0ad7fa15dcf"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Umfassendes Paket gegen Altersdiskriminierung im Berufsalltag mit Aufklärung, Förderung altersfreundlicher Arbeitsmodelle und klaren Regeln",
+      "zitat": "Wir bringen daher ein umfassendes Paket zur Bekämpfung von Altersdiskriminierung auf den Weg. Dazu gehören Aufklärungs- und Bildungsmaßnahmen, die Förderung altersfreundlicher Arbeitsmodelle und klare Regelungen, um Diskriminierung im Berufsalltag entgegenzutreten.",
+      "ursachen_ids": [
+        4901
+      ],
+      "pruefsumme": "34fab8bd5008d12c"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Mitbestimmungsrechte von Auszubildenden stärken, ihre Mitwirkung in Personalvertretungen garantieren",
+      "zitat": "Wir wollen die Mitbestimmungsrechte von Auszubildenden stärken. Ihre Mitwirkung in den Personalvertretungen muss garantiert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4906
+      ],
+      "pruefsumme": "1794c70c9d828425"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "bund",
+      "beschreibung": "Zumutbarkeitsregeln im Bürgergeld für längere Pendelstrecken und Umzüge anpassen",
+      "zitat": "Wir wollen die Zumutbarkeitsregeln dahingehend anpassen, dass auch längere Pendelstrecken und Umzüge für Personen ohne Kinder und ohne pflegebedürftige Angehörige zumutbar sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "89b6465b7da379e4"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "bund",
+      "beschreibung": "Befristete Arbeitsverträge im öffentlichen Dienst werden deutlich reduziert; unbefristete Stellen sollen die Regel sein.",
+      "zitat": "Befristete Arbeitsverträge im öffentlichen Dienst wollen wir deutlich reduzieren. Unbefristete Stellen sollen die Regel sein, um Sicherheit und Perspektiven für die Beschäftigten zu schaffen.",
+      "ursachen_ids": [
+        4902
+      ],
+      "pruefsumme": "f0b1415114675e44"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "bund",
+      "beschreibung": "Punktesystem für die Fachkräfteeinwanderung aus außereuropäischen Staaten mit Branchen und Quoten",
+      "zitat": "Für außereuropäische Fachkräfte ist das Fachkräfteeinwanderungsrecht zu reformieren. Im Rahmen eines Auswahlverfahrens werden wir ein Punktesystem mit klaren Auswahlkriterien, wie z. B. Berufserfahrung, […] ausreichende Sprachkenntnisse etc. einführen und bedarfsgerecht entsprechende Branchen und Quoten festlegen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "c185e16922b5e473"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "bund",
+      "beschreibung": "Jugendberufsagenturen als zentrale Anlaufstelle für Berufsorientierung und Ausbildungsplatzsuche ausbauen.",
+      "zitat": "Durch eine flächendeckende Einrichtung und Stärkung von Jugendberufsagenturen bieten wir eine zentrale Anlaufstelle für Berufsorientierung, Ausbildungsplatzsuche und Begleitung während der Ausbildung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4905
+      ],
+      "pruefsumme": "d83c4a308702ac1d"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "bund",
+      "beschreibung": "Hinzuverdienstregeln in Grundsicherung und Wohngeld verbessern",
+      "zitat": "Wir wollen die Hinzuverdienstregeln in der Grundsicherung und im Wohngeld so verbessern, dass sich Arbeit und Leistung spürbar immer mehr lohnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "c2364225a634710d"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Vorbeschäftigungsverbot wird abgeschafft, ein neuer befristeter Vertrag beim selben Arbeitgeber ist möglich.",
+      "zitat": "Darum schaffen wir das Vorbeschäftigungsverbot ab, es kann also ein neuer befristeter Arbeitsvertrag mit demselben Arbeitgeber geschlossen werden.",
+      "ursachen_ids": [
+        4902
+      ],
+      "pruefsumme": "fb4d1687a827dea7"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "bund",
+      "beschreibung": "Personalpartnerschaften zwischen Unternehmen erleichtern und rechtssicherer machen",
+      "zitat": "Personalpartnerschaften erleichtern und rechtssicherer machen. So können sich zwei Unternehmen im Rahmen einer Kooperation freie Personalkapazitäten mit Zustimmung der Betriebsräte untereinander zur Verfügung stellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4903
+      ],
+      "pruefsumme": "986809cbdd616334"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "bund",
+      "beschreibung": "Sachgrundbefristungen sollen deutlich reduziert, sachgrundlose und Kettenbefristungen abgelehnt werden.",
+      "zitat": "Befristungen mit Sachgrund wollen wir deutlich reduzieren. Sachgrundlose Befristungen und Kettenbefristungen lehnen wir ab.",
+      "ursachen_ids": [
+        4902
+      ],
+      "pruefsumme": "9457cfd8ae644fef"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "bund",
+      "beschreibung": "Weiterbildung mit Lohnfortzahlung: Beschäftigte verkürzen die Arbeitszeit für Weiterbildung, 70 Prozent des Lohns, im Niedriglohn auf 100 Prozent aufgestockt, finanziert über einen Branchenfonds",
+      "zitat": "Alle Beschäftigten dürfen für Weiterbildung ihre Arbeitszeit verkürzen und bekommen für diese Zeit mindestens 70 Prozent ihres Lohns fortgezahlt (im Niedriglohnbereich staatlich auf 100 Prozent aufgestockt).",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "f84407ad6e14b2b3"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "bund",
+      "beschreibung": "Gründung neuer Betriebsräte unterstützen und Online-Betriebsratswahlen ermöglichen.",
+      "zitat": "Wir unterstützen die Gründung von neuen Betriebsräten und ermöglichen Online-Betriebsratswahlen.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "e2c6919b29f880bb"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "bund",
+      "beschreibung": "Sachgrundlose Befristungen ablehnen.",
+      "zitat": "Sachgrundlose Befristungen lehnen wir ab.",
+      "ursachen_ids": [
+        4902
+      ],
+      "pruefsumme": "8fa54859806e9775"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "bund",
+      "beschreibung": "Arbeitgeberbeitrag zur Arbeitslosen- und Rentenversicherung wird nach Erreichen des Rentenalters an die Beschäftigten ausgezahlt.",
+      "zitat": "Für alle, die das Rentenalter erreicht haben, soll der Arbeitgeberbeitrag zur Arbeitslosenversicherung und auch der Rentenversicherung direkt an die Beschäftigten ausgezahlt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4901
+      ],
+      "pruefsumme": "be661e070085c7e6"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn-Referenzwert von 60 Prozent des Medianlohns im Mindestlohngesetz verankern.",
+      "zitat": "Hierfür verankern wir den Referenzwert von 60 Prozent des Medianlohns aus der EU-Mindestlohnrichtlinie in das deutsche Mindestlohngesetz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "da95b2db51d1de93"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "bund",
+      "beschreibung": "Mindestausbildungsvergütung deutlich anheben.",
+      "zitat": "Wir werden die Mindestausbildungsvergütung deutlich anheben, um die Attraktivität der Ausbildung zu erhöhen und ein eigenständiges Leben zu ermöglichen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "d1b3ee79b0470aca"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Befristungen begrenzen: Sachgründe enger fassen, dritter Vertrag beim selben Arbeitgeber unbefristet",
+      "zitat": "Sachgründe für Befristungen werden wir deutlich enger begrenzen, spätestens der dritte Arbeitsvertrag beim selben Arbeitgeber muss unbefristet sein.",
+      "ursachen_ids": [
+        4902
+      ],
+      "pruefsumme": "b79612363a6acb82"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "bund",
+      "beschreibung": "Berufsorientierung in allen Schulformen fördern",
+      "zitat": "Berufsorientierung fördern. Wir wollen die Zahl der Jugendlichen senken, die weder zur Schule gehen noch eine Ausbildung absolvieren oder einer Beschäftigung nachgehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "9a134ecae66ff269"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "bund",
+      "beschreibung": "Vorbeschäftigungsverbot nach der Regelaltersgrenze abschaffen",
+      "zitat": "Vorbeschäftigungsverbot nach dem Erreichen der Regelaltersgrenze abschaffen. Damit machen wir Arbeitsverträge rechtssicher.",
+      "ursachen_ids": [
+        4902
+      ],
+      "pruefsumme": "5db764c62743c40c"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Förderung von Weiterbildungsagenturen und Beratung für Betriebe und Beschäftigte im Strukturwandel.",
+      "zitat": "Wir werden die Förderung von regionalen Verbünden, Weiterbildungsagenturen und Transformationsclustern fortsetzen und intensivieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4905
+      ],
+      "pruefsumme": "5b0dfa5ccaf405bb"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Behinderung demokratischer Mitbestimmung wird als Offizialdelikt eingestuft.",
+      "zitat": "Die Behinderung demokratischer Mitbestimmung stufen wir künftig als Offizialdelikt ein.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "b02a7f72c64aab8e"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "bund",
+      "beschreibung": "Leiharbeitskräfte ab dem ersten Tag wie Stammbeschäftigte bezahlen, plus 10 Prozent Flexibilitätszulage (bis zum Verbot)",
+      "zitat": "Bis zum Verbot der Leiharbeit müssen Leihbeschäftigte ab dem ersten Tag genauso bezahlt und behandelt werden wie Beschäftigte im Einsatzbetrieb (einschließlich tariflicher und betrieblicher Sonderzahlungen), plus 10 Prozent Flexibilitätszulage.",
+      "ursachen_ids": [
+        4903
+      ],
+      "pruefsumme": "46e937afc4a76fe3"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "bund",
+      "beschreibung": "Online-Betriebsratssitzungen und Online-Wahl von Betriebsräten im Betriebsverfassungsgesetz verankern",
+      "zitat": "Online und analog. Wir ermöglichen Online-Betriebsratssitzungen und Online-Betriebsversammlungen als gleichwertige Alternativen zu Präsenzformaten. Zusätzlich soll die Option, online zu wählen, im Betriebsverfassungsgesetz verankert werden.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "39ede45ba9d36e14"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "bund",
+      "beschreibung": "Attraktivere Arbeitsbedingungen und Aufstiegsmöglichkeiten im Lehrberuf",
+      "zitat": "Mit attraktiveren Arbeitsbedingungen […] wollen wir mehr Freiräume im Lehrberuf schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "5170952c499bb36c"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "bund",
+      "beschreibung": "Anerkennung im Ausland erworbener Abschlüsse beschleunigen",
+      "zitat": "Die Anerkennung im Ausland erworbener Abschlüsse wollen wir beschleunigen",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "d172ac79938cf1c2"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "bund",
+      "beschreibung": "Technologische Lösungen wie KI, Robotik und Digitalisierung gegen Fachkräftemangel konsequent umsetzen",
+      "zitat": "Auch technologische Lösungen wie Künstliche Intelligenz (KI), Robotik und Digitalisierung oder ökonomische Produktivitätssteigerungen sind zur Bekämpfung eines etwaigen Fachkräftemangels konsequent umzusetzen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "92bd05971bf4b3cb"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Öffentliche Verwaltungen und öffentliche Betriebe vereinbaren mit den Gewerkschaften Entlastung und gute Arbeit gegen Personalmangel",
+      "zitat": "Öffentliche Verwaltungen und Betriebe in öffentlichem Eigentum müssen mit den Gewerkschaften realistische Schritte für Entlastung und gute Arbeit vereinbaren, um den Personalmangel zu beheben.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "34db3f58e1db8f11"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Steuer- und abgabenfreies persönliches Freiraumkonto für Weiterbildung und Bildungsauszeiten",
+      "zitat": "Ein persönliches Freiraumkonto soll das steuer- und abgabenfreie Ansparen für Weiterbildungsangebote und Bildungsauszeiten ermöglichen.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "1b5f1edbdf9673c3"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "bund",
+      "beschreibung": "Schutzsuchenden mit Bleiberecht schnell Zugang zum Arbeitsmarkt geben",
+      "zitat": "Schutzsuchende mit Bleiberecht müssen so schnell wie möglich Zugang zum Arbeitsmarkt erhalten, damit sie so schnell auf eigenen Füßen stehen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "7b8739fb269b1d5a"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "bund",
+      "beschreibung": "Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen",
+      "zitat": "Geringqualifizierte finden leichter Schritt für Schritt zum Berufsabschluss. Deshalb werden wir Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "26e59a0e7158eafd"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Anerkennung ausländischer Berufsabschlüsse vereinfachen und eine zentrale Anerkennungsstelle schaffen.",
+      "zitat": "Wir wollen die Anerkennung von ausländischen Berufsabschlüssen deutlich vereinfachen und, wo es möglich ist, praxisorientierte Nachweisoptionen ermöglichen. Dafür schaffen wir eine zentrale Anerkennungsstelle und mehr personelle Ressourcen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "4bb2fcaa347049e3"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "bund",
+      "beschreibung": "Arbeitszeitgesetz reformieren: wöchentliche statt tägliche Höchstarbeitszeit",
+      "zitat": "Wir wollen das deutsche Arbeitszeitgesetz reformieren […] wöchentlichen statt einer täglichen Höchstarbeitszeit neue und flexible Arbeitszeitmodelle ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "68edaecdcf36bd84"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "bund",
+      "beschreibung": "Zugang zu kleineren, flexiblen Bildungszertifikaten erleichtern",
+      "zitat": "Dafür möchten wir den Zugang zu kleineren, flexiblen Bildungszertifikaten erleichtern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4905
+      ],
+      "pruefsumme": "28c6daf633af0506"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "bund",
+      "beschreibung": "Betriebsratswahlen einfacher machen, Behinderung strenger verfolgen, Zugang der Gewerkschaften auch digital",
+      "zitat": "Kein Betrieb ohne Betriebsrat! Betriebsratswahlen müssen einfacher werden, Behinderung von Wahlen und Betriebsräten muss strenger verfolgt und Gewerkschaften müssen verlässlich Zugang bekommen, insbesondere auch digital.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "acdaf795cd5d4f6b"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "bund",
+      "beschreibung": "Altersdiskriminierung verbieten: Merkmal Alter in Artikel 3 Grundgesetz aufnehmen",
+      "zitat": "Wir wollen Altersdiskriminierung verbieten: Artikel 3 (3) GG soll um das Merkmal Alter ergänzt werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4901
+      ],
+      "pruefsumme": "e4af1b463b11b1e1"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Langjährig Versicherte sollen bei Arbeitslosigkeit 60 Prozent ihres letzten Nettogehalts erhalten, bis sie eine zumutbare Beschäftigung haben.",
+      "zitat": "Langjährige Beitragszahler verdienen im Falle der Arbeitslosigkeit eine angemessene Absicherung. Das gilt insbesondere für ältere Arbeitnehmer, für die der Wiedereinstieg in den Arbeitsmarkt oft schwierig ist. Um das Abrutschen in die Grundsicherung zu verhindern, sollen langjährig Versicherte so lange 60 Prozent ihres letzten Nettogehalts erhalten, bis ihnen eine zumutbare Beschäftigung angeboten wird oder sie eigenständig eine gefunden haben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4901
+      ],
+      "pruefsumme": "e62458b22a489a1c"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "bund",
+      "beschreibung": "Berufsbegleitender Spracherwerb, damit Sprachkurse die Arbeitsvermittlung nicht aufschieben",
+      "zitat": "Berufsbegleitender Spracherwerb. In vielen Branchen und Berufen sind nicht abgeschlossene Integrations- oder Sprachkurse kein Grund, die Arbeitsvermittlung aufzuschieben. Wir sorgen dafür, dass der Spracherwerb auch berufsbegleitend erfolgt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4905
+      ],
+      "pruefsumme": "dd17e5f55718fde4"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Berufsabschluss für Menschen in Helfertätigkeiten nachholen fördern, Anreize zum Erwerb beruflicher Qualifikationen",
+      "zitat": "Berufsabschluss nachholen. Menschen in Helfertätigkeiten fördern wir auf ihrem Weg zu einer qualifizierten Fachkraft und entwickeln Anreize zum Erwerb beruflicher Qualifikationen.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "61b94d485c3f76b9"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Sachgrundlose Befristungen von Arbeitsverträgen werden abgeschafft, Sachgründe kritisch überprüft.",
+      "zitat": "Wir werden sachgrundlose Befristungen von Arbeitsverträgen abschaffen und die Sachgründe für Befristungen kritisch überprüfen.",
+      "ursachen_ids": [
+        4902
+      ],
+      "pruefsumme": "354c86d78c85c618"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "bund",
+      "beschreibung": "Angebote der Jobcenter wie Coaching und geförderte Beschäftigung weiterentwickeln.",
+      "zitat": "Es gibt individuelles Coaching, Arbeitsgelegenheiten und geförderte Beschäftigung durch den sozialen Arbeitsmarkt. Diese Angebote der Jobcenter wollen wir weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4905
+      ],
+      "pruefsumme": "1313deddc2c1c285"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "bund",
+      "beschreibung": "Aktivrente: Gehalt bis 2.000 Euro monatlich steuerfrei bei freiwilligem Weiterarbeiten nach dem Rentenalter",
+      "zitat": "Wir führen eine Aktivrente ein. Wer über das gesetzliche Rentenalter hinaus freiwillig weiterarbeitet, bekommt sein Gehalt bis zu 2.000 Euro im Monat steuerfrei.",
+      "ursachen_ids": [
+        4904
+      ],
+      "ursachen_offen": [
+        4901
+      ],
+      "pruefsumme": "f3351ac472982ac9"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Statt primär auf Anwerbung ausländischer Fachkräfte zu setzen, sollen vor allem junge Menschen im Inland qualifiziert und ausgebildet werden.",
+      "zitat": "Statt primär auf die Anwerbung ausländischer Fachkräfte zu setzen […], wollen wir in erster Linie junge Menschen in Deutschland qualifizieren und ausbilden […].",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "b88baf3f28e24171"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "bund",
+      "beschreibung": "Betreuungsgehalt soll den Fachkräftemangel in Kitas verringern, indem es die Nachfrage nach Plätzen senkt",
+      "zitat": "Der bestehende Fachkräftemangel kann vor allem durch das von uns geforderte Betreuungsgehalt reduziert werden, das die Nachfrage nach Kita-Plätzen deutlich senken wird.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "175c93715974b31f"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "bund",
+      "beschreibung": "Förderung planbarer Karrierewege in der Wissenschaft, damit Arbeitsbedingungen verbessert werden.",
+      "zitat": "Wir werden die Arbeitsbedingungen in der Wissenschaft durch die Förderung planbarer Karrierewege, insbesondere zur Verwirklichung von Gleichstellung, verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4902
+      ],
+      "pruefsumme": "59dea632348fd884"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "BAföG-Bedarfssätze und Freibeträge regelmäßig an die Lebenshaltungskosten anpassen.",
+      "zitat": "Das BAföG soll existenzsichernd und bedarfsgerecht sein. Deshalb setzen wir einen zuverlässigen Mechanismus ein, um die Bedarfssätze und Freibeträge regelmäßig an die steigenden Lebenshaltungskosten anzupassen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "f94dfd8c9f61287e"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "bund",
+      "beschreibung": "Einwanderung in den Arbeitsmarkt über eine einzige staatliche Stelle bündeln",
+      "zitat": "Wir wollen, dass Menschen, die in den deutschen Arbeitsmarkt einwandern wollen, nur noch mit einer staatlichen Stelle zu tun haben.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "91c4e9d990c2eb8c"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Zusätzlicher Steuerfreibetrag für Rentner, um Senioren im Arbeitsmarkt zu halten",
+      "zitat": "Mehr kluge Köpfe und Ideen gewinnen wir durch: […] die Bereitstellung eines zusätzlichen Steuerfreibetrags für Rentner, um Senioren im Arbeitsmarkt zu halten.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "617a1c7efff8d274"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Gesetzliche Grundlagen sollen den Missbrauch von Leiharbeit und Werkverträgen beenden.",
+      "zitat": "Wir wollen gesetzliche Grundlagen schaffen, um […] den Missbrauch von Werkverträgen und Leiharbeit zu beenden.",
+      "ursachen_ids": [
+        4903
+      ],
+      "pruefsumme": "d66f6cc492850b96"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "bund",
+      "beschreibung": "Qualität und Attraktivität der juristischen Ausbildung mit Reformen stärken",
+      "zitat": "Um dem Fachkräftemangel auf dem juristischen Arbeitsmarkt entgegenzuwirken und die Funktionsfähigkeit des Rechtsstaats zu sichern, wollen wir die Qualität und Attraktivität der juristischen Ausbildung mit zeitgemäßen Reformen stärken.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "830333d11b72c233"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Qualifizierung während Arbeitslosigkeit zählt nicht auf die Bezugsdauer des Arbeitslosengelds.",
+      "zitat": "Deshalb werden wir Zeiten einer Qualifizierung während der Arbeitslosigkeit nicht mehr auf die Bezugsdauer des Arbeitslosengelds anrechnen, sodass sich der Anspruch auf Unterstützung durch die Arbeitslosenversicherung entsprechend verlängert.",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "b1659050ee96abc7"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "bund",
+      "beschreibung": "Vereinfachte und beschleunigte Anerkennung ausländischer Berufsqualifikationen",
+      "zitat": "Ausländische Fachkräfte gewinnen. Dabei ist eine gute Qualifikation von zentraler Bedeutung. So kann dauerhafte Beschäftigung erreicht werden. Den Fokus legen wir auf die vereinfachte und beschleunigte Anerkennung ausländischer Berufsqualifikationen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "25804855f51a37c3"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "bund",
+      "beschreibung": "Neuer steuerlicher Anreiz, wenn Arbeitgeber Teilzeitbeschäftigten eine Prämie für mehr Arbeitszeit zahlen.",
+      "zitat": "Wir werden einen neuen steuerlichen Anreiz zur Ausweitung der Arbeitszeit von Teilzeitbeschäftigten schaffen: Wenn Arbeitgeber eine Prämie für die Ausweitung der Arbeitszeit zahlen, werden wir diese Prämie steuerlich begünstigen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "5d9f9846e735fa43"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "bund",
+      "beschreibung": "Rückgewinnungsprogramme für abgewanderte Fachkräfte und Leistungsträger",
+      "zitat": "Statt solcher Abwanderungen brauchen wir Rückgewinnungsprogramme für abgewanderte Leistungsträger.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "4d34ead3f968695c"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "bund",
+      "beschreibung": "Belegschaften erhalten bei Verlagerung, Schließung, Massenentlassungen und Zukunftsinvestitionen Mitbestimmung und ein Vetorecht",
+      "zitat": "Die Belegschaften sollen bei Entscheidungen über Standortverlagerungen, -schließungen und -auslagerungen, bei Massenentlassungen und bei Entscheidungen über Zukunftsinvestitionen mitbestimmen dürfen und ein Vetorecht erhalten.",
+      "ursachen_ids": [
+        4906
+      ],
+      "pruefsumme": "df59f049212b5c1b"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "bund",
+      "beschreibung": "Europäische Blue Card für weitere nicht-akademische Fachkräfte öffnen, Verdienstuntergrenzen abschaffen",
+      "zitat": "Die Europäische Blue Card wollen wir für weitere nicht-akademische Fachkräfte öffnen und die unpraktikablen Verdienstuntergrenzen abschaffen.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "37f63313bc6ebae7"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Tarifbindung wird deutlich erhöht, mit höherer Bezahlung und besseren Arbeitsbedingungen für Beschäftigte mit Tarifvertrag.",
+      "zitat": "Wir werden die Tarifbindung deutlich erhöhen. Wer mit Tarifvertrag arbeitet, bekommt höhere Bezahlung und bessere Arbeitsbedingungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "263a74ff1ffbb78d"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "bund",
+      "beschreibung": "Flexiblere Weiterbildungen und Umschulungen als Mittel gegen Fachkräftemangel.",
+      "zitat": "Wir setzen ein Maßnahmenpaket zur Fachkräftesicherung um. Darin machen wir uns für […] flexiblere Weiterbildungen und Umschulungen stark.",
+      "ursachen_ids": [
+        4904,
+        4905
+      ],
+      "pruefsumme": "dfe1e5932a11db5b"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "bund",
+      "beschreibung": "Digitale Bundesagentur für Einwanderung („Work-and-Stay-Agentur“) für ausländische Fachkräfte von Anwerbung bis Aufenthaltstitel",
+      "zitat": "Schnellere und digitale Prozesse für Erwerbszuwanderer. Dazu richten wir eine digitale Bundesagentur für Einwanderung („Work-and-Stay-Agentur“) ein.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "4918489b6ed70dc8"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Absetzbarkeit haushaltsnaher Dienstleistungen verbessern",
+      "zitat": "Haushaltsnahe Dienstleistungen stärken. Wir verbessern die steuerliche Absetzbarkeit haushaltsnaher Dienstleistungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4904
+      ],
+      "pruefsumme": "4a42e10a2a5ae3e7"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "bund",
+      "beschreibung": "Kündigungsschutz für Eltern bis zum sechsten Lebensjahr des Kindes ausweiten",
+      "zitat": "Wir wollen den Kündigungsschutz für Eltern bis zur Vollendung des sechsten Lebensjahres des Kindes ausweiten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4902
+      ],
+      "pruefsumme": "5a5094d62f94c1bb"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "bund",
+      "beschreibung": "Solidarische Ausbildungsumlage: Betriebe, die nicht ausbilden, zahlen in einen Fonds für zusätzliche Ausbildungsplätze",
+      "zitat": "Solidarische Ausbildungsumlage: Betriebe, die nicht ausbilden, sollen in einen Fonds einzahlen, um Ausbildungsplätze und Verbundausbildungen für andere Betriebe zu finanzieren.",
+      "ursachen_ids": [
+        4904
+      ],
+      "pruefsumme": "26f8ee0096856fa9"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Weiterbildungsmaßnahmen nur bei Bildungsträgern, die ihren Vermittlungserfolg nachweisen",
+      "zitat": "Dazu wollen wir […] Weiterbildungsmaßnahmen nur noch bei Bildungsträgern durchführen, die den Vermittlungserfolg ihrer Maßnahmen nachweisen,",
+      "ursachen_ids": [
+        4905
+      ],
+      "pruefsumme": "800b4819823b4a8e"
+    }
+  ]
+}

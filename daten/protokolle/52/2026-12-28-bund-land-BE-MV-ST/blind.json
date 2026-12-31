@@ -1,0 +1,3506 @@
+{
+  "pruefsumme": "0a947a7ed1287d381938280cd124301cff139e0a9ea2e59a8b31d8197bdf81cd",
+  "thema": {
+    "id": 52,
+    "name": "Schulalltag: Klassen, Förderung und Lerninhalte",
+    "ziel": "Kinder lernen an ihrer Schule in Klassen, in denen sie gesehen werden, bekommen die nötige Förderung und brauchbare Inhalte, und sie sind dort gut versorgt und verlässlich betreut."
+  },
+  "ursachen": [
+    {
+      "id": 5201,
+      "beschreibung": "An weiterführenden Schulen sind Klassen teils sehr voll: Die Vorgaben erlauben große Klassen, und die Schülerzahl der Sekundarstufe I wächst voraussichtlich bis 2031 (Vorausberechnung 2026).",
+      "ebene": "land"
+    },
+    {
+      "id": 5202,
+      "beschreibung": "Lehrkräfte sind überlastet: Schwieriges Verhalten, sehr verschiedene Lernstände und Zusatzaufgaben binden sie, Hilfe fehlt oft. 2024 nannten 42 % das Verhalten als Herausforderung.",
+      "ebene": "land"
+    },
+    {
+      "id": 5203,
+      "beschreibung": "Kinder mit Lese-Rechtschreib-Störung bekommen die nötige Förderung oft nicht: Schule und Krankenkasse sichern sie nicht verlässlich, Therapie zahlen oft die Eltern (Stand 2016).",
+      "ebene": "land"
+    },
+    {
+      "id": 5204,
+      "beschreibung": "Die Länder regeln Fächer, Stunden und Lehrpläne verschieden, der Stoff kann nach einem Umzug nicht passen. Klasse 1 bis 4 hatten 2024 zusammen 92 bis 108 Wochenstunden.",
+      "ebene": "land"
+    },
+    {
+      "id": 5205,
+      "beschreibung": "Wissen zu Wirtschaft, Geld, Steuern und Verträgen ist je nach Land und Schulform sehr unterschiedlich verankert; eine systematische Grundbildung ist nicht gesichert (Stand 2024).",
+      "ebene": "land"
+    },
+    {
+      "id": 5206,
+      "beschreibung": "Schulessen verfehlt Standards oft: Speisepläne erfüllten 2023 rund 54 % der Kriterien. Die Standards sind vielerorts unverbindlich und kaum kontrolliert; meist zahlen Familien.",
+      "ebene": "land"
+    },
+    {
+      "id": 5207,
+      "beschreibung": "Ganztags-, Hort- und Ferienangebote für Grundschulkinder decken den Bedarf nicht überall. 2024 fanden 16 % der Eltern mit Bedarf keine Ferienbetreuung in der besuchten Einrichtung.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5201
+      ],
+      "text": "Zu 1: Klassenobergrenzen, kleinere Klassen, Klassenteiler, Schulplätze an weiterführenden Schulen. Nicht dazu: Lehrkräfte einstellen ohne Bezug zur Klassengröße (Ursache Lehrkräftemangel), Sanierung (Sanierungsstau). Allgemeine Zuwanderungsbegrenzung ohne Schulbezug: nicht zuordnen. Regelungen nur für Grundschulen: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5202
+      ],
+      "text": "Zu 2: Entlastung von Lehrkräften, Schulsozialarbeit, Schulpsychologie, Verwaltungskräfte, Unterrichtsstörungen, Umgang mit sehr verschiedenen Lerngruppen. Nicht dazu: bloß mehr Lehrkräfte (Lehrkräftemangel), Sprachtests vor der Einschulung (Sprachförderbedarf), Mobbingprävention ohne Entlastungsbezug. Abschaffung oder Ausbau der Inklusion ohne Entlastungsbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5203
+      ],
+      "text": "Zu 3: Förderung, Diagnostik, Nachteilsausgleich und Kostenübernahme bei Lese-Rechtschreib-Schwäche, Legasthenie, Dyskalkulie. Nicht dazu: Leseförderung oder Mindeststandards für alle (Lernrückstände), Deutschförderung für Zugewanderte (Sprachförderbedarf). Allgemeine individuelle Förderung ohne Nennung von Lernstörungen: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5204
+      ],
+      "text": "Zu 4: bundesweit vergleichbare Lehrpläne, Stundentafeln, Abschlüsse, erleichterter Schulwechsel, Zuständigkeit Bund oder Länder, auch ausdrückliches Festhalten am Bildungsföderalismus. Nicht dazu: ein bundesweites Fach Wirtschaft (nur 5). Zentralabitur allein ohne Bezug zu Mobilität oder Vergleichbarkeit: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5205
+      ],
+      "text": "Zu 5: Schulfach oder Inhalte zu Wirtschaft, Finanzen, Steuern, Verträgen, Verbraucher- und Alltagswissen. Auch Gegenpositionen wie Vorrang für Grundlagenfächer statt neuer Fächer. Nicht dazu: Informatik, Medienbildung, politische Bildung, Berufsorientierung. Allgemeine Lebenspraxis ohne Wirtschaftsbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5206
+      ],
+      "text": "Zu 6: Qualität, Standards, Kontrolle, Preis, Zuschüsse und Kostenfreiheit des Schulessens, Schulküchen und Mensen. Nicht dazu: Sanierung von Schulgebäuden allgemein, Kita-Essen ohne Schulbezug, Kindergrundsicherung (Armut). Ernährungsbildung ohne Essensangebot: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5207
+      ],
+      "text": "Zu 7: Ganztag, Hort, Nachmittags- und Ferienbetreuung für Grundschulkinder, Personal und Qualität dort, Umfang des Rechtsanspruchs. Nicht dazu: Kita (Kita-Betreuung), Jugendtreffs (Jugendtreffpunkte), Arbeitszeitmodelle der Eltern (Vereinbarkeit). Ganztagsschule als pädagogisches Modell ohne Betreuungsbezug: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Nachhaltiges Essensangebot mit regionalen Zutaten in Studierendenwerken unterstützen",
+      "zitat": "Darüber hinaus wollen wir die Studierendenwerke bei der Weiterentwicklung eines nachhaltigen Essensangebots mit regionalen Zutaten unterstützen.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "07fdee0b3b5b646d"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Bedarfsgerechte Inklusion mit personeller Unterstützung, Assistenzsystemen und Förderplänen in allen Schulen.",
+      "zitat": "Bedarfsgerechte Inklusion, mit ausreichender personeller Unterstützung, Assistenzsystemen, barrierefreien Lernumgebungen und individuellen Förderplänen in allen Schulen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "101fbaa6343cb8fb"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Unterrichtsverpflichtung an allen Schularten schrittweise auf 25 Wochenstunden senken",
+      "zitat": "Die Unterrichtsverpflichtung an allen Schularten schrittweise auf 25 Wochenstunden absenken.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "a06fac4afaded9b4"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "950 zusätzliche Lehrkräftestellen, um die Unterrichtsverpflichtung zu senken",
+      "zitat": "950 zusätzliche Lehrkräftestellen, um die Unterrichtsverpflichtung zu senken.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "4f5b5cc03be589eb"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Schulen sollen multiprofessionelle Teams aus pädagogischem Personal, Verwaltung, Sozialarbeit und Psychologie bilden können, um Lehrkräfte zu entlasten.",
+      "zitat": "Wir wollen die personelle Situation der Schulen bei der Selbstverwaltung weiter verbessern, um Lehrkräfte und die pädagogische Schulleitung von Verwaltungsaufgaben zu entlasten. Im Rahmen ihrer Personalautonomie wollen wir es Schulen außerdem ermöglichen, schulspezifisch multiprofessionelle Teams aus pädagogischem Personal, Verwaltungspersonal, Sozialarbeiterinnen und Sozialarbeitern sowie Psychologinnen und Psychologen zu bilden.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "736f964888a3b106"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Neu- und Ausbau von Oberschul- und Gymnasialplätzen dort, wo die Nachfrage hoch ist; Schulentwicklungsplanung verbindlich koordinieren.",
+      "zitat": "Ausreichend Gymnasial- und ISS-Plätze vor Ort! Damit überall ausreichend Oberschulplätze vor Ort vorhanden sind, muss der [Land] die Schulentwicklungsplanung gemeinsam mit den Bezirken verbindlich koordinieren. […] Neu- und Ausbau müssen dort schnell entstehen, wo eine hohe Nachfrage ist.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "bfd51dccc931743a"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Förderschulen erhalten; Rahmenbedingungen für inklusive Bildung und individuelle Förderung schaffen.",
+      "zitat": "Förderschulen stärken und individuelle Förderung ermöglichen: Wir schaffen gute Rahmenbedingungen für inklusive Bildung und sichern Wahlfreiheit sowie passgenaue Förderangebote für jedes Kind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "d2eee5fd96857e51"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Die Grundfertigkeiten Lesen, Schreiben und Rechnen in den Mittelpunkt stellen; Rahmenlehrpläne überarbeiten.",
+      "zitat": "[Partei] will die Grundfertigkeiten wieder in den Mittelpunkt stellen: Lesen, Schreiben, Rechnen. Die Rahmenlehrpläne werden wir überarbeiten.",
+      "ursachen_ids": [
+        5205
+      ],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "e7324de36f0b28ac"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Handyfreier Schultag bis Klasse 9 als Grundsatz, solange die Schulgemeinschaft nichts anderes beschließt.",
+      "zitat": "Solange keine andere, von der Schulgemeinschaft beschlossene Regelung vorliegt, gilt für uns deshalb ein handyfreier Schultag bis einschließlich Jahrgangsstufe 9 als Grundsatz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "cd77a0cfb2e733cd"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Schulstationen an allen [Land] Schulen ausbauen.",
+      "zitat": "Wir wollen die Schulstationen an allen [Land] Schulen ausbauen",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "508845d898ff8343"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Jede Schule erhält eine volle Stelle für Verwaltungsleitung und IT-Administration, große Schulen mehr.",
+      "zitat": "Parallel dazu streben wir eine bessere Ausstattung mit Verwaltungsleitungen und IT-Administrator*innen an, jede Schule benötigt je eine volle Stelle, große und sehr große Schulen entsprechend mehr.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "602de634409a89f5"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Eine Vollzeitfachkraft im Ganztag für 15 statt 22 Kinder zuständig.",
+      "zitat": "Eine vollzeitbeschäftigte Fachkraft soll nur noch für 15 Kinder plus Personalzuschläge statt der bisher rechnerisch 22 Kinder zuständig sein.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "1ba0e9d686fcf258"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Kooperation von Sportvereinen und Schulen für Ganztagsangebote ausbauen",
+      "zitat": "Im Kinder- und Jugendsport sollen Kooperationen zwischen Sportvereinen und Schulen weiter ausgebaut werden, insbesondere für Ganztagsangebote, um eine gezieltere Bewegungsförderung zu erreichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "036f856ee2263cd9"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Die Unterrichtsverpflichtung der Lehrkräfte soll ab einem festen Schuljahr um zwei Stunden sinken.",
+      "zitat": "Ab dem Schuljahr 2027/28 gilt eine um zwei Stunden reduzierte Unterrichtsverpflichtung in allen Schularten.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "1e2a6c711a209f1e"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Lehrkräfte durch Reduzierung der Unterrichtsverpflichtung entlasten; dafür einen Zeit- und Stufenplan entwickeln.",
+      "zitat": "Unser Ziel ist, eine flächendeckende und hochwertige Unterrichtsversorgung im Land abzusichern und sich bietende Möglichkeiten zu nutzen, um Lehrkräfte, u.a. durch eine Reduzierung der Unterrichtsverpflichtung, zu entlasten. Dazu werden wir im Rahmen des Bildungspakts Gute Schule […] einen Zeit- und Stufenplan entwickeln.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "10c51c3b39f8a367"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Lehrkräfte sollen Sanktionsmöglichkeiten gesetzlich stärken und bei Gewalt- und Drogendelikten schneller Schulverweise aussprechen.",
+      "zitat": "Dafür werden wir die Sanktionsmöglichkeiten der Lehrkräfte gesetzlich stärken und bei Gewalt- und Drogendelikten deutlich schneller von Schulverweisen Gebrauch machen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "bb2d0812458f77b7"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Differenzierendes Schulsystem mit Förderschulsystem beibehalten",
+      "zitat": "Wir sprechen uns ausdrücklich für die Beibehaltung des differenzierenden Schulsystems inklusive des Förderschulsystems aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "998b994463012003"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Durch Absenkung der Lehrerwochenstunden im fachpraktischen Berufsschulunterricht soll der Beruf attraktiver werden.",
+      "zitat": "Durch die Absenkung der Lehrerwochenstunden im fachpraktischen Unterricht werden wir diesen Beruf wieder attraktiver machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "ed393425564eefec"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "bund",
+      "beschreibung": "Ausbau der Ganztagsschulen und der Hort- und Hausaufgabenbetreuung",
+      "zitat": "Wir fordern einen Ausbau der Ganztagsschulen und der Hort- und Hausaufgabenbetreuung, um Kinder unabhängiger von den unterstützenden Möglichkeiten ihrer Eltern zu machen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "3a80aa25e3dca85a"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Schulsozialarbeit gesetzlich verankern, Landesfinanzierung sichern und ab 2028/29 eine Stelle je 150 Schüler:innen festschreiben.",
+      "zitat": "Daher wollen wir: […] für den Einsatz von Schulsozialarbeiter:innen ab dem Schuljahr 2028/29 einen Personalschlüssel von einer Schulsozialarbeitsstelle für jeweils 150 Schüler:innen festschreiben und somit ca. 1.200 Vollzeitstellen zur Verfügung stellen",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "a3f4ff27a1072459"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Maßnahmen fördern, damit Kinder in Kita, Schule und Familie gesundes Essen und Gesundheitskompetenzen lernen.",
+      "zitat": "Weiterhin wollen wir Maßnahmen fördern, die darauf hinwirken, dass in Kita, Schule und Familie gesundes Essen und weitere Gesundheitskompetenzen erlernt werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5206
+      ],
+      "pruefsumme": "fb66563a5de43ef3"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Förderunterricht und Kursangebote für Kinder aus benachteiligten Milieus ausbauen.",
+      "zitat": "Mehr Chancengleichheit für Kinder aus benachteiligten Milieus durch Ausbau von Fördermöglichkeiten (Förderunterricht, Kursangebote) und Unterstützung bei der Ausstattung mit Schulmaterial […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5203
+      ],
+      "pruefsumme": "28737ea6a86b8988"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "bund",
+      "beschreibung": "Fachkräfteoffensive für Kitas und Schulen mit mehr Ausbildung, entlohnter Erzieherausbildung und multiprofessionellen Teams.",
+      "zitat": "Wir wollen daher eine Fachkräfteoffensive für Kitas und Schulen verbindlich zwischen allen Bundesländern vereinbaren , die unter anderem den Ausbau von Ausbildungskapazitäten, eine entlohnte Ausbildung für Erzieherinnen und Erzieher, multiprofessionelle Teams […] umfasst.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202,
+        5207
+      ],
+      "pruefsumme": "8fd7bdc250a3e360"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Temporäre Kleinklassen für Inklusion ermöglichen.",
+      "zitat": "An anderen Standorten bringen wir Inklusion voran, indem wir multiprofessionelle Teams, insbesondere pädagogische Unterrichtshilfen stärken und temporäre Kleinklassen ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "155be541811c6ec1"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "bund",
+      "beschreibung": "Den Ausbau ganztägiger Bildungsangebote für Grundschulkinder vorantreiben.",
+      "zitat": "Wir forcieren den Ausbau ganztägiger Bildungsangebote für Grundschulkinder.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "20b2c350d65d7580"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Platzdeckelung an grundständigen Gymnasien aufheben.",
+      "zitat": "Die Deckelung der Plätze an grundständigen Gymnasien wollen wir aufheben.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "42a7c6543452819d"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Bundesweite Anerkennung der Schulabschlüsse sicherstellen.",
+      "zitat": "Die bundesweite Anerkennung unserer Abschlüsse werden wir weiterhin sicherstellen.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "afdfccd402eda97f"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "bund",
+      "beschreibung": "Gesundes und kostenloses Mittagessen für alle Schülerinnen und Schüler sowie Kita-Kinder.",
+      "zitat": "Gemeinsam mit den Ländern wollen wir dafür sorgen, dass alle Kita-Kinder und alle Schüler*innen in den Einrichtungen ein gesundes und kostenloses Mittagessen erhalten.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "ca698c4fad3e4b8b"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Schulsozialarbeit wird Landesaufgabe, die Zahl der Schulpsychologen soll dem Bedarf angepasst werden.",
+      "zitat": "Schulsozialarbeit wird als Landesaufgabe etabliert und die Zahl der Schulpsychologen dem gestiegenen Bedarf angepasst.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "9c344bf20b514395"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Ferienangebote für alle Schülerinnen und Schüler in der Schule sichern und die Kooperation mit Trägern ausbauen.",
+      "zitat": "Dabei ist es wichtig, dass auch in der Ferienzeit Angebote für alle Schülerinnen und Schüler in der Schule vorhanden sind. Die Kooperation von Schulträgern und Trägern der Kinder- und Jugendhilfe ist dafür auszubauen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "fb2c19b6461cc33c"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Unternehmer regelmäßig in Schulen holen, um unternehmerisches Denken zu vermitteln",
+      "zitat": "Wir gewinnen Unternehmer dafür, regelmäßig in Schulen über Erfolge, Hindernisse und wie sie damit umgehen, über Ambitionen und unternehmerische Leidenschaft, über rationales Handeln ins Gespräch zu kommen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5205
+      ],
+      "pruefsumme": "2165547688071aa2"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Mittel für individuelle und sonderpädagogische Förderung gezielt an Schulen mit dem größten Bedarf verteilen.",
+      "zitat": "Wir stellen sicher, dass Ressourcen für individuelle und sonderpädagogische Förderung an denjenigen Schulen ankommen, die diese am meisten benötigen, und machen die vom aktuellen [Land] eingeführte Verteilung per Gießkanne wieder rückgängig.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5203
+      ],
+      "pruefsumme": "d1b6965acc37b024"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "[Land] stärker an Standards anderer Bundesländer anschließen.",
+      "zitat": "[Partei]-geführte Bildungsverwaltung hat begonnen, Bildungspolitik stärker datengestützt und evidenzbasiert auszurichten. Diesen Weg werden wir konsequent fortsetzen und [Land] damit stärker an die Entwicklungen und Standards anderer Bundesländer anschließen.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "6fb83e46367d971d"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Kosten- und Leistungsrechnung im Schulbereich überprüfen und dort vereinfachen oder abschaffen, wo sie übermäßige Bürokratie verursacht.",
+      "zitat": "Schulen, Bezirke und Verwaltung werden wir von unnötiger Bürokratie entlasten, damit wieder mehr Zeit, Personal und Mittel für Bildung statt für Verwaltungsaufwand zur Verfügung stehen. […] Deshalb werden wir die Kosten- und Leistungsrechnung im Schulbereich grundlegend überprüfen und dort vereinfachen oder sogar abschaffen, wo sie zu übermäßiger Bürokratie führt, ohne die finanzielle Steuerungsfähigkeit zu verbessern.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "25be5053fa97e06e"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Schulleitungen und Lehrkräfte von Verwaltungsaufgaben entlasten und zusätzliches Verwaltungsfachpersonal einsetzen.",
+      "zitat": "Wir wollen dafür Schulleitungen und Pädagoginnen und Pädagogen von Verwaltungsaufgaben weiter entlasten und durch zusätzliches Verwaltungsfachpersonal unterstützen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "1f30a0447a282f00"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Sport-AGs im Ganztag an allen [Land] Schulen anbieten.",
+      "zitat": "Die Einbindung von Bewegung, Spiel und Sport in den schulischen Ganztag wird [Partei] intensivieren. Ziel dabei ist es, dass Sport-AGs im Ganztag an allen [Land] Schulen angeboten werden […].",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "25a86bc229353801"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Schulbauprogramm des Landes für Neu- und Erweiterungsbauten von Schulen, damit Schulträger mehr Schulplätze schaffen können.",
+      "zitat": "Bei der Planung und Errichtung von Neu- oder Erweiterungsbauten werden wir die Schulträger durch ein Schulbauprogramm des Landes unterstützen.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "1e803f33f5171ce4"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Attraktivere Arbeitsbedingungen, Aus- und Fortbildung und Aufstiegswege sollen mehr Freiräume im Lehrberuf schaffen.",
+      "zitat": "Schulen brauchen exzellente Lehrkräfte. Mit attraktiveren Arbeitsbedingungen, einer praxisnahen Aus- und Fortbildung, einer leistungsorientierten Bezahlung und attraktiven Aufstiegsmöglichkeiten wollen wir mehr Freiräume im Lehrberuf schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "36ea02599a00beb1"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Kleinere Gruppen im Hort: je 18 Kinder pro Gruppe, schrittweise",
+      "zitat": "Kleinere Gruppen, insbesondere eine schrittweise Absenkung der Gruppengröße in der Krippe auf je vier Kinder pro Gruppe und im Hort je 18 Kinder pro Gruppe.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "4fd44460264da1dd"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Schulen mehr personelle und organisatorische Autonomie geben und zielgenaue Unterstützung dort, wo strukturelle Herausforderungen bestehen",
+      "zitat": "Wir werden: […] dafür sorgen, dass Schulen vor Ort mehr personelle, pädagogische und organisatorische Autonomie erhalten und ihnen dafür zielgenaue Unterstützung dort geben, wo besondere strukturelle Herausforderungen bestehen, statt Mittel pauschal nach dem Gießkannenprinzip zu verteilen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "e7c8688619236340"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "PPP-Lösungen sollen in ländlichen Regionen Ganztagsangebote an Schulen sichern",
+      "zitat": "Besonders in ländlichen Regionen und strukturschwachen Kommunen wollen wir mit PPP-Lösungen kleinere Schulen, moderne Fachräume, digitale Lerninfrastruktur und Ganztagsangebote sichern",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "c7e2607cd9cf4b8d"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Vorgabe zum weitgehenden Fleischverzicht im Schulessen zurücknehmen.",
+      "zitat": "Die Anordnung, aufgrund des Klimaschutzes nahezu gänzlich auf Fleisch zu verzichten, werden wir zurücknehmen.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "446bc9674e1ca886"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "bund",
+      "beschreibung": "Bildungsprogramme zur Ernährung mit den Ländern stärken und wirksamer gestalten.",
+      "zitat": "Gemeinsam mit den Bundesländern wollen wir Bildungsprogramme stärken und effektiver gestalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5206
+      ],
+      "pruefsumme": "e59cb6670b7ec42b"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Gesundes regionales Essen in den Schulen anbieten.",
+      "zitat": "In den Schulen bieten wir gesundes regionales Essen mit der ganzen Bandbreite unserer landwirtschaftlichen Produkte an.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "f61c389097abb934"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Unterricht soll sich wieder stärker auf Mathematik, Naturwissenschaften und praxisorientierte Inhalte konzentrieren.",
+      "zitat": "Wir werden den Fokus wieder klarer auf Mathematik, Naturwissenschaften und praxisorientierten Unterricht legen.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "f2ddc044c205b9fa"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Verteilungsquoten beim Übergang in die Grundschulen für eine bessere Durchmischung nach deutschem Sprachstand",
+      "zitat": "Darüber hinaus soll durch Verteilungsquoten beim Übergang in die Grundschulen eine bessere Durchmischung von Schülern mit unterschiedlichem deutschen Sprachstand innerhalb der Bezirke erreicht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "68af307fc34483d5"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Finanzbildung und weitere Alltagskompetenzen in der schulischen Bildung stärken.",
+      "zitat": "Wir wollen Alltagskompetenzen wie Finanzbildung, Medienkompetenz, Kommunikation und Konfliktlösung in der schulischen Bildung weiter stärken.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "37b732244a06277c"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Mindestschülerzahlen für Grundschulen absenken und den Schulverbund flexibler machen.",
+      "zitat": "Wir werden deshalb die Verordnung zur Schulentwicklungsplanung überarbeiten und die Mindestschülerzahlen absenken. Der Bestand einer Grundschule soll nicht bis 60, sondern bis 40 Schülern gesichert sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "16b0256028236df5"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Programm mit Extrabudget für Schulen in Stadtteilen mit hohem Integrationsbedarf; dort verpflichtende Ganztagesangebote.",
+      "zitat": "Wir wollen ein Programm auflegen, das Schulen in Stadtteilen mit besonders hohem Bedarf an Integrationsangeboten ein Extrabudget zuteilt, welches für zusätzliche Integrationsleistungen (materiell sowie personell) genutzt wird. Diese Schulen sollen verpflichtende Ganztagesangebote anbieten, um den Schülerinnen und Schülern noch besser unsere Werte und Wissensgrundlagen vermitteln zu können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "1e19057d4794c1c9"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Lehrpläne verschlanken, Stundentafel flexibilisieren, keine weiteren Fächer einführen.",
+      "zitat": "Schule soll fürs Leben stärken. Deshalb verschlanken wir Rahmenlehrpläne und flexibilisieren die Stundentafel. Weitere Fächer führen wir nicht ein.",
+      "ursachen_ids": [
+        5205
+      ],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "f1c6f1d1898abc4f"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Erhalt der Hortstandorte sichern und mehr Stellen für pädagogisches Fachpersonal in Schule und Hort schaffen.",
+      "zitat": "Wir wollen: […] den Erhalt aller Kita-, Schul- und Hortstandorte im Land und eine Anpassung der Personalschlüssel in Kitas sowie mehr Stellen für pädagogisches Fachpersonal in Schule und Hort.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "8838c1ca0f67b171"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Deutsch und Mathematik in den Grundschulen gezielt stärken.",
+      "zitat": "Deutsch und Mathe werden in den Grundschulen gezielt gestärkt.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "be1e6872b893b20c"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Handyverbot an allen Grundschulen.",
+      "zitat": "Für besseren Gesundheits- und Kinderschutz setzen wir ein Handyverbot an allen Grundschulen durch.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "2c91a677e170c821"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Attraktivität regionaler Schulen sichern, damit wohnortnahe Bildungsangebote erhalten bleiben.",
+      "zitat": "Sicherung und Stärkung der Attraktivität regionaler Schulen, um wohnortnahe Bildungsangebote dauerhaft zu erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "742327cd9456acfa"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Geplante Schulneubauten nicht weiter verschieben.",
+      "zitat": "Es darf keine weitere Verschiebung geplanter Schulsanierungen oder Schulneubauten geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "7dfa2f604318e065"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Technischen Support an Schulen stärken und ein Landesprogramm für IT-Betreuung schaffen.",
+      "zitat": "Digitale Technik muss im Schulalltag zuverlässig funktionieren. Deshalb wollen wir den technischen Support an Schulen stärken und ein Landesprogramm für IT-Betreuung schaffen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "d91ce2f281b6229f"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Ausbau inklusiver Beschulung an Regel- und Förderschulen.",
+      "zitat": "Der Ausbau inklusiver Beschulung an den Regelschulen muss daher ebenso wie an den Förderschulen erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "c341c632b34f3f14"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Alle allgemeinbildenden Schulen zu Ganztagsschulen weiterentwickeln und Ganztagsangebote ausbauen",
+      "zitat": "Damit alle Kinder Zugang zu wichtigen Freizeit- und Bildungsangeboten erhalten, müssen Ganztagsschulen flächendeckend ausgebaut werden.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "a2ea401d6f90459b"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Verlängerung des gemeinsamen Lernens bis Klasse 6 als Schritt für mehr Chancengerechtigkeit",
+      "zitat": "Als ersten Schritt für mehr Chancengerechtigkeit fordern wir die Verlängerung der gemeinsamen Grundschulzeit bis zur 6. Klasse, um soziale Unterschiede abzubauen und Kindern mehr Zeit für ihre persönliche und schulische Entwicklung zu geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "23688fe10fd2dbdb"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Lehrkräfte entlasten: Erhöhung der Unterrichtsverpflichtung für Referendar*innen zurücknehmen.",
+      "zitat": "Im Sinne der Entlastung nehmen wir daher die kürzlich erfolgte Erhöhung der Unterrichtsverpflichtung zurück und sorgen für eine gute Mischung zwischen Praxis und Theorie in der zweiten Phase.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "bbc5de77786d02ce"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Baukostenzuschussprogramm für Schulen in freier Trägerschaft stärken, um zusätzliche Schulplätze zu schaffen.",
+      "zitat": "Mit einer Stärkung des Baukostenzuschussprogramms für Schulen in freier Trägerschaft wollen wir zusätzliche Schulplätze schaffen, die Wahlfreiheit der Eltern stärken und öffentliche Schulen entlasten.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "0fb0432189beba79"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "bund",
+      "beschreibung": "Verbot des Kooperationsverbots zwischen Bund und Ländern in der Bildung",
+      "zitat": "Das Kooperationsverbot wollen wir abschaffen.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "bb99bf5deae4d60f"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Mentor*innen im Praxissemester erhalten mehr Abminderungsstunden für die Betreuung Studierender.",
+      "zitat": "Wir wollen die Betreuung der Studierenden während dieser Zeit verbessern. Dazu braucht es zum einen mehr Abminderungsstunden für die betreuenden Mentor*innen an den Schulen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "9092f6a5794f4c0e"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Ende des Flickenteppichs aus 16 Schulsystemen: vergleichbare Schulen und Abschlüsse durch Bildungsstandards und bundeseinheitliche Prüfungen",
+      "zitat": "Wir werden: […] uns für ein Ende des Flickenteppichs aus 16 Schulsystemen in den verschiedenen Bundesländern einsetzen und die bundesweite Vergleichbarkeit der Schulen und der Abschlüsse durch Bildungsstandards, bundeseinheitliche Anforderungen in Abschlussprüfungen und eine transparente Evaluation der einzelnen Schulen gewährleisten.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "97356055f0dd399a"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Mehr Freiräume für Schulen für eine gemeinsame Schulentwicklung vor Ort.",
+      "zitat": "Mehr Freiräume für Schulen (auch im Sinne einer entsprechenden verbesserten Ausstattung) für eine gemeinsame Schulentwicklung vor Ort.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "b221edc32fb542fa"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "bund",
+      "beschreibung": "Unabhängige Verbraucherbildung als Teil der Hilfe bei Überschuldung ausbauen",
+      "zitat": "Dazu zählen auch Schutz vor unseriösen und diskriminierenden Geschäftspraktiken sowie Hilfe bei Überschuldung, etwa über eine für alle zugängliche, einfache Schuldnerberatung und eine unabhängige Verbraucherbildung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5205
+      ],
+      "pruefsumme": "0320023a04a1c72a"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Einsatz für die Teilnahme am Finanz-PISA, um die finanzielle Bildung von Schülerinnen und Schülern messbar zu machen",
+      "zitat": "Wir werden: […] uns dafür einsetzen, dass [Land] beim Finanz-PISA teilnimmt, um die finanzielle Bildung von Schülerinnen und Schülern messbar zu machen und gezielt zu verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5205
+      ],
+      "pruefsumme": "aa2dcf2a2d758810"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Zuständigkeiten für Schulen, Kitas und Horte in einem Ministerium bündeln",
+      "zitat": "[Partei] [Land] fordert, die Zuständigkeiten für Schulen, Kitas und Horte in einem Ministerium zu bündeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "3f17f06615aee2a1"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Arbeitszeiterfassung für Lehrkräfte, um die Belastung sichtbar zu machen und zu begrenzen",
+      "zitat": "Die Pflicht zur Arbeitszeiterfassung muss auch in [Land] umgesetzt werden. Wir unterstützen eine datensparsame, transparente und manipulationssichere Lösung […] um die tatsächliche Arbeitsbelastung sichtbar zu machen und wirksam zu begrenzen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "ad846c625e4cb917"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Kleinere Klassen mit höchstens 24 Schülerinnen und Schülern.",
+      "zitat": "Kleinere Klassen mit maximal 24 Schülerinnen und Schülern, um individuelle Förderung, Resilienz, Selbstbewusstsein und soziale Kompetenzen zu stärken.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "c89ad231828a9a99"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Landesweit pro Schulform und Jahrgangsstufe dieselben, vom Bildungsministerium festgelegten Lehrmaterialien verwenden.",
+      "zitat": "Nichts spricht dagegen, landesweit pro Schulform und Jahrgangsstufe die gleichen durch das Bildungsministerium festgelegten Lehrmaterialien zu verwenden.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "7628217e01bd1bc6"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Qualitativ hochwertiges Schulessen ab Klasse 7 für alle Kinder und Jugendlichen kostenfrei anbieten.",
+      "zitat": "Wer im Ganztag lernt, braucht ein warmes Mittagessen. Deswegen wollen wir ein qualitativ hochwertiges Schulessen, wie vom Bürger*innenrat „Ernährung im Wandel“ empfohlen, auch ab der 7. Klasse für alle Kinder und Jugendlichen kostenfrei anbieten.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "2c872a099a8adc0b"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "land",
+      "beschreibung": "Sonderpädagogische Förderung an Grundschulen gezielt ausbauen.",
+      "zitat": "Wir setzen uns dafür ein, die sonderpädagogische Förderung an Grundschulen gezielt auszubauen, damit jedes Kind von Beginn an die Unterstützung erhält, die es für seinen schulischen Erfolg benötigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5203
+      ],
+      "pruefsumme": "d6e8bd5e6c03964b"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Mehrjähriges Förderprogramm für Schulen in Brennpunktlagen mit zusätzlichen Mitteln, Fortbildungen und voll ausgebildetem Personal",
+      "zitat": "[Partei] [Land] fordert ein mehrjähriges Förderprogramm für Schulen in Brennpunktlagen, das zusätzliche Mittel, Fortbildungen und voll ausgebildetes Personal bereitstellt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "9710b63f0f366638"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Die Partei will sich für eine gesündere und ausgewogenere Mittagsverpflegung an Schulen einsetzen.",
+      "zitat": "Zudem werden wir uns für eine gesunde und ausgewogene Mittagsverpflegung in unseren Schulen einsetzen.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "0c10ec74493199e5"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Qualitativ hochwertige Ganztagsschulen mit Fachkräften und Räumen ausbauen",
+      "zitat": "Qualitativ hochwertige Ganztagsschulen mit Fachkräften und Räumen ausbauen",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "e7555bec60d6a101"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Alle Förderschulen schrittweise in inklusive Regelschulen umwandeln (Grenzfall: Inklusion ohne Entlastungsbezug)",
+      "zitat": "Alle Förderschulen schrittweise in inklusive Regelschulen umwandeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "f34221744247972d"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "bund",
+      "beschreibung": "Bildungsrahmengesetz mit gleichen Mindeststandards und Rechtsansprüchen in allen Ländern",
+      "zitat": "Wir wollen ein Bildungsrahmengesetz, damit in allen Bundesländern die gleichen sozialen und personellen Mindeststandards und Rechtsansprüche gelten.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "1c91b9f8216f0de0"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Verbot der Smartphone-Nutzung an Grundschulen, restriktivere Regeln an weiterführenden Schulen.",
+      "zitat": "[Partei] will die Grundschule bildschirmfrei halten, dazu gehört auch ein Verbot der Verwendung von Smartphones.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "b1b8739dbd765116"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Schulbegleitungen vor dem ersten Einsatz pragmatisch qualifizieren",
+      "zitat": "Wir werden: die Möglichkeit einer schnellen, pragmatischen Qualifizierung für alle Schulbegleitungen / Integrationshilfen vor ihrem ersten Einsatz schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "13766612a26ecfee"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Karrierewege für Erzieher*innen im Ganztag, etwa Funktionsstellen für die fachliche Beratung.",
+      "zitat": "Für Erzieher*innen wollen wir neue Karrierewege eröffnen, z. B. durch zusätzliche Funktionsstellen für die fachliche Beratung der Kolleg*innen im Ganztag",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "0ea9575b6c656fed"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Vorhandene Schulräume, die leer stehen oder untergenutzt sind, erfassen und anderen Schulen zur Verfügung stellen.",
+      "zitat": "Vor Schulumwandlungen sind vorhandene Kapazitäten konsequent zu nutzen. Leer stehende oder untergenutzte Räume, etwa an Oberstufenzentren, sollen systematisch erfasst und anderen Schulen zur Verfügung gestellt werden.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "57b677da8c039bfb"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Flächendeckender Einsatz multiprofessioneller Teams (Lehrkräfte, Erziehende, Sozialarbeitende, Psychologie, IT- und Verwaltungsfachkräfte) an Schulen",
+      "zitat": "Deshalb fordern wir den flächendeckenden Einsatz multiprofessioneller Teams, bestehend aus Lehrkräften, Erziehern, Sozialarbeitern, Psychologen sowie Fachkräften für IT, Prävention und Verwaltung.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "c589614d26a8bef2"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Schulsozialarbeit wird bei Wegfall der EU-Mittel dauerhaft aus Landesmitteln finanziert.",
+      "zitat": "Bei einem Wegfall der EU-Mittel wird ab 01.08.2028 Schulsozialarbeit mit ihren Netzwerkstrukturen dauerhaft über Landesmittel finanziert.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "e78c83b6f14a60b6"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Bezirke verpflichten, bis 2031 je mindestens zwei neue Gemeinschaftsschulen auf den Weg zu bringen; Schulneubau vorrangig als Gemeinschaftsschulen.",
+      "zitat": "Dabei muss der [Land] eine stärker steuernde Rolle einnehmen und die Bezirke verpflichten, bis 2031 jeweils mindestens zwei neue Gemeinschaftsschulen auf den Weg zu bringen.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "8282491ea10ebc87"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Klassenobergrenzen sollen bei Unterrichtsversorgung unter 90 % durch den Schulleiter aufgehoben werden können (übergangsweise).",
+      "zitat": "Wir werden deshalb eine Regelung schaffen, wonach bei einer Unterrichtsversorgung von weniger als 90 Prozent die Klassenobergrenzen durch Entscheidung des Schulleiters aufgehoben werden können, um bei Ausfall von Lehrern notbehelfsmäßig die Unterrichtsversorgung sicherzustellen.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "7677e97275437af0"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Förderschulen wieder einführen, damit das Schulangebot vielfältiger wird",
+      "zitat": "[…] ein vielfältiges Schulangebot mit Grundschulen, Förderschulen, Hauptschulen, Realschulen, Gesamtschulen, Gymnasien und Berufsbildenden Schulen wieder einführen, damit jedes Kind individuell am besten gefördert werden kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "7601877b6352ff67"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Gewalttätige Schüler sollen schneller der Schule verwiesen oder an eine Spezialschule überwiesen werden können.",
+      "zitat": "Für die noch nicht strafmündigen Schüler werden wir die Verordnung über schulische Ordnungsmaßnahmen vom 6. Februar 2012 und den Erlass über Erziehungsmitteln in der Schule vom 26. Mai 1994 dergestalt überarbeiten, dass Gewalttäter schneller der Schule verwiesen und im Wiederholungsfall oder in besonders schweren Fällen an eine Spezialschule für Gewalttäter überwiesen werden können.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "a50f0d9311d39532"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Landesprogramm Psychologie an Schulen: eine Psychologin oder ein Psychologe auf 800 Schüler*innen.",
+      "zitat": "Analog zum Landesprogramm Schulsozialarbeit wollen wir zudem ein Landesprogramm Psychologie an Schulen einrichten und so eine*n Psycholog*in auf 800 Schüler*innen an die Schulen bringen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "24d5a8a5612c2a8f"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Schulsozialarbeit: an jeder Schule mindestens eine fest angestellte Fachkraft",
+      "zitat": "Wir setzen uns für die Ausweitung des „Startchancen“-Programms ein, durch das an jeder Schule mindestens ein*e fest angestellte*r Schulsozialarbeiter*in vorgehalten wird.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "ff86ff57dd4d8c36"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Garantie einer wohnortnahen Tagesbetreuung für jedes Kind (Grenzfall: Kita und Hort)",
+      "zitat": "Eine Garantie für eine wohnortnahe Tagesbetreuung für jedes Kind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "29e349127c2eefaf"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Pädagogische Fachkräfte und multiprofessionelle Teams sollen an Schulen ausgebaut werden, um Lehrkräfte zu entlasten.",
+      "zitat": "Lehrerinnen und Lehrer sollen sich wieder stärker auf den Unterricht und die Arbeit mit den Schülerinnen und Schülern konzentrieren können. Deshalb wollen wir die Arbeit auf viele Schultern verteilen und ein breites Spektrum von Fachkräften in das schulische Umfeld integrieren. Zu diesem Zweck werden wir den Einsatz pädagogischer Fachkräfte und multiprofessioneller Teams an Schulen ausbauen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "7db6400810338e2d"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Landesprogramm für Mental Health und Ausbau schulpsychologischer Angebote für Schülerinnen, Schüler und Lehrkräfte.",
+      "zitat": "Mit einem Landesprogramm für Mental Health und dem Ausbau schulpsychologischer Angebote wollen wir verlässliche Unterstützungsstrukturen für Schülerinnen und Schüler, Lehrkräfte und Familien schaffen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "7aab7d2f17c0482c"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Wechsel zwischen Schulformen soll jederzeit möglich sein, aber nach Noten und Leistungsnachweisen statt nach Elternwillen.",
+      "zitat": "Der Wechsel zwischen dem Gymnasium, der Regional- oder der Förderschule muss jederzeit möglich sein, soll aber aufgrund von guten Noten und Leistungsnachweisen und nicht ausschließlich kraft Elternwillen erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "8f270d7bf81a382f"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Schulsozialarbeit im Land [Land] stärken, damit Schulen Orte des Lernens und des verlässlichen Miteinanders sind.",
+      "zitat": "Wir wollen das existierende Programm Schulsozialarbeit im Land [Land] stärken, um Schulen als Orte des Lernens und eines verlässlichen Miteinanders noch mehr zu festigen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "1175a81d4876ed7a"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Berufsreife-Abschluss nach bundeseinheitlichen Standards vergeben.",
+      "zitat": "Berufsreife-Abschluss nach bundeseinheitlichen Standards, Mittlere Reife nach klaren und leistungsbezogenen Kriterien vergeben.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "4029fea59a58f090"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Zuweisung der Lehrkräftestunden für Förderung und Inklusion nach tatsächlichem Bedarf, ohne Deckelung.",
+      "zitat": "Die Zuweisung der Lehrkräftestunden für (Sprach-)Förderung und Inklusion muss entsprechend dem tatsächlichen Bedarf ohne Deckelung erfolgen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "76d1bea3d18e383b"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "bund",
+      "beschreibung": "Die Zusammenarbeit von Bund und Ländern im Schulbereich verbessern, ohne die Zuständigkeiten infrage zu stellen.",
+      "zitat": "Die Zusammenarbeit zwischen Bund und Ländern wollen wir in Form und Inhalt deutlich verbessern, ohne die klar geregelten Zuständigkeiten infrage zu stellen.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "a3ec1ccba5faa198"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Die Themen Wirtschaft und Finanzen sollen umfassender und praxisnäher unterrichtet werden.",
+      "zitat": "Wir werden dafür sorgen, dass die Themengebiete Wirtschaft und Finanzen umfassender und praxisnäher unterrichtet werden, damit junge Menschen wirtschaftliche Zusammenhänge zutreffend einschätzen können.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "7485b3e1aad0dc9b"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Dauerhafter Erhalt der sonderpädagogischen Förderzentren",
+      "zitat": "Wir fordern deshalb den dauerhaften Erhalt der Förderzentren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "abe342b327f8ad03"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Schulnetz im ländlichen Raum sichern, wohnortnahe Schulstandorte erhalten.",
+      "zitat": "Wir stehen für die Daseinsvorsorge im ländlichen Raum und sichern ein zukunftsfähiges Schulnetz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "6010b0b67b22f84a"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Klassengrößen als Teil der strukturellen Verbesserung der Förderung aller Kinder, zusammen mit mehr qualifiziertem Personal.",
+      "zitat": "Um dieses Ziel zu erreichen, werden wir die Förderung von allen Kindern strukturell verbessern (Klassengrößen, Teameinsatz, differenzierte Lernmaterialien) und vor allem deutlich mehr qualifizierte Pädagog:innen einsetzen.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "811d4c9758f2de02"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Schulverpflegung durch reformierte Ausschreibungen verlässlicher und hochwertiger machen, Schulküchen bauen.",
+      "zitat": "Um eine verlässliche und hochwertige Schulverpflegung sicherzustellen, werden wir die Ausschreibungsverfahren reformieren. Wo es möglich ist, wollen wir Schulküchen bauen und für die weiterführenden Schulen ein Ernährungskonzept entwickeln.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "1e4946cbbcb9f0f3"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Kooperationsverbot zwischen Bund und Ländern im Bildungsbereich aufheben",
+      "zitat": "Das Kooperationsverbot im Bildungsbereich zwischen Bund und Ländern muss mit dem Ziel der Bildungsgerechtigkeit in den Ländern aufgehoben werden.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "13b57418594680e7"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "An weiterführenden Schulen die ökonomische Bildung stärken.",
+      "zitat": "An den weiterführenden Schulen wollen wir die ökonomische Bildung stärken […].",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "4e07ecaabb4a9b7a"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Errichtung von Schulküchen und Bildung zur gesunden Ernährung an Schulen",
+      "zitat": "Wir wollen die Entstehung von Schulgärten und grünen Klassenzimmern im Freien fördern. Dazu gehören auch das Errichten von Schulküchen in den Schulen und die Bildung zur gesunden Ernährung für alle Kinder.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "69173631ec13160e"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "land",
+      "beschreibung": "Sobald genügend Lehrkräfte vorhanden sind, kleinere Lerngruppen und mehr individuelle Förderangebote ermöglichen.",
+      "zitat": "Sobald wieder genügend voll ausgebildete Lehrkräfte zur Verfügung stehen, nutzen wir das für qualitative Verbesserungen an den Schulen, z. B. kleinere Lerngruppen und mehr individuelle Förderangebote.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "a015874511251e5d"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Kooperationen von Schulen mit außerschulischen Angeboten, auch im Ganztag, intensivieren.",
+      "zitat": "Wir kämpfen für eine auskömmliche Finanzierung der Träger und wollen Kooperationen zwischen Schulen und außerschulischen Angeboten intensivieren, insbesondere auch im Ganztagsbereich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "e2690fb6526d90ba"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "bund",
+      "beschreibung": "Kernfächer wie Mathe und Deutsch in den Mittelpunkt stellen.",
+      "zitat": "Wir stellen Anstrengung und Leistung wieder in den Mittelpunkt, angefangen bei Kernfächern wie Mathe und Deutsch bis hin zu den Bundesjugendspielen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5205
+      ],
+      "pruefsumme": "f9079ece780c0837"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Ganztagsangebote an Grundschulen qualitativ ausbauen.",
+      "zitat": "Ganztagsangebote an Grundschulen wollen wir weiter qualitativ ausbauen. Sie entlasten Familien, schaffen verlässliche Betreuung und bieten zusätzliche Chancen für Förderung, Bewegung und soziales Lernen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "a1d4dc9522b48090"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Landeseigenen Sozialindex entwickeln, damit Personal und Geld dorthin fließen, wo viele Kinder mehr Unterstützung brauchen.",
+      "zitat": "Wir wollen datengestützt die Verteilung von Mitteln nach Bedarfen realisieren und dafür einen landeseigenen Sozialindex entwickeln, d.h. wir wollen, dass dort, wo viele Schülerinnen und Schüler mehr Unterstützung brauchen, Personal und Geld gezielt investiert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "5dbaac0a149c97b1"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Spezialklassen an Grundschulen mit hohem Anteil nicht-deutscher Herkunftssprache für Kinder mit hoher Deutschkompetenz.",
+      "zitat": "An [Land] Grundschulen mit einem hohen Anteil von Schülern nicht-deutscher Herkunftssprache (ndH) wollen wir Spezialklassen einrichten, in die nur Kinder aufgenommen werden, die […] eine hohe Kompetenz im Bereich der deutschen Sprache aufweisen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "7f3809759c38850f"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Gesundes und preiswertes Mittagessen für alle einsetzen.",
+      "zitat": "Nach wie vor setzen wir uns für ein gesundes und preiswertes Mittagessen für alle ein.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "d52eeff800a1bf1d"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Horte als Bildungsorte verstehen und enger an Grundschulen anbinden.",
+      "zitat": "Horte als Bildungsorte verstehen und enger an Grundschulen anbinden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "fd47148f8e5df09e"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "bund",
+      "beschreibung": "Klassenstärken an allen Schulformen verringern",
+      "zitat": "An allen Schulformen sollen die Klassenstärken verringert werden.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "7fee43440ca15ccc"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Vorschule mit allgemeinverbindlichem Lehrplan und einheitlichen Bildungsstandards im letzten Kindergartenjahr.",
+      "zitat": "Im letzten Kindergartenjahr werden wir daher eine Vorschule mit allgemeinverbindlichem Lehrplan einschließlich einheitlicher Bildungsstandards einführen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "3526fca4dd60f413"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Lehrkräfte an Brennpunktschulen erhalten Entlastung bei den Unterrichtsstunden statt einer Zulage.",
+      "zitat": "Statt einer Brennpunktzulage sollen Lehrer an Brennpunktschulen Entlastung beim Umfang der zu erbringenden Unterrichtsstunden erhalten.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "07deacef508b6f75"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Zusammenarbeit zwischen Hort und Schule auf Augenhöhe sichern und den Hortanspruch begleiten und evaluieren.",
+      "zitat": "Die Umsetzung des bundesgesetzlichen Ganztagsbetreuungsanspruch sorgt dafür, dass Kinder einen eigenen Anspruch auf einen Hortplatz erhalten. Die Einführung dieses Anspruches hat begonnen. Wir werden diesen Prozess weiterhin eng begleiten und evaluieren und dafür Sorge tragen, dass die Zusammenarbeit zwischen Hort und Schule auf Augenhöhe und kindzentriert erfolgt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "e7dcb639a9745ef9"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Schulen beim Entwickeln außerunterrichtlicher Lernförderung unterstützen.",
+      "zitat": "Wir unterstützen Schulen dabei, Angebote für außerunterrichtliche Lernförderung zu entwickeln, insb. unter Einbeziehung von Schülerinnen und Schülern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "1a6ef72d07b3d591"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Aufklärung zu Abo-Fallen und unseriösen Finanzangeboten gemeinsam mit der Verbraucherzentrale stärken, Schulen einbeziehen.",
+      "zitat": "Gemeinsam mit der Verbraucherzentrale wollen wir zudem die Aufklärung zu digitalen Risiken – von Abo-Fallen über Datenmissbrauch bis hin zu unseriösen Finanzangeboten – stärken und mit Schulen, Volkshochschulen und sozialen Einrichtungen zusammenarbeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5205
+      ],
+      "pruefsumme": "6caab9dc5a533e5f"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Flexibles Personalkostenbudget, mit dem Schulen zusätzliches multiprofessionelles Personal fest einstellen können.",
+      "zitat": "Darüber hinaus wollen wir ein flexibles Personalkostenbudget für multiprofessionelle Kollegien schaffen, das Schulen in die Lage versetzt, eigenverantwortlich zusätzliches Personal (z. B. Schulgesundheitsfachkräfte, Ergotherapeut*innen, Lerntherapeut*innen, Logopäd*innen etc.) entsprechend ihrer jeweiligen Bedarfslage fest einzustellen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "424da56226bcbe19"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "land",
+      "beschreibung": "Mensaausbau vorantreiben, besonders an Oberschulen.",
+      "zitat": "Der Mensaausbau muss vorangetrieben werden, insbesondere im Bereich der Oberschulen, denn wer ganztägig eine Schule besucht, muss gesund und warm essen können.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "c55a24726bfb2b70"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Teamstunden als festen Teil der Arbeitszeit für alle Professionen, die mit Schüler*innen arbeiten.",
+      "zitat": "Alle unmittelbar mit Schüler*innen arbeitenden Professionen benötigen deshalb Teamstunden als festen Teil ihrer Arbeitszeit, zusätzlich zu den bereits bestehenden Regelungen zu mittelbarer pädagogischer Arbeit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "2902e470a0345d6c"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Schulordnungen auf wenige klare Regeln mit abgestuften, verbindlichen Reaktionswegen bei Gewalt und Mobbing konzentrieren",
+      "zitat": "Wir werden: die Schulordnungen auf wenige klare und rechtssichere Regeln konzentrieren. Gewalt, Mobbing, Bedrohungen und das Mitführen von Waffen müssen darin eindeutig geregelt und mit abgestuften, verbindlichen Reaktionswegen hinterlegt werden.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "f46131f56cdccd41"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Freiwerdende Personalkapazitäten sollen unter anderem für kleinere Klassen genutzt werden.",
+      "zitat": "Rechnerisch freiwerdende Personalkapazitäten nutzen wir für eine Beendigung des Unterrichtsausfalls, kleinere Klassen und eine bessere Förderung der Schülerinnen und Schüler.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "2688c127c99fbb7b"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Schulen legen in ihrer Schulordnung fest, ob und wie elektronische Endgeräte genutzt werden dürfen.",
+      "zitat": "Im Rahmen ihrer pädagogischen Verantwortung und Schulautonomie müssen Schulen in ihrer Schulordnung festlegen, inwieweit die Nutzung elektronischer Endgeräte ermöglicht wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "db265773a4903c6e"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Fach Arbeit-Wirtschaft-Technik modernisieren und um finanzielle Bildung erweitern (Verträge, Versicherungen, Rente, Kapitalmarkt)",
+      "zitat": "Wir werden: […] das Fach Arbeit-Wirtschaft-Technik modernisieren und um finanzielle Bildung erweitern. Dabei sollen u.a. die marktwirtschaftliche und finanzielle Allgemeinbildung, Gestaltung von Verträgen, Versicherungen, dem Entstehen von Preisen und praktische Fragen wie Eigentumsbildung, Unternehmensgründung, Rente und ein Verständnis des Kapitalmarkts im Fokus stehen.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "9a065d782b77953e"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Dokumentationspflichten an Schulen abbauen, die pädagogisch nichts bringen",
+      "zitat": "Schluss mit Dokumentationspflichten, die pädagogisch nichts bringen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "88aa9e259d686b19"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Verbindliches Arbeitszeitkonto und multiprofessionelle Teams für Lehrkräfte",
+      "zitat": "Für die Verbesserung der Arbeitsbedingungen für Lehrkräfte fordern wir ein verpflichtendes Arbeitszeitkonto und multiprofessionelle Teams.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "f190ce55e8b6fdd0"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Strategie gegen Gewalt an Schulen entwickeln, die Prävention, Intervention und Repression verbindet.",
+      "zitat": "Mit dem Gewaltbarometer hat [Partei]-geführte Bildungsverwaltung erstmals eine belastbare Datengrundlage über Gewalt an Schulen geschaffen. Darauf aufbauend werden wir eine klare Strategie entwickeln, die Prävention, Intervention und Repression konsequent miteinander verbindet.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "8bd0e6ecad5f5296"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Finanz- und Wirtschaftsbildung in den Unterricht bringen, über Praxis- und Digitallerntage an Oberschulen und Gesamtschulen.",
+      "zitat": "Praxisnahe und moderne Bildung: Zeitgemäße Stundenpläne und Bezug zur Alltags- und Berufswelt durch: […] Stärkung von Berufsorientierung, Finanz- und Wirtschaftsbildung, Digitalisierung, Medienkompetenz, KI-Training und alltagsrelevanten Schlüsselkompetenzen.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "b2717d37e6d85e51"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Verbraucherbildung und verständliche Informationen für alle Altersgruppen ausbauen",
+      "zitat": "Verbraucherbildung und leicht verständliche Informationen für alle Altersgruppen ausbauen.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "5fb86d81195a6270"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Schulleitungen und Lehrkräfte von sachfremden Verwaltungsaufgaben entlasten; Verwaltungsprozesse digitalisieren, Zuständigkeiten klarer ordnen",
+      "zitat": "Schulleitungen und Lehrkräfte spürbar von sachfremden Verwaltungsaufgaben entlasten. Dazu wollen wir Verwaltungsprozesse digitalisieren, Zuständigkeiten zwischen Schule und Schulträger klarer und pragmatischer ordnen und organisatorische Unterstützung flexibel auch schulübergreifend ermöglichen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "b43ce9116a204825"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "land",
+      "beschreibung": "Länderübergreifende Beschulung von Auszubildenden, um angemessene Klassengrößen an Berufsschulen zu sichern.",
+      "zitat": "Damit Ausbildungen auch in [Land] wieder attraktiv sind, braucht es: […] eine stärkere länderübergreifende Beschulung von Auszubildenden, um Ausbildungsqualität und angemessene Klassengrößen zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "1be48445688a27f4"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Nutzung von Smartphones bis einschließlich Klasse 10 untersagen (Begründung: Konzentration, nicht Lehrkräfteentlastung).",
+      "zitat": "Außerdem werden wir entsprechend den Empfehlungen der Leopoldina die Nutzung von Smartphones bis einschließlich Klasse 10 untersagen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "d1d93b8c7419d5e9"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "500 zusätzliche Alltagshilfen und weiteres Unterstützungspersonal an Schulen",
+      "zitat": "Deshalb wollen wir die Schulen mit mehr Personal und multiprofessionelle Teams stärken. Wir wollen: • 500 zusätzliche Alltagshilfen in der Schule.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "7fb5f20b15a632cd"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Einschränkungen der privaten Handynutzung unterstützen, wo die jeweilige Schule sie für die beste Lösung hält.",
+      "zitat": "Deshalb unterstützen wir Einschränkungen der privaten Handynutzung, wo diese von der jeweiligen Schule für die beste Lösung gehalten werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "adbe0e13075dc12a"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Auszeiträume (Time-out-Räume) für störende Schüler einrichten.",
+      "zitat": "Für störende Schüler werden wir Auszeiträume („Time-out-Räume“) einrichten.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "172c16d3c6525fc4"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "PPP-Modelle für Ausbau und Modernisierung schulischer Bildungsinfrastruktur",
+      "zitat": "[Land] unterstützt gezielt Public Private Partnership-Modelle (PPP) für den Ausbau, die Modernisierung und den langfristigen Betrieb frühkindlicher und schulischer Bildungsinfrastruktur, um qualitativ hochwertige Lernräume bedarfsgerecht, zeitnah und kosteneffizient zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "8e4018f671b8867e"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Die Anzahl der Schulsozialarbeiter*innen erhöhen.",
+      "zitat": "Wir wollen die Anzahl der Schulsozialarbeiter*innen erhöhen",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "e9acb682f38bd5a5"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Ausgewogenes und gesundes Schulmittagessen an allen [Land] Schulen.",
+      "zitat": "Wir setzen uns für ein ausgewogenes und gesundes Schulmittagessen an allen [Land] Schulen ein.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "90b12236db5826d9"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Sonderklassen für Kinder von Flüchtlingen und Asylbewerbern einrichten, getrennt vom Regelunterricht.",
+      "zitat": "Wir werden alle Kinder von Flüchtlingen und Asylbewerbern in Sonderklassen unterrichten lassen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "905e6dc67cb09b6c"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Bessere Betreuungsschlüssel, auch in Horten (1:17), mit mehr Qualität statt Personalabbau.",
+      "zitat": "Damit Erzieher*innen genügend Zeit für alle Kinder haben, werden wir: […] den Betreuungsschlüssel verbessern: Wir wollen keine Erzieher*innen entlassen, sondern stattdessen mehr Qualität und kleinere Gruppen (1:4 Krippe, 1:10 Kita, 1:17 Hort)",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "134fe3421b539346"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "land",
+      "beschreibung": "Durchlässigkeit des Schulsystems erhöhen und faire Übergänge zwischen Schulformen schaffen.",
+      "zitat": "Wir werden die Durchlässigkeit des Schulsystems weiter erhöhen. Alle Kinder und Jugendlichen sollen unabhängig davon, in welcher Schulform sie ihre Schullaufbahn beginnen, ihren bestmöglichen Schulabschluss erreichen können. Dafür braucht es faire und nachvollziehbare Übergänge zwischen den Schulformen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "5c944241bed0cd7f"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "bund",
+      "beschreibung": "Mehr Stellen für Schulsozialarbeit, Schulpsychologie und Inklusion in multiprofessionellen Teams",
+      "zitat": "Wir schaffen mehr Stellen für Schulsozialarbeit, Schulpsychologie und Inklusion in multiprofessionellen Teams.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "a884c4c9534edee0"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Horte im Schulgesetz für den Primarbereich wieder verankern, Trägervielfalt erhalten.",
+      "zitat": "Für die ganztägige Bildung und Erziehung im Primarbereich sollen die Horte wieder im Schulgesetz verankert werden, wobei die bisherige Trägervielfalt erhalten bleiben soll.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "d9b5eb1d87951b61"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Fort- und Weiterbildung der Lehrkräfte ausbauen, mit Schwerpunkt Umgang mit Heterogenität und individueller Förderung.",
+      "zitat": "Wir wollen die Fort- und Weiterbildung der Lehrkräfte […] ausbauen und zukunftsfähig etablieren. Ein besonderer Fokus liegt beim Thema Umgang mit Heterogenität, digitaler Bildung und individueller Förderung.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "0d30e68816b5530e"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "bund",
+      "beschreibung": "Ausbau guter ganztägiger Bildungs- und Betreuungsangebote für Schulkinder",
+      "zitat": "Die Digitalisierung unserer Schulen begreifen wir als Daueraufgabe von Bund, Ländern und Kommunen, in die wir weiter investieren werden. Genau wie in den Ausbau guter ganztägiger Bildungs- und Betreuungsangebote.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "7a42a6e4447a8a19"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Mehr Ganztagsangebote an Regionalschulen in lokaler Kooperation.",
+      "zitat": "Durch mehr Ganztagsangebote in lokaler Kooperation […] werden die Jugendlichen hier umfassend gefördert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "64f934629dce6155"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "bund",
+      "beschreibung": "Verbindliche Kriterien für den Übergang von der Grundschule auf das Gymnasium festlegen",
+      "zitat": "Wir werden verbindliche Kriterien für den Übergang auf das Gymnasium festlegen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "6d6cd5648c45096c"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "bund",
+      "beschreibung": "Rechtsanspruch auf Ganztagsbetreuung umsetzen",
+      "zitat": "Der Rechtsanspruch auf Ganztagsbetreuung muss umgesetzt werden, dazu gehört die Schaffung von ausreichend Kitaplätzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "7c1d5346fbb8ed5f"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "land",
+      "beschreibung": "Qualitätsrahmen für das Schulessen einführen und sichtbar überprüfen.",
+      "zitat": "Wir wollen: […] einen Qualitätsrahmen Schulessen einführen und sichtbar überprüfen.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "ca0b1ef1b789d978"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "bund",
+      "beschreibung": "Schulsystem auf allen Ebenen durchlässig machen und längeres gemeinsames Lernen einführen",
+      "zitat": "Daher muss das Schulsystem auf allen Ebenen durchlässig sein. Wir setzen uns für ein längeres gemeinsames Lernen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "e9373cee8407c3f7"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "land",
+      "beschreibung": "Lebenspraktisches Lernen wie Handwerk, Ernährung, Kochen und Hauswirtschaft in der Grundschule.",
+      "zitat": "Ganzheitliche Förderung durch musisch-künstlerische Angebote, Bewegung, soziale Erfahrungen und lebenspraktisches Lernen (Handwerkliches Arbeiten, Ernährung, Kochen und Hauswirtschaft) in der Schule […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5205,
+        5206
+      ],
+      "pruefsumme": "60b5e60ecd2f4a0d"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "bund",
+      "beschreibung": "Schulen sollen mehr Freiräume erhalten, Bürokratie abbauen und dafür Schulfreiheitsgesetze schaffen.",
+      "zitat": "Schülerleistungen sind besser, wenn Schulen mehr Freiräume haben und sie nicht durch Bürokratie gelähmt werden. Wir setzen uns für Schulfreiheitsgesetze ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "c0939191e7b4b92f"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Entschlackung der Lehrpläne, damit Zeit für Wiederholung und individuelle Förderung bleibt",
+      "zitat": "Wir wollen eine deutliche Entschlackung der Lehrpläne, um Zeit für Wiederholung, Vertiefung und individuelle Förderung zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "2af27161d3d6e679"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Mittagsverpflegung an Schulen für alle Kinder kostenfrei und von hoher Qualität anbieten.",
+      "zitat": "Die Mittagsverpflegung muss für alle Kinder, […] ebenfalls kostenfrei und von hoher Qualität vorzuhalten sein.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "e71c225133c33fa4"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Schulverwaltungsassistenten und klarere Prozesse sollen Lehrkräfte von administrativen Aufgaben entlasten.",
+      "zitat": "Wir werden die Last administrativer Aufgaben durch Schulverwaltungsassistenten und klarere Prozesse spürbar senken.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "711a2dba68c9ce93"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "bund",
+      "beschreibung": "Individuelle Förderung für jedes Kind als Recht",
+      "zitat": "Jedes Kind hat das Recht auf eine individuelle Förderung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202,
+        5203
+      ],
+      "pruefsumme": "9da4620f99590c44"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "bund",
+      "beschreibung": "Bundesweites Schulfach Wirtschaft einführen.",
+      "zitat": "Wir setzen uns insbesondere für die bundesweite Einführung der Schulfächer Wirtschaft und Informatik ein.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "ad8ce9ec9ccbfd1a"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Multiprofessionelle Teams aus Lehrkräften, Sonderpädagogik, Schulsozialarbeit, Psychologie und Verwaltungsassistenz an allen Schulen.",
+      "zitat": "An allen Schulen wollen wir multiprofessionelle Teams ermöglichen: Lehrkräfte, Fachleute für Sonderpädagogik, Schulsozialarbeit und Psychologie, Assistent*innen für Verwaltungsarbeiten und Co. arbeiten künftig Hand in Hand.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "a0a9e41faedabe8f"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "land",
+      "beschreibung": "Rund 400 aus Ministerium, Schulämtern und Landesinstitut abgeordnete Lehrerstellen sollen zurück in die Schulen.",
+      "zitat": "Darüber hinaus werden wir die rund 400 Lehrerstellen, die derzeit ins Bildungsministerium, in die staatlichen Schulämter und ins IQ-[Land] abgeordnet […] sind, wieder zurück in die Schulen überführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "86dbdb8b21d2d749"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "land",
+      "beschreibung": "Integrierte Sekundarschulen beim Ausbau mit Werkstätten bevorzugen.",
+      "zitat": "Integrierte Sekundarschulen, die über keine eigene gymnasiale Oberstufe verfügen, wollen wir beim Ausbau mit Werkstätten privilegieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "14971dd1915aa649"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Mehr Wissen zu Konsum und Umwelt im Unterricht, altersgerecht",
+      "zitat": "Ernährung, Bewegung und der bewusste Umgang mit Konsum und Umweltbelastungen müssen altersgerecht thematisiert werden.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "226b84a1a436a8c1"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Betreuungsangebot in den Ferien für Kinder mit Behinderungen schaffen, bei Bedarf mit Übernahme der Transportkosten.",
+      "zitat": "Dazu gehört ein entsprechendes Betreuungsangebot in den Ferien und bei Bedarf die Übernahme der Transportkosten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "eac549dfc45d3dd1"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "land",
+      "beschreibung": "Flächendeckend bessere Zumessung von Unterrichtshilfen, Betreuungskräften und Schulassistenz als Teil der Basiszumessung.",
+      "zitat": "Es braucht flächendeckende Verbesserungen bei der Zumessung von Pädagogischen Unterrichtshilfen, Betreuer*innen und Schulassistent*innen bzw. Schulhelfer*innen, die Teil der Basiszumessung werden müssen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "6c78a12fa56a3eb6"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Bewegung als Qualitätsmerkmal in Ganztag und Kita, mit gestärktem pädagogischem Personal.",
+      "zitat": "Damit sich Kita und Ganztag von einem Betreuungsangebot zu einem echten Bildungsangebot entwickeln, etablieren wir Bewegung als Qualitätsmerkmal und verankern hochwertige Bewegungs- , Spiel - und Sportangebote im täglichen Angebot.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "9947fc894603e19b"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "land",
+      "beschreibung": "Statt neuer Förderschulen inklusive Schwerpunktschulen schaffen.",
+      "zitat": "Statt neuer Förderschulen schaffen wir inklusive Schwerpunktschulen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "e7313573701c7396"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "land",
+      "beschreibung": "Gesundes und kostenfreies Essen in der Gemeinschaftsverpflegung stärken.",
+      "zitat": "Gute Ernährung beginnt früh. Wir verankern Ernährungsbildung bereits in der Kita, stärken gesundes und kostenfreies Essen in der Gemeinschaftsverpflegung und setzen die [Land] Ernährungsstrategie mit diesen Schwerpunkten konsequent fort.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5206
+      ],
+      "pruefsumme": "a8c85c190d04dd4c"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "land",
+      "beschreibung": "Entbürokratisierung im Schulbereich: Aussetzung sämtlicher Regularien und bürokratischer Hürden für ein Jahr.",
+      "zitat": "Wir starten eine radikale Entbürokratisierung im Schulsektor. […] Zudem wollen wir die Aussetzung sämtlicher Regularien und bürokratischer Hürden im schulischen Bereich auf ein Jahr erreichen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "25783bfd195823e5"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "land",
+      "beschreibung": "Mentorinnen und Mentoren durch mehr Anrechnungsstunden oder andere Entlastungen unterstützen.",
+      "zitat": "Die Arbeit von Mentorinnen und Mentoren wollen wir durch mehr Anrechnungsstunden oder andere Entlastungen unterstützen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "3eb9b84b9d75455d"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "bund",
+      "beschreibung": "Allgemeinverbindliche Bildungsmaßstäbe und Reform der Rahmenlehrpläne mit verbindlichen Lehrinhalten",
+      "zitat": "Wir wollen allgemeinverbindliche Bildungsmaßstäbe: Notengebung als Standard der Leistungsmessung, Reform der Rahmenlehrpläne […]",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "04d542586f15bac9"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "land",
+      "beschreibung": "Regelungen zum Nachteilsausgleich ausweiten.",
+      "zitat": "Die Regelungen zum Nachteilsausgleich wollen wir ausweiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5203
+      ],
+      "pruefsumme": "c716f8a86703a607"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Flexible Kinderbetreuung für Alleinerziehende stärken.",
+      "zitat": "Den Familienpflegedienst und die flexible Kinderbetreuung, auf die Alleinerziehende in besonderem Maße angewiesen sind, werden wir stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "fc93130f4ff9dc55"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "land",
+      "beschreibung": "Lehrkräfte durch ein neues Arbeitszeitmodell entlasten, das alle Aufgaben einer Lehrkraft abbildet.",
+      "zitat": "Deshalb wollen wir Lehrkräfte entlasten, indem wir ihre Arbeitszeit systematisch erfassen und perspektivisch ein neues Arbeitszeitmodell entwickeln, das […] alle Aufgaben einer Lehrkraft abbildet.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "14283cf2907743aa"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "land",
+      "beschreibung": "Grundkompetenzen in Deutsch und Mathematik fortsetzen und ausbauen.",
+      "zitat": "Die Entwicklung von Grundkompetenzen, die Basis für Bildungserfolg sind, werden wir fortsetzen und ausbauen.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "4bf2252390d819f6"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "land",
+      "beschreibung": "Wohnortnahe Schulen sichern und Schulschließungen vermeiden",
+      "zitat": "Bildung priorisieren: wohnortnahe Schulen sichern, Schließungen vermeiden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "7c7bc7382b955377"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "bund",
+      "beschreibung": "Gesunde Arbeitsbedingungen für Lehrkräfte fördern, mit Arbeitszeiterfassung",
+      "zitat": "Gemeinsam fördern wir gesunde Arbeitsbedingungen, inklusive Arbeitszeiterfassung für Lehrkräfte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "41299f10b76487f2"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "land",
+      "beschreibung": "Sportvereine sollen intensiv in die Ganztagsprogramme der Grundschulen eingebunden werden.",
+      "zitat": "Wir werden die örtlichen Sportvereine intensiv in die Ganztagsprogramme der Grundschulen einbinden, um möglichst viele Kinder dauerhaft für Sportangebote zu interessieren und sie dafür mit den Angeboten vor Ort bekannt zu machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "ce089852569abeab"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "land",
+      "beschreibung": "Mindestjahrgangsstärken für neue Anfangsklassen an öffentlichen Schulen abschaffen, Personal global zuweisen.",
+      "zitat": "[Partei] wird deshalb die Mindestjahrgangsstärken für die Bildung von Anfangsklassen an öffentlichen Schulen aufheben und durch globale Personalzuweisungen ersetzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "f013101384b0bf8f"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "land",
+      "beschreibung": "An jeder Schule soll eine Kraft für Schulsozialarbeit im Haus sein",
+      "zitat": "Wir werden: […] gewährleisten, dass jede Schule eine Kraft für Schulsozialarbeit als pädagogische Unterstützung und Beratung im Haus hat, um komplexe und schwierige soziale Konflikte lösen zu können.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "da904886d0a4d422"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "land",
+      "beschreibung": "Eigene Räume für den Ganztag erhalten oder schaffen, auch durch Nutzung nicht benötigter Kitaräume.",
+      "zitat": "Wo irgend möglich müssen trotz des Schulplatzdefizits weiterhin eigene Räumlichkeiten für den Ganztag erhalten bzw. geschaffen werden, dafür könnten auch nicht mehr benötigte Räumlichkeiten in Kitas genutzt werden.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "bc6c165a7a221cae"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "land",
+      "beschreibung": "Längeres gemeinsames Lernen bis Klasse 6 und wahlweise Abitur nach 12 oder 13 Jahren.",
+      "zitat": "Um bestmögliche Wege zum Bildungserfolg zu ermöglichen, werden wir: […] längeres gemeinsames Lernen bis zur 6. Klasse ermöglichen sowie flexible Schulausgangsphasen mit Wahlmöglichkeiten zwischen Abitur nach 12 oder 13 Jahren schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "d7c20f5f1ae3a1b9"
+    },
+    {
+      "kennung": "M184",
+      "ebene": "land",
+      "beschreibung": "Vom Unterricht suspendierte Jugendliche sinnvoll beschäftigen und durch Bildungs- und Berufsangebote fördern",
+      "zitat": "Wir werden: […] sicherstellen, dass vom Unterricht suspendierte Jugendliche sinnvoll beschäftigt werden und zu diesem Zweck gewaltauffällige Jugendliche durch Bildungs- und Berufsangebote fördern, insbesondere durch Kooperationen mit Handwerksbetrieben und Jugendhilfeträgern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "e3cf614e524bbc25"
+    },
+    {
+      "kennung": "M185",
+      "ebene": "land",
+      "beschreibung": "Landesschulamt wird zur Personalserviceagentur umgebaut, zur Unterstützung der Schulen",
+      "zitat": "Zur Unterstützung wird das Landesschulamt in eine Personalserviceagentur umgewandelt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "f9d59b35ae3ae9fc"
+    },
+    {
+      "kennung": "M186",
+      "ebene": "land",
+      "beschreibung": "Schuldistanz-Teams nach [Land] Vorbild in allen Bezirken ermöglichen.",
+      "zitat": "Wir wollen die Etablierung eines Schuldistanz-Teams nach [Land] Vorbild in allen [Land] Bezirken ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "e6db0c7f7919f72c"
+    },
+    {
+      "kennung": "M187",
+      "ebene": "land",
+      "beschreibung": "Keine Smartphones und Tablets im Unterricht bis Klasse 8",
+      "zitat": "Keine Smartphones und Tablets im Unterricht bis Klasse 8",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "148f8f9befe0bb9c"
+    },
+    {
+      "kennung": "M188",
+      "ebene": "land",
+      "beschreibung": "Inklusion beenden und Förderschulen ausbauen; Doppelbesetzung in Inklusionsklassen entfällt.",
+      "zitat": "Hinzu kommt, dass die in Inklusionsklassen oft praktizierte Doppelbesetzung (= zwei Lehrer pro Klasse) in Zeiten des Lehrermangels wertvolle Kapazitäten bindet. Wir werden die Inklusion unverzüglich beenden und die Förderschulen ausbauen!",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "5500a6d2316fd2df"
+    },
+    {
+      "kennung": "M189",
+      "ebene": "land",
+      "beschreibung": "Lehrkräfte bei administrativen und organisatorischen Aufgaben durch Schulverwaltungs- und Digitalassistenz entlasten.",
+      "zitat": "Deshalb wollen wir: […] die Lehrkräfte von administrativen und organisatorischen Aufgaben durch den bedarfsdeckenden Einsatz von Schulverwaltungs- und Digitalassistent:innen entlasten.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "46d23fdbd7470c62"
+    },
+    {
+      "kennung": "M190",
+      "ebene": "land",
+      "beschreibung": "Landesprogramm Schulstationen: jede Schule bekommt mindestens eine Schulsozialarbeitsstelle.",
+      "zitat": "Stufenweise führen wir ein Landesprogramm Schulstationen ein und stellen sicher, dass jede Schule mindestens eine Schulsozialarbeiter*innenstelle hat.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "70618739142287c0"
+    },
+    {
+      "kennung": "M191",
+      "ebene": "land",
+      "beschreibung": "Entwicklungsdiagnostik für Sprach- und Rechenfähigkeit in der Schuleingangsphase stärken.",
+      "zitat": "Wir fordern die besondere Stärkung der Schuleingangsphase mittels einer Untermauerung der Entwicklungsdiagnostik für Sprachfähigkeit, Rechenfähigkeit und Selbstorganisation.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5203
+      ],
+      "pruefsumme": "4808e8645a52b887"
+    },
+    {
+      "kennung": "M192",
+      "ebene": "land",
+      "beschreibung": "Essensausgabe und digitale Bestellung barrierefrei, damit alle Kinder eine warme Mahlzeit erhalten.",
+      "zitat": "Die Essensausgabe sowie die digitale Bestellung muss barrierefrei gestaltet sein, sodass tatsächlich alle Kinder, die das wünschen, eine qualitativ hochwertige warme Mahlzeit erhalten.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "35033a4b580e4f90"
+    },
+    {
+      "kennung": "M193",
+      "ebene": "land",
+      "beschreibung": "Initiative der Kultusministerkonferenz, damit Lehrpläne und Prüfungsstandards Abschlüsse vergleichbar machen.",
+      "zitat": "Lehrpläne und Prüfungsstandards so anzupassen, dass Abschlüsse vergleichbar werden",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "7c9b61c7c2d42d94"
+    },
+    {
+      "kennung": "M194",
+      "ebene": "land",
+      "beschreibung": "Professionelle Supervision für Lehrkräfte bei schulischen Belastungen",
+      "zitat": "Wir treten zudem für die Einführung professioneller Beratungs- und Unterstützungsangebote (Supervision) für Lehrkräfte ein, damit sie Belastungen durch den Schulalltag besser bewältigen können.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "de776b51a891db1d"
+    },
+    {
+      "kennung": "M195",
+      "ebene": "land",
+      "beschreibung": "Schulbauoffensive fortsetzen: Schulplätze durch Erweiterungen und Neubauten schaffen.",
+      "zitat": "Seit Beginn der Schulbauoffensive haben wir durch Erweiterungen und Neubauten deutlich über 50.000 Schulplätze geschaffen. Wir setzen diese Offensive in gleicher Intensität fort […]",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "a36daa3ae024f5b8"
+    },
+    {
+      "kennung": "M196",
+      "ebene": "land",
+      "beschreibung": "Land beteiligt sich an den Kosten DGE-zertifizierter Kita- und Schulverpflegung; Ausbau von Schulküchen wird gefördert.",
+      "zitat": "Für eine demokratischere Schule und ein gesundes Lernklima wollen wir: […] das Land an den Kosten einer qualitativ hochwertigen DGE (Deutsche Gesellschaft für Ernährung e.V)- zertifizierten Kita- und Schulverpflegung beteiligen und entlasten damit Familien.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "7ceaa31ef22d039b"
+    },
+    {
+      "kennung": "M197",
+      "ebene": "land",
+      "beschreibung": "Klassengrößen schrittweise senken, Obergrenzen von 20 an Grundschulen und 25 an weiterführenden Schulen gesetzlich verankern.",
+      "zitat": "Um bessere Lernbedingungen zu schaffen, wollen wir die Klassengrößen, wo notwendig, in den nächsten fünf Jahren schrittweise reduzieren. Unser Ziel sind Klassen mit höchstens 20 Schülerinnen und Schülern an Grundschulen sowie 25 Schülerinnen und Schülern an weiterführenden Schulen. Diese Obergrenzen wollen wir gesetzlich verankern.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "74a25181717bb2d1"
+    },
+    {
+      "kennung": "M198",
+      "ebene": "land",
+      "beschreibung": "Frei werdende Kapazitäten durch sinkende Schülerzahlen für kleinere Klassen nutzen",
+      "zitat": "Sinkende Schüler*innenzahlen begreifen wir als Chance für bessere Bildung. Dafür wollen wir die frei werdenden Kapazitäten nutzen, um kleinere Klassen, intensivere Betreuung und mehr Bildungsqualität zu ermöglichen.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "a6467da8a7fea62f"
+    },
+    {
+      "kennung": "M199",
+      "ebene": "bund",
+      "beschreibung": "Grundlegende Reform des Bildungsföderalismus mit stärkerer Rolle des Bundes; Bundesbildungsrat statt KMK.",
+      "zitat": "Wir fordern daher eine grundlegende Reform des Bildungsföderalismus, die einheitliche Standards und eine stärkere Rolle des Bundes in der Bildung möglich macht",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "6c53277eedfb98de"
+    },
+    {
+      "kennung": "M200",
+      "ebene": "land",
+      "beschreibung": "Bildungscampus mit mehreren Schularten unter einem Dach strukturell, finanziell und inhaltlich unterstützen.",
+      "zitat": "Wir wollen die Verbindung verschiedener Schularten und Institutionen unter dem Dach eines Bildungscampus strukturell, finanziell und inhaltlich unterstützen und damit die Durchlässigkeit des Schulsystems vor Ort mit kurzen Wegen für alle Kinder und Jugendlichen stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "a2ad5226c28d1586"
+    },
+    {
+      "kennung": "M201",
+      "ebene": "bund",
+      "beschreibung": "Multiprofessionelle Teams mit mehr pädagogischem Personal pro Klasse",
+      "zitat": "Wir befürworten das Mehr-Pädagog*innen-System: Mehr Pädagog*innen pro Klasse leisten mehr individuelle Förderung.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "3c8fbbeeebf9b9fd"
+    },
+    {
+      "kennung": "M202",
+      "ebene": "land",
+      "beschreibung": "Verbraucherbildung in Schulen fördern, unter anderem zu Altersvorsorge und Schuldenprävention.",
+      "zitat": "Verbraucher*innenschutz beginnt mit Bildung: Wir fördern Verbraucher*innenbildung in Schulen und außerschulischen Einrichtungen – zu Themen wie Influencer*innen-Marketing, nachhaltigem Konsum, digitaler Sicherheit, Altersvorsorge oder Schuldenprävention.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "586a0fb065ffffd9"
+    },
+    {
+      "kennung": "M203",
+      "ebene": "land",
+      "beschreibung": "Mit den Personalvertretungen Regelungen zum Abbau der Mehrarbeit von Lehrkräften vereinbaren.",
+      "zitat": "Zudem wollen wir mit den Personalvertretungen Regelungen zum Abbau von Mehrarbeit vereinbaren.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "4524470a61255345"
+    },
+    {
+      "kennung": "M204",
+      "ebene": "land",
+      "beschreibung": "Räume in Schulen freiziehen, um mehr Willkommensklassen zu schaffen.",
+      "zitat": "Diesen Anspruch wollen wir umsetzen, u. a. indem wir Räumlichkeiten in Schulen, die für nicht-schulische Zwecke genutzt werden, freiziehen und so Platz für mehr Willkommensklassen schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "85246a568d5b3e37"
+    },
+    {
+      "kennung": "M205",
+      "ebene": "land",
+      "beschreibung": "Private Smartphone-Nutzung soll landeseinheitlich im Unterricht und auf dem Schulgelände bis Klasse zehn verboten werden.",
+      "zitat": "Für die private Smartphone-Nutzung werden wir eine landeseinheitliche Regelung einführen, nach der die private Nutzung von Smartphones im Unterricht und auf dem gesamten Schulgelände bis Klasse zehn untersagt ist.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "9aa1d32a480b863a"
+    },
+    {
+      "kennung": "M206",
+      "ebene": "bund",
+      "beschreibung": "Lernmethoden mit KI und adaptivem Lernen in den Schulalltag bringen, über einen Campus für Bildungsinnovationen.",
+      "zitat": "Wir wollen KI-gestützte und adaptive Lernmethoden in den Schulalltag integrieren, indem wir analog zum GovTech-Campus einen Campus für Bildungsinnovationen schaffen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "c228230439ee2e51"
+    },
+    {
+      "kennung": "M207",
+      "ebene": "land",
+      "beschreibung": "Förderschulen wieder einführen, Inklusionsklassen stärken und einen angemessenen Personalschlüssel für Inklusion bereitstellen.",
+      "zitat": "Wir setzen uns für eine pluralistische Inklusion ein. Indem wir Förderschulen wieder einführen und bedarfsgerechte Inklusionsklassen stärken, kann den Interessen und Bedürfnissen aller Schülerinnen und Schüler Rechnung getragen werden. […] Um dies zu erreichen, muss immer auch ein angemessener Personalschlüssel für die Inklusion bereitgestellt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "acc8b989963beed2"
+    },
+    {
+      "kennung": "M208",
+      "ebene": "bund",
+      "beschreibung": "Schulen sollen ein frei einsetzbares Budget erhalten, u. a. für den Einsatz multiprofessioneller Teams.",
+      "zitat": "Dazu sollen alle ein frei einsetzbares Chancenbudget erhalten. Damit können Schulen eigenständig über die Organisation der Bildungselemente, ihr Schulprofil, den Einsatz multiprofessioneller Teams, aber auch über Personalentscheidungen […] entscheiden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "b6cc578201106644"
+    },
+    {
+      "kennung": "M209",
+      "ebene": "land",
+      "beschreibung": "Schulmittagessen kostenfrei halten.",
+      "zitat": "Wir schaffen eine vollständige Lernmittelfreiheit und halten am kostenlosen Schulmittagessen fest.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "220b91af97296701"
+    },
+    {
+      "kennung": "M210",
+      "ebene": "land",
+      "beschreibung": "Plätze für Schülerinnen und Schüler im Gemeinsamen Unterricht zählen bei der Klassenbildung doppelt.",
+      "zitat": "Plätze für junge Menschen im Gemeinsamen Unterricht zählen doppelt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "24ef726138811b78"
+    },
+    {
+      "kennung": "M211",
+      "ebene": "land",
+      "beschreibung": "Neue Inklusionsmodelle in neuen Regelschulen erproben",
+      "zitat": "Zugleich wollen wir neue Inklusionsmodelle in neuen Regelschulen erproben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "d6f702f801a105cf"
+    },
+    {
+      "kennung": "M212",
+      "ebene": "land",
+      "beschreibung": "Gesundes Mittagessen in der Schule kostenfrei",
+      "zitat": "Der Zugang zu Lernmitteln ebenso wie zu gesundem Mittagessen und zu Menstruationsprodukten in der Schule muss kostenfrei sein.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "adc97e68cf6e8f0a"
+    },
+    {
+      "kennung": "M213",
+      "ebene": "land",
+      "beschreibung": "Private Handynutzung im Schulalltag soll per Verordnung bis einschließlich Klasse 7 unterbunden werden.",
+      "zitat": "Die private Handynutzung im Schulalltag werden wir auf dem Verordnungswege bis einschließlich der 7. Klasse konsequent unterbinden",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "3fd3e7a45fe4cb6b"
+    },
+    {
+      "kennung": "M214",
+      "ebene": "bund",
+      "beschreibung": "Verbindliche Vergleichsarbeiten und Lernstandserhebungen einführen, um ein bundesweit vergleichbares Abitur anzustreben.",
+      "zitat": "Wir setzen auf aussagekräftige und verbindliche Vergleichsarbeiten und Lernstandserhebungen. Unser Ziel ist ein bundesweit qualitativ vergleichbares Abitur auf hohem Niveau.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "b3c750fe800b59f2"
+    },
+    {
+      "kennung": "M215",
+      "ebene": "land",
+      "beschreibung": "Multiprofessionelle Teams aus Sonderpädagogik, Schulsozialarbeit und Schulpsychologie als Grundausstattung an Schulen einführen und ausbauen.",
+      "zitat": "Dazu wollen wir schrittweise multiprofessionelle Teams an Kitas, Grund-, Regional-, Gesamt- und Berufsschulen als Grundausstattung einführen und ausbauen – beginnend mit Kitas und Schulen, die besondere Herausforderungen beim Lernen zu meistern haben.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "db1bff1bfcca6f37"
+    },
+    {
+      "kennung": "M216",
+      "ebene": "land",
+      "beschreibung": "Präventionsangebote zu Ernährung und Bewegung flächendeckend im Schulalltag verankern.",
+      "zitat": "Präventionsangebote zu Bewegung, Ernährung und psychischer Gesundheit sollen flächendeckend im Schulalltag verankert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5206
+      ],
+      "pruefsumme": "a2faffef5c59b19a"
+    },
+    {
+      "kennung": "M217",
+      "ebene": "land",
+      "beschreibung": "IT-Beauftragte mit festen Stundenkontingenten ausstatten und von Wartungs- und IT-Aufgaben entlasten.",
+      "zitat": "Wir wollen die Rolle der IT-Beauftragten zu Medienbeauftragten weiterentwickeln und mit festen Stundenkontingenten ausstatten. Sie sollen künftig nicht mehr für Wartungs- und IT-Aufgaben eingesetzt werden, sondern die Schulen ausschließlich bei der digitalen Schulentwicklung beraten.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "4d954d884611cb4f"
+    },
+    {
+      "kennung": "M218",
+      "ebene": "land",
+      "beschreibung": "An allen Schulen Teams aus verschiedenen Berufsgruppen einsetzen, damit Lehrkräfte mehr Zeit für Kernaufgaben haben.",
+      "zitat": "Wir schaffen an allen Schulen Teams aus verschiedenen Professionen, ohne dabei die Zahl der Lehrkräfte zu vermindern. Teamzeiten sind erforderlich und werden berücksichtigt. So haben Lehrkräfte mehr Zeit für ihre pädagogischen Kernaufgaben.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "33d22605fb97defe"
+    },
+    {
+      "kennung": "M219",
+      "ebene": "land",
+      "beschreibung": "Landeserziehungsgeld für U3-Kinder als Alternative zum Kita-Platz.",
+      "zitat": "Zur Stärkung der Wahlfreiheit zwischen Selbst- und Fremdbetreuung für U3-Kinder wollen wir ein Landeserziehungsgeld in Höhe der vergleichbaren Kosten für einen Kita-Platz einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "ce4c951057dc13fd"
+    },
+    {
+      "kennung": "M220",
+      "ebene": "land",
+      "beschreibung": "Schulbauoffensive fortführen, um neue Schulplätze bedarfsgerecht zu schaffen.",
+      "zitat": "Deshalb werden wir die [Land] Schulbauoffensive konsequent fortführen. Sie ist ein Erfolgsmodell, um neue Schulplätze bedarfsgerecht zu schaffen, bestehende Schulen zügig zu sanieren und den Investitionsstau der vergangenen Jahre weiter abzubauen.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "d792bb0761f0df99"
+    },
+    {
+      "kennung": "M221",
+      "ebene": "land",
+      "beschreibung": "Kostenfreies Mittagessen auf die Mittel- und Oberstufe ausweiten.",
+      "zitat": "Wir wollen nicht nur das kostenfreie Schüler*innenticket für alle [Land] Schüler*innen beibehalten, wir wollen außerdem […] das kostenfreie Mittagessen auf die Mittel- und Oberstufe ausweiten.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "e20013b8d6700570"
+    },
+    {
+      "kennung": "M222",
+      "ebene": "bund",
+      "beschreibung": "Kostenloses, gesundes und regional produziertes Mittagessen in Kitas und Schulen",
+      "zitat": "Wir wollen deshalb ein kostenloses, gesundes Mittagessen in Kitas und Schulen. Dabei legen wir Wert auf Qualität: Die Mahlzeiten sollen ausgewogen, frisch und möglichst regional produziert werden.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "74d397f3fb6ee48a"
+    },
+    {
+      "kennung": "M223",
+      "ebene": "land",
+      "beschreibung": "Aufnahme ins Gymnasium bei Note schlechter als 2,5 über einen wiederholbaren Eignungstest.",
+      "zitat": "Dabei streben wir z.B. die Aufnahme in das Gymnasium bei einer Note von schlechter als 2,5 über einen zusätzlichen Eignungstest an, der mehrfach wiederholt werden kann und transparent das Leistungsvermögen des Schülers abbildet.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "eb808529cca9ceed"
+    },
+    {
+      "kennung": "M224",
+      "ebene": "land",
+      "beschreibung": "Ganztagsfinanzierung so gestalten, dass Träger dauerhafte Angebote langfristig planen können.",
+      "zitat": "Zudem soll die Ganztagsfinanzierung auch kulturellen, sozialen und sportlichen Trägern ermöglichen, langfristig sicher planbar dauerhafte Angebote bereit zu stellen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "15217a55ef2ebed4"
+    },
+    {
+      "kennung": "M225",
+      "ebene": "land",
+      "beschreibung": "Außenklassen von Förderschulen an allgemeinen Schulen einrichten.",
+      "zitat": "Nach bayerischem Vorbild möchten wir an allgemeinen Schulen Außenklassen (Partnerklassen) von Förderschulen einrichten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "12232b35cec87498"
+    },
+    {
+      "kennung": "M226",
+      "ebene": "bund",
+      "beschreibung": "Praxiswissen zu Sozialversicherungen, Wirtschaft und Geldanlage in der Schule vermitteln",
+      "zitat": "Diese Ziele wollen wir verwirklichen durch: […] Vermittlung praxisorientierter Kenntnisse in den Bereichen Sozialversicherungen, Wirtschaft und Geldanlage bereits in der Schule,",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "9a68cabbc16fe64a"
+    },
+    {
+      "kennung": "M227",
+      "ebene": "land",
+      "beschreibung": "KI-Anwendungen an Modellschulen erproben, die Lehrkräfte bei Bewertung und Einschätzung von Lernfortschritten unterstützen",
+      "zitat": "Wir werden: KI-Anwendungen an Modellschulen auf allen Stufen des Bildungssystems in [Land] erproben und dabei vor allem die Tools testen, die Schülerinnen und Schüler gezielt und individuell unterstützen sowie Lehrkräften bei der Bewertung von Leistungen, der Einschätzung von Lernfortschritten und der frühzeitigen Erkennung potenzieller Schulabbrüche helfen können",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "5a17c55b6d5bd284"
+    },
+    {
+      "kennung": "M228",
+      "ebene": "land",
+      "beschreibung": "Jugendamt über Schulversäumnisse informieren; RSD-Team Schuldistanz in belasteten Bezirken einrichten.",
+      "zitat": "Um Schuldistanz frühzeitig begegnen zu können, wollen wir verbindlich regeln, dass das Jugendamt über Schulversäumnisanzeigen informiert wird. Dazu wollen wir in den strukturell belasteten Bezirken ein RSD-Team Schuldistanz installieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "8e5a8ae5d3435af5"
+    },
+    {
+      "kennung": "M229",
+      "ebene": "land",
+      "beschreibung": "Unterricht zur ökonomischen Bildung soll Urteilskraft stärken und vor Fehlentscheidungen schützen.",
+      "zitat": "Der Unterricht im Bereich ökonomische Bildung wird die Urteilskraft stärken, vor Fehlentscheidungen schützen und Verantwortungsbewusstsein fördern.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "bcde7ebde9bfe420"
+    },
+    {
+      "kennung": "M230",
+      "ebene": "bund",
+      "beschreibung": "Handys und Tablets bis zum Ende der Grundschule aus den Klassenzimmern verbannen",
+      "zitat": "Handys und Tablets wollen wir mindestens bis zum Ende der Grundschule aus den Klassenzimmern verbannen und auch danach möglichst wenig im Unterricht einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "e2d6ac12abcb2a5a"
+    },
+    {
+      "kennung": "M231",
+      "ebene": "land",
+      "beschreibung": "Einführung eines fairen Arbeitszeitmodells für Lehrkräfte, das deren Belastung anerkennt.",
+      "zitat": "Wir erkennen die Belastung der Lehrkräfte durch Unterricht, Vor- und Nachbereitung sowie Arbeit mit den Eltern und Behörden an und setzen uns für die Einführung eines fairen Arbeitszeitmodells ein.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "601eae19e8b37f00"
+    },
+    {
+      "kennung": "M232",
+      "ebene": "land",
+      "beschreibung": "Schulweg-Beförderung zu Früh- und Spätmodul der eFöB gesetzlich als Rechtsanspruch verankern.",
+      "zitat": "Die Beförderung von Schüler*innen, die aufgrund einer Behinderung nicht in der Lage sind, ihre Schule selbstständig zu erreichen, muss sichergestellt werden. Das schließt die Fahrt zum Früh- und Spätmodul der eFöB sowie zu außerunterrichtlichen Aktivitäten (z. B. Praktika, Ausflüge) und Ferienschulen mit ein. Dafür wollen wir einen Rechtsanspruch gesetzlich verankern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "69eba8f5c5dd7cc0"
+    },
+    {
+      "kennung": "M233",
+      "ebene": "land",
+      "beschreibung": "Gymnasien sollen die Möglichkeit erhalten, zu G9 (Abitur nach 13 Jahren) zurückzukehren.",
+      "zitat": "Wir werden den Gymnasien die Möglichkeit eröffnen, zu G9 (Abitur nach 13 Jahren) zurückzukehren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "be882d406aa1a6cc"
+    },
+    {
+      "kennung": "M234",
+      "ebene": "land",
+      "beschreibung": "Lesen, Schreiben, Rechnen bleiben der Kern des Unterrichts; Zukunftskompetenzen ergänzen ihn",
+      "zitat": "Wir werden: […] fachliche Exzellenz und Zukunftskompetenzen verbinden. Lesen, Schreiben, Rechnen und naturwissenschaftliche Grundlagen bleiben der Kern; Kommunikation, Kollaboration, Kreativität und kritisches Denken ergänzen ihn verbindlich im Unterricht.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "f0f5aa29edfe71f8"
+    },
+    {
+      "kennung": "M235",
+      "ebene": "land",
+      "beschreibung": "Gemeinschaftsschulen berlinweit verdoppeln, um mehr Plätze für gemeinsames Lernen zu schaffen.",
+      "zitat": "Wir stärken die Gemeinschaftsschulen als Orte gemeinsamen Lernens und verdoppeln ihre Zahl berlinweit",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "13e9ee87fd1f98f2"
+    },
+    {
+      "kennung": "M236",
+      "ebene": "bund",
+      "beschreibung": "Nationale Finanzbildungsstrategie mit bundesweitem Pflichtfach an allgemeinbildenden Schulen.",
+      "zitat": "Wir wollen eine nationale Finanzbildungsstrategie, um die finanzielle Bildung in der Breite der Gesellschaft zu verbessern, beispielsweise durch ein bundesweites Pflichtfach an allgemeinbildenden Schulen.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "2b19d725a9bfbe68"
+    },
+    {
+      "kennung": "M237",
+      "ebene": "land",
+      "beschreibung": "Preisdeckel für Mensen: mindestens ein Tagesangebot bis 2,5 Euro (Hochschulmensen)",
+      "zitat": "Einen Mensa-Preis-Deckel, um die Essenspreise für Studierende zu stabilisieren. Das bedeutet konkret: Es braucht mindestens ein kostengünstiges Tagesangebot (max. 2,5 Euro).",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "c0eb66cc5b242190"
+    },
+    {
+      "kennung": "M238",
+      "ebene": "land",
+      "beschreibung": "Gebundene Ganztagsschulen für Schulen in Gebieten mit besonderen Herausforderungen ermöglichen.",
+      "zitat": "Wir wollen erreichen, dass Schulen in Gebieten mit besonderen Herausforderungen prioritär die Möglichkeit erhalten, sich zu „Gebundenen Ganztagsschulen“ entwickeln zu wollen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "020d40710b1d7c9d"
+    },
+    {
+      "kennung": "M239",
+      "ebene": "bund",
+      "beschreibung": "Disziplinarrechte von Lehrkräften und Schulen stärken",
+      "zitat": "Disziplinarrechte der Lehrer und Schulen stärken Um den Auftrag der Schule gerecht zu werden, bedarf es einer Stärkung der rechtlichen Sicherheit und der Disziplinarrechte.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "623706a595680fb5"
+    },
+    {
+      "kennung": "M240",
+      "ebene": "land",
+      "beschreibung": "Der Rechtsanspruch auf Ganztagsbetreuung soll bedarfsgerecht umgesetzt werden.",
+      "zitat": "Den Rechtsanspruch auf Ganztagsbetreuung setzen wir bedarfsgerecht um, die Wahlfreiheit der Eltern werden wir erhalten.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "1202faa007a370ab"
+    },
+    {
+      "kennung": "M241",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Betreuung an Grundschulen um mindestens eine Stunde bis 14:30 Uhr verlängern, auch ohne Hortvertrag.",
+      "zitat": "Wir verlängern die Zeiten der verlässlichen Betreuung auch für Kinder ohne Hortvertrag in der Grundschule um mindestens eine Stunde auf 14:30 Uhr.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "4c2f4e0d3a096f5b"
+    },
+    {
+      "kennung": "M242",
+      "ebene": "land",
+      "beschreibung": "Arbeitszeit von Lehrkräften zum Schutz vor Überlastung erfassen und durch eine Tätigkeitsbeschreibung festlegen.",
+      "zitat": "Die Arbeit von Lehrerinnen und Lehrern soll zum Schutz vor Überlastung zeitlich erfasst und durch eine Tätigkeitsbeschreibung klar festgelegt werden.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "d7ead39b1f058bcb"
+    },
+    {
+      "kennung": "M243",
+      "ebene": "land",
+      "beschreibung": "Kulturelle Bildungsangebote stärker mit der Ganztagsschule verzahnen.",
+      "zitat": "Dabei werden wir noch stärker kulturelle Bildungsangebote mit der Ganztagsschule verzahnen und zugleich die außerschulischen Lernorte stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "25b48b3dd2eda8dc"
+    },
+    {
+      "kennung": "M244",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Sicherung der Grundkompetenzen Lesen, Schreiben und Rechnen als Mindeststandard.",
+      "zitat": "Verbindliche Sicherung der Grundkompetenzen Lesen, Schreiben und Rechnen als Mindeststandard für alle Schüler.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5205
+      ],
+      "pruefsumme": "8960ea4db97852bb"
+    },
+    {
+      "kennung": "M245",
+      "ebene": "land",
+      "beschreibung": "Schulen dürfen befristet Vertretungs- und Unterstützungskräfte einstellen, um Lehrkräfte zu entlasten.",
+      "zitat": "Handlungsspielräume der Schulen vergrößern: Neben flexiblen Schulbudgets sollen Schulen die Möglichkeit erhalten, befristet Vertretungspersonal und weitere Unterstützungskräfte einzustellen. Mit dem Ziel, Lehrkräfte von Aufgaben zu entlasten und mehr Zeit für den Unterricht zu schaffen, bauen wir Unterstützungssysteme für Unterricht und Verwaltung weiter aus.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "1c8e0850b462dc33"
+    },
+    {
+      "kennung": "M246",
+      "ebene": "land",
+      "beschreibung": "Landesprogramm Schulsozialarbeit: an jeder Schule mindestens eine Stelle, auch an neuen Schulen.",
+      "zitat": "Im Rahmen des Landesprogramms sollte inzwischen jede Schule, einschließlich der Oberstufenzentren, über mindestens eine Stelle für Schulsozialarbeit verfügen. Diese Basisausstattung wollen wir endlich flächendeckend umsetzen, auch bei neu gegründeten Schulen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "4fc9deffa01e850c"
+    },
+    {
+      "kennung": "M247",
+      "ebene": "land",
+      "beschreibung": "Gebührenfreie eFöB (Hort) auf die Jahrgangsstufe vier ausweiten.",
+      "zitat": "Wir wollen nicht nur das kostenfreie Schüler*innenticket für alle [Land] Schüler*innen beibehalten, wir wollen außerdem den gebührenfreien eFöB (ergänzende Förderung und Betreuung, früher: Hort) auf die Jahrgangsstufe vier […] ausweiten.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "b2b84f05315d7939"
+    },
+    {
+      "kennung": "M248",
+      "ebene": "bund",
+      "beschreibung": "Kooperationsverbot zwischen Bund und Ländern in der Bildung aufheben, Gemeinschaftsaufgabe Bildung",
+      "zitat": "Das Kooperationsverbot zwischen Bund und Ländern in der Bildung muss vollständig aufgehoben und stattdessen eine umfassende Gemeinschaftsaufgabe Bildung im Grundgesetz verankert werden.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "68c6e1961c4b56a7"
+    },
+    {
+      "kennung": "M249",
+      "ebene": "land",
+      "beschreibung": "Zentrales IT-System für alle [Land] Schulen, das den Verwaltungsaufwand der Schulen verringern soll",
+      "zitat": "Zur Entlastung der Schulen und für mehr Transparenz soll ein zentrales IT-System für alle [Land] Schulen geschaffen werden, das den Verwaltungsaufwand verringert und die Kommunikation zwischen Lehrkräften, Eltern und Schulverwaltung erleichtert.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "d0776d267e995b5c"
+    },
+    {
+      "kennung": "M250",
+      "ebene": "land",
+      "beschreibung": "Hochbegabte sollen stärker unterstützt werden; dafür sollen die Haushaltsmittel deutlich steigen.",
+      "zitat": "Hochbegabten sind besonders zu unterstützen; dafür werden wir die veranschlagten Haushaltsmittel deutlich aufstocken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "b84d146090b90684"
+    },
+    {
+      "kennung": "M251",
+      "ebene": "bund",
+      "beschreibung": "Kostenloses, gutes Mittagessen in allen Kitas und Schulen",
+      "zitat": "Gesundes Essen: Kostenloses, gutes Mittagessen in allen Kitas und Schulen",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "a4804e9857a68f71"
+    },
+    {
+      "kennung": "M252",
+      "ebene": "land",
+      "beschreibung": "Dauerhaft mindestens eine Schulsozialarbeiterstelle je Schule, landesweiter Personalschlüssel",
+      "zitat": "Jede Schule muss dauerhaft mindestens eine Schulsozialarbeiterstelle haben, Förderschulen benötigen angepasste Schlüssel.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "fac3ebd31f75b4bb"
+    },
+    {
+      "kennung": "M253",
+      "ebene": "land",
+      "beschreibung": "Sportangebote in der Ganztagsbetreuung erleichtern und die Kooperation Schule-Verein ausbauen",
+      "zitat": "Wir werden: Kooperation Schule-Verein ausbauen und Sportangebote in der Ganztagsbetreuung erleichtern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "080a53bbf754890b"
+    },
+    {
+      "kennung": "M254",
+      "ebene": "land",
+      "beschreibung": "Bildungsfrieden verhandeln, unter anderem für durchgängige Bildungsbiografien (Grenzfall)",
+      "zitat": "Einen Bildungsfrieden verhandeln, damit insbesondere durchgängige Bildungsbiografien, sichere Schulstandorte, gute Arbeitsbedingungen und zuverlässige Unterrichtsversorgung sichergestellt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "061c7416945ae040"
+    },
+    {
+      "kennung": "M255",
+      "ebene": "land",
+      "beschreibung": "Mehr Schulpsycholog*innen und Schulsozialarbeiter*innen für Kinder und Jugendliche schaffen.",
+      "zitat": "Speziell für Kinder und Jugendliche wollen wir […] unter anderem durch mehr Schulpsycholog*innen und -sozialarbeiter*innen",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "a307872a0ce104a5"
+    },
+    {
+      "kennung": "M256",
+      "ebene": "land",
+      "beschreibung": "Mehr Stundenanteile für mittelbare pädagogische Arbeit im Ganztag als an anderen Schulen.",
+      "zitat": "Im Ganztagsbereich wollen wir umfangreichere Stundenanteile für mittelbare pädagogische Arbeit vorsehen als an anderen Schulen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "736d38cda7e92312"
+    },
+    {
+      "kennung": "M257",
+      "ebene": "land",
+      "beschreibung": "Schulbetrieb entbürokratisieren, damit Lehrkräfte sich auf den Unterricht konzentrieren können.",
+      "zitat": "Abgesehen von der Entlastung der Schule von sozialpolitischen Aufgaben, der Beendigung der Inklusion und der Bildung von Sonderklassen für Flüchtlingskinder werden wir den Schulbetrieb entbürokratisieren, sodass die Lehrer sich wieder ausschließlich ihrer eigentlichen Aufgabe, dem Unterricht, widmen können.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "e899c3c63c1dc41b"
+    },
+    {
+      "kennung": "M258",
+      "ebene": "land",
+      "beschreibung": "Umwandlung von Sekundarschulen und Neugründung von Gemeinschaftsschulen fördern",
+      "zitat": "Die Umwandlung von Sekundarschulen zu Gemeinschaftsschulen sowie die Neugründung von Gemeinschaftsschulen wollen wir fördern.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "5594e488e58c8f2f"
+    },
+    {
+      "kennung": "M259",
+      "ebene": "land",
+      "beschreibung": "Abschaffung der Förderschulen mit Schwerpunkt Lernen, gemeinsamer Unterricht an Regelschulen",
+      "zitat": "Beginnen wollen wir mit der vollständigen Abschaffung der Förderschulen mit dem Schwerpunkt Lernen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "1cf68b59c1b946b4"
+    },
+    {
+      "kennung": "M260",
+      "ebene": "land",
+      "beschreibung": "Lehrpläne überprüfen, Inhalte mit geringer Praxisrelevanz reduzieren und Finanzbildung sowie Wirtschaft stärker verankern.",
+      "zitat": "Veraltete Lehrpläne entschlacken: Wir überprüfen und überarbeiten die bestehenden Lehrpläne aller Schulformen systematisch mit dem Ziel, Inhalte mit geringer Praxis- und Zukunftsrelevanz zu reduzieren und moderne Schlüsselkompetenzen zu stärken. Der Fokus liegt auf einer stärkeren Ausrichtung an Berufs- und Lebenswirklichkeit, insbesondere in den Bereichen Finanzbildung, Politik, Wirtschaft, Berufsorientierung, Digitalisierung, Technikverständnis und Alltagskompetenzen.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "d7f36b5625f259ee"
+    },
+    {
+      "kennung": "M261",
+      "ebene": "land",
+      "beschreibung": "Schullandheime und Ferienangebote dauerhaft sichern, Teilnahme unabhängig vom Einkommen.",
+      "zitat": "Wir wollen: […] Schullandheime und Ferien als feste Säule sichern – Teilnahme unabhängig vom Geldbeutel.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "6d08b8f1d0c35ec8"
+    },
+    {
+      "kennung": "M262",
+      "ebene": "land",
+      "beschreibung": "Bewegungszeiten und zusätzliche Sportangebote im Ganztag schrittweise einführen.",
+      "zitat": "Dazu führen wir schrittweise zunächst tägliche Bewegungszeiten und zusätzliche Sportangebote im Ganztag ein",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5207
+      ],
+      "pruefsumme": "9f9c2369458602f8"
+    },
+    {
+      "kennung": "M263",
+      "ebene": "bund",
+      "beschreibung": "Grundschule auf Lesen, Schreiben und Rechnen ausrichten, Schreiben nach Gehör abschaffen",
+      "zitat": "Die Grundschule muss wieder die Kernkompetenzen Lesen, Schreiben und Rechnen in den Mittelpunkt stellen. Das „Schreiben nach Gehör“ war dabei kontraproduktiv und muss vollständig verschwinden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "68c7e79ba4d7a1d5"
+    },
+    {
+      "kennung": "M264",
+      "ebene": "land",
+      "beschreibung": "Smartphones und Tablets aus den Klassenzimmern der Grundschulen verbannen.",
+      "zitat": "Handys und Tablets wollen wir aus den Klassenzimmern der Grundschulen verbannen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "48f11f8682aa570b"
+    },
+    {
+      "kennung": "M265",
+      "ebene": "land",
+      "beschreibung": "Schulverwaltung digitalisieren: Anmeldungen, Übergänge, Zeugnisse und Klassenbücher vollständig digital organisieren.",
+      "zitat": "Auch operative Prozesse wollen wir konsequent digitalisieren und vereinfachen. Schulanmeldungen, Übergangsverfahren, Zeugnisse, Klassenbücher oder Schulversäumnisanzeigen wollen wir vollständig digital, nutzerfreundlich und effizient organisieren.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "812c3dcac31464f2"
+    },
+    {
+      "kennung": "M266",
+      "ebene": "land",
+      "beschreibung": "Schulausschluss bei ernstlicher Gefahr für andere Schüler ermöglichen; Meldeverfahren bei Gewalt gegen Lehrkräfte.",
+      "zitat": "Ausschluss von der Schule muss möglich werden, wenn eine ernstliche Gefahr für die anderen Schüler vorliegt.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "b69cf44c68b1c389"
+    },
+    {
+      "kennung": "M267",
+      "ebene": "land",
+      "beschreibung": "Altersermäßigung für alle Lehrkräfte ab 60 wieder einführen, Zusatzbelastungen begrenzen, Teilzeit erleichtern.",
+      "zitat": "Deshalb wollen wir: […] die Altersermäßigungen für alle Lehrkräfte wieder ab dem 60. Lebensjahr gewähren, Lehrkräfte vor Zusatzbelastungen schützen, Teilzeitarbeit erleichtern und den Gesundheits- und Arbeitsschutz verbessern",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "14f55a3baab1eec8"
+    },
+    {
+      "kennung": "M268",
+      "ebene": "land",
+      "beschreibung": "Keine pauschale Klassenverkleinerung, sondern Ressourcen gezielt in Brennpunktschulen und Eingangsklassen",
+      "zitat": "Wir werden: […] keine pauschale Verkleinerung aller Klassen vorgeben, sondern Ressourcen dort konzentrieren, wo sie den größten pädagogischen Nutzen entfalten: in Brennpunktschulen, Eingangsklassen, Sprachlernphasen und bei besonderem Unterstützungsbedarf.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "d20c9ecc5c79503f"
+    },
+    {
+      "kennung": "M269",
+      "ebene": "land",
+      "beschreibung": "Digitalisierung der Schulverwaltung vorantreiben.",
+      "zitat": "Die Digitalisierung in der Schulverwaltung werden wir indes vorantreiben.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "d096fbab780b77b4"
+    },
+    {
+      "kennung": "M270",
+      "ebene": "land",
+      "beschreibung": "Unterrichtsverpflichtung der Lehrkräfte um ein bis zwei Stunden absenken",
+      "zitat": "Eine Absenkung der Unterrichtsverpflichtung um ein bis zwei Stunden würde Lehrkräfte und Referendare spürbar entlasten und den zahlreichen Zusatzaufgaben Rechnung tragen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "79b8bcb8c0651fc7"
+    },
+    {
+      "kennung": "M271",
+      "ebene": "land",
+      "beschreibung": "Bei Bedarf einen privaten Wachdienst auf Schulhöfen einrichten, dem Schulleiter unterstellt.",
+      "zitat": "Deshalb braucht es einen dem Schulleiter unterstehenden privaten Wachdienst, der auf dem Schulhof für Recht und Ordnung sorgt und potenzielle Gewalttäter in ihre Schranken weist. Wir werden bei Bedarf einen solchen Wachdienst einrichten.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "d49e2514acecdbbb"
+    },
+    {
+      "kennung": "M272",
+      "ebene": "land",
+      "beschreibung": "Förderschulen sollen als eigenständiges Bildungsangebot erhalten bleiben.",
+      "zitat": "Wir erhalten die Förderschule als eigenständiges Bildungsangebot und zentralen Bestandteil einer inklusiven Bildungslandschaft und stärken damit die Wahlfreiheit der Eltern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "a29a3078e9d71c8a"
+    },
+    {
+      "kennung": "M273",
+      "ebene": "land",
+      "beschreibung": "300-Millionen-Euro-Bildungspaket für Personal und individuelle Förderung (Grenzfall: allgemein)",
+      "zitat": "Ein 300-Millionen-Euro-Bildungspaket auf den Weg bringen, um Personal und individuelle Förderung zu stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202,
+        5203
+      ],
+      "pruefsumme": "2cad73aabb2224c4"
+    },
+    {
+      "kennung": "M274",
+      "ebene": "land",
+      "beschreibung": "Neue Regionalschule in Gingst auf Rügen, die mehr Schulplätze bringen soll.",
+      "zitat": "Gingst bekommt eine neue Regionalschule, die den Kindern auf Rügen mehr Platz und neue Möglichkeiten bietet.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "54339fbf9c2c040e"
+    },
+    {
+      "kennung": "M275",
+      "ebene": "land",
+      "beschreibung": "Kleinere Klassen perspektivisch einführen, geregelt per Tarifvertrag oder Schulgesetz.",
+      "zitat": "Stattdessen müssen der tatsächliche Personalbedarf klar benannt, die Ausbildungskapazitäten erhöht und das vorhandene Personal nachhaltig entlastet werden, perspektivisch auch durch kleinere Klassen. Dieses Ziel und den Weg dahin wollen wir tarifvertraglich oder schulgesetzlich regeln.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "a8eeec64b97bb12c"
+    },
+    {
+      "kennung": "M276",
+      "ebene": "land",
+      "beschreibung": "Flächendeckende Schulsozialarbeit mit mindestens einer qualifizierten Fachkraft an jeder Schule.",
+      "zitat": "Flächendeckender Ausbau der Schulsozialarbeit mit mindestens einer qualifizierten Fachkraft an jeder Schule.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "c410c543e4783c66"
+    },
+    {
+      "kennung": "M277",
+      "ebene": "land",
+      "beschreibung": "Im Hort soll der Betreuungsschlüssel auf 1:17 verbessert werden.",
+      "zitat": "Wir werden daher […] die deutliche Verbesserung der Betreuungsquote auf 1:4 in der Krippe, 1:10 im Kindergarten und 1:17 im Hort durchsetzen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "8903f49b0b3a8462"
+    },
+    {
+      "kennung": "M278",
+      "ebene": "land",
+      "beschreibung": "Lehrkräfte durch geringere Unterrichtsverpflichtung über ein Lebensarbeitszeitkonto und realistische Arbeitszeiterfassung entlasten.",
+      "zitat": "Verbesserung der Rahmenbedingungen für die Lehrkräfte bspw. durch eine Reduzierung der Unterrichtsverpflichtung über ein Lebensarbeitszeitkonto, realistische Erfassung der tatsächlichen Arbeitszeit […]",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "13c0b9b637247b73"
+    },
+    {
+      "kennung": "M279",
+      "ebene": "land",
+      "beschreibung": "Ausbau inklusiver Schwerpunktschulen und Umbau der sonderpädagogischen Förderzentren über einen 10-Jahres-Plan.",
+      "zitat": "Dazu gehört auch der Ausbau inklusiver Schwerpunktschulen. Die Zahl der sonderpädagogischen Förderzentren wird nicht erweitert, vielmehr erfahren sie eine systematische Transformation zugunsten inklusiver Lösungen. Dafür erarbeiten wir einen verbindlichen 10-Jahres-Plan.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "840b0be3ba04df10"
+    },
+    {
+      "kennung": "M280",
+      "ebene": "bund",
+      "beschreibung": "Verpflegung in Kitas und Schulen mit einem Programm zur Ernährungsbildung verbinden",
+      "zitat": "Die Verpflegung in Kitas und Schulen wollen wir mit einem verstetigten Programm zur Ernährungsbildung verbinden, welches alle Altersgruppen erreicht und an diese angepasst ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5206
+      ],
+      "pruefsumme": "59a06e79fa3fcb28"
+    },
+    {
+      "kennung": "M281",
+      "ebene": "bund",
+      "beschreibung": "Rechtsanspruch auf Ganztagsbetreuung für Grundschulkinder zuverlässig einlösen und die Qualität des Angebots sichern.",
+      "zitat": "Der ab 2026 schrittweise geltende Rechtsanspruch auf Ganztagsbetreuung für Grundschulkinder […] Dort, wo wir in politischer Verantwortung sind, werden wir ihn zuverlässig einlösen und für eine gute Qualität des Angebots Sorge tragen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "ae948c9bfdb622a5"
+    },
+    {
+      "kennung": "M282",
+      "ebene": "land",
+      "beschreibung": "Mehr Ganztagsschulen, bessere Betreuungsschlüssel und kleinere Klassen und Gruppen",
+      "zitat": "Wir brauchen mehr Ganztagsschulen, bessere Betreuungsschlüssel, kleinere Klassen und Gruppen, mehr Sport-, Kultur- und Freizeitangebote sowie ausreichend Schulpsychologen, Schulsozialarbeiter und Vertrauenslehrkräfte.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "b9d7216b36f82b61"
+    },
+    {
+      "kennung": "M283",
+      "ebene": "land",
+      "beschreibung": "Mehr Personal und bessere bauliche und technische Ausstattung für Inklusion an Schulen.",
+      "zitat": "Um bestmögliche Wege zum Bildungserfolg zu ermöglichen, werden wir: […] bessere Rahmenbedingungen für Inklusion durch mehr Personal sowie eine angemessene bauliche und technische Ausstattung schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "7ba97c4398dfb1d2"
+    },
+    {
+      "kennung": "M284",
+      "ebene": "bund",
+      "beschreibung": "Einheitliche bundesweite Abschlussprüfungen (Deutschland-Abitur) für vergleichbare Schulabschlüsse.",
+      "zitat": "Durch einheitliche Abschlussprüfungen (Deutschland-Abitur) stellen wir die bundesweite Vergleichbarkeit von Schulabschlüssen sicher.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "ccf2edfab6ba333d"
+    },
+    {
+      "kennung": "M285",
+      "ebene": "land",
+      "beschreibung": "Multiprofessionelle Zusammenarbeit im Lehramtsstudium stärken, mit Modulen aus Sozialer Arbeit, Sonderpädagogik und Psychologie",
+      "zitat": "Wir werden: […] im Lehramtsstudium die multiprofessionelle Zusammenarbeit stärken. Dazu sollen Module der Studiengänge Soziale Arbeit, Sonderpädagogik, Erziehungswissenschaften und Psychologie angeboten werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "91c42f5d1a8791e7"
+    },
+    {
+      "kennung": "M286",
+      "ebene": "land",
+      "beschreibung": "Ernährungsbildung an Schulen mit Lehrküchen und Schulgärten stärken.",
+      "zitat": "Food-Campus und Food-Schools mit Lehrküchen und Schulgärten […] sollen in allen Bezirken entstehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5206
+      ],
+      "pruefsumme": "d2818fa486c4fb5c"
+    },
+    {
+      "kennung": "M287",
+      "ebene": "land",
+      "beschreibung": "Kostenfreie, gesunde Verpflegung in Kitas und Schulen sichern",
+      "zitat": "Kostenfreie, gesunde Verpflegung in Kitas und Schulen sichern",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "d53bdf86301af6ae"
+    },
+    {
+      "kennung": "M288",
+      "ebene": "land",
+      "beschreibung": "Gemeinsames Lernen (Inklusion) wird durch zusätzliche Lehrerstunden, Förderpädagogik, Assistenz und Beratung gestärkt.",
+      "zitat": "Gemeinsames Lernen wird durch zusätzliche Lehrerstunden, Förderpädagogik, Assistenz und Beratung gestärkt.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "9533c8736da071f1"
+    },
+    {
+      "kennung": "M289",
+      "ebene": "land",
+      "beschreibung": "Sport-, Musik- und Kulturangebote im Ganztag mit Kooperationspartnern und Mitteln absichern",
+      "zitat": "Wir stärken zudem unterrichtsergänzende Angebote an Schulen und bauen gezielt Kooperationen mit Vereinen, Kultureinrichtungen und außerschulischen Trägern aus. Gerade im Ganztagsbereich sollen Sport-, Musik- und Kulturangebote fester Bestandteil des Schulalltags werden. Dafür sind entsprechende Mittel bereitzustellen, damit Schulen solche Kooperationen verlässlich planen und umsetzen können.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "666a22af2e653df0"
+    },
+    {
+      "kennung": "M290",
+      "ebene": "bund",
+      "beschreibung": "Förderschulen erhalten und wieder zum Regelfall für Schüler mit sonderpädagogischem Förderbedarf machen",
+      "zitat": "[Partei] setzt sich deshalb für den Erhalt der Förderschulen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "590c88c6a9d5a912"
+    },
+    {
+      "kennung": "M291",
+      "ebene": "land",
+      "beschreibung": "Flex-Ganztag an Grundschulen bis einschließlich Klasse 6 ausbauen.",
+      "zitat": "Wir verzahnen Unterricht und außerunterrichtliche Angebote enger und bauen dafür den Flex-Ganztag an Grundschulen bis einschließlich Klasse 6 aus.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "b1ecdaa18f90975e"
+    },
+    {
+      "kennung": "M292",
+      "ebene": "land",
+      "beschreibung": "Ein kostenloses, gesundes und warmes Mittagessen für alle Kinder in Kita und Schule wird im Landtag angestrebt.",
+      "zitat": "[Partei] [Land] setzt sich im Landtag für ein kostenloses, gesundes und warmes Mittagessen für alle Kinder und Jugendliche in KiTa und Schule ein.",
+      "ursachen_ids": [
+        5206
+      ],
+      "pruefsumme": "2c5d56879d086568"
+    },
+    {
+      "kennung": "M293",
+      "ebene": "land",
+      "beschreibung": "Inklusionspflicht an allgemeinen Schulen an Bedingungen knüpfen.",
+      "zitat": "Allgemeine Schulen sind nur dann zur Inklusion zu verpflichten, wenn begründete Aussicht besteht, dass der Schüler das Bildungsziel der betreffenden Schulform erreichen kann und die Klasse durch den Schüler nicht über Gebühr beeinträchtigt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "0805846512eb7213"
+    },
+    {
+      "kennung": "M294",
+      "ebene": "bund",
+      "beschreibung": "Schulpsychologie und Schulsozialarbeit an jeder Schule verfügbar machen",
+      "zitat": "Schulpsycholog*innen und Sozialarbeiter*innen müssen flächendeckend und dauerhaft an jeder Schule verfügbar sein.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "72122dd5a9b0eb7c"
+    },
+    {
+      "kennung": "M295",
+      "ebene": "land",
+      "beschreibung": "30 % der Schulplätze nicht mehr per Losverfahren vergeben.",
+      "zitat": "Die Vergabe von 30 % der Schulplätze über das Losverfahren werden wir abschaffen.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "5e50490e98414150"
+    },
+    {
+      "kennung": "M296",
+      "ebene": "land",
+      "beschreibung": "Wirtschaftliche Themen stärker in geeignete Fächer integrieren und die ökonomische Bildung stärken.",
+      "zitat": "Wir wollen die ökonomische Bildung stärken und wirtschaftliche Themen stärker in geeignete Fächer integrieren.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "63edbe8490c5c11b"
+    },
+    {
+      "kennung": "M297",
+      "ebene": "land",
+      "beschreibung": "Obergrenze für die Klassengröße im Schulgesetz verankern.",
+      "zitat": "Die maximale Klassengröße muss ins Schulgesetz aufgenommen werden.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "0bfff999d2f31ae3"
+    },
+    {
+      "kennung": "M298",
+      "ebene": "land",
+      "beschreibung": "Schulen die Freiheit geben, eigene Regeln zur Smartphone-Nutzung vor Ort zu treffen",
+      "zitat": "Schulen weiterhin die Freiheit einräumen, eigenverantwortlich und flexibel Regelungen zur Smartphone-Nutzung zu treffen, die sowohl pädagogische, personelle als auch organisatorische Gesichtspunkte vor Ort berücksichtigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "86847920a894653c"
+    },
+    {
+      "kennung": "M299",
+      "ebene": "land",
+      "beschreibung": "Multiprofessionelle Ausstattung der Schulen (Sozialarbeit, Unterrichtshilfen, Schulpsychologie, Verwaltung und IT) stärken, um Lehrkräfte zu entlasten.",
+      "zitat": "Deshalb werden wir die multiprofessionelle Ausstattung der Schulen nach dem Prinzip „100 Prozent plus X“ stärken. Schulsozialarbeit, Erzieherinnen und Erzieher, pädagogische Unterrichtshilfen, Schulpsychologie, Verwaltungs- und IT-Unterstützung sowie weitere Fachkräfte ergänzen die Arbeit der Lehrkräfte und entlasten Schulen spürbar im Alltag.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "5e34868adfdc2d43"
+    },
+    {
+      "kennung": "M300",
+      "ebene": "bund",
+      "beschreibung": "Einheitliche bundesweite Qualitätsstandards für Bildung von der Kita bis zum Schulabschluss schaffen.",
+      "zitat": "Wir wollen unter Wahrung der bestehenden Finanzierungsverantwortung für Bildung einheitliche bundesweite Qualitätsstandards für Bildung von Kindern ab der Kita bis zum Schulabschluss schaffen.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "6c300458c66df15b"
+    },
+    {
+      "kennung": "M301",
+      "ebene": "land",
+      "beschreibung": "Mittagessen als Grundausstattung für Kinder unbürokratisch sichern.",
+      "zitat": "Wir wollen: Grundausstattung zur Regel machen – Mittagessen, Beiträge, Fahrten, Materialien unbürokratisch sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5206
+      ],
+      "pruefsumme": "5db5bab408a3d633"
+    },
+    {
+      "kennung": "M302",
+      "ebene": "land",
+      "beschreibung": "Einzugszwang nach Postleitzahlen für alle Schulformen aufheben.",
+      "zitat": "Der bestehende Einzugszwang nach Postleitzahlen ist für alle Schulformen aufzuheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "04b04b32db19e778"
+    },
+    {
+      "kennung": "M303",
+      "ebene": "land",
+      "beschreibung": "Mehr Plätze in Schulersatzprojekten schaffen.",
+      "zitat": "Plätze in Schulersatzprojekten stehen oft nicht oder erst nach langer Wartezeit zur Verfügung. Daher wollen wir mehr entsprechende Plätze schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "4eeb38c942ed56fa"
+    },
+    {
+      "kennung": "M304",
+      "ebene": "land",
+      "beschreibung": "Digitale Unterrichtsinstrumente sollen für eine individuellere Förderung eingesetzt werden.",
+      "zitat": "Für eine individuellere Förderung der Schülerinnen und Schüler setzen wir auch digitale Unterrichtsinstrumente ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "ee98f56743b6fa74"
+    },
+    {
+      "kennung": "M305",
+      "ebene": "land",
+      "beschreibung": "Landeskonzept schulische Inklusion auf den Weg bringen, für einen wohnortnahen inklusiven Schulbesuch.",
+      "zitat": "Stattdessen werden wir ein Landeskonzept schulische Inklusion auf den Weg bringen, das über die aktuelle Legislaturperiode hinausweist und darlegt, wie mittelfristig verlässlich der wohnortnahe inklusive Schulbesuch aller Kinder gewährleistet werden kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "2b6f4d703252e49f"
+    },
+    {
+      "kennung": "M306",
+      "ebene": "land",
+      "beschreibung": "Im Hort die Gruppengröße verkleinern: ab 1. August 2027 von 22 auf 21 Kinder je Fachkraft.",
+      "zitat": "In der Krippe verkleinern wir die Gruppengröße zum 1. Januar 2027 von 6 auf 5 Kinder je Fachkraft und im Hort zum 1. August 2027 von 22 auf 21 Kinder je Fachkraft.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "2c46750c24910629"
+    },
+    {
+      "kennung": "M307",
+      "ebene": "land",
+      "beschreibung": "36 inklusive Schwerpunktschulen realisieren, Schwerpunkt auf Plätzen für Geistige Entwicklung und Autismus.",
+      "zitat": "Kurzfristig wollen wir die inklusiven Schwerpunktschulen als Brückenlösung deutlich ausbauen und die geplanten 36 inklusiven Schwerpunktschulen realisieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "24d6ee1d144b17b2"
+    },
+    {
+      "kennung": "M308",
+      "ebene": "bund",
+      "beschreibung": "Lehrkräfte durch Unterstützungsteams (Sozialarbeit, Schulpsychologie, IT-Management) von fachfremden Aufgaben entlasten",
+      "zitat": "Dazu müssen Lehrkräfte durch Unterstützungsteams (Sozialarbeit, Schulpsychologen, IT-Management) von fachfremden Aufgaben entlastet werden.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "6ee130f6fb54cff4"
+    },
+    {
+      "kennung": "M309",
+      "ebene": "land",
+      "beschreibung": "Rechtsanspruch auf Ganztagsbetreuung für Grundschulkinder ab 2026 umsetzen; Ganztag, Hort und Grundschule besser vernetzen.",
+      "zitat": "Den Rechtsanspruch auf Ganztagsbetreuung ab 2026 umsetzen: Wir gestalten den Übergang zwischen Kita und Grundschule kindgerecht. Dafür vernetzen wir Ganztagsangebote, Horte und Grundschulen besser miteinander und entwickeln Konzepte für rhythmisierten Ganztag.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "570e96184a4ee17a"
+    },
+    {
+      "kennung": "M310",
+      "ebene": "land",
+      "beschreibung": "Wechsel zwischen den Schulformen zu jedem neuen Schuljahr ermöglichen.",
+      "zitat": "Ein Wechsel zwischen den Schulformen soll zu jedem neuen Schuljahr möglich sein.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "a00db004f15e583f"
+    },
+    {
+      "kennung": "M311",
+      "ebene": "land",
+      "beschreibung": "Wirtschaft in die Rahmenlehrpläne aller Schulstufen aufnehmen.",
+      "zitat": "Wir wollen Datenkunde und Wirtschaft in die Rahmenlehrpläne über alle Schulstufen hinweg aufnehmen.",
+      "ursachen_ids": [
+        5205
+      ],
+      "pruefsumme": "f34fbb122bbe7e48"
+    },
+    {
+      "kennung": "M312",
+      "ebene": "land",
+      "beschreibung": "Schulneubauten ermöglichen, wo sie nötig sind, um Schulplätze zu schaffen.",
+      "zitat": "Wo nötig, werden auch Schulneubauten ermöglicht.",
+      "ursachen_ids": [
+        5201
+      ],
+      "pruefsumme": "036e5ff364e391b7"
+    },
+    {
+      "kennung": "M313",
+      "ebene": "bund",
+      "beschreibung": "Rechtsanspruch auf ganztägige Bildung umsetzen, Ganztagsangebot für alle Schülerinnen und Schüler",
+      "zitat": "Der Rechtsanspruch auf ganztägige Bildung muss umgesetzt werden. Alle Schüler*innen müssen Zugang zu einem qualitativ hochwertigen Ganztagsangebot am besten an einer Gemeinschaftsschule haben.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "b773278e3ce7ed62"
+    },
+    {
+      "kennung": "M314",
+      "ebene": "land",
+      "beschreibung": "Erzieher*innen nach Tarifvertrag bezahlen; Bedingung für Landesmittel im Ganztag.",
+      "zitat": "Die Bezahlung von Erzieher*innen nach Tarifvertrag wollen wir zur Bedingung für eine Finanzierung aus Landesmitteln machen.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "2942a72171e53d2b"
+    },
+    {
+      "kennung": "M315",
+      "ebene": "land",
+      "beschreibung": "Grundschulen, die Ganztagsschulen werden wollen, werden unterstützt; der Rechtsanspruch auf ganztägige Betreuung darf nicht eingeschränkt werden.",
+      "zitat": "Wo Grundschulen sich zu Ganztagsschulen weiterentwickeln wollen, unterstützen wir das. Der Rechtsanspruch auf ganztägige Betreuung, auf den berufstätige Eltern angewiesen sind, darf dabei nicht eingeschränkt werden.",
+      "ursachen_ids": [
+        5207
+      ],
+      "pruefsumme": "e7bcb9daa274d7ae"
+    },
+    {
+      "kennung": "M316",
+      "ebene": "bund",
+      "beschreibung": "Bundesweites Bildungsrahmengesetz mit vergleichbaren Rahmenbedingungen, Rechtsansprüchen und hohen Standards",
+      "zitat": "Wir fordern bundesweit gleiche Bildungschancen durch ein bundesweites Bildungsrahmengesetz, das vergleichbare Rahmenbedingungen, Rechtsansprüche und hohe qualitative Standards in allen Bundesländern schafft.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "d33519c4601cb617"
+    },
+    {
+      "kennung": "M317",
+      "ebene": "bund",
+      "beschreibung": "Kommunen für Schulpsychologie ausreichend finanzieren",
+      "zitat": "Schulpsycholog*innen sind unverzichtbarer Teil der öffentlichen Daseinsvorsorge. Dazu müssen die Kommunen ausreichend finanziert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "3239a927540155ab"
+    },
+    {
+      "kennung": "M318",
+      "ebene": "land",
+      "beschreibung": "Stundentafel entschlacken, Fächerzahl reduzieren und Verbundfächer unterstützen.",
+      "zitat": "Um bestmögliche Wege zum Bildungserfolg zu ermöglichen, werden wir: […] vernetztes Lernen fördern, die Stundentafel entschlacken, die Fächerzahl reduzieren und Verbundfächer unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5204
+      ],
+      "pruefsumme": "04f8b0e69534bfed"
+    },
+    {
+      "kennung": "M319",
+      "ebene": "land",
+      "beschreibung": "Flächendeckende Präventions- und Anti-Gewaltprogramme an Schulen",
+      "zitat": "Es müssen flächendeckend Präventions- und Anti-Gewaltprogramme eingeführt werden.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "3827cfc1d1b8be5d"
+    },
+    {
+      "kennung": "M320",
+      "ebene": "land",
+      "beschreibung": "Inklusion flächendeckend umsetzen, mit Inklusionsfachkräften und verlässlicher Finanzierung",
+      "zitat": "Inklusion muss in [Land] endlich flächendeckend umgesetzt werden. Dazu braucht es ausreichend qualifizierte Inklusionsfachkräfte, verlässliche Finanzierung und personelle Ausstattung aller Einrichtungen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "0bcaedf33ba98311"
+    },
+    {
+      "kennung": "M321",
+      "ebene": "land",
+      "beschreibung": "Bund-Länder-Zusammenarbeit in der Bildung verfassungsfest erweitern, damit Investitionen und vergleichbare Standards dauerhaft möglich werden",
+      "zitat": "Wir werden: […] die Möglichkeiten der Bund-Länder-Zusammenarbeit in der Bildung verfassungsfest erweitern, damit Investitionen in Qualität, digitale Infrastruktur und vergleichbare Standards dauerhaft möglich werden.",
+      "ursachen_ids": [
+        5204
+      ],
+      "pruefsumme": "ac17f0c0d16bc030"
+    },
+    {
+      "kennung": "M322",
+      "ebene": "land",
+      "beschreibung": "Pflichtstunden der Lehrkräfte senken; Abordnungen und Verwaltungsaufgaben reduzieren.",
+      "zitat": "Lehrkräfte entlasten: Sinkende Schüler*innenzahlen ermöglichen die überfällige Absenkung der Pflichtstunden; zugleich reduzieren wir Abordnungen und Verwaltungsaufgaben, denn guter Unterricht braucht Zeit.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "d0e2bdc4fb0deaef"
+    },
+    {
+      "kennung": "M323",
+      "ebene": "land",
+      "beschreibung": "Mehr Unterstützungskräfte einstellen, damit Lehrkräfte entlastet werden",
+      "zitat": "Deshalb werden wir Bürokratie abbauen und auch in Zukunft Unterstützungskräfte einstellen, damit Lehrkräfte und Erziehende entlastet werden.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "83d6c2f34edb54c7"
+    },
+    {
+      "kennung": "M324",
+      "ebene": "land",
+      "beschreibung": "Schulnetzwerke mit gemeinsam genutzten Standorten und Lehrkräften statt Schulschließungen",
+      "zitat": "Deshalb setzen wir auf Schulnetzwerke statt kalter Schließungslogik: Mehrere Standorte können organisatorisch zusammengeführt werden, Unterrichtsangebote und Fachpersonal werden geteilt",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5201
+      ],
+      "pruefsumme": "257b1bafe0b886d3"
+    },
+    {
+      "kennung": "M325",
+      "ebene": "land",
+      "beschreibung": "Förderschulen sollen dauerhaft erhalten und weiterentwickelt werden.",
+      "zitat": "Diese Schulen wollen und werden wir deshalb dauerhaft erhalten und weiterentwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "a707474f78ed2791"
+    },
+    {
+      "kennung": "M326",
+      "ebene": "land",
+      "beschreibung": "Schulpsychologische Strukturen effizienter organisieren, digitale Erstberatung und verbindliche Standards bei akuten Belastungen",
+      "zitat": "Wir werden: die bestehenden schulpsychologischen Strukturen im Land effizienter organisieren, digitale Erstberatung und klare Zugangswege stärken sowie für akute Belastungslagen verbindliche Reaktions- und Vermittlungsstandards festlegen.",
+      "ursachen_ids": [
+        5202
+      ],
+      "pruefsumme": "bb30c7d91dc628e1"
+    },
+    {
+      "kennung": "M327",
+      "ebene": "bund",
+      "beschreibung": "Sonderpädagogische Inhalte in die pädagogische Grundausbildung integrieren, für ein inklusives Bildungssystem.",
+      "zitat": "Zudem fordern wir ein inklusives Bildungssystem von der Kita bis zur Berufsausbildung, indem sonderpädagogische Inhalte in die pädagogische Grundausbildung integriert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "pruefsumme": "8d28f375d7cef0d9"
+    }
+  ]
+}

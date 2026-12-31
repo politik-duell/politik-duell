@@ -1,0 +1,78 @@
+{
+  "partei_id": 14,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Weniger Staus durch einen Baustellen-Turbo, mit Anreizen für schnelles Bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [5301],
+      "zitat": "Wir Freie Demokraten wollen weniger Staus durch den Baustellen-Turbo.",
+      "seite": 42
+    },
+    {
+      "beschreibung": "Starre Linienverkehre durch flexible, bedarfsgerechte ÖPNV-Angebote ergänzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [5301],
+      "buendel": "Verkehr verlagern",
+      "zitat": "Starre Linienverkehre werden wir durch flexible, bedarfsgerechte Angebote ergänzen.",
+      "seite": 43
+    },
+    {
+      "beschreibung": "EU-Flottengrenzwerte für Fahrzeuge abschaffen und Emissionsvorgaben über den Lebenszyklus betrachten.",
+      "ursachen_ids": [5302],
+      "zitat": "Zudem möchten wir die EU-Flottengrenzwerte abschaffen.",
+      "seite": 42
+    },
+    {
+      "beschreibung": "Das faktische Verbrenner-Verbot ab 2035 aufheben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [5302],
+      "zitat": "Deshalb setzen wir uns für eine umgehende Aufhebung des faktischen Verbrenner-Verbots ab dem Jahr 2035",
+      "seite": 40
+    },
+    {
+      "beschreibung": "Luftverkehrsteuer streichen und Luftsicherheitsgebühren senken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [5304],
+      "zitat": "Damit das so bleibt, streichen wir die Luftverkehrsteuer und senken Luftsicherheitsgebühren auf ein wettbewerbsfähiges Niveau.",
+      "seite": 43
+    },
+    {
+      "beschreibung": "Auflagen für Kamine und Öfen reduzieren; Heizen mit Holz bleibt möglich.",
+      "ursachen_ids": [5305],
+      "zitat": "Heizen mit Holz bleibt mit uns weiter möglich, Auflagen für Kamine und Öfen wollen wir reduzieren.",
+      "seite": 45
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 5303,
+      "seiten": [40, 41, 42, 43],
+      "grund": "Gelesen: Kapitel VI.a bis VI.c (Verkehr, Luftverkehr, Bauen). Keine Zusage zu Lärmschutz an bestehenden Straßen, Lärmaktionsplänen, Lärmsanierung oder Tempo 30. Tempolimit auf Autobahnen wird nur abgelehnt (S. 40): keine Handlungszusage."
+    },
+    {
+      "ursache": 5306,
+      "seiten": [45, 46],
+      "grund": "Gelesen: Kapitel VI.c und VI.d. Keine Aussage zu Feuerwerk, Böllerverboten, Verbotszonen oder Vollzug gegen illegales Feuerwerk."
+    }
+  ]
+}
+
+Kapitel und Seiten gelesen: Inhaltsverzeichnis (S. 3), Kapitel VI.a Umwelt und Klimaschutz (S. 39–41), Kapitel VI.b Infrastruktur und Mobilität (S. 40–43), Kapitel VI.c Bauen und Wohnen (S. 43–45), Kapitel VI.d Landwirtschaft und Wald (S. 44–46). Kapitel V (S. 34–38) und III.c Energie (S. 16–17) zur Einordnung gelesen; kein Bezug zu Lärm oder Luft.
+
+Nicht erfasst:
+- S. 40 Tempolimit auf Autobahnen abgelehnt: nur Ablehnung, keine Zusage (Ursache 5301/5303 ohne Lärmbezug).
+- S. 41 Planungszeiten für Infrastruktur halbieren, Genehmigungsbeschleunigung: allgemein, kein Lärmschutz (5303 nur mit Lärmbezug).
+- S. 42 Lkw-Maut und Finanzierung der Autobahn GmbH: Finanzierung, keine Lenkung des Lkw-Verkehrs.
+- S. 42 Schiene: Trennung Netz und Betrieb, Hauptverkehrsadern: Bahn, nicht Straßenverkehr.
+- S. 42 Führerschein und Prüfungen: kein Bezug zu Lärm oder Luft.
+- S. 40 Klimadividende und CO2-Zertifikate: Klimapolitik, keine Lärm- oder Luftzusage.
+- S. 45 Heizungsgesetz und Fernwärme: Heizungstausch, keine Luft- oder Lärmzusage (Feinstaub-Bezug nicht genannt).
+- S. 46 Landwirtschaft (Tierwohl, Dokumentationspflichten): kein Ammoniak- oder Feinstaubbezug.
+
+Bündel ohne Maßnahme: „Ortsumgehungen“ und „Lkw-Lenkung“ im Text nicht gefunden (Suche nach Umgehung, Ortsdurchfahrt, Lenkung, Lkw-Route ohne Treffer).
+
+Hinweis: Die Maßnahme „Baustellen-Turbo“ (S. 42) und der ÖPNV-Eintrag (S. 43) betreffen Verkehrsfluss und Verlagerung ohne Bezug zu Wohnorten, Lärm oder Luft: deshalb ursachen_offen. Das Verbrenner-Verbot (S. 40) wird über die Begriffe Antrieb und Bestandsflotte ohne Lärm- oder Luftbezug genannt: offen.
+
+Seiten ohne Text: 1, 2 (Titelseiten).
+Kein Beschlussdatum im PDF angegeben.

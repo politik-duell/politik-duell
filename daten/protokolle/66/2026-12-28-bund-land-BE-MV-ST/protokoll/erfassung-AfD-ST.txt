@@ -1,0 +1,75 @@
+{
+  "partei_id": 15,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Aufzugsprogramm der Investitionsbank fortführen und Anreize für barrierereduzierte Wohnungen schaffen.",
+      "ursachen_ids": [6601],
+      "zitat": "Zudem soll das Aufzugsprogramm der Investitionsbank fortgeführt werden. Überdies sollen weitere Anreize zur Herstellung von barrierereduziertem/-freien Wohnungen geschaffen werden.",
+      "seite": 190
+    },
+    {
+      "beschreibung": "Bauvorschriften für Handwerker und Bauunternehmen abbauen; Sanierung von Altbau über Sonderkonditionen für Kredite erleichtern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6601],
+      "zitat": "[…] den Abbau von Bürokratie und unsinnigen Bauvorschriften für Handwerker und Bauunternehmen massiv vorantreiben.",
+      "seite": 59
+    },
+    {
+      "beschreibung": "Alle Behörden einer Soll-Ist-Überprüfung und Aufgabenkritik unterziehen; freiwerdende Stellen nur im Ausnahmefall nachbesetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6602],
+      "zitat": "Wir werden alle Behörden einer Soll-Ist-Überprüfung unterziehen, eine strenge Aufgabenkritik üben und überflüssige Tätigkeiten sowie Doppelzuständigkeiten ersatzlos streichen. […] Freiwerdende Stellen werden nur noch im Ausnahmefall nachbesetzt, sodass der Personalbestand durch natürliche Fluktuation schrittweise sinkt.",
+      "seite": 214
+    },
+    {
+      "beschreibung": "Genehmigungsfiktion einführen: Überschreitet eine Behörde die Entscheidungsfrist, gilt der Antrag als genehmigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6603],
+      "zitat": "Wir führen eine Genehmigungsfiktion ein: Wenn eine Behörde die vorgeschriebene Entscheidungsfrist überschreitet, gilt der Antrag automatisch als genehmigt.",
+      "seite": 214
+    },
+    {
+      "beschreibung": "Verbindliche Antwortzeiten in Ämtern festschreiben und regelmäßig kontrollieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6603],
+      "zitat": "Klare Vorgaben wie zügige Antwortzeiten, transparente Verfahren und hilfsbereite Beratung werden festgeschrieben und deren Einhaltung regelmäßig kontrolliert.",
+      "seite": 215
+    },
+    {
+      "beschreibung": "Digitale Verwaltungsprozesse von Bürgerportalen bis zur Automatisierung standardisierter Verfahren verpflichtend einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [6603],
+      "zitat": "[…] von Bürgerportalen bis zur Automatisierung standardisierter Verfahren – werden verpflichtend eingeführt.",
+      "seite": 214
+    }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6605, "seiten": [18, 236, 243, 244], "grund": "Kapitel Familie (S. 18: Sozialarbeiter, politische Neutralität) und Gesundheit und Pflege (S. 236–247) gelesen: keine Assistenz, Betreuung oder Schulbegleitung für Menschen mit Behinderung; Pflegeberufe in Alten- und Krankenpflege nach R4 nicht zuzuordnen." },
+    { "ursache": 6608, "seiten": [193, 205, 206, 213, 214], "grund": "Kapitel Digitales (S. 205–207), Öffentlicher Dienst (S. 210–217) und Ländlicher Raum (S. 193) gelesen: E-Verwaltung und Bürgerportale ohne Aussage zur Barrierefreiheit von Webseiten, Apps oder Behördendiensten." }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Kapitel XII „Ländlicher Raum und Kommunales“ (S. 188–195), Kapitel XIV „Öffentlicher Dienst und Verwaltungsreform“ (S. 210–217), Kapitel XVII „Gesundheit und Pflege“ (S. 236–247) vollständig; Familie S. 17–18, Kultur S. 58–59, Digitales S. 205–207. Fundstellen S. 59, 190, 191, 214 gelesen. Inhaltsverzeichnis (S. 248–256) nur zur Kapitelbestimmung. Die Textdatei ist mit der des Teilauftrags 1 identisch.
+
+Erfasst:
+- S. 190 (6601): Aufzugsprogramm fortführen und Anreize für barrierereduzierten Wohnraum. Zusage mit Förderhebel; S. 190 Satz zur 1:1-Kofinanzierung des sozialen Wohnungsbaus allgemein nicht gesondert erfasst (kein Bezug zur Barrierefreiheit im Satz selbst, nur als Zweck genannt). S. 191 (Kommunale Wohnungsgesellschaften schaffen barrierereduzierten Wohnraum) gleicher Hebel, nicht gesondert erfasst.
+- S. 59 (6601, Grenzfall, ursachen_offen): Bauvorschriften abbauen. Allgemeines Senken von Bauvorgaben ohne Barrierefreiheitsbezug nach R1 nur als offen.
+- S. 214 (6602, Grenzfall, ursachen_offen): Personalumbau und Aufgabenkritik in allen Behörden. Gilt der Landesverwaltung allgemein, nicht den Ämtern der Eingliederungshilfe; Personalabbau nach R2 nur als offen.
+- S. 214 (6603, Grenzfall, ursachen_offen): Genehmigungsfiktion für alle Verwaltungsverfahren, nicht nur Eingliederungshilfe.
+- S. 215 (6603, Grenzfall, ursachen_offen): Verbindliche Antwortzeiten in allen Ämtern (Fristen).
+- S. 214 (6603, Grenzfall, ursachen_offen): E-Verwaltung und verpflichtende Digitalisierung von Verfahren, allgemein. S. 193 (Bürgerdienste per Web und App, Ein-Antrags-Verfahren) ist derselbe Hebel und nicht gesondert erfasst.
+
+Nicht erfasst:
+- S. 213 (Digitalisierung der Behörden, KI-Einsatz) und S. 205–207 (Digitale Infrastruktur, Rechenzentren): keine Aussage zur Barrierefreiheit (6608).
+- S. 244–245 (Pflegepersonal, Pflegeausbildung, Pflege zuhause): Alten- und Krankenpflege, nicht Assistenz für Menschen mit Behinderung (6605, R4).
+- S. 18 (Sozialarbeiter und Erzieher auf politische Neutralität verpflichten): keine Gewinnung, Ausbildung oder Bezahlung von Assistenz- oder Betreuungskräften (6605).
+- S. 74 (Inklusion im Unterricht beenden): Schulalltag, nicht Thema 66 (R3).
+- S. 229 (Aufgabenkritik des Landeshaushalts): allgemeine Ausgabenkürzung ohne Bezug zu den Ämtern der Eingliederungshilfe (6602); der Hebel „Aufgabenkritik“ ist schon mit S. 214 erfasst.
+- S. 202 (Behindertenparkplätze): gehört zu Thema 64, nicht zu den Ursachen dieses Themas.
+
+Richtungen ohne Maßnahme: keine Aussage zu Eingliederungshilfe-Personal, Bedarfsfeststellung, Pauschalen oder Wahlrecht im Programm gefunden (6602/6603, Suchbegriffe 0 Treffer bestätigt).
+
+Stand im PDF: beschlossen am 11. April 2026 (S. 5), wie im Auftrag.

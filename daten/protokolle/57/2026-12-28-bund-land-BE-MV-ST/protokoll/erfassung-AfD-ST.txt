@@ -1,0 +1,30 @@
+{
+  "partei_id": 15,
+  "land": "ST",
+  "massnahmen": [
+    { "beschreibung": "Öffentlichen Rundfunk und aus öffentlichen Mitteln geförderte Radiosender zu politischer Neutralität und Ausgewogenheit verpflichten.", "ursachen_ids": [5704], "zitat": "Wir werden deshalb als Regierung darauf hinwirken, den öffentlichen Rundfunk und aus öffentlichen Mitteln geförderte Radiosender zu politischer Neutralität und Ausgewogenheit zu verpflichten.", "seite": 219 },
+    { "beschreibung": "Aufsichtsräte der Medien unabhängig und politikfern besetzen, klare Nachfolgeregeln und transparente Besetzungsverfahren einführen.", "ursachen_ids": [5704], "zitat": "Wir werden der Parteibuchwirtschaft ein Ende setzen und eine Reform beginnen, die darauf abzielt, die Unabhängigkeit und fachliche Qualifikation der Aufsichtsräte zu fördern. Es darf keine politischen Abhängigkeiten, keine geschlossenen Zirkel, sondern es muss klare Nachfolgeregeln und transparente Besetzungsverfahren für die Stellen geben.", "seite": 222 },
+    { "beschreibung": "Rundfunkstaatsverträge kündigen, um Reformdruck beim öffentlich-rechtlichen Rundfunk zu erzeugen.", "ursachen_ids": [], "ursachen_offen": [5704], "zitat": "Die Rundfunkstaatsverträge werden als erste Amtshandlung gekündigt, um echten Reformdruck zu erzeugen!", "seite": 220 },
+    { "beschreibung": "Rundfunkbeitrag (Zwangsgebühr) abschaffen, öffentlich-rechtlichen Rundfunk auf ein Grundangebot umstellen.", "ursachen_ids": [], "ursachen_offen": [5704], "zitat": "Die Zwangsgebühr ist daher abzuschaffen.", "seite": 221 },
+    { "beschreibung": "Programmauftrag des öffentlich-rechtlichen Rundfunks stärker auf die Bedeutung von Familien ausrichten.", "ursachen_ids": [], "ursachen_offen": [5704], "zitat": "Aufgrund ihrer grundgesetzlich hervorgehobenen Stellung und Wichtigkeit für den Erhalt unserer Gemeinschaft werden wir uns darüber hinaus dafür einsetzen, dass der Programmauftrag des öffentlich-rechtlichen Rundfunks der Bedeutung von Familien durch deren stärkere Hervorhebung besser gerecht wird.", "seite": 18 },
+    { "beschreibung": "Landesmedienanstalt auffordern, die Bezuschussung Freier Radios einzustellen und alle Freien Radios überprüfen.", "ursachen_ids": [], "ursachen_offen": [5704], "zitat": "Da somit die Zulassungsvoraussetzungen – so sie jemals gegeben waren – weggefallen sind, wird die neue Landesregierung die Landesmedienanstalt auffordern, die Bezuschussung einzustellen und auf einer Überprüfung aller „Freien Radios“ bestehen.", "seite": 220 },
+    { "beschreibung": "Medienanstalt langfristig aus Landeshaushaltsmitteln statt aus Rundfunkabgaben finanzieren.", "ursachen_ids": [], "ursachen_offen": [5704], "zitat": "Langfristig streben wir den Ausstieg aus der Finanzierung über Rundfunkabgaben an. Die Medienanstalt soll daher perspektivisch aus regulären Haushaltsmitteln des Landes finanziert werden.", "seite": 224 },
+    { "beschreibung": "Rückabwicklung des Netzwerkdurchsetzungsgesetzes und Überprüfung der EU-Digitalgesetze (Plattformpflichten) anstreben.", "ursachen_ids": [], "ursachen_offen": [5706], "zitat": "Wir setzen uns für die Rückabwicklung des NetzDG und für eine Überprüfung der Europäischen Digitalgesetze (Digital Services Act) ein.", "seite": 222 },
+    { "beschreibung": "Initiativen gegen undurchsichtige Löschregeln und algorithmische Meinungskontrolle von Plattformen auf den Weg bringen.", "ursachen_ids": [], "ursachen_offen": [5706], "zitat": "Als Landesregierung werden wir Initiativen und Kampagnen gegen undurchsichtige Löschregeln und gegen die algorithmische Meinungskontrolle auf den Weg bringen.", "seite": 223 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 5705, "seiten": [218, 219, 220, 221, 222, 223, 224], "grund": "Kapitel XV Medien gelesen: kein Angebot zu Lokaljournalismus, Presseförderung, Zustellung, Gemeinnützigkeit oder Verlagskonzentration. Radio Corax und Freie Radios (S. 219–220) nur als offene Zuordnung zu 5704 aufgenommen." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Zwangsgebühr", "ursache": 5704, "richtung": "Rundfunkbeitrag abschaffen" },
+    { "begriff": "Zwangsabgabe", "ursache": 5704, "richtung": "Rundfunkbeitrag abschaffen" }
+  ]
+}
+
+Protokoll Thema 57 (AfD Sachsen-Anhalt, Landesprogramm):
+- Gelesen: Kapitel XV „Medien“ (S. 218–224) vollständig; Fundstellen S. 18 (Programmauftrag ÖRR, Familienkapitel, Umfeld S. 17–18), S. 77 (Neutralitätsgebot Schule, nur Kontext), S. 104, 112, 123, 130–131 (Meinungsfreiheit, Polizei, Verfassungsschutz) und S. 218–223 (Medien); S. 252–256 Inhaltsverzeichnis übersprungen. Textsuche im Programm nach Lokaljournalismus, Presseförderung, Zeitung, Verlag, Amtsblatt, Medienkompetenz, Kennzeichnung, Desinformation: keine Zusage außer den genannten.
+- Ursache 5704: Ausgewogenheit (S. 219), Aufsichtsräte (S. 222) als ursachen_ids. Rundfunkbeitrag, Rundfunkstaatsverträge, Programmauftrag (S. 18), Freie Radios (S. 220) und Medienanstalt-Finanzierung (S. 224) als ursachen_offen (Staatsferne und Finanzierung der Medienaufsicht, R3: Rundfunkbeitrag nur offen).
+- Ursache 5706: Plattformregeln NetzDG und Löschregeln (S. 222–223) als ursachen_offen (Pflichten für Plattformen, Gegenrichtung zur Regulierung; Hass im Netz nach R3 eigenes Thema, deshalb offen). Ursache 5706 hat keine Medienkompetenz- oder kennzeichnungsbezogene Zusage im Programm.
+- Nicht erfasst: Strafverfolgung von Meinungsäußerungen (S. 104), Hassverbrechen (S. 123), Meinungsfreiheit allgemein (S. 130–131, 219) und Verteidigung der Meinungsfreiheit (S. 218–219) als Ziele bzw. nicht Falschmeldungen; Antifa-Vorwurf „Falschinformation“ (S. 112) nur Begründung; Neutralitätsgebot an Schulen (S. 77) betrifft Schule, nicht Medien; MDR-Standorte und Versorgungsverträge (S. 221) ohne Bezug zu Unabhängigkeit oder Aufsicht; Medienanstalt-Gremien, Qualifikation und Verschlankung (S. 224) als Prüfaufträge („wollen wir prüfen“).
+- Richtungen ohne Maßnahme: 5705 Lokaljournalismus fördern und Konkurrenz begrenzen (keine Fundstelle); 5706 Kompetenz stärken (keine Fundstelle).
+- Seiten ohne Text: keine im gelesenen Bereich.

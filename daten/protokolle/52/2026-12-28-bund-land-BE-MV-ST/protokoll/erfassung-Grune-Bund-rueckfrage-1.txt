@@ -1,0 +1,106 @@
+{
+  "partei_id": 13,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Mehr Stellen für Schulsozialarbeit, Schulpsychologie und Inklusion in multiprofessionellen Teams",
+      "ursachen_ids": [
+        5202
+      ],
+      "zitat": "Wir schaffen mehr Stellen für Schulsozialarbeit, Schulpsychologie und Inklusion in multiprofessionellen Teams.",
+      "seite": 77
+    },
+    {
+      "beschreibung": "Gesunde Arbeitsbedingungen für Lehrkräfte fördern, mit Arbeitszeiterfassung",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5202
+      ],
+      "zitat": "Gemeinsam fördern wir gesunde Arbeitsbedingungen, inklusive Arbeitszeiterfassung für Lehrkräfte.",
+      "seite": 78
+    },
+    {
+      "beschreibung": "Verbot des Kooperationsverbots zwischen Bund und Ländern in der Bildung",
+      "ursachen_ids": [
+        5204
+      ],
+      "zitat": "Das Kooperationsverbot wollen wir abschaffen.",
+      "seite": 77
+    },
+    {
+      "beschreibung": "Unabhängige Verbraucherbildung als Teil der Hilfe bei Überschuldung ausbauen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5205
+      ],
+      "zitat": "Dazu zählen auch Schutz vor unseriösen und diskriminierenden Geschäftspraktiken sowie Hilfe bei Überschuldung, etwa über eine für alle zugängliche, einfache Schuldnerberatung und eine unabhängige Verbraucherbildung.",
+      "seite": 32
+    },
+    {
+      "beschreibung": "Ausbau guter ganztägiger Bildungs- und Betreuungsangebote für Schulkinder",
+      "ursachen_ids": [
+        5207
+      ],
+      "zitat": "Die Digitalisierung unserer Schulen begreifen wir als Daueraufgabe von Bund, Ländern und Kommunen, in die wir weiter investieren werden. Genau wie in den Ausbau guter ganztägiger Bildungs- und Betreuungsangebote.",
+      "seite": 77
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 5201,
+      "seiten": [
+        76,
+        77
+      ],
+      "grund": "Kapitel Schulen (S. 76–78) gelesen: keine Klassengrößen, Klassenobergrenzen oder Schulplätze. Die Modernisierung von Schulgebäuden (S. 77) gehört zur Sanierung, nicht zu 5201."
+    },
+    {
+      "ursache": 5203,
+      "seiten": [
+        78,
+        85,
+        122,
+        123
+      ],
+      "grund": "Kapitel Schulen (S. 76–78) gelesen: nur allgemeines Ziel, dass alle Kinder am Ende der Grundschule sicher lesen, schreiben und rechnen können (S. 78), und Sprachbildung. Keine Förderung, Diagnostik oder Nachteilsausgleich bei Lese-Rechtschreib-Störung oder Dyskalkulie."
+    },
+    {
+      "ursache": 5206,
+      "seiten": [
+        60,
+        77,
+        83,
+        84
+      ],
+      "grund": "S. 60 Gemeinschaftsverpflegung nur als Augenmerk ohne Schulbezug; S. 77 gutes Schulmittagessen nur als Bekenntnis; Kindergrundsicherung (S. 83–84) gehört zu Armut, nicht zu 5206."
+    }
+  ],
+  "hebel_nicht_gefunden": []
+}
+
+
+
+Protokoll (Thema 52, Schulalltag):
+Gelesen: Inhaltsverzeichnis (S. 4–6); Kapitel 2 B „Eine gute Bildung für gute Chancen“ (S. 75–80, Kita, Schulen, Berufsbildung); Präambel-Kapitel 1 Bildungsteil (S. 66); Kinderarmut und Jugend (S. 83–85); Inklusion (S. 122–123); Fundstellen S. 11, 32, 33, 74, 75, 77, 88, 93, 94, 112, 122, 123 geprüft.
+Seiten ohne Text (1–3, 14, 63, 64, 101, 102, 159, 160) spielten keine Rolle.
+
+Pflichtursache 5202 (14 Treffer): Maßnahmen für Unterstützungspersonal (S. 77) und Arbeitsbedingungen (S. 78) erfasst. Fundstellen zu Gesundheitswesen (S. 88, 93, 94: Dokumentationspflicht, multiprofessionelle Teams in der Versorgung), Sport (S. 112) und Inklusion im Werkstättenbereich (S. 122–123) gehören nicht zu Schulen.
+
+Nicht erfasst:
+- S. 77 „Wir fördern … Lehrkräftemangel und Unterrichtsausfälle bekämpfen“ und „Wir streben eine höhere gesellschaftliche Anerkennung des Lehrberufs an“: Ziel bzw. Lehrkräftemangel ohne Entlastungsbezug.
+- S. 77 „Wir wollen die Finanzierung stärker an den tatsächlichen Bedarfen ausrichten“: Finanzverteilung, keine Ursache dieses Themas.
+- S. 77 „Wir bauen die Angebote der Mental Health Coaches an Schulen aus“ (und S. 85 „die wir ausbauen wollen“): gleichartig zu „Mehr Stellen für Schulsozialarbeit …“ (Bündel Unterstützungspersonal), dort nicht doppelt erfasst.
+- S. 77 „dass Inklusion aller Schüler*innen … an allen Schulen zur gelebten Realität wird“: Ziel („wir setzen uns dafür ein“) ohne Entlastungs- oder Klassenbezug; Inklusion ist nur als ursachen_offen zu 5202 denkbar, bleibt aber Ziel.
+- S. 77 „Dabei ist gutes Schulmittagessen entscheidend für Ganztagsangebote“: Bekenntnis, keine Zusage zu Qualität oder Preis (5206).
+- S. 77 „Mit einem Zukunftsinvestitionsprogramm Bildung … moderne und barrierefreie Schulgebäude“: Sanierung, nicht 5201.
+- S. 77 „Wir fördern die politische Bildung, Demokratiebildung, Umweltbildung … digitale Fähigkeiten, Medienkompetenz und KI“: nach R5 ausgeschlossen (Medien-, politische Bildung).
+- S. 77 „Das Kooperationsverbot“ und „neue Gemeinschaftsaufgaben im Grundgesetz“ sowie „Wo verfassungsrechtliche Beschränkungen … vereinbaren“: nur das Abschaffen des Kooperationsverbots erfasst; Gemeinschaftsaufgaben und Vereinbarungen sind Prüfung bzw. Absicht ohne Festlegung. Gleichartig, daher kein zweiter Eintrag.
+- S. 78 „Sprachbildung“, „Die Sprachförderung muss als durchgängiger Prozess angelegt werden“, „Jedes Kind … soll Zugang zum regulären Bildungssystem erhalten“: Sprachförderbedarf (R2, R3), keine Lernstörung.
+- S. 78 „Mit einer Nationalen Strategie wollen wir Schulabbrüche … verhindern“: Schulabbruch, kein Ursachenbezug.
+- S. 74 „Arbeitnehmerpauschbeträge in der Einkommensteuererklärung anheben“: Steuerentlastung, nicht Verbraucherbildung (5205).
+- S. 83–84 Kindergrundsicherung und Bildung und Teilhabe (Schulen, Sportvereine): Armut, nicht 5206.
+- S. 33 „bundeseinheitliche Lösungen“: Digitalverwaltung, nicht Lehrpläne (5204).
+- S. 75–76 Kitas (Kitagebühren, Kitaplätze, steuerliche Anreize für Kitaplätze): Kita, nicht Schulbetreuung (5207).
+- S. 122–123 Inklusion (Werkstätten, Enquetekommission): keine Schulzuständigkeit.
+
+Richtungen ohne Maßnahme: 5201 (Klassengröße, Schulplätze), 5203 (Lernstörungen), 5206 Qualität und Kosten des Schulessens (nur Bekenntnis).

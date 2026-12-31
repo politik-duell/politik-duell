@@ -1,0 +1,23 @@
+{
+  "partei_id": 13,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Carsharing und Rufbusse als Alternative zum eigenen Auto auf dem Land stärken, Modellprojekte", "ursachen_ids": [6401], "zitat": "Rufbusse und andere Konzepte wie digital vernetzte Kleinbusse und Carsharing-Angebote können den Taktverkehr in der Fläche ergänzen. […] Wir möchten solche Konzepte stärken und als Modellprojekte in möglichst vielen unterschiedlichen Regionen Deutschlands verwirklichen.", "seite": 48 },
+    { "beschreibung": "Bußgeldkatalog für schwere Verkehrsverstöße auf europäisches Niveau bringen", "ursachen_ids": [6405], "zitat": "Den Bußgeldkatalog für schwere Verkehrsverstöße wollen wir auf europäisches Niveau bringen.", "seite": 48 },
+    { "beschreibung": "Verkehrsräume mit Aufenthaltsqualität und mehr Verkehrssicherheit, insbesondere Schulwege", "ursachen_ids": [], "ursachen_offen": [6405], "zitat": "Um Verkehrsräume zu Stadträumen mit Aufenthaltsqualität zu entwickeln, werden wir öffentliche Räume attraktiver gestalten, Barrierefreiheit ausweiten und die Verkehrssicherheit – insbesondere von Schulwegen – erhöhen.", "seite": 48 },
+    { "beschreibung": "Kommunen mehr Spielräume geben, um innerorts flächendeckend Tempo 30 anzuordnen", "ursachen_ids": [6406], "zitat": "In einem nächsten Schritt wollen wir unseren Kommunen noch mehr Spielräume einräumen, etwa um flächendeckend innerorts Tempo 30 zu ermöglichen.", "seite": 48 },
+    { "beschreibung": "Verkehrsrecht ändern, um barrierefreie Mobilität mit E-Kleinfahrzeugen zu ermöglichen", "ursachen_ids": [], "ursachen_offen": [6407], "zitat": "Wir bringen das Verkehrsrecht auf die Höhe der Zeit, um allen Menschen in Stadt und Land barrierefreie Mobilität, etwa mit E-Kleinfahrzeugen, zu ermöglichen.", "seite": 48 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 6402, "seiten": [46, 47, 48, 49, 50], "grund": "Kein Wort zu Stellplatzpflicht, Quartiersgaragen oder Straßenparkplätzen; 'Mehrfachnutzung' (S. 60) betrifft Biomasse, nicht Flächen für Autos." },
+    { "ursache": 6403, "seiten": [48, 49, 50], "grund": "Keine Aussage zu Anwohnerparken oder Bewirtschaftung und Preis des Parkens im Mobilitätskapitel." },
+    { "ursache": 6404, "seiten": [48, 49, 50], "grund": "Keine Aussage zur Höhe der Parkgebühren oder zum Gebührenrahmen." },
+    { "ursache": 6408, "seiten": [46, 47, 48, 49, 50, 53, 54], "grund": "Gelesene Mobilitäts- und Umweltkapitel enthalten nichts zu Dieselfahrverboten, Stickoxid-Grenzwerten, Umweltzonen oder Nachrüstung. Die Treffer des Skripts stammen aus Wortfragmenten (z. B. 'diese L'ücke) oder betreffen CO₂-Flottengrenzwerte (S. 25), Ultrafeinstaub-Grenzwert am Flughafen (S. 47) und Feinstaub-Ausweitung (S. 55)." }
+  ],
+  "eigene_synonyme": [],
+  "neue_buendel": []
+}
+--- Protokoll ---
+Gelesen: Kapitel 1 D „Mobile Gesellschaft“ (S. 46–50), Umwelt „Für eine gesunde Umwelt“ (S. 53–54), Grep auf Diesel, Stickoxid, Stellplatz, Parken, E-Roller, Verbrenner ohne weitere Treffer.
+Nicht erfasst: Tempolimit 130 auf Autobahnen (S. 48) und Tempo 80 auf Landstraßen (S. 48) fallen nicht unter 6406 (nur innerorts); Verbrenner-Aus bei Neuwagen (S. 25) und Flottengrenzwerte fallen nach R6 nicht unter 6408.
+Richtungen ohne Maßnahme: Stellplatz und Fläche (6402), Parkgebühren und Bewirtschaftung (6403, 6404), Stickoxid und Fahrverbote (6408).

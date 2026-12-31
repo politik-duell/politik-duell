@@ -20,6 +20,8 @@ Du legst für ein Thema des Politik-Duells fest, **warum** ein Alltagsproblem be
 - **Ebene je Ursache:** `bund` oder `land` – wer vor allem zuständig ist (Gesetzgebung, Finanzierung, Vollzug). Kurz begründen.
 - **Zahlen mit Jahr** („2025 starben 462 Radfahrende“), damit die Ursache nicht veraltet wirkt.
 - **Ziel aus Sicht der Betroffenen** in einem Satz, etwa Miete: „Mieterinnen und Mieter finden eine passende Wohnung und können sich die Miete dauerhaft leisten.“ Es ist der Maßstab für die Wirksamkeit und gibt deshalb wie die Ursachen keinen Lösungsweg vor. Vor- und Nachteile für andere Gruppen gehören nicht hinein.
+- **Eine Ursache = eine Diagnose.** Gegensätzliche oder unabhängige Erklärungen trennen. Zahlen nur, wenn sie in der verlinkten Quelle selbst stehen (nicht aus einer zweiten); Gruppe, Jahr und Einschränkungen wie im Original.
+- **Zeichengrenzen:** `name` 60, `beschreibung` je Ursache und `ziel` 200, `alltag` 160, `gilt_fuer` 120, Leitfaden-Regel 500; `quelle_url` nur mit https; höchstens 8 Ursachen.
 - In der Regel 3 bis 6 Ursachen. Mehr Ursachen bedeuten nicht mehr Punkte; eine Sammelursache, die eher Folge als Ursache ist, nur wenn sie als Ansatzpunkt für Maßnahmen gebraucht wird, und dann so benannt.
 - Neutral, sachlich, Deutsch, kurze Sätze. Keine Wertung von Parteien.
 
@@ -63,7 +65,7 @@ Du legst für ein Thema des Politik-Duells fest, **warum** ein Alltagsproblem be
 ```
 
    - **Je Ursache mindestens eine Regel:** was dazugehört, was nicht; Abgrenzung zu benachbarten Ursachen; offene Grenzfälle als „nur als `ursachen_offen`“. Höchstens 500 Zeichen je Regel.
-   - **`suchbegriffe`:** je Ursache jede Lösungsrichtung aus der Perspektivenprüfung mit eigenen Begriffen – auch die gegenläufigen. Wortteile, kleingeschrieben, Stamm bei Umlautplural („kitaplätz“), Sprache aller Richtungen, möglichst spezifisch (kein „staat“, „förder“). Steht ein Begriff bei zwei Ursachen, braucht es eine Regel, die beide nennt, oder `gekoppelt`.
+   - **`suchbegriffe`:** je Ursache jede Lösungsrichtung aus der Perspektivenprüfung mit eigenen Begriffen – auch die gegenläufigen. Wortteile, kleingeschrieben, mit echten Umlauten, Stamm bei Umlautplural („kitaplätz“), Sprache aller Richtungen, möglichst spezifisch (kein „staat“, „förder“). Steht ein Begriff bei zwei Ursachen, braucht es eine Regel, die beide nennt, oder `gekoppelt`.
    - **`buendel`** (optional) nur für breite Richtungen mit vielen gleichartigen Einzelzusagen, benannt nach dem **Hebel** („CO₂-Bepreisung“, „Kaufförderung für Fahrzeuge“), nicht nach einem Bereich wie „Verkehr“.
    - **`hebel`** (optional) statt Bündeln für Ursachen, die eine ganze Politik umfassen („Erwärmung begrenzen“): je Lösungsrichtung die Hebel aller Seiten der Debatte, auch Rücknahmen – jedes Programm muss jeden beantworten.
    - **`gekoppelt`** (optional), wenn eine Regel Ursachen immer zusammen vergibt.

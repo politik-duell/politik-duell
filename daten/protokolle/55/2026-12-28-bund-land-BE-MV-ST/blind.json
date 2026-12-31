@@ -1,0 +1,2575 @@
+{
+  "pruefsumme": "317959584031482a4be510167f242d21bb408f97cf77ba13ef068d158805bb81",
+  "thema": {
+    "id": 55,
+    "name": "Tiere und Landwirtschaft",
+    "ziel": "Tiere werden gut gehalten, Höfe können von ihrer Arbeit leben und fortbestehen, und wer Tiere hält, kann sie schützen und bezahlbar versorgen."
+  },
+  "ursachen": [
+    {
+      "id": 5501,
+      "beschreibung": "In Ställen wird Tierschutzrecht oft verletzt: 2024 gab es in knapp jedem vierten kontrollierten Betrieb Verstöße, kontrolliert wurde nur rund jeder fünfte.",
+      "ebene": "land"
+    },
+    {
+      "id": 5502,
+      "beschreibung": "Tiergerechtere Haltung kostet deutlich mehr (Agrarbeirat 2015: 13 bis 23 %, 3 bis 5 Mrd. Euro im Jahr). Kleine Mengen solcher Ware verteuern Schlachtung, Verarbeitung und Handel.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5503,
+      "beschreibung": "Erzeugerpreise für Milch hängen am Weltmarkt und schwanken stark (Okt. 2026: 13,7 % unter Vorjahr). Milchhöfe haben langfristig wenig gewonnen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5504,
+      "beschreibung": "Lieferverträge binden Milchhöfe lange und ausschließlich an eine Molkerei; der Preis steht oft erst nach der Lieferung fest (Bundeskartellamt 2017).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5505,
+      "beschreibung": "Vor allem kleinere Höfe haben oft keine Nachfolge: In Niedersachsen war sie 2020 unter 100 Hektar nur bei knapp einem Drittel geregelt (Inhaber ab 55).",
+      "ebene": "bund"
+    },
+    {
+      "id": 5506,
+      "beschreibung": "Immer mehr Agrarfläche bewirtschaften Unternehmensgruppen (2024: 13 %, 2020: 11 %), meist im Osten und oft mit Spitze von außerhalb der Landwirtschaft.",
+      "ebene": "land"
+    },
+    {
+      "id": 5507,
+      "beschreibung": "Wölfe reißen Weidetiere (2025: 990 Übergriffe). Ungeschützte Herden sind leichte Beute, und auch ein Mindestschutz hält Wölfe nicht immer ab.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5508,
+      "beschreibung": "Tierärztliche Leistungen wurden sprunghaft teurer: im August 2023 um 27,2 % gegenüber dem Vorjahr, eine Folge der angepassten Gebührenordnung von 2022.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5501,
+        5502
+      ],
+      "text": "1: Einhaltung geltenden Rechts (Kontrollen, Veterinärämter, Strafen, Videoaufsicht). 2: Kosten und Absatz besserer Haltung (Stallumbau, Förderung, Abgaben, Label, Genehmigungen, Kostenschutz). Strengere Standards oder Verbote ohne Aussage zu Kontrolle oder Kosten: nur als ursachen_offen. Nicht dazu: Kennzeichnung allein zur Verbraucherinfo, Ammoniak."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5503,
+        5504
+      ],
+      "text": "3: Preisniveau und Schwankung der Milch (Markt, Mengen, Absicherung, Export). 4: Vertragsbeziehung zur Molkerei (Vertragspflicht, Laufzeit, Kündigung, Preisfestlegung, Erzeugerorganisationen). Allgemein „faire Erzeugerpreise“ ohne Weg: nur 3. Ladenpreise für die Kundschaft gehören zu Preise und Löhne."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5505
+      ],
+      "text": "Zu 5: Hofübergabe, Junglandwirte, Existenzgründung, Einkommen und Auflagen kleiner Betriebe, Erbschaftsteuer beim Hof. Nicht dazu: allgemeiner Bürokratieabbau ohne Bezug zur Landwirtschaft. Agrardiesel und Direktzahlungen ohne Bezug zu Nachfolge oder kleinen Höfen: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5506
+      ],
+      "text": "Zu 6: Bodenerwerb durch Investoren, Anteilskäufe, Grundstücksverkehrs- und Agrarstrukturrecht, Vorkaufsrechte, Verpachtung öffentlicher Flächen. Flächenverbrauch durch Bau oder Solaranlagen: nur als ursachen_offen. Wohnbauland gehört nicht dazu."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5507
+      ],
+      "text": "Zu 7: Wolfsabschuss, Jagdrecht, Schutzstatus, Bestandsregulierung, Herdenschutz, Ausgleich für Risse. Nicht dazu: allgemeiner Artenschutz ohne Wolf (Thema Natur). Wolfsmonitoring allein: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5508
+      ],
+      "text": "Zu 8: Gebührenordnung für Tierärzte, Umsatzsteuer auf Behandlungen, Zuschüsse oder Versicherung für Tierhalter. Nicht dazu: Tierheimförderung, Kastrationspflicht, Humanmedizin. Versorgungsengpässe bei Tierärzten ohne Kostenbezug: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "bund",
+      "beschreibung": "Bundestierschutzbeauftragten verankern und Verbandsklagerecht für Tierschutzorganisationen einführen.",
+      "zitat": "Da Tiere ihre Rechte nicht selbst einklagen können, setzen wir uns für ihre bessere rechtliche und politische Interessenvertretung ein. Dafür wollen wir unter anderem das in dieser Wahlperiode bereits geschaffene Amt einer oder eines Bundestierschutzbeauftragten verbindlich verankern und ein umfassendes Verbandsklagerecht für anerkannte Tierschutzorganisationen einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "bf459223bd24433f"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "bund",
+      "beschreibung": "Anreize für eine gute Tierarztversorgung auf dem Land schaffen",
+      "zitat": "Für eine gute Tierarztversorgung auf dem Land wollen wir Anreize schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5508
+      ],
+      "pruefsumme": "2140a2fed74b324e"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Tierquälerei und Verstöße gegen den Tierschutz konsequenter verfolgen und ahnden.",
+      "zitat": "Gleichzeitig sind Tierquälerei und Verstöße konsequenter zu verfolgen und zu ahnden.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "33cb6c0459aec4d5"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "bund",
+      "beschreibung": "Agrarförderung so reformieren, dass Leistungen für den Tierschutz stärker honoriert und vergütet werden",
+      "zitat": "Wir wollen den Landwirtinnen und Landwirten durch die Reform der Agrarförderung Rückendeckung geben, denn sie stehen am Anfang der landwirtschaftlichen Wertschöpfungskette. Ziel ist eine stärkere Honorierung und Vergütung von Leistungen, die den Arbeitskräften in der Landwirtschaft, den ländlichen Regionen sowie dem Tierschutz zugutekommen.",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "ca60a3515c45deef"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "bund",
+      "beschreibung": "Verlässliche Finanzierung tierwohlgerechter Ställe und Abbau genehmigungsrechtlicher Hürden für Ställe.",
+      "zitat": "Wir sorgen für eine verlässliche Finanzierung tierwohlgerechter Ställe und schaffen genehmigungsrechtliche Hürden ab.",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "fad6664fa6037a09"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Share Deals, mit denen Unternehmen Steuern vermeiden, sollen untersagt werden.",
+      "zitat": "Share Deals, mit denen Unternehmen wie die Vonovia Steuereinnahmen in Milliardenhöhe verhindern, sollen untersagt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "0996213ec3014f27"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Mittel für den Umbau der Ställe zu tiergerechterer Haltung auch in der nächsten Legislatur sichern.",
+      "zitat": "Wir haben den Umbau der Ställe für Schweine hin zu einer tiergerechteren Haltung so stark gefördert wie keine Bundesregierung zuvor. Wir setzen uns dafür ein, dass es auch in der nächsten Legislatur dafür ausreichend Mittel gibt, um die Lebensbedingungen für alle Tiere zu verbessern und die Haltung den Bedürfnissen der Tiere anzupassen.",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "e55c4e5eccdda38a"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Weiteren Ausbau von Windkraft und großen Photovoltaikanlagen, vor allem auf Agrarflächen, stoppen, bis der Bedarf nicht mehr gedeckt ist",
+      "zitat": "Deshalb soll der weitere Ausbau von Windenergie und vor allem großer Photovoltaikanlagen, insbesondere auf landwirtschaftlichen Nutzflächen, solange gestoppt werden, bis der Bedarf nachweislich nicht mehr gedeckt werden kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "cecdb4b6167af1ac"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Landes-Bodenfonds aufbauen.",
+      "zitat": "Aufbau eines Landes-Bodenfonds [Land].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "45a49561c86845f2"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Landestierschutzbeauftragte gesetzlich verankern und mit Budget und Personal ausstatten.",
+      "zitat": "Wir wollen Tierschutz wieder stärken, indem wir das Amt einer*eines unabhängigen und weisungsfreien Landestierschutzbeauftragten endlich gesetzlich verankern und mit eigenem Budget und ausreichend Personal ausstatten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "557e2e70d721ba0e"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Förderung regionaler Schlacht- und Vermarktungsstrukturen, um Tiertransporte zu reduzieren.",
+      "zitat": "Regionale Schlacht- und Vermarktungsstrukturen werden wieder gefördert, um Tiertransporte zu reduzieren und Wertschöpfung im Land zu halten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "f6b48aa8e0c1c110"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Zeitnahe Novellierung und konsequente Anwendung des Tierschutzrechts",
+      "zitat": "Deshalb setzen wir uns für eine zeitnahe Novellierung und konsequente Anwendung des Tierschutzrechts ein.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "d41e1c3146bebc8a"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Europaweit einheitlich hohe, verbindliche Tierwohl-Standards für Haltung und Transport anstreben.",
+      "zitat": "Wir werden: […] das Tierwohl kontinuierlich verbessern. Daher setzen wir uns für europaweit einheitlich hohe und verbindliche Standards ein. Dies gilt für Haltung und Transport gleichermaßen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "bf30935d4048d093"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Landgesellschaft stärken, um Flächen für aktive Betriebe, Neugründungen und Hofnachfolgen bereitzustellen.",
+      "zitat": "Die Landgesellschaft [Land] wird gestärkt, um Flächen gezielt für aktive Betriebe, Neugründungen und Hofnachfolgen bereitzustellen. Instrumente zur fairen Flächenvergabe werden weiterentwickelt.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "31e950402969225b"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "bund",
+      "beschreibung": "Deutscher Standard für Schlachtbetriebe auch für Importware",
+      "zitat": "Der deutsche Standard für Schlachtbetriebe muss auch bei Importware Anwendung finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "526f09d10bb8e21a"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "bund",
+      "beschreibung": "Schnellere und unkompliziertere Abschüsse von Wölfen in problematischen Ausnahmefällen ermöglichen.",
+      "zitat": "Wir schaffen die Balance zwischen pragmatischen Lösungen vor Ort wie zum Beispiel schnelleren und unkomplizierteren Abschüssen von Wölfen in problematischen Ausnahmefällen, Koexistenzmaßnahmen wie Herdenschutz, unbürokratischen Entschädigungen und den Anforderungen des Naturschutzes.",
+      "ursachen_ids": [
+        5507
+      ],
+      "pruefsumme": "b7f1c9b18c342c42"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Landestierschutzbeauftragte mit eigenem Budget und unabhängiger Arbeit ausstatten (Grenzfall: Aufsicht)",
+      "zitat": "Wir wollen: […] die/den Landestierschutzbeauftragten mit einem eigenen Budget und klaren Bedingungen für unabhängige Arbeit ausstatten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "16ac6f0022f7be9b"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Transparenz über Eigentumsverhältnisse und Bodentransaktionen herstellen",
+      "zitat": "Wir wollen: […] Transparenz über Eigentumsverhältnisse und Bodentransaktionen herstellen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "fe312bfc597804e1"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Keine Tierauftritte auf staatlichen Bühnen; Zirkusauftritte mit Wildtieren auf landeseigenen Flächen untersagen",
+      "zitat": "Wir schließen den Einsatz von Tieren auf staatlichen Bühnen des Landes aus und untersagen weiterhin Auftritte von Zirkussen mit Wildtieren auf landeseigenen Flächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "4b834d31fb61a48c"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Bei Tiertransporten restriktive Genehmigungspraxis, intensivere Kontrollen und konsequente Sanktionen bei Verstößen.",
+      "zitat": "Lange Tiertransporte bedeuten erhebliches Leid. Notwendig sind eine restriktive Genehmigungspraxis, intensivere Kontrollen und konsequente Sanktionen bei Verstößen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "66cb8e42ce5c9ce8"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Privatisierung der BVVG-Flächen dauerhaft beenden",
+      "zitat": "Wir wollen: […] die Privatisierung der BVVG-Flächen dauerhaft beenden",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "899835442ccf42bb"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Große Unternehmen sollen beim Kauf von Immobilienpaketen im Rahmen von Share Deals mehr Grunderwerbsteuer zahlen.",
+      "zitat": "Außerdem wollen wir die Grunderwerbssteuer nicht nur auf das Niveau von [Land] anheben, sondern klar sozial staffeln: Menschen, die in den eigenen vier Wänden leben wollen, zahlen weniger. Große Unternehmen sollen dafür mehr bezahlen, insbesondere auch beim Kauf von Immobilienpaketen im Rahmen von Share Deals.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "02e721946fa48966"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Einkommenswirksame Honorierung von Gemeinwohlleistungen der Landwirtschaft, darunter Tierwohl.",
+      "zitat": "Gemeinwohlleistungen der Landwirtschaft – etwa für Umwelt, Klima, Tierwohl und Biodiversität – müssen einkommenswirksam honoriert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "80c7b32d1644d94a"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "bund",
+      "beschreibung": "Ende von Vergünstigungen bei Unternehmensvermögen in der Erbschaftsteuer, auch bei der Verschonungsbedarfsprüfung",
+      "zitat": "Vergünstigungen bei Unternehmensvermögen, großen Wohnungsbeständen und insbesondere der Verschonungsbedarfsprüfung sollen entfallen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "5be6af151e63539c"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "bund",
+      "beschreibung": "Bessere Kontrollen im Tierschutz und stärkere Bestrafung von Tierquälerei.",
+      "zitat": "Tierquälerei soll entschiedener bestraft werden. Um Vollzugsdefiziten im Tierschutz zu begegnen, braucht es bessere Kontrollen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "ee782a2375a26828"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "bund",
+      "beschreibung": "Erbschaft- und Schenkungsteuer so gestalten, dass Unternehmen nicht gefährdet werden; Freibeträge an die Inflation koppeln.",
+      "zitat": "Die Existenz von Unternehmen darf nicht durch die Erbschaft- und Schenkungsteuer gefährdet sein. Wir fordern, dass die Freibeträge automatisch um die Inflationsrate erhöht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "ed93ccc7ee2a94b4"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Staatliche Abgaben wie eine Fleischsteuer verhindern, damit Fleisch nicht teurer wird",
+      "zitat": "Lebensmittel dürfen nicht durch staatliche Abgaben wie eine Fleischsteuer noch teurer gemacht werden.",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "0a4bafbc3db96697"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Agrarstrukturgesetz für kleinstrukturierte Betriebe, gegen das Höfesterben",
+      "zitat": "Durch ein Agrarstrukturgesetz wollen wir erreichen, dass vielfältige kleinstrukturierte Betriebe gefördert werden und so dem Höfesterben entgegengewirkt wird.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "d95a95726ed34730"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Besserstellung von Junglandwirten, die ihre Flächen selbst bewirtschaften",
+      "zitat": "Um unsere vielfältigen Agrarstrukturen zu erhalten, werden wir Junglandwirte besserstellen, die ihre Agrarflächen selbst bewirtschaften.",
+      "ursachen_ids": [
+        5505
+      ],
+      "pruefsumme": "47f13854659a9035"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Tiertransporte nur unter strengen tierschutzgerechten Bedingungen mit kontrollierter Einhaltung von Ruhezeiten zulassen.",
+      "zitat": "Tiertransporte wollen wir nur unter strengen tierschutzgerechten Bedingungen mit kurzen Transportwegen und kontrollierter Einhaltung von Ruhezeiten und Versorgungspflichten zulassen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "3a51cd7f3a35e315"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Zusätzlichen Flächenverbrauch durch Windenergie nur bei tatsächlichem Mehrbedarf zulassen.",
+      "zitat": "Ein zusätzlicher Flächenverbrauch darf nur erfolgen, wenn ein tatsächlicher Mehrbedarf besteht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "7e6f255fa88263b1"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Stelle der Tierschutzbeauftragten in ein vom [Land] unabhängiges Ehrenamt umwandeln",
+      "zitat": "[Partei] fordert: […] Die Umwandlung der Stelle der Tierschutzbeauftragten in ein vom [Land] unabhängiges Ehrenamt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "3a5519244ab3106c"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Höhere Tierhaltungsstandards nur mit tragfähigen Übergangsfristen; steigende Produktionskosten sollen sich im Erzeugerpreis niederschlagen.",
+      "zitat": "Höhere Haltungsstandards unter dem Aspekt des Tierwohls können nur mit wirtschaftlich tragfähigen Übergangsfristen umgesetzt werden. Die steigenden Produktionskosten müssen sich im Erzeugerpreis widerspiegeln.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "23c47775a9f95e99"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Stallumbauten mit mehr Platz und besseren Bedingungen gezielt fördern.",
+      "zitat": "[…] Stallumbauten mit mehr Platz und besseren Bedingungen gezielt zu fördern.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "e1b08d79d887afa5"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "bund",
+      "beschreibung": "Wolf ins Jagdrecht aufnehmen, Schutzstatus anpassen, damit Wölfe regional bejagt werden können.",
+      "zitat": "Unser Ziel ist ein aktives Bestandsmanagement. Wölfe müssen – regional unterschiedlich – bejagt werden können, damit weniger Weidetiere gerissen werden. Dafür passen wir den Schutzstatus des Wolfs an und nehmen ihn in das Bundesjagdgesetz auf.",
+      "ursachen_ids": [
+        5507
+      ],
+      "pruefsumme": "e466724c0eff7573"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Entlastung und Erleichterung bei der privaten Nutztierhaltung: weniger Anzeigepflichten, leichtere Haltungsanforderungen.",
+      "zitat": "Wir werden hier mit einer Liberalisierungsoffensive Entlastung schaffen, Anzeigepflichten reduzieren und Haltungsanforderungen erleichtern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "ee083e120f0ecbb9"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Flächenverbrauch reduzieren (Grenzfall)",
+      "zitat": "Wir wollen: […] den Flächenverbrauch reduzieren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "9aa322f4504c70ec"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "bund",
+      "beschreibung": "Kostendeckende Preise und gute Löhne in Schlachthöfen",
+      "zitat": "Tierleid in Ställen und Schlachthöfen wollen wir beenden. Dazu gehören kostendeckende Preise und gute Löhne und Arbeitsbedingungen in Schlachthöfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "66720402a2bd372c"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Bodensicherungsgesetz mit Veräußerungsverbot für Flächen im Eigentum der Stadt und ihrer Unternehmen.",
+      "zitat": "Mit einem Bodensicherungsgesetz werden wir die Flächen und Gebäude, die sich im Eigentum der Stadt und ihrer Unternehmen befinden, in ein öffentliches Kataster eintragen, ein grundsätzliches Veräußerungsverbot verhängen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "2e4c0a676baa3465"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Lebensmittel- und Veterinärüberwachung in den Bezirken wird gestärkt.",
+      "zitat": "Gleichzeitig stärken wir die Lebensmittel- und Veterinärüberwachung in den Bezirken und sichern die unabhängige Beratung der Verbraucherzentrale [Land] langfristig.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "7f1e79c18d475c72"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "bund",
+      "beschreibung": "Steuerermäßigung für Agrardiesel zurücknehmen",
+      "zitat": "Die Streichung der Steuerermäßigung für Agrardiesel wollen wir zurücknehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "f30ec807d4dd581f"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Windenergieanlagen und PV-Anlagen in Waldgebieten grundsätzlich ausschließen.",
+      "zitat": "Unser klares Ziel ist es, die Wälder zu schützen, weshalb wir Windenergieanlagen sowie PV-Anlagen in Waldgebieten grundsätzlich ablehnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "729aeed200876e01"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Photovoltaik vorrangig auf Dächern und Parkplätzen errichten, ohne zusätzlichen Flächenfraß.",
+      "zitat": "Photovoltaik vorrangig auf Dächern und Parkplätzen – den Strom zu fairen Tarifen für die Anwohner dort produzieren, wo er verbraucht wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "78d2416b9343ddce"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "bund",
+      "beschreibung": "Handelsabkommen ablehnen, die den Konkurrenzdruck für die heimische Landwirtschaft erhöhen",
+      "zitat": "Handelsabkommen, die den Konkurrenzdruck für unsere heimische Landwirtschaft erhöhen, wie das Mercosur-Abkommen, lehnen wir ab.",
+      "ursachen_ids": [
+        5503
+      ],
+      "pruefsumme": "6f1dec4971cf39f5"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "bund",
+      "beschreibung": "Unnötige Bürokratie in der Landwirtschaft abbauen.",
+      "zitat": "Unnötige Bürokratie werden wir aktiv abbauen, ohne notwendige Standards im Umwelt-, Tier- und Verbraucherschutz abzubauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "7a5bf103ebe8376c"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Einsatz von Videoüberwachung in sensiblen Bereichen ermöglichen, unter Datenschutz- und Arbeitnehmerrechten.",
+      "zitat": "Der Einsatz von Videoüberwachung in sensiblen Bereichen soll unter strikter Wahrung von Datenschutz und Arbeitnehmerrechten ermöglicht werden, um Missstände wirksam zu verhindern und aufzuklären.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "3ce86015da2ea764"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Agri-Photovoltaik statt zusätzlicher Flächenversiegelung fördern.",
+      "zitat": "Förderung von Agri-Photovoltaik statt zusätzlicher Flächenversiegelung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "a23068be3dada741"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Sich beim Bund für ein Verbot von Share-Deals einsetzen",
+      "zitat": "Zudem setzen wir uns beim Bund für ein Verbot von Share-Deals ein.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "6a96509daa5500b6"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Grunderwerbsteuer auch beim Kauf von Unternehmensanteilen erheben, wenn damit Betriebsflächen übergehen",
+      "zitat": "Beim Erwerb von Anteilen eines Unternehmens (Share Deals) soll Grunderwerbsteuer entsprechend dem gehandelten Erwerbsanteil der Eigentumsflächen des betreffenden Unternehmens erhoben werden.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "402c1cd7d140a54c"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Die landeseigene Bodenmarktreserve von 20.000 ha erhalten.",
+      "zitat": "Die Bodenmarktreserve des Landes von 20.000 ha werden wir erhalten.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "e67fcc2110e540b4"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Stärkere Kontrolle und bessere Bedingungen bei Schlachttiertransporten (über eine bundesweite Nutztierstrategie)",
+      "zitat": "Im Rahmen einer bundesweit geltenden Nutztierstrategie müssen die Rahmenbedingungen für Schlachttiere bei Transporten konsequent verbessert, die Kontrollmöglichkeiten verstärkt und die Transportzeiten begrenzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "5c4f28fcc6711c2c"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Landesweiten Tiertransporterlass abschaffen; Tiertransporte sollen sich nur an der EU-Verordnung orientieren",
+      "zitat": "Den Tiertransporterlass aus dem Jahre 2019 wollen wir abschaffen. Tiertransporte sind und bleiben ein Bestandteil der Nutztierhaltung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "9b993d4e55a9a48d"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "bund",
+      "beschreibung": "Ausgleichsmaßnahmen für Bauvorhaben mit Betrieben vor Ort umsetzen; Photovoltaik darf Agrarnutzung nicht verdrängen",
+      "zitat": "Ausgleichsmaßnahmen für Bauvorhaben sind mit den landwirtschaftlichen Betrieben vor Ort produktionsintegriert umzusetzen. Photovoltaikanlagen dürfen die agrarische Nutzung nicht verdrängen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "9a9e05086820c0be"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Landesweites Verbot von Share Deals beim Erwerb landwirtschaftlicher Betriebe",
+      "zitat": "Wir wollen: […] ein landesweites Verbot von Share Deals beim Erwerb landwirtschaftlicher Betriebe",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "c2dcee5f55a10bfc"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Agrarstrukturgesetz, das Bodenpreise begrenzt und Landkonzentration verhindert",
+      "zitat": "Wir wollen: […] ein Agrarstrukturgesetz für [Land], das Bodenpreise begrenzt und Landkonzentration verhindert",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "7e05dc8b203798f8"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Grunderwerbsteuer soll auf ein höheres Niveau angehoben werden.",
+      "zitat": "Wir fordern eine Steigerung der Grunderwerbsteuer von aktuell 6,0 Prozent auf 8,0 Prozent, mindestens aber auf das [Land] Niveau von 6,5 Prozent.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "6cbd1bc8dbd90fe8"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Vollzug im Tierschutz stärken, damit Regeln praktisch umgesetzt werden",
+      "zitat": "Wir wollen: […] Vollzug im Tierschutz stärken, damit Regeln praktisch umgesetzt und so Tiere geschützt werden können.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "5064c76d729e5b84"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Neues Agrarstrukturgesetz: Zugang zu Land für ortsansässige Betriebe sichern, Flächenkonzentration verhindern, Pacht- und Kaufgeschäfte regeln.",
+      "zitat": "Deshalb fordern wir ein neues Agrarstrukturgesetz: Es soll den Zugang zu Land für ortsansässige bäuerliche Betriebe sichern, die Konzentration großer Flächen in wenigen Händen verhindern und Pacht- oder Kaufgeschäfte so regeln, dass regionale Familienbetriebe geschützt werden.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "d18657132f4225c9"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "bund",
+      "beschreibung": "Geschützte Arten wie den Wolf aus dem Jagdrecht herausnehmen.",
+      "zitat": "Geschützte Arten wie der Wolf gehören nicht ins Jagdrecht.",
+      "ursachen_ids": [
+        5507
+      ],
+      "pruefsumme": "bf773422f9773f50"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "BVVG-Flächen vollständig in Landeshoheit überführen.",
+      "zitat": "Überführung der BVVG-Flächen vollständig in Landeshoheit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "bf2b766de7dd7dbd"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Weidehaltung, Weideschlachtung und regionale Schlachtkapazitäten fördern.",
+      "zitat": "Förderung von Weidehaltung, Weideschlachtung und regionalen Schlachtkapazitäten.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "f8e5d64fa6ddc8a7"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Anonyme Anzeigen nur bei konkretem Verdacht prüfen, missbräuchliche Anzeigen gegen Betriebe unterbinden.",
+      "zitat": "Anonyme Anzeigen dürfen nicht privilegiert behandelt werden. Behörden müssen bei anonymen Hinweisen eine besonders sorgfältige Vorprüfung vornehmen und dürfen nur bei konkreten, nachvollziehbaren Verdachtsmomenten tätig werden.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "8acd1c6a2b3e833a"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Flächenfraß durch Energieanlagen stoppen, Ausbau nach dem Prinzip Effizienz vor Fläche",
+      "zitat": "Für uns gilt Effizienz vor Fläche: Wir stoppen den Flächenfraß.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "65f1c2a5c08ae08f"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Marktmechanismen entwickeln, um Tierwohl und ökologische Leistungen ökonomisch zu erfassen",
+      "zitat": "Artenvielfalt und Tierwohl wollen wir in Wert setzen. Analog zum Emissionshandel sollen neue Bewertungsmodelle und Marktmechanismen entwickelt werden, um ökologische Leistungen ökonomisch zu erfassen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "fb30d7ab15c00c57"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Vereinfachung von Genehmigungs- und Dokumentationspflichten in der Landwirtschaft, ohne Standards abzusenken.",
+      "zitat": "Genehmigungs- und Dokumentationspflichten werden vereinfacht, ohne bestehende Standards abzusenken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "d5f1a9be0d8c8859"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "bund",
+      "beschreibung": "Agrarstrukturgesetz gegen Bodenerwerb durch Investoren außerhalb der Landwirtschaft",
+      "zitat": "Bauernland gehört nicht in die Hand von Spekulanten und Investoren, die nicht aus der Landwirtschaft kommen: Wir stehen für ein Agrarstrukturgesetz, das gemeinschaftliches und öffentliches Eigentum an Grund und Boden stärkt und die Bäuer*innen schützt",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "09c468777b4c430a"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Bei der Grunderwerbsteuer Gestaltungen durch Share Deals unmöglich machen.",
+      "zitat": "Bei der Grunderwerbsteuer sollen Gestaltungen durch Share Deals unmöglich gemacht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "d0804683abdb088a"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Vorkaufsrecht des Landes für Flächen mit besonderer Umweltbedeutung ausweiten und für Naturschutzorganisationen öffnen.",
+      "zitat": "Wir wollen: […] Das Vorkaufsrecht des Landes für Flächen mit besonderer Umweltbedeutung ausweiten und auch für anerkannte Naturschutzorganisationen öffnen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "b35c5d58d3910197"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "bund",
+      "beschreibung": "Gebot des Kaufs zu kostendeckenden Preisen entlang der gesamten Lebensmittelkette einführen.",
+      "zitat": "Die Wettbewerbsposition von Landwirt*innen gegenüber anderen Akteuren der Wertschöpfungskette soll gestärkt werden. Deswegen führen wir das Gebot des Kaufs zu kostendeckenden Preisen entlang der gesamten Lebensmittelkette ein und verankern verbindliche schriftliche Verträge im Agrarorganisationen- und Lieferkettengesetz.",
+      "ursachen_ids": [
+        5503
+      ],
+      "pruefsumme": "7add10815ab44ceb"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "bund",
+      "beschreibung": "Handel mit Tieren, besonders im Internet, streng kontrollieren",
+      "zitat": "Der Handel – insbesondere im Internet – mit Tieren muss streng kontrolliert werden.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "4921a6fea1f2c13a"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Vorkaufsrecht für regionale Forstbetriebe (Grenzfall: Wald, keine Agrarfläche)",
+      "zitat": "Wir wollen: […] regionalen Forstbetrieben ein Vorkaufsrecht geben, damit Wälder dauerhaft nachhaltig bewirtschaftet werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "9c8791ac0f5e65d3"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Anlassbezogene Kontrollen in Tierhaltungsbetrieben ausbauen",
+      "zitat": "Tierheime, Wildtierzentren und Tierschutzorganisationen wollen wir besser unterstützen und die anlassbezogenen Kontrollen in Tierhaltungsbetrieben ausbauen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "76def223944f3774"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Agrardieselrückvergütung wieder vollständig einführen (Entlastung landwirtschaftlicher Betriebe).",
+      "zitat": "Landwirtschaftliche Betriebe entlasten. Wir führen die Agrardieselrückvergütung wieder vollständig ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "ae1c1bcc9dad9288"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Kostenübernahme nach Beschlagnahmen von Tieren verbindlich regeln.",
+      "zitat": "Die Kostenübernahme nach Beschlagnahmen muss endlich verbindlich geregelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "9d16762aa82f01a7"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "bund",
+      "beschreibung": "Kleine und mittelgroße Molkereien ansiedeln und erhalten, regionale Kreisläufe stärken",
+      "zitat": "Wir setzen auf regionale Wirtschaftskreisläufe mit kurzen Lieferwegen. Das macht uns nicht nur unabhängiger vom Weltmarkt, sondern stärkt auch den ländlichen Raum durch die Ansiedlung und den Erhalt von kleinen und mittelgroßen Molkereien, Schlachtereien und Lebensmittelläden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5504
+      ],
+      "pruefsumme": "f92c3c2b221fe078"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Bundesratsinitiative für Bestandsobergrenzen in der Tierhaltung (Grenzfall: Vorgabe ohne Kosten- oder Kontrollaussage)",
+      "zitat": "Wir wollen: […] eine Bundesratsinitiative für Bestandsobergrenzen in der Tierhaltung auf den Weg bringen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "9a4ab10debe7d97b"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Freiflächen-Solaranlagen auf Brach- und ertragsschwache Flächen lenken, Ackerböden ausnehmen.",
+      "zitat": "Bei Freiflächenanlagen steuern wir den Ausbau nachhaltig: Hochwertige Ackerböden bleiben der Ernährungssicherung vorbehalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "b387e50819824533"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Regeln gegen Bodenspekulationen mit preisdämpfender Wirkung",
+      "zitat": "Den Ökolandbau wollen wir stärken und gleichzeitig setzen wir uns für klare, preisdämpfende Regeln gegen Bodenspekulationen […] ein.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "28e973682a72c2df"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Neue Bauprojekte nicht auf Grün-, Wald- oder Wasserflächen zulassen; Flächensparprogramme und verpflichtende Entsiegelung",
+      "zitat": "Neue Bauprojekte dürfen nicht auf bisherigen Grün-, Wald- oder Wasserflächen entstehen. […] Wir setzen dagegen auf Flächensparprogramme und verpflichtende Entsiegelung, wo dies sinnvoll und mit geringem Aufwand möglich ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "16207a1e70de5eb6"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Aktives Bestandsmanagement von Wolf und Kormoran durch Bejagung einführen.",
+      "zitat": "Wir werden ein aktives Bestandsmanagement von unter anderem Wolf und Kormoran durch Bejagung einführen.",
+      "ursachen_ids": [
+        5507
+      ],
+      "pruefsumme": "18f98029fbb65456"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "bund",
+      "beschreibung": "Außerlandwirtschaftlichen Investoren den Zugang zum Bodenmarkt erschweren",
+      "zitat": "Flankierend dazu stellen wir uns gegen die Abnahme der landwirtschaftlichen Nutzfläche und werden außerlandwirtschaftlichen Investoren den Zugang zum Bodenmarkt erschweren.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "f10b1519e4e7459f"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "bund",
+      "beschreibung": "Förderung artgerechter Haltungssysteme in der Nutztierhaltung",
+      "zitat": "Wir werden in der Nutztierhaltung artgerechte Haltungssysteme fördern.",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "709a66ba74e49188"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Ein Verbandsklagerecht im Tierschutz einführen.",
+      "zitat": "Wir wollen: […] Ein zielführendes Tierschutzverbandsklagerecht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "52bcfe489c18dd59"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "bund",
+      "beschreibung": "Biogasanlagen mit Landwirten betreiben als zusätzliche Einnahmequelle für Betriebe",
+      "zitat": "Biogasanlagen wollen wir einvernehmlich mit unseren Landwirten betreiben und damit eine ergänzende Einnahmequelle für landwirtschaftliche Betriebe erreichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "9b09cd29b566907a"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "bund",
+      "beschreibung": "Share Deals schließen, mit denen Investoren beim Grundstückskauf Grunderwerbsteuer umgehen",
+      "zitat": "Über sogenannte „Share Deals“ können institutionelle Investoren bei einem Grundstücksverkauf die Grunderwerbsteuer umgehen. Dieses lange bekannte Schlupfloch wollen wir ebenfalls schließen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "b89bd9a2bf090e56"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "bund",
+      "beschreibung": "Kartellrecht stärken und Monopole entflechten gegen die Marktmacht von Schlachthof-, Molkerei- und Handelskonzernen",
+      "zitat": "Dafür braucht es gerechte Lieferbeziehungen sowie ein starkes und wirksames Kartellrecht. Monopole müssen entflochten werden und Preiswächter müssen durchgreifen können",
+      "ursachen_ids": [
+        5503
+      ],
+      "ursachen_offen": [
+        5504
+      ],
+      "pruefsumme": "9d77987848665d81"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "bund",
+      "beschreibung": "Tierwohlgerechtes Wirtschaften in der Landwirtschaft leichter machen und Planungssicherheit schaffen",
+      "zitat": "Wir sind sicher, dass man auch im konventionellen Bereich mit kluger Landwirtschaft gut und nachhaltig arbeiten kann: bodenschonend, tierwohlgerecht, klimaangepasst. Wir wollen es leichter machen, das zu tun, und Planungssicherheit schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "68d1f5fd63af06b9"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Bevorzugte Verpachtung landeseigener Flächen an Betriebe, die den ländlichen Raum stärken",
+      "zitat": "Wir wollen die bevorzugte Verpachtung landeseigener Flächen an Betriebe, die den ländlichen Raum stärken, fortsetzen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "d334c789202f5ce4"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Investitionshilfen für tiergerechte Ställe, Auslauf und Weidehaltung einführen, Umbau der Tierhaltung mit dem Bund sozial absichern",
+      "zitat": "Für eine zukunftsfähige Landwirtschaft werden wir: […] gemeinsam mit dem Bund den Umbau der Tierhaltung sozial absichern und Investitionshilfen für tiergerechte Ställe, Auslauf und Weidehaltung einführen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "d15fa64595bfe411"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Ablehnung einer Fleisch- oder Zuckersteuer",
+      "zitat": "Deshalb lehnen wir jede Form der gesonderten Lebensmittelbesteuerung ab, wie z. B. eine Fleisch- oder Zuckersteuer.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "84b4f8aa13873629"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Veterinärämter personell aufstocken",
+      "zitat": "[Partei] fordert: […] Die Personalaufstockung der Veterinärämter.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "2884e90b787b6f77"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Regulierung von Anteilskäufen (Share Deals) an Unternehmen mit Agrarflächen, gegen Ausverkauf an Großinvestoren",
+      "zitat": "Um die Zukunft der Landwirtschaft nachhaltig zu gestalten, ist die Regulierung von Anteilskäufen (Share Deals) an Unternehmen mit landwirtschaftlichen Flächen notwendig, um den Ausverkauf von Agrarland an Großinvestoren zu verhindern.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "305fdf8ea91fe167"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Grunderwerbsteuer erhöhen; große Unternehmen sollen beim Erwerb mehr zahlen",
+      "zitat": "Wir heben die Grunderwerbsteuer um 0,5 Prozentpunkte an. Große Unternehmen sollen künftig mehr zahlen, Ausnahmen soll es für Selbstnutzer*innen geben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "ff17eb414e562751"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Vorrang für ortsansässige und junge Landwirt:innen bei der Flächenvergabe.",
+      "zitat": "Wir wollen: […] Den Vorrang für ortsansässige und junge Landwirt:innen bei Flächenvergabe.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "5635a7ea1c878854"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Eine Prüfstelle für Tierschutz im Sport bei einem Ministerium schaffen.",
+      "zitat": "Wir wollen: […] Eine, bei einem zugehörigen Ministerium angesiedelte, Bewertungs- und Prüfstelle für Tierschutz im Sport schaffen, um Tierschutz fest als Struktur zu verankern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "a4ee80d6379b689e"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Erleichterung von Betriebsübernahmen, um landwirtschaftliche Flächen zu erhalten",
+      "zitat": "Wir wollen Betriebsübernahmen erleichtern und so landwirtschaftliche Flächen langfristig erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "4d9f371f6cc22e88"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "bund",
+      "beschreibung": "Ausweitung der Bundesförderung für tierschutzrelevante Umbauten von Haltungssystemen, zusammen mit höheren Mindesthaltungsstandards",
+      "zitat": "Wir wollen hohe Mindesthaltungsstandards für alle Tierarten, eine Ausweitung der Bundesförderung für tierschutzrelevante Umbauten von Haltungssystemen",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "e92958b0bc1775ff"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Inanspruchnahme landwirtschaftlicher und forstwirtschaftlicher Flächen als Ausgleichsflächen bei Planungsvorhaben reduzieren.",
+      "zitat": "Wir werden: […] die starke Inanspruchnahme landwirtschaftlicher und forstwirtschaftlicher Flächen als Ausgleichsflächen bei öffentlichen und privaten Planungsvorhaben reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "af068f9ed2ed73d8"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Ausschluss von Bodenspekulation und Share-Deals bei landeseigenen Flächen.",
+      "zitat": "Ausschluss von Bodenspekulation und Share-Deals bei landeseigenen Flächen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "753bdf09f7877951"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Vor-Ort-Kontrollen in der Landwirtschaft deutlich verringern und Gebühren bei Kontrollen abschaffen",
+      "zitat": "Auf Gebührenbescheide bei Kontrollen soll verzichtet werden. Die Dichte der Vor-Ort-Kontrollen soll von 5% auf 1% der Betriebe gesenkt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "35949c81e05f3257"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "bund",
+      "beschreibung": "Neubau von Agro-Photovoltaik auf landwirtschaftlichen Flächen ablehnen",
+      "zitat": "Den Neubau von Photovoltaikanlagen als Agro-PV auf landwirtschaftlichen Nutzflächen lehnen wir aufgrund ihres hohen Flächenverbrauchs ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "5838ba3092af2c17"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Schlachthöfen mehr Transparenz, höhere Kontrolldichte, unangekündigte Kontrollen ausweiten und Veterinär- und Lebensmittelüberwachung personell stärken.",
+      "zitat": "In Schlachthöfen braucht es mehr Transparenz und eine höhere Kontrolldichte. Unangekündigte Kontrollen sind auszuweiten, die Veterinär- und Lebensmittelüberwachung personell deutlich zu stärken und moderne Dokumentationsverfahren verbindlich einzusetzen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "fb312a9acfb83ac4"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Tierhaltungs-Dokumentationspflichten überprüfen und dort abbauen, wo sie keinen Nutzen für Tiergesundheit bringen.",
+      "zitat": "Wir wollen bestehende Dokumentationspflichten überprüfen und dort abbauen, wo sie keinen zusätzlichen Nutzen für Tiergesundheit oder Verbraucherschutz schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "ccd6b1696bd7569e"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "bund",
+      "beschreibung": "Bestandsregulierung des Wolfs und Ausweisung wolfsfreier Gebiete",
+      "zitat": "Die Population des Wolfes muss als einheitlicher europäischer Bestand verstanden werden. Sie wird räumlich und zahlenmäßig nach schwedischem und norwegischem Vorbild reglementiert werden. [Partei] wird die Möglichkeit einer Bestandsregulierung und die Ausweisung von wolfsfreien Gebieten umsetzen.",
+      "ursachen_ids": [
+        5507
+      ],
+      "pruefsumme": "fedb8125baeffcb8"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "bund",
+      "beschreibung": "Kartellrechtliche Prüfung im Lebensmittelhandel, um faire Erzeugerpreise zu sichern.",
+      "zitat": "Wir wollen eine kartellrechtliche Prüfung, um auch im oligopolen Lebensmittelhandel faire Erzeugerpreise und Wettbewerb zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5503
+      ],
+      "pruefsumme": "d15a85c229654f90"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Neue Windkraftanlagen in Waldgebieten des Landes verhindern (forstliche Regelungen anpassen).",
+      "zitat": "Eine [Partei]-geführte Landesregierung wird forstliche Regelungen auf Landesebene dahingehend anpassen, dass der Bau neuer Windkraftanlagen in Waldgebieten des Landes verhindert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "93072dc4fb47fb59"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "bund",
+      "beschreibung": "Flächenversiegelung reduzieren und Flächen durch Mehrfachnutzung besser nutzen.",
+      "zitat": "Flächen besser nutzen. Wir nutzen Flächen an Land und Gewässer nachhaltig. Dazu reduzieren wir die Flächenversiegelung, unterstützen die kluge Flächennutzung durch Doppel- und Mehrfachnutzungen und verbessern die Ausgleichsmaßnahmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "e8ff12c575b772f7"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "land",
+      "beschreibung": "Bekämpfung des illegalen Welpenhandels in einer Landesstelle zentralisieren",
+      "zitat": "[Partei] fordert: […] Die Zentralisierung der Bekämpfung des illegalen Welpenhandels.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "2135ab834578825f"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Kontrollen bündeln, Doppelprüfungen abschaffen und verbindliche Bearbeitungsfristen einführen.",
+      "zitat": "Bündelung von Kontrollen, Abschaffung von Doppelprüfungen und Einführung verbindlicher Bearbeitungsfristen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "b886d00ca5f36319"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "Kommunales Vorkaufsrecht sichern und ausweiten gegen Bodenspekulation",
+      "zitat": "Deshalb wollen wir das kommunale Vorkaufsrecht sichern und ausweiten, um Bodenspekulation zu verhindern und die Schaffung von bezahlbarem Wohnraum sowie gemeinwohlorientierter Infrastruktur zu unterstützen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "06878c878eec0e6b"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Flächensparziele und Flächenkontingente in der Raumordnung einführen.",
+      "zitat": "Wir wollen: […] Die Einführung von Flächensparzielen und Flächenkontingenten in der Raumordnung, sowie eine dem Klimaschutz angepasste Entwicklung von Industrie- und Gewerbeflächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "2f95178cfceb99fc"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "land",
+      "beschreibung": "Ausbau von Freiflächen-Photovoltaik auf Agrarflächen ablehnen; Vorrang für Dachflächen und bereits versiegelte Flächen.",
+      "zitat": "Einen massiven Ausbau von Freiflächen-PV auf landwirtschaftlichen Flächen lehnen wir deshalb ab. Hochwertige Ackerflächen dürfen dem Nahrungsmittelanbau nicht entzogen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "1ba249ac7bf76d80"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Verpflichtende Strukturvielfalt auf Freiflächen-Photovoltaikanlagen",
+      "zitat": "Für Freiflächen-Photovoltaikanlagen müssen konkrete Maßnahmen für Strukturvielfalt wie Hecken, Rohbodenstellen, Totholzhaufen und heimische Ruderalvegetation verpflichtend festgeschrieben werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "eff98a83b6033b7a"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Land soll als größter Flächeneigentümer eine aktivere Strukturpolitik betreiben und Junglandwirte unterstützen.",
+      "zitat": "Hier muss das Land als größter Flächeneigentümer eine stärkere Rolle im Hinblick auf eine aktive Strukturpolitik übernehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "bb364aecc2fbae59"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Doppelte Grunderwerbsteuer beim Weiterverkauf von Land durch die Landgesellschaft an Landwirte abschaffen",
+      "zitat": "Das werden wir ändern und im Grunderwerbsteuergesetz die Voraussetzungen dafür schaffen, dass [Land] auf diese Doppelbesteuerung verzichten kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "79f674cfe58202a1"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Masterplan Tierhaltung mit fachlichen Leitlinien aufstellen und den Tierbestand nachhaltig erhöhen.",
+      "zitat": "Entwicklung eines Masterplans Tierhaltung [Land] mit klaren, fachlich begründeten Leitlinien und dem Ziel, den Tierbestand in [Land] nachhaltig auf ein gesundes Maß zu erhöhen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "eb729d40a6c6e5e9"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Öffentlicher Grund und Boden wird nicht mehr privatisiert und soll in einem Bodensicherungsgesetz festgeschrieben werden.",
+      "zitat": "Öffentlicher Grund und Boden wird nicht mehr privatisiert, sondern bleibt als „Allmende“ dauerhaft in öffentlicher Hand oder gemeinwohlorientierter Trägerschaft.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "b9f423640ca24ce0"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "bund",
+      "beschreibung": "Schächten nur nach ausreichender Betäubung, über den gesamten Schlachtvorgang",
+      "zitat": "Die Schlachtung nach religiösen Ritualen (Schächten) ist nur nach ausreichender Betäubung zu gestatten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "c26c9d33bd04c1cc"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "bund",
+      "beschreibung": "Abschaffung der Erbschaftsteuer, auch für die Übergabe von Höfen",
+      "zitat": "[Partei] will die derzeit zur Erhebung ausgesetzte Vermögensteuer sowie die Erbschaftssteuer abschaffen.",
+      "ursachen_ids": [
+        5505
+      ],
+      "pruefsumme": "675e6e992604bcf4"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "bund",
+      "beschreibung": "Eigenständige Rechtsform für Unternehmen mit gebundenem Vermögen, die die treuhänderische Nachfolge im Mittelstand erleichtert",
+      "zitat": "Wir wollen mit der „Gesellschaft mit gebundenem Vermögen” eine eigenständige […] Rechtsform einführen, die Nachfolgerinnen und Nachfolgern im Mittelstand – zum Beispiel aus der Belegschaft – die treuhänderische Nachfolge einfacher ermöglicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "c386455a9f22c410"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "bund",
+      "beschreibung": "Bürokratie in der Landwirtschaft zurückfahren, um bäuerliche Betriebe zu entlasten",
+      "zitat": "Die völlig aus dem Ruder gelaufene Bürokratie und Überregulierung fahren wir Schritt für Schritt zurück, um die bäuerlichen Betriebe umfangreich zu entlasten.",
+      "ursachen_ids": [
+        5505
+      ],
+      "pruefsumme": "6a9d9c4f1fbfcee4"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "bund",
+      "beschreibung": "Landwirte durch Innovation statt Subventionen unabhängig von staatlichen Zuwendungen machen.",
+      "zitat": "Durch den Fokus auf Produktivitätssteigerung und Innovationen statt ineffektiver Subventionen machen wir Landwirte unabhängig von staatlichen Zuwendungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "cfff8050a758d338"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "bund",
+      "beschreibung": "Direktvermarktung und bessere Marktstellung für faire Erzeugerpreise",
+      "zitat": "Wir setzen uns für faire Erzeugerpreise und eine bessere Marktstellung u.a. durch Direktvermarktung ein.",
+      "ursachen_ids": [
+        5503
+      ],
+      "pruefsumme": "4516764ac5401b05"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Agrarstrukturgesetz gegen Bodenspekulation.",
+      "zitat": "Wir wollen: […] Ein Agrarstrukturgesetz gegen Bodenspekulation.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "5d3de5f23ee08dc8"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Tiergerechte Haltungsstandards strikt einhalten.",
+      "zitat": "Qualzuchten sind entschieden zu unterbinden, tiergerechte Haltungsstandards strikt einzuhalten",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "757a89b4206deafd"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "bund",
+      "beschreibung": "Steuerschlupflöcher bei Immobiliengeschäften wie Share Deals schließen.",
+      "zitat": "Steuerschlupflöcher bei Immobiliengeschäften, etwa über sogenannte Share Deals, sind zu schließen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "f7ca2d227826dfe5"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "bund",
+      "beschreibung": "Vererbte Vermögen oberhalb der Freibeträge gleich besteuern",
+      "zitat": "Aktuell gilt: je höher das Erbvermögen, desto niedriger der effektive Steuersatz. […] Das wollen wir verändern und alle vererbten Vermögen oberhalb der Freibeträge gleich besteuern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "7200430bae0a16c0"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Flächenschonender Ausbau erneuerbarer Energien, Vorrang für Dach- und Konversionsflächen",
+      "zitat": "Beim Ausbau erneuerbarer Energien setzen wir konsequent auf flächenschonende Lösungen, um die Auswirkungen auf Natur und Bevölkerung so gering wie möglich zu halten und zugleich die heimische Lebensmittelproduktion zu sichern. Die Nutzung von Dach- und Konversionsflächen […] wollen wir daher stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "297fcc5c2f078077"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "land",
+      "beschreibung": "Ausnahme für betäubungslose rituelle Schlachtung (Schächten) streichen.",
+      "zitat": "Wir werden uns deshalb dafür einsetzen, dass der entsprechende Ausnahmetatbestand (§ 4a Abs. 2 Nr. 2 Tierschutzgesetz) gestrichen wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "6e444f968518003e"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Stärkung der Veterinärämter für Kontrolle und Durchsetzung des Qualzucht-Verbots",
+      "zitat": "Wir setzen uns für die Stärkung der Veterinärämter ein, um die Kontrolle und Durchsetzung des Verbots von Qualzuchten anhand der Leitlinien des Bundesministeriums für Landwirtschaft, Ernährung und Heimat (BMLEH) zu verbessern.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "eb6516ffe8435dd9"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Verkehrsinfrastruktur unterirdisch und in der Höhe ausbauen, um den Flächenverbrauch zu senken",
+      "zitat": "Kluge Verkehrskonzepte in drei Dimensionen reduzieren den Flächenverbrauch deutlich und schaffen Raum für Grünanlagen, Aufenthaltsflächen und Begegnung. Wir werden den Ausbau von Verkehrsinfrastrukturen unter der Erde vorantreiben, zum Beispiel durch neue U-Bahn-Linien und unterirdische Parkplätze.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "0fa4dcfb85e121ef"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "bund",
+      "beschreibung": "Qualzuchten endgültig beenden und die Zucht stärker auf Tiergesundheit ausrichten.",
+      "zitat": "Wir werden die Zucht stärker auf Tiergesundheit ausrichten und die bereits verbotenen Qualzuchten von Tieren endgültig beenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "0674092e18922b2f"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Kompensationsmaßnahmen stärker in die landwirtschaftliche Produktion integrieren, um den Verbrauch von Agrarflächen zu verringern",
+      "zitat": "Wir setzen auf eine konsequente Schwerpunktsetzung bei produktionsintegrierten Kompensationsmaßnahmen. Unser Ziel ist es, den zusätzlichen Verbrauch landwirtschaftlicher Nutzflächen deutlich zu verringern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "3bf691a58efb9d1c"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "land",
+      "beschreibung": "Kennzeichnungs- und Registrierungspflicht für Heimtiere (Grenzfall: kein Stallbezug)",
+      "zitat": "Wir wollen: […] eine landesweite Kennzeichnungs- und Registrierungspflicht für alle Heimtiere einführen, um Tierhaltung nachvollziehbar zu machen und Aussetzungen sowie Wiederholungsfälle zu verhindern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "4811ede1095ccea2"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Tiertransporte begrenzen und Kontrollen verschärfen.",
+      "zitat": "Wir wollen: […] Eine Begrenzung von Tiertransporten und strengere Kontrollen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "37126b69611bc56f"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "Versiegelung von Acker- und Kulturland durch Solarparks stoppen; Solaranlagen nur auf bereits versiegelten Flächen.",
+      "zitat": "Deshalb wird eine [Partei]-geführte Landesregierung darauf hinwirken, dass die Versiegelung von wertvollem Kultur- und Ackerland auf dem Altar einer utopischen Energiepolitik gestoppt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "0ee46880288c724c"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "bund",
+      "beschreibung": "Erhalt regionaler Schlachthöfe und mobile Schlachtung durch Weideschuss",
+      "zitat": "Wir setzen uns für den Erhalt regionaler Schlachthöfe und die Möglichkeit mobiler Schlachtung durch Weideschuss ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "ed24adbcdb113a55"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "bund",
+      "beschreibung": "Mindesterzeugerpreise für Landwirt*innen, wo nötig",
+      "zitat": "Wo es nötig ist, wollen wir mit Mindesterzeugerpreisen Landwirt*innen schützen.",
+      "ursachen_ids": [
+        5503
+      ],
+      "pruefsumme": "99df6537cea41340"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "bund",
+      "beschreibung": "Vorrangflächen für Nahrungsmittelproduktion im Planungsrecht einführen.",
+      "zitat": "Daher wollen wir im Planungsrecht Vorrangflächen für die Nahrungsmittelproduktion einführen und Agri-Photovoltaik und weitere Ansätze zu höherer Flächeneffizienz stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "9b6dc0926a5877f9"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "bund",
+      "beschreibung": "Haltungskennzeichnung auf andere Tierarten und die Außer-Haus-Verpflegung ausweiten.",
+      "zitat": "Wir haben die Haltungskennzeichnung für Schweinefleisch eingeführt und ermöglichen Verbraucher*innen damit eine bewusste Kaufentscheidung. Diese Kennzeichnung werden wir bürokratiearm auch auf die anderen Tierarten und die Außer-Haus-Verpflegung ausweiten.",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "78d708b2971a7952"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Kommunale Boden- und Gebäudefonds einsetzen, um den Flächenverbrauch zu begrenzen.",
+      "zitat": "Kommunale Boden- und Gebäudefonds, behutsame Nachverdichtung sowie der Grundsatz „Sanierung vor Neubau“ sollen den Flächenverbrauch begrenzen und vorhandene Strukturen besser nutzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "cf3831f9fb448ab1"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "bund",
+      "beschreibung": "Mehr EU-Freihandelsabkommen abschließen, um Exportmärkte zu öffnen.",
+      "zitat": "Wir fordern die EU auf, so viele Freihandelsabkommen wie möglich abzuschließen.",
+      "ursachen_ids": [
+        5503
+      ],
+      "pruefsumme": "97a838a39e0d45e6"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "bund",
+      "beschreibung": "Herdenschutz unterstützen und unbürokratische Entschädigungen für Weidetierhalter zahlen.",
+      "zitat": "Wir schaffen die Balance zwischen pragmatischen Lösungen vor Ort wie zum Beispiel schnelleren und unkomplizierteren Abschüssen von Wölfen in problematischen Ausnahmefällen, Koexistenzmaßnahmen wie Herdenschutz, unbürokratischen Entschädigungen und den Anforderungen des Naturschutzes.",
+      "ursachen_ids": [
+        5507
+      ],
+      "pruefsumme": "04fc7680af95809b"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "bund",
+      "beschreibung": "Rechtsform Verantwortungseigentum, damit Firmen ohne geeignete familieninterne Nachfolger bestehen bleiben",
+      "zitat": "Zugleich wollen wir Firmeninhabern mit der neuen Rechtsform des Verantwortungseigentums die Möglichkeit geben, durch Umwandlung ihres Unternehmens in eine „Gesellschaft mit gebundenem Vermögen“ Liquiditätsabfluss zu vermeiden und außerdem den Fortbestand der Firma auch ohne geeignete familieninterne Nachfolger abzusichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "69aa3f5eb5e1bb84"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "bund",
+      "beschreibung": "Steuerliche Entlastung für Existenzgründer in der Landwirtschaft",
+      "zitat": "Wir werden Existenzgründer steuerlich entlasten.",
+      "ursachen_ids": [
+        5505
+      ],
+      "pruefsumme": "370eba2ba6fd12bf"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Land fordert vom Bund die Übertragung der noch nicht privatisierten BVVG-Flächen in die Landeshoheit",
+      "zitat": "Wir bleiben bei unserer Forderung an den Bund, dass die noch nicht privatisierten BVVG - Flächen in [Land] - [Land] in die Landeshoheit übertragen werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "599e675f13e5b29d"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Existenzgründungsfonds für Bio-Junglandwirte, um junge Höfe zu sichern",
+      "zitat": "Für ein [Land], das auch morgen lebenswert ist, fordern wir: […] Wir sichern junge Höfe, indem wir Existenzgründungsfonds für Bio-Junglandwirte schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "b430a3ffc36ca58a"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "bund",
+      "beschreibung": "Lebendtiertransporte auf höchstens vier Stunden begrenzen; dafür ausreichend Amtstierärzte",
+      "zitat": "Lebendtiertransporte wollen wir auf maximal vier Stunden begrenzen. Dafür braucht es ausreichend Amtstierärzte.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "24d02fe048a669ca"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Gezielte Förderung der Weidetierhaltung.",
+      "zitat": "Wir wollen: […] Die gezielte Förderung von Weidetierhaltung auch zur Erreichung von naturschutzfachlichen Zielstellungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "bc58b83f048f1d84"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Bei BVVG-Flächen Verkauf an ortsansässige Landwirte durchsetzen.",
+      "zitat": "Auch bezüglich der BVVG-Flächen werden wir uns auf allen Ebenen für den Verkauf an ortsansässige Landwirte einsetzen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "bd8f812f03130966"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "land",
+      "beschreibung": "Förderung von Investitionen in tiergerechte Haltungssysteme und in den Umbau zu höheren Haltungsstufen.",
+      "zitat": "Investitionen in tiergerechte Haltungssysteme werden gefördert. Umbauprogramme des Bundes werden unterstützt, um neue Marktchancen für höhere Haltungsstufen zu erschließen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "cf77e17b54e97920"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "bund",
+      "beschreibung": "Agrarförderung berücksichtigt Familienbetriebe und vereinfacht die Hofnachfolge",
+      "zitat": "Die Agrarförderung muss die Leistungen von Familienbetrieben und Genossenschaften berücksichtigen sowie die Hofnachfolge vereinfachen.",
+      "ursachen_ids": [
+        5505
+      ],
+      "pruefsumme": "3dcc8e5497c74824"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "Landes- und kommunale Flächen vor Privatisierung schützen.",
+      "zitat": "Wir wollen: […] Landes- und kommunale Flächen vor Privatisierung schützen und für sozialen Wohnungsbau sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "008f7c0c300065fd"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "bund",
+      "beschreibung": "Flächenzertifikatehandel als Instrument gegen den Flächenverbrauch.",
+      "zitat": "Mit Raumordnung, Stadt- und Regionalplanung allein ließ sich der Flächenverbrauch nicht wirksam reduzieren. Deshalb setzen wir auf neue Instrumente wie den Flächenzertifikatehandel oder ein Baulandabgabemodell.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "1dc1795e5a1989cf"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "land",
+      "beschreibung": "Kontrollpflichten für Direktvermarkter auf ein dem Produktionsumfang angemessenes Maß reduzieren.",
+      "zitat": "Wir setzen uns für Erleichterungen bei Kennzeichnungsvorschriften für Direktvermarkter ein und reduzieren die Kontrollpflichten auf ein dem Produktionsumfang angemessenes Maß.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "273268c145be2408"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Faire Erzeugerpreise und Transparenz entlang der Lieferketten durchsetzen (Grenzfall: Preise nicht haltungsspezifisch)",
+      "zitat": "Wir wollen: […] faire Erzeugerpreise und Transparenz entlang der Lieferketten durchsetzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "4db3bbf50b45b1cd"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Vorkaufsrechte für Mitarbeitende bei Unternehmensnachfolgen.",
+      "zitat": "Wir wollen: […] Belegschaftsgenossenschaften und Nachfolgeprojekte unterstützen, Vorkaufsrechte für Mitarbeiter:innen und einen Landes-Beteiligungsfonds.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "795f8dc20b2c2328"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "bund",
+      "beschreibung": "Den Einstieg junger Landwirtinnen und Landwirte erleichtern.",
+      "zitat": "Insbesondere für junge […] Landwirt*innen wollen wir den Einstieg erleichtern.",
+      "ursachen_ids": [
+        5505
+      ],
+      "pruefsumme": "e5422594049dce9c"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "land",
+      "beschreibung": "Einsatz auf Bundesebene für höhere Haltungsstandards bei Heim- und Nutztieren.",
+      "zitat": "Auf Bundesebene setzen wir uns für höhere Standards bei der Haltung von Heim- und sogenannten Nutztieren […] ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "776c839473501aaa"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "bund",
+      "beschreibung": "Tiertransporte auf höchstens sechs Stunden begrenzen",
+      "zitat": "Im Sinne des Tierwohls ist ein Transport von sechs Stunden nicht zu überschreiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "9d4c5c975d55ef74"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Durchsetzung der Mindestanforderungen an Haltung, Platzangebot und Beschäftigung in privater Tierhaltung",
+      "zitat": "Die Mindestanforderungen an Haltung, Platzangebot und Beschäftigung müssen entsprechend den artspezifischen Bedürfnissen durchgesetzt werden, um das Wohlbefinden der Tiere in privater Haltung zu sichern.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "7ea6cb737401ffc3"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "land",
+      "beschreibung": "Zusammenarbeit zwischen Veterinärbehörden und Betrieben stärken.",
+      "zitat": "Stärkung der Zusammenarbeit zwischen Veterinärbehörden und Betrieben auf Augenhöhe.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "d58500ddd901d678"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "land",
+      "beschreibung": "Qualzuchten strenger kontrollieren und durch Rückzuchtprogramme beenden.",
+      "zitat": "Qualzuchten sind strenger zu kontrollieren und durch Rückzuchtprogramme zu beenden.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "044e2aa26401a35e"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "land",
+      "beschreibung": "Förderung der Weidetierhaltung je Großvieheinheit.",
+      "zitat": "Unsere Weidetierhaltung werden wir in der Wirtschaftlichkeit je Großvieheinheit unterstützen um Biodiversität und Artenvielfalt positiv zu fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "839e84a695eb735d"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Verpflichtende regelmäßige Bestandsrundgänge durch Tierärzt*innen, um den Prüfaufwand zu senken",
+      "zitat": "Weiterhin setzen wir uns dafür ein, dass […] regelmäßige Bestandsrundgänge durch die bestandsbetreuenden Tierärzt*innen verpflichtend gemacht werden mit dem Effekt, in Summe den Prüfaufwand […] zu reduzieren.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "42c2afc749ba62b4"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "land",
+      "beschreibung": "Vereinfachungen im Baurecht und bei Stallgenehmigungen sowie ein Moratorium bei technischen Standards für Tierhaltung.",
+      "zitat": "Im Baurecht und bei Stallgenehmigungsverfahren wollen wir Vereinfachungen und ein Moratorium bei technischen Standards umsetzen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "06f67df47e3ab178"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht für Tierschutzverbände, um Verstöße gegen das Tierschutzrecht gerichtlich zu verfolgen",
+      "zitat": "Wir wollen: […] ein Verbandsklagerecht für Tierschutzverbände einführen, damit Verstöße gegen das Tierschutzrecht wirksam geprüft und gerichtlich verfolgt werden können.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "5f61accdecc87314"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "land",
+      "beschreibung": "Veterinärämter sollen Tierschutzprüfungen effizienter machen, mit Fokus auf erkennbare Schmerzen",
+      "zitat": "Damit dem Tierschutz bessere Geltung verschafft wird, wollen wir die Prüfroutinen für die Veterinärämter effizienter machen, indem ein verstärkter Fokus auf äußerlich erkennbare Schmerzen gesetzt wird.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "1dc5dc591e3190c8"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "bund",
+      "beschreibung": "Junge Landwirtinnen und Landwirte besser fördern und Planungs- und Finanzierungssicherheit für Betriebsübergaben schaffen.",
+      "zitat": "Generationenwechsel sicherstellen. Dafür müssen junge Landwirtinnen und Landwirte flächendeckend besser gefördert werden. Wir sorgen für Planungs- und Finanzierungssicherheit, damit unsere Betriebe eine Zukunft haben.",
+      "ursachen_ids": [
+        5505
+      ],
+      "pruefsumme": "c69ab9dc0594198f"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "bund",
+      "beschreibung": "Starkes Kartellrecht, damit marktbeherrschende Konzerne entflochten werden können",
+      "zitat": "Notwendig ist außerdem ein starkes Kartellrecht, sodass marktbeherrschende Konzerne entflochten werden können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5503
+      ],
+      "pruefsumme": "b6a20da5b1106e0a"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "land",
+      "beschreibung": "Mehr Innenentwicklung mit Fördermitteln statt Versiegelung von Grün- und Freiflächen.",
+      "zitat": "Wir wollen lebendige Bezirke mit gemischten Vierteln, klimaneutraler Mobilität, mehr Grün und Wasserflächen. Dafür stocken wir Fördermittel auf und stärken Maßnahmen zur Innenentwicklung, statt Grün- und Freiflächen zu versiegeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "5ad925ced8ffe476"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Pflicht zur Solarnutzung auf Neubauten und Dachsanierungen bei Industrie, Gewerbe und Infrastruktur",
+      "zitat": "Wir setzen uns dafür ein, eine Pflicht zur Nutzung von Solarenergie auf Neubauten und umfänglichen Dachsanierungen in Industrie, Gewerbe und Infrastruktur anzuwenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "115f8a8cb0f57e5a"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "land",
+      "beschreibung": "Planungssicherheit und beschleunigte Genehmigungsverfahren für Tierhalter",
+      "zitat": "Wir stehen für eine sichere und zukunftsfähige Tierhaltung. Dazu gehören Planungs- und Investitionssicherheit für Tierhalter, ein praxisgerechtes Bau- und Immissionsschutzrecht und beschleunigte Genehmigungsverfahren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "cc6dcdf71953f8f0"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "bund",
+      "beschreibung": "Berichts- und Dokumentationspflichten in der Landwirtschaft spürbar abbauen.",
+      "zitat": "Bei Bürokratie ausmisten. Wir bauen Berichts- und Dokumentationspflichten spürbar ab, stellen uns neuen EU-Pflichten frühzeitig entgegen und setzen stattdessen auf Marktwirtschaft und Vertrauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "89c731ee64c706a5"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "land",
+      "beschreibung": "Bildungsangebote in Schulen und mobile Beratungsteams für ländliche Regionen zur Umsetzung des Tierschutzes.",
+      "zitat": "Dafür sind Bildungsangebote in Schulen sowie mobile Beratungsteams für ländliche Regionen notwendig.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "e57f9fc4abefd5db"
+    },
+    {
+      "kennung": "M176",
+      "ebene": "land",
+      "beschreibung": "Bürgerenergie mit bevorzugtem Zugang zu Landesflächen stärken",
+      "zitat": "Bürgerenergie stärken, u. a. durch einen Bürgerenergiefonds und bessere Beteiligungsmöglichkeiten durch bevorzugten Zugang zu Landesflächen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "d543701a44416183"
+    },
+    {
+      "kennung": "M177",
+      "ebene": "land",
+      "beschreibung": "Einfluss der großen Handelskonzerne auf Haltungsstandards begrenzen (Grenzfall: Absatz)",
+      "zitat": "Wir wollen: […] den Einfluss der großen Supermarkt- und Discounter-Konzerne auf Haltungsstandards begrenzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "457d2c0b28e5639f"
+    },
+    {
+      "kennung": "M178",
+      "ebene": "land",
+      "beschreibung": "Photovoltaik vorrangig auf Dächer und versiegelte Flächen, nicht auf Ackerland oder in den Wald.",
+      "zitat": "Neue Photovoltaikanlagen gehören auf Dächer, Parkplatzüberdachungen und bereits versiegelte Flächen – nicht auf Ackerland oder in den Wald.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "fc3140ca0e4e7138"
+    },
+    {
+      "kennung": "M179",
+      "ebene": "land",
+      "beschreibung": "Leistungen für Tierwohl, Klima-, Natur- und Umweltschutz honorieren.",
+      "zitat": "Wir wollen: […] Leistungen für Tierwohl, Klima-, Natur- und Umweltschutz honorieren.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "d1e8140a19d30c48"
+    },
+    {
+      "kennung": "M180",
+      "ebene": "land",
+      "beschreibung": "Wiedereinführung eines Vorkaufsrechts, damit Wohnraum gemeinwohlorientiert vermietet werden kann.",
+      "zitat": "Um der Spekulation mit Wohnraum Einhalt zu gebieten, streiten wir für die Wiedereinführung des Vorkaufsrechts zu Kaufpreisen, die eine gemeinwohlorientierte Vermietung ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "840cfd76ccddae05"
+    },
+    {
+      "kennung": "M181",
+      "ebene": "bund",
+      "beschreibung": "Share Deals beim Kauf landwirtschaftlicher Flächen entgegentreten.",
+      "zitat": "Dem Ausverkauf landwirtschaftlichen Bodens durch sogenannte Share Deals treten wir entschieden entgegen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "721c0bfd4f62c27f"
+    },
+    {
+      "kennung": "M182",
+      "ebene": "land",
+      "beschreibung": "Bezahlbare, langfristige Pachtmodelle für Jung- und Familienbetriebe.",
+      "zitat": "Bezahlbare, langfristige Pachtmodelle für Jung- und Familienbetriebe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "3fda427c52259d36"
+    },
+    {
+      "kennung": "M183",
+      "ebene": "land",
+      "beschreibung": "Begrenzung großflächiger Bodenversiegelung und industrieller Anlagen in wertvollen Agrarregionen",
+      "zitat": "Indem wir großflächige Bodenversiegelung und industrielle Anlagen in landwirtschaftlich wertvollen Regionen begrenzen, können wir den Verlust von Agrarland und die damit verbundene Verringerung der Anbaufläche verhindern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "a79abe38a4b03413"
+    },
+    {
+      "kennung": "M184",
+      "ebene": "land",
+      "beschreibung": "Gegen unseriöse Anbieter im illegalen Heimtierhandel vorgehen, Online-Plattformen stärker kontrollieren.",
+      "zitat": "Der illegale Handel mit Heimtieren verursacht großes Tierleid und muss konsequent unterbunden werden. Wir werden deshalb entschlossen gegen unseriöse Anbieter vorgehen und klare Regeln schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "5033a44a5e964780"
+    },
+    {
+      "kennung": "M185",
+      "ebene": "land",
+      "beschreibung": "Einhaltung von Brandschutzvorgaben in Tierhaltungsbetrieben konsequent kontrollieren",
+      "zitat": "Für einen verantwortungsvollen Tierschutz wollen wir: […] die Einhaltung von Brandschutzvorgaben in Tierhaltungsbetrieben konsequent kontrollieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "59acea2fa65bc87a"
+    },
+    {
+      "kennung": "M186",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Tierschutzbeauftragte in der Landesregierung und Verbandsklagerecht für anerkannte Tierschutzorganisationen",
+      "zitat": "Mit einer oder einem unabhängigen Tierschutzbeauftragten und einem Verbandsklagerecht für anerkannte Verbände wollen wir Tierschutzbelange stärker durchsetzen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "bd71d74412a14f2d"
+    },
+    {
+      "kennung": "M187",
+      "ebene": "land",
+      "beschreibung": "Öffentliche Gelder an Umwelt- und Sozialstandards sowie artgerechte Tierhaltung koppeln",
+      "zitat": "Wir wollen: […] öffentliche Gelder gezielt an Umwelt- und Sozialstandards sowie artgerechte Tierhaltung koppeln",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "836cad80894802ba"
+    },
+    {
+      "kennung": "M188",
+      "ebene": "land",
+      "beschreibung": "Förderung von Stallneubau und Stallumbauten für mehr Tierwohl",
+      "zitat": "Wir wollen auch weiterhin den Stallneubau und Stallumbauten für mehr Tierwohl unterstützen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "1576301764f006f2"
+    },
+    {
+      "kennung": "M189",
+      "ebene": "land",
+      "beschreibung": "Wiederaufbau regionaler Schlachtstrukturen, um Tiertransporte zu verkürzen.",
+      "zitat": "Wir sorgen für den gezielten Wiederaufbau von Schlachtstrukturen auch in [Land], um Transportwege deutlich zu verkürzen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "5a28a45405dc7ba8"
+    },
+    {
+      "kennung": "M190",
+      "ebene": "bund",
+      "beschreibung": "Flächengebundene Tierhaltung mit Obergrenze je Hektar und Abbau der Viehbestände statt Megaställen",
+      "zitat": "Statt Megaställen wollen wir für das Wohl von Menschen und Tieren eine flächengebundene Tierhaltung (maximal 1,5 Großvieheinheiten pro Hektar) und damit die Reduzierung der Viehbestände in der Bundesrepublik",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "05ef30d9bc0c6cb7"
+    },
+    {
+      "kennung": "M191",
+      "ebene": "land",
+      "beschreibung": "Eigentumsübertragungen von Flächen nur im Zusammenhang mit Hofübernahmen oder Hoferweiterungen zulassen.",
+      "zitat": "Eigentumsübertragungen nur im Zusammenhang mit Hofübernahmen oder –erweiterungen zulassen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "e131d2d4cfc7b2d3"
+    },
+    {
+      "kennung": "M192",
+      "ebene": "land",
+      "beschreibung": "Flächengebundene Tierhaltung priorisieren, keine neuen überdimensionierten Tierhaltungsanlagen.",
+      "zitat": "Wir wollen: […] Flächengebundene Tierhaltung priorisieren und keine neuen überdimensionierten Tierhaltungsanlagen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "f75f7556b6bdbe57"
+    },
+    {
+      "kennung": "M193",
+      "ebene": "land",
+      "beschreibung": "Anreize für die Hofübergabe an die nächste Generation setzen.",
+      "zitat": "Besondere Anreize für die Hofübergabe an die nächste Generation setzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "4d0c5ff5baae4297"
+    },
+    {
+      "kennung": "M194",
+      "ebene": "land",
+      "beschreibung": "Hütehunde und Schutzzäune für Weidetierhaltung auch im Unterhalt fördern",
+      "zitat": "Für einen verantwortungsvollen Tierschutz wollen wir: […] die Weidehaltung stärken, indem wir Hütehunde und Schutzzäune nicht nur in der Anschaffung, sondern auch im Unterhalt fördern.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "3f32a6a18ab4f6d2"
+    },
+    {
+      "kennung": "M195",
+      "ebene": "bund",
+      "beschreibung": "Staatliche Vorgaben sollen kein weiteres Höfesterben auslösen",
+      "zitat": "Staatliche Vorgaben dürfen zu keinem weiteren Höfesterben führen.",
+      "ursachen_ids": [
+        5505
+      ],
+      "ursachen_offen": [
+        5502
+      ],
+      "pruefsumme": "a2faa2a2405832a8"
+    },
+    {
+      "kennung": "M196",
+      "ebene": "land",
+      "beschreibung": "Inanspruchnahme landwirtschaftlicher Flächen für andere Zwecke deutlich begrenzen.",
+      "zitat": "Die Inanspruchnahme landwirtschaftlicher Nutzflächen für andere Zwecke – etwa Versiegelung, Industrieansiedlungen auf der „grünen Wiese“, Zersiedelung oder Ausgleichsmaßnahmen – wollen wir deutlich begrenzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "63a122a25bf9659e"
+    },
+    {
+      "kennung": "M197",
+      "ebene": "bund",
+      "beschreibung": "Unnötige Bürokratie für Landwirte abbauen; Umweltauflagen mit Übergangszeiten und Förderung",
+      "zitat": "Unnötige Bürokratie, die den Landwirten das Leben schwer machen, muss abgebaut werden. Bei Umweltauflagen sind Landwirte einzubeziehen und Kompromisse durch angemessene Übergangszeiträume und unbürokratische Förderungen zu finden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "6fb238c19f133013"
+    },
+    {
+      "kennung": "M198",
+      "ebene": "land",
+      "beschreibung": "Sozialverträglicher Umbau der Tierhaltung mit hohen Standards.",
+      "zitat": "Wir wollen: […] Einen sozialverträglichen Umbau der Tierhaltung mit hohen Standards.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "f9b49531e7ef6a8d"
+    },
+    {
+      "kennung": "M199",
+      "ebene": "land",
+      "beschreibung": "Flächenziel beim Windenergieausbau durch ein Leistungsziel ersetzen.",
+      "zitat": "Wir setzen uns dafür ein, das bisherige starre Flächenziel beim Ausbau der Windenergie durch ein Leistungsziel zu ersetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "d52cb6d12e5a9b11"
+    },
+    {
+      "kennung": "M200",
+      "ebene": "land",
+      "beschreibung": "Erwerb großer Wohnungsbestände durch renditeorientierte Investoren klar begrenzen.",
+      "zitat": "Der Erwerb großer Wohnungsbestände durch renditeorientierte Investoren muss dabei klar begrenzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "a41283ecedda0adc"
+    },
+    {
+      "kennung": "M201",
+      "ebene": "bund",
+      "beschreibung": "Grunderwerbsteuer für Anteilskäufe (Co-Investments) nach Beteiligungsquote",
+      "zitat": "durch mehrere Personen oder Gesellschaften (sogenannte Co-Investments) wird entsprechend der jeweiligen Beteiligungsquote besteuert. Dadurch werden Share Deals weitgehend unattraktiv",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "16045591a7fd2165"
+    },
+    {
+      "kennung": "M202",
+      "ebene": "land",
+      "beschreibung": "Das Tierschutz-Verbandsklagegesetz wird weiterentwickelt.",
+      "zitat": "Das [Land] Tierschutzverbandsklagegesetz wird weiterentwickelt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "8ca329b0443e1108"
+    },
+    {
+      "kennung": "M203",
+      "ebene": "land",
+      "beschreibung": "Auf landeseigenen Flächen mit gutem Beispiel vorangehen (ohne konkrete Maßnahme benannt)",
+      "zitat": "Auf landeseigenen Flächen wollen wir mit gutem Beispiel vorangehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "00bd656e38e3e3f9"
+    },
+    {
+      "kennung": "M204",
+      "ebene": "land",
+      "beschreibung": "Zentrales Landesregister für Tierhaltungs- und Betreuungsverbote",
+      "zitat": "Wir wollen: […] ein zentrales Landesregister für Tierhaltungs- und Betreuungsverbote schaffen, damit Verstöße nachvollziehbar sind und Verbote nicht durch Wohnortswechsel umgangen werden können.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "4da8755c6e1b97a2"
+    },
+    {
+      "kennung": "M205",
+      "ebene": "land",
+      "beschreibung": "Nutzung von Mooren für Photovoltaik-Stromerzeugung",
+      "zitat": "Wir wollen die Nutzung von Mooren zur Photovoltaik - Stromerzeugung erreichen, um Einkommen bei den Landwirten zu ermöglichen und die Wiedervernässung von Mooren voranzutreiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "fd4bac34b4ff717c"
+    },
+    {
+      "kennung": "M206",
+      "ebene": "land",
+      "beschreibung": "Verbot von Tierauftritten in Zirkussen.",
+      "zitat": "Wir fordern zudem ein Verbot von Tierauftritten in Zirkussen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "0455cf4a18cc7536"
+    },
+    {
+      "kennung": "M207",
+      "ebene": "land",
+      "beschreibung": "Gemeinwohlorientierte Verpachtung landeseigener und kommunaler landwirtschaftlicher Flächen an lokale Betriebe",
+      "zitat": "Die gemeinwohlorientierte Verpachtung landwirtschaftlicher Flächen im öffentlichen Eigentum, einschließlich kommunaler Grundstücke, sichert den Zugang zu Land für lokale Landwirt*innen und unterstützt die regionale Landwirtschaft.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "d81511d4e91924c7"
+    },
+    {
+      "kennung": "M208",
+      "ebene": "bund",
+      "beschreibung": "Schutz von Erzeugern und Lieferanten vor unlauteren Handelspraktiken stärken.",
+      "zitat": "Missbrauchskontrolle starker Abnehmer verbessern. Wir stärken den Schutz von Erzeugern und Lieferanten vor unlauteren Handelspraktiken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5503
+      ],
+      "pruefsumme": "dcc87f64daf5616f"
+    },
+    {
+      "kennung": "M209",
+      "ebene": "land",
+      "beschreibung": "Stallumbauten für mehr Tierwohl unterstützen, mit schnellen und verlässlichen Genehmigungen.",
+      "zitat": "Unterstützung von Stallumbauten für mehr Tierwohl und Emissionsminderung mit schnellen, verlässlichen Genehmigungen.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "de6fb2bc647f32dd"
+    },
+    {
+      "kennung": "M210",
+      "ebene": "land",
+      "beschreibung": "Jede Versiegelung muss in gleicher Größe in [Land] wieder entsiegelt werden.",
+      "zitat": "Wo versiegelt wird, muss innerhalb [Land] in gleicher Größe entsiegelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "d9a0eeef35fa7a44"
+    },
+    {
+      "kennung": "M211",
+      "ebene": "land",
+      "beschreibung": "Vorkaufsrechte der Kommunen gegen Leerstand und Spekulation konsequent nutzen.",
+      "zitat": "[Partei] setzt auf eine ganzheitliche Gemeindeentwicklung und die Stärkung lokaler Handlungsfähigkeit, etwa durch die konsequente Nutzung kommunaler Vorkaufsrechte gegen Leerstand und Spekulation.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "9a1ee6c00c676f77"
+    },
+    {
+      "kennung": "M212",
+      "ebene": "bund",
+      "beschreibung": "Verbindliche schriftliche Lieferverträge zwischen Landwirten und Abnehmern im Agrarorganisationen- und Lieferkettengesetz verankern.",
+      "zitat": "Die Wettbewerbsposition von Landwirt*innen gegenüber anderen Akteuren der Wertschöpfungskette soll gestärkt werden. Deswegen führen wir das Gebot des Kaufs zu kostendeckenden Preisen entlang der gesamten Lebensmittelkette ein und verankern verbindliche schriftliche Verträge im Agrarorganisationen- und Lieferkettengesetz.",
+      "ursachen_ids": [
+        5504
+      ],
+      "pruefsumme": "84ef822572fcaa47"
+    },
+    {
+      "kennung": "M213",
+      "ebene": "land",
+      "beschreibung": "Eingriffe in die Vertragsfreiheit zwischen Bodeneigentümern und Landwirten ablehnen.",
+      "zitat": "Eingriffe in die Vertragsfreiheit zwischen Bodeneigentümern sowie Landwirten ablehnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "c6f1618507b8411e"
+    },
+    {
+      "kennung": "M214",
+      "ebene": "bund",
+      "beschreibung": "Zwecklose Dokumentationspflichten und Auflagen in der Landwirtschaft abschaffen.",
+      "zitat": "Zwecklose und unverhältnismäßige Dokumentationspflichten und Auflagen schaffen wir ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501,
+        5505
+      ],
+      "pruefsumme": "0ed5ef3e8df4838c"
+    },
+    {
+      "kennung": "M215",
+      "ebene": "bund",
+      "beschreibung": "Häufigere unangekündigte Kontrollen und härtere Strafen bei Verstößen gegen den Tierschutz",
+      "zitat": "Häufigere unangekündigte Kontrollen und härtere Strafen bei Verstößen gegen den Tierschutz sind nötig.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "1544c5e2ef291ca1"
+    },
+    {
+      "kennung": "M216",
+      "ebene": "land",
+      "beschreibung": "Herdenschutz umfassend fördern; Schäden durch geschützte Tiere vollständig entschädigen.",
+      "zitat": "Vollständige Entschädigung bei Schäden durch streng geschützte Tiere wie Wolf, Biber und Co. sowie umfassende Förderung des Herdenschutzes.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "54441f37f3ea187d"
+    },
+    {
+      "kennung": "M217",
+      "ebene": "land",
+      "beschreibung": "Öffentliche Hand soll über Vorkaufsrechte in den Bodenmarkt eingreifen; Landverkäufe und Verpachtungen vorrangig an regional ansässige Betriebe.",
+      "zitat": "Um die Konzentration von Ackerland auf wenige, oftmals landwirtschaftsferne Eigentümer zu begrenzen, muss die öffentliche Hand im Rahmen von Vorkaufsrechten aktiv in den Bodenmarkt eingreifen können. Landverkäufe und -verpachtungen sollen vorrangig an Betriebe erfolgen, deren Eigentümer oder Bewirtschafter in der Region leben.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "c377cadb9a37d0c3"
+    },
+    {
+      "kennung": "M218",
+      "ebene": "land",
+      "beschreibung": "Mehrfachnutzung versiegelter Flächen ausbauen, Brachflächen reaktivieren und Entsiegelung fördern.",
+      "zitat": "Wir werden die Mehrfachnutzung bereits versiegelter Flächen ausbauen und die Reaktivierung von Brachflächen fördern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "eb3be95a0b0c40e7"
+    },
+    {
+      "kennung": "M219",
+      "ebene": "land",
+      "beschreibung": "Abwehr von Bodenspekulation und außerlandwirtschaftlichen Investitionen in Agrarland, Sicherung erschwinglicher Pachtpreise",
+      "zitat": "Wir werden Maßnahmen zur Verhinderung von Bodenspekulation und zur Sicherung erschwinglicher Pachtpreise ergreifen. Außerlandwirtschaftliche Investitionen und Spekulationen werden dadurch abgewehrt und eine ausgewogene Agrarstruktur langfristig gesichert.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "cacd9fdde98cb7b9"
+    },
+    {
+      "kennung": "M220",
+      "ebene": "bund",
+      "beschreibung": "Tiertransporte aus Europa heraus verbieten und Umgehung über neue Transitländer verhindern.",
+      "zitat": "Transporte aus Europa heraus wollen wir verbieten und Wege der Umgehung durch neue Transitländer verhindern und dafür unsere nationalen Spielräume nutzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "24b756d05bb2cbcc"
+    },
+    {
+      "kennung": "M221",
+      "ebene": "bund",
+      "beschreibung": "Zusätzliche Verdienstmöglichkeiten für Landwirte etwa durch Agri-Photovoltaik und Agrartourismus stärken.",
+      "zitat": "Zusätzliche Verdienstmöglichkeiten für die Landwirt*innen treiben wir etwa durch den Ausbau von Agri-Photovoltaik, Agri-Tourismus sowie die Stärkung von pflanzlichen Rohstoffen als Baustoffe wie zum Beispiel Schilf oder Hanf voran.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5505
+      ],
+      "pruefsumme": "6ef3a2e2a67dbba0"
+    },
+    {
+      "kennung": "M222",
+      "ebene": "land",
+      "beschreibung": "Förderung für Stallumbau und bessere Haltungsbedingungen",
+      "zitat": "Wir wollen: […] den Stallumbau und bessere Haltungsbedingungen nach Thüringer Vorbild fördern",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "d4acd1b4b67c223b"
+    },
+    {
+      "kennung": "M223",
+      "ebene": "land",
+      "beschreibung": "Neues Bodenrecht und transparente Betriebsstrukturen für Agrarflächen",
+      "zitat": "Wir priorisieren außerdem die Einführung eines neuen Bodenrechts sowie die Schaffung transparenter Betriebsstrukturen, um die nachhaltige Nutzung unserer Agrarflächen langfristig sicherzustellen.",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "b866f4bd59fb6fb0"
+    },
+    {
+      "kennung": "M224",
+      "ebene": "land",
+      "beschreibung": "Obergrenze für Tierbestände pro Anlage und Region",
+      "zitat": "Für einen verantwortungsvollen Tierschutz wollen wir: […] uns für eine Obergrenze der Tierbestände pro Anlage und Region einsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "669d152080b6570f"
+    },
+    {
+      "kennung": "M225",
+      "ebene": "land",
+      "beschreibung": "Konsequente Durchsetzung strenger Tierschutzstandards bei Tiertransporten",
+      "zitat": "Schließlich engagieren wir uns für eine konsequente Durchsetzung strenger Tierschutzstandards bei Tiertransporten, um Belastungen für die Tiere weiterhin zu minimieren.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "f11a08ca8ab0bdb5"
+    },
+    {
+      "kennung": "M226",
+      "ebene": "land",
+      "beschreibung": "Weidetierprämie und zusätzliche Anreize für ganzjährige Weidehaltung einführen.",
+      "zitat": "Einführung einer Weidetierprämie sowie zusätzlicher Anreize für biodiversitätsfördernde ganzjährige Weidehaltung.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "c8602a8d88b60acd"
+    },
+    {
+      "kennung": "M227",
+      "ebene": "bund",
+      "beschreibung": "Kommunales Vorkaufsrecht auf Grundstücke",
+      "zitat": "Kommunen sollen ein Vorkaufsrecht auf alle Grundstücke bekommen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "a400811404875842"
+    },
+    {
+      "kennung": "M228",
+      "ebene": "land",
+      "beschreibung": "Verkauf von Landeswald ausschließen (Grenzfall: Wald, keine Agrarfläche)",
+      "zitat": "Wir wollen: […] den Verkauf von Landeswald ausschließen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "5688b18c9597b3ff"
+    },
+    {
+      "kennung": "M229",
+      "ebene": "land",
+      "beschreibung": "Bürokratielast in der Landwirtschaft abbauen; Hygienevorschriften dürfen kleinere Betriebe nicht behindern.",
+      "zitat": "Unnötige Bürokratielast ist dringend abzubauen. Überzogene Hygienevorschriften dürfen nicht zum Hindernis für die wirtschaftliche Entwicklung kleinerer Betriebe werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5501
+      ],
+      "pruefsumme": "9dce5b7bf2b61cbb"
+    },
+    {
+      "kennung": "M230",
+      "ebene": "land",
+      "beschreibung": "Öffentlicher Bodenfonds, der Flächen kauft und gemeinwohlorientiert verpachtet",
+      "zitat": "Wir wollen: […] einen öffentlichen Bodenfonds finanziell ausreichend ausstatten, der Flächen kauft und langfristig gemeinwohlorientiert verpachtet und so den Zugang zu Land für Junglandwirt:innen und Betriebsgründer:innen erleichtert",
+      "ursachen_ids": [
+        5506
+      ],
+      "pruefsumme": "50eabd83de98e839"
+    },
+    {
+      "kennung": "M231",
+      "ebene": "bund",
+      "beschreibung": "Weidehaltung auf Dauergrünland fördern.",
+      "zitat": "Weidehaltung auf extensivem, artenreichem Dauergrünland hat sowohl positive Biodiversitäts- wie auch Klimaeffekte. Das wollen wir ebenso fördern wie die Wiedereinführung robuster Rassen, die mit dieser Haltungsform gut zurechtkommen.",
+      "ursachen_ids": [
+        5502
+      ],
+      "pruefsumme": "abdc786babdd1663"
+    },
+    {
+      "kennung": "M232",
+      "ebene": "land",
+      "beschreibung": "Veterinärämter stärken, damit sie illegalen Tierhandel und Qualzuchten konsequent kontrollieren können",
+      "zitat": "Wir stärken die Veterinärämter, damit sie illegalen Tierhandel und Qualzuchten konsequent kontrollieren können.",
+      "ursachen_ids": [
+        5501
+      ],
+      "pruefsumme": "547e3934f41e33d9"
+    },
+    {
+      "kennung": "M233",
+      "ebene": "land",
+      "beschreibung": "Keine weiteren Privatisierungen von Wohnungen und Grundstücken der öffentlichen Hand.",
+      "zitat": "Solange Wohnraum nicht dem Eigenbedarf dient, lehnen wir weitere Privatisierungen von Wohnungen und Grundstücken der öffentlichen Hand ab.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5506
+      ],
+      "pruefsumme": "23ee4d97f433aa4b"
+    },
+    {
+      "kennung": "M234",
+      "ebene": "bund",
+      "beschreibung": "Gesetzlich geregelte Mindesterzeugerpreise für Landwirte",
+      "zitat": "Landwirte erwarten zu Recht stabile und auskömmliche Preise, von denen sie leben und mit denen sie planen können. Ein Mittel können gesetzlich geregelte Mindesterzeugerpreise sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5503
+      ],
+      "pruefsumme": "10e6bb71f33a9e79"
+    }
+  ]
+}

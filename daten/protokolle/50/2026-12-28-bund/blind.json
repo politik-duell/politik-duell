@@ -1,0 +1,268 @@
+{
+  "pruefsumme": "5c23f78552da59663aa9dc7ae06d590ca36e3200ebf774359179d1f6add378d7",
+  "thema": {
+    "id": 50,
+    "name": "Post, Bankfiliale und Bargeld",
+    "ziel": "Menschen bekommen Briefe und Pakete zuverlässig und zügig, erreichen Post, Bank und Bargeld mit vertretbarem Aufwand und können bar bezahlen, wenn sie das möchten."
+  },
+  "ursachen": [
+    {
+      "id": 5001,
+      "beschreibung": "In der Zustellung passen Personal und Menge oft nicht zusammen: Leute fehlen oder wechseln häufig, wachsende Paketmengen und Wettbewerb erhöhen den Druck auf die Beschäftigten.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5002,
+      "beschreibung": "Weil immer weniger Briefe verschickt werden und jeder einzelne mehr kostet, erlaubt das Gesetz seit 2025 längere Laufzeiten: Die meisten dürfen bis zum dritten Werktag unterwegs sein.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5003,
+      "beschreibung": "Die gesetzliche Mindestversorgung mit Postfilialen wird nicht überall eingehalten: 2026 gibt es vorgeschriebene Standorte ohne Filiale oder zugelassene Station, viele nur vorübergehend.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5004,
+      "beschreibung": "Banken und Sparkassen schließen Filialen, weil mehr online erledigt wird, Kunden sich anders verhalten und der Kostendruck hoch ist. 2025 sank die Zahl der Zweigstellen um 6 Prozent.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5005,
+      "beschreibung": "Geldautomaten werden gesprengt. Nach Einschätzung der Bundesbank (2025) dürfte das dazu beigetragen haben, dass es weniger Automaten gibt.",
+      "ebene": "bund"
+    },
+    {
+      "id": 5006,
+      "beschreibung": "Bargeld wird nicht überall angenommen: Händler dürfen die Zahlung mit Scheinen und Münzen vorab ausschließen, und 2025 war manche Behördenleistung in Testkäufen nicht bar zu bezahlen.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        5001
+      ],
+      "text": "Zu 1: Personal, Arbeitsbedingungen, Subunternehmer, Kontrollen und Organisation der Brief- und Paketzustellung, auch Zustellstationen zur Entlastung. Nicht dazu: Laufzeitvorgaben (2), Filialpflicht (3). Allgemeiner Mindestlohn oder allgemeine Fachkräftezuwanderung ohne Bezug zu Post oder Paketen: nicht zuordnen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        5002
+      ],
+      "text": "Zu 2: Laufzeitvorgaben, Zustelltage, Umfang und Finanzierung des Universaldienstes für Briefe, Porto, Umgang mit sinkenden Briefmengen. Nicht dazu: regionale Ausfälle durch Personal (1). Allgemeine Verwaltungsdigitalisierung: nicht zuordnen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        5003
+      ],
+      "text": "Zu 3: Filialpflicht, Filialnetz der Post, Automaten statt Filialen, Aufsicht darüber. Nicht dazu: Bankfilialen (4)."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        5002,
+        5003
+      ],
+      "text": "Ein pauschales Bekenntnis zum Universaldienst oder zur Postversorgung in der Fläche ohne Angabe zu Laufzeit oder Filiale: nur als ursachen_offen. Eigentum des Staates an der Post ohne Versorgungsziel: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        5004
+      ],
+      "text": "Zu 4: Bankfilialen, Sparkassen und Genossenschaftsbanken in der Fläche, Versorgungsauftrag, Belastung kleiner Institute, Bargeldversorgung durch Filialen, Automaten oder Ladenkassen. Nicht dazu: allgemeine Bankenaufsicht ohne Bezug zur Fläche, Schutz vor Sprengungen (5)."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        5005
+      ],
+      "text": "Zu 5: Strafrecht, Sprengstoffrecht, Ermittlungen und Sicherungspflichten gegen Automatensprengungen. Nicht dazu: allgemeine Kriminalitätsbekämpfung ohne Bezug zu Geldautomaten."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        5006
+      ],
+      "text": "Zu 6: Annahmepflicht für Bargeld, Erhalt oder Zurückdrängen der Barzahlung, Barzahlung bei Behörden, bargeldlose Vorgaben. Nicht dazu: Obergrenzen gegen Geldwäsche ohne Aussage zur Annahme. Digitaler Euro ohne Aussage zum Bargeld: nur als ursachen_offen."
+    },
+    {
+      "nr": 8,
+      "ursachen": [
+        5004,
+        5006
+      ],
+      "text": "Ein allgemeines 'Bargeld erhalten' ohne Angabe, ob Annahme oder Zugang gemeint ist: zu 6; zu 4 nur, wenn Automaten, Filialen oder Versorgung genannt sind."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Recht auf anonymes Bezahlen bei kleinen Beträgen gesetzlich verankern",
+      "zitat": "Bei kleinen Beträgen muss das Recht auf anonymes Bezahlen gesetzlich verankert werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5006
+      ],
+      "pruefsumme": "9faefee30a4232dc"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Einführung eines digitalen Euro, der Bargeld nicht ersetzen soll",
+      "zitat": "[Partei] befürwortet die Einführung des digitalen Euro durch die EZB. […] Er soll Bargeld nicht ersetzen, sondern als weitere bequeme Form des Zentralbankgelds ergänzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5006
+      ],
+      "pruefsumme": "69627c9372357559"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Bargeld als unbeschränktes gesetzliches Zahlungsmittel im Grundgesetz verankern",
+      "zitat": "[Partei] fordert, den dauerhaften Erhalt des Bargeldes als uneingeschränktes gesetzliches Zahlungsmittel und dessen Nutzung als wichtiges bürgerliches Freiheitsrecht im Grundgesetz zu verankern.",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "a0df98fe51c78069"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Digitaler Euro nur als Ergänzung zum Bargeld, ohne Nutzungszwang",
+      "zitat": "Ein das Bargeld ergänzender digitaler Euro muss die Privatsphäre der Nutzer respektieren und sowohl online als auch offline nutzbar sein. Es darf keinen Zwang zur Nutzung des digitalen Euro geben",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "5a9047a274863589"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Ein Gesetz soll Behörden und öffentlich beauftragte Dienstleister verpflichten, Bargeld diskriminierungsfrei anzunehmen.",
+      "zitat": "Als einen ersten Schritt zur Bewahrung des Bargelds drängen wir auf ein Gesetz, das alle deutschen Ämter und Behörden verpflichtet, diskriminierungsfrei Bargeld anzunehmen. Dasselbe soll für alle Unternehmen gelten, die in öffentlichem Auftrag Dienstleistungen erbringen.",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "2ad7668b4a347b87"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Gegen einen von der EZB herausgegebenen Digitalen Euro, der Bargeld verdrängen könnte",
+      "zitat": "[Partei] spricht sich gegen eine von der EZB herausgegebene digitale Währung aus, die ein Einfallstor für die schleichende Abschaffung des Bargeldes wäre.",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "074c8ea9c4d2f851"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Belastung der Banken bei Regulierungsänderungen begrenzen, Wettbewerbsfähigkeit sichern und das Drei-Säulen-System erhalten",
+      "zitat": "Belastung der deutschen Banken verhindern. Bei allen Änderungen auf nationaler und europäischer Ebene achten wir darauf, dass Kreditinstitute nicht über Gebühr belastet werden und international wettbewerbsfähig bleiben. Vor allem müssen die Besonderheiten unseres bewährten Drei-Säulen-Systems aus Privatbanken, öffentlich-rechtlichen Banken und Genossenschaftsbanken erhalten bleiben.",
+      "ursachen_ids": [
+        5004
+      ],
+      "pruefsumme": "2c2cb946b407799b"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Soziale Zentren in allen Gemeinden mit Bank- und Postdienstleistungen sowie Internetzugang",
+      "zitat": "Wir wollen soziale Zentren in allen Gemeinden schaffen, die Unterstützung und Services wie Bank- und Postdienstleitungen sowie Internetzugang bieten",
+      "ursachen_ids": [
+        5003,
+        5004
+      ],
+      "pruefsumme": "c53280c635016154"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Zugang zu bargeldlosem Bezahlen dort vereinfachen, wo es noch kompliziert ist.",
+      "zitat": "Dort, wo bargeldloses Zahlen noch kompliziert ist, wollen wir den Zugang vereinfachen.",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "e931d21385529345"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Erhalt des Bargelds unterstützen, damit jeder selbst entscheiden kann, wie er im Alltag bezahlt",
+      "zitat": "Vielfalt der Zahlungsmethoden erhalten. Wir möchten, dass jeder selbst entscheiden kann, wie er bei Geschäften des Alltags bezahlt. Wir setzen uns für den Erhalt des Bargelds ein.",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "9851aa059927836a"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Staatliche Stellen müssen Bargeld weiterhin annehmen",
+      "zitat": "Staatliche Stellen dürfen die Annahmepflicht von Bargeld nicht abbedingen.",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "a19ccfa103b77689"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "Banken auf ein Geschäftsmodell mit Angeboten im Zahlungsverkehr verpflichten",
+      "zitat": "Wir werden Banken auf ein Geschäftsmodell verpflichten, das den Bedürfnissen der Gesellschaft und der Realwirtschaft entspricht: […] Angebote im Bereich Zahlungsverkehr, […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5004
+      ],
+      "pruefsumme": "5c40df0249e834c7"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Regional verankerte Sparkassen und Genossenschaftsbanken durch begrenzte Haftung und eigene Sicherungsverbünde erhalten",
+      "zitat": "[Partei] verlangt, dass deutsche Banken Haftungen auf die nationale Ebene begrenzen und auch weiterhin eigene bankengruppenspezifische Instituts-, Haftungs- und Einlagensicherungs-Verbundlösungen unterhalten können, wie die ausschließlich regional tätigen und örtlich verankerten Sparkassen und Genossenschaftsbanken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        5004
+      ],
+      "pruefsumme": "108921559878aa3c"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Erhalt des Bargelds, breite Akzeptanz von Kartenzahlungen neben dem Bargeld",
+      "zitat": "Wir stehen für den Erhalt des Bargelds. Wir befürworten, wenn es neben dem Bargeld eine breite Akzeptanz von Kartenzahlungen gibt.",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "a7db2615af38efb9"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Kleine Banken und Finanzmarktakteure von kleinteiliger Bürokratie entlasten.",
+      "zitat": "Gerade kleine Banken und Finanzmarktakteure wollen wir von unnötig kleinteiliger Bürokratie entlasten.",
+      "ursachen_ids": [
+        5004
+      ],
+      "pruefsumme": "b541f6b57916854b"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Das Bargeld soll erhalten und Einschränkungen seiner Nutzung sollen zurückgenommen werden.",
+      "zitat": "Wir wollen das Bargeld erhalten und Einschränkungen seiner Nutzung zurücknehmen.",
+      "ursachen_ids": [
+        5006
+      ],
+      "pruefsumme": "32e3a7dad4c2f9bd"
+    }
+  ]
+}

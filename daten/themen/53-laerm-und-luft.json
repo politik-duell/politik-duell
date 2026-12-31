@@ -1,0 +1,822 @@
+{
+  "id": 53,
+  "name": "Lärm und schlechte Luft",
+  "beschreibung": "Menschen erleben Lärm und belastete Luft an ihrem Wohnort, etwa durch Straßen- und Flugverkehr, Öfen oder Feuerwerk.",
+  "ziel": "Menschen können zu Hause ungestört schlafen und zur Ruhe kommen und atmen an ihrem Wohnort Luft, die sie nicht krank macht.",
+  "schlagwoerter": ["laerm", "verkehrslaerm", "strassenlaerm", "fluglaerm", "schlafstoerung", "schlechte luft", "luftverschmutzung", "feinstaub", "abgase", "lkw durch den ort", "boeller", "silvester"],
+  "ursachen": [
+    {
+      "id": 5301,
+      "beschreibung": "Viel Pkw- und Lkw-Verkehr führt nah an Wohnungen vorbei, auch durch Orte, und bringt Lärm und Abgase. Die Lkw fuhren 2024 rund 60 Milliarden Kilometer.",
+      "alltag": "Durch meine Straße oder meinen Ort fahren so viele Autos und Lkw, dass es laut ist und nach Abgasen riecht",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/verkehr-laerm/verkehrslaerm/strassenverkehrslaerm",
+      "ebene": "bund",
+      "schlagwoerter": ["verkehr", "lkw", "durchgangsverkehr", "hauptstrasse", "abgase", "strassenlaerm"]
+    },
+    {
+      "id": 5302,
+      "beschreibung": "Viele Fahrzeuge sind im Alltag lauter oder schmutziger, als Prüfwerte erwarten lassen. Euro-5-Diesel-Pkw stießen 2018 real 968 statt 180 mg Stickoxide je Kilometer aus.",
+      "alltag": "Viele Fahrzeuge, die an mir vorbeifahren, sind unnötig laut oder stoßen mehr Abgase aus, als sie dürften",
+      "quelle_url": "https://umweltbundesamt.de/themen/9-fragen-antworten-diesel",
+      "ebene": "bund",
+      "schlagwoerter": ["motorenlaerm", "motorrad", "reifen", "diesel", "abgaswerte", "auspuff"]
+    },
+    {
+      "id": 5303,
+      "beschreibung": "An bestehenden Straßen gibt es keine generelle Regelung zum Lärmschutz und keinen Rechtsanspruch auf Lärmsanierung. Grenzwerte gelten nur bei Neubau oder wesentlicher Änderung.",
+      "alltag": "Die Straße vor meinem Haus gibt es schon lange, und trotz des Lärms habe ich keinen Anspruch darauf, dass etwas geschieht",
+      "gilt_fuer": "Lärm an bestehenden Straßen, nicht Neubau oder Umbau",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/verkehr-laerm/verkehrslaerm/strassenverkehrslaerm",
+      "ebene": "bund",
+      "schlagwoerter": ["laermschutz", "laermschutzwand", "tempo 30", "laermsanierung", "anwohner"]
+    },
+    {
+      "id": 5304,
+      "beschreibung": "Flugzeuge starten und landen auch nachts und früh morgens; ein generelles Nachtflugverbot gibt es nicht. 2017 gab es an 16 Flughäfen 215.843 Flüge von 22 bis 6 Uhr.",
+      "alltag": "Flugzeuge wecken mich nachts oder früh am Morgen",
+      "quelle_url": "https://www.bundestag.de/webarchiv/presse/hib/2018_07/564056-564056",
+      "ebene": "bund",
+      "schlagwoerter": ["fluglaerm", "nachtflug", "flughafen", "einflugschneise"]
+    },
+    {
+      "id": 5305,
+      "beschreibung": "Holzöfen und Landwirtschaft belasten die Luft mit Feinstaub, etwa über Ammoniak aus der Tierhaltung. Holzfeuerungen in Haushalten lieferten 2020 18 Prozent des PM2,5-Ausstoßes.",
+      "alltag": "Rauch aus Holzöfen und Kaminen oder Ausdünstungen aus der Landwirtschaft verschlechtern die Luft, die ich atme",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/luft/emissionen-von-luftschadstoffen/quellen-der-luftschadstoffe/holzheizungen-schlecht-fuer-gesundheit-klima",
+      "ebene": "bund",
+      "schlagwoerter": ["holzofen", "kamin", "rauch", "feinstaub", "guelle", "ammoniak"]
+    },
+    {
+      "id": 5306,
+      "beschreibung": "Privates Feuerwerk ist zum Jahreswechsel erlaubt, daneben kursiert illegales. Es bringt Knalle, Rauch und Verletzungen. Pro Jahr entstehen so rund 2.170 Tonnen Feinstaub (2026).",
+      "alltag": "An Silvester machen mir Böller, erlaubte wie illegale, mit Knallen, Rauch und Verletzungsgefahr zu schaffen",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk",
+      "ebene": "bund",
+      "schlagwoerter": ["boeller", "feuerwerk", "silvester", "knallerei"]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Ich mag an meiner Straße kaum noch das Fenster öffnen",
+      "ursachen_ids": [5301, 5302],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-27",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 11824,
+      "name": "Güterverkehr von der Straße auf Schiene und Wasserstraße verlagern (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Weniger Lkw senken Lärm und Abgase an Fernstraßen; laut UBA sind 18 auf 23 Prozent Schienenanteil möglich. Dagegen: Der Netzausbau dauert, der meiste Güterverkehr bliebe auf der Straße, und auch in der Schweiz stockt die Verlagerung.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/treibhausgasneutraler-gueterverkehr-ist-noetig",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11825,
+      "name": "Bus- und Bahnangebot im großen Umfang ausbauen und vertakten (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Fällt der Nahverkehr aus, leidet laut Streikstudie aus fünf deutschen Städten die Gesundheit; ein viel besseres Angebot kann Autofahrten ersetzen. Dagegen: Der Ausbau dauert lange, braucht die Länder, und ohne Lenkung sinkt der Autoverkehr nur mäßig.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://benny.aeaweb.org/research/public-transit-strike-health-impact",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11826,
+      "name": "EU-CO2-Flottenvorgaben und Verbrenner-Aus ab 2035 lockern oder abschaffen (Bund)",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 1,
+      "begruendung": "Dürfte den Wechsel zu Autos ohne Auspuffabgase verlangsamen, der in Studien mit weniger Stickstoffdioxid einhergeht; Abgasnormen gelten weiter. Hersteller würden entlastet. Nötig ist eine Entscheidung auf EU-Ebene.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.eurekalert.org/news-releases/1113760",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11827,
+      "name": "Kauf oder Leasing emissionsarmer Pkw fördern (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Kaufprämien erhöhten laut DIW die Zahl der E-Autos und verdrängten Verbrenner. Dagegen: Mitnahmeeffekte sind möglich, die Flotte erneuert sich nur langsam und ältere Diesel bleiben zunächst im Verkehr; Geld im Haushalt ist nötig.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.839423.de/kaufpraemie_fuer_elektroautos_veraendert_deutschen_automobilmarkt.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11828,
+      "name": "Straßen neu bauen und Engpässe beseitigen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Ortsumgehungen und flüssiger Verkehr können Anwohnende entlasten. Dagegen: Mehr Kapazität zieht laut Studienübersicht zusätzlichen Verkehr an, und ein Bezug zu belasteten Wohnorten fehlt. Planung und Bau dauern Jahre.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.rand.org/randeurope/research/projects/2018/a-review-of-induced-travel-demand.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11829,
+      "name": "Kommunale Verbotszonen für Feuerwerk stärken und rechtlich absichern (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Zu den Jahreswechseln 2021 und 2022 mit wenig Feuerwerk blieben die üblichen Feinstaubspitzen aus. Dagegen: Zonen wirken nur, wo Kommunen sie erlassen und kontrollieren; ihre Wirkung ist kaum untersucht. Der Bund kann das Recht ändern.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11830,
+      "name": "Auf neue Flughafenkapazitäten verzichten (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Verhindert zusätzlichen Fluglärm durch Ausbau; nächtlicher Fluglärm geht mit mehr Klinikaufnahmen einher. Dagegen: Bestehende Nacht- und Randstundenflüge bleiben unverändert, und über Ausbauten entscheiden vor allem die Länder.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://imperial.ac.uk/news/246115/airplane-noise-linked-next-heart-health",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11831,
+      "name": "Heizen mit Holz ausdrücklich zulassen oder fördern (Bund)",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "begruendung": "Holzfeuerungen verursachen laut UBA fast den gesamten Feinstaub kleiner Heizanlagen; mehr Holzheizungen mindern ihn nicht. Moderne Anlagen sind sauberer als alte, Gas und Öl stoßen aber weit weniger Feinstaub aus. Rechtlich machbar.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.umweltbundesamt.de/daten/luft/emissionsminderung-bei-kleinfeuerungsanlagen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 11832,
+      "name": "Nahverkehr allgemein attraktiver oder flexibler machen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Verlässliche und flexible Angebote können einzelne Autofahrten ersetzen. Dagegen: Ohne Umfang oder Zielwert ist wenig Entlastung an belasteten Straßen zu erwarten. Zuständig sind Länder und Kommunen, der Bund kann mitfinanzieren.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://benny.aeaweb.org/research/public-transit-strike-health-impact",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [5301, 5302, 5303, 5304, 5305, 5306],
+      "massnahmen": [
+        {
+          "id": 11833,
+          "beschreibung": "Fahrverbote für Innenstädte und ein generelles Tempolimit auf Autobahnen ablehnen.",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Hält Innenstädte für alle erreichbar, mindert den Verkehr nahe Wohnungen aber nicht. Für Umweltzonen, die schmutzige Autos beschränken, zeigt eine Übersicht meist weniger Herz-Kreislauf-Erkrankungen. Rechtlich ohne Aufwand möglich.",
+          "zitat": "Anti-Auto-Haltung, Fahrverbote für Innenstädte, das Umwidmen von Parkplätzen und ein generelles Tempolimit auf deutschen Autobahnen lehnen wir ab.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=74",
+          "beleg_studie_url": "https://www.imperial.ac.uk/news/245774/low-emission-congestion-charge-zones-linked/",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11834,
+          "instrument": 11832,
+          "beschreibung": "Den öffentlichen Personennahverkehr attraktiver und zuverlässiger machen.",
+          "ursachen_ids": [5301],
+          "zitat": "ÖPNV attraktiver und zuverlässiger machen. Wichtig ist ein bedarfsgerechter und zukunftsfester öffentlicher Personennahverkehr.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=74",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11835,
+          "instrument": 11826,
+          "beschreibung": "Das Verbrenner-Verbot rückgängig machen und die Flottengrenzwerte überprüfen.",
+          "ursachen_ids": [5302],
+          "zitat": "Das Verbrenner-Verbot muss rückgängig gemacht werden. Die Flottengrenzwerte müssen überprüft, Strafzahlungen verhindert werden.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=74",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11836,
+          "instrument": 11831,
+          "beschreibung": "Das Heizen mit Holz als Teil technologieoffener Wärmelösungen ausdrücklich zulassen.",
+          "ursachen_ids": [5305],
+          "zitat": "Heizungsgesetz der Ampel zurücknehmen. […] Es geht uns darum, technologieoffen emissionsarme Wärmelösungen zu fördern und zu nutzen. Dazu gehört für uns auch das Heizen mit dem nachwachsenden Rohstoff Holz.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [5301, 5302, 5303, 5304, 5305, 5306],
+      "massnahmen": [
+        {
+          "id": 11837,
+          "instrument": 11824,
+          "beschreibung": "Verkehr von der Straße vor allem auf Schiene und Wasserstraße lenken.",
+          "ursachen_ids": [5301],
+          "zitat": "Wir werden Verkehr von der Straße vor allem auf die Schiene und auch auf die Wasserstraße lenken.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=34",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11838,
+          "instrument": 11828,
+          "beschreibung": "Engpässe auf der Straße beseitigen.",
+          "ursachen_ids": [5301],
+          "zitat": "Auch künftig sollen Engpässe auf der Straße beseitigt werden.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=36",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11839,
+          "instrument": 11826,
+          "beschreibung": "Automobilherstellern Strafzahlungen wegen CO2-Flottengrenzwerten ersparen.",
+          "ursachen_ids": [5302],
+          "zitat": "Wir setzen uns dafür ein, dass die deutschen Automobilhersteller aktuell keine Strafzahlungen im Zusammenhang mit den CO 2 -Flottengrenzwerten an Brüssel leisten müssen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=7",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11840,
+          "instrument": 11827,
+          "beschreibung": "Befristeter Steuerabzug beim Kauf eines in Deutschland produzierten E-Autos.",
+          "ursachen_ids": [5302],
+          "zitat": "Wir wollen mit einem zeitlich befristeten Steuerabzugsbetrag für die Anschaffung eines in Deutschland produzierten E-Autos auch den privaten Neuwagenkauf fördern.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=7",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11841,
+          "beschreibung": "Ladesäulenausbau vorantreiben und Tankstellen zu Schnellladeangeboten verpflichten.",
+          "ursachen_ids": [5302],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Ladepunkte erhöhen laut RWI-Studie die Zahl neuer E-Autos spürbar. Dagegen: Der Weg zu sauberer Luft ist indirekt, ältere laute und schmutzige Fahrzeuge bleiben im Verkehr. Der Bund ist zuständig und fördert den Ausbau bereits.",
+          "zitat": "Wir werden beim Ladesäulenausbau weiter Tempo machen und Tankstellen verpflichten, Schnelllademöglichkeiten anzubieten.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=7",
+          "beleg_studie_url": "https://www.rwi-essen.de/publikationen/zitationsansicht/gemischt/detail/charged-up-the-effect-of-charging-infrastructure-3972",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [5301, 5302, 5303, 5304, 5305, 5306],
+      "massnahmen": [
+        {
+          "id": 11842,
+          "instrument": 11829,
+          "beschreibung": "Städte und Gemeinden bei der Einschränkung von Feuerwerk stärken",
+          "ursachen_ids": [5306],
+          "zitat": "Wir stärken Städte und Gemeinden bei der Einschränkung von Feuerwerk",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11843,
+          "instrument": 11829,
+          "beschreibung": "Rechtssicherheit für Verbotszonen für alle Feuerwerkskategorien schaffen",
+          "ursachen_ids": [5306],
+          "zitat": "Wir stärken Städte und Gemeinden bei der Einschränkung von Feuerwerk und schaffen Rechtssicherheit bei der Aussprache von Verbotszonen für alle Kategorien von Feuerwerk.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11844,
+          "instrument": 11824,
+          "beschreibung": "Schienengüterverkehr ausbauen und die Verlagerung von Straßentransport auf die Schiene fördern",
+          "ursachen_ids": [5301],
+          "zitat": "Auch für den Schienengüterverkehr wollen wir Kapazitäten, zum Beispiel im Kombiverkehr, ausbauen und die Verlagerung von Straßentransport auf die Schiene fördern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11845,
+          "instrument": 11825,
+          "beschreibung": "Nahverkehrsangebot verbessern, mit dem Ziel, die Fahrgastzahlen bis 2040 zu verdoppeln",
+          "ursachen_ids": [5301],
+          "zitat": "Wir werden das Nahverkehrsangebot in Deutschland weiter verbessern, um die Fahrgastzahlen in klimaneutralen Bussen und Bahnen bis 2040 zu verdoppeln.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=49",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11846,
+          "beschreibung": "Konzepte wie Co-Working fördern, die unnötige Pendelfahrten vermeiden",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Arbeiten nahe am Wohnort spart Wege; Homeoffice senkte die Pendelzeit in einer australischen Studie um 14 Prozent. Dagegen: Deutlich wird das erst bei hohem Anteil, längere Pendelwege werden attraktiver, Daten für Deutschland fehlen.",
+          "zitat": "Deshalb setzen wir – gerade auch in ländlichen Regionen – auf angepasste klimafreundliche Konzepte wie mehr Co-Working, die unnötige Pendelfahrten vermeiden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=49",
+          "beleg_studie_url": "https://www.bibb.de/de/191676.php",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11847,
+          "beschreibung": "Kommunen mehr Spielräume geben, um innerorts flächendeckend Tempo 30 zu ermöglichen",
+          "ursachen_ids": [5303],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Tempo 30 senkt laut UBA-Simulationen den Lärm stadtweit und besonders an Hauptstraßen deutlich, Schadstoffe meist leicht. Dagegen: Es wirkt nur, wo Kommunen den Spielraum nutzen. Der Bund kann das Verkehrsrecht günstig ändern.",
+          "zitat": "In einem nächsten Schritt wollen wir unseren Kommunen noch mehr Spielräume einräumen, etwa um flächendeckend innerorts Tempo 30 zu ermöglichen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=48",
+          "beleg_studie_url": "https://www.umweltbundesamt.de/themen/verkehr/nachhaltige-mobilitaet/tempolimit",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11848,
+          "beschreibung": "WHO-Leitlinien zum gesetzlichen Maßstab für Lärm und Luft machen",
+          "ursachen_ids": [5303],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bei Einhaltung der WHO-Luftwerte gäbe es laut EU-Umweltagentur weit weniger Todesfälle, und Lärmgrenzen gälten auch im Bestand. Dagegen: Grenzwerte wirken erst durch Maßnahmen; die Kosten sind hoch und ungeklärt, EU-weit braucht es Mehrheiten.",
+          "zitat": "Ob dreckige Luft oder Lärm – im Luftkurort genauso wie an der viel befahrenen Straße in der Stadt: Wir wollen die Leitlinien der Weltgesundheitsorganisation (WHO) zum gesetzlichen Maßstab für ein gesundes Leben in Deutschland und Europa machen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=53",
+          "beleg_studie_url": "https://www.eea.europa.eu/en/analysis/publications/harm-to-human-health-from-air-pollution-2024",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11849,
+          "beschreibung": "Lärmschutz für die Bevölkerung um Flughäfen deutlich stärken, besonders nachts",
+          "ursachen_ids": [5304],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt direkt beim Nachtfluglärm an, der mit mehr Herz-Kreislauf-Klinikaufnahmen einhergeht. Dagegen: Das Mittel bleibt offen (Betriebszeiten oder Schallschutz), und Beschränkungen unterliegen EU-Verfahren und Genehmigungen der Länder.",
+          "zitat": "Den Lärmschutz für die Bevölkerung um Flughäfen wollen wir deutlich stärken, gerade in den Nachtstunden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=47",
+          "beleg_studie_url": "https://imperial.ac.uk/news/246115/airplane-noise-linked-next-heart-health",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11850,
+          "instrument": 11830,
+          "beschreibung": "Keine neuen Start- und Landekapazitäten im Flugverkehr schaffen",
+          "ursachen_ids": [5304],
+          "zitat": "Für die Schaffung neuer Start- und Landekapazitäten im Flugverkehr sehen wir nicht nur aus ökologischen, sondern auch aus wirtschaftlichen Gründen keinen Bedarf.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=47",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11851,
+          "beschreibung": "Ab 2035 nur noch klimaneutrale Antriebe neu zulassen",
+          "ursachen_ids": [5302],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr emissionsfreie Autos gehen in Studien mit weniger Stickstoffdioxid einher. Dagegen: Es gilt nur für Neuwagen und wirkt langsam. Die EU-Regel besteht seit 2023, ihre Abschaffung steht zur Wahl; entschieden wird auf EU-Ebene.",
+          "zitat": "Wir bleiben dabei, ab 2035 nur noch klimaneutrale Antriebe neu zuzulassen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=25",
+          "beleg_studie_url": "https://www.eurekalert.org/news-releases/1113760",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [5301, 5302, 5303, 5304, 5305, 5306],
+      "massnahmen": [
+        {
+          "id": 11852,
+          "instrument": 11832,
+          "beschreibung": "Starre Linienverkehre durch flexible, bedarfsgerechte ÖPNV-Angebote ergänzen.",
+          "ursachen_ids": [5301],
+          "zitat": "Starre Linienverkehre werden wir durch flexible, bedarfsgerechte Angebote ergänzen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=43",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11853,
+          "instrument": 11826,
+          "beschreibung": "EU-Flottengrenzwerte für Fahrzeuge abschaffen und Emissionsvorgaben über den Lebenszyklus betrachten.",
+          "ursachen_ids": [5302],
+          "zitat": "Zudem möchten wir die EU-Flottengrenzwerte abschaffen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11854,
+          "instrument": 11826,
+          "beschreibung": "Das faktische Verbrenner-Verbot ab 2035 aufheben.",
+          "ursachen_ids": [5302],
+          "zitat": "Deshalb setzen wir uns für eine umgehende Aufhebung des faktischen Verbrenner-Verbots ab dem Jahr 2035",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=40",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11855,
+          "beschreibung": "Auflagen für Kamine und Öfen reduzieren; Heizen mit Holz bleibt möglich.",
+          "ursachen_ids": [5305],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Entlastet Haushalte mit Öfen, lockert aber Auflagen, die alte Geräte mit viel Feinstaub nachrüsten oder stilllegen. Holz ist laut UBA die größte Feinstaubquelle kleiner Heizanlagen. National änderbar, EU-Vorgaben für neue Öfen bleiben.",
+          "zitat": "Heizen mit Holz bleibt mit uns weiter möglich, Auflagen für Kamine und Öfen wollen wir reduzieren.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=45",
+          "beleg_studie_url": "https://www.umweltbundesamt.de/daten/luft/emissionsminderung-bei-kleinfeuerungsanlagen",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [5301, 5302, 5303, 5304, 5305, 5306],
+      "massnahmen": [
+        {
+          "id": 11856,
+          "beschreibung": "Transitverkehr durch Deutschland über Rollende Landstraße und Containerumschlag auf die Schiene verlagern",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Lkw auf Zügen entlasten Transitstrecken. Dagegen: Die Rollende Landstraße durch die Schweiz wurde Ende 2025 eingestellt, der Transit ist nur ein Teil des Lkw-Verkehrs, und dem Schienennetz fehlen Kapazitäten.",
+          "zitat": "Bundesautobahnen entlasten – Transitverkehr auf Schiene und Wasserwege verlagern […] Das Konzept der „Rollenden Landstraße“ und des Containerumschlages soll für die Transitverbindungen durch Deutschland mit regelmäßigen Taktungen etabliert werden.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=45",
+          "beleg_studie_url": "https://www.srf.ch/news/schweiz/guetertransport-auf-die-schiene-droht-die-schweizer-verlagerungspolitik-zu-scheitern",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11857,
+          "beschreibung": "Erhalt und Ausbau innerstädtischer Fahrspuren und Parkraum, um Verkehrschaos zu vermeiden",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann Staus kurzfristig mildern. Mehr Straßenraum zieht laut Studienübersicht aber zusätzlichen Verkehr an, hier direkt in dicht bewohnte Gebiete. Über Fahrspuren und Parkplätze in Städten entscheiden vor allem die Kommunen.",
+          "zitat": "Gleichzeitig fordert die AfD den Erhalt und Ausbau von innerstädtischen Fahrspuren und Parkraum zur Vermeidung von wachsendem Verkehrschaos sowie zum Schutz der Attraktivität des Einzelhandels.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=43",
+          "beleg_studie_url": "https://www.rand.org/randeurope/research/projects/2018/a-review-of-induced-travel-demand.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11858,
+          "beschreibung": "Lkw-Maut-Erhöhung zurücknehmen (Lkw-Maut als CO₂-Abgabe auf Transport)",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Senkt Transportkosten, macht Lkw-Fahrten aber günstiger: Die Schweizer Lkw-Abgabe verringerte den Lkw-Verkehr um etwa 4 bis 6 Prozent und Stickoxide am Straßenrand. Der Bund kann das ändern, muss aber hohe Ausfälle ersetzen.",
+          "zitat": "Die massive CO₂-bezogene Erhöhung der Lkw-Maut muss zurückgenommen werden, da sie vor allem die Waren verteuert.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=45",
+          "beleg_studie_url": "https://econpapers.repec.org/RePEc:eee:juecon:v:92:y:2016:i:c:p:1-15",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11859,
+          "beschreibung": "Diesel-Fahrverbote und Tempo-30-Regelungen auf Hauptstraßen ablehnen",
+          "ursachen_ids": [5301, 5303],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Vermeidet Einschränkungen für Autofahrende, mindert Lärm und Abgase aber nicht. Laut UBA-Simulationen bringt Tempo 30 gerade an Hauptstraßen große Lärmentlastung; bei Schadstoffen sind die Ergebnisse je nach Stadt verschieden.",
+          "zitat": "Wissenschaftlich mangelhaft belegte Maßnahmen, wie z. B. Diesel-fahrverbote oder Tempo-30-Regelungen auf Hauptstraßen, erreichen das nicht.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=43",
+          "beleg_studie_url": "https://www.umweltbundesamt.de/themen/verkehr/nachhaltige-mobilitaet/tempolimit",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11860,
+          "instrument": 11826,
+          "beschreibung": "Verbot des Verbrennungsmotors aufheben und Elektromobilität nicht mehr einseitig bevorzugen",
+          "ursachen_ids": [5302],
+          "zitat": "Im Verkehrssektor wird sich die AfD auf allen Ebenen dafür einsetzen, das Verbot des Verbrennungsmotors aufzuheben.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11861,
+          "instrument": 11831,
+          "beschreibung": "Förderung von Holz als Energieträger",
+          "ursachen_ids": [5305],
+          "zitat": "Die AfD setzt sich für eine Förderung des Baumaterials und Energieträgers Holz ein, um eine nachhaltige Bewirtschaftung und Sicherung der Wälder zu erreichen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=83",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [5301, 5302, 5303, 5304, 5305, 5306],
+      "massnahmen": [
+        {
+          "id": 11862,
+          "instrument": 11824,
+          "beschreibung": "Güterverkehr von der Straße auf die Schiene verlagern",
+          "ursachen_ids": [5301],
+          "zitat": "Wir wollen den Güterverkehr auf der Straße reduzieren und auf die Schiene verlagern.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=37",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11863,
+          "beschreibung": "Gleisanschlüsse und lokale Logistikzentren fördern",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Gleisanschlüsse ersetzen Lkw-Fahrten: Der Branchenverband nennt 1,5 Millionen Lkw-Ladungen in fünf Jahren, unabhängig geprüft ist das nicht. Gemessen am gesamten Lkw-Verkehr ist das wenig. Ein Bundesprogramm besteht bereits.",
+          "zitat": "Damit dies gelingt, wollen wir Gleisanschlüsse und lokale Logistikzentren fördern.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=37",
+          "beleg_studie_url": "https://www.eurotransport.de/logistik/verkehrspolitik/test-anschlussfoerderung-extrem-erfolgreich/",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11864,
+          "beschreibung": "9-Euro-Ticket für den öffentlichen Nahverkehr wieder einführen",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Das 9-Euro-Ticket senkte den Autoverkehr laut ifo um 4 bis 5 Prozent, im Berufsverkehr am wenigsten; viele Fahrten waren Freizeitfahrten. Es kostete rund 2,5 Milliarden Euro für drei Monate, die dauerhafte Finanzierung ist offen.",
+          "zitat": "Wir wollen das 9-Euro-Ticket sofort wieder einführen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=36",
+          "beleg_studie_url": "https://ifo.de/en/press-release/2024-09-02/9-euro-ticket-germany-does-little-reduce-car-traffic-and-significantly",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11865,
+          "beschreibung": "Autofreie Innenstädte mit Ausnahmen für Menschen mit besonderen Bedarfen und Lieferverkehr",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Weniger Autos vor Wohnungen: In einem verkehrsberuhigten Block in Barcelona sank Stickstoffdioxid um 25 Prozent. Dagegen: Es wirkt nur im Zentrum, Verkehr kann ausweichen, und entscheiden müssen die Kommunen.",
+          "zitat": "Wir setzen uns für autofreie Innenstädte ein – selbstverständlich mit Ausnahmen für Menschen mit besonderen Bedarfen oder für den Lieferverkehr.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=44",
+          "beleg_studie_url": "https://www.who.int/news-room/feature-stories/detail/barcelona-using-urban-design-to-improve-urban-health",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11866,
+          "beschreibung": "EU-weite E-Auto-Quoten für gewerbliche Flottenbetreiber",
+          "ursachen_ids": [5302],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Gewerbliche Flotten stellen viele Neuwagen, die später gebraucht weiterfahren; mehr E-Autos gehen mit weniger Stickstoffdioxid einher. Dagegen: Reifenabrieb und Rollgeräusche bleiben, und die Quote braucht einen EU-Beschluss.",
+          "zitat": "Wir setzen uns dafür ein, dass auf EU-Ebene für gewerbliche Flottenbetreiber E-Auto-Quoten eingeführt werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=32",
+          "beleg_studie_url": "https://www.eurekalert.org/news-releases/1113760",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11867,
+          "beschreibung": "Öffentliche Hand beschafft in der Regel reine E-Fahrzeuge",
+          "ursachen_ids": [5302],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "E-Fahrzeuge fahren ohne Auspuffabgase und langsam auch leiser, was bei Bussen und Müllwagen vor Wohnungen hilft. Dagegen: Öffentliche Fahrzeuge sind nur ein kleiner Teil der Flotte. Beschaffungsregeln kann der Bund setzen.",
+          "zitat": "Die öffentliche Hand soll Vorreiter für die Elektromobilität werden. Ab sofort sollen in der Regel reine E-Fahrzeuge angeschafft werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=32",
+          "beleg_studie_url": "https://www.eurekalert.org/news-releases/1113760",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11868,
+          "instrument": 11827,
+          "beschreibung": "Sozial gestaffelte Förderung kleiner E-Fahrzeuge",
+          "ursachen_ids": [5302],
+          "zitat": "Für Handwerksbetriebe, Pflegedienste oder Menschen im ländlichen Raum, die auf ein Auto zum Pendeln angewiesen sind, wollen wir sozial gestaffelte Förderangebote für kleine E-Fahrzeuge einführen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11869,
+          "beschreibung": "Tempo 30 innerorts und Tempolimit 120 auf Autobahnen, außer Hauptverkehrsachsen",
+          "ursachen_ids": [5303],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Tempo 30 senkt laut UBA-Simulationen den Lärm stadtweit deutlich, Schadstoffe meist leicht. Dagegen: Die Hauptachsen mit dem meisten Lärm sind ausgenommen, viele Wohnstraßen haben schon Tempo 30. Per Verordnung günstig umsetzbar.",
+          "zitat": "Um Menschen und Klima zu schützen, brauchen wir endlich ein Tempolimit von 120 km/h auf Autobahnen und innerorts \"Tempo 30\" – außer auf Hauptverkehrsachsen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=37",
+          "beleg_studie_url": "https://www.umweltbundesamt.de/themen/verkehr/nachhaltige-mobilitaet/tempolimit",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11870,
+          "instrument": 11830,
+          "beschreibung": "Keine neuen Flughafenkapazitäten",
+          "ursachen_ids": [5304],
+          "zitat": "Neue Flughafenkapazitäten sind nicht nötig.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=37",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11871,
+          "beschreibung": "Flächengebundene Tierhaltung mit Begrenzung der Viehbestände",
+          "ursachen_ids": [5305],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Weniger Tiere bedeuten weniger Ammoniak; halbierte Ammoniakmengen senken Feinstaub in Europa laut Max-Planck-Studie um rund 11 Prozent. Dagegen: Bestandsschutz, offene Entschädigungskosten und mögliche Verlagerung ins Ausland.",
+          "zitat": "Statt Megaställen wollen wir für das Wohl von Menschen und Tieren eine flächengebundene Tierhaltung (maximal 1,5 Großvieheinheiten pro Hektar) und damit die Reduzierung der Viehbestände in der Bundesrepublik.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=42",
+          "beleg_studie_url": "https://www.mpg.de/11667398/agricultural-emissions-fine-particulate-matter",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11872,
+          "beschreibung": "Private Feuerwerke reduzieren",
+          "ursachen_ids": [5306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Weniger Feuerwerk senkt Feinstaub und Lärm: 2021 und 2022 fehlten die üblichen Neujahrsspitzen. Dagegen: Es wird kein Mittel genannt, etwa ein Verkaufsverbot, daher ist die Wirkung unsicher. Der Bund könnte das Recht verschärfen.",
+          "zitat": "Private Feuerwerke (das „Böllern“) müssen zum Schutz von Menschen, Tier und Natur reduziert werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=35",
+          "beleg_studie_url": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [5301, 5302, 5303, 5304, 5305, 5306],
+      "massnahmen": [
+        {
+          "id": 11873,
+          "instrument": 11825,
+          "beschreibung": "Integriertes und getaktetes Bahn- und ÖPNV-Konzept nach Schweizer Vorbild",
+          "ursachen_ids": [5301],
+          "zitat": "Wir fordern ein integriertes und getaktetes Bahn- und ÖPNV-Konzept nach Schweizer Vorbild.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11874,
+          "beschreibung": "Niedrigere Preise bei Bus und Bahn und dauerhafter Erhalt des Deutschland-Tickets",
+          "ursachen_ids": [5301],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Das 9-Euro-Ticket senkte den Autoverkehr laut ifo um 4 bis 5 Prozent; für das teurere Deutschlandticket wird weniger erwartet. Das entlastet Anwohnende nur leicht. Bund und Länder müssen die Finanzierung dauerhaft sichern.",
+          "zitat": "Wir setzen uns für niedrigere Preise bei Bus und Bahn und für den dauerhaften Erhalt des Deutschland-Tickets zum bezahlbaren Preis ein.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=29",
+          "beleg_studie_url": "https://ifo.de/en/press-release/2024-09-02/9-euro-ticket-germany-does-little-reduce-car-traffic-and-significantly",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11875,
+          "instrument": 11828,
+          "beschreibung": "Neue Straßen bauen, wo sie nötig sind",
+          "ursachen_ids": [5301],
+          "zitat": "Wo die Infrastruktur verfällt, wollen wir sie wieder in Stand setzen, wo neue Straßen nötig sind, wollen wir sie bauen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11876,
+          "instrument": 11826,
+          "beschreibung": "Verbrennerverbot aufheben",
+          "ursachen_ids": [5302],
+          "zitat": "Das Verbrennerverbot wollen wir kippen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11877,
+          "beschreibung": "Förderung verschiedener Antriebstechnologien, alternativer Kraftstoffe und sparsamerer Verbrennermotoren",
+          "ursachen_ids": [5302],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Neue Antriebe können Abgase mindern. Alternative Kraftstoffe zeigten im ADAC-Test uneinheitliche Werte: bei einem Auto 40 Prozent weniger Stickoxide, bei zwei anderen leicht mehr. Sparsamere Motoren senken vor allem CO2.",
+          "zitat": "Statt blind auf E-Mobilität zu setzen, wollen wir verschiedene Ansätze fördern, darunter neue Antriebstechnologien, alternative Kraftstoffe und die Entwicklung sparsamerer Verbrennermotoren.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=29",
+          "beleg_studie_url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/alternative-antriebe/e-fuels-test/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 11878,
+          "instrument": 11827,
+          "beschreibung": "Volksleasing für Fahrzeuge aus europäischer Produktion, auch verbrauchsarme Verbrenner unter 5 Liter",
+          "ursachen_ids": [5302],
+          "zitat": "Mit einem „Volksleasing“ für umweltfreundliche Fahrzeuge aus europäischer Produktion, einschließlich verbrauchsarmer Verbrenner (unter 5l), wollen wir Menschen in Regionen mit geringen öffentlichen Verkehrsangeboten angemessene Mobilität ermöglichen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

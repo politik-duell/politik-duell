@@ -1,0 +1,2169 @@
+{
+  "id": 69,
+  "name": "Schutz bei Stalking, Fake-Bildern, Drogen und Übergriffen",
+  "beschreibung": "Menschen werden gestalkt oder mit Fake-Nacktbildern bloßgestellt, erleben Drogen in Park und Familie oder werden beim Helfen angegriffen.",
+  "ziel": "Betroffene sind vor Nachstellung, Bloßstellung, Drogenfolgen und Übergriffen geschützt und bekommen rasch wirksame Hilfe.",
+  "schlagwoerter": ["stalking", "nachstellung", "nacktbild", "deepfake", "drogen", "dealer", "drogenszene", "kiffen", "cannabis", "angriffe auf rettungskraefte", "sanitaeter"],
+  "ursachen": [
+    {
+      "id": 6901,
+      "beschreibung": "Stalking wird selten angezeigt: In einer Mannheimer Studie (veröffentlicht 2005) taten das nur 20,5 Prozent der Betroffenen. Polizei und Gerichte erfahren so oft nichts davon.",
+      "alltag": "Wer gestalkt wird, geht selten zur Polizei – sie erfährt oft gar nichts davon",
+      "quelle_url": "https://www.aerzteblatt.de/archiv/stalking-erste-epidemiologische-studie-in-deutschland-3ec0fe58-2230-41ff-9c01-cda45cefb179",
+      "ebene": "land",
+      "schlagwoerter": ["stalking", "anzeige", "polizei", "stalker"]
+    },
+    {
+      "id": 6902,
+      "beschreibung": "Das Strafrecht erfasst gefälschte Nacktbilder nur lückenhaft: Vorschriften wie § 201a StGB sind auf echte Aufnahmen zugeschnitten.",
+      "alltag": "Ein gefälschtes Nacktbild von mir kursiert, und das Strafrecht greift dabei nur lückenhaft",
+      "gilt_fuer": "Künstlich erzeugte oder manipulierte Nacktbilder, nicht heimlich gemachte echte Aufnahmen",
+      "quelle_url": "https://kripoz.de/2025/12/01/strafrechtlicher-persoenlichkeitsschutz-vor-deepfakes/",
+      "ebene": "bund",
+      "schlagwoerter": ["deepfake", "nacktbild", "fake", "straflos"]
+    },
+    {
+      "id": 6903,
+      "beschreibung": "Plattformen löschen Nacktfälschungen nicht verlässlich: In einem Test auf X (2024) blieb nach Meldung als Nacktbild drei Wochen lang jedes Bild online. Nur die Urheberrechtsmeldung half.",
+      "alltag": "Ich melde das gefälschte Nacktbild von mir, aber die Plattform löscht es nicht",
+      "gilt_fuer": "Bilder auf Online-Plattformen; belegt durch einen Test auf X",
+      "quelle_url": "https://arxiv.org/abs/2409.12138",
+      "ebene": "bund",
+      "schlagwoerter": ["plattform", "loeschen", "melden", "nacktbild"]
+    },
+    {
+      "id": 6904,
+      "beschreibung": "Viele Menschen in offenen Drogenszenen sind wohnungslos: 64 Prozent von 525 Befragten in Köln, Düsseldorf, Essen und Münster hatten keine Wohnung (veröffentlicht 2025).",
+      "alltag": "Viele in der Drogenszene bei uns haben keine Wohnung, in die sie gehen könnten",
+      "gilt_fuer": "Offene Drogenszenen, belegt für Großstädte",
+      "quelle_url": "https://www.journals.infinite-science.de/index.php/dsk/article/view/2348",
+      "ebene": "land",
+      "schlagwoerter": ["drogenszene", "park", "obdachlos", "wohnungslos"]
+    },
+    {
+      "id": 6905,
+      "beschreibung": "Große Mengen Kokain kommen mit legalen Warenströmen über die Seehäfen nach Europa. 2025 stellte die Polizei hier 39.414 Straftaten mit Kokain und Crack fest.",
+      "alltag": "Große Mengen Kokain kommen über die Häfen, und der Handel damit bleibt auf hohem Niveau",
+      "gilt_fuer": "Handel mit Kokain und Crack, nicht mit Cannabis",
+      "quelle_url": "https://www.bka.de/DE/Presse/Listenseite_Pressemitteilungen/2026/Presse2026/260915_PM_BLB_Rauschgift_und_OK.html",
+      "ebene": "bund",
+      "schlagwoerter": ["dealer", "drogenhandel", "kokain", "crack"]
+    },
+    {
+      "id": 6906,
+      "beschreibung": "Kiffende Jugendliche nutzen Kurse und Beratung zur Frühintervention seit der Cannabis-Reform deutlich seltener, weil die Justiz sie nicht mehr regelhaft dorthin verweist (Bericht 2026).",
+      "alltag": "Mein Kind kifft, und niemand schickt es mehr früh in einen Kurs oder eine Beratung",
+      "gilt_fuer": "Jugendliche, die Cannabis konsumieren",
+      "quelle_url": "https://konturen.de/neue-zwischenergebnisse-zur-evaluation-des-konsumcannabisgesetzes-kcang/",
+      "ebene": "land",
+      "schlagwoerter": ["kiffen", "cannabis", "beratung", "tochter", "sohn"]
+    },
+    {
+      "id": 6907,
+      "beschreibung": "Manche Jugendliche kommen sehr leicht an Cannabis: 2025 fanden 12,6 Prozent der Jungen und 9,5 Prozent der Mädchen, es sei „sehr leicht“, es binnen 24 Stunden zu beschaffen.",
+      "alltag": "Mein Kind kommt ganz leicht und schnell an Cannabis",
+      "gilt_fuer": "Jugendliche von 12 bis 17 Jahren",
+      "quelle_url": "https://idw-online.de/-DRnEAA",
+      "ebene": "bund",
+      "schlagwoerter": ["cannabis", "kiffen", "jugendschutz", "gras"]
+    },
+    {
+      "id": 6908,
+      "beschreibung": "Bei Angriffen auf Rettungskräfte spielt oft Alkohol mit: In einer Befragung in NRW (veröffentlicht 2012) war der Täter in 55 Prozent der Fälle körperlicher Gewalt erkennbar alkoholisiert.",
+      "alltag": "Im Rettungseinsatz werde ich von Betrunkenen angegriffen",
+      "gilt_fuer": "Körperliche Angriffe im Rettungsdienst",
+      "quelle_url": "https://www.sicherer-rettungsdienst.de/rettungswache/taetigkeiten/studie-gewalt-gegen-einsatzkraefte",
+      "ebene": "land",
+      "schlagwoerter": ["rettungsdienst", "sanitaeter", "angriff", "alkohol", "betrunken"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 14442,
+      "name": "Opferberatung und Opferhilfe ausbauen und verlässlich finanzieren (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Betroffene erfahren oft erst in Hilfsstellen, dass Stalking strafbar ist, und erwägen dort eine Anzeige. Dagegen: Ob dadurch mehr angezeigt wird, ist kaum gemessen; dauerhafte Landesmittel sind nötig.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.lawreform.vic.gov.au/publication/stalking-2/2-recognising-and-reporting-stalking/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14443,
+      "name": "Spezialisierte Anlauf-, Melde- und Beratungsstellen für digitale Gewalt (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Fachstellen helfen, Cyberstalking zu erkennen, Beweise zu sichern und Anzeigen vorzubereiten. Dagegen: Die Wirkung auf die Anzeigequote ist kaum untersucht; Fachpersonal und laufende Mittel müssen erst bereitstehen.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.lawreform.vic.gov.au/publication/stalking-2/2-recognising-and-reporting-stalking/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14444,
+      "name": "Polizei und Justiz zu Gewalt gegen Frauen und digitaler Gewalt fortbilden (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Die Sorge, nicht ernst genommen zu werden, hält von Anzeigen ab; Schulungen verbesserten Wissen und Haltung. Dagegen: Ob Betroffene dadurch zufriedener sind oder häufiger anzeigen, ist nicht einheitlich belegt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://nij.ojp.gov/library/publications/evaluation-family-violence-training-programs",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14445,
+      "name": "Anschriften von Opfern und Zeugen in Verfahren besser schützen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Angst vor Vergeltung hält von Anzeigen ab, geschützte Adressen mindern sie. Dagegen: Viele Stalkende kennen die Adresse schon; andere Hürden bleiben, und das Verfahrensrecht regelt vor allem der Bund.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.lawreform.vic.gov.au/publication/stalking-2/2-recognising-and-reporting-stalking/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14446,
+      "name": "Opferschutzambulanzen mit gerichtsfester Dokumentation sichern (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Gesicherte Befunde erleichtern eine spätere Anzeige. Dagegen: Das hilft vor allem nach körperlicher Gewalt, bei Stalking ohne Verletzung kaum; die Wirkung auf Anzeigen ist wenig untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14447,
+      "name": "Strafbarkeitslücken bei gefälschten und unerlaubten Nacktbildern schließen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Schließt die Lücke direkt, der Bund ist zuständig und eine EU-Richtlinie verlangt es. Dagegen: Ob neue Straftatbestände abschrecken, ist kaum untersucht; anonyme Täter bleiben schwer zu fassen.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://netzpolitik.org/2026/gesetz-gegen-digitale-gewalt-diese-deepfakes-sollen-kuenftig-strafbar-sein/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14448,
+      "name": "Accountsperren und Löschung rechtswidriger Inhalte leichter durchsetzen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: In einem Test auf X löschte die Plattform nur bei rechtlichem Druck. Dagegen: Es ist eine einzelne Studie, Täter können neue Konten anlegen, und EU-Recht begrenzt nationale Vorgaben an Plattformen.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://arxiv.org/abs/2409.12138",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14449,
+      "name": "Meldestellen und Medienanstalten für Löschungen stärken (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Mehr Personal kann Meldungen schneller an Plattformen bringen. Dagegen: Im Blick sind Missbrauchsdarstellungen oder Hass, gefälschte Nacktbilder Erwachsener nur am Rand; die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14450,
+      "name": "Housing First: eigene Wohnung ohne Vorbedingungen fördern (Bund)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine Wohnung ohne Bedingungen plus intensive Hilfe erhöht die Wohnstabilität deutlich. Dagegen: Viele Studien haben Schwächen, Wohnungen sind knapp; umsetzen müssen Länder und Kommunen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v17y2021i2ne1165.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14451,
+      "name": "Housing First: eigene Wohnung ohne Vorbedingungen ausbauen (Land)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine Wohnung ohne Bedingungen plus intensive Hilfe erhöht die Wohnstabilität deutlich, auch in Modellprojekten hier. Dagegen: Viele Studien haben Schwächen; Wohnungen, Personal und dauerhafte Mittel sind knapp.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v17y2021i2ne1165.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14452,
+      "name": "Wohnungen gezielt an Wohnungslose vergeben, etwa über Kontingente (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Öffnet Wohnungslosen einen sonst versperrten Markt, das Land steuert eigene Unternehmen. Dagegen: Es entsteht kaum neuer Wohnraum, und ohne begleitende Hilfe ist die Wirkung unsicher.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v17y2021i2ne1165.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14453,
+      "name": "Unterkünfte und Tagesstätten für Wohnungslose ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Schafft Schutz und Aufenthalt für Menschen, die sonst auf der Straße sind. Dagegen: Unterbringung mit wenig Hilfe wirkt laut Studien deutlich schwächer als eine Wohnung mit intensiver Begleitung.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v17y2021i2ne1165.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14454,
+      "name": "Drogenkonsumräume einrichten und ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Bietet Wohnungslosen einen geschützten Ort mit Nothilfe, teils sinken Todesfälle im Umfeld. Dagegen: Auf größerer Fläche ist kein klarer Effekt messbar, und die Wohnungslosigkeit selbst bleibt bestehen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-45-no-9-2025/supervised-consumption-sites-population-level-overdose-mortality-systematic-review-recent-evidence-2016-2024.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14455,
+      "name": "Wohnungsverlust durch Beratung und Fachstellen verhindern (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Geldhilfe, Beratung und Rechtshilfe können Wohnungsverlust verhindern. Dagegen: Wer schon wohnungslos in der Szene lebt, hat davon nichts; welche Programme am besten wirken, ist noch unklar.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.povertyactionlab.org/publication/reducing-and-preventing-homelessness-lessons-randomized-evaluations",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14456,
+      "name": "Zwangsräumungen allgemein aussetzen oder verhindern (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "begruendung": "Dafür: Weniger Räumungen bedeuten weniger neue Wohnungslosigkeit. Dagegen: Schon Wohnungslosen hilft es nicht, Mietschulden bleiben, und das Räumungsrecht regelt der Bund.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.povertyactionlab.org/publication/reducing-and-preventing-homelessness-lessons-randomized-evaluations",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14457,
+      "name": "Kündigungs- und Räumungsschutz bei Mietschulden ausweiten (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Verhindert neue Wohnungslosigkeit, der Bund ist zuständig. Dagegen: Menschen, die schon wohnungslos in der Szene leben, erreicht es nicht; Eigentumsrechte setzen Grenzen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.povertyactionlab.org/publication/reducing-and-preventing-homelessness-lessons-randomized-evaluations",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14458,
+      "name": "Wohnungslosenhilfe und Anlaufstellen vor Ort finanziell unterstützen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Stützt Tagesaufenthalt und Hilfe vor Ort. Dagegen: Umfang und Zweck bleiben offen, Wohnungen entstehen nicht; Hilfe mit wenig Betreuung wirkt laut Studien schwächer. Zuständig sind Länder und Kommunen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v17y2021i2ne1165.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14459,
+      "name": "Ermittlungen gegen organisierte Drogenkriminalität stärken und vernetzen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Setzt bei Schmuggelnetzen und Hintermännern an; in großen Häfen sanken die Funde zuletzt. Dagegen: Zugleich stiegen sie in kleineren Häfen, was für Ausweichen spricht. Personal muss erst aufgebaut werden.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://data.unodc.org/wdr2026?page=50",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14460,
+      "name": "Geldwäsche mit Behörden, Registern und Fachstellen bekämpfen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Erschwert es, Gewinne aus dem Drogenhandel zu nutzen. Dagegen: Der Schmuggel selbst wird nur indirekt getroffen; trotz vieler Gesetze werden EU-weit nur etwa 2 Prozent der Erträge eingezogen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://home-affairs.ec.europa.eu/policies/internal-security/organised-crime/confiscation-and-asset-recovery_en",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14461,
+      "name": "Beweislast bei Vermögen unklarer Herkunft umkehren (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 1,
+      "begruendung": "Dafür: Trifft Gewinne aus dem Drogenhandel, von denen EU-weit bisher nur etwa 2 Prozent eingezogen werden. Dagegen: Die Wirkung auf den Schmuggel ist unklar; Eigentumsgarantie und Unschuldsvermutung setzen enge Grenzen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://home-affairs.ec.europa.eu/policies/internal-security/organised-crime/confiscation-and-asset-recovery_en",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14462,
+      "name": "Bestehende Vermögensabschöpfung konsequenter nutzen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Die Rechtsgrundlage besteht, mehr Einziehung mindert Gewinne. Dagegen: Neue Mittel werden nicht genannt; EU-weit werden trotz Reformen nur etwa 2 Prozent der Erträge eingezogen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://home-affairs.ec.europa.eu/policies/internal-security/organised-crime/confiscation-and-asset-recovery_en",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14463,
+      "name": "Teilfreigabe von Cannabis zurücknehmen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Weniger legale Mengen im Umlauf könnten den Zugang erschweren. Dagegen: Studien finden meist keine klare Änderung des Konsums Jugendlicher durch Lockerungen; der Schwarzmarkt bliebe.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.drugsandalcohol.ie/36912",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14464,
+      "name": "Cannabis vollständig legalisieren mit geregeltem Verkauf (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "begruendung": "Dafür: Geschäfte mit Alterskontrolle könnten den Schwarzmarkt schwächen. Dagegen: Studien zeigen für junge Menschen keine Änderung oder einen kleinen Anstieg des Konsums; EU- und UN-Recht stehen entgegen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.drugsandalcohol.ie/36912",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14465,
+      "name": "Alkoholwerbung und Alkoholmarkt strenger regulieren (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Weniger Alkohol bedeutet weniger Gewalt; für Preise und Verkaufszeiten gibt es dazu Hinweise. Dagegen: Für Werbeverbote fand eine Übersichtsarbeit keinen klaren Effekt auf das Trinken.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.cochrane.org/evidence/CD010704_does-banning-or-restricting-advertising-alcohol-result-less-drinking-alcohol",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14466,
+      "name": "Polizei mit Distanz-Elektroimpulsgeräten (Tasern) ausstatten (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: In einigen Städten sanken danach Verletzungen bei der Polizei. Dagegen: Im Vergleich von zwölf Behörden zeigte sich kein Effekt; Rettungskräfte und die Ursache Alkohol erreicht das Mittel kaum.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://nij.ojp.gov/topics/articles/police-use-force-impact-less-lethal-weapons-and-tactics",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14467,
+      "name": "Einsatzkräfte mit Schutzausrüstung ausstatten (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Schutzkleidung kann Verletzungen bei Angriffen mildern und ist rasch beschaffbar. Dagegen: Sie verhindert die Angriffe nicht; ob sie wirkt oder Lagen sogar verschärft, ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14468,
+      "name": "Einsatzkräfte besser ausrüsten, etwa mit Tasern und Schutztechnik (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Ausrüstung kann Verletzungen im Einsatz mindern. Dagegen: Studien zu Tasern zeigen kein einheitliches Bild; der Bund kann nur die Bundespolizei ausstatten, Landespolizei und Rettungsdienst nicht.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://nij.ojp.gov/topics/articles/police-use-force-impact-less-lethal-weapons-and-tactics",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14469,
+      "name": "Einsatzkräfte in Deeskalation aus- und fortbilden (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: In einer kontrollierten Studie in Louisville sanken Verletzungen bei der Polizei um 36 Prozent. Dagegen: Der Effekt ließ ohne Auffrischung nach, und Ergebnisse aus weiteren Städten standen noch aus.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://nij.ojp.gov/topics/articles/what-works-de-escalation-training",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [6901, 6902, 6903, 6904, 6905, 6906, 6907, 6908],
+      "massnahmen": [
+        {
+          "id": 14470,
+          "instrument": 14460,
+          "beschreibung": "Eine echte Zollpolizei bündelt Ermittlungsdienste der Finanzkriminalität und bekämpft Geldwäsche.",
+          "ursachen_ids": [6905],
+          "zitat": "Eine echte Zollpolizei schaffen. Wir bündeln die zerstreuten polizeilichen Ermittlungsdienste im Bereich der Finanzkriminalität und statten sie mit umfassenden Kompetenzen aus. So machen wir die neue Zollpolizei zu einem scharfen Schwert im Kampf gegen Geldwäsche und Finanzkriminalität.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=46",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14471,
+          "instrument": 14461,
+          "beschreibung": "Bei Vermögen unklarer Herkunft gilt künftig eine vollständige Beweislastumkehr.",
+          "ursachen_ids": [6905],
+          "zitat": "Wir bekämpfen Geldwäsche noch konsequenter und regeln verfassungskonform, dass beim Einziehen von Vermögen unklarer Herkunft künftig eine vollständige Beweislastumkehr gilt.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=46",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14472,
+          "beschreibung": "Europol zur Zentralstelle ausbauen, auch gegen Drogen- und Schleuserkriminalität.",
+          "ursachen_ids": [6905],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Schmuggel läuft über viele Staaten und weicht in andere Häfen aus, gemeinsame Daten helfen dagegen. Dagegen: Wie stark das den Nachschub mindert, ist unklar; über Europol entscheidet die EU.",
+          "zitat": "Wir stärken die Zusammenarbeit von Europol mit den Polizeien der Mitgliedstaaten. Europol muss so weiterentwickelt und ausgestattet werden, dass es eine Zentralstelle für Europa wird und ein gemeinsames Daten- und Informationshaus für die nationalen Sicherheitsbehörden bereitstellt.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=47",
+          "beleg_studie_url": "https://data.unodc.org/wdr2026?page=50",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14473,
+          "instrument": 14463,
+          "beschreibung": "Cannabis-Gesetz abschaffen.",
+          "ursachen_ids": [6907],
+          "zitat": "Wir schaffen das Cannabis-Gesetz der Ampel ab. Dieses Gesetz schützt Dealer und setzt unsere Kinder und Jugendlichen dem Drogenkonsum und der Sucht aus.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=6",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14474,
+          "instrument": 14468,
+          "beschreibung": "Polizei besser ausstatten, etwa mit Distanz-Elektroimpulsgeräten und Bodycams.",
+          "ursachen_ids": [6908],
+          "zitat": "Persönlichen Schutz der Polizisten verbessern. Polizistinnen und Polizisten müssen gut ausgerüstet sein, damit sie uns und sich selbst gut schützen können. Dafür sorgen wir, etwa durch die flächendeckende Ausstattung mit Distanz-Elektro-Impulsgeräten (TASER) und die Verwendung von Bodycams – auch bei Einsätzen in Wohnräumen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=40",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14475,
+          "instrument": 14453,
+          "beschreibung": "Mehr niedrigschwellige, sichere und betreute Unterbringung für Menschen, die reguläre Angebote nicht nutzen können.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen mehr niedrigschwellige, sichere und betreute Unterbringungsformen für Menschen schaffen, die reguläre Angebote nicht nutzen können.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=103",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14476,
+          "instrument": 14455,
+          "beschreibung": "Schuldner- und Sozialberatung ausbauen, um Wohnungslosigkeit vorzubeugen.",
+          "ursachen_ids": [6904],
+          "zitat": "Wohnungslosigkeit wollen wir verhindern, bevor sie überhaupt entsteht. Deshalb wollen wir Schuldner- und Sozialberatungen ausbauen, Prävention ermöglichen",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=103",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14477,
+          "instrument": 14466,
+          "beschreibung": "Operativ eingesetzte Polizeibereiche vollständig mit Tasern ausstatten; Einsatzkräfte regelmäßig aus- und fortbilden.",
+          "ursachen_ids": [6908],
+          "zitat": "Den Einsatz von Tasern bei der Berliner Polizei wollen wir weiter ausbauen. Operativ eingesetzte Dienstbereiche sollen vollständig mit Tasern ausgestattet und Einsatzkräfte regelmäßig aus- und fortgebildet werden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14478,
+          "instrument": 14442,
+          "beschreibung": "Opferschutz verbessern: Zusammenarbeit von Polizei, Justiz, Sozialdiensten und Opferhilfe stärken; Childhood-Häuser ausbauen.",
+          "ursachen_ids": [6901],
+          "zitat": "Deshalb werden wir den Opferschutz und die Zusammenarbeit von Polizei, Justiz, Sozialdiensten und Opferhilfeorganisationen verbessern. Childhood-Häuser werden wir ausbauen, insbesondere im östlichen Teil des Landes.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=35",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14479,
+          "beschreibung": "Cannabis-Gesetz aufheben und Besitz, Anbau und Vertrieb wieder verbieten.",
+          "ursachen_ids": [6906],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mit dem Verbot könnte die Justiz Jugendliche wieder regelhaft in Kurse schicken. Dagegen: Wie stark die Kurse wirken, ist nicht einheitlich belegt; das Land kann das Bundesgesetz nicht selbst aufheben.",
+          "zitat": "Konkret soll das Cannabis-Gesetz aufgehoben und der Besitz, Anbau sowie Vertrieb von Cannabisprodukten wieder vollständig verboten und unter Strafe gestellt werden.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=81",
+          "beleg_studie_url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zweite-evaluation-zur-cannabis-teillegalisierung-01-04-26",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14480,
+          "instrument": 14466,
+          "beschreibung": "Distanzelektroimpulsgerät (Taser) als Einsatzmittel der Landespolizei einführen.",
+          "ursachen_ids": [6908],
+          "zitat": "Wir setzen uns für die landesweite Einführung des Distanzelektroimpulsgeräts (DEIG) als ergänzendes Einsatzmittel der Landespolizei ein. Es soll der Schließung einer Einsatzlücke zwischen Schusswaffe und Reizstoffsprühgerät dienen und wirkt eigensichernd für die Polizei und zugleich deeskalierend.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14481,
+          "instrument": 14467,
+          "beschreibung": "Persönliche Schutzausrüstung der Polizistinnen und Polizisten verbessern.",
+          "ursachen_ids": [6908],
+          "zitat": "Dazu zählt die persönliche Schutzausrüstung der Polizistinnen und Polizisten und unter anderem auch Stichschutzwesten für die Schutzhunde der Landespolizei.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=27",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14482,
+          "instrument": 14442,
+          "beschreibung": "Opferschutz ausbauen und Beratungsstellen dauerhaft finanzieren",
+          "ursachen_ids": [6901],
+          "zitat": "Wir werden den Opferschutz weiter ausbauen und die verlässliche Finanzierung ambulanter Beratungsstellen sowie von Frauenhäusern sichern.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=59",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14483,
+          "instrument": 14466,
+          "beschreibung": "Landespolizei flächendeckend mit Distanz-Elektroimpulsgeräten ausstatten",
+          "ursachen_ids": [6908],
+          "zitat": "Unsere Polizei verdient die bestmögliche Ausrüstung, um in schwierigen und bedrohlichen Lagen professionell, sicher und verhältnismäßig handeln zu können. Daher wollen wir die Landespolizei flächendeckend mit Distanz-Elektroimpulsgeräten (Taser) ausstatten.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=7",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14484,
+          "beschreibung": "Bodycam-Einsatz auch in Wohnungen ermöglichen",
+          "ursachen_ids": [6908],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Kameras sollen beruhigen und sichern Beweise. Dagegen: Eine Auswertung von 15 Studien fand keinen gesicherten Rückgang von Angriffen; in Wohnungen gelten hohe Grundrechtshürden.",
+          "zitat": "Der Einsatz der Bodycam soll auch in Wohnungen möglich sein, da gerade bei Fällen häuslicher Gewalt die deeskalierende Wirkung zum Schutz der vor Ort im Einsatz befindlichen Polizistinnen und Polizisten wichtig ist.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=7",
+          "beleg_studie_url": "https://crimesolutions.ojp.gov/ratedpractices/122",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14485,
+          "instrument": 14467,
+          "beschreibung": "Pfefferspray für kommunale Vollzugsbedienstete in einzelnen Kommunen erproben",
+          "ursachen_ids": [6908],
+          "zitat": "Deshalb wollen wir den Einsatz von polizeilichem Pfefferspray in einzelnen Kommunen erproben, um die Eigensicherung der kommunalen Vollzugsbediensteten in bedrohlichen Situationen zu verbessern.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [6901, 6902, 6903, 6904, 6905, 6906, 6907, 6908],
+      "massnahmen": [
+        {
+          "id": 14486,
+          "instrument": 14447,
+          "beschreibung": "Strafbarkeitslücken bei bildbasierter Gewalt schließen und den Umgang mit Spionage-Apps einschränken",
+          "ursachen_ids": [6902],
+          "zitat": "Dazu schaffen wir ein digitales Gewaltschutzgesetz. Hierfür schließen wir Strafbarkeitslücken bei bildbasierter Gewalt und schränken den Umgang mit sogenannten Spionage-Apps ein.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14487,
+          "instrument": 14448,
+          "beschreibung": "Täter-Accounts auf Plattformen einfacher sperren",
+          "ursachen_ids": [6903],
+          "zitat": "Zudem sollen die Täter-Accounts einfacher gesperrt werden können.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14488,
+          "beschreibung": "Plattformbetreiber verpflichten, illegale Inhalte zu entfernen; Altersverifikation stärken",
+          "ursachen_ids": [6903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Verlässliches Löschen setzt direkt beim Problem an. Dagegen: Plattformen müssen gemeldete illegale Inhalte nach EU-Recht schon seit Februar 2024 prüfen und entfernen; es fehlt vor allem an der Durchsetzung.",
+          "zitat": "Plattformbetreiber werden verpflichtet, illegale Inhalte zu entfernen, während wir gleichzeitig den Jugendschutz stärken, etwa durch effektive Möglichkeiten zur Altersverifikation.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=45",
+          "beleg_studie_url": "https://arxiv.org/abs/2409.12138",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14489,
+          "instrument": 14460,
+          "beschreibung": "Behörde gegen Finanzkriminalität und Geldwäsche aufbauen und stärken; Lücken im Transparenzregister schließen",
+          "ursachen_ids": [6905],
+          "zitat": "Wir setzen uns für den Aufbau und die Stärkung einer Behörde im Kampf gegen Finanzkriminalität, Steuerhinterziehung und Geldwäsche ein. Außerdem gehen wir weiterhin entschieden gegen Geldwäsche vor, schließen die Lücken im Transparenzregister",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=18",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14490,
+          "instrument": 14459,
+          "beschreibung": "Organisierte Kriminalität wirkungsvoll bekämpfen, Definition modernisieren und Sicherheitsbehörden stärken",
+          "ursachen_ids": [6905],
+          "zitat": "Wir bekämpfen die Organisierte Kriminalität wirkungsvoll und nachhaltig. Dafür modernisieren wir die Definition der Organisierten Kriminalität und stärken unsere Sicherheitsbehörden.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=43",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14491,
+          "instrument": 14464,
+          "beschreibung": "Schritte einleiten, um eine europarechtskonforme Cannabis-Legalisierung zu ermöglichen",
+          "ursachen_ids": [6907],
+          "zitat": "Bei Cannabis wollen wir, um den Gesundheitsschutz, den Jugendschutz und den Kampf gegen die Organisierte Kriminalität zu verbessern, die notwendigen Schritte einleiten, um eine europarechtskonforme Legalisierung zu ermöglichen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=46",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14492,
+          "instrument": 14465,
+          "beschreibung": "Strengere Regulierung, Werbebeschränkungen und Altersgrenzen für Alkohol und andere Genussmittel",
+          "ursachen_ids": [6908],
+          "zitat": "Wir wollen strengere Regulierungen, Werbebeschränkungen und Altersgrenzen für Energy-Drinks, Alkohol, Einweg-Zigaretten und neuartige Nikotinprodukte.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14493,
+          "instrument": 14468,
+          "beschreibung": "Schutz der Einsatzkräfte durch bessere Ausrüstung, Schulungen und überlegenen Kräfteansatz erhöhen",
+          "ursachen_ids": [6908],
+          "zitat": "Zudem wollen wir den Schutz der Einsatzkräfte durch verbesserte technische Ausrüstung, Schulungen und einen überlegenen Kräfteansatz in bedrohlichen Situationen schnell erhöhen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=43",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14494,
+          "instrument": 14451,
+          "beschreibung": "Ein SozialWohnWerk schafft Wohnungen für obdachlose Menschen nach dem Housing-First-Ansatz",
+          "ursachen_ids": [6904],
+          "zitat": "Wir gründen deshalb ein SozialWohnWerk für neuen Wohnraum. Es soll obdachlosen Menschen Wohnungen verschaffen. […] Wir verfolgen dabei den Ansatz „Housing First“.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14495,
+          "beschreibung": "Einen zentralen landeseigenen Akteur für die Unterbringung wohnungsloser Menschen schaffen",
+          "ursachen_ids": [6904],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine zentrale Steuerung kann freie Plätze schneller und passender vergeben. Dagegen: Zusätzliche Plätze oder Wohnungen entstehen dadurch allein nicht; der Aufbau braucht Zeit, die Wirkung ist kaum untersucht.",
+          "zitat": "Nach Hamburger Vorbild schaffen wir einen zentralen landeseigenen Akteur. Er steuert die Unterbringung wohnungsloser Menschen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14496,
+          "instrument": 14453,
+          "beschreibung": "Tagesstätten für wohnungslose Menschen schaffen",
+          "ursachen_ids": [6904],
+          "zitat": "Neben Notunterkünften schaffen wir Tagesstätten für wohnungslose Menschen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14497,
+          "beschreibung": "Kälte- und Hitzehilfe für wohnungslose Menschen ausbauen",
+          "ursachen_ids": [6904],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Schützt Menschen auf der Straße bei Kälte und Hitze, bestehende Angebote lassen sich ausbauen. Dagegen: Die Hilfe ist zeitlich begrenzt und führt nicht in eine Wohnung; einfache Hilfen wirken laut Studien schwächer.",
+          "zitat": "Die Kälte- und Hitzehilfe bauen wir gezielt aus.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v17y2021i2ne1165.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14498,
+          "instrument": 14454,
+          "beschreibung": "Drogenkonsumräume ausbauen und ihre Einrichtung erleichtern",
+          "ursachen_ids": [6904],
+          "zitat": "Drogenkonsumräume bauen wir aus. Wir erleichtern ihre Einrichtung, erweitern Öffnungszeiten und stellen Landesgebäude bereit.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14499,
+          "beschreibung": "Begleitetes Trinken von Jugendlichen unter 16 Jahren abschaffen (Forderung an den Bund)",
+          "ursachen_ids": [6908],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Späterer Einstieg in den Alkohol kann riskantes Trinken mindern. Dagegen: Angriffe auf Rettungskräfte gehen kaum von unter 16-Jährigen aus; das Land kann nur im Bundesrat darauf hinwirken.",
+          "zitat": "Wir unterstützen die Abschaffung vom „begleiteten Trinken“ von Jugendlichen unter 16 Jahren.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=51",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14500,
+          "instrument": 14451,
+          "beschreibung": "Neue fachliche Ansätze der Wohnungslosenhilfe, etwa Housing First, im Land fördern",
+          "ursachen_ids": [6904],
+          "zitat": "Wir möchten die aktuelle Entwicklung der Obdach - und Wohnungslosenhilfe aufgreifen und neue fachliche Ansätze (z.B. Housing - First) in unserem Bundesland fördern.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14501,
+          "instrument": 14443,
+          "beschreibung": "Gegen digitale Gewalt wie Cyberstalking soll konsequent vorgegangen werden; Strafverfolgung und Beratung sollen digital ausgebaut werden.",
+          "ursachen_ids": [6901],
+          "zitat": "Digitale Gewalt und Straftaten nehmen zu – von Cyberstalking, Cybermobbing über Cybergrooming bis hin zu Hass und Bedrohungen im Netz. Diese Formen von Gewalt müssen konsequent verfolgt und bekämpft werden. Das Hilfesystem braucht Schulung und technischen Schutz. Fachkräfte werden im Umgang mit digitaler Gewalt geschult, die digitale Präsenz von Strafverfolgungsbehörden und Aufsichtsbehörden ausgebaut und um digitale Beratungsangebote ergänzt.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14502,
+          "instrument": 14442,
+          "beschreibung": "Opferschutz soll ausgebaut werden, mit Beratung und Begleitung für Opfer von Gewalt.",
+          "ursachen_ids": [6901],
+          "zitat": "Opferschutz wird weiter ausgebaut. Opfer von Gewalt, Hasskriminalität und Extremismus brauchen Schutz, Beratung und Begleitung.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14503,
+          "beschreibung": "Häuser des Jugendrechts sollen Delikte Minderjähriger gemeinsam von Polizei, Staatsanwaltschaft und Jugendhilfe bearbeiten lassen.",
+          "ursachen_ids": [6906],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Polizei, Justiz und Jugendhilfe unter einem Dach können auffällige Jugendliche rasch in Hilfe vermitteln. Dagegen: Nur wenige Häuser sind evaluiert, und erlaubter oder folgenloser Konsum führt nicht dorthin.",
+          "zitat": "Im Bereich der Kriminalprävention ermöglichen wir die Einrichtung von Häusern des Jugendrechts, in denen Delikte minderjähriger Beschuldigter durch Polizei, Staatsanwaltschaft und Jugendhilfe gemeinsam bearbeitet werden.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=27",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [6901, 6902, 6903, 6904, 6905, 6906, 6907, 6908],
+      "massnahmen": [
+        {
+          "id": 14504,
+          "instrument": 14447,
+          "beschreibung": "Verbreitung von KI-generierten oder echten Nacktbildern gegen den Willen der Betroffenen als Straftat festlegen",
+          "ursachen_ids": [6902],
+          "zitat": "Bei der Umsetzung der EU-Richtlinie zur Bekämpfung von Gewalt gegen Frauen setzen wir uns dafür ein, dass die Verbreitung von KI-generierten oder echten Nacktbildern gegen den Willen der Betroffenen grundsätzlich eine Straftat darstellt.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=119",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14505,
+          "instrument": 14448,
+          "beschreibung": "Digitales Gewaltschutzgesetz: Hasskommentare konsequent löschen und Accounts schneller sperren",
+          "ursachen_ids": [6903],
+          "zitat": "Diese Inhalte […] müssen konsequent gelöscht und entsprechende Accounts schneller gesperrt werden. Dafür sorgen wir mit einem digitalen Gewaltschutzgesetz und stärken die Rechte der Nutzer*innen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=114",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14506,
+          "instrument": 14448,
+          "beschreibung": "Strafverfolgung im digitalen Raum mit Login-Falle und gerichtlich angeordneten Accountsperren ermöglichen",
+          "ursachen_ids": [6903],
+          "zitat": "Wir stärken die effektiven Möglichkeiten der deutschen Strafverfolgungsbehörden im digitalen Raum, um gegen Organisierte Kriminalität und Hasskriminalität vorgehen zu können und bei anonymisierten Accounts, die derzeit strafrechtlich kaum verfolgt werden können, Strafverfolgung mit der Login-Falle und durch Gerichte angeordnete Accountsperren zu ermöglichen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=140",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14507,
+          "instrument": 14449,
+          "beschreibung": "Medienanstalten mehr Ressourcen für die Löschung von Hasskriminalität im Netz geben",
+          "ursachen_ids": [6903],
+          "zitat": "Die Medienanstalten der Bundesländer müssen weitere Ressourcen erhalten, um effizient bei der Löschung und Verfolgung von Hasskriminalität im Internet und in den sozialen Medien zusammenzuarbeiten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=115",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14508,
+          "instrument": 14449,
+          "beschreibung": "Bessere Meldestellen und gezielte Löschungen von Missbrauchsdarstellungen",
+          "ursachen_ids": [6903],
+          "zitat": "Strafverfolgung durch die Polizei im Netz und offline, bessere Meldestellen und gezielte Löschungen von Missbrauchsdarstellungen",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=86",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14509,
+          "instrument": 14450,
+          "beschreibung": "Housing-First-Ansatz nutzen: Wohnung ohne vorherige Hilfsqualifizierung",
+          "ursachen_ids": [6904],
+          "zitat": "Der Housing-First-Ansatz ist ein zentraler Baustein, bei dem obdachlose Personen in eine Wohnung einziehen können, ohne sich zuvor für Hilfe qualifizieren zu müssen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14510,
+          "instrument": 14457,
+          "beschreibung": "Stärkerer Mieterschutz bei Kündigungen wegen Mietschulden",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen einen deutlich stärkeren Schutz bei Eigenbedarfskündigungen und bei Kündigungen wegen Mietschulden",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14511,
+          "instrument": 14458,
+          "beschreibung": "Ehrenamtlich getragene Anlaufstellen für Wohnungslose stärker unterstützen",
+          "ursachen_ids": [6904],
+          "zitat": "Die zum Teil ehrenamtlich besetzten Anlaufstellen wollen wir ebenfalls stärker unterstützen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=94",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14512,
+          "instrument": 14459,
+          "beschreibung": "Kriminalpolizei und Zoll gegen den organisierten Drogenhandel stärken",
+          "ursachen_ids": [6905],
+          "zitat": "Die Bekämpfung der Drogenkriminalität muss sich auf den organisierten Handel und die dahinterstehenden Strukturen der Organisierten Kriminalität fokussieren, dafür werden wir die Kriminalpolizei und den Zoll entsprechend stärken.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=96",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14513,
+          "instrument": 14459,
+          "beschreibung": "Gemeinsames Zentrum Organisierte Kriminalität von Bund und Ländern einrichten",
+          "ursachen_ids": [6905],
+          "zitat": "Wir verbessern die Zusammenarbeit und den Informationsaustausch der Sicherheitsbehörden von Bund und Ländern mit der Einrichtung eines Gemeinsamen Zentrums Organisierte Kriminalität auf gesetzlicher Grundlage.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=135",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14514,
+          "instrument": 14459,
+          "beschreibung": "Ermittlungen gegen Organisierte Kriminalität auf Strukturermittlungsverfahren ausrichten",
+          "ursachen_ids": [6905],
+          "zitat": "Wir wollen, dass die Sicherheitsbehörden so aufgestellt werden, dass sie einen stärkeren Fokus auf Strukturermittlungsverfahren legen können.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=135",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14515,
+          "instrument": 14459,
+          "beschreibung": "Internationale Zusammenarbeit der Ermittler, etwa gemeinsame Ermittlungen und Kontaktbeamte",
+          "ursachen_ids": [6905],
+          "zitat": "Auch internationale Kooperationen werden wir stärken, zum Beispiel durch gemeinsame Ermittlungen oder den Einsatz von Kontaktbeamt*innen in anderen Staaten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=135",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14516,
+          "beschreibung": "Härtere Bestrafung Organisierter Kriminalität und Weiterentwicklung der kriminellen Vereinigung",
+          "ursachen_ids": [6905],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein klarerer Tatbestand kann Verfahren gegen Drogenbanden erleichtern, der Bund ist zuständig. Dagegen: Laut Forschung schreckt das Risiko, erwischt zu werden, stärker ab als höhere Strafen.",
+          "zitat": "Wir wollen, dass Organisierte Kriminalität härter bestraft wird. Deswegen wollen wir den Straftatbestand der kriminellen Vereinigung weiterentwickeln",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=135",
+          "beleg_studie_url": "https://nij.ojp.gov/topics/articles/five-things-about-deterrence",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14517,
+          "instrument": 14460,
+          "beschreibung": "Bundesamt zur Bekämpfung der Finanzkriminalität zu einer Finanzpolizei ausbauen",
+          "ursachen_ids": [6905],
+          "zitat": "Dem stellen wir uns entgegen: mit klaren Regeln und schlagkräftig aufgestellten Behörden wie dem Bundesamt für die Bekämpfung der Finanzkriminalität, das wir zu einer Finanzpolizei ausbauen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=135",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14518,
+          "instrument": 14462,
+          "beschreibung": "Vermögensabschöpfung stärker nutzbar machen",
+          "ursachen_ids": [6905],
+          "zitat": "Dafür wollen wir auch die Vermögensabschöpfung stärker nutzbar machen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=135",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14519,
+          "instrument": 14460,
+          "beschreibung": "EU-Geldwäschepaket zügig und ambitioniert umsetzen",
+          "ursachen_ids": [6905],
+          "zitat": "Das EU-Geldwäschepaket wollen wir zügig und ambitioniert umsetzen",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=136",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14520,
+          "instrument": 14460,
+          "beschreibung": "Bundesweite Servicestelle zum Missbrauch von Kryptowährungen einrichten",
+          "ursachen_ids": [6905],
+          "zitat": "Mit einer bundesweiten Servicestelle wollen wir die Expertise über den Missbrauch von Kryptowährungen bündeln und für die Länder nutzbar machen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=136",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14521,
+          "instrument": 14460,
+          "beschreibung": "Transparenzregister für Unternehmen weiterentwickeln",
+          "ursachen_ids": [6905],
+          "zitat": "Wir wollen es Kriminellen erschweren, ihr Geld mithilfe komplizierter Unternehmensstrukturen zu verstecken. Deswegen entwickeln wir das Transparenzregister für Unternehmen weiter",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=136",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14522,
+          "beschreibung": "Diamorphin- und Substitutionsprogramme als Teil der Suchthilfe ausbauen",
+          "ursachen_ids": [6905],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Behandlung mit Diamorphin senkte in Studien den Konsum von illegalem Heroin, sie ist schon zugelassen. Dagegen: Gegen den Handel mit Kokain und Crack hilft sie nicht; dafür fehlt ein vergleichbares Mittel.",
+          "zitat": "Dazu gehören auch aufsuchende Sozialarbeit, Substanzanalysen, Aufklärungsmaßnahmen sowie Substitutions- und Diamorphinprogramme.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=96",
+          "beleg_studie_url": "https://www.cambridge.org/core/product/A3C4F1D0F709099E47472B42507FF97C",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14523,
+          "instrument": 14464,
+          "beschreibung": "Verkauf von Cannabis in lizenzierten Fachgeschäften festhalten und dafür international eintreten",
+          "ursachen_ids": [6907],
+          "zitat": "An dem Ziel des Verkaufs von Cannabis in lizenzierten Fachgeschäften halten wir weiter fest und setzen uns auf europäischer und internationaler Ebene dafür ein",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=96",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14524,
+          "instrument": 14465,
+          "beschreibung": "Verhältnisprävention: Hersteller von Alkohol und Tabak stärker an Folgekosten beteiligen und Werbung regulieren",
+          "ursachen_ids": [6908],
+          "zitat": "Nach dem Grundsatz der Verhältnisprävention wollen wir Produzenten von gesundheitsschädlichen Produkten wie Tabak und Alkohol stärker an den enormen Folgekosten am Gesundheitssystem beteiligen und die Werbung für diese Produkte stärker regulieren.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=94",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14525,
+          "beschreibung": "Polizei arbeitet bei geschlechtsspezifischer und häuslicher Gewalt nach standardisierten Verfahren, Schutzmaßnahmen werden regelbasiert angeordnet.",
+          "ursachen_ids": [6901],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Feste Abläufe können verhindern, dass Betroffene bei der Polizei abgewiesen werden. Dagegen: Sie greifen erst, wenn sich jemand meldet, und die Wirkung auf die Anzeigebereitschaft ist kaum untersucht.",
+          "zitat": "Bei der Polizei etablieren wir standardisierte Verfahren im Umgang mit geschlechtsspezifischer und häuslicher Gewalt nach spanischem Vorbild.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=131",
+          "beleg_studie_url": "https://www.lawreform.vic.gov.au/publication/stalking-2/2-recognising-and-reporting-stalking/",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14526,
+          "instrument": 14443,
+          "beschreibung": "Eine zentrale Meldestelle für digitale Gewalt nimmt Meldungen auf und koordiniert die Zusammenarbeit mit den Strafverfolgungsbehörden.",
+          "ursachen_ids": [6901],
+          "zitat": "Eine zentrale Meldestelle für digitale Gewalt soll als Kompetenzzentrum fungieren, Meldungen aufnehmen und die Zusammenarbeit mit Strafverfolgungsbehörden koordinieren.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=161",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14527,
+          "instrument": 14442,
+          "beschreibung": "Landesopferschutzgesetz mit Rechtsanspruch auf Unterstützung für Betroffene von Straftaten.",
+          "ursachen_ids": [6901],
+          "zitat": "Wir Bündnisgrüne setzen uns für ein Landesopferschutzgesetz (Gesetz zur Unterstützung Betroffener von Straftaten – UBSG) ein, das Betroffenen von Straftaten einen Rechtsanspruch auf Unterstützung gibt.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=253",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14528,
+          "instrument": 14451,
+          "beschreibung": "Housing First ausbauen: Wohnungslose Menschen erhalten ohne Vorbedingungen eigenen Wohnraum, mit mehr Wohnungen der landeseigenen Unternehmen.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen es ausbauen und gemeinsam mit den Landeseigenen Wohnungsunternehmen mehr Wohnungen bereitstellen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=74",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14529,
+          "instrument": 14454,
+          "beschreibung": "Konsumräume und Streetwork-Teams ausbauen, um Risiken zu mindern und niedrigschwellige Angebote zu stärken.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir Grüne wollen Konsumräume und Streetwork-Teams ausbauen, Wartezeiten auf Therapieplätze verkürzen und niedrigschwellige Angebote ausbauen",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=209",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14530,
+          "instrument": 14453,
+          "beschreibung": "Ausreichend Safe Places, etwa in Tiny Houses, als Übergangslösung für obdachlose Menschen.",
+          "ursachen_ids": [6904],
+          "zitat": "Zusätzlich wollen wir als Übergangslösung ausreichend sogenannte Safe Places beispielsweise in Tiny Houses ermöglichen, um obdachlosen Menschen die Möglichkeit zu geben, in Ruhe ihre Lebensverhältnisse zu sortieren.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=73",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14531,
+          "instrument": 14455,
+          "beschreibung": "Bezirkliche Soziale Wohnhilfen stärken, um Wohnungsverlust und Wohnungslosigkeit zu verhindern.",
+          "ursachen_ids": [6904],
+          "zitat": "Der Erhalt von Wohnraum ist entscheidend, um Wohnungslosigkeit zu verhindern. Die bezirklichen Sozialen Wohnhilfen wollen wir als Fachstellen weiter stärken",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=72",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14532,
+          "beschreibung": "Soziales Unterbringungsgesetz mit Mindeststandards für Unterkünfte von Geflüchteten und Wohnungslosen.",
+          "ursachen_ids": [6904],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bessere Standards können Menschen bewegen, Unterkünfte anzunehmen, die sie bisher meiden. Dagegen: Zusätzliche Plätze oder Wohnungen entstehen nicht; die Wirkung ist kaum untersucht, Umbauten kosten Geld.",
+          "zitat": "Mit einem sozialen Unterbringungsgesetz sollen zukünftig gesetzliche Mindeststandards in Unterkünften für Geflüchtete und Wohnungslose festgelegt und durchgesetzt werden.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=145",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14533,
+          "instrument": 14456,
+          "beschreibung": "Räumungsmoratorium und Präventionskonzept gegen Wohnungslosigkeit.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir setzen uns für ein Räumungsmoratorium und die Schaffung eines Präventionskonzepts zur Verhinderung von Wohnungslosigkeit ein.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14534,
+          "instrument": 14467,
+          "beschreibung": "Persönliche Schutzausrüstung für Polizei, Feuerwehr und Rettungsdienst sicherstellen.",
+          "ursachen_ids": [6908],
+          "zitat": "Für Polizei, Feuerwehr und Rettungsdienste müssen für die Bewältigung der Alltagsaufgaben die erforderliche persönliche Schutzausrüstung, Ausstattung und Verbrauchsmaterialien sichergestellt sein.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=226",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14535,
+          "instrument": 14442,
+          "beschreibung": "Beratungsstellen, Frauenhäuser und mobile Hilfsangebote dauerhaft finanziell absichern.",
+          "ursachen_ids": [6901],
+          "zitat": "Wir stärken Beratungsstellen, Frauenhäuser und mobile Hilfsangebote und sichern ihre Finanzierung dauerhaft ab.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=82",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14536,
+          "instrument": 14444,
+          "beschreibung": "Verpflichtende Fortbildungen für Polizei, Justiz und Gesundheitspersonal zu Trauma und Gewalt.",
+          "ursachen_ids": [6901],
+          "zitat": "Wir schützen Frauen* vor Gewalt durch: […] verpflichtende Fortbildungen für Polizei, Justiz und Gesundheitspersonal zu Trauma, Gewalt und geschlechtsspezifischen Verzerrungen (Bias).",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=82",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14537,
+          "instrument": 14451,
+          "beschreibung": "Wohnungslosigkeit mit Housing-First bekämpfen: zuerst eine eigene Wohnung, landesweite Förderung der Modelle.",
+          "ursachen_ids": [6904],
+          "zitat": "Wohnungslosigkeit bekämpfen wir mit dem Housing-First-Prinzip: Zuerst eine eigene Wohnung, denn stabile Wohnverhältnisse sind die Grundlage für soziale Teilhabe, Gesundheit und gesellschaftliche Integration.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14538,
+          "instrument": 14454,
+          "beschreibung": "Rechtsverordnung für Drogenkonsumräume erlassen und deren Aufbau in den Kommunen strukturell unterstützen.",
+          "ursachen_ids": [6904],
+          "zitat": "Um Suchtkranke effektiver vor verunreinigten Konsummitteln und Überdosen zu schützen, setzen wir uns für den Erlass einer Rechtsverordnung zur Legalisierung von Drogenkonsumräumen in Sachsen-Anhalt ein und unterstützen ihren Aufbau in den Kommunen strukturell.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=85",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14539,
+          "instrument": 14451,
+          "beschreibung": "Housing First als bevorzugter Ansatz, um Menschen schnell und dauerhaft ein sicheres Zuhause zu geben.",
+          "ursachen_ids": [6904],
+          "zitat": "Dabei soll der Ansatz „Housing First“ bevorzugt werden, um Menschen schnell und dauerhaft ein sicheres Zuhause zu geben.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=92",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14540,
+          "beschreibung": "Landesweites Moratorium für Zwangsräumungen wegen Mietschulden bei Wohnungen in öffentlicher Hand.",
+          "ursachen_ids": [6904],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Verhindert neue Wohnungslosigkeit; bei öffentlichen Wohnungen kann das Land selbst Vorgaben machen. Dagegen: Schon Wohnungslosen hilft es nicht, und Mietschulden belasten die Unternehmen weiter.",
+          "zitat": "Des Weiteren befürworten wir ein landesweites Moratorium für Zwangsräumungen aufgrund von Mietschulden bei Wohnungen in öffentlicher Hand.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=92",
+          "beleg_studie_url": "https://www.povertyactionlab.org/publication/reducing-and-preventing-homelessness-lessons-randomized-evaluations",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14541,
+          "beschreibung": "Kinder- und Jugendarbeit sowie Suchtprävention unter den Bedingungen der Cannabislegalisierung neu ausrichten.",
+          "ursachen_ids": [6906],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Reagiert auf die neue Rechtslage, in der Jugendliche seltener in Beratung vermittelt werden. Dagegen: Offen bleibt, wie sie künftig erreicht werden; kurze Beratung wirkt laut Studien nicht einheitlich.",
+          "zitat": "Die Kinder- und Jugendarbeit sowie die Suchtprävention sind unter den Bedingungen der Cannabislegalisierung neu auszurichten.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=85",
+          "beleg_studie_url": "https://www.cochrane.org/evidence/CD008969_can-brief-interventions-delivered-schools-reduce-substance-use-among-adolescents",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14542,
+          "instrument": 14469,
+          "beschreibung": "Aus- und Fortbildung der Polizei auf Deeskalation ausrichten.",
+          "ursachen_ids": [6908],
+          "zitat": "Die Aus- und Fortbildung der Polizei soll auf demokratische Werte, Menschenrechte, Antidiskriminierung, interkulturelle Kompetenz und Deeskalation ausgerichtet sein.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=43",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14543,
+          "instrument": 14443,
+          "beschreibung": "Opferarbeit ausbauen, niedrigschwellige Beratung stärken und spezialisierte Anlaufstellen für Betroffene digitaler Kriminalität schaffen.",
+          "ursachen_ids": [6901],
+          "zitat": "Gleichzeitig bauen wir die Opferarbeit aus, stärken niedrigschwellige Beratungsangebote und schaffen spezialisierte Anlaufstellen, um Betroffene besser zu unterstützen und zu schützen.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=46",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14544,
+          "instrument": 14444,
+          "beschreibung": "Regelmäßige, praxisnahe Schulungen für Justiz, Polizei und Fachstellen zu digitaler Kriminalität.",
+          "ursachen_ids": [6901],
+          "zitat": "Regelmäßige, praxisnahe Schulungen für Justiz, Polizei und beteiligte Fachstellen sind notwendig, um mit der technischen Entwicklung Schritt zu halten.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=46",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [6901, 6902, 6903, 6904, 6905, 6906, 6907, 6908],
+      "massnahmen": [
+        {
+          "id": 14545,
+          "instrument": 14462,
+          "beschreibung": "Geldwäsche unterbinden und Vermögen aus Straftaten konsequent einziehen.",
+          "ursachen_ids": [6905],
+          "zitat": "Verbrechen darf sich nicht lohnen. Geldwäsche muss unterbunden, Vermögen aus Straftaten muss konsequent eingezogen werden.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14546,
+          "instrument": 14442,
+          "beschreibung": "Opfern von Gewalt sofortigen Zugang zu psychologischer Betreuung ermöglichen.",
+          "ursachen_ids": [6901],
+          "zitat": "Wir wollen den Opferschutz ausbauen. Opfern von Gewalt, auch politisch motivierter Gewalt, muss sofortiger Zugang zu psychologischer Betreuung ermöglicht werden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=73",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14547,
+          "instrument": 14451,
+          "beschreibung": "Housing-First-Ansatz konsequent umsetzen, um wohnungslose Drogenkonsumierende dauerhaft unterzubringen.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen den Housing-First-Ansatz konsequent umsetzen, um wohnungslose Drogenkonsumierende dauerhaft in sichere Wohnverhältnisse zu bringen und so den Kreislauf von Sucht und Obdachlosigkeit zu durchbrechen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=118",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14548,
+          "instrument": 14454,
+          "beschreibung": "Konsumräume und Streetwork-Teams ausbauen.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir Liberale wollen Konsumräume und Streetwork-Teams ausbauen, Wartezeiten auf Therapieplätze verkürzen und niedrigschwellige Angebote ausbauen, insbesondere um junge Menschen sowie Menschen in sozial benachteiligten Lebenslagen besser zu erreichen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=117",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14549,
+          "instrument": 14452,
+          "beschreibung": "Landeseigene Wohnungsbaugesellschaften stellen Wohnraum für von Wohnungslosigkeit bedrohte Menschen bereit.",
+          "ursachen_ids": [6904],
+          "zitat": "Die landeseigenen WBG sollen aus ihren Beständen auch Wohnraum für von Wohnungslosigkeit bedrohte Menschen zur Verfügung stellen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=38",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14550,
+          "beschreibung": "Bau von Obdachlosencamps verhindern und Betroffenen alternative Wohnmöglichkeiten aufzeigen.",
+          "ursachen_ids": [6904],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Hinweise auf Wohnmöglichkeiten können einzelnen Betroffenen weiterhelfen. Dagegen: Zusätzliche Wohnungen sind nicht zugesagt; das Verhindern von Camps kann Menschen nur an andere Orte verlagern.",
+          "zitat": "Zudem soll der Bau von Obdachlosencamps konsequent verhindert und Betroffenen sollen aktiv alternative Wohnmöglichkeiten aufgezeigt werden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=67",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14551,
+          "beschreibung": "Prävention im Schul- und Jugendkontext und besseren Zugang zu Beratung und Therapie ausbauen.",
+          "ursachen_ids": [6906],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Kurze Beratung in Schulen senkte Cannabiskonsum gegenüber keinem Angebot. Dagegen: Gegenüber reiner Information zeigte sich kein klarer Vorteil, und die weggefallene Zuweisung ersetzt das Angebot nicht.",
+          "zitat": "Wir Freie Demokraten setzen uns dafür ein, dass Prävention ausgebaut wird – mit einem klaren Fokus auf junge Menschen, beginnend mit der Prävention im Schul- und Jugendkontext, digitalen Beratungsangeboten und besserem Zugang zu Beratung und Therapie.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=118",
+          "beleg_studie_url": "https://www.cochrane.org/evidence/CD008969_can-brief-interventions-delivered-schools-reduce-substance-use-among-adolescents",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 133, 101, 97, 128) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 11,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14552,
+          "instrument": 14445,
+          "beschreibung": "Anschriften und ähnlich wichtige Daten von Opfern und Zeugen getrennt von der Verfahrensakte speichern.",
+          "ursachen_ids": [6901],
+          "zitat": "Deshalb wollen wir dafür sorgen, dass Anschriften und ähnlich wichtige Daten von Opfern und anderen Zeugen regelmäßig getrennt von der eigentlichen Verfahrensakte gespeichert werden.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=46",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [6901, 6902, 6903, 6904, 6905, 6906, 6907, 6908],
+      "massnahmen": [
+        {
+          "id": 14553,
+          "beschreibung": "NetzDG zurückabwickeln und den EU-Digital Services Act in Deutschland nicht umsetzen.",
+          "ursachen_ids": [6903],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 0,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Weniger Löschdruck kann das Löschen zulässiger Beiträge vermeiden. Dagegen: Pflichten zum Melden und Löschen fielen weg, Nacktfälschungen blieben eher online; die EU-Verordnung gilt unmittelbar und bindet Deutschland.",
+          "zitat": "Deshalb lehnen wir auch die Implementierung des europäischen „Digital Services Act (DSA)“ in Deutschland entschieden ab und werden das NetzDG rückabwickeln.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=50",
+          "beleg_studie_url": "https://arxiv.org/abs/2409.12138",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14554,
+          "instrument": 14463,
+          "beschreibung": "Freigabe des Cannabiskonsums außerhalb medizinischer Indikationen zurücknehmen.",
+          "ursachen_ids": [6907],
+          "zitat": "Die Freigabe des Cannabiskonsums außerhalb bestimmter medizinischer Indikationen halten wir für einen Fehler, der umgehend korrigiert werden muss.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14555,
+          "instrument": 14461,
+          "beschreibung": "Durch Straftaten erworbene Vermögen konsequent einziehen; Nachweispflicht zur Herkunft großer Vermögenswerte.",
+          "ursachen_ids": [6905],
+          "zitat": "Durch kriminelle Aktivitäten erworbene Vermögen müssen konsequent eingezogen werden. Dazu fordern wir die Einführung einer gesetzlich normierten Nachweispflicht hinsichtlich der Herkunft von erheblichen und nicht nachvollziehbar erworbenen Vermögenswerten bei Straftätern und deren Familienmitgliedern nach italienischem Vorbild",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=118",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14556,
+          "instrument": 14468,
+          "beschreibung": "Gefährdungszulagen sowie Verbesserung von Bewaffnung und Ausrüstung für Polizei und Rettungskräfte.",
+          "ursachen_ids": [6908],
+          "zitat": "Bundeseinheitliche Besoldung und angemessene Vergütungen mit Gefährdungszulagen sowie weitere Zulagen für Überstunden und Sondereinsätze für Polizei und Rettungskräfte. Verbesserung von Bewaffnung und Ausrüstung",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=120",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14557,
+          "instrument": 14467,
+          "beschreibung": "Schutzausstattung der Polizei auf den aktuellen Stand der Technik bringen.",
+          "ursachen_ids": [6908],
+          "zitat": "Schutzausstattung, Bewaffnung und technische Ausrüstung unserer Polizei haben dem aktuellen Stand der Technik zu entsprechen.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14558,
+          "beschreibung": "Mehrfachvernehmungen durch erleichterte Verwertung früherer Vernehmungen vermeiden; Opferschutz einen höheren Stellenwert geben.",
+          "ursachen_ids": [6901],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Weniger Vernehmungen machen ein Verfahren weniger belastend. Dagegen: Die Hürden vor der Anzeige bleiben, die Wirkung auf Anzeigen ist kaum untersucht, und das Strafverfahren regelt der Bund.",
+          "zitat": "Dem Opferschutz ist ein höherer Stellenwert zuzumessen. Mehrfachvernehmungen sind tunlichst durch eine erleichterte Verwertung früherer Vernehmungen zu erleichtern.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=43",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14559,
+          "beschreibung": "Schulsozialarbeit als Landesaufgabe etablieren, gegen Gewalt- und Drogenprobleme an Schulen.",
+          "ursachen_ids": [6906],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Fachkräfte an Schulen können Jugendliche früh ansprechen; eine Studie fand weniger Jugendkriminalität. Dagegen: Ob mehr Jugendliche in Suchtberatung kommen, ist nicht untersucht; Fachkräfte sind knapp.",
+          "zitat": "Gewalt- und Drogenprobleme werden wir durch konsequentes Handeln unterbinden; Schulsozialarbeit wird als Landesaufgabe etabliert und die Zahl der Schulpsychologen dem gestiegenen Bedarf angepasst.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=25",
+          "beleg_studie_url": "https://idw-online.de/de/news864618",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14560,
+          "instrument": 14466,
+          "beschreibung": "Flächendeckende Einführung von Distanz-Elektroimpulsgeräten für die Polizei.",
+          "ursachen_ids": [6908],
+          "zitat": "Dazu gehört auch die flächendeckende Einführung von Distanz-Elektroimpulsgeräten.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=38",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14561,
+          "instrument": 14466,
+          "beschreibung": "Distanz-Elektroimpulsgeräte (Taser) für die Polizei anschaffen und die Polizei daran ausbilden.",
+          "ursachen_ids": [6908],
+          "zitat": "Wir werden deshalb solche Geräte anschaffen und die Polizei daran ausbilden.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=106",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [6901, 6902, 6903, 6904, 6905, 6906, 6907, 6908],
+      "massnahmen": [
+        {
+          "id": 14562,
+          "beschreibung": "Kostenlose, anonyme und barrierefreie Schutz- und Beratungsangebote für Frauen und ihre Kinder überall.",
+          "ursachen_ids": [6901],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Kostenlose, anonyme Beratung senkt die Hürde, sich Hilfe zu holen und Stalking anzuzeigen. Dagegen: Die Wirkung auf Anzeigen ist kaum gemessen; der Ausbau hängt auch von Ländern und Kommunen ab.",
+          "zitat": "Schutz und Beratung müssen für alle Frauen und ihre Kinder überall in Deutschland kostenfrei, anonym, pauschal und barrierefrei zur Verfügung stehen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=47",
+          "beleg_studie_url": "https://www.lawreform.vic.gov.au/publication/stalking-2/2-recognising-and-reporting-stalking/",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14563,
+          "beschreibung": "Durch KI erzeugte Medieninhalte kennzeichnen; Plattformen haften für Rechtsverstöße durch solche Inhalte.",
+          "ursachen_ids": [6903],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Haftung schafft rechtlichen Druck, ohne den X im Test Nacktfälschungen stehen ließ. Dagegen: Die Kennzeichnung allein löscht nichts, und die Haftung von Plattformen ist weitgehend im EU-Recht festgelegt.",
+          "zitat": "Durch Künstliche Intelligenz erzeugte Medieninhalte müssen gekennzeichnet werden, Plattformen haften bei Falschinformationen und Rechtsverstößen durch solche Inhalte",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=55",
+          "beleg_studie_url": "https://arxiv.org/abs/2409.12138",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14564,
+          "beschreibung": "EU-Gesetze über KI und digitale Dienste (u. a. Digital Services Act) zügig in nationales Recht überführen.",
+          "ursachen_ids": [6903],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Klare nationale Zuständigkeiten helfen, Löschpflichten durchzusetzen. Dagegen: Der Digital Services Act gilt schon seit Februar 2024 unmittelbar, das deutsche Begleitgesetz seit Mai 2024; Neues kommt kaum hinzu.",
+          "zitat": "Die EU-Gesetze über Künstliche Intelligenz (AI Act) und über digitale Dienste (Digital Services Act) müssen zügig in nationales Recht überführt und perspektivisch weiterentwickelt werden",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=57",
+          "beleg_studie_url": "https://arxiv.org/abs/2409.12138",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14565,
+          "instrument": 14450,
+          "beschreibung": "Housing First: Wohnungslosen wird zuerst eine Wohnung vermittelt, dann folgen weitere Angebote.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen den Ansatz „Housing First“ in der Bekämpfung von Obdachlosigkeit verankern: Wohnungslosen wird zuerst eine Wohnung vermittelt, darauf folgen andere Angebote",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14566,
+          "instrument": 14457,
+          "beschreibung": "Zwangsräumungen verbieten, um Obdachlosigkeit zu verhindern.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen Zwangsräumungen in die Obdachlosigkeit verbieten!",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14567,
+          "beschreibung": "Flächendeckender Zugang zu Drogenkonsumräumen, sterilen Utensilien und Mitteln gegen Überdosierung.",
+          "ursachen_ids": [6904],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Konsumräume bieten Wohnungslosen Schutz und Nothilfe, teils sinken Todesfälle im Umfeld. Dagegen: Auf größerer Fläche ist kein klarer Effekt messbar; über die Räume entscheiden Länder und Kommunen.",
+          "zitat": "Deshalb wollen wir einen flächendeckenden Zugang zu Drogenkonsumräumen, sterilen Konsumutensilien und Medikamenten gegen Überdosierung",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=20",
+          "beleg_studie_url": "https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-45-no-9-2025/supervised-consumption-sites-population-level-overdose-mortality-systematic-review-recent-evidence-2016-2024.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14568,
+          "instrument": 14458,
+          "beschreibung": "Wohnungslosenhilfe als Teil der Daseinsvorsorge; Kommunen dafür ausreichend finanzieren.",
+          "ursachen_ids": [6904],
+          "zitat": "Schwimmbäder und Sportstätten, Jugendzentren, Wohnungslosenhilfe und Schulpsycholog*innen sind unverzichtbarer Teil der öffentlichen Daseinsvorsorge",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14569,
+          "beschreibung": "Drogenkonsum vollständig entkriminalisieren; medizinische und sozialarbeiterische Programme schaffen, um Drogen zu regulieren.",
+          "ursachen_ids": [6905],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Geregelte Abgabe kann den illegalen Markt schwächen, bei Heroin sank der illegale Konsum in Studien. Dagegen: Für Kokain fehlen solche Belege, Entkriminalisierung stoppt keinen Schmuggel, UN- und EU-Recht begrenzen.",
+          "zitat": "Wir wollen Drogenkonsum vollständig entkriminalisieren und medizinische und sozialarbeiterische Interventionsprogramme schaffen, um Drogen endlich angemessen zu regulieren",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=20",
+          "beleg_studie_url": "https://www.cambridge.org/core/product/A3C4F1D0F709099E47472B42507FF97C",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14570,
+          "instrument": 14464,
+          "beschreibung": "Vollständige Legalisierung von Cannabis durchsetzen.",
+          "ursachen_ids": [6907],
+          "zitat": "Wir wollen eine vollständige Legalisierung von Cannabis und die dafür notwendigen Änderungen auf EU- und UN-Ebene durchsetzen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14571,
+          "instrument": 14465,
+          "beschreibung": "Werbe- und Sponsoring-Verbot für Alkohol und andere Suchtmittel einführen.",
+          "ursachen_ids": [6908],
+          "zitat": "Wir wollen ein Werbe- und Sponsoring-Verbot für Tabak, Alkohol, andere Drogen sowie Glücksspielangebote einführen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14572,
+          "instrument": 14442,
+          "beschreibung": "Opferschutz stärken: bestehende Angebote besser ausstatten, Kommunikation der staatlichen Stellen verbessern.",
+          "ursachen_ids": [6901],
+          "zitat": "Betroffene von Straftaten sollen durch effektiveren Opferschutz vor den Folgen von Straftaten geschützt werden. Das umfasst eine bessere finanzielle Ausstattung bestehender Angebote und eine verbesserte Kommunikation der zuständigen staatlichen Stellen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=303",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14573,
+          "instrument": 14443,
+          "beschreibung": "Technik-Kompetenzzentren für Beratung und Forensik bei digitaler Gewalt aufbauen.",
+          "ursachen_ids": [6901],
+          "zitat": "Wir wollen Technik-Kompetenzzentren aufbauen, die Beratungsstellen, Frauenhäuser und Verbraucher*innen in den Bereichen Beratung, Weiterbildung und Forensik bei Fällen digitaler Gewalt sowie allgemein im Bereich IT-Sicherheit unterstützen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=287",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14574,
+          "instrument": 14444,
+          "beschreibung": "Fortbildungs- und Sensibilisierungsoffensive für Sicherheitsbehörden bei digitaler Gewalt.",
+          "ursachen_ids": [6901],
+          "zitat": "Zusätzlich zum Ausbau von Schutz- und Therapieangeboten für Betroffene fordern wir hier eine Fortbildungs- und Sensibilisierungsoffensive innerhalb der Berliner Sicherheitsbehörden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=287",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14575,
+          "instrument": 14452,
+          "beschreibung": "Anteil der landeseigenen und geförderten Neu- und Wiedervermietungen für Wohnungslose festlegen; Geschützten Markt ausbauen.",
+          "ursachen_ids": [6904],
+          "zitat": "An Menschen, die von Wohnungslosigkeit betroffen sind, sollen zudem 10 Prozent der neu bzw. wieder zu vermietenden Wohnungen der landeseigenen und geförderten Wohnungen mietpreis- und belegungsgebunden vermietet werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14576,
+          "beschreibung": "Große private Vermieter sollen 10 Prozent der bezahlbaren Wohnungen an besonders Wohnungsnotbetroffene vergeben.",
+          "ursachen_ids": [6904],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Öffnet auch private Bestände für Menschen aus Unterkünften. Dagegen: Ohne begleitende Hilfe ist die Wirkung unsicher; ob ein Land private Vermieter so verpflichten darf, ist rechtlich umstritten.",
+          "zitat": "Diese besonders großen Vermieter tragen auch eine besondere Verantwortung für die Menschen, die unter der Wohnungsnot in Berlin am meisten leiden. Deshalb sollen sie 10 Prozent der bezahlbaren Wohnungen an Menschen in besonderen Wohnungsnotlagen – also z. B. Menschen in Wohnungslosenunterkünften, Frauenhäusern und anderen Hilfseinrichtungen – vermieten.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=24",
+          "beleg_studie_url": "https://ideas.repec.org/a/wly/camsys/v17y2021i2ne1165.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14577,
+          "instrument": 14452,
+          "beschreibung": "Landeseigene Wohnungsunternehmen halten Kontingente bereit, um zwangsgeräumte Mieter*innen unterzubringen.",
+          "ursachen_ids": [6904],
+          "zitat": "Landeseigene Wohnungsunternehmen sollen Kontingente bereithalten, um zwangsgeräumte Mieter*innen in Wohnungen unterzubringen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14578,
+          "beschreibung": "Erprobungsklausel dauerhaft nutzen und bekannt machen, damit Menschen schneller in eigene Wohnungen kommen.",
+          "ursachen_ids": [6904],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine bestehende Regel dauerhaft zu nutzen kann den Weg in eine eigene Wohnung verkürzen. Dagegen: Zusätzliche Wohnungen entstehen nicht, und die Wirkung der Regel ist kaum untersucht.",
+          "zitat": "Wir wollen die Erprobungsklausel verstetigen und weithin bekannt machen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=120",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14579,
+          "instrument": 14453,
+          "beschreibung": "Ganzjährige, ganztägige Unterkünfte für Wohnungslose ausbauen.",
+          "ursachen_ids": [6904],
+          "zitat": "Die ganzjährigen und ganztägigen 24/7-Unterkünfte, in denen wohnungslose Menschen erst einmal zur Ruhe kommen und sich neue Perspektiven erschließen können, wollen wir ausbauen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=121",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14580,
+          "instrument": 14454,
+          "beschreibung": "Innovative niedrigschwellige Drogenhilfe, etwa Inhalationsräume für Crackkonsum.",
+          "ursachen_ids": [6904],
+          "zitat": "Um diesem Phänomen adäquat begegnen zu können, setzen wir uns für innovative Konzepte der niedrigschwelligen Drogenhilfe ein, etwa durch Inhalationsräume für Crackkonsum nach dem Vorbild der Schweiz.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=145",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14581,
+          "instrument": 14454,
+          "beschreibung": "Drogenkonsumraum speziell für Frauen und trans* Personen in der Sexarbeit einrichten.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir fordern die Einrichtung eines Drogenkonsumraums speziell für Frauen, nicht-binäre, intergeschlechtliche und trans* Personen, die in der Sexarbeit tätig sind.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=215",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14582,
+          "instrument": 14453,
+          "beschreibung": "Suchtakzeptierende Angebote für Frauen mit Suchtmittelabhängigkeit und Zugang wohnungsloser Frauen zu Unterkünften.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir setzen uns dafür ein, dass für Frauen mit Suchtmittelabhängigkeiten suchtakzeptierende Unterstützungsangebote geschaffen werden und dass wohnungslose Frauen Zugang zu sicheren und geeigneten Unterkünften erhalten.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=142",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14583,
+          "instrument": 14452,
+          "beschreibung": "Solidarfonds ermöglicht Wohnungslosen den Einzug in Genossenschaftswohnungen.",
+          "ursachen_ids": [6904],
+          "zitat": "Mit einem Solidarfonds ermöglichen wir, dass Geflüchtete und Wohnungslose in Bestands- oder Neubauwohnungen von Genossenschaften ziehen können.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=283",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14584,
+          "instrument": 14455,
+          "beschreibung": "Angebote zur Verhinderung von Wohnungslosigkeit bei LSBTIQ+ ausbauen.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir verpflichten städtische Wohnungsbaugesellschaften zum Aufbau wirksamerer Antidiskriminierungsstellen und bauen Angebote zur Verhinderung von Wohnungslosigkeit bei LSBTIQ+ aus.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=217",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14585,
+          "instrument": 14443,
+          "beschreibung": "Beratungs- und Unterstützungsangebote für Betroffene digitaler Gewalt (etwa Stalking) ausbauen.",
+          "ursachen_ids": [6901],
+          "zitat": "Beratungs- und Unterstützungsangebote für Betroffene digitaler Gewalt ausbauen und stärken.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14586,
+          "instrument": 14444,
+          "beschreibung": "Polizei und Justiz für digitale Gewalt sensibilisieren und fortbilden.",
+          "ursachen_ids": [6901],
+          "zitat": "Polizei und Justiz stärker für digitale Gewalt sensibilisieren und entsprechend fortbilden.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14587,
+          "instrument": 14446,
+          "beschreibung": "Opferambulanzen dauerhaft absichern und personell wie sachlich stärken.",
+          "ursachen_ids": [6901],
+          "zitat": "Opferambulanzen dauerhaft absichern und personell wie sachlich stärken.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14588,
+          "instrument": 14451,
+          "beschreibung": "Housing First aus dem Rostocker Modellprojekt nutzen, um Wohnungs- und Obdachlosigkeit zu bekämpfen.",
+          "ursachen_ids": [6904],
+          "zitat": "Die Rostocker Erkenntnisse aus dem Modellprojekt „Housing First“ nutzen und engagiert gegen Wohnungs- und Obdachlosigkeit angehen.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=11",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14589,
+          "instrument": 14455,
+          "beschreibung": "Wohnraumsicherung und Übergangsmanagement für Haftentlassene ausbauen.",
+          "ursachen_ids": [6904],
+          "zitat": "Entlassungsvorbereitung, Wohnraumsicherung und Übergangsmanagement ausbauen, um Rückfallrisiken zu verringern.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14590,
+          "instrument": 14446,
+          "beschreibung": "Kostenlose Untersuchungen in Opferschutzambulanzen mit gerichtsverwertbarer Dokumentation.",
+          "ursachen_ids": [6901],
+          "zitat": "Wir wollen: […] kostenlose Untersuchungen in Opferschutzambulanzen, inklusive gerichtsverwertbarer Dokumentation",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=139",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14591,
+          "instrument": 14445,
+          "beschreibung": "Bessere Anonymisierung von Opfer- und Zeugendaten, besonders bei Anzeigen, damit Meldeadressen geschützt sind.",
+          "ursachen_ids": [6901],
+          "zitat": "Wir wollen: […] eine verbesserte Anonymisierung von Opfer- und Zeugendaten zum Schutz der Betroffenen, dies gilt im besonderen Maße für die Vorgänge von Anzeigenerstattungen von Geschädigten, um ihre privaten Meldeadressen zu schützen",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=139",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14592,
+          "beschreibung": "Finanzierung von Opferschutzeinrichtungen in Trägerschaft durch Geldauflagen aus Strafverfahren.",
+          "ursachen_ids": [6901],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bringt Hilfsstellen zusätzliches Geld ohne Haushaltsmittel. Dagegen: Geldauflagen schwanken und sind nicht planbar, über sie entscheiden Gerichte und Staatsanwaltschaften; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir wollen: […] die Finanzierung von Opferschutzeinrichtungen in Trägerschaft durch Geldauflagen aus Strafverfahren",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=139",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14593,
+          "instrument": 14453,
+          "beschreibung": "Kommunen bei der Unterbringung wohnungsloser Menschen unterstützen.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen: […] Kommunen bei der Unterbringung wohnungsloser Menschen angemessen unterstützen,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=83",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14594,
+          "instrument": 14456,
+          "beschreibung": "Zwangsräumungen sowie Strom- und Heizungssperren verhindern.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen: […] Zwangsräumungen sowie Strom- und Heizungssperren verhindern,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=83",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [6901, 6902, 6903, 6904, 6905, 6906, 6907, 6908],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 39, 34, 35) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 4,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14595,
+          "instrument": 14451,
+          "beschreibung": "Housing First als verstetigte, flächendeckende Regelmaßnahme in Berlin verbindlich verankern.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir wollen „[…]“ als verstetigte und flächendeckende Regelmaßnahme in Berlin verbindlich verankern.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14596,
+          "instrument": 14453,
+          "beschreibung": "Ausbau von Not- und Übergangsunterkünften mit menschenwürdigen Standards sowie Prävention bei Mietrückständen und Wohnungsverlust.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir setzen auf frühzeitige Prävention bei Mietrückständen und Wohnungsverlust, auf die konsequente Umsetzung von […], auf den Ausbau von Not- und Übergangsunterkünften mit menschenwürdigen Standards.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=11",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14597,
+          "instrument": 14453,
+          "beschreibung": "Unterkünfte speziell für suchtkranke Menschen ausbauen.",
+          "ursachen_ids": [6904],
+          "zitat": "Wir fordern daher eine Erweiterung von Unterkünften, die speziell für suchtkranke Menschen vorgesehen sind.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14598,
+          "instrument": 14467,
+          "beschreibung": "Polizei und Feuerwehr mit besserer Schutzkleidung und Fahrzeugen ausstatten.",
+          "ursachen_ids": [6908],
+          "zitat": "Zudem verbessern wir die Ausstattung (Schutzkleidung, gepanzerte Fahrzeuge, moderne IT, ausreichend Tablets/Notebooks für mobile Arbeit) deutlich.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14599,
+          "instrument": 14469,
+          "beschreibung": "Einsatzkräfte sollen stärker in Deeskalation geschult werden.",
+          "ursachen_ids": [6908],
+          "zitat": "Zugleich müssen Einsatzkräfte noch stärker darin geschult und dazu angehalten werden, deeskalierend zu wirken.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "massnahmen": [
+        {
+          "id": 14600,
+          "instrument": 14444,
+          "beschreibung": "Bessere Schulung von Polizei, Justiz und Jugendämtern im Umgang mit Gewalt gegen Frauen.",
+          "ursachen_ids": [6901],
+          "zitat": "Bessere Schulung von Polizei, Justiz, Gesundheits- und Jugendämtern im Umgang mit Gewalt gegen Frauen.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=71",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14601,
+          "instrument": 14467,
+          "beschreibung": "Land unterstützt kommunale Beschaffungen (etwa Schutzausrüstung) für Einsatzkräfte stärker.",
+          "ursachen_ids": [6908],
+          "zitat": "Stärkere Unterstützung kommunaler Beschaffungen (Fahrzeuge, technische Infrastruktur, Schutzausrüstung) durch das Land, damit Sicherheit nicht von der Kassenlage einzelner Kommunen abhängt.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=68",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [6901, 6904, 6906, 6908],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 47, 67, 66, 76) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 21,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    }
+  ]
+}
