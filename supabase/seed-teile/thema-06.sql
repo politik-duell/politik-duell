@@ -33,13 +33,14 @@ insert into public.instrumente (id, thema_id, name, begruendung, evidenz, beleg_
   (6119, 6, 'Verteilung im Land an der Aufnahmefähigkeit der Kommunen ausrichten (Land)', 'Verteilung nach Leistungsfähigkeit oder Zuzugssperren für überlastete Orte (§ 12a Aufenthaltsgesetz) entlasten einzelne Kommunen, verschieben den Bedarf aber nur im Land; Wohnsitzauflagen können laut Studien die Arbeitsaufnahme verzögern. Das Land kann es selbst regeln.', 'gemischt', null, 'land', null, true, null, null),
   (6120, 6, 'Aufnahmestopp des Landes', 'Ein Aufnahmestopp würde das Land entlasten, den Bedarf aber auf andere Länder verschieben. Die Länder sind nach dem Asylgesetz verpflichtet, die ihnen zugewiesenen Asylsuchenden aufzunehmen; ein einseitiger Stopp ist rechtlich derzeit nicht umsetzbar.', 'offen', null, 'land', null, true, null, null),
   (6121, 6, 'Mehr Unterbringungsplätze verbindlich schaffen (Land)', 'Verbindliche Vorgaben für Standorte und die Nutzung leer stehender Gebäude setzen direkt an fehlenden Unterkünften an; Planung und Umbau dauern aber, und gegen einzelne Standorte gibt es oft Widerstand vor Ort. Umsetzbar über Landesrecht und Landeshaushalt.', 'gemischt', null, 'land', null, true, null, null),
-  (6122, 6, 'Vom Bund die volle Übernahme der Unterbringungskosten fordern (Land)', 'Eine volle Kostenübernahme durch den Bund würde Länder und Kommunen finanziell entlasten, schafft aber nicht sofort Plätze; ein Land kann sie nur fordern, entscheiden müssen Bundesregierung und Bundestag.', 'gemischt', null, 'land', null, true, null, null)
+  (6122, 6, 'Vom Bund die volle Übernahme der Unterbringungskosten fordern (Land)', 'Eine volle Kostenübernahme durch den Bund würde Länder und Kommunen finanziell entlasten, schafft aber nicht sofort Plätze; ein Land kann sie nur fordern, entscheiden müssen Bundesregierung und Bundestag.', 'gemischt', null, 'land', null, true, null, null),
+  (14603, 6, 'Dauerhafte Binnengrenzkontrollen und Zurückweisungen ablehnen (Bund)', 'Offene Binnengrenzen vermeiden Kosten und rechtliche Risiken, und eine Wirkung der Kontrollen auf die Asylzahlen ist nicht eindeutig belegt. Der Verzicht allein führt aber nicht zu mehr Überstellungen in zuständige EU-Staaten. Der Bund kann die Kontrollen selbst beenden.', 'gemischt', 'https://swp-berlin.org/publikation/sichere-aussengrenzen-der-eu', 'bund', null, true, 'blind', null)
 on conflict (id) do update set thema_id = excluded.thema_id, name = excluded.name, begruendung = excluded.begruendung,
   evidenz = excluded.evidenz, beleg_studie_url = excluded.beleg_studie_url, ebene = excluded.ebene,
   entspricht = excluded.entspricht, ki_entwurf = excluded.ki_entwurf, entwurf_herkunft = excluded.entwurf_herkunft,
   nebenwirkungen = excluded.nebenwirkungen;
 
-delete from public.instrumente where thema_id = 6 and id not in (6099, 6100, 6101, 6102, 6103, 6104, 6105, 6106, 6107, 6108, 6109, 6110, 6111, 6112, 6113, 6114, 6115, 6116, 6117, 6118, 6119, 6120, 6121, 6122);
+delete from public.instrumente where thema_id = 6 and id not in (6099, 6100, 6101, 6102, 6103, 6104, 6105, 6106, 6107, 6108, 6109, 6110, 6111, 6112, 6113, 6114, 6115, 6116, 6117, 6118, 6119, 6120, 6121, 6122, 14603);
 
 insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursachen_ids, instrument_id, wirksamkeit, umsetzbarkeit,
   rollen_modifikator, begruendung, beleg_programm_url, beleg_studie_url, evidenz, stand, geprueft, ki_entwurf, entwurf_herkunft, nebenwirkungen) values
@@ -150,7 +151,13 @@ insert into public.massnahmen (id, thema_id, partei_id, land, beschreibung, ursa
   (7995, 6, 14, null, 'Kein Anspruch auf Sozialleistungen für Personen, die Identitätsfeststellungsverfahren aktiv behindern', '{604}', null, 1, 2, null, 'Leistungskürzung bei Verweigerung der Mitwirkung kann Anreiz zur Identitätsklärung setzen; Wirkung auf Rückführungen ist kaum untersucht, die Hauptursache liegt oft bei Herkunftsstaaten. Das Existenzminimum begrenzt Kürzungen, Bundesgesetz möglich.', 'https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=28', null, 'offen', '2026-10-05', false, true, 'blind', null),
   (7996, 6, 15, null, 'Asylantragstellung nur bei nachgewiesener Identität und Staatsangehörigkeit', '{604}', null, 1, 0, null, 'Identitätsklärung ist ein Hauptproblem bei Rückführungen, aber wer ohne Papiere flieht, könnte gar keinen Antrag mehr stellen; das widerspricht dem Zugang zum Asylverfahren (Grundgesetz, EU-Recht, Genfer Konvention). Wirkung auf Rückführungen kaum untersucht.', 'https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=104', null, 'offen', '2026-10-05', false, true, 'blind', null),
   (7997, 6, 15, null, 'Asylrecht entfällt bei Falschangaben zur Identität im Asylverfahren', '{604}', null, 1, 1, null, 'Sanktion für Täuschung kann Anreize zu korrekten Angaben setzen, klärt aber keine Identität und löst nicht das Papierproblem. Der Wegfall des Asylrechts berührt Art. 16a GG und Flüchtlingsschutz nach EU-Recht; nur mit großen Hürden.', 'https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=105', null, 'offen', '2026-10-05', false, true, 'blind', null),
-  (11129, 6, 11, null, 'Breites Angebot an Deutsch- und Integrationskursen ausbauen', '{603}', 6107, 2, 3, null, 'Mehr und früher zugängliche Sprach- und Integrationskurse verkürzen Wartezeiten; Studien des IAB zeigen, dass Integrationskurse Sprachkenntnisse und Beschäftigung verbessern. Anerkennung und Arbeitsmarktzugang bleiben davon unberührt. Der Bund finanziert die Kurse bereits.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=8', null, 'belegt', '2026-12-27', false, true, null, null);
+  (11129, 6, 11, null, 'Breites Angebot an Deutsch- und Integrationskursen ausbauen', '{603}', 6107, 2, 3, null, 'Mehr und früher zugängliche Sprach- und Integrationskurse verkürzen Wartezeiten; Studien des IAB zeigen, dass Integrationskurse Sprachkenntnisse und Beschäftigung verbessern. Anerkennung und Arbeitsmarktzugang bleiben davon unberührt. Der Bund finanziert die Kurse bereits.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=8', null, 'belegt', '2026-12-27', false, true, null, null),
+  (14604, 6, 11, null, 'Kontrollen an den deutschen Grenzen verlängern und in moderne Grenzsicherungstechnik investieren.', '{605}', null, 1, 2, null, 'Kontrollen und Technik können einzelne unerlaubte Einreisen aufdecken; Fachleute sehen aber nur eine untergeordnete Wirkung auf die Zugangszahlen, und Dublin-Überstellungen werden dadurch kaum häufiger. Der Bund ist zuständig, das EU-Recht erlaubt Verlängerungen nur begrenzt.', 'https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=43', 'https://swp-berlin.org/publikation/sichere-aussengrenzen-der-eu', 'gemischt', '2026-12-28', false, true, 'blind', null),
+  (14605, 6, 12, null, 'Binnengrenzkontrollen nur befristet und als absolute Ausnahme; Grenzschließungen und Pauschalzurückweisungen an Binnengrenzen werden abgelehnt.', '{605}', 14603, 0, 3, null, 'Offene Binnengrenzen vermeiden Kosten und rechtliche Risiken, und eine Wirkung der Kontrollen auf die Asylzahlen ist nicht eindeutig belegt. Der Verzicht allein führt aber nicht zu mehr Überstellungen in zuständige EU-Staaten. Der Bund kann die Kontrollen selbst beenden.', 'https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=55', 'https://swp-berlin.org/publikation/sichere-aussengrenzen-der-eu', 'gemischt', '2026-12-28', false, true, 'blind', null),
+  (14606, 6, 13, null, 'Dauerhafte stationäre Binnengrenzkontrollen ablehnen; offener Binnenmarkt als Grundpfeiler', '{605}', 14603, 0, 3, null, 'Offene Binnengrenzen vermeiden Kosten und rechtliche Risiken, und eine Wirkung der Kontrollen auf die Asylzahlen ist nicht eindeutig belegt. Der Verzicht allein führt aber nicht zu mehr Überstellungen in zuständige EU-Staaten. Der Bund kann die Kontrollen selbst beenden.', 'https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=132', 'https://swp-berlin.org/publikation/sichere-aussengrenzen-der-eu', 'gemischt', '2026-12-28', false, true, 'blind', null),
+  (14607, 6, 13, null, 'Rechtsstaatliche Kontrollen und Registrierung an den EU-Außengrenzen', '{605}', null, 1, 2, null, 'Zuverlässige Registrierung hilft, den zuständigen EU-Staat festzustellen; bisher ist sie lückenhaft. Sie ist aber schon Pflicht, und Überstellungen scheitern oft auch bei geklärter Zuständigkeit. Der Bund kann unterstützen, umsetzen müssen es vor allem die Staaten an der Außengrenze.', 'https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=132', 'https://swp-berlin.org/publikation/sichere-aussengrenzen-der-eu', 'gemischt', '2026-12-28', false, true, 'blind', null),
+  (14608, 6, 15, null, 'Bundespolizei als Grenzbehörde rechtlich, personell und technisch stärken und ihre Befugnisse an der Grenze erweitern.', '{605}', null, 1, 2, null, 'Mehr Personal, Technik und Befugnisse können helfen, unerlaubte Einreisen zu erkennen; die Wirkung von Grenzkontrollen auf den Zugang gilt als begrenzt, und Hindernisse bei Dublin-Überstellungen bleiben. Per Bundesgesetz und Haushalt möglich, der Personalaufbau dauert Jahre.', 'https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=126', 'https://swp-berlin.org/publikation/sichere-aussengrenzen-der-eu', 'gemischt', '2026-12-28', false, true, 'blind', null),
+  (14609, 6, 16, null, 'Systematische Binnengrenzkontrollen und Zurückweisungen an den Grenzen für unzulässig erklären', '{605}', 14603, 0, 3, null, 'Offene Binnengrenzen vermeiden Kosten und rechtliche Risiken, und eine Wirkung der Kontrollen auf die Asylzahlen ist nicht eindeutig belegt. Der Verzicht allein führt aber nicht zu mehr Überstellungen in zuständige EU-Staaten. Der Bund kann die Kontrollen selbst beenden.', 'https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=53', 'https://swp-berlin.org/publikation/sichere-aussengrenzen-der-eu', 'gemischt', '2026-12-28', false, true, 'blind', null);
 
 select setval(pg_get_serial_sequence('public.massnahmen', 'id'), (select max(id) from public.massnahmen));
 
@@ -202,15 +209,19 @@ insert into public.pruef_einheiten (id, thema_id) values
   (6170, 6),
   (7995, 6),
   (7996, 6),
-  (7997, 6);
+  (7997, 6),
+  (14603, 6),
+  (14604, 6),
+  (14607, 6),
+  (14608, 6);
 
 insert into public.abdeckung (thema_id, partei_id, land, art, begruendung, stand, ki_entwurf, durchsucht_fuer) values
-  (6, 11, null, 'massnahmen', null, '2026-12-27', true, null),
-  (6, 12, null, 'massnahmen', null, '2026-09-29', true, null),
-  (6, 13, null, 'massnahmen', null, '2026-09-29', true, null),
+  (6, 11, null, 'massnahmen', null, '2026-12-28', true, null),
+  (6, 12, null, 'massnahmen', null, '2026-12-28', true, null),
+  (6, 13, null, 'massnahmen', null, '2026-12-28', true, null),
   (6, 14, null, 'massnahmen', null, '2026-10-05', true, null),
-  (6, 15, null, 'massnahmen', null, '2026-10-05', true, null),
-  (6, 16, null, 'massnahmen', null, '2026-09-29', true, null),
+  (6, 15, null, 'massnahmen', null, '2026-12-28', true, null),
+  (6, 16, null, 'massnahmen', null, '2026-12-28', true, null),
   (6, 17, null, 'massnahmen', null, '2026-09-29', true, null),
   (6, 11, 'ST', 'massnahmen', null, '2026-09-29', true, null),
   (6, 12, 'ST', 'massnahmen', null, '2026-09-29', true, null),

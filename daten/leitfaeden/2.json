@@ -1,7 +1,7 @@
 {
   "thema_id": 2,
   "stand": "2026-12-23",
-  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt.",
+  "herkunft": "KI-Entwurf vom 23. 12. 2026: Regeln und Suchbegriffe von einem Rechercheagenten ohne Zugriff auf Wahlprogramme, unter der Phase-A-Sperre; die Koordination hat einmal nachgefragt (fehlende Kernwörter, zu allgemeine oder unübliche Begriffe, ungleiche Gegenrichtungen). Die Maßnahmen des Themas wurden vorher ohne diesen Leitfaden erfasst. Noch nicht von der Betreiberin bestätigt. Nachtrag 28. 12. 2026 zur Forderung „Große Wohnungsunternehmen vergesellschaften“ (/forderung-erfassen): Richtung und Gegenrichtung ergänzt, vor der Suche in den Programmen geschrieben.",
   "regeln": [
     { "nr": 1, "ursachen": [201], "text": "Gehört: Maßnahmen, die die Zahl neu gebauter oder nutzbar gemachter Wohnungen erhöhen (Baurecht und Genehmigungen, Bauland, Nachverdichtung, Aufstockung, Leerstand aktivieren, allgemeine Neubauförderung). Der Begriff Wohnungsneubau trifft auch Sozialbau: mit Sozialbindung gehört es zu 206. Nicht dazu: Baukosten je Wohnung (203), Mieten (202, 204). Grenzfall Grunderwerbsteuer und Bodenpreise (nicht im Baukostenindex): nur als ursachen_offen." },
     { "nr": 2, "ursachen": [202], "text": "Gehört: Miete bei Neuvermietung, also Begrenzung oder Freigabe der Miete beim Wechsel in eine neue Wohnung (Mietpreisbremse, Mietendeckel, Mietobergrenzen, Marktmiete, ortsübliche Vergleichsmiete bei Neuvermietung). Nicht dazu: Erhöhungen in laufenden Verträgen (204), fehlende Wohnungen (201). Die Kappungsgrenze gehört zu 204. Grenzfall Kündigungsrecht, das das Mietangebot betrifft: nur als ursachen_offen." },
@@ -21,7 +21,9 @@
     "202": {
       "Mietpreisbremse bei Neuvermietung": ["mietpreisbremse", "neuvermiet", "ortsübliche vergleichsmiete"],
       "Mietobergrenzen und Mietendeckel": ["mietendeckel", "mietobergrenz", "wiedervermietungsmiet"],
-      "Neuvermietung dem Markt überlassen": ["neuvermiet", "marktmiet", "freie mietpreisbildung", "regulierung abbau"]
+      "Neuvermietung dem Markt überlassen": ["neuvermiet", "marktmiet", "freie mietpreisbildung", "regulierung abbau"],
+      "Große Wohnungsunternehmen vergesellschaften": ["vergesellschaft", "enteign", "artikel 15", "wohnungskonzern"],
+      "Vergesellschaftung von Wohnungen ausschließen": ["vergesellschaft", "enteign", "eigentumsgarantie", "schutz des eigentums"]
     },
     "203": {
       "Baukosten und Bauvorschriften senken": ["baukosten", "bauvorschrift", "baustandard", "gebäudetyp"],

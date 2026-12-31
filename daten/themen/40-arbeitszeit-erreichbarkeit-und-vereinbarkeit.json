@@ -123,6 +123,26 @@
       "evidenz": "gemischt",
       "beleg_studie_url": "https://idw-online.de/en/news470156",
       "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14613,
+      "name": "Gewerkschaften bei kürzeren und flexibleren Arbeitszeiten politisch unterstützen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Wo Tarifverträge die Wahl lassen, nehmen rund 60 % mehr Zeit statt Geld; kürzere Arbeitszeit senkte in einem Pilotprojekt Stress. Die Zusage bleibt aber bei Unterstützung ohne konkretes Mittel, entscheiden müssen die Tarifparteien.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.boeckler.de/de/pressemitteilungen-2675-rund-60-prozent-der-beschaeftigten-entscheiden-sich-fuer-mehr-zeit-74541.htm",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14614,
+      "name": "Hinzuverdienst bei Grundsicherung und Wohngeld weniger stark anrechnen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Macht mehr Stunden für Beziehende ergänzender Leistungen lohnender; Simulationen reichen von -59.000 bis +219.000 Vollzeitstellen, weil andere Haushalte Stunden senken. Erreicht nur einen kleinen Teil der Beschäftigten.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2022/heft/2/beitrag/neuregelung-der-hinzuverdienstmoeglichkeiten-fuer-transferbeziehende-keine-leichte-aufgabe.html",
+      "entwurf_herkunft": "blind"
     }
   ],
   "abdeckung": [
@@ -319,6 +339,17 @@
           "stand": "2026-10-21",
           "geprueft": false,
           "ki_entwurf": true
+        },
+        {
+          "id": 14615,
+          "instrument": 14613,
+          "beschreibung": "Unterstützung der Gewerkschaften bei flexibleren Arbeitszeiten, Arbeitszeitverkürzung und mehr Wahloptionen.",
+          "ursachen_ids": [4002],
+          "zitat": "Wir unterstützen die Gewerkschaften in dem gemeinsamen Ziel, dem gesteigerten Bedürfnis der Beschäftigten nach flexibleren Arbeitszeiten, Arbeitszeitverkürzung oder mehr Wahloptionen und einer damit einhergehenden besseren Vereinbarkeit von Arbeit und Freizeit Rechnung zu tragen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=26",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
         }
       ]
     },
@@ -411,6 +442,17 @@
           "stand": "2026-10-21",
           "geprueft": false,
           "ki_entwurf": true
+        },
+        {
+          "id": 14616,
+          "instrument": 14614,
+          "beschreibung": "Anreize, damit sich die Erhöhung des Stundenumfangs für Menschen mit ergänzenden Leistungen lohnt",
+          "ursachen_ids": [4002],
+          "zitat": "Wenn Menschen trotz Arbeit auf zusätzliche Unterstützung angewiesen sind, soll es sich für sie noch mehr als bisher lohnen, ihren Stundenumfang zu erhöhen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=100",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
         }
       ]
     },
@@ -452,6 +494,33 @@
           "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=31",
           "evidenz": "offen",
           "stand": "2026-10-21",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14617,
+          "beschreibung": "Einkommensteuer stufenweise mit einem linear-progressiven Chancentarif reformieren, der den Mittelstandsbauch beseitigt, um zusätzliche Arbeit attraktiver zu machen",
+          "ursachen_ids": [4002],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Niedrigere Grenzsteuersätze machen zusätzliche Stunden lohnender, andere Hürden für den gewünschten Umfang bleiben; die Wirkung darauf ist kaum untersucht. Eine Studie erwartet massive Steuerausfälle und kaum realistische Gegenfinanzierung.",
+          "zitat": "Wir müssen Arbeit deshalb wieder attraktiver machen. Dazu wollen wir stufenweise einen linear-progressiven Chancentarif in der Einkommensteuer einführen, der den Mittelstandsbauch vollständig beseitigt.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=14",
+          "beleg_studie_url": "https://www.diw.de/de/diw_01.c.777880.de/s_9742.html",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14618,
+          "instrument": 14614,
+          "beschreibung": "Hinzuverdienstregeln in Grundsicherung und Wohngeld so verbessern, dass sich Arbeit spürbar mehr lohnt",
+          "ursachen_ids": [4002],
+          "zitat": "Wir wollen die Hinzuverdienstregeln in der Grundsicherung und im Wohngeld so verbessern, dass sich Arbeit und Leistung spürbar immer mehr lohnen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=20",
+          "stand": "2026-12-28",
           "geprueft": false,
           "ki_entwurf": true
         }
@@ -651,6 +720,17 @@
           "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=20",
           "evidenz": "offen",
           "stand": "2026-10-21",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14619,
+          "instrument": 14613,
+          "beschreibung": "Unterstützung der Gewerkschaften für kürzere Arbeitszeiten, etwa eine Vier-Tage-Woche, bei vollem Lohn",
+          "ursachen_ids": [4002],
+          "zitat": "Wir unterstützen die Gewerkschaften im Kampf um kürzere Arbeitszeiten bei vollem Lohn- und notwendigem Personalausgleich in allen Branchen. Eine geringere Wochenarbeitszeit zum Beispiel in Form einer Vier-Tage-Woche ermöglicht mehr Erholung und eine bessere Vereinbarkeit von Familie und Beruf.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=27",
+          "stand": "2026-12-28",
           "geprueft": false,
           "ki_entwurf": true
         }

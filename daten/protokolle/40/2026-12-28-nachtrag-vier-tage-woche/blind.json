@@ -1,0 +1,224 @@
+{
+  "pruefsumme": "5736302108d00e0dff4a024b16d8b891f61c828c202ead0d7d2902bac83e907e",
+  "thema": {
+    "id": 40,
+    "name": "Arbeitszeit, Erreichbarkeit und Vereinbarkeit",
+    "ziel": "Beschäftigte können ihre Arbeitszeit so gestalten, dass sie gesund bleiben, nach der Arbeit abschalten können und Beruf mit Familie oder Pflege vereinbaren."
+  },
+  "ursachen": [
+    {
+      "id": 4001,
+      "beschreibung": "Mehrarbeit ist verbreitet und wird teils nicht ausgeglichen: 2024 leisteten 4,4 Mio. Beschäftigte (11 %) Mehrarbeit, 19 % der Betroffenen unbezahlt",
+      "ebene": "bund"
+    },
+    {
+      "id": 4002,
+      "beschreibung": "Gewünschter und tatsächlicher Arbeitsumfang passen oft nicht zusammen, in beide Richtungen: 2025 wollten 3,8 Mio. Erwerbstätige weniger und 1,5 Mio. mehr arbeiten",
+      "ebene": "bund"
+    },
+    {
+      "id": 4003,
+      "beschreibung": "Betreuung oder Pflege ist für viele der Grund, die Arbeitszeit zu reduzieren: 2024 für 23,5 % der Teilzeitbeschäftigten (Frauen 28,8 %, Männer 6,8 %)",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        4001
+      ],
+      "text": "Zu 1 gehören Arbeit über die vereinbarte Arbeitszeit hinaus (bezahlt, unbezahlt oder auf Zeitkonto), Ausgleich und Vergütung, Erfassung der Arbeitszeit und Höchst- und Ruhezeiten, soweit sie Mehrarbeit betreffen. Nicht dazu: Umfang der vertraglichen Arbeitszeit (→ 2). Erreichbarkeit nach Feierabend sowie Arbeitsmenge und Personal: nur als ursachen_offen (Ursachen verworfen, siehe Perspektivenprüfung). Grenzfall: Schichtlage, Abend- und Wochenendarbeit: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        4002
+      ],
+      "text": "Zu 2 gehören Wunsch und tatsächlicher Umfang der Arbeitszeit, in beide Richtungen (weniger oder mehr Stunden), und Schwierigkeiten, den Umfang zu ändern. Maßgeblich ist der Umfang, unabhängig vom Grund. Wer wegen Betreuung reduziert, zählt auch hier; Maßnahmen zu Lage, Ort oder Freistellung gehören zu 3. Nicht dazu: Mehrarbeit über den Vertrag (→ 1). Grenzfall: Ausbildung oder Gesundheit als Grund: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        4003
+      ],
+      "text": "Zu 3 gehören Lage, Ort und Freistellung der Arbeitszeit, wenn Betreuung von Kindern, Menschen mit Behinderung oder pflegebedürftigen Angehörigen der Grund ist: Gleitzeit, mobiles Arbeiten, Elternzeit, Pflegezeit. Nicht dazu: Umfang oder Anspruch auf Stunden (→ 2); Kinderbetreuungsangebot und Öffnungszeiten (→ T17); Pflegegeld und Entlastungsleistungen (→ T10, U1004); Verteilung der Sorgearbeit zwischen den Geschlechtern (→ T28). Grenzfall: Pflege als Grund für Mehrarbeit: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [
+    {
+      "id": 10693,
+      "name": "Überstundenzuschläge bei Vollzeit steuerfrei stellen (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Verbessert die Vergütung bezahlter Mehrarbeit, erreicht laut Auswertungen aber nur rund 1,4 % der Beschäftigten; unbezahlte Überstunden bleiben unberührt und mehr Mehrarbeit wird eher gefördert als ausgeglichen.",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2025/heft/12/beitrag/steuerfreie-ueberstundenzuschlaege-geringe-entlastung-problematische-verteilungswirkungen.html"
+    },
+    {
+      "id": 10694,
+      "name": "Wöchentliche statt tägliche Höchstarbeitszeit im Arbeitszeitgesetz (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Kann flexiblere Verteilung der Arbeitszeit erlauben; zugleich werden längere Arbeitstage möglich, die nach BAuA-Daten häufiger mit verkürzten Ruhezeiten und höherem Unfallrisiko einhergehen. EU-rechtlich zulässig.",
+      "beleg_studie_url": "https://www.personalwirtschaft.de/?p=210267"
+    },
+    {
+      "id": 10695,
+      "name": "Arbeitszeiterfassung gesetzlich regeln und häufiger kontrollieren (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Ohne Erfassung verfallen laut BAuA-Befragungen rund 62 % der Überstunden, mit Erfassung auf Zeitkonto nur 11 %; die meisten Beschäftigten erfassen aber schon, und die Befunde sind Befragungszusammenhänge.",
+      "beleg_studie_url": "https://www.personalwirtschaft.de/?p=210267"
+    },
+    {
+      "id": 10696,
+      "name": "Recht auf befristete Arbeitszeitverkürzung mit Rückkehr ausweiten (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Erleichtert es, den Umfang dem Wunsch anzupassen; die bisherige Brückenteilzeit hatte laut IAB kaum messbare Wirkung, was mit starren Regeln erklärt wird, die eine Ausweitung lockern könnte.",
+      "beleg_studie_url": "https://ideas.repec.org/p/iab/iabfob/202402.html"
+    },
+    {
+      "id": 10697,
+      "name": "Mobiles Arbeiten und Homeoffice rechtlich absichern und fördern (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "gemischt",
+      "begruendung": "Homeoffice senkt Konflikte zwischen Beruf und Familie vor allem bei hohem Anteil, fördert aber Arbeit am Abend und Wochenende; ohne Rechtsanspruch bleibt die Wirkung vom Arbeitgeber abhängig.",
+      "beleg_studie_url": "https://www.zfk.de/uncategorized/studie-homeoffice-kann-konflikte-zwischen-beruf-und-familie-reduzieren"
+    },
+    {
+      "id": 10698,
+      "name": "Homeoffice und flexible Arbeitszeitmodelle im öffentlichen Dienst des Bundes (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "offen",
+      "begruendung": "Als Arbeitgeber direkt umsetzbar, erreicht aber nur Beschäftigte des Bundes, wo solche Modelle schon verbreitet sind; Wirkung auf Vereinbarkeit hängt vom Umfang ab."
+    },
+    {
+      "id": 10699,
+      "name": "Lohnersatz bei Familienpflegezeit und Arbeitszeitreduzierung für Pflege (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "evidenz": "offen",
+      "begruendung": "Setzt am Einkommensverlust bei Pflege-Freistellung an, den das bisherige Darlehen kaum auffängt; empfohlen vom unabhängigen Beirat, Wirkung in Deutschland aber nicht erprobt, Kosten mehrere Mrd. Euro jährlich.",
+      "beleg_studie_url": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/alle-meldungen/empfehlungen-zur-familienpflegezeit-und-zum-familienpflegegeld-uebergeben-200050"
+    },
+    {
+      "id": 10700,
+      "name": "Bezahlte Freistellung des zweiten Elternteils nach der Geburt (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "evidenz": "belegt",
+      "begruendung": "Studien aus Belgien zeigen mehr Beteiligung der Väter an der Betreuung, aber kaum Wirkung auf spätere Erwerbsmuster; die Freistellung umfasst nur wenige Wochen.",
+      "beleg_studie_url": "https://ideas.repec.org/p/upf/upfgen/1934.html"
+    },
+    {
+      "id": 10701,
+      "name": "Geldleistung für Eigenbetreuung kleiner Kinder zu Hause (Bund)",
+      "ebene": "bund",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 1,
+      "evidenz": "gemischt",
+      "begruendung": "Ermöglicht Betreuung zu Hause ohne Einkommensverlust; das Thüringer Betreuungsgeld senkte aber die Erwerbstätigkeit vor allem gering verdienender Mütter. Bundeskompetenz ist strittig, Kosten hoch.",
+      "beleg_studie_url": "https://idw-online.de/en/news470156"
+    }
+  ],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Einkommensteuer stufenweise mit einem linear-progressiven Chancentarif reformieren, der den Mittelstandsbauch beseitigt, um zusätzliche Arbeit attraktiver zu machen",
+      "zitat": "Wir müssen Arbeit deshalb wieder attraktiver machen. Dazu wollen wir stufenweise einen linear-progressiven Chancentarif in der Einkommensteuer einführen, der den Mittelstandsbauch vollständig beseitigt.",
+      "ursachen_ids": [
+        4002
+      ],
+      "pruefsumme": "f72340bf0977b17e"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Unterstützung der Gewerkschaften für kürzere Arbeitszeiten, etwa eine Vier-Tage-Woche, bei vollem Lohn",
+      "zitat": "Wir unterstützen die Gewerkschaften im Kampf um kürzere Arbeitszeiten bei vollem Lohn- und notwendigem Personalausgleich in allen Branchen. Eine geringere Wochenarbeitszeit zum Beispiel in Form einer Vier-Tage-Woche ermöglicht mehr Erholung und eine bessere Vereinbarkeit von Familie und Beruf.",
+      "ursachen_ids": [
+        4002
+      ],
+      "pruefsumme": "9b5642e0129bb5f6"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Weniger Teilzeitarbeit, damit Beschäftigte früher einsteigen und einen höheren Lebensverdienst erreichen können.",
+      "zitat": "Ermöglichung eines höheren Lebensverdienstes durch früheren Berufseintritt und weniger Teilzeitarbeit",
+      "ursachen_ids": [
+        4002
+      ],
+      "pruefsumme": "f8d4e9b1c451b71d"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Hinzuverdienstregeln in Grundsicherung und Wohngeld so verbessern, dass sich Arbeit spürbar mehr lohnt",
+      "zitat": "Wir wollen die Hinzuverdienstregeln in der Grundsicherung und im Wohngeld so verbessern, dass sich Arbeit und Leistung spürbar immer mehr lohnen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4002
+      ],
+      "pruefsumme": "4be42a17532b0769"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Anreize, damit sich die Erhöhung des Stundenumfangs für Menschen mit ergänzenden Leistungen lohnt",
+      "zitat": "Wenn Menschen trotz Arbeit auf zusätzliche Unterstützung angewiesen sind, soll es sich für sie noch mehr als bisher lohnen, ihren Stundenumfang zu erhöhen.",
+      "ursachen_ids": [
+        4002
+      ],
+      "pruefsumme": "f9adcf46e7150406"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Renteneintritt flexibel wählen; wer später in Rente geht, bekommt eine höhere Rente",
+      "zitat": "Die Menschen sollen nach schwedischem Vorbild künftig selbst entscheiden, wann der Ruhestand beginnt, sofern dann keine Sozialleistungen beantragt werden müssen. Je später jemand in Rente geht, desto höher die Rente - wer früher geht, bekommt eine niedrigere Rente.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4002
+      ],
+      "pruefsumme": "1aa1780e721d63da"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Unterstützung der Gewerkschaften bei flexibleren Arbeitszeiten, Arbeitszeitverkürzung und mehr Wahloptionen.",
+      "zitat": "Wir unterstützen die Gewerkschaften in dem gemeinsamen Ziel, dem gesteigerten Bedürfnis der Beschäftigten nach flexibleren Arbeitszeiten, Arbeitszeitverkürzung oder mehr Wahloptionen und einer damit einhergehenden besseren Vereinbarkeit von Arbeit und Freizeit Rechnung zu tragen.",
+      "ursachen_ids": [
+        4002
+      ],
+      "pruefsumme": "07408f0c6a3801fd"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Anreize für längeres Arbeiten im Alter auch über die Regelaltersgrenze hinaus",
+      "zitat": "Wir halten an der Rente mit 67 fest. Aber wir schaffen Anreize und machen es den Menschen leichter, länger zu arbeiten, wenn sie dies wollen, auch über die Regelaltersgrenze hinaus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        4002
+      ],
+      "pruefsumme": "482a991b9229e78b"
+    }
+  ]
+}
