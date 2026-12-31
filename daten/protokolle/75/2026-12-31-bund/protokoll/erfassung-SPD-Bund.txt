@@ -1,0 +1,21 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Staatliche Förderung privater Altersvorsorge nur für Produkte mit transparenten, gedeckelten Kosten, konzentriert auf kleine und mittlere Einkommen", "ursachen_ids": [], "ursachen_offen": [7505, 7507], "zitat": "Staatliche Förderung für private Altersvorsorge wollen wir nur für solche neuen Altersvorsorgeprodukte zulassen, deren Kosten transparent und gedeckelt sind. Die staatliche Förderung soll […] auf kleine und mittlere Einkommensbezieher konzentriert werden, die sich sonst gar keine oder nur eine geringe private Altersvorsorge leisten können.", "seite": 25 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7501, "seiten": [8, 39], "grund": "Keine Zusage zu Schadenregulierung, Leistungsablehnung oder Versicherungsaufsicht. Versicherungen nur als Kapitalgeber erwähnt (S. 8); Verbraucherschutz (S. 39) allgemein." },
+    { "ursache": 7502, "seiten": [24, 39], "grund": "Keine Regel zu Scoring, Schufa oder Nachvollziehbarkeit von Bonitätsbewertungen. Stichwortsuche im Gesamttext ohne Treffer; Verbraucherschutz (S. 39) nur allgemein." },
+    { "ursache": 7503, "seiten": [17, 22], "grund": "Keine Vergaberegel oder Zugangsregel für Privatkredite. Staatliche Kreditaufnahme (S. 17) und zinsgünstige Eigentumskredite (S. 22, Baufinanzierung, R3 ausgeschlossen)." },
+    { "ursache": 7504, "seiten": [9, 20, 22], "grund": "Keine Regel zu Dispo- oder Kreditzinsen, Zinsvergleich oder Kontowechsel. Bankenunion (S. 9), Mietwucher (S. 20) und Eigentumskredite (S. 22) gehören nicht hierher." },
+    { "ursache": 7506, "seiten": [15, 16, 39], "grund": "Keine Finanzbildung in Schule oder Erwachsenenbildung. Bildungskapitel (S. 15–16) gelesen, Stichwortsuche ohne Treffer." }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Kapitel 5 Finanzpolitik (S. 16–19), Kapitel 6 Wohnen (S. 20–22), Kapitel 7 Arbeit (S. 23–24), Kapitel 8 Renten (S. 24–25), Kapitel 4 Bildung (S. 15–16), Kapitel 14 Verbraucherschutz (S. 39), S. 8–9 (Kapitalmarkt, Versicherungen). Übrige Kapitel nur per Stichwort gesichtet; Stichwortsuche im Gesamttext für Versicherung, Schaden, Kredit, Konto, Dispo, Zins, Schufa, Scoring, Finanzbildung, Sparen, Einlagen: nur die genannten Stellen.
+Maßnahme 1 (S. 25): Kostendeckel und Förderung privater Altersvorsorge für kleine und mittlere Einkommen. Grenzfall: R5 ordnet reine Altersvorsorge dem Rententhema zu, R5 nennt aber Kostenbezug als Ausnahme; R7 Anreize für kleine Vermögen. Deshalb nur ursachen_offen 7505 und 7507.
+Nicht erfasst: S. 19 Einkommen aus Kapital über den Einkommensteuertarif und Finanztransaktionssteuer (Steuern, nicht 7507). S. 48 „Kostengünstige und transparente Altersvorsorgemodelle“ (nur Ziel, ohne Handlung). S. 39 Verbraucherschutz und Marktaufsicht (allgemein, Online-Abzocke ausgeschlossen). S. 22 Jung kauft Alt und Eigentumsförderung (Baufinanzierung, R3).
+Richtungen ohne Maßnahme: 7501, 7502, 7503, 7504, 7506 (siehe nicht_erfasst).
+Stand: Beschlussfassung 11. Januar 2025 (S. 68), stimmt mit dem Auftrag überein.

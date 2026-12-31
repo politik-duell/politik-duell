@@ -66,5 +66,467 @@
   "freigabe": {
     "datum": "2026-12-29",
     "art": "ki"
-  }
+  },
+  "instrumente": [
+    {
+      "id": 15071,
+      "name": "Honorar- und Provisionsberatung nebeneinander erhalten (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Beratung bleibt auch bei kleinen Beträgen ohne Honorar zugänglich; nach dem Verbot in Großbritannien wird eine Beratungslücke beschrieben. Es ist aber geltendes Recht, und Verkaufsanreize bleiben bestehen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.cambridge.org/core/journals/british-actuarial-journal/article/please-advise-me-advice-gap-working-party/7651B0D9055ECBE6588B85F195870150",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15072,
+      "name": "Unabhängige Finanzberatung stärken (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Bietet eine Alternative zur Beratung mit Verkaufsinteresse. In einem deutschen Feldversuch nahmen aber nur etwa 5 % kostenlose unabhängige Beratung an und folgten ihr kaum; Umfang und Geld bleiben offen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/a/oup/rfinst/v25y2012i4p975-1032.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15073,
+      "name": "Gesetzliche Zinsobergrenze für Dispo- und Verbraucherkredite (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Senkt überhöhte Zinsen direkt, wo Preiswettbewerb fehlt; der Bund kann das regeln. Studien nennen auch Nebenwirkungen: weniger Kreditangebot für Haushalte mit Risiko und höhere Gebühren an anderer Stelle.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/p/zbw/esrepo/65418.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15074,
+      "name": "Sparerpauschbetrag deutlich erhöhen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Entlastet Erträge nach Steuern, hilft aber vor allem Haushalten mit Erträgen über dem heutigen Freibetrag. Studien finden meist nur geringe Wirkung niedrigerer Steuern auf das Sparen; es entstehen Steuerausfälle.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.everycrsreport.com/files/2024-06-11_R48092_db6cf43e15e8c116fff4632190019d716d330581.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15075,
+      "name": "Sparzulagen für kleine und mittlere Einkommen erhöhen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Zuschüsse erreichen auch Haushalte ohne Steuerlast; bei der Wohnungsbauprämie sparten Geförderte mehr und länger. Die Wirkung ist moderat, ursächlich nicht ganz gesichert, und es entstehen laufende Kosten.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.diw.de/de/diw_01.c.821137.de/publikationen/wochenberichte/2021_27_4/wohneigentumsfoerderung_in_deutschland_____kleine_praemien_mit_wirkung.html",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [7501, 7502, 7503, 7504, 7505, 7506, 7507],
+      "massnahmen": [
+        {
+          "id": 15076,
+          "beschreibung": "Freibetrag für Erträge aus vermögenswirksamen Leistungen und längere Haltefrist, um langfristiges Sparen anzureizen.",
+          "ursachen_ids": [7507],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Belohnt langes Sparen über den Betrieb. Steuerfreie Erträge nützen aber vor allem denen, die sonst Steuern darauf zahlen, und die längere Bindung kann Haushalte mit wenig Rücklagen abschrecken.",
+          "zitat": "Attraktivere vermögenswirksame Leistungen. Wir wollen einen Freibetrag für Erträge aus vermögenswirksamen Leistungen einführen, um sie für Arbeitnehmerinnen und Arbeitnehmer attraktiver zu machen. Um Anreize für langfristiges Sparen zu setzen, werden wir die Haltefrist auf zehn Jahre verlängern.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=34",
+          "beleg_studie_url": "https://www.everycrsreport.com/files/2024-06-11_R48092_db6cf43e15e8c116fff4632190019d716d330581.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15077,
+          "instrument": 15075,
+          "beschreibung": "Arbeitnehmersparzulage und Wohnungsbauprämie zu einer Vermögensbildungsprämie mit höherer Förderung für Geringverdiener zusammenführen.",
+          "ursachen_ids": [7507],
+          "zitat": "Geringverdiener beim Vermögensaufbau stärker unterstützen. Wir führen eine Vermögensbildungsprämie ein, in der wir die Arbeitnehmersparzulage und die Wohnungsbauprämie verschmelzen. Wir erhöhen den Förderbetrag deutlich und vereinheitlichen die Einkommensgrenzen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=34",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15078,
+          "beschreibung": "Steuerlichen Freibetrag für Mitarbeiterkapitalbeteiligungen erhöhen und Besteuerung auf den Zeitpunkt der Veräußerung verlegen.",
+          "ursachen_ids": [7507],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Beteiligungen können Vermögen mit höherem Ertrag bringen; in Großbritannien besitzen Beteiligte mit wenig Einkommen mehr, die Ursache ist offen. Nur wenige Betriebe bieten sie an, das Risiko hängt an einer Firma.",
+          "zitat": "Wir erhöhen den einkommensteuerrechtlichen Freibetrag für Mitarbeiterkapitalbeteiligungen deutlich und sorgen dafür, dass Beteiligungen grundsätzlich erst zum Zeitpunkt der Veräußerung besteuert werden.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=34",
+          "beleg_studie_url": "https://smf.co.uk/?p=17629",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15079,
+          "beschreibung": "Staatliche Einzahlungen in ein privates, kapitalgedecktes Altersvorsorgedepot für Kinder; Erträge bis zur Rente steuerfrei.",
+          "ursachen_ids": [7507],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Automatische Einzahlungen erreichen laut US-Experiment auch ärmere Familien. Mit 10 Euro im Monat, zusammen rund 1.440 Euro je Kind, bleibt der Beitrag klein und bis zur Rente gebunden; die Kosten sind überschaubar.",
+          "zitat": "Deshalb werden wir für jedes Kind vom 6. bis zum 18. Lebensjahr pro Monat 10 Euro in ein individuelles, kapitalgedecktes und privatwirtschaftlich organisiertes Altersvorsorgedepot einzahlen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=35",
+          "beleg_studie_url": "https://csd.wustl.edu/21-07",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15080,
+          "instrument": 15071,
+          "beschreibung": "Honorar- und Provisionsberatung sollen nebeneinander bestehen bleiben.",
+          "ursachen_ids": [7505],
+          "zitat": "Die Honorar- und Provisionsberatung erhalten wir nebeneinander.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=79",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15081,
+          "beschreibung": "Produktinformationsblätter für Finanzprodukte kundenorientierter und transparenter gestalten.",
+          "ursachen_ids": [7505],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kurze, klare Blätter können die Produktwahl verbessern. Aufsichtsbehörden sehen Pflichtinformationen aber als nicht ausreichend und teils wirkungslos; viele Vorgaben stammen zudem aus EU-Recht.",
+          "zitat": "Verbraucher besser informieren. Produktinformationsblätter müssen kundenorientierter und transparenter werden.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=79",
+          "beleg_studie_url": "https://theadviser.com.au/compliance/39646-disclosure-not-the-silver-bullet-for-consumer-protection",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [7501, 7502, 7503, 7504, 7505, 7506, 7507],
+      "massnahmen": [
+        {
+          "id": 15082,
+          "beschreibung": "Staatliche Förderung privater Altersvorsorge nur für Produkte mit transparenten, gedeckelten Kosten, konzentriert auf kleine und mittlere Einkommen",
+          "ursachen_ids": [7505, 7507],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein Kostendeckel begrenzt Abzüge, Zulagen helfen kleinen Einkommen; in Großbritannien liegen Gebühren unter dem Deckel. Er gilt nur für geförderte Produkte, und wie viel zusätzlich gespart wird, ist umstritten.",
+          "zitat": "Staatliche Förderung für private Altersvorsorge wollen wir nur für solche neuen Altersvorsorgeprodukte zulassen, deren Kosten transparent und gedeckelt sind. Die staatliche Förderung soll […] auf kleine und mittlere Einkommensbezieher konzentriert werden, die sich sonst gar keine oder nur eine geringe private Altersvorsorge leisten können.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=25",
+          "beleg_studie_url": "https://www.gov.uk/government/consultations/review-of-the-default-fund-charge-cap-and-standardised-cost-disclosure/outcome/government-response-review-of-the-default-fund-charge-cap-and-standardised-cost-disclosure",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [7501, 7502, 7503, 7504, 7505, 7506, 7507],
+      "massnahmen": [
+        {
+          "id": 15083,
+          "instrument": 15073,
+          "beschreibung": "Gesetzliche Deckelung des effektiven Jahreszinses für Verbraucher, etwa bei Kreditkarten; keine neuen Verbrauchergebühren.",
+          "ursachen_ids": [7504],
+          "zitat": "Die hohen Kosten des Zahlungsverkehrs für deutsche Unternehmen und Verbraucher*innen, etwa bei der Nutzung von Kreditkarten, wollen wir senken – mithilfe innovativer Wettbewerber, des Wettbewerbsrechts und gesetzlicher Maßnahmen gegen Wucher wie einer Deckelung des effektiven Jahreszinses für Verbraucher*innen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=32",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15084,
+          "instrument": 15072,
+          "beschreibung": "Beratung beim finanziellen Verbraucherschutz mit hohen Standards und fairer, unabhängiger Finanzberatung.",
+          "ursachen_ids": [7505],
+          "zitat": "Deshalb bedarf es beim finanziellen Verbraucherschutz besonders hoher Standards und einer fairen und unabhängigen Finanzberatung.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=32",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15085,
+          "beschreibung": "BaFin beim Verbraucherschutz stärken und beim Schutz von Kleinanlegern in die Pflicht nehmen.",
+          "ursachen_ids": [7505],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Gut ausgestattete Aufsicht schützt laut US-Studie besonders unerfahrene Anlegende. Hier geht es aber um eine Ausrichtung ohne neue Befugnisse oder Mittel; Verbraucherschutz ist schon Aufgabe der Behörde.",
+          "zitat": "Im Zentrum steht der Schutz von Kleinanleger*innen. In der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) wollen wir die Ausrichtung auf Nachhaltigkeit und den Verbraucherschutz stärken und sie auch beim Schutz vor Greenwashing von Finanzprodukten in die Pflicht nehmen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=32",
+          "beleg_studie_url": "https://ideas.repec.org/a/aea/aecrev/v109y2019i10p3681-3712.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15086,
+          "beschreibung": "Unabhängige Verbraucherbildung und einfache Schuldnerberatung für alle zugänglich machen.",
+          "ursachen_ids": [7506],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Finanzbildung verbessert laut Metaanalyse Wissen und Verhalten. Hier bleiben Inhalt, Umfang und Finanzierung der Verbraucherbildung offen; der Bund kann Angebote fördern, vieles liegt bei Ländern und Kommunen.",
+          "zitat": "Dazu zählen auch Schutz vor unseriösen und diskriminierenden Geschäftspraktiken sowie Hilfe bei Überschuldung, etwa über eine für alle zugängliche, einfache Schuldnerberatung und eine unabhängige Verbraucherbildung.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=32",
+          "beleg_studie_url": "https://ideas.repec.org/a/eee/jfinec/v145y2022i2p255-272.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15087,
+          "instrument": 15075,
+          "beschreibung": "Zuschuss zum Fondssparen bei vermögenswirksamen Leistungen und Sparerpauschbetrag spürbar anheben.",
+          "ursachen_ids": [7507],
+          "zitat": "Wir wollen an unsere Erfolge in der letzten Regierung wie die Erweiterung der Förderung von vermögenswirksamen Leistungen anknüpfen, indem wir zum Beispiel den Zuschuss zum Fondssparen bei den vermögenswirksamen Leistungen und den Sparerpauschbetrag spürbar anheben.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=75",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [7501, 7502, 7503, 7504, 7505, 7506, 7507],
+      "massnahmen": [
+        {
+          "id": 15088,
+          "instrument": 15071,
+          "beschreibung": "Honorar- und Provisionsberatung für Kleinanleger erhalten",
+          "ursachen_ids": [7505],
+          "zitat": "Wir setzen uns für attraktive Anlagebedingungen für Kleinanleger ein. Auch das Nebeneinander von Honorar- und Provisionsberatung wollen wir deshalb bewahren.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=16",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15089,
+          "beschreibung": "Nationale Finanzbildungsstrategie mit Pflichtfach an allgemeinbildenden Schulen",
+          "ursachen_ids": [7506],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Finanzbildung verbessert laut Metaanalyse Wissen und Verhalten, eine Strategie erreicht auch Erwachsene. Der Bund kann sie tragen; ein Pflichtfach können nur die Länder einführen, die Wirkung braucht Jahre.",
+          "zitat": "Wir wollen eine nationale Finanzbildungsstrategie, um die finanzielle Bildung in der Breite der Gesellschaft zu verbessern, beispielsweise durch ein bundesweites Pflichtfach an allgemeinbildenden Schulen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=16",
+          "beleg_studie_url": "https://ideas.repec.org/a/eee/jfinec/v145y2022i2p255-272.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15090,
+          "instrument": 15074,
+          "beschreibung": "Steuerfreies Aufstiegsvermögen: nicht genutzte Sparer-Freibeträge übertragen, Freibetrag erhöhen und dynamisieren",
+          "ursachen_ids": [7507],
+          "zitat": "Deshalb fordern wir die Einführung eines steuerfreien Aufstiegsvermögens, indem die Sparer nicht ausgeschöpfte Sparer-Freibeträge auf die nachfolgenden Jahre übertragen können, der Freibetrag einmalig deutlich erhöht und zudem dynamisiert wird.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=16",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [7501, 7502, 7503, 7504, 7505, 7506, 7507],
+      "massnahmen": [
+        {
+          "id": 15091,
+          "beschreibung": "Finanzbildung in der Schule: praxisorientierte Kenntnisse zu Sozialversicherungen, Wirtschaft und Geldanlage.",
+          "ursachen_ids": [7506],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Finanzbildung verbessert laut Metaanalyse von 76 Experimenten Wissen und Finanzverhalten. Lehrpläne regeln aber allein die Länder, und die Wirkung zeigt sich erst bei künftigen Erwachsenen.",
+          "zitat": "Diese Ziele wollen wir verwirklichen durch: […] Vermittlung praxisorientierter Kenntnisse in den Bereichen Sozialversicherungen, Wirtschaft und Geldanlage bereits in der Schule,",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=17",
+          "beleg_studie_url": "https://ideas.repec.org/a/eee/jfinec/v145y2022i2p255-272.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15092,
+          "instrument": 15074,
+          "beschreibung": "Sparerpauschbetrag auf 6.672 Euro erhöhen und an die Geringfügigkeitsgrenze koppeln.",
+          "ursachen_ids": [7507],
+          "zitat": "Die AfD will den Sparerpauschbetrag auf 6.672 Euro erhöhen und an die Geringfügigkeitsgrenze koppeln, um den Menschen in Deutschland, vor allem dem Mittelstand, die Möglichkeit zu geben, ihr Vermögen sicher und steueroptimiert aufzubauen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=61",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15093,
+          "beschreibung": "Junior-Spardepot: für jedes neugeborene Kind bis zum 18. Geburtstag 100 Euro monatlich aus Steuermitteln in einen ETF- oder Aktienfonds-Sparplan.",
+          "ursachen_ids": [7507],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Automatische Einzahlungen bauen laut US-Experiment auch in ärmeren Familien Vermögen auf; heutige Sparende haben nichts davon. Die Kosten wachsen auf Milliarden im Jahr, die Staatsangehörigkeit als Bedingung ist rechtlich strittig.",
+          "zitat": "Für jedes neugeborene Kind mit deutscher Staatsangehörigkeit und dauerhaftem Aufenthalt in Deutschland wird ein individuelles Altersvorsorge-Depot eingerichtet. Bis zum vollendeten 18. Lebensjahr sollen monatlich 100 Euro aus Steuermitteln in einen ETF-Sparplan oder Aktienfonds-Sparplan eingezahlt werden.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=20",
+          "beleg_studie_url": "https://csd.wustl.edu/21-07",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15094,
+          "beschreibung": "Private und betriebliche Altersvorsorge mit Aktien, ETFs und Fonds systematisch steuerlich fördern.",
+          "ursachen_ids": [7507],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann Erspartes in ertragreichere Anlagen lenken. Steuervorteile erhöhen das Sparen laut Forschung aber nur unsicher und nützen Haushalten mit wenig Einkommen kaum, weil sie wenig Steuern zahlen.",
+          "zitat": "Die AfD setzt sich dafür ein, dass die individuelle private wie auch betriebliche Altersvorsorge bspw. mit Aktien, ETFs und herkömmlichen Fonds endlich systematisch steuerlich gefördert wird.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=20",
+          "beleg_studie_url": "https://www.everycrsreport.com/files/2024-06-11_R48092_db6cf43e15e8c116fff4632190019d716d330581.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [7501, 7502, 7503, 7504, 7505, 7506, 7507],
+      "massnahmen": [
+        {
+          "id": 15095,
+          "beschreibung": "Finanzaufsicht der BaFin ausweiten: Geld- und Vermögensanlagen sowie Kreditgeschäfte erfassen und regelmäßig prüfen",
+          "ursachen_ids": [7505],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Lückenlose, regelmäßige Prüfung kann Fehlverhalten senken: In den USA nahmen Beschwerden nach schwächerer Aufsicht deutlich zu. Provisionen und Kosten bleiben erlaubt; die Aufsicht braucht mehr Personal.",
+          "zitat": "Finanzaufsicht reformieren, finanziellen Verbraucherschutz stärken: Alle Geld- und Vermögensanlagen sowie Kreditgeschäfte sollen von der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) erfasst und regelmäßig geprüft werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=13",
+          "beleg_studie_url": "https://ideas.repec.org/a/aea/aecrev/v109y2019i10p3681-3712.html",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15096,
+          "instrument": 15073,
+          "beschreibung": "Zinsobergrenze für Dispo- und Überziehungskredite",
+          "ursachen_ids": [7504],
+          "zitat": "Wir fordern außerdem einen Deckel für Dispozinsen: Der Zinssatz für Dispositions- und Überziehungskredite darf maximal 5 Prozentpunkte über dem Leitzinssatz der EZB liegen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=14",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15097,
+          "beschreibung": "Vorab-Zulassung von Finanzprodukten durch einen Finanz-TÜV, bevor sie in Umlauf gebracht werden",
+          "ursachen_ids": [7505],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Kann schädliche Produkte vom Markt halten; Hebelgrenzen senkten in den USA Verluste. Eine Zulassung aller Produkte ist kaum erprobt, ändert Verkaufsanreize nicht und stößt an einheitliches EU-Finanzmarktrecht.",
+          "zitat": "In Zukunft sollen Finanzinstrumente eine ausdrückliche Zulassung durch einen Finanz-TÜV erhalten, bevor sie in Umlauf gebracht werden dürfen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=14",
+          "beleg_studie_url": "https://dspace.mit.edu/handle/1721.1/134174",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15098,
+          "beschreibung": "Verbot des Verkaufs von Finanz- und Versicherungsprodukten auf Provisionsbasis",
+          "ursachen_ids": [7505],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Beseitigt den Verkaufsanreiz in der Beratung direkt; Großbritannien und die Niederlande haben Verbote. Für Großbritannien wird aber beschrieben, dass Menschen mit wenig Erspartem seltener Beratung bekommen.",
+          "zitat": "Finanz- und Versicherungsprodukte dürfen nicht auf Provision verkauft werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "beleg_studie_url": "https://www.cambridge.org/core/journals/british-actuarial-journal/article/please-advise-me-advice-gap-working-party/7651B0D9055ECBE6588B85F195870150",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15099,
+          "instrument": 15072,
+          "beschreibung": "Unabhängige Finanzberatung durch Verbraucherzentralen stärken",
+          "ursachen_ids": [7505],
+          "zitat": "Wir wollen unabhängige Finanzberatungen durch Verbraucherzentralen stärken.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15100,
+          "beschreibung": "Schufa durch eine unabhängige öffentliche Einrichtung ersetzen",
+          "ursachen_ids": [7502],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eine öffentliche Stelle könnte Bewertungen ohne Geschäftsinteresse offenlegen; zugesagt ist das nicht. Studien vergleichen nur die Wirkung auf Kredite. Der Eingriff in ein privates Unternehmen ist rechtlich und finanziell ungeklärt.",
+          "zitat": "Die Schufa soll durch eine unabhängige öffentliche Einrichtung ersetzt werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "beleg_studie_url": "https://ideas.repec.org/p/sef/csefwp/22.html",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [7501, 7502, 7503, 7504, 7505, 7506, 7507],
+      "massnahmen": [
+        {
+          "id": 15101,
+          "beschreibung": "Bonitätsauskünfte bei Verbraucherverträgen ohne Kreditbezug untersagen; gespeicherte Daten nach einem Jahr löschen.",
+          "ursachen_ids": [7502],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Begrenzt, wo Bonitätswerte zählen, macht sie aber nicht verständlicher. Kürzere Speicherung brachte in Schweden mehr Kreditzugang, aber auch mehr Ausfälle bei Betroffenen; das EU-Datenschutzrecht setzt Grenzen.",
+          "zitat": "Das Einholen von Bonitätsauskünften bei Verbraucherverträgen, die nichts mit Krediten zu tun haben, sollte untersagt werden. Gespeicherte Daten müssen nach spätestens einem Jahr gelöscht werden.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=30",
+          "beleg_studie_url": "https://www.philadelphiafed.org/consumer-finance/consumer-credit/should-defaults-be-forgotten",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
 }

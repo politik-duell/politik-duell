@@ -1,0 +1,73 @@
+{
+  "blind_pruefsumme": "fcd1d61bcecda84b200b777caf8a3165c6d3142b6a728a940401f1e64ca19cc8",
+  "neue_instrumente": [
+    { "kennung": "I1", "name": "Honorar- und Provisionsberatung nebeneinander erhalten (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Beratung bleibt auch bei kleinen Beträgen ohne Honorar zugänglich; nach dem Verbot in Großbritannien wird eine Beratungslücke beschrieben. Es ist aber geltendes Recht, und Verkaufsanreize bleiben bestehen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.cambridge.org/core/journals/british-actuarial-journal/article/please-advise-me-advice-gap-working-party/7651B0D9055ECBE6588B85F195870150" },
+    { "kennung": "I2", "name": "Unabhängige Finanzberatung stärken (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Bietet eine Alternative zur Beratung mit Verkaufsinteresse. In einem deutschen Feldversuch nahmen aber nur etwa 5 % kostenlose unabhängige Beratung an und folgten ihr kaum; Umfang und Geld bleiben offen.", "evidenz": "gemischt", "beleg_studie_url": "https://ideas.repec.org/a/oup/rfinst/v25y2012i4p975-1032.html" },
+    { "kennung": "I3", "name": "Gesetzliche Zinsobergrenze für Dispo- und Verbraucherkredite (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 3, "begruendung": "Senkt überhöhte Zinsen direkt, wo Preiswettbewerb fehlt; der Bund kann das regeln. Studien nennen auch Nebenwirkungen: weniger Kreditangebot für Haushalte mit Risiko und höhere Gebühren an anderer Stelle.", "evidenz": "gemischt", "beleg_studie_url": "https://ideas.repec.org/p/zbw/esrepo/65418.html" },
+    { "kennung": "I4", "name": "Sparerpauschbetrag deutlich erhöhen (Bund)", "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Entlastet Erträge nach Steuern, hilft aber vor allem Haushalten mit Erträgen über dem heutigen Freibetrag. Studien finden meist nur geringe Wirkung niedrigerer Steuern auf das Sparen; es entstehen Steuerausfälle.", "evidenz": "gemischt", "beleg_studie_url": "https://www.everycrsreport.com/files/2024-06-11_R48092_db6cf43e15e8c116fff4632190019d716d330581.html" },
+    { "kennung": "I5", "name": "Sparzulagen für kleine und mittlere Einkommen erhöhen (Bund)", "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Zuschüsse erreichen auch Haushalte ohne Steuerlast; bei der Wohnungsbauprämie sparten Geförderte mehr und länger. Die Wirkung ist moderat, ursächlich nicht ganz gesichert, und es entstehen laufende Kosten.", "evidenz": "gemischt", "beleg_studie_url": "https://www.diw.de/de/diw_01.c.821137.de/publikationen/wochenberichte/2021_27_4/wohneigentumsfoerderung_in_deutschland_____kleine_praemien_mit_wirkung.html" }
+  ],
+  "zuordnung": [
+    { "kennung": "M01", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Finanzbildung verbessert laut Metaanalyse Wissen und Verhalten. Hier bleiben Inhalt, Umfang und Finanzierung der Verbraucherbildung offen; der Bund kann Angebote fördern, vieles liegt bei Ländern und Kommunen.", "evidenz": "belegt", "beleg_studie_url": "https://ideas.repec.org/a/eee/jfinec/v145y2022i2p255-272.html" }, "ursachen": [7506] },
+    { "kennung": "M02", "instrument": "I1", "ursachen": [7505] },
+    { "kennung": "M03", "instrument": "I1", "ursachen": [7505] },
+    { "kennung": "M04", "ursachen": [] },
+    { "kennung": "M05", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Lückenlose, regelmäßige Prüfung kann Fehlverhalten senken: In den USA nahmen Beschwerden nach schwächerer Aufsicht deutlich zu. Provisionen und Kosten bleiben erlaubt; die Aufsicht braucht mehr Personal.", "evidenz": "belegt", "beleg_studie_url": "https://ideas.repec.org/a/aea/aecrev/v109y2019i10p3681-3712.html" }, "ursachen": [7505] },
+    { "kennung": "M06", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Gut ausgestattete Aufsicht schützt laut US-Studie besonders unerfahrene Anlegende. Hier geht es aber um eine Ausrichtung ohne neue Befugnisse oder Mittel; Verbraucherschutz ist schon Aufgabe der Behörde.", "evidenz": "belegt", "beleg_studie_url": "https://ideas.repec.org/a/aea/aecrev/v109y2019i10p3681-3712.html" }, "ursachen": [7505] },
+    { "kennung": "M07", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 1, "begruendung": "Finanzbildung verbessert laut Metaanalyse von 76 Experimenten Wissen und Finanzverhalten. Lehrpläne regeln aber allein die Länder, und die Wirkung zeigt sich erst bei künftigen Erwachsenen.", "evidenz": "belegt", "beleg_studie_url": "https://ideas.repec.org/a/eee/jfinec/v145y2022i2p255-272.html" }, "ursachen": [7506] },
+    { "kennung": "M08", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 3, "begruendung": "Ein Kostendeckel begrenzt Abzüge, Zulagen helfen kleinen Einkommen; in Großbritannien liegen Gebühren unter dem Deckel. Er gilt nur für geförderte Produkte, und wie viel zusätzlich gespart wird, ist umstritten.", "evidenz": "gemischt", "beleg_studie_url": "https://www.gov.uk/government/consultations/review-of-the-default-fund-charge-cap-and-standardised-cost-disclosure/outcome/government-response-review-of-the-default-fund-charge-cap-and-standardised-cost-disclosure" }, "ursachen": [7505, 7507] },
+    { "kennung": "M09", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Kurze, klare Blätter können die Produktwahl verbessern. Aufsichtsbehörden sehen Pflichtinformationen aber als nicht ausreichend und teils wirkungslos; viele Vorgaben stammen zudem aus EU-Recht.", "evidenz": "gemischt", "beleg_studie_url": "https://theadviser.com.au/compliance/39646-disclosure-not-the-silver-bullet-for-consumer-protection" }, "ursachen": [7505] },
+    { "kennung": "M10", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Begrenzt, wo Bonitätswerte zählen, macht sie aber nicht verständlicher. Kürzere Speicherung brachte in Schweden mehr Kreditzugang, aber auch mehr Ausfälle bei Betroffenen; das EU-Datenschutzrecht setzt Grenzen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.philadelphiafed.org/consumer-finance/consumer-credit/should-defaults-be-forgotten" }, "ursachen": [7502] },
+    { "kennung": "M11", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 1, "begruendung": "Automatische Einzahlungen bauen laut US-Experiment auch in ärmeren Familien Vermögen auf; heutige Sparende haben nichts davon. Die Kosten wachsen auf Milliarden im Jahr, die Staatsangehörigkeit als Bedingung ist rechtlich strittig.", "evidenz": "belegt", "beleg_studie_url": "https://csd.wustl.edu/21-07" }, "ursachen": [7507] },
+    { "kennung": "M12", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Kann Erspartes in ertragreichere Anlagen lenken. Steuervorteile erhöhen das Sparen laut Forschung aber nur unsicher und nützen Haushalten mit wenig Einkommen kaum, weil sie wenig Steuern zahlen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.everycrsreport.com/files/2024-06-11_R48092_db6cf43e15e8c116fff4632190019d716d330581.html" }, "ursachen": [7507] },
+    { "kennung": "M13", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Automatische Einzahlungen erreichen laut US-Experiment auch ärmere Familien. Mit 10 Euro im Monat, zusammen rund 1.440 Euro je Kind, bleibt der Beitrag klein und bis zur Rente gebunden; die Kosten sind überschaubar.", "evidenz": "belegt", "beleg_studie_url": "https://csd.wustl.edu/21-07" }, "ursachen": [7507] },
+    { "kennung": "M14", "instrument": "I4", "ursachen": [7507] },
+    { "kennung": "M15", "ursachen": [] },
+    { "kennung": "M16", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Finanzbildung verbessert laut Metaanalyse Wissen und Verhalten, eine Strategie erreicht auch Erwachsene. Der Bund kann sie tragen; ein Pflichtfach können nur die Länder einführen, die Wirkung braucht Jahre.", "evidenz": "belegt", "beleg_studie_url": "https://ideas.repec.org/a/eee/jfinec/v145y2022i2p255-272.html" }, "ursachen": [7506] },
+    { "kennung": "M17", "instrument": "I4", "ursachen": [7507] },
+    { "kennung": "M18", "instrument": "I2", "ursachen": [7505] },
+    { "kennung": "M19", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 2, "begruendung": "Beteiligungen können Vermögen mit höherem Ertrag bringen; in Großbritannien besitzen Beteiligte mit wenig Einkommen mehr, die Ursache ist offen. Nur wenige Betriebe bieten sie an, das Risiko hängt an einer Firma.", "evidenz": "offen", "beleg_studie_url": "https://smf.co.uk/?p=17629" }, "ursachen": [7507] },
+    { "kennung": "M20", "ursachen": [] },
+    { "kennung": "M21", "instrument": "I3", "ursachen": [7504] },
+    { "kennung": "M22", "instrument": "I5", "ursachen": [7507] },
+    { "kennung": "M23", "instrument": "I5", "ursachen": [7507] },
+    { "kennung": "M24", "ursachen": [] },
+    { "kennung": "M25", "instrument": "I3", "ursachen": [7504] },
+    { "kennung": "M26", "ursachen": [] },
+    { "kennung": "M27", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 3, "begruendung": "Belohnt langes Sparen über den Betrieb. Steuerfreie Erträge nützen aber vor allem denen, die sonst Steuern darauf zahlen, und die längere Bindung kann Haushalte mit wenig Rücklagen abschrecken.", "evidenz": "gemischt", "beleg_studie_url": "https://www.everycrsreport.com/files/2024-06-11_R48092_db6cf43e15e8c116fff4632190019d716d330581.html" }, "ursachen": [7507] },
+    { "kennung": "M28", "instrument": "I2", "ursachen": [7505] },
+    { "kennung": "M29", "ursachen": [] },
+    { "kennung": "M30", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Eine öffentliche Stelle könnte Bewertungen ohne Geschäftsinteresse offenlegen; zugesagt ist das nicht. Studien vergleichen nur die Wirkung auf Kredite. Der Eingriff in ein privates Unternehmen ist rechtlich und finanziell ungeklärt.", "evidenz": "offen", "beleg_studie_url": "https://ideas.repec.org/p/sef/csefwp/22.html" }, "ursachen": [7502] },
+    { "kennung": "M31", "einzeln": { "wirksamkeit": 1, "umsetzbarkeit": 1, "begruendung": "Kann schädliche Produkte vom Markt halten; Hebelgrenzen senkten in den USA Verluste. Eine Zulassung aller Produkte ist kaum erprobt, ändert Verkaufsanreize nicht und stößt an einheitliches EU-Finanzmarktrecht.", "evidenz": "offen", "beleg_studie_url": "https://dspace.mit.edu/handle/1721.1/134174" }, "ursachen": [7505] },
+    { "kennung": "M32", "einzeln": { "wirksamkeit": 2, "umsetzbarkeit": 2, "begruendung": "Beseitigt den Verkaufsanreiz in der Beratung direkt; Großbritannien und die Niederlande haben Verbote. Für Großbritannien wird aber beschrieben, dass Menschen mit wenig Erspartem seltener Beratung bekommen.", "evidenz": "gemischt", "beleg_studie_url": "https://www.cambridge.org/core/journals/british-actuarial-journal/article/please-advise-me-advice-gap-working-party/7651B0D9055ECBE6588B85F195870150" }, "ursachen": [7505] }
+  ]
+}
+
+Vorgeschlagene Ursachen: alle aus ursachen_ids bestätigt.
+
+Offene Ursachen, bestätigt:
+- M01 (7506): Verbraucherbildung steht im Zusammenhang mit Überschuldung, also mit Geldbezug; die Schuldnerberatung zählt nicht.
+- M02 (7505): gleicher Lösungsweg wie M03, daher gleich zugeordnet. Beide halten geltendes Recht fest (Sonderregel, höchstens 1).
+- M05, M06 (7505): Aufsicht über Anlageprodukte und Schutz von Kleinanlegenden.
+- M08 (7505, 7507): Kostendeckel und Kostenausweis; Förderung auf kleine Einkommen konzentriert.
+- M09 (7505): Produktinformation. M31 (7505): Produktzulassung, nur am Rand der Ursache.
+- M12, M13 (7507): Anreiz zur Anlage in Wertpapieren; M13 ist derselbe Weg wie M11 (Depot für Kinder), daher gleiche Ursache.
+- M19 (7507): Grenzfall, wie M12 als Anreiz zur Anlage behandelt.
+- M30 (7502): Grenzfall; das Zitat sagt nichts zur Nachvollziehbarkeit, eine öffentliche Stelle kann sie aber erleichtern.
+
+An keiner Ursache:
+- M04: Kontoentgelt ohne Bezug zu Zins oder Zinsvergleich (nicht 7504).
+- M15: Kredite für Umbau von Wohnraum, kein Zugang zu allgemeinen Privatkrediten (nicht 7503).
+- M20, M24: Haftung und Einlagensicherung, nicht Rendite oder Vermögensaufbau (nicht 7507).
+- M26: Preisangabe bei Langzeitverträgen, kein Bezug zu Versicherungsleistungen (nicht 7501).
+- M29: einfache, sichere Sparprodukte ohne Aussage zu Zins oder Ertrag (nicht 7507).
+
+Schwer einzustufen:
+- M11 und M13: gleicher Weg, aber zehnfacher Betrag; deshalb getrennt bewertet. Das US-Experiment arbeitet mit einer Einmaleinzahlung und Bildungssparen, die Übertragung ist begrenzt.
+- M21 und M25: ein Instrument, obwohl nur M21 eine Höhe nennt. Unterschiedliche Wirksamkeit wäre vertretbar.
+- M23: verbindet Zuschuss und Pauschbetrag; nach dem Zuschuss eingestuft, weil er kleine Einkommen erreicht.
+- M05 und M06: „belegt“ stützt sich vor allem auf eine starke US-Studie zu schwächerer Aufsicht. M06 ist wegen fehlender Mittel und Befugnisse niedriger bewertet.
+- M16: das Pflichtfach allein wäre Umsetzbarkeit 1 (wie M07); die Strategie als Hauptsache kann der Bund tragen.
+- M18: nahe an einer Zielaussage, wegen „unabhängiger Finanzberatung“ dennoch zugeordnet.
+
+Quellenhinweis: Mehrere Studien konnten nur als Zusammenfassung geöffnet werden (Feldversuch zur Beratung, Metaanalyse, US-Aufsicht, Zinsstudie 2012, Hebelgrenzen, Kreditregister). Zu M09 war der Originalbericht der Aufsichtsbehörden nicht lesbar, verlinkt ist ein Fachpressebericht darüber. Der britische Bericht zur Beratungslücke stammt aus dem Berufsverband der Aktuare, die Studie zu M19 wurde von einem Verband für Mitarbeiteraktien finanziert.
