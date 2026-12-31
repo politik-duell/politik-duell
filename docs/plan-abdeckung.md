@@ -19,7 +19,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 - [x] 1 Lücken messen – Abgleich von Hand; Stichprobe mit der Spiel-KI steht aus (Freigabe nötig)
 - [x] 2 Spiel: Rest besser auffangen (verwandte Themen, Haltungen 17, 22, 23, 36) – Deploy der Edge Function und Seed stehen aus (Freigabe nötig)
 - [ ] 3 Löcher in vorhandenen Themen
-- [ ] 4 Neue Themen – Themen 47–77 in allen Programmen erfasst (31. 12. 2026); Folgen über das Thema hinaus offen (`/nebenwirkungen-erfassen`)
+- [ ] 4 Neue Themen – Themen 47–81 in allen Programmen erfasst (31. 12. 2026); Folgen über das Thema hinaus offen (`/nebenwirkungen-erfassen`)
 - [ ] 5 Neue Haltungen und Forderungen – Block 1 (Haltungen 38–52) und Block 2 (53–62, ohne 57) erledigt; Forderungen nachgetragen (28. 12. 2026)
 - [ ] 6 Nachmessen – Messliste und vier frische Proben; Ziel bei frischen Eingaben noch nicht erreicht
 
@@ -36,6 +36,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 | 28. 12. 2026 (Forderungen nachgetragen) | 286 von 311 (92 %) | 93 % | 92 % | 82 % | 98 % |
 | 28. 12. 2026 (Themen 71–73) | 290 von 311 (93 %) | 94 % | 94 % | 82 % | 98 % |
 | 31. 12. 2026 (Themen 74–77) | 292 von 311 (94 %) | 95 % | 95 % | 82 % | 98 % |
+| 31. 12. 2026 (Themen 78–81) | 293 von 311 (94 %) | 95 % | 96 % | 82 % | 98 % |
 
 **Frische Probe (28. 12. 2026):** 25 von 30 neu geschriebenen Eingaben mit Ergebnis (83 %, `docs/abdeckung/frisch-2026-12-28.json`). Die Messliste überschätzt die Abdeckung also vermutlich, weil der Katalog an ihr entlang gewachsen ist; 30 Eingaben sind aber wenig. Ohne Ergebnis: Kündigung nach der Elternzeit, kein Ausbildungsplatz, Versicherung zahlt nicht, Sprachhürden im Amt, Spritpreisdeckel.
 
@@ -47,11 +48,15 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 
 **Themenblock 4 (aus allen vier Proben):** Studium (Platz, Wohnheim, Prüfungen, Schulden) · Kita- und Schulwege, Schließungen, freie Schulen · Strafgebühren (vergessenes Ticket, Parkplatz) · Haustiere und Tierheime.
 
+Erledigt am 31. 12. 2026 als Themen 78–81 mit 381 Maßnahmen. Aus der Petitionsprobe haben damit drei weitere Anliegen ein Ergebnis (Schulbus gestrichen, freie Schule, Kindergarten schließt), zusammen 26 von 40. Das ist keine neue Messung, weil die Themen nach dieser Probe ausgesucht wurden. Weiter ohne Ergebnis: Vertragsstrafe auf dem Supermarktparkplatz (Ursache 8005 vorhanden, aber in keinem Programm eine Maßnahme) und geänderte Prüfungsordnung (kein Beleg). Ebenfalls ohne Maßnahme: vergessenes oder falsches Ticket (8001), feste Bußgelder bei wenig Einkommen (8003), Futterkosten (8102), Haustier in der Mietwohnung (8107). Unüberlegt angeschaffte Hunde und Katzen sind nicht erfasst (keine lesbare unabhängige Quelle).
+
+**Pause (Entscheidung der Betreiberin, 31. 12. 2026):** vorerst keine weiteren Themen und kein Test mit der Spiel-KI. Das Ziel ist bei unabhängigen Eingaben nicht erreicht.
+
 **Grenzen der Messung:** Eingaben, Häufigkeit (1–3) und Zuordnung stammen von der KI (`docs/abdeckung/eingaben.json`); der Katalog war ihr beim Schreiben in Umrissen schon bekannt. Ob die Spiel-KI jede Eingabe wirklich so zuordnet, zeigt erst die Stichprobe mit `ki:testset`.
 
-### Lückenliste (Stand 31. 12. 2026, 19 Eingaben der Messliste ohne Ergebnis)
+### Lückenliste (Stand 31. 12. 2026, 18 Eingaben der Messliste ohne Ergebnis)
 
-- **Ursache oder Thema fehlt:** Anmeldung von Solaranlagen (kein ausreichender Beleg) · volle Tierheime · Belastung durch Krisennachrichten
+- **Ursache oder Thema fehlt:** Anmeldung von Solaranlagen (kein ausreichender Beleg) · Belastung durch Krisennachrichten
 - **Ursache da, aber in keinem Programm eine Maßnahme:** Paketzustellung · Brieflaufzeiten · Tierarztkosten · abgelehnter Pflegegrad · Videoüberwachung · Balkonkraftwerk zur Miete · Baulärm; außerdem in den Themen 74–76: Versicherung zahlt nicht, Kreditablehnung nach Wirtschaftslage, hellhörige Wohnung, Kündigung im Kleinbetrieb, Klagefrist, Kündigungsschutz als Einstellungsbremse
 - **Fehlende Haltungen:** Grundeinkommen (zurückgestellt, nur ein Programm äußert sich) · Organspende (als Problem geschildert)
 - **Forderungen ohne gemeinsamen Lösungsweg**, in allen Programmen gesucht (28. 12. 2026): Wohnungskonzerne enteignen (nur ein Programm) · kostenloser Nahverkehr für alle (vier Vorschläge, unterschiedlich bewertet, daher einzeln) · Bahn in staatlicher Hand (einzelne, verschiedene Wege) · Verbot der Massentierhaltung (Bestandsobergrenze passt zu keiner erfassten Ursache) · Social Media ab 16 und Spritpreisdeckel (keine Forderung danach gefunden)

@@ -15,22 +15,22 @@ Lizenz: [CC BY 4.0](LICENSE) für Auswahl, Struktur, Ursachen, Bewertungen und B
 > npm run daten:bestand -- --json  # strukturierte JSON-Ausgabe
 > ```
 
-**Stand:** 22. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-12-22`, geprüft mit `npm run daten:bestand`).
+**Stand:** 31. 12. 2026 (jüngster Stand der Programmeinträge und Freigaben: `2026-12-31`, geprüft mit `npm run daten:bestand`).
 **Grundlage:** 7 Parteien (7 Bundesprogramme zur BTW 2025) und 3 Bundesländer (21 aktuelle Landesprogramme: BE, MV, ST zu den Landtagswahlen 2026).
 
 **Abdeckung und Prüfstatus sind getrennt:** *Erfasst* bedeutet, dass die Einträge im Repository vorliegen. *Fachlich geprüft* bzw. *öffentlich spielbar* sind Einträge erst nach unabhängiger Prüfung (`geprueft: true` bzw. `bewertung.anzahl >= 2` + Belegprüfung). In der geschlossenen Testphase und in der öffentlichen Beta (`einstellungen.ki_entwuerfe_oeffentlich`) sind zusätzlich gekennzeichnete **KI-Entwürfe** spielbar (mit deutlichem Hinweis am Ergebnis).
 
 | Bereich | Erfasst | Fachlich geprüft | Öffentlich spielbar | Testphase / Beta (KI-Entwurf) |
 | --- | ---: | ---: | ---: | ---: |
-| Themen (alle Bundesprogramme) | 45 (44 vollst.) | 0 | 0 | 44 |
-| Ursachen (Bund / Land) | 191 (117 / 74) | – | – | – |
-| Instrumente (Bund / Land) | 830 (414 / 416) | 0 | 0 | 830 |
-| Einzelmaßnahmen (Bund / Land) | 780 (532 / 248) | 0 | 0 | 780 |
-| Maßnahmen gesamt (Bund / Land) | 4.015 (1.596 / 2.419) | 0 | 0 | 4.015 |
-| – davon über Instrument gebündelt | 3.235 | – | – | – |
-| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 1.610 | – | – | – |
-| Haltungen (alle Parteien / ohne Positionen) | 37 (27 vollst., 10 ohne Pos.) | 2 | 2 | 25 |
-| Haltungspositionen (Bund) | 189 / 259 | 14 | 14 | 175 |
+| Themen (alle Bundesprogramme) | 81 (80 vollst.) | 0 | 0 | 80 |
+| Ursachen (Bund / Land) | 443 (289 / 154) | – | – | – |
+| Instrumente (Bund / Land) | 1.596 (764 / 832) | 0 | 0 | 1.596 |
+| Einzelmaßnahmen (Bund / Land) | 1.973 (1.293 / 680) | 0 | 0 | 1.973 |
+| Maßnahmen gesamt (Bund / Land) | 7.954 (3.291 / 4.663) | 0 | 0 | 7.954 |
+| – davon über Instrument gebündelt | 5.981 | – | – | – |
+| Prüfeinheiten (Instrumente + Einzelmaßnahmen) | 3.569 | – | – | – |
+| Haltungen (alle Parteien erfasst / ohne Pos.) | 62 (55 vollst., 7 ohne Pos.) | 2 | 2 | 53 |
+| Haltungspositionen (Bund) | 385 / 434 | 14 | 14 | 371 |
 
 Ein Thema zählt als vollständig, wenn alle aktuellen Programme der jeweiligen Ebene nach allen relevanten Ursachen durchsucht wurden. Die Abdeckung unten zählt auch teilweise durchsuchte Programme. Für „Steuern und Abgaben“ sind alle sieben Bundesprogramme erfasst. Die nachträglich ergänzte Ursache 4204 zur Besteuerung von Zinsen ist in allen sieben noch offen.
 
@@ -38,17 +38,17 @@ Ein Thema zählt als vollständig, wenn alle aktuellen Programme der jeweiligen 
 
 | Ebene | Erfasst / möglich | Mit Maßnahmen / keine | Geprüft | Öffentlich spielbar | Testphase / Beta (KI-Entwurf) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Bund (45 Themen × 7 Parteien) | 315 / 315 | 294 / 21 | 0 | 0 | 315 |
-| Länder gesamt (28 Themen mit Landesursachen) | 588 / 588 | 516 / 72 | 0 | 0 | 588 |
-| – Berlin (BE, Wahl 2026-09-20, 7 Programme) | 196 / 196 (28/28 Themen vollst.) | 177 / 19 | 0 | 0 | 196 |
-| – Mecklenburg-Vorpommern (MV, Wahl 2026-09-20, 7 Programme) | 196 / 196 (28/28 Themen vollst.) | 164 / 32 | 0 | 0 | 196 |
-| – Sachsen-Anhalt (ST, Wahl 2026-09-06, 7 Programme) | 196 / 196 (28/28 Themen vollst.) | 175 / 21 | 0 | 0 | 196 |
+| Bund (81 Themen × 7 Parteien) | 567 / 567 | 517 / 50 | 0 | 0 | 567 |
+| Länder gesamt (52 Themen mit Landesursachen) | 1.092 / 1.092 | 947 / 145 | 0 | 0 | 1.092 |
+| – Berlin (BE, Wahl 2026-09-20, 7 Programme) | 364 / 364 (52/52 Themen vollst.) | 336 / 28 | 0 | 0 | 364 |
+| – Mecklenburg-Vorpommern (MV, Wahl 2026-09-20, 7 Programme) | 364 / 364 (52/52 Themen vollst.) | 295 / 69 | 0 | 0 | 364 |
+| – Sachsen-Anhalt (ST, Wahl 2026-09-06, 7 Programme) | 364 / 364 (52/52 Themen vollst.) | 316 / 48 | 0 | 0 | 364 |
 
 **Freigaben, Symptomgruppen und Nebenwirkungen:**
-- **Themen-Freigabe (Phase A):** 3 durch Betreiberin, 28 KI-Freigabe, 14 Altbestand ohne Freigabe-Feld (vor 2. 10. 2026).
-- **Haltungen-Freigabe (Phase A):** 3 durch Betreiberin, 34 KI-Freigabe; insgesamt 92 Zielkonflikte. Öffentlich vollständig geprüft und spielbar sind bisher 2 Haltungen (`01-tempolimit`, `02-zuwanderung`; 14 Positionen).
-- **Symptomgruppen:** 23 gesamt (22 gegengelesen, 1 KI-Entwurf).
-- **Nebenwirkungen an Prüfeinheiten:** 323 erfasst (147 Instrumente, 176 Einzelmaßnahmen; alle 323 als KI-Entwurf).
+- **Themen-Freigabe (Phase A):** 3 durch Betreiberin, 77 KI-Freigabe, 1 Altbestand ohne Freigabe-Feld (vor 2. 10. 2026).
+- **Haltungen-Freigabe (Phase A):** 3 durch Betreiberin, 59 KI-Freigabe; insgesamt 177 Zielkonflikte. Öffentlich vollständig geprüft und spielbar sind bisher 2 Haltungen (`01-tempolimit`, `02-zuwanderung`; 14 Positionen).
+- **Symptomgruppen:** 38 gesamt (22 gegengelesen, 16 KI-Entwurf).
+- **Nebenwirkungen an Prüfeinheiten:** 545 erfasst (235 Instrumente, 310 Einzelmaßnahmen; alle 545 als KI-Entwurf).
 
 Die fiktiven Beispieldaten für „Mit Beispieldaten spielen“ und einen Teil der Tests liegen getrennt in [`beispiel/`](beispiel/) und werden nicht weiter gepflegt.
 
@@ -198,7 +198,7 @@ Bewusst nicht als eigenes Thema aufgenommen:
 
 Noch nicht aufgenommen. Jedes Thema wird einzeln mit `/thema-anlegen` geprüft (Umfragebeleg, Überschneidung, Wertfrage) und erst danach mit `/thema-erfassen` erfasst; ein Eintrag hier ist noch keine Entscheidung für die Aufnahme. Häufige Einträge aus „Thema vorschlagen“ (`themen_vorschlaege`) sind ein weiterer Hinweis.
 
-**Hinweis zum Stand:** Über die oben dokumentierten ersten 18 Themen hinaus wurde der Katalog bis Oktober 2026 schrittweise auf die im Abschnitt [Aktueller Bestand](#aktueller-bestand) ausgewiesenen 45 Themen erweitert (vollständige Liste in `daten/themen/` und `#/themen`). Aus dem untenstehenden Abgleich vom 1. 10. 2026 sind inzwischen fünf der sieben Kandidaten als eigene Themen angelegt (`21-armut-und-kinderarmut`, `24-abwanderung-aus-strukturschwachen-regionen`, `25-hass-und-anfeindungen-im-internet`, `29-einsamkeit-und-psychische-belastung`, `33-mediennutzung-von-kindern-und-jugendlichen`). Weiter offen als Kandidaten sind:
+**Hinweis zum Stand:** Über die oben dokumentierten ersten 18 Themen hinaus wurde der Katalog schrittweise auf den im Abschnitt [Aktueller Bestand](#aktueller-bestand) ausgewiesenen Bestand erweitert (vollständige Liste in `daten/themen/` und `#/themen`). Aus dem untenstehenden Abgleich vom 1. 10. 2026 sind inzwischen fünf der sieben Kandidaten als eigene Themen angelegt (`21-armut-und-kinderarmut`, `24-abwanderung-aus-strukturschwachen-regionen`, `25-hass-und-anfeindungen-im-internet`, `29-einsamkeit-und-psychische-belastung`, `33-mediennutzung-von-kindern-und-jugendlichen`). Weiter offen als Kandidaten sind:
 
 | Kandidat | Aus dem Komplex bzw. Anlass | Hinweis für `/thema-anlegen` |
 | --- | --- | --- |
