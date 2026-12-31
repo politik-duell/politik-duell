@@ -1,0 +1,81 @@
+{
+  "partei_id": 13,
+  "land": "BE",
+  "massnahmen": [
+    {
+      "beschreibung": "Verpflichtenden Hundeführerschein einführen.",
+      "ursachen_ids": [7606],
+      "zitat": "Für mehr Tierschutz und Sicherheit schaffen wir die ungerechte Rasseliste ab und führen einen verpflichtenden Hundeführerschein ein.",
+      "seite": 30
+    },
+    {
+      "beschreibung": "Rasseliste abschaffen.",
+      "ursachen_ids": [7606],
+      "zitat": "Für mehr Tierschutz und Sicherheit schaffen wir die ungerechte Rasseliste ab und führen einen verpflichtenden Hundeführerschein ein.",
+      "seite": 30
+    },
+    {
+      "beschreibung": "Mehr Kontaktbereichsbeamt*innen als lokale Ansprechpersonen der Polizei, Präsenz an Hotspots.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7604],
+      "zitat": "Wir Grüne wollen Ansätze des „Community Policing“ in die Fläche bringen, um das Vertrauen in die Sicherheitsbehörden zu erhöhen und das Sicherheitsgefühl zu stärken. Dazu zählen mehr Kontaktbereichsbeamt*innen als lokale Ansprechpersonen […]",
+      "seite": 225
+    },
+    {
+      "beschreibung": "Bezirkliche Ordnungsämter stärken, damit die Polizei die Gefahrenabwehr nicht regelmäßig auffangen muss.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7604, 7605],
+      "zitat": "Die bezirklichen Ordnungsämter wollen wir stärken, damit sie ihren Aufgaben im Bereich der Gefahrenabwehr endlich gerecht werden können und diese nicht regelmäßig von der Polizei aufgefangen werden müssen.",
+      "seite": 227
+    },
+    {
+      "beschreibung": "Ordnungsämter durch digitale Parkraumkontrolle mit Scan-Cars entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7605],
+      "zitat": "Mit digitaler Parkraumkontrolle durch Scan-Cars entlasten wir die Ordnungsämter und schaffen eine gerechtere Nutzung öffentlicher Flächen.",
+      "seite": 90
+    },
+    {
+      "beschreibung": "Strukturelle Benachteiligungen der Bezirke bei Personalgewinnung und Personalbindung abbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7605],
+      "zitat": "Strukturelle Benachteiligungen bei der Personalgewinnung und bei der Personalbindung in den Bezirken wollen wir abbauen.",
+      "seite": 247
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 7601,
+      "seiten": [45, 51, 69, 92],
+      "grund": "Wohnungskapitel (S. 45–57) ohne Schallschutz-Zusage; S. 51 nur Lagebeschreibung zu Baustandards; S. 69 Schallschutzfonds betrifft Clubs; S. 92 Fluglärm."
+    },
+    {
+      "ursache": 7602,
+      "seiten": [56, 71, 74, 75, 133],
+      "grund": "Keine Schlichtung oder Mediation unter Nachbarn. Schlichtungsstellen (S. 71) betreffen Energieschulden; Nachbarschaftsarbeit, Begegnungsorte und Flexibudgets (S. 56, 74–75) sind allgemeine Begegnung."
+    }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 4–5); Kapitel 1.5 Tierschutz (S. 29–32, Hunde auf S. 30); Kapitel 2.1 Wohnen (S. 45–57); Kapitel 2.4/2.5 (S. 69–76); Kapitel 3.1 Verkehr (S. 90–92); Kapitel 4.1 Fundstelle S. 133; Kapitel 6.1 Innere Sicherheit (S. 224–236); Kapitel 6.4–6.6 Verwaltung und Personal (S. 242–248); S. 21 (Hitze, Hundeauslaufplätze), S. 239 (Justizvollzug). Seiten 1–3, 6 ohne Text.
+
+Hundeführerschein und Rasseliste (7606): ein Satz auf S. 30, zwei Hebel, je eigene Maßnahme.
+
+Nicht erfasst:
+- S. 21: Hundeauslaufplätze im Hitzeschutz-Katalog, kein Bezug zu Gefahren durch Hunde oder Halter-Sachkunde.
+- S. 30: Herkunftsnachweis im Hunderegister, Bezug Welpenhandel, nicht Gefahr durch Hunde.
+- S. 69: Schallschutzfonds für Clubs (Clubs ausgeschlossen nach R1).
+- S. 71: Schlichtungsstellen bei Energieschulden, nicht unter Nachbarn (R2).
+- S. 74–75: Nachbarschaftsarbeit, Begegnungsorte, Flexibudgets, Ehrenamt (allgemeine Begegnung nach R2).
+- S. 92: Fluglärm und Nachtflug (R1 ausgeschlossen).
+- S. 232: Präsenz und Ansprechbarkeit der Polizei für Anwohnende, gleiche Richtung wie S. 225, dort zitiert.
+- S. 233: Reform der Gewerbeüberwachung, Aufgabenverteilung Land/Bezirk; keine Aussage zu Störungen oder Personal.
+- S. 239: Allgemeiner Vollzugsdienst im Justizvollzug, kein Ordnungsdienst.
+- S. 245: Springerpools (Flex:Units) für Bezirksämter, Bürgerämter (R4 ausgeschlossen).
+- S. 246: strategische Personalbedarfsplanung für die Gesamtverwaltung, nicht Ordnungsämter.
+
+Grenzfälle: S. 225 (Kontaktbereichsbeamte) und S. 90 (Scan-Cars) nicht eindeutig zu 7604 oder 7605 zugeordnet; S. 247 (Bezirke Personal) allgemein formuliert. Alle drei in ursachen_offen.
+
+Keine Bündel im Auftrag; jede Zusage einzeln erfasst.

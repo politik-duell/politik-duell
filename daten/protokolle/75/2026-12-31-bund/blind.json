@@ -1,0 +1,437 @@
+{
+  "pruefsumme": "fcd1d61bcecda84b200b777caf8a3165c6d3142b6a728a940401f1e64ca19cc8",
+  "thema": {
+    "id": 75,
+    "name": "Versicherung, Kredit und Konto",
+    "ziel": "Menschen bekommen Versicherung, Kredit und Konto zu fairen, verständlichen Bedingungen, erhalten zustehende Leistungen zügig und ihr Erspartes behält seinen Wert."
+  },
+  "ursachen": [
+    {
+      "id": 7501,
+      "beschreibung": "Versicherer bearbeiten Schäden verzögert oder zahlen strittig: 2025 betraf der Großteil der Beschwerden über sie bei der Finanzaufsicht die Schadenbearbeitung.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7502,
+      "beschreibung": "Warum eine Bonitätsbewertung so ausfällt, ist für viele schwer nachzuvollziehen (Erhebung 2018, Beschwerden 2024). Seit 2026 ist der neue Schufa-Score nachrechenbar.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7503,
+      "beschreibung": "Bei Privatkrediten stieg die Ablehnungsquote (3. Quartal 2026). Auf die Vergaberichtlinien wirkten schlechtere Kreditwürdigkeit der Haushalte und die Wirtschaftslage bremsend.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7504,
+      "beschreibung": "Beim Dispo fehlt Preiswettbewerb, weil das Konto kaum nach dem Zins gewählt wird (Studie 2012). Auch Kredite vergleichen viele nicht und zahlen mehr als nötig (BaFin 2026).",
+      "ebene": "bund"
+    },
+    {
+      "id": 7505,
+      "beschreibung": "Beratung lebt oft vom Verkauf: In einer Studie brachten beratene Depots netto weniger; bei Sparversicherungen lagen die Effektivkosten in Einzelfällen über vier Prozent.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7506,
+      "beschreibung": "Grundwissen zu Zins, Inflation und Risikostreuung fehlt vielen: 2023 beantworteten nur 66 % der Befragten alle drei Testfragen richtig.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7507,
+      "beschreibung": "Die ärmere Hälfte der Haushalte hält ihr Geld meist in Einlagen und Versicherungen; im zweiten Quartal 2026 lag ihre Rendite nach Inflation bei rund −0,7 %.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        7501
+      ],
+      "text": "Zu 1: Dauer, Ablehnung, Kürzung und Durchsetzung von Versicherungsleistungen. Nicht: Beitragserhöhungen, fehlende Hochwasserdeckung (Thema Unwetter), untergeschobene Verträge, Krankenkassenleistungen, allgemeine Anwalts- und Gerichtskosten. Verständlichere Bedingungen ohne Bezug zur Regulierung: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        7502
+      ],
+      "text": "Zu 2: Offenlegung, Erklärung und Grenzen von Scoring und automatisierter Kreditentscheidung. Berichtigung oder Löschung gespeicherter Daten ohne Bezug zur Nachvollziehbarkeit sowie allgemeine Auskunfteireform: nur als ursachen_offen. Nicht: Daten bei Internetdiensten, KI allgemein."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        7503
+      ],
+      "text": "Zu 3: Zugang zu Privatkrediten, Vergaberegeln und Kreditwürdigkeit von Haushalten, auch strengere Prüfung. Nicht: Kredite für Betriebe, Baufinanzierung und Eigenkapital, Schuldnerberatung und Wege in Schulden. Allgemeine Konjunkturpolitik ohne Bezug zu Krediten: nicht zuordnen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        7504
+      ],
+      "text": "Zu 4: Höhe und Deckel von Dispo- und Kreditzinsen, Zinsvergleich, Kontowechsel. Kontoentgelte und Basiskonto-Kosten ohne Zinsbezug: nur als ursachen_offen. Nicht: Filialen, Geldautomaten, Bargeld, schwer kündbare Abos, Leitzins- und Währungspolitik."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        7505
+      ],
+      "text": "Zu 5: Provisionen, Honorarberatung, Beratungspflichten, Kostendeckel und Kostenausweis bei Anlage- und Versicherungsprodukten, Aufsicht über den Vertrieb. Nicht: Online-Betrug, Haustür- oder Telefonverträge. Staatliches Standardprodukt nur bei Bezug auf Kosten oder Beratung; reine Altersvorsorge gehört zum Rententhema."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        7506
+      ],
+      "text": "Zu 6: Finanzbildung in Schule und Erwachsenenbildung, Informationsangebote zum Umgang mit Geld. Nicht: Beratungspflichten beim Verkauf (5), Schuldnerberatung (Schuldenthema), Medien- oder Digitalbildung ohne Geldbezug."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        7507
+      ],
+      "text": "Zu 7: Sparzinsen, Anreize für Anlage und Vermögensaufbau kleiner Vermögen, Sparerfreibetrag bei ausdrücklichem Sparbezug. Nicht: allgemeine Preisdämpfung (Preise und Löhne), Steuern auf Zinsen nach Inflation (Steuern), Rentensystem. Vermögenswirksame Leistungen und Frühstartrente ohne Sparbezug: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Unabhängige Verbraucherbildung und einfache Schuldnerberatung für alle zugänglich machen.",
+      "zitat": "Dazu zählen auch Schutz vor unseriösen und diskriminierenden Geschäftspraktiken sowie Hilfe bei Überschuldung, etwa über eine für alle zugängliche, einfache Schuldnerberatung und eine unabhängige Verbraucherbildung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7506
+      ],
+      "pruefsumme": "ed1112b17eace999"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Honorar- und Provisionsberatung sollen nebeneinander bestehen bleiben.",
+      "zitat": "Die Honorar- und Provisionsberatung erhalten wir nebeneinander.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7505
+      ],
+      "pruefsumme": "f3da425d64b2b6ee"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Honorar- und Provisionsberatung für Kleinanleger erhalten",
+      "zitat": "Wir setzen uns für attraktive Anlagebedingungen für Kleinanleger ein. Auch das Nebeneinander von Honorar- und Provisionsberatung wollen wir deshalb bewahren.",
+      "ursachen_ids": [
+        7505
+      ],
+      "pruefsumme": "0dc99e4b5b6c2058"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Recht auf ein kostenfreies Basiskonto",
+      "zitat": "Jede*r hat ein Recht auf ein kostenfreies Basiskonto.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7504
+      ],
+      "pruefsumme": "06443f4f15edee04"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Finanzaufsicht der BaFin ausweiten: Geld- und Vermögensanlagen sowie Kreditgeschäfte erfassen und regelmäßig prüfen",
+      "zitat": "Finanzaufsicht reformieren, finanziellen Verbraucherschutz stärken: Alle Geld- und Vermögensanlagen sowie Kreditgeschäfte sollen von der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) erfasst und regelmäßig geprüft werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7505
+      ],
+      "pruefsumme": "535d5eae844c1a48"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "BaFin beim Verbraucherschutz stärken und beim Schutz von Kleinanlegern in die Pflicht nehmen.",
+      "zitat": "Im Zentrum steht der Schutz von Kleinanleger*innen. In der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) wollen wir die Ausrichtung auf Nachhaltigkeit und den Verbraucherschutz stärken und sie auch beim Schutz vor Greenwashing von Finanzprodukten in die Pflicht nehmen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7505
+      ],
+      "pruefsumme": "d6da41d8d0bd1969"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Finanzbildung in der Schule: praxisorientierte Kenntnisse zu Sozialversicherungen, Wirtschaft und Geldanlage.",
+      "zitat": "Diese Ziele wollen wir verwirklichen durch: […] Vermittlung praxisorientierter Kenntnisse in den Bereichen Sozialversicherungen, Wirtschaft und Geldanlage bereits in der Schule,",
+      "ursachen_ids": [
+        7506
+      ],
+      "pruefsumme": "62dc265319affeb1"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Staatliche Förderung privater Altersvorsorge nur für Produkte mit transparenten, gedeckelten Kosten, konzentriert auf kleine und mittlere Einkommen",
+      "zitat": "Staatliche Förderung für private Altersvorsorge wollen wir nur für solche neuen Altersvorsorgeprodukte zulassen, deren Kosten transparent und gedeckelt sind. Die staatliche Förderung soll […] auf kleine und mittlere Einkommensbezieher konzentriert werden, die sich sonst gar keine oder nur eine geringe private Altersvorsorge leisten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7505,
+        7507
+      ],
+      "pruefsumme": "77ebabdf6d668766"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Produktinformationsblätter für Finanzprodukte kundenorientierter und transparenter gestalten.",
+      "zitat": "Verbraucher besser informieren. Produktinformationsblätter müssen kundenorientierter und transparenter werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7505
+      ],
+      "pruefsumme": "719900cd42070d03"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Bonitätsauskünfte bei Verbraucherverträgen ohne Kreditbezug untersagen; gespeicherte Daten nach einem Jahr löschen.",
+      "zitat": "Das Einholen von Bonitätsauskünften bei Verbraucherverträgen, die nichts mit Krediten zu tun haben, sollte untersagt werden. Gespeicherte Daten müssen nach spätestens einem Jahr gelöscht werden.",
+      "ursachen_ids": [
+        7502
+      ],
+      "pruefsumme": "abaae8c58416a2bf"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Junior-Spardepot: für jedes neugeborene Kind bis zum 18. Geburtstag 100 Euro monatlich aus Steuermitteln in einen ETF- oder Aktienfonds-Sparplan.",
+      "zitat": "Für jedes neugeborene Kind mit deutscher Staatsangehörigkeit und dauerhaftem Aufenthalt in Deutschland wird ein individuelles Altersvorsorge-Depot eingerichtet. Bis zum vollendeten 18. Lebensjahr sollen monatlich 100 Euro aus Steuermitteln in einen ETF-Sparplan oder Aktienfonds-Sparplan eingezahlt werden.",
+      "ursachen_ids": [
+        7507
+      ],
+      "pruefsumme": "c55f5dcd202c4f0d"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "Private und betriebliche Altersvorsorge mit Aktien, ETFs und Fonds systematisch steuerlich fördern.",
+      "zitat": "[Partei] setzt sich dafür ein, dass die individuelle private wie auch betriebliche Altersvorsorge bspw. mit Aktien, ETFs und herkömmlichen Fonds endlich systematisch steuerlich gefördert wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7507
+      ],
+      "pruefsumme": "9ad3ee7057a5e22a"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Staatliche Einzahlungen in ein privates, kapitalgedecktes Altersvorsorgedepot für Kinder; Erträge bis zur Rente steuerfrei.",
+      "zitat": "Deshalb werden wir für jedes Kind vom 6. bis zum 18. Lebensjahr pro Monat 10 Euro in ein individuelles, kapitalgedecktes und privatwirtschaftlich organisiertes Altersvorsorgedepot einzahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7507
+      ],
+      "pruefsumme": "ca323dd7955f0b25"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Sparerpauschbetrag auf 6.672 Euro erhöhen und an die Geringfügigkeitsgrenze koppeln.",
+      "zitat": "[Partei] will den Sparerpauschbetrag auf 6.672 Euro erhöhen und an die Geringfügigkeitsgrenze koppeln, um den Menschen in Deutschland, vor allem dem Mittelstand, die Möglichkeit zu geben, ihr Vermögen sicher und steueroptimiert aufzubauen.",
+      "ursachen_ids": [
+        7507
+      ],
+      "pruefsumme": "c70fdfe66fdf85a8"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Kreditvergabe für altersgerechte Sanierungen und Umbauten unterstützen",
+      "zitat": "Die Kreditvergabe für altersgerechte Sanierungen und Umbauten unterstützen wir",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7503
+      ],
+      "pruefsumme": "0cc5ea75970b4e0c"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Nationale Finanzbildungsstrategie mit Pflichtfach an allgemeinbildenden Schulen",
+      "zitat": "Wir wollen eine nationale Finanzbildungsstrategie, um die finanzielle Bildung in der Breite der Gesellschaft zu verbessern, beispielsweise durch ein bundesweites Pflichtfach an allgemeinbildenden Schulen.",
+      "ursachen_ids": [
+        7506
+      ],
+      "pruefsumme": "071f3aee741e1c4c"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "bund",
+      "beschreibung": "Steuerfreies Aufstiegsvermögen: nicht genutzte Sparer-Freibeträge übertragen, Freibetrag erhöhen und dynamisieren",
+      "zitat": "Deshalb fordern wir die Einführung eines steuerfreien Aufstiegsvermögens, indem die Sparer nicht ausgeschöpfte Sparer-Freibeträge auf die nachfolgenden Jahre übertragen können, der Freibetrag einmalig deutlich erhöht und zudem dynamisiert wird.",
+      "ursachen_ids": [
+        7507
+      ],
+      "pruefsumme": "8a43d80dba30c817"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "bund",
+      "beschreibung": "Beratung beim finanziellen Verbraucherschutz mit hohen Standards und fairer, unabhängiger Finanzberatung.",
+      "zitat": "Deshalb bedarf es beim finanziellen Verbraucherschutz besonders hoher Standards und einer fairen und unabhängigen Finanzberatung.",
+      "ursachen_ids": [
+        7505
+      ],
+      "pruefsumme": "27e5ba6083daa244"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "bund",
+      "beschreibung": "Steuerlichen Freibetrag für Mitarbeiterkapitalbeteiligungen erhöhen und Besteuerung auf den Zeitpunkt der Veräußerung verlegen.",
+      "zitat": "Wir erhöhen den einkommensteuerrechtlichen Freibetrag für Mitarbeiterkapitalbeteiligungen deutlich und sorgen dafür, dass Beteiligungen grundsätzlich erst zum Zeitpunkt der Veräußerung besteuert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7507
+      ],
+      "pruefsumme": "5540740f2a394d07"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "bund",
+      "beschreibung": "Keine europäische Einlagensicherung (EDIS) und keine Unterstützung des europäischen Abwicklungsfonds für nationale Einlagensicherungssysteme",
+      "zitat": "Wir lehnen eine etwaige Unterstützung des europäischen Abwicklungsfonds für die nationalen Einlagensicherungssysteme nachdrücklich ab. Als [Partei] sehen wir die Einführung einer Europäischen Einlagensicherung (EDIS) kritisch.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7507
+      ],
+      "pruefsumme": "5b494ebc9236f45b"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "bund",
+      "beschreibung": "Zinsobergrenze für Dispo- und Überziehungskredite",
+      "zitat": "Wir fordern außerdem einen Deckel für Dispozinsen: Der Zinssatz für Dispositions- und Überziehungskredite darf maximal 5 Prozentpunkte über dem Leitzinssatz der EZB liegen.",
+      "ursachen_ids": [
+        7504
+      ],
+      "pruefsumme": "8791894cce6045d7"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "bund",
+      "beschreibung": "Arbeitnehmersparzulage und Wohnungsbauprämie zu einer Vermögensbildungsprämie mit höherer Förderung für Geringverdiener zusammenführen.",
+      "zitat": "Geringverdiener beim Vermögensaufbau stärker unterstützen. Wir führen eine Vermögensbildungsprämie ein, in der wir die Arbeitnehmersparzulage und die Wohnungsbauprämie verschmelzen. Wir erhöhen den Förderbetrag deutlich und vereinheitlichen die Einkommensgrenzen.",
+      "ursachen_ids": [
+        7507
+      ],
+      "pruefsumme": "6fb022e2789271e7"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "bund",
+      "beschreibung": "Zuschuss zum Fondssparen bei vermögenswirksamen Leistungen und Sparerpauschbetrag spürbar anheben.",
+      "zitat": "Wir wollen an unsere Erfolge in der letzten Regierung wie die Erweiterung der Förderung von vermögenswirksamen Leistungen anknüpfen, indem wir zum Beispiel den Zuschuss zum Fondssparen bei den vermögenswirksamen Leistungen und den Sparerpauschbetrag spürbar anheben.",
+      "ursachen_ids": [
+        7507
+      ],
+      "pruefsumme": "4a7681f07c8ad96a"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Einlagensicherung: Haftung deutscher Banken auf die nationale Ebene begrenzen, Sparkassen und Genossenschaftsbanken eigene Verbundlösungen erhalten.",
+      "zitat": "[Partei] verlangt, dass deutsche Banken Haftungen auf die nationale Ebene begrenzen und auch weiterhin eigene bankengruppenspezifische Instituts-, Haftungs- und Einlagensicherungs-Verbundlösungen unterhalten können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7507
+      ],
+      "pruefsumme": "82c96b50487aeba8"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "bund",
+      "beschreibung": "Gesetzliche Deckelung des effektiven Jahreszinses für Verbraucher, etwa bei Kreditkarten; keine neuen Verbrauchergebühren.",
+      "zitat": "Die hohen Kosten des Zahlungsverkehrs für deutsche Unternehmen und Verbraucher*innen, etwa bei der Nutzung von Kreditkarten, wollen wir senken – mithilfe innovativer Wettbewerber, des Wettbewerbsrechts und gesetzlicher Maßnahmen gegen Wucher wie einer Deckelung des effektiven Jahreszinses für Verbraucher*innen.",
+      "ursachen_ids": [
+        7504
+      ],
+      "pruefsumme": "586176752a183e58"
+    },
+    {
+      "kennung": "M26",
+      "ebene": "bund",
+      "beschreibung": "Langzeitverträge besser vergleichbar machen, etwa durch ausgewiesene monatliche Durchschnittspreise",
+      "zitat": "Dies wollen wir ermöglichen, indem wir uns insbesondere zur besseren Vergleichbarkeit bei Langzeitverträgen für die Ausweisung monatlicher Durchschnittspreise aussprechen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7501
+      ],
+      "pruefsumme": "45e3b6fb2a28e4e6"
+    },
+    {
+      "kennung": "M27",
+      "ebene": "bund",
+      "beschreibung": "Freibetrag für Erträge aus vermögenswirksamen Leistungen und längere Haltefrist, um langfristiges Sparen anzureizen.",
+      "zitat": "Attraktivere vermögenswirksame Leistungen. Wir wollen einen Freibetrag für Erträge aus vermögenswirksamen Leistungen einführen, um sie für Arbeitnehmerinnen und Arbeitnehmer attraktiver zu machen. Um Anreize für langfristiges Sparen zu setzen, werden wir die Haltefrist auf zehn Jahre verlängern.",
+      "ursachen_ids": [
+        7507
+      ],
+      "pruefsumme": "0f6e0a83cd47f3e2"
+    },
+    {
+      "kennung": "M28",
+      "ebene": "bund",
+      "beschreibung": "Unabhängige Finanzberatung durch Verbraucherzentralen stärken",
+      "zitat": "Wir wollen unabhängige Finanzberatungen durch Verbraucherzentralen stärken.",
+      "ursachen_ids": [
+        7505
+      ],
+      "pruefsumme": "b36fd26959378ad1"
+    },
+    {
+      "kennung": "M29",
+      "ebene": "bund",
+      "beschreibung": "Banken auf einfachere und sichere Sparinstrumente verpflichten",
+      "zitat": "Wir werden Banken auf ein Geschäftsmodell verpflichten, das den Bedürfnissen der Gesellschaft und der Realwirtschaft entspricht: […] einfachere und sichere Sparinstrumente",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7507
+      ],
+      "pruefsumme": "1e71f3c10fa9009a"
+    },
+    {
+      "kennung": "M30",
+      "ebene": "bund",
+      "beschreibung": "Schufa durch eine unabhängige öffentliche Einrichtung ersetzen",
+      "zitat": "Die Schufa soll durch eine unabhängige öffentliche Einrichtung ersetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7502
+      ],
+      "pruefsumme": "5fdcb06877f5b90e"
+    },
+    {
+      "kennung": "M31",
+      "ebene": "bund",
+      "beschreibung": "Vorab-Zulassung von Finanzprodukten durch einen Finanz-TÜV, bevor sie in Umlauf gebracht werden",
+      "zitat": "In Zukunft sollen Finanzinstrumente eine ausdrückliche Zulassung durch einen Finanz-TÜV erhalten, bevor sie in Umlauf gebracht werden dürfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7505
+      ],
+      "pruefsumme": "bf0d00df8913b7e0"
+    },
+    {
+      "kennung": "M32",
+      "ebene": "bund",
+      "beschreibung": "Verbot des Verkaufs von Finanz- und Versicherungsprodukten auf Provisionsbasis",
+      "zitat": "Finanz- und Versicherungsprodukte dürfen nicht auf Provision verkauft werden.",
+      "ursachen_ids": [
+        7505
+      ],
+      "pruefsumme": "0c408d77ae77a03d"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Arbeitslosengeld stärken: Qualifizierungszeiten während der Arbeitslosigkeit nicht mehr auf die Bezugsdauer anrechnen", "ursachen_ids": [7406], "zitat": "Die Versicherungsleistung des Arbeitslosengelds muss wieder gestärkt werden. […] Deshalb werden wir Zeiten einer Qualifizierung während der Arbeitslosigkeit nicht mehr auf die Bezugsdauer des Arbeitslosengelds anrechnen, sodass sich der Anspruch auf Unterstützung durch die Arbeitslosenversicherung entsprechend verlängert.", "seite": 12 },
+    { "beschreibung": "Sicherheit in der Veränderung: Unterstützung bei beruflicher Weiterbildung oder Neuorientierung garantieren", "ursachen_ids": [], "ursachen_offen": [7406], "zitat": "Wir werden dafür sorgen, dass es Sicherheit in der Veränderung gibt, und garantieren Unterstützung, wenn berufliche Weiterbildung oder Neuorientierung nötig oder gewollt ist.", "seite": 13 },
+    { "beschreibung": "Betriebliches Eingliederungsmanagement stärken und verbindlicher machen, Reha und Prävention ausbauen", "ursachen_ids": [7402], "zitat": "Arbeit darf nicht krank machen. […] das betriebliche Eingliederungsmanagement (BEM) stärken und verbindlicher machen sowie Reha und Prävention ausbauen und Zugänge vereinfachen und verbessern.", "seite": 13 },
+    { "beschreibung": "Betriebsverfassungsgesetz reformieren: Mitbestimmung der Betriebsräte bei Personalplanung, KI, Gesundheitsschutz und Weiterbildung ausbauen", "ursachen_ids": [7404], "zitat": "Wir reformieren das Betriebsverfassungsgesetz und werden die Mitbestimmung der Betriebsräte bei strategischer Personalplanung und -bemessung, bei der Einführung von Künstlicher Intelligenz sowie bei Gesundheitsschutz und Weiterbildung im Betrieb zu echten Mitbestimmungsrechten mit Einigungserfordernis ausbauen.", "seite": 13 },
+    { "beschreibung": "Mitbestimmung im Aufsichtsrat sichern: Schlupflöcher zur Umgehung schließen, Mindestkatalog zustimmungsbedürftiger Geschäfte", "ursachen_ids": [], "ursachen_offen": [7404], "zitat": "Schlupflöcher zur Umgehung der Mitbestimmung im Aufsichtsrat werden wir schließen, wie zum Beispiel bei der Aushebelung der Mitbestimmung durch europäisches Gesellschaftsrecht.", "seite": 13 },
+    { "beschreibung": "Allgemeinverbindlicherklärung von Tarifverträgen erleichtern und ein Verbandsklagerecht für Gewerkschaften einführen", "ursachen_ids": [], "ursachen_offen": [7405], "zitat": "Wir werden die Allgemeinverbindlicherklärung von Tarifverträgen erleichtern und ein Verbandsklagerecht für Gewerkschaften einführen.", "seite": 23 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7401, "seiten": [12, 13, 14, 23], "grund": "Kein Schutz oder keine Ausnahme für Kleinbetriebe und Wartezeit im Programm. Arbeitskapitel S. 12–14 und 23 gelesen, Stichwortsuche im Gesamttext ohne Treffer." },
+    { "ursache": 7403, "seiten": [13, 26], "grund": "Kein Kündigungs- oder Befristungsschutz für Eltern oder Schwangere. Familienstartzeit (S. 26) regelt Freistellung und Lohnfortzahlung; Elterngeld-Passage ausgeschlossen (R3)." },
+    { "ursache": 7407, "seiten": [12, 13, 14], "grund": "Keine Klagefrist, Verfahrens-, Beratungs- oder Beweislastregel bei Kündigungsklagen. Arbeitskapitel gelesen, Stichwortsuche ohne Treffer." },
+    { "ursache": 7408, "seiten": [13, 14], "grund": "Keine Lockerung oder Verteidigung des Kündigungsschutzes und keine Abfindungsregel. Befristungsregeln (S. 13) gehören zu 4902." }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Kapitel 1–9 (S. 4–27), S. 35–48, S. 56–66, S. 68 (Beschlussdatum). Nur per Stichwort gesichtet: S. 28–34, 49–55 (Gesundheit, Pflege, Klima, Mobilität, Kultur, Kommunen). Stichwortsuche im Gesamttext für Kündigung, Kleinbetrieb, Elternzeit, Schwangerschaft, Klage, Zoll, Schwarzarbeit: keine einschlägigen Treffer.
+Maßnahme 1 (S. 12): Arbeitslosengeld-Bezugsdauer für Qualifizierung – R6 Dauer. Richtung „Absicherung ausbauen“.
+Maßnahme 2 (S. 13): Weiterbildungsgarantie der Arbeitsagentur, kein Arbeitslosengeld. Grenzfall, nur ursachen_offen.
+Maßnahme 3 (S. 13): BEM – Wiedereingliederung (R2). Die Gefährdungsbeurteilung im selben Satz ist Arbeitsschutz (65) und nicht zitiert.
+Maßnahme 4 (S. 13): Betriebsverfassung – Geltung der Mitbestimmung ausweiten (R4).
+Maßnahme 5 (S. 13): Aufsichtsrat-Mitbestimmung. Grenzfall, R4 schließt Sitze im Aufsichtsrat aus; nur ursachen_offen.
+Maßnahme 6 (S. 23): Verbandsklage und Allgemeinverbindlichkeit – Grenzfall zu 7405, nur ursachen_offen.
+Nicht erfasst: S. 12 Transfergesellschaften und Job-to-Job-Drehscheiben (Vermittlung allein nicht, R6). S. 12 Kurzarbeit (kein Arbeitslosengeld). S. 13 sachgrundlose Befristung (4902). S. 13 Entgeltfortzahlung (Krankheitslohn, R2) und psychische Belastungen (Arbeitsschutz, 65). S. 14 Jobcenter und Bürgergeld (Grundsicherung ohne Jobverlustbezug; Ursache 21 nicht Teil dieses Auftrags). S. 23 Mindestlohn 15 Euro (11), Tarifbindung und Tariftreue (507). S. 26 Elterngeld und Partnerschaftsmonate (R3 schließt aus).
+Richtungen ohne Maßnahme: 7401, 7403, 7407, 7408 (siehe nicht_erfasst).
+Stand: Beschlussfassung 11. Januar 2025 (S. 68), stimmt mit dem Auftrag überein.

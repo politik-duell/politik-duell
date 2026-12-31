@@ -1,0 +1,828 @@
+{
+  "id": 76,
+  "name": "Lärm, Streit und Hunde nebenan",
+  "beschreibung": "Nachbarn oder Baustellen sind laut, Ärger schaukelt sich hoch, Hunde machen Sorgen, und Abhilfe ist schwer zu bekommen.",
+  "ziel": "Menschen leben zu Hause und im Wohnumfeld ungestört und ohne Gefahr, und Ärger mit Nachbarn wird geklärt, bevor er sich verhärtet.",
+  "schlagwoerter": ["nachbarn", "nachbarschaft", "ruhestoerung", "laerm", "laute nachbarn", "baulaerm", "nachbarschaftsstreit", "gartenzaun", "hunde", "hundebiss", "hundekot", "ordnungsamt"],
+  "ursachen": [
+    {
+      "id": 7601,
+      "beschreibung": "Der vorgeschriebene Mindestschallschutz schließt Belästigungen durch Geräusche aus Nachbarwohnungen nicht aus, auch wenn er eingehalten wird.",
+      "alltag": "Unser Haus ist so hellhörig, dass mich Geräusche aus den Nachbarwohnungen ständig stören",
+      "gilt_fuer": "Geräusche, die durch Wände und Decken oder aus der Haustechnik dringen",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/laerm/nachbarschaftslaerm-laerm-von-anlagen/baulicher-schallschutz",
+      "ebene": "land",
+      "schlagwoerter": ["hellhoerig", "schallschutz", "trittschall", "duenne waende", "nachbarn hoeren"]
+    },
+    {
+      "id": 7602,
+      "beschreibung": "Ärger über Nachbarlärm hängt mit dem Verhältnis zueinander zusammen: Wo es schlechter ist, wird der Lärm eher als Belästigung empfunden.",
+      "alltag": "Mit den Nachbarn verstehe ich mich schlecht, es gibt Streit, und schon ihr Lärm ärgert mich sehr",
+      "quelle_url": "https://www.mdpi.com/1660-4601/18/15/8098",
+      "ebene": "land",
+      "schlagwoerter": ["streit mit nachbarn", "nachbarschaftsstreit", "gartenzaun", "hecke", "grundstuecksgrenze", "schiedsamt", "hausfrieden"]
+    },
+    {
+      "id": 7603,
+      "beschreibung": "Baustellen gehören zu den besonders lästigen Lärmquellen: Baumaschinen laufen im Freien und häufig in unmittelbarer Nähe zu Wohnungen.",
+      "alltag": "Auf der Baustelle nebenan laufen Maschinen direkt vor meiner Wohnung, und der Lärm belastet mich sehr",
+      "gilt_fuer": "Gewerbliche Baustellen, nicht das Heimwerken der Nachbarn",
+      "quelle_url": "https://www.umweltbundesamt.de/themen/laerm/nachbarschaftslaerm-laerm-von-anlagen/baulaerm",
+      "ebene": "bund",
+      "schlagwoerter": ["baulaerm", "baustelle", "baumaschinen", "presslufthammer"]
+    },
+    {
+      "id": 7604,
+      "beschreibung": "Das Ordnungsamt ist nicht rund um die Uhr erreichbar: Nachts und am Wochenende springt die Polizei bei Ruhestörungen nur im Eilfall ein.",
+      "alltag": "Wenn es nachts oder am Wochenende Ärger gibt, ist beim Ordnungsamt niemand da, und die Polizei hilft nur im Eilfall",
+      "gilt_fuer": "Störungen außerhalb der Dienstzeiten des Ordnungsamts",
+      "quelle_url": "https://polizei.brandenburg.de/seite/ich-moechte-eine-ruhestoerung-melden/60293",
+      "ebene": "land",
+      "schlagwoerter": ["ordnungsamt nachts", "wochenende", "ruhestoerung", "niemand zustaendig"]
+    },
+    {
+      "id": 7605,
+      "beschreibung": "Stellen in Ordnungsämtern bleiben unbesetzt: In Berlin waren 2025 von rund 2.483 Vollzeitstellen der bezirklichen Ämter rund 686 nicht besetzt.",
+      "alltag": "Beim Ordnungsamt sind Stellen unbesetzt, und bei Ärger vor Ort fehlen dort die Leute",
+      "quelle_url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-23804.pdf",
+      "ebene": "land",
+      "schlagwoerter": ["ordnungsamt kommt nicht", "personalmangel", "unterbesetzt", "keine kontrollen"]
+    },
+    {
+      "id": 7606,
+      "beschreibung": "Gefahren durch Hunde werden nicht immer früh erkannt und beherrscht; dabei kommt es unter anderem auf die Sachkunde der Halter an (Studie 2020).",
+      "alltag": "Hunde in der Nachbarschaft machen mir Angst, weil Gefahren nicht früh erkannt und beherrscht werden, auch von Haltern",
+      "gilt_fuer": "Gefährliche Situationen und Bisse, nicht Hundekot oder Bellen",
+      "quelle_url": "https://vetline.de/der-umgang-mit-gefaehrlichen-hunden-eine-herausforderung-fuer-den-tierschutz",
+      "ebene": "land",
+      "schlagwoerter": ["hundebiss", "bissiger hund", "kampfhund", "unangeleinte hunde", "leinenpflicht"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-29",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 15102,
+      "name": "Schiedspersonen und Mediation bei Streit unter Nachbarn stärken (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Eine niederländische Auswertung von 261 Nachbarkonflikten zeigt, dass schon das Erstgespräch zu besseren Ergebnissen beitrug. Dagegen: Viele Fälle erreichen nie eine Sitzung, weil beide Seiten mitmachen müssen; Vergleichsstudien fehlen weitgehend.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://emerald.com/insight/content/doi/10.1108/10444061211267290/full/html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15103,
+      "name": "Ordnungsämter personell aufstocken (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine englische Evaluation sieht bei gelungenen Ordnungsstreifen weniger Störungen im Viertel. Dagegen: Das gilt nicht für alle Projekte, und neue Stellen helfen nur, wenn sie trotz Personalmangels besetzt werden.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://api.parliament.uk/historic-hansard/written-statements/2004/apr/20/neighbourhood-wardens-scheme",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15104,
+      "name": "Ordnungsämter möglichst rund um die Uhr einsetzen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Schließt die Lücke nachts und am Wochenende, in der Ruhestörungen auftreten. Dagegen: Cambridge ersetzte Bereitschaft außerhalb der Dienstzeit durch geplante Einsätze und wertete das als wirksamer; Nachtdienst braucht viel zusätzliches Personal.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://democracy.cambridge.gov.uk/ieDecisionDetails.aspx?Id=5329",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15105,
+      "name": "Ordnungsämter durch Scan-Fahrzeuge bei der Parkraumkontrolle entlasten (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Ein Pilotversuch in Baden-Württemberg meldet rund sechsfach effizientere Kontrollen, das kann Personal freisetzen. Dagegen: Ob es bei Ruhestörungen ankommt, ist offen; Datenschutz und Rechtsgrundlage sind zu klären.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/erfolgreicher-testlauf-fuer-digitale-parkraumkontrolle",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15106,
+      "name": "Verpflichtender Sachkundenachweis (Hundeführerschein) für Hundehaltende (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Setzt direkt bei der Sachkunde an; Fachleute sehen Halterfehler als Hauptgrund für Bisse. Dagegen: Die Schweiz schaffte Pflichtkurse ab, weil Vorfälle laut Regierungsbericht nicht zurückgingen und rund 20 % nicht teilnahmen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.swissinfo.ch/eng/society/pet-ownership_no-more-obligatory-courses-for-dog-owners/42459536",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15107,
+      "name": "Rasseliste durch verhaltensbezogene Einstufung und Sachkunde der Halter ersetzen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Eine dänische Studie findet kaum Wirkung von Rasseregeln und empfiehlt Regeln unabhängig von der Rasse. Dagegen: Schweizer Pflichtkurse senkten die Vorfälle nicht, und eine Einstufung nach Verhalten greift oft erst nach einer Auffälligkeit.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/a/plo/pone00/0208393.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15108,
+      "name": "Rasseliste für Hunde ohne Ersatzregelung abschaffen (Land)",
+      "wirksamkeit": 0,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Laut einer dänischen Zeitreihenstudie senken Rasseregeln die Zahl der Bissverletzungen kaum, ein Sicherheitsverlust ist daher wenig wahrscheinlich. Dagegen: Die Streichung allein erkennt oder verhindert keine Gefahr.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/a/plo/pone00/0208393.html",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [7601, 7602, 7603, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 73) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 3,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15109,
+          "instrument": 15103,
+          "beschreibung": "Ordnungsämter personell aufstocken, besser ausstatten und regelmäßig im Einsatz trainieren.",
+          "ursachen_ids": [7605],
+          "zitat": "Wir setzen uns für eine umfassende Stärkung der Ordnungsämter ein. Dazu gehören eine deutliche personelle Aufstockung, bessere Ausstattung (z.B. mit Bodycams), regelmäßiges Einsatztraining durch die Polizeiakademie Berlin […]",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=78",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15110,
+          "instrument": 15104,
+          "beschreibung": "Ordnungsämter so aufstellen, dass sie ihre Aufgaben möglichst rund um die Uhr wahrnehmen können.",
+          "ursachen_ids": [7604],
+          "zitat": "Wir werden die Ordnungsämter auch fachlich und strukturell weiterentwickeln. Ziel ist es, die Ordnungsämter perspektivisch so aufzustellen, dass sie ihre Aufgaben umfassend und möglichst rund um die Uhr wahrnehmen können, um die Polizei spürbar zu entlasten.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=78",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15111,
+          "instrument": 15107,
+          "beschreibung": "Hunderasseliste abschaffen und ein verhaltensbasiertes Gefährlichkeitskonzept einführen, mit Sachkunde der Halter als Kriterium.",
+          "ursachen_ids": [7606],
+          "zitat": "Deshalb setzen wir uns für die Abschaffung der Hunderasseliste und die Einführung eines verhaltensbasierten Gefährlichkeitskonzepts ein, das verhaltensauffällige Hunde nicht pauschal nach Rasse, sondern individuell nach ihrem tatsächlichen Verhalten bewertet. Objektive Kriterien, Sachkunde der Halter und eine behördliche Einzelfallprüfung sollen im Mittelpunkt stehen […]",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=83",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 27, 31, 113, 19) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 4,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15112,
+          "instrument": 15102,
+          "beschreibung": "Schiedspersonen, Mediation und andere Formen der außergerichtlichen Streitbeilegung gezielt stärken.",
+          "ursachen_ids": [7602],
+          "zitat": "Außergerichtliche Streitbeilegung stärken: Schiedspersonen und außergerichtliche Mediatorinnen und Mediatoren sind ein tragender Bestandteil des Rechtsstaates. Sie ermöglichen schnelle, bürgernahe und kostengünstige Lösungen von Konflikten. Wir werden diese Formen der Streitbeilegung gezielt stärken […]",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=59",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [7601, 7602, 7603, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 22, 20, 42) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 3,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15113,
+          "instrument": 15107,
+          "beschreibung": "Hundeführerschein als Sachkundenachweis für Hundehalter; er ersetzt die Rasseliste.",
+          "ursachen_ids": [7606],
+          "zitat": "Der Hundeführerschein ersetzt die Rasseliste und schafft Sicherheit durch Wissen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=23",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 46, 59) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 3,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 44, 30, 29, 57) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 1,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [7601, 7602, 7603, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 71) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15114,
+          "instrument": 15106,
+          "beschreibung": "Verpflichtenden Hundeführerschein einführen.",
+          "ursachen_ids": [7606],
+          "zitat": "Für mehr Tierschutz und Sicherheit schaffen wir die ungerechte Rasseliste ab und führen einen verpflichtenden Hundeführerschein ein.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=30",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15115,
+          "instrument": 15108,
+          "beschreibung": "Rasseliste abschaffen.",
+          "ursachen_ids": [7606],
+          "zitat": "Für mehr Tierschutz und Sicherheit schaffen wir die ungerechte Rasseliste ab und führen einen verpflichtenden Hundeführerschein ein.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=30",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15116,
+          "beschreibung": "Bezirkliche Ordnungsämter stärken, damit die Polizei die Gefahrenabwehr nicht regelmäßig auffangen muss.",
+          "ursachen_ids": [7605],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Die Ordnungsämter sollen ihre Aufgaben der Gefahrenabwehr selbst erfüllen können. Dagegen: Weder Stellen noch Mittel oder Dienstzeiten sind genannt, die Wirkung bleibt deshalb unbestimmt.",
+          "zitat": "Die bezirklichen Ordnungsämter wollen wir stärken, damit sie ihren Aufgaben im Bereich der Gefahrenabwehr endlich gerecht werden können und diese nicht regelmäßig von der Polizei aufgefangen werden müssen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=227",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15117,
+          "instrument": 15105,
+          "beschreibung": "Ordnungsämter durch digitale Parkraumkontrolle mit Scan-Cars entlasten.",
+          "ursachen_ids": [7605],
+          "zitat": "Mit digitaler Parkraumkontrolle durch Scan-Cars entlasten wir die Ordnungsämter und schaffen eine gerechtere Nutzung öffentlicher Flächen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=90",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15118,
+          "beschreibung": "Strukturelle Benachteiligungen der Bezirke bei Personalgewinnung und Personalbindung abbauen.",
+          "ursachen_ids": [7605],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Nachteile der Bezirke gegenüber anderen Arbeitgebern abzubauen kann helfen, Stellen zu besetzen. Dagegen: Es bleibt offen, wie das geschehen soll; nach Einführung der Hauptstadtzulage blieb die Zahl unbesetzter Stellen laut Rechnungshof fast gleich.",
+          "zitat": "Strukturelle Benachteiligungen bei der Personalgewinnung und bei der Personalbindung in den Bezirken wollen wir abbauen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=247",
+          "beleg_studie_url": "https://www.berlin.de/rechnungshof/presse/pressemitteilungen/pressemitteilung.1387782.php",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 55, 78, 76, 77) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 5,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15119,
+          "instrument": 15106,
+          "beschreibung": "Einführung eines verpflichtenden Hundeführerscheins nach niedersächsischem Vorbild, um Sicherheit und Verantwortungsbewusstsein der Halter zu erhöhen.",
+          "ursachen_ids": [7606],
+          "zitat": "Wir setzen uns für die Einführung eines verpflichtenden Hundeführerscheins nach dem Vorbild Niedersachsens ein, um die Sicherheit zu erhöhen und das Verantwortungsbewusstsein der Halter*innen zu fördern.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=20",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15120,
+          "beschreibung": "Verbot von Beiß- und Angriffstraining im privaten Gebrauchshundesport.",
+          "ursachen_ids": [7606],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Das Verbot nimmt eine mögliche Gefahrenquelle weg. Dagegen: Es betrifft nur wenige Hunde im Hundesport, und Studien zum Bissrisiko so ausgebildeter Hunde sind kaum zu finden; die Zuständigkeit des Landes müsste geklärt werden.",
+          "zitat": "Zudem fordern wir ein Verbot von Beiß- und Angriffstraining im privaten Gebrauchshundesport, um die Sicherheit der Gesellschaft und das Wohl der Tiere zu gewährleisten.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=20",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15121,
+          "instrument": 15103,
+          "beschreibung": "Personelle Stärkung des Ordnungsamts (und der Polizei), um Ordnung auf den Straßen durchzusetzen.",
+          "ursachen_ids": [7605],
+          "zitat": "Ordnung und Sicherheit auf den Straßen setzen wir durch die personelle Stärkung von Ordnungsamt und Polizei durch, auch um der Vision Zero näherzukommen und gefährliches Verhalten im Verkehr umfassender zu ahnden.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=31",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [7601, 7602, 7603, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 44) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15122,
+          "beschreibung": "Konflikte zwischen Anwohnenden und Clubs sollen früh per Mediation gelöst werden, etwa über das Büro des Nachtlebens.",
+          "ursachen_ids": [7602],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Frühe Vermittlung setzt an, bevor sich der Streit verhärtet, und kann eine bestehende Stelle nutzen. Dagegen: Sie erreicht nur Menschen neben Clubs, nicht den üblichen Streit unter Nachbarn; die Wirkung ist kaum untersucht.",
+          "zitat": "Konflikte zwischen Anwohnerinnen und Anwohnern, Bezirken und Clubbetreibenden sollen durch frühzeitige Mediation, insbesondere über das „Büro des Nachtlebens“, gelöst werden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=111",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15123,
+          "beschreibung": "Zusätzliche Stellen im Allgemeinen Ordnungsdienst, Überwachung der illegalen Müllentsorgung hat Vorrang.",
+          "ursachen_ids": [7605],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Zusätzliche Stellen im Ordnungsdienst schaffen mehr Kapazität. Dagegen: Illegaler Müll soll ausdrücklich Vorrang vor anderen Aufgaben haben, für Ruhestörungen oder Hunde bleibt wenig; zudem müssen die Stellen erst besetzt werden.",
+          "zitat": "Die Überwachung der illegalen Müllentsorgung soll durch die Ordnungsämter gegenüber anderen Aufgaben priorisiert werden. Dazu sollen zusätzliche Stellen im Allgemeinen Ordnungsdienst geschaffen werden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=71",
+          "beleg_studie_url": "https://api.parliament.uk/historic-hansard/written-statements/2004/apr/20/neighbourhood-wardens-scheme",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15124,
+          "beschreibung": "Das Parkläufer-Projekt soll dauerhaft finanziert werden, um Konflikte in Grünanlagen zu deeskalieren und Parkordnungen durchzusetzen.",
+          "ursachen_ids": [7602],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ansprechpersonen vor Ort können Konflikte zwischen Parknutzern und Anwohnenden früh entschärfen, und das Projekt besteht bereits. Dagegen: Es wirkt nur rund um Grünanlagen; messbare Folgen für den Lärm sind kaum untersucht.",
+          "zitat": "Wir verstetigen die Finanzierung des „Parkläufer“-Projekts, um Konflikte zwischen Nutzern und Anwohnern öffentlicher Grünanlagen niedrigschwellig zu deeskalieren und die Einhaltung der Parkordnungen sicherzustellen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=70",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15125,
+          "instrument": 15108,
+          "beschreibung": "Die Rasseliste im Berliner Hundegesetz soll abgeschafft werden.",
+          "ursachen_ids": [7606],
+          "zitat": "Wir setzen uns für die Abschaffung der Rasseliste im Hundegesetz Berlin (HundeG Bln) ein.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=69",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 133) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15126,
+          "beschreibung": "Gerichtsnahe Mediation in zivil- und verwaltungsrechtlichen Streitigkeiten ausweiten.",
+          "ursachen_ids": [7602],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Das Landgericht Berlin II nennt für Güterichterverfahren rund zwei Drittel Einigungen. Dagegen: Das Angebot greift erst, wenn der Streit schon vor Gericht und damit verhärtet ist; Zahlen eigens für Nachbarstreit fehlen.",
+          "zitat": "Deshalb wollen wir Angebote einer gerichtsnahen Mediation in zivil- und verwaltungsrechtlichen Streitigkeiten ausweiten.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=46",
+          "beleg_studie_url": "https://www.berlin.de/gerichte/landgericht-zivil/das-gericht/mediation/artikel.1312232.php",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15127,
+          "beschreibung": "Sicherheitspartnerschaften zwischen Polizei und Ordnungsämtern ausbauen; gemeinsame Einsätze sollen Regelfall werden.",
+          "ursachen_ids": [7604],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Feste Absprachen und klare Zuständigkeiten können Lücken zwischen Ordnungsamt und Polizei verkleinern. Dagegen: Längere Dienstzeiten oder mehr Personal sind nicht vorgesehen, gemeinsame Einsätze binden beide; Wirkungsstudien fehlen.",
+          "zitat": "Wir bauen Sicherheitspartnerschaften zwischen Polizei und Ordnungsämtern flächendeckend aus und machen gemeinsame Einsätze zum Regelfall. Klare Zuständigkeiten, feste Absprachen und abgestimmtes Handeln verhindern Kompetenzgerangel, erhöhen die Präsenz im öffentlichen Raum und sorgen dafür, dass staatliche Autorität geschlossen, effizient und für die Bürger sichtbar wahrgenommen wird.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=47",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15128,
+          "instrument": 15108,
+          "beschreibung": "Die Rasseliste im Hundegesetz abschaffen.",
+          "ursachen_ids": [7606],
+          "zitat": "Die Freien Demokraten setzen sich dafür ein, die im Gesetz zur Vorsorge gegen die von Hunden ausgehenden Gefahren (HundeG) aufgeführte sogenannte Rasseliste abzuschaffen.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=48",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [7601, 7602, 7603, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Bauen und Wohnen (S. 36–40), Verkehr (S. 45), Innere Sicherheit (S. 118–120), Tierschutz (S. 76–77) und Fundstellen S. 150–155 gelesen; nichts zu Schallschutz, Baustellenlärm, Nachbarschlichtung, Ordnungsamt oder Hundehaltung.",
+        "stand": "2026-12-31",
+        "treffer": 3,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15129,
+          "beschreibung": "Bezirkspolizei bei den Ordnungsämtern einführen, Befugnisse der Ordnungsamtskräfte erweitern.",
+          "ursachen_ids": [7604],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Befugnisse beim Ordnungsamt klären die Zuständigkeit und können die Polizei entlasten. Dagegen: Dienstzeiten in der Nacht sind nicht zugesagt, im Mittelpunkt stehen kleinere Straftaten; nötig sind Gesetzesänderung und Personal.",
+          "zitat": "Wir wollen die Polizei entlasten, indem wir eine Bezirkspolizei, die bei den Ordnungsämtern angesiedelt ist, einführen. Die Befugnisse der Ordnungsamtskräfte sollen auf Durchgriffsrechte bei nicht erheblichen Straftaten (z. B. Sachbeschädigung) erweitert werden.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=12",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15130,
+          "instrument": 15104,
+          "beschreibung": "Ordnungsämter sollen rund um die Uhr aktiv sein und Verursacher konsequent ahnden.",
+          "ursachen_ids": [7604],
+          "zitat": "Wir setzen uns dafür ein, dass Ordnungsämter rund um die Uhr aktiv sind und Verursacher konsequent ahnden.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=83",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15131,
+          "beschreibung": "Ein eigenes Nachbarrechtsgesetz für Mecklenburg-Vorpommern einführen, das Streit unter Nachbarn klärt.",
+          "ursachen_ids": [7602],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Klare Regeln zu Grenze, Hecke oder Zaun können manchen Streit vermeiden, und die meisten Länder haben ein solches Gesetz. Dagegen: Es verbessert weder das Verhältnis zueinander noch den Umgang mit Lärm; Wirkungsstudien fehlen.",
+          "zitat": "Nachbarrechtsgesetz einführen. Mecklenburg-Vorpommern ist neben Hamburg und Bremen das einzige Bundesland, das kein Nachbarrechtsgesetz hat. […] Ein eigenes auf die hiesigen Verhältnisse zugeschnittenes Nachbarrechtsgesetz ist aber die bessere und verlässlichere Lösung.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=44",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15132,
+          "beschreibung": "Freiwillige Bürgerwacht als Hilfe für das Ordnungsamt aufbauen",
+          "ursachen_ids": [7605],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Freiwillige können das Ordnungsamt bei Hilfstätigkeiten entlasten, ähnliche Dienste gibt es in mehreren Ländern. Dagegen: Sie besetzen keine Stellen, haben kaum Befugnisse und brauchen Schulung; unabhängige Wirkungsstudien fehlen.",
+          "zitat": "Wir werden deshalb als eine dritte Säule der Sicherheitsarchitektur vor Ort eine freiwillige Bürgerwacht aufbauen. Die freiwillige Bürgerwacht soll dem Ordnungsamt unterstehen. Sie unterstützt die Arbeit des Ordnungsamtes und der Polizei mit Hilfstätigkeiten.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=112",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [7601, 7602, 7603, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Kapitel 12 Kommunen (S. 44–45), Kapitel 15 Sicherheit und Polizei (S. 48–49), Wohnen (S. 9) und Mobilität (S. 36) gelesen; nichts zu Schallschutz, Baulärm, Nachbarschaftsschlichtung, Ordnungsdienst oder Hundehaltung.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15133,
+          "instrument": 15105,
+          "beschreibung": "Parkraumüberwachung über Scan Cars, um die Mitarbeitenden der Ordnungsämter zu entlasten.",
+          "ursachen_ids": [7605],
+          "zitat": "Wir werden daher eine konsequente Parkraumüberwachung umsetzen. Die Parkraumüberwachung soll so bald wie möglich über Scan Cars erfolgen. Damit entlasten wir die Mitarbeiter*innen der «Ordnungsämter» und ermöglichen ihnen einen Einsatz in anderen Bereichen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=68",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15134,
+          "instrument": 15103,
+          "beschreibung": "Ordnungsämter ahnden Verstöße gegen die Mehrwegangebotspflicht und werden dafür personell gestärkt.",
+          "ursachen_ids": [7605],
+          "zitat": "Künftig werden Verstöße gegen die Mehrwegangebotspflicht systematisch durch die «Ordnungsämter» geahndet, die hierfür und entsprechend ihren vielfältigen Aufgaben personell und finanziell gestärkt werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=206",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15135,
+          "instrument": 15108,
+          "beschreibung": "Die Rasseliste für Hunde abschaffen.",
+          "ursachen_ids": [7606],
+          "zitat": "Wir lehnen die Vorverurteilung von Hunden aufgrund ihrer Rasse ab und wollen deshalb auch in Berlin die Rasseliste abschaffen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=209",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15136,
+          "instrument": 15106,
+          "beschreibung": "Gefahrenabwehr bei Hundehaltenden ansetzen, die ihre Eignung zur Hundehaltung nachweisen müssen.",
+          "ursachen_ids": [7606],
+          "zitat": "Stattdessen sollen Strategien zur Gefahrenabwehr bei den Hundehalter*innen ansetzen, die ihre Eignung zur Hundehaltung nachweisen müssen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=209",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 6, 20) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15137,
+          "instrument": 15102,
+          "beschreibung": "Konfliktmediation: Fachleute sollen bei Nachbarschaftsstreit helfen und Eskalationen vermeiden.",
+          "ursachen_ids": [7602],
+          "zitat": "Konfliktmediator:innen für Nachbarschaftsstreitigkeiten helfen, Eskalationen zu vermeiden – eine präventive Kultur, die Sicherheit durch Verständnis schafft.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=134",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15138,
+          "beschreibung": "Staatlich finanzierte Mediationshilfe, damit Bürger:innen Mediation kostenfrei oder stark vergünstigt nutzen können.",
+          "ursachen_ids": [7602],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: In einem Berliner Modellprojekt zu Familienstreit führte geförderte Mediation in gut der Hälfte der Fälle zur Einigung, Kosten waren sonst oft ein Hindernis. Dagegen: Auf Nachbarn ist das nur bedingt übertragbar, die Finanzierung ist offen.",
+          "zitat": "Wir wollen: eine staatlich finanzierte „Mediationshilfe“, damit Bürger:innen Mediation kostenfrei oder stark vergünstigt in Anspruch nehmen können,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=137",
+          "beleg_studie_url": "https://www.otto-schmidt.de/blog/mediation-blog/mediationskostenhilfe-zeigt-positive-effekte-MEDIABLOG0000290.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15139,
+          "instrument": 15108,
+          "beschreibung": "Rasselisten für Hunde abschaffen, da sie pauschal diskriminieren.",
+          "ursachen_ids": [7606],
+          "zitat": "Wir wollen: […] die bestehenden Rasselisten abschaffen, da sie pauschal diskriminieren und nicht zu mehr Sicherheit beitragen,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=119",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [7601, 7602, 7603, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 28) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 1,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 41, 58, 62, 63, 39) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 67, 21, 69) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7601, 7602, 7604, 7605, 7606],
+      "massnahmen": [
+        {
+          "id": 15140,
+          "instrument": 15107,
+          "beschreibung": "Rasseliste abschaffen; stattdessen verhaltensbasierte Gefahreneinschätzung und verpflichtender Hundeführerschein.",
+          "ursachen_ids": [7606],
+          "zitat": "Dazu gehört die Abschaffung der wissenschaftlich nicht haltbaren Rasseliste. Ersetzt werden soll sie durch eine verhaltensbasierte Gefahreneinschätzung und einen verpflichtenden Hundeführerschein.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=87",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

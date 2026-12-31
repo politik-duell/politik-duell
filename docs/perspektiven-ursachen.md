@@ -2110,3 +2110,114 @@ Verworfenes und wörtliche Zitate: [Recherchebericht 73](ursachen-berichte/73.md
 - 7306 auf die regionale Ungleichverteilung begrenzt: Laut Monopolkommission (Sektorgutachten Energie 2025, S. 118) waren im ersten Halbjahr 2025 im Schnitt nur 15 Prozent der öffentlichen Ladepunkte zeitgleich belegt.
 - Verworfen: lange Anmeldung und Netzanschluss von Solaranlagen (kein Beleg der Stufe A oder B). „anmelden“ deshalb aus Beschreibung und Schlagwörtern des Themas gestrichen.
 - Verworfen: hohe Betreiberkosten als Grund für teures Laden (das Gutachten nennt Wettbewerbsprobleme).
+
+## Kündigung und Schutz im Job (74)
+
+Stand: 29. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste und den frischen Proben (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Beschäftigte können sich auf Stelle und Lohn verlassen und kommen nach einem Verlust ohne Not bald wieder in passende Arbeit.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7401 | In Betrieben mit höchstens zehn Beschäftigten und in den ersten sechs Monaten greift der allgemeine Kündigungsschutz in der Regel nicht. | Bund | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/kschg/__23.html) (A) | Schutzlücke (gewerkschaftsnah, links); Ausnahmen nötig (arbeitgebernah, liberal) |
+| 7402 | Nach längerer Krankheit fehlt oft das Angebot zur Wiedereingliederung: 2024 bekamen es 52 % der Berechtigten, in Betrieben bis 49 Beschäftigten 40 %. | Bund | [tbs-rlp.de](https://tbs-rlp.de/2025/12/01/betriebliches-eingliederungsmanagement-stand-der-umsetzung-nach-20-jahren/) (C; BAuA 2020 A) | zu wenig Rückkehrhilfe (gewerkschaftsnah); starre Rückkehr und Aufwand (arbeitgebernah) |
+| 7403 | Eltern werden rund um die Elternzeit benachteiligt: In einer Befragung (2022) berichteten 15 % der Mütter und 6 % der Väter von Kündigung oder Stellenstreichung. | Bund | [antidiskriminierungsstelle.gov.de](https://www.antidiskriminierungsstelle.gov.de/SharedDocs/aktuelles/DE/2022/20220524_Caregiverstudie.html) (B) | Schutz endet zu früh (progressiv); Ausfälle belasten Betriebe (arbeitgebernah, nicht geprüft) |
+| 7404 | Betriebsräte sind vor jeder Kündigung zu hören, doch vielen fehlt eine Vertretung: 2025 hatten 44 % der Beschäftigten Betriebs- oder Personalrat, in der Privatwirtschaft 35 %. | Bund | [destatis.de](https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Qualitaet-Arbeit/Dimension-5/arbeitnehmervertretungen.html) (A; § 102 BetrVG A) | Mitbestimmung fehlt (gewerkschaftsnah); direkte Absprachen genügen (liberal) |
+| 7405 | Ein Teil der Arbeitgeber zahlt nicht, was zusteht: 2017 lag bei rund 2,4 Mio. Beschäftigten (7,7 %) der vertragliche Stundenlohn im Hauptjob unter dem Mindestlohn. | Bund | [diw.de](https://www.diw.de/de/diw_01.c.635358.de/publikationen/wochenberichte/2019_28_1/mindestlohn__nach_wie_vor_erhalten_ihn_viele_anspruchsberechtigte_beschaeftigte_nicht.html) (B) | zu wenig Kontrolle (links); Nachweise zu kompliziert (arbeitgebernah) |
+| 7406 | Arbeitslosigkeit geht oft mit knappem Geld einher: 2025 waren 64,9 % der Arbeitslosen armutsgefährdet, der höchste Wert aller Gruppen nach Erwerbsstatus. | Bund | [destatis.de](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_039_63.html) (A) | Lohnersatz zu niedrig oder kurz (links); langer Bezug verlängert die Arbeitslosigkeit (liberal, arbeitgebernah) |
+| 7407 | Wer sich gegen eine Kündigung wehren will, muss binnen drei Wochen vor dem Arbeitsgericht klagen, sonst gilt sie als von Anfang an wirksam. | Bund | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/kschg/__4.html) (A) | Hürden zu hoch (gewerkschaftsnah); Verfahren für Betriebe unsicher (arbeitgebernah) |
+| 7408 | Kündigungsschutz kann Einstellungen bremsen, die Befunde sind uneinheitlich: Nach der Lockerung 2004 stellten Kleinbetriebe mehr ein, eine andere Studie fand keinen Effekt. | Bund | [econpapers.repec.org](https://econpapers.repec.org/article/kapsbusec/v_3a40_3ay_3a2013_3ai_3a2_3ap_3a293-307.htm) (B; IZA DP 1105 B) | Schutz zu starr (liberal); kein messbarer Effekt (gewerkschaftsnah) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 74](ursachen-berichte/74.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate und Zahlen aller acht Ursachen am Original bestätigt, ebenso §§ 1, 4, 7 KSchG und § 102 BetrVG.
+- Gestrichen: „wenige offene Stellen“ (Überschneidung mit 501, 502 und 4901); an ihre Stelle trat 7407.
+- 7407 nennt keine Klagequote: Die 12 bis 16 Prozent des WSI sind Stufe C, eine Zweitquelle A/B ließ sich nicht öffnen.
+- 7402: Zahl für 2024 nur über eine gewerkschaftsnahe Beratungsstelle; die amtliche Fassung war nicht abrufbar.
+- 7405 stützt sich auf Daten von 2017; vor der menschlichen Freigabe eine neuere Quelle suchen.
+- 7408: Befunde uneinheitlich; die Gegenstudie misst Personalbewegungen insgesamt.
+
+## Versicherung, Kredit und Konto (75)
+
+Stand: 29. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste und den frischen Proben (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen bekommen Versicherung, Kredit und Konto zu fairen, verständlichen Bedingungen, erhalten zustehende Leistungen zügig und ihr Erspartes behält seinen Wert.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7501 | Versicherer bearbeiten Schäden verzögert oder zahlen strittig: 2025 betraf der Großteil der Beschwerden über sie bei der Finanzaufsicht die Schadenbearbeitung. | Bund | [bafin.de](https://www.bafin.de/DE/die-bafin/publikationen-daten/jahresbericht/jahresbericht-2025/schlaglichter-praxis/verbraucherschutz/verbraucherschutz_node.html) (A) | Versicherer verzögern (Verbraucherschutz); Durchsetzung ist zu schwach (Verbraucherschutz); Einzelfälle und Überlastung (Anbieter) |
+| 7502 | Warum eine Bonitätsbewertung so ausfällt, ist für viele schwer nachzuvollziehen (Erhebung 2018, Beschwerden 2024). Seit 2026 ist der neue Schufa-Score nachrechenbar. | Bund | [wirtschaftsdienst.eu](https://www.wirtschaftsdienst.eu/inhalt/jahr/2018/heft/12/beitrag/eine-vermessene-gesellschaft-braucht-transparenz.html) (B; vzbv C) | Scoring ist eine Blackbox (Daten- und Verbraucherschutz); Offenlegung lädt zu Manipulation ein (Auskunfteien) |
+| 7503 | Bei Privatkrediten stieg die Ablehnungsquote (3. Quartal 2026). Auf die Vergaberichtlinien wirkten schlechtere Kreditwürdigkeit der Haushalte und die Wirtschaftslage bremsend. | Bund | [bundesbank.de](https://www.bundesbank.de/de/presse/pressemitteilungen/oktober-ergebnisse-der-umfrage-zum-kreditgeschaeft-bank-lending-survey-in-deutschland-1012864) (A) | Haushalte und Konjunktur sind unsicherer (Forschung); Banken sind zu vorsichtig oder zu stark reguliert (marktliberal); Kredite werden zu leicht vergeben (Verbraucherschutz) |
+| 7504 | Beim Dispo fehlt Preiswettbewerb, weil das Konto kaum nach dem Zins gewählt wird (Studie 2012). Auch Kredite vergleichen viele nicht und zahlen mehr als nötig (BaFin 2026). | Bund | [zew.de](https://www.zew.de/fileadmin/FTP/gutachten/StudieDispoZinsRatenKredit2012.pdf) (B; BaFin A) | Zu wenig Vergleich (marktliberal); Banken nutzen Marktmacht (eher links); Zinsen spiegeln Kosten und Risiko (Banken) |
+| 7505 | Beratung lebt oft vom Verkauf: In einer Studie brachten beratene Depots netto weniger; bei Sparversicherungen lagen die Effektivkosten in Einzelfällen über vier Prozent. | Bund | [econpapers.repec.org](https://econpapers.repec.org/RePEc:sef:csefwp:219) (B; BaFin A) | Fehlanreize durch Provisionen (eher links-grün); Kosten schlecht erkennbar (Aufsicht); Verbote verdrängen Beratung (Vertrieb, eher bürgerlich-liberal) |
+| 7506 | Grundwissen zu Zins, Inflation und Risikostreuung fehlt vielen: 2023 beantworteten nur 66 % der Befragten alle drei Testfragen richtig. | Bund | [wirtschaftsdienst.eu](https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/7/beitrag/finanzwissen-in-der-bevoelkerung-heraus-forderungen-fuer-die-altersvorsorgeplanung.html) (B) | Fehlende Bildung (eher liberal-konservativ); sichere Produkte sind wichtiger als Wissen (eher links) |
+| 7507 | Die ärmere Hälfte der Haushalte hält ihr Geld meist in Einlagen und Versicherungen; im zweiten Quartal 2026 lag ihre Rendite nach Inflation bei rund −0,7 %. | Bund | [bundesbank.de](https://www.bundesbank.de/de/presse/pressemitteilungen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-zweiten-quartal-2026-1012260) (A) | Niedrige Einlagenzinsen (Verbraucherschutz); zu wenig Wertpapiere (liberal); Inflation und Geldpolitik (konservativ, marktliberal) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 75](ursachen-berichte/75.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate und Zahlen am Original bestätigt, bei der ZEW/iff-Studie 2012 im Volltext.
+- Gestrichen: steigende Kfz-Beiträge (schon Ursache 5105) und falsche Auskunfteidaten (Berichtigungsaufwand nur Stufe C).
+- „Kontogebühren“ aus Beschreibung und Schlagwörtern des Themas gestrichen, weil keine Ursache dazu belegt ist.
+- 7502 und 7504 stützen sich auf ältere Erhebungen (2018, 2012); vor der menschlichen Freigabe neuere Quellen suchen.
+
+## Lärm, Streit und Hunde nebenan (76)
+
+Stand: 29. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste und den frischen Proben (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen leben zu Hause und im Wohnumfeld ungestört und ohne Gefahr, und Ärger mit Nachbarn wird geklärt, bevor er sich verhärtet.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7601 | Der vorgeschriebene Mindestschallschutz schließt Belästigungen durch Geräusche aus Nachbarwohnungen nicht aus, auch wenn er eingehalten wird. | Land | [umweltbundesamt.de](https://www.umweltbundesamt.de/themen/laerm/nachbarschaftslaerm-laerm-von-anlagen/baulicher-schallschutz) (A, Fachaussage) | Mindestnorm reicht nicht (Mieterseite, Akustik); höhere Standards verteuern das Bauen (Bauwirtschaft) |
+| 7602 | Ärger über Nachbarlärm hängt mit dem Verhältnis zueinander zusammen: Wo es schlechter ist, wird der Lärm eher als Belästigung empfunden. | Land | [mdpi.com](https://www.mdpi.com/1660-4601/18/15/8098) (B) | wenig Kontakt und Gespräch (sozialräumlich); frühe Vermittlung fehlt (Justiz, Mediation); Recht durchsetzen (Eigentümerseite) |
+| 7603 | Baustellen gehören zu den besonders lästigen Lärmquellen: Baumaschinen laufen im Freien und häufig in unmittelbarer Nähe zu Wohnungen. | Bund | [umweltbundesamt.de](https://www.umweltbundesamt.de/themen/laerm/nachbarschaftslaerm-laerm-von-anlagen/baulaerm) (A, Fachaussage) | Anwohner zu wenig geschützt (Umwelt- und Mieterseite); Auflagen bremsen das Bauen (Bauwirtschaft) |
+| 7604 | Das Ordnungsamt ist nicht rund um die Uhr erreichbar: Nachts und am Wochenende springt die Polizei bei Ruhestörungen nur im Eilfall ein. | Land | [polizei.brandenburg.de](https://polizei.brandenburg.de/seite/ich-moechte-eine-ruhestoerung-melden/60293) (A, Praxisangabe) | Dienstzeiten zu kurz (Sicherheitspolitik); Zuständigkeit unklar (Polizei, Kommunen) |
+| 7605 | Stellen in Ordnungsämtern bleiben unbesetzt: In Berlin waren 2025 von rund 2.483 Vollzeitstellen der bezirklichen Ämter rund 686 nicht besetzt. | Land | [pardok.parlament-berlin.de](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-23804.pdf) (A) | zu wenig Personal (Gewerkschaften); zu viele Aufgaben bei knappen Mitteln, Stellen begrenzen (Kommunalverbände, wirtschaftsliberal) |
+| 7606 | Gefahren durch Hunde werden nicht immer früh erkannt und beherrscht; dabei kommt es unter anderem auf die Sachkunde der Halter an (Studie 2020). | Land | [vetline.de](https://vetline.de/der-umgang-mit-gefaehrlichen-hunden-eine-herausforderung-fuer-den-tierschutz) (B) | fehlende Sachkunde (Tierschutz); bestimmte Rassen (ordnungspolitisch); pauschale Verbote treffen die Falschen (Halterverbände) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 76](ursachen-berichte/76.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate am Original bestätigt. Die Stellenzahlen zu 7605 (Drucksache 19/23804, S. 2) hat die Koordination nachgelesen und in der Rückfrage weitergegeben.
+- 7605 gilt nur für Berlin und für die Ordnungsämter insgesamt; für andere Länder fehlt ein Beleg.
+- 7601, 7603 und 7604 beruhen auf amtlichen Fachaussagen, nicht auf Messungen.
+- Tierheime und ausgesetzte Tiere passen nicht zum Ziel und bleiben auf der Lückenliste.
+
+## Bundeswehr und Sorge vor Krieg (77)
+
+Stand: 29. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste und den frischen Proben (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen können ohne Angst vor Krieg in Sicherheit leben, und wer in der Bundeswehr dient oder gedient hat, ist mit seiner Familie gut gestellt und versorgt.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7701 | Russland führt Krieg in Europa und gilt als Gefahr auch über die Ukraine hinaus; die Stiftung Wissenschaft und Politik nennt es 2026 die Sicherheitsbedrohung Nummer eins in Europa. | Bund | [swp-berlin.org](https://www.swp-berlin.org/10.18449/2026S03/) (B) | Abschreckung zu schwach (Union, SPD, Grüne, FDP); Verhandlungen fehlen (BSW, AfD, Linke) |
+| 7702 | Deutschland ist in Gefahr, in einen gewaltsamen Konflikt mit Russland zu geraten (BND 2026): Als NATO-Drehscheibe und Gegner des Angriffskriegs ist es selbst im Visier. | Bund | [bundestag.de](https://www.bundestag.de/dokumente/textarchiv/2026/kw41-pa-pkgr-1211186) (A, Wiedergabe der Anhörung; SWP 2024 B) | Eigene Rolle macht zum Ziel (AfD, BSW, Linke); Ziel ohnehin, Schutz nötig (Union, Grüne) |
+| 7703 | Staaten setzen stärker auf Atomwaffen, die Rüstungskontrolle bricht weg (New START lief 2026 aus) und Gesprächskanäle fehlen; das Risiko von Fehleinschätzung und Eskalation steigt. | Bund | [sipri.org](https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now) (B) | Aufrüstung und neue Raketen treiben ein Wettrüsten (Linke, BSW, Friedensforschung); Russland hat Verträge untergraben, Verhandeln braucht Stärke (Union, FDP) |
+| 7704 | Europa ist militärisch und technisch einseitig von den USA abhängig, während deren Schutzversprechen nach Einschätzung der Forschung 2026 an Glaubwürdigkeit verliert. | Bund | [swp-berlin.org](https://www.swp-berlin.org/en/publication/wenn-europa-die-nato-tragen-soll) (B) | Europa zu schwach (Union, SPD, Grüne, FDP); zu eng an den USA (AfD, BSW, Linke) |
+| 7705 | Mängel bei Ausrüstung und Gebäuden der Bundeswehr werden nur langsam behoben: Lieferungen dauern Monate bis Jahre, der Investitionsbedarf für Infrastruktur lag 2025 bei 67 Milliarden Euro. | Bund | [bundestag.de](https://www.bundestag.de/parlament/wehrbeauftragter/amtstraeger/hoegl/kolumnen/2025-04-1059448) (A) | Zu wenig Geld und Tempo (Union, SPD); Geld versickert (FDP, Linke) |
+| 7706 | Der Bundeswehr fehlt Personal: Ende 2025 dienten 184.194 Aktive, Ziel bis 2035 sind 255.000 bis 270.000; 19,8 Prozent beendeten den Wehrdienst in den ersten sechs Monaten. | Bund | [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1151212) (A) | Freiwilligkeit reicht nicht (Union, AfD); Dienst unattraktiv (SPD, Grüne, FDP); Bedarf zu hoch angesetzt (Linke, BSW) |
+| 7707 | Versetzungen, Lehrgänge, Pendeln und Einsätze belasten Soldatenfamilien; jede zehnte befragte Person wurde zwischen 2019 und 2023 gegen ihren Willen versetzt. | Bund | [dserver.bundestag.de](https://dserver.bundestag.de/btd/21/042/2104200.pdf) (A; Frontiers 2024 B) | Versetzungen und Betreuung (alle); zu viele Einsätze (Linke, BSW) |
+| 7708 | Nach Einsatz oder Dienst kommt Hilfe oft schwer an: Anerkennungsverfahren dauern teils zwei Jahre und mehr (2025); seelische Folgen blieben laut einer Studie von 2012 oft unbehandelt oder unerkannt. | Bund | [dserver.bundestag.de](https://dserver.bundestag.de/btd/21/042/2104200.pdf) (A; Ärzteblatt 2012 B) | Verfahren und Versorgung reichen nicht (alle); weniger Einsätze (Linke, BSW) |
+
+Symptomgruppen: „Ich habe Angst, dass es Krieg in Europa gibt“ (7701, 7702, 7703) und „Ich zweifle, dass Deutschland sich im Ernstfall verteidigen kann“ (7704, 7705, 7706).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 77](ursachen-berichte/77.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate und Zahlen am Original bestätigt; 7707 und 7708 aus der Drucksache 21/4200 (S. 67 und S. 74) hat die Koordination nachgelesen.
+- 7703: Es gilt die erste Fassung des Agenten (SIPRI 2026). Die zweite nannte die NATO-Erweiterung als Mitursache „laut Friedensforschung“, gestützt auf einen einzelnen Blogbeitrag des PRIF (2022), dessen Aussage den neuen Ost-West-Konflikt betrifft. Der verlinkte Beleg trug außerdem den Teil zur Eskalation nicht.
+- Verworfen deshalb: NATO-Erweiterung als Ursache des Krieges. Sie wird in der Forschung vertreten, zwei neuere Fachaufsätze (Hauter 2026; Goldgeier und Taylor 2026) widersprechen. Maßnahmen zur NATO-Erweiterung und zur Sicherheitsordnung werden nach dem Leitfaden trotzdem bei 7703 erfasst. Vor der menschlichen Freigabe erneut prüfen.
+- 7708: Die 45 Prozent aus der Studie von 2012 betreffen unerkannte oder unbehandelte Fälle; die Beschreibung ist darauf angepasst.
