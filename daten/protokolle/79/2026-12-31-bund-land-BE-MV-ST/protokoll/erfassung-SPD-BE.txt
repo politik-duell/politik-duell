@@ -1,0 +1,43 @@
+{
+  "partei_id": 12,
+  "land": "BE",
+  "massnahmen": [
+    { "beschreibung": "Kita-Eigenbetriebe finanziell stabilisieren, damit es auch bei schwankender Geburtenrate ein wohnortnahes Kita-Angebot in allen Bezirken gibt.", "ursachen_ids": [7901], "zitat": "Die SPD steht fest zu den Kita-Eigenbetrieben des Landes Berlin. Sie sichern die Daseinsvorsorge in der Grundstruktur. Wir stabilisieren ihre Finanzierung durch zusätzliche Investitionsmittel, berücksichtigen dabei schwankende Geburtenrate und ermöglichen mit den Eigenbetrieben ein wohnortnahes Kita-Angebot in allen Bezirken.", "seite": 37 },
+    { "beschreibung": "Bezirke verlässlich finanzieren und das Konnexitätsprinzip umsetzen, auch für Schulen.", "ursachen_ids": [], "ursachen_offen": [7903], "zitat": "Jugend- und Sozialämter, saubere Straßen, Schulen und soziale Einrichtungen sichern den Alltag in den Kiezen. Wir stehen für eine verlässliche Finanzierung dieser Aufgaben. Dafür reformieren wir das Finanzierungsmodell der Bezirke, setzen das Konnexitätsprinzip konsequent um", "seite": 61 },
+    { "beschreibung": "Sichere Schulwege durch abgegrenzte Radwege, getrennte Abbiegespuren und temporäre Spielstraßen, dazu Verkehrskonzepte, Lotsendienste und Verkehrserziehung.", "ursachen_ids": [7905], "zitat": "Kinder schützen wir mit abgegrenzten Radwegen, getrennten Abbiegespuren, temporären Spielstraßen und anderen baulichen Maßnahmen sowie speziellen Verkehrskonzepten, Lotsendiensten und Verkehrserziehung.", "seite": 26 },
+    { "beschreibung": "Straßen vor Schulen und Kitas per rechtlicher Grundlage und Absperrungen als temporäre Schulstraßen sichern.", "ursachen_ids": [7906], "zitat": "Nach dem Pariser Modell der „temporären Schulstraßen“ werden wir die rechtlichen Voraussetzungen schaffen, geeignete Straßen vor Schulen und Kitas auch durch Absperrungen zu sichern.", "seite": 26 },
+    { "beschreibung": "Freien Schulen, die wie öffentliche Schulen arbeiten, eine Vollfinanzierung ermöglichen.", "ursachen_ids": [7907], "zitat": "Auch an Privatschulen fördern wir soziale Durchlässigkeit und Bildungsgerechtigkeit. Freien Schulen, die wie öffentliche Schulen arbeiten, ermöglichen wir eine Vollfinanzierung.", "seite": 40 },
+    { "beschreibung": "Die Schulbauoffensive fortsetzen, um zusätzliche Schulplätze zu schaffen, mit mehr Gewicht auf Sanierung.", "ursachen_ids": [7908], "zitat": "Seit Beginn der Schulbauoffensive haben wir durch Erweiterungen und Neubauten deutlich über 50.000 Schulplätze geschaffen. Wir setzen diese Offensive in gleicher Intensität fort und verlagern den Schwerpunkt stärker auf Sanierungen der Bestandsgebäude.", "seite": 42 },
+    { "beschreibung": "Den Probeunterricht für Gymnasien durch ein zugangsorientiertes Aufnahmeverfahren ersetzen.", "ursachen_ids": [7908], "zitat": "Die Instrumentalisierung des „Probeunterrichts“ in seiner aktuellen Form werden wir beenden und durch ein zugangsorientiertes Verfahren zu Aufnahmeprüfung für Gymnasien ersetzen, indem wir das Aufnahmeverfahren beim Notendurchschnitt, den einbezogenen Fächern und der wissenschaftlichen Belastbarkeit des Eignungstests anpassen.", "seite": 39 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7902, "seiten": [21, 39, 42], "grund": "Ausbau der Gemeinschaftsschulen ist eine Schulformfrage; keine Mindestzahlen, Schulverbünde oder Standortgarantien. Schulbauoffensive nur bei 7908." },
+    { "ursache": 7904, "seiten": [24, 25], "grund": "Takt, Busspuren und Grüne Welle sind allgemeiner ÖPNV; keine Zusage zu Schulfahrten oder zur Morgenspitze." }
+  ],
+  "neue_buendel": [
+    { "ursache": 7901, "name": "Finanzierung der Kita-Eigenbetriebe", "seite": 37 },
+    { "ursache": 7903, "name": "Konnexität und Bezirksfinanzierung", "seite": 61 },
+    { "ursache": 7905, "name": "Bauliche Schulwegsicherung", "seite": 26 },
+    { "ursache": 7906, "name": "Schulstraßen", "seite": 26 },
+    { "ursache": 7907, "name": "Vollfinanzierung freier Schulen", "seite": 40 },
+    { "ursache": 7908, "name": "Schulneubau und Schulbauoffensive", "seite": 42 },
+    { "ursache": 7908, "name": "Aufnahmeverfahren Gymnasien", "seite": 39 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Schüler*innenticket", "ursache": 7903, "richtung": "Kostenfrei und mehr Angebot" },
+    { "begriff": "Probeunterricht", "ursache": 7908, "richtung": "Nachfrage steuern" }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Inhaltsverzeichnis (S. 3–5); Kapitel Kita und Familie (S. 37–38), Mobilität und Verkehr (S. 24–26), Schule (S. 39–42), Bezirke und Verwaltung (S. 61), Familie und Ticket (S. 48). Fundstellen aus dem Auftrag gelesen.
+Nicht erfasst:
+- S. 40: kostenloses Schüler*innenticket ab Klasse 1 als Rückblick ohne neue Zusage.
+- S. 48: Prüfauftrag zur Erweiterung des Schüler*innentickets auf das Deutschlandticket; „prüfen“, nicht erfasst (7903).
+- S. 39: Ausbau der Gemeinschaftsschulen („verdoppeln wir die Zahl“), Schulform-Haltung, nicht 7902 und nicht 7908.
+- S. 26: Tempo 30 rund um Kitas und Schulen; Tempo-Regel (6406), nicht 7905.
+- S. 42: Public-Private-Partnerships im Schulbau abgelehnt; kein Bezug zu freien Schulen als Zuschuss, nicht 7907.
+- S. 24–25: ÖPNV-Haltestellen in Schulnähe, 10-Minuten-Takt, Busspuren; allgemeiner ÖPNV, nicht 7904.
+- S. 21 (Mikroappartements): Mindestgrößen ohne Bezug zu Schulen, nicht 7902.
+Richtungen ohne Maßnahme: 7902 Mindestschülerzahlen und Standortgarantien (nichts gefunden); 7904 Zusatzbusse, Sitzplatzanspruch, versetzter Schulbeginn (nichts gefunden); 7903 Schülerbeförderungskosten und Fahrtenangebot (nur Konnexität, offen).
+Stand: keine Angabe in den Seiten 1–2, 66 (kein Beschlussdatum im Text).

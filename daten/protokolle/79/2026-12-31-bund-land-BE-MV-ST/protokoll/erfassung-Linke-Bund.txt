@@ -1,0 +1,55 @@
+{
+  "partei_id": 16,
+  "land": null,
+  "massnahmen": [
+    {
+      "beschreibung": "Kostenfreie Beförderung von Schüler*innen, damit gute Bildung nicht vom Geldbeutel abhängt.",
+      "ursachen_ids": [7903],
+      "zitat": "Wir fordern außerdem eine kostenfreie Verpflegung in Kitas und Schulen sowie eine kostenfreie Beförderung von Schüler*innen, damit gute Bildung nicht vom Geldbeutel abhängt",
+      "seite": 38
+    },
+    {
+      "beschreibung": "Schulstraßen unterstützen, um den Weg zur Schule sicherer zu machen.",
+      "ursachen_ids": [7906],
+      "ursachen_offen": [7905],
+      "zitat": "Wir wollen die Verkehrssicherheit auf dem Weg zur Schule verbessern und unterstützen daher u a das Modell der Schulstraße",
+      "seite": 39
+    },
+    {
+      "beschreibung": "Privatisierungen im Bildungssektor ausschließen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7907],
+      "zitat": "Privatisierungen müssen für den Bildungssektor ausgeschlossen werden",
+      "seite": 38
+    }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7901, "seiten": [38, 44], "grund": "Kita-Ausbau und Kitaqualität betreffen fehlende Plätze; keine Aussage zu Rückbau oder Erhalt bei sinkenden Kinderzahlen." },
+    { "ursache": 7902, "seiten": [39, 44], "grund": "Keine Aussage zu Mindestschülerzahlen oder Standortgarantien für Schulen; die Infrastrukturgarantie (S. 44) betrifft Orte allgemein." },
+    { "ursache": 7904, "seiten": [36, 37], "grund": "Keine Aussage zu vollen Bussen zu Schulzeiten, Zusatzbussen oder versetztem Schulbeginn; Nahverkehr allgemein gehört zu Bus und Bahn." },
+    { "ursache": 7908, "seiten": [38, 39], "grund": "Keine Zusage zu fehlenden Schulplätzen, Aufnahmeverfahren oder Schulbezirken; Ganztag gehört zu Ganztag, Schulformen sind Haltungen." }
+  ]
+}
+
+Protokoll (Thema 79, Linke Bund):
+
+Gelesen: Inhaltsverzeichnis (S. 2 bis 4); Kapitel 9 Mobilität (S. 36 bis 37, vollständig); Kapitel 10 Gute Bildung (S. 38 bis 40, vollständig); Kapitel 12 Kommunen (S. 44 bis 45, vollständig); Kapitel 5 Pflege nur per Stichwort (S. 18 bis 19, ohne Schulbezug); Fundstellen S. 37, 39, 44, 56.
+
+Grenzfälle:
+- S. 39 Schulstraße: die Zusage nennt als Ziel die Verkehrssicherheit auf dem Schulweg (7905) und als Mittel die Schulstraße. Die Schulstraße ist zu 7906 erfasst, zusätzlich 7905 als ursachen_offen.
+- S. 38 Privatisierungen im Bildungssektor: nur als ursachen_offen, da es sich nicht ausdrücklich auf freie Schulen oder Schulgeld bezieht.
+
+Nicht erfasst:
+- S. 38 Sanierung, 100-Milliarden-Sondervermögen: Sanierungsbedarf gehört nicht zu den Ursachen dieses Themas (Leitfaden R7 schließt Sanierung aus).
+- S. 39 Schulgeld: bezieht sich auf schulische Berufsausbildungen (Azubis), nicht auf freie Schulen; nicht zu 7907.
+- S. 39 Schule für alle, Gemeinschaftsschule, Ganztag: Schulformfragen sind Haltungen; Ganztag (5207) ausgenommen.
+- S. 44 Konnexität (Sozialleistungen der Kommunen): kein Schulbezug, Thema Kommunalfinanzen.
+- S. 44 Infrastrukturgarantie (Bus, Arztpraxen, Begegnungsorte): ohne Bezug zu Schulen.
+- S. 44 bis 45 autofreie Innenstädte, Radverkehrsnetz: ohne ausdrücklichen Bezug zu Schulweg oder Kindern (R4), nicht erfasst.
+- S. 37 Tempolimit und Vision Zero: Verkehr allgemein (6405, 6406), nicht erfasst.
+- S. 36 bis 37 Nahverkehr, kostenfreier ÖPNV: allgemeiner ÖPNV (801), nicht erfasst.
+- S. 56 Schuldnerberatung und Inkasso: keine Schulbezüge (Fundstelle „kostenfreie Schuldnerberatung“ ist ein Fehltreffer).
+
+Richtungen ohne Maßnahme: 7901, 7902, 7904, 7908 (siehe nicht_erfasst).
+
+Seiten ohne Text: 1, 59, 60 (nicht relevant).
