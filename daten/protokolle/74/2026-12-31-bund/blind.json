@@ -1,0 +1,637 @@
+{
+  "pruefsumme": "453db5cbfc95a4912476dec14e8252cc114be0158bf0770c9f93d697c07f57f7",
+  "thema": {
+    "id": 74,
+    "name": "Kündigung und Schutz im Job",
+    "ziel": "Beschäftigte können sich auf Stelle und Lohn verlassen und kommen nach einem Verlust ohne Not bald wieder in passende Arbeit."
+  },
+  "ursachen": [
+    {
+      "id": 7401,
+      "beschreibung": "In Betrieben mit höchstens zehn Beschäftigten und in den ersten sechs Monaten greift der allgemeine Kündigungsschutz in der Regel nicht.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7402,
+      "beschreibung": "Nach längerer Krankheit fehlt oft das Angebot zur Wiedereingliederung: 2024 bekamen es 52 % der Berechtigten, in Betrieben bis 49 Beschäftigten 40 %.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7403,
+      "beschreibung": "Eltern werden rund um die Elternzeit benachteiligt: In einer Befragung (2022) berichteten 15 % der Mütter und 6 % der Väter von Kündigung oder Stellenstreichung.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7404,
+      "beschreibung": "Betriebsräte sind vor jeder Kündigung zu hören, doch vielen fehlt eine Vertretung: 2025 hatten 44 % der Beschäftigten Betriebs- oder Personalrat, in der Privatwirtschaft 35 %.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7405,
+      "beschreibung": "Ein Teil der Arbeitgeber zahlt nicht, was zusteht: 2017 lag bei rund 2,4 Mio. Beschäftigten (7,7 %) der vertragliche Stundenlohn im Hauptjob unter dem Mindestlohn.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7406,
+      "beschreibung": "Arbeitslosigkeit geht oft mit knappem Geld einher: 2025 waren 64,9 % der Arbeitslosen armutsgefährdet, der höchste Wert aller Gruppen nach Erwerbsstatus.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7407,
+      "beschreibung": "Wer sich gegen eine Kündigung wehren will, muss binnen drei Wochen vor dem Arbeitsgericht klagen, sonst gilt sie als von Anfang an wirksam.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7408,
+      "beschreibung": "Kündigungsschutz kann Einstellungen bremsen, die Befunde sind uneinheitlich: Nach der Lockerung 2004 stellten Kleinbetriebe mehr ein, eine andere Studie fand keinen Effekt.",
+      "ebene": "bund"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        7401,
+        7408
+      ],
+      "text": "Zu 1: allgemeiner Schutz in Kleinbetrieben und in den ersten sechs Monaten. Zu 8: Schutz lockern oder verteidigen, Schwellenwert anheben, Abfindung statt Weiterbeschäftigung. Eine Zusage zum Schwellenwert oder zur Wartezeit zählt bei beiden. Befristung nicht (4902)."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        7402
+      ],
+      "text": "Dazu: Wiedereingliederung, Schutz bei Krankheit und Behinderung, stufenweise Rückkehr. Nicht dazu: Lohnfortzahlung, Karenztag oder Krankschreibung ohne Bezug zum Erhalt der Stelle, Stress und Arbeitsschutz (65). Grenzfall Teilkrankschreibung: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        7403
+      ],
+      "text": "Dazu: Kündigungs- und Befristungsschutz für Schwangere und Eltern, Schutz nach der Elternzeit, Durchsetzung bei Benachteiligung. Nicht dazu: Elterngeld, Kita, Teilzeitfalle (2802). Gleichbehandlungsrecht ohne Arbeitsbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        7404
+      ],
+      "text": "Dazu: Vertretung für Betriebe ohne Betriebsrat, Gründung erleichtern, Geltung der Mitbestimmung ausweiten oder begrenzen, Anhörungsrechte bei Kündigung. Nur Schutz vor Behinderung oder Strafen bei Störung von Wahlen: 4906, nicht hier. Sitze im Aufsichtsrat und Tarifbindung (507) nicht."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        7405
+      ],
+      "text": "Dazu: Kontrolle und Durchsetzung von Lohnansprüchen, Zoll, Haftung in Subunternehmerketten, Zeiterfassung gegen Lohnverstöße, Beratung, Nachweispflichten. Nicht dazu: Höhe des Mindestlohns (11), unbezahlte Überstunden (4001)."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        7406
+      ],
+      "text": "Dazu: Höhe, Dauer und Zugang beim Arbeitslosengeld, auch Kürzungen und kürzerer Bezug zur schnelleren Arbeitsaufnahme. Kürzung der Grundsicherung bei abgelehnter Arbeit ist Haltung, nicht hier. Grundsicherung ohne Bezug zum Jobverlust: nur als ursachen_offen (21). Vermittlung allein nicht."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        7407,
+        7408
+      ],
+      "text": "Zu 7: Klagefrist, Verfahren bei Kündigungsklagen, Beratung, Beweislast, Rechtssicherheit für Beschäftigte und Betriebe. Abfindungsregeln, die den Bestandsschutz ersetzen, zählen zu 8. Kosten von Anwalt und Gericht (5806) und Verfahrensdauer allgemein (5805) nicht hier."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "bund",
+      "beschreibung": "Elternzeit so gestalten, dass jeder Elternteil mindestens ein Drittel nutzen kann.",
+      "zitat": "Die Elternzeit möchten wir deshalb so gestalten, dass mindestens jeweils ein Drittel der Zeit von jedem Elternteil genutzt werden kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7403
+      ],
+      "pruefsumme": "eac89a79319b5183"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosengeld nur bei unverschuldeter Arbeitslosigkeit; für neue Beschäftigte erst nach drei Beitragsjahren und zunächst sechs Monate Anspruch.",
+      "zitat": "Einen Anspruch auf Leistungen aus der Arbeitslosenversicherung soll nur haben, wer die Arbeitslosigkeit nicht selbst herbeigeführt hat. Grundsätzlich soll der Anspruch auf Arbeitslosengeld für Personen, die ab 2026 erstmalig eine sozialversicherungspflichtige Beschäftigung aufnehmen, erst nach drei vollen Beitragsjahren eintreten und zunächst auf sechs Monate beschränkt werden.",
+      "ursachen_ids": [
+        7406
+      ],
+      "pruefsumme": "3582b8c9788ea712"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Mitbestimmungsrechte im Betrieb erweitern, unter anderem bei Klima- und Umweltschutz, Qualifizierung und Gleichstellung.",
+      "zitat": "Daher wollen wir die betriebliche Mitbestimmung […] stärken, indem wir die Mitbestimmungsrechte in Sachen Klima- und Umweltschutz, Qualifizierungsmaßnahmen, Personalentwicklung sowie Gleichstellung im Betrieb erweitern.",
+      "ursachen_ids": [
+        7404
+      ],
+      "pruefsumme": "a7be17a25d121030"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Betriebsratswahlen erleichtern und Beschäftigte schützen, die eine erste Wahl anstoßen",
+      "zitat": "Kein Betrieb ohne Betriebsrat! Betriebsratswahlen müssen einfacher werden, […] Beschäftigte, die die erstmalige Wahl eines Betriebsrats initiieren, müssen gesetzlich besser geschützt werden.",
+      "ursachen_ids": [
+        7404
+      ],
+      "pruefsumme": "163bb82b19851034"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "bund",
+      "beschreibung": "Mehr Kontrollen der Schwarzarbeit durch den Zoll, um Missbrauch zu unterbinden.",
+      "zitat": "Den Missbrauch von Sozialleistungen, heute etwa Bürgergeldbezug bei gleichzeitiger Schwarzarbeit, wollen wir unterbinden – insbesondere durch mehr Kontrollen durch die Finanzkontrolle Schwarzarbeit beim Zoll.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7405
+      ],
+      "pruefsumme": "5822bf4a330797f3"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosenversicherung flexibler gestalten: Versicherte können sich für geringere Beiträge und einen geringeren Anspruch auf Arbeitslosengeld entscheiden.",
+      "zitat": "Deshalb wollen wir die Möglichkeit schaffen, sich für geringere Beitragszahlungen und in der Folge einen geringeren Anspruch auf Arbeitslosengeld zu entscheiden.",
+      "ursachen_ids": [
+        7406
+      ],
+      "pruefsumme": "9aad53b954969ab9"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "bund",
+      "beschreibung": "Dokumentationspflichten beim Mindestlohn vereinfachen",
+      "zitat": "Das Arbeitsrecht wollen wir entschlacken und Dokumentationspflichten beim Mindestlohn vereinfachen.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "db312f22fe0c9c92"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "bund",
+      "beschreibung": "Dauerhafte Finanzierung mobiler Arbeitsrechtsberatung in Muttersprachen",
+      "zitat": "Mobile Arbeitsrechtsberatung in Muttersprachen muss dauerhaft finanziert werden.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "2199ef05fbf173b9"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosenversicherung statt Bürgergeld; langjährig Versicherte sollen bei Arbeitslosigkeit 60 Prozent ihres letzten Nettogehalts erhalten.",
+      "zitat": "Um das Abrutschen in die Grundsicherung zu verhindern, sollen langjährig Versicherte so lange 60 Prozent ihres letzten Nettogehalts erhalten, bis ihnen eine zumutbare Beschäftigung angeboten wird oder sie eigenständig eine gefunden haben.",
+      "ursachen_ids": [
+        7406
+      ],
+      "pruefsumme": "66dd2a02db7c6bbf"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "bund",
+      "beschreibung": "Abbau von Vorschriften sowie Berichts- und Dokumentationspflichten für Mittelstand und Landwirte.",
+      "zitat": "Strangulierende Bürokratie und wettbewerbsverzerrende Vorschriften reduzieren wir durch: […] drastische Reduzierung von Vorschriften, Berichts- und Dokumentationspflichten für Mittelstand und Landwirte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7405
+      ],
+      "pruefsumme": "51a4fda0d9e944b1"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Mitbestimmung im Aufsichtsrat sichern: Schlupflöcher zur Umgehung schließen, Mindestkatalog zustimmungsbedürftiger Geschäfte",
+      "zitat": "Schlupflöcher zur Umgehung der Mitbestimmung im Aufsichtsrat werden wir schließen, wie zum Beispiel bei der Aushebelung der Mitbestimmung durch europäisches Gesellschaftsrecht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7404
+      ],
+      "pruefsumme": "d0a22e6733f4a284"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "Volle Sozialversicherung ab dem ersten Euro statt Minijobs und Midijobs",
+      "zitat": "Volle Sozialversicherung in jedem Arbeitsverhältnis ab dem ersten Euro statt Minijobs, Midijobs und Ausnahmen für ausländische Saisonbeschäftigte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7406
+      ],
+      "pruefsumme": "bcfe065866a3093d"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "bund",
+      "beschreibung": "Versicherungszeiten für Arbeitslosengeld verlängern, Kinderbetreuung und Pflege anerkennen, Zugang für Selbstständige öffnen.",
+      "zitat": "Die Frist zur Erfüllung der Versicherungszeiten soll verlängert werden, Zeiten der Kinderbetreuung und Pflege von Angehörigen müssen anerkannt werden. Für Selbstständige möchten wir den Zugang zur Arbeitslosenversicherung öffnen […]",
+      "ursachen_ids": [
+        7406
+      ],
+      "pruefsumme": "3bd7cc2a2538680d"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Längere Rahmenfristen und kürzere Anwartschaftszeiten, längeres Arbeitslosengeld, höherer Satz und Abschaffung der Sperrzeiten",
+      "zitat": "Mit längeren Rahmenfristen und kürzeren Anwartschaftszeiten verschaffen wir wieder mehr Menschen Zugang zur Arbeitslosenversicherung. Das Arbeitslosengeld soll länger gezahlt und auf 68 Prozent erhöht werden. Sperrzeiten werden abgeschafft.",
+      "ursachen_ids": [
+        7406
+      ],
+      "pruefsumme": "adf6cf03cd417dec"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Beweislast bei den beteiligten Unternehmen, wenn der Verdacht auf Scheinwerkverträge besteht",
+      "zitat": "Wir wollen Scheinwerkverträge wirkungsvoll bekämpfen, damit niemand um seine Beschäftigtenrechte betrogen wird: Bei Verdacht auf Verstöße gegen das Arbeitnehmerüberlassungsgesetz muss die Beweislast bei den beteiligten Unternehmen liegen.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "8b9cbe33ad9baa79"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "bund",
+      "beschreibung": "Rückkehrrecht auf den gleichen oder einen gleichwertigen Arbeitsplatz nach der Elternzeit",
+      "zitat": "Die Situation von Berufsrückkehrer*innen nach der Elternzeit stärken wir […] durch ein ausdrückliches Rückkehrrecht auf den gleichen oder einen gleichwertigen Arbeitsplatz.",
+      "ursachen_ids": [
+        7403
+      ],
+      "pruefsumme": "f914187ddf02db89"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "bund",
+      "beschreibung": "Rechtsberatung für entsandte Beschäftigte absichern.",
+      "zitat": "Die Rechtsberatung für entsandte Beschäftigte wollen wir absichern.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "7dbf61c7e4c0dd13"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "bund",
+      "beschreibung": "Deckel für Unterkunftskosten, die der Arbeitgeber stellt oder vermittelt, und Ausweis auf der Lohnabrechnung",
+      "zitat": "Kosten für Unterkünfte, die der Arbeitgeber stellt oder vermittelt, müssen gedeckelt werden und transparent auf der Lohnabrechnung stehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7405
+      ],
+      "pruefsumme": "4c8dec548d26c9b0"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "bund",
+      "beschreibung": "Weiterbildungsgeld bei Jobverlust, ohne Kürzung des Arbeitslosengeldes",
+      "zitat": "Wer den Job verliert, sollte 90 Prozent des letzten Nettolohns als Weiterbildungsgeld bekommen, ohne dass dadurch der Anspruch auf Arbeitslosengeld gekürzt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7406
+      ],
+      "pruefsumme": "0dd404c58dd6257c"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "bund",
+      "beschreibung": "Missbrauch von Werkverträgen und Leiharbeit beenden.",
+      "zitat": "Wir wollen gesetzliche Grundlagen schaffen, um Minijobs in sozialversicherungspflichtige Beschäftigungsverhältnisse zu überführen und den Missbrauch von Werkverträgen und Leiharbeit zu beenden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7405
+      ],
+      "pruefsumme": "8e2d04bf0da18c48"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "bund",
+      "beschreibung": "In Handwerk, Einzelhandel, Gastronomie und Hotellerie Beweislast bei Dokumentationspflichten umkehren und regelmäßige Nachweise durch ein Anzeigerecht ersetzen.",
+      "zitat": "Wir kehren in Handwerk, Einzelhandel, Gastronomie oder Hotellerie bei Dokumentationspflichten die Beweislast um und ersetzen die regelmäßigen Nachweise durch ein Anzeigerecht von Verstößen.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "14862f1c15201fbc"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld-Regelsatz darf nicht unter das soziokulturelle Existenzminimum sinken.",
+      "zitat": "Das Bürgergeld soll vor Armut schützen, indem es ein soziokulturelles Existenzminimum gewährleistet und die Teilhabe an unserer Gesellschaft ermöglicht. Wir lassen nicht zu, dass der Regelsatz darunter sinkt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7406
+      ],
+      "pruefsumme": "11cf40372d5c777b"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "bund",
+      "beschreibung": "Gründung neuer Betriebsräte unterstützen und Online-Betriebsratswahlen ermöglichen.",
+      "zitat": "Wir unterstützen die Gründung von neuen Betriebsräten und ermöglichen Online-Betriebsratswahlen.",
+      "ursachen_ids": [
+        7404
+      ],
+      "pruefsumme": "511a52e1f3e19433"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Selbstständigen den Zugang zur freiwilligen Arbeitslosenversicherung vereinfachen.",
+      "zitat": "Zu den staatlichen Sozialversicherungssystemen sollen alle Zugang haben – unabhängig davon, ob sie selbstständig oder abhängig beschäftigt arbeiten. Für Selbstständige vereinfachen wir daher den Zugang zur freiwilligen Arbeitslosenversicherung.",
+      "ursachen_ids": [
+        7406
+      ],
+      "pruefsumme": "45a8ff468d70abc8"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "bund",
+      "beschreibung": "Rückzahlung von Fördergeldern, wenn Betriebe bei Förderung Beschäftigungszusagen nicht einhalten und betriebsbedingt kündigen",
+      "zitat": "Wenn Betriebe betriebsbedingte Kündigungen aussprechen und sich nicht an Beschäftigungsvereinbarungen halten oder ökologische Standards ignorieren, müssen sie Fördergelder zurückzahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7408
+      ],
+      "pruefsumme": "10badbeb081e6030"
+    },
+    {
+      "kennung": "M26",
+      "ebene": "bund",
+      "beschreibung": "Betriebsverfassungsgesetz reformieren: Mitbestimmung der Betriebsräte bei Personalplanung, KI, Gesundheitsschutz und Weiterbildung ausbauen",
+      "zitat": "Wir reformieren das Betriebsverfassungsgesetz und werden die Mitbestimmung der Betriebsräte bei strategischer Personalplanung und -bemessung, bei der Einführung von Künstlicher Intelligenz sowie bei Gesundheitsschutz und Weiterbildung im Betrieb zu echten Mitbestimmungsrechten mit Einigungserfordernis ausbauen.",
+      "ursachen_ids": [
+        7404
+      ],
+      "pruefsumme": "0e9202ef2bf4cdb0"
+    },
+    {
+      "kennung": "M27",
+      "ebene": "bund",
+      "beschreibung": "Einheitliches Antragsverfahren für Rehabilitation; medizinische und berufliche Rehabilitation besser verzahnen.",
+      "zitat": "Reha-Verfahren vereinfachen. Wir setzen uns für ein einheitliches Antragsverfahren ein. Medizinische und berufliche Rehabilitation müssen besser verzahnt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7402
+      ],
+      "pruefsumme": "608bf02a9a9c5dd4"
+    },
+    {
+      "kennung": "M28",
+      "ebene": "bund",
+      "beschreibung": "Betriebliches Eingliederungsmanagement stärken und verbindlicher machen, Reha und Prävention ausbauen",
+      "zitat": "Arbeit darf nicht krank machen. […] das betriebliche Eingliederungsmanagement (BEM) stärken und verbindlicher machen sowie Reha und Prävention ausbauen und Zugänge vereinfachen und verbessern.",
+      "ursachen_ids": [
+        7402
+      ],
+      "pruefsumme": "d03858ef340c59fe"
+    },
+    {
+      "kennung": "M29",
+      "ebene": "bund",
+      "beschreibung": "Betriebsratsgründungen sollen nicht verhindert werden.",
+      "zitat": "Wir prüfen weiteren Handlungsbedarf und stellen sicher, dass Betriebsratsgründungen nicht verhindert werden.",
+      "ursachen_ids": [
+        7404
+      ],
+      "pruefsumme": "7ffc064c88d85f3e"
+    },
+    {
+      "kennung": "M30",
+      "ebene": "bund",
+      "beschreibung": "Betriebliche Mitbestimmung soll an die heutige Arbeitswelt angepasst werden.",
+      "zitat": "Zugleich hat sich unser Arbeitsleben stark gewandelt. Deshalb bringen wir die betriebliche Mitbestimmung auf die Höhe der Zeit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7404
+      ],
+      "pruefsumme": "1ea6b7b11d304414"
+    },
+    {
+      "kennung": "M31",
+      "ebene": "bund",
+      "beschreibung": "Arbeitslosengeld stärken: Qualifizierungszeiten während der Arbeitslosigkeit nicht mehr auf die Bezugsdauer anrechnen",
+      "zitat": "Die Versicherungsleistung des Arbeitslosengelds muss wieder gestärkt werden. […] Deshalb werden wir Zeiten einer Qualifizierung während der Arbeitslosigkeit nicht mehr auf die Bezugsdauer des Arbeitslosengelds anrechnen, sodass sich der Anspruch auf Unterstützung durch die Arbeitslosenversicherung entsprechend verlängert.",
+      "ursachen_ids": [
+        7406
+      ],
+      "pruefsumme": "c756afc8de0ad1e3"
+    },
+    {
+      "kennung": "M32",
+      "ebene": "bund",
+      "beschreibung": "Entgelttransparenzgesetz zu einem Entgeltgleichheitsgesetz ausbauen",
+      "zitat": "Das Entgelttransparenzgesetz muss ein Entgeltgleichheitsgesetz werden, um gleiche Bezahlung für gleichwertige Arbeit durchzusetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7405
+      ],
+      "pruefsumme": "ea29c6fa169214a6"
+    },
+    {
+      "kennung": "M33",
+      "ebene": "bund",
+      "beschreibung": "Eltern besser vor Diskriminierung auf dem Arbeitsmarkt schützen, auch im Gleichbehandlungsgesetz.",
+      "zitat": "Wir wollen Eltern vor Diskriminierung auf dem Arbeitsmarkt besser schützen, zum Beispiel auch im Allgemeinen Gleichbehandlungsgesetz (AGG).",
+      "ursachen_ids": [
+        7403
+      ],
+      "pruefsumme": "bc5c4cf462de159c"
+    },
+    {
+      "kennung": "M34",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld zu einer sanktionsfreien individuellen Mindestsicherung umbauen",
+      "zitat": "Wir wollen das Bürgergeld zu einer sanktionsfreien individuellen Mindestsicherung umbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7406
+      ],
+      "pruefsumme": "17e5fea46349b814"
+    },
+    {
+      "kennung": "M35",
+      "ebene": "bund",
+      "beschreibung": "Betriebsratsgründungen erleichtern, unter anderem mit besserem Kündigungsschutz für die Initiatoren von Betriebsratswahlen.",
+      "zitat": "Betriebsratsgründungen wollen wir erleichtern, unter anderem durch einen besseren Kündigungsschutz für die Initiatoren von Betriebsratswahlen.",
+      "ursachen_ids": [
+        7404
+      ],
+      "pruefsumme": "feec7da836d4c54a"
+    },
+    {
+      "kennung": "M36",
+      "ebene": "bund",
+      "beschreibung": "Allgemeinverbindlicherklärung von Tarifverträgen erleichtern und ein Verbandsklagerecht für Gewerkschaften einführen",
+      "zitat": "Wir werden die Allgemeinverbindlicherklärung von Tarifverträgen erleichtern und ein Verbandsklagerecht für Gewerkschaften einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7405
+      ],
+      "pruefsumme": "c85fe08cda112a19"
+    },
+    {
+      "kennung": "M37",
+      "ebene": "bund",
+      "beschreibung": "Schlupflöcher bei der Mitbestimmung schließen, damit Beschäftigte bei strategischen Unternehmensentscheidungen beteiligt sind.",
+      "zitat": "Schlupflöcher aus den deutschen Mitbestimmungsstandards, wie sie sich etwa aus einer Rechtsformumwandlung in eine europäische Aktiengesellschaft ergeben, wollen wir schließen.",
+      "ursachen_ids": [
+        7404
+      ],
+      "pruefsumme": "b1256b03f6458d64"
+    },
+    {
+      "kennung": "M38",
+      "ebene": "bund",
+      "beschreibung": "Erzwingbare Mitbestimmung der Betriebsräte bei Schließung, Verlagerung und Personalbemessung",
+      "zitat": "Bei Betriebsschließung, Verlagerung, Investitionen, Umwelt- und Klimafragen, Personalbemessung, Weiterbildung und der Verhinderungen von Gesundheitsschäden brauchen Betriebs- und Personalräte ein erzwingbares Recht auf Mitbestimmung.",
+      "ursachen_ids": [
+        7404
+      ],
+      "pruefsumme": "a810f72438072255"
+    },
+    {
+      "kennung": "M39",
+      "ebene": "bund",
+      "beschreibung": "Häufigere Kontrollen der Arbeitszeit- und Mindestlohnregeln, mehr Zoll-Personal und höhere Strafen für Unternehmen",
+      "zitat": "Um Beschäftigte und ehrliche Betriebe besser zu schützen, brauchen wir häufigere Kontrollen der Arbeitszeit- und Mindestlohnregelungen, auch durch unkomplizierte Nachweise der Unternehmen per E-Mail. Das Personal beim Zoll zum Aufdecken von Lohnbetrug wollen wir verdoppeln, die Strafen für Unternehmen spürbar erhöhen.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "2953d5644fb8f62b"
+    },
+    {
+      "kennung": "M40",
+      "ebene": "bund",
+      "beschreibung": "Gewerkschaften ein Verbandsklagerecht geben.",
+      "zitat": "Zusätzlich wollen wir die Gewerkschaften mit einem Verbandsklagerecht stärken.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "00aa269ab646ef14"
+    },
+    {
+      "kennung": "M41",
+      "ebene": "bund",
+      "beschreibung": "Mindestlohn ohne Ausnahmen für alle Beschäftigten gelten lassen",
+      "zitat": "Der Mindestlohn muss ohne Ausnahmen gelten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7405
+      ],
+      "pruefsumme": "360f419a5f1e7eeb"
+    },
+    {
+      "kennung": "M42",
+      "ebene": "bund",
+      "beschreibung": "Hilfen beim beruflichen Wiedereinstieg, damit Kinderwünsche nicht an Geld- und Karrieresorgen scheitern.",
+      "zitat": "Hilfen beim beruflichen Wiedereinstieg, damit Kinderwünsche nicht mehr an Geld- und Karrieresorgen scheitern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7403
+      ],
+      "pruefsumme": "c03e49d7bb864aca"
+    },
+    {
+      "kennung": "M43",
+      "ebene": "bund",
+      "beschreibung": "Kündigungsschutz für Eltern bis zum sechsten Lebensjahr des Kindes ausweiten",
+      "zitat": "Wir wollen den Kündigungsschutz für Eltern bis zur Vollendung des sechsten Lebensjahres des Kindes ausweiten.",
+      "ursachen_ids": [
+        7403
+      ],
+      "pruefsumme": "dc81ba4c8cf6fd6c"
+    },
+    {
+      "kennung": "M44",
+      "ebene": "bund",
+      "beschreibung": "Sicherheit in der Veränderung: Unterstützung bei beruflicher Weiterbildung oder Neuorientierung garantieren",
+      "zitat": "Wir werden dafür sorgen, dass es Sicherheit in der Veränderung gibt, und garantieren Unterstützung, wenn berufliche Weiterbildung oder Neuorientierung nötig oder gewollt ist.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7406
+      ],
+      "pruefsumme": "ac9be22a535ce8f3"
+    },
+    {
+      "kennung": "M45",
+      "ebene": "bund",
+      "beschreibung": "Tariftreue als Bedingung für öffentliche Aufträge per Bundestariftreuegesetz",
+      "zitat": "In einem Bundestariftreuegesetz muss festgeschrieben werden, dass öffentliche Aufträge nur noch diejenigen Unternehmen bekommen, die tarifvertragliche Standards einhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7405
+      ],
+      "pruefsumme": "5cfa7cbd31d8c0d8"
+    },
+    {
+      "kennung": "M46",
+      "ebene": "bund",
+      "beschreibung": "Versorgung Impfgeschädigter soll auf die Berufsgenossenschaften übergehen, mit Rehabilitation zur beruflichen Wiedereingliederung.",
+      "zitat": "Die Verantwortung für eine angemessene Versorgung Impfgeschädigter soll zukünftig auf die Berufsgenossenschaften übergehen, um eine deutlich verbesserte Behandlung und Rehabilitation zur beruflichen Wiedereingliederung sicherzustellen.",
+      "ursachen_ids": [
+        7402
+      ],
+      "pruefsumme": "1495a3a811752ee3"
+    },
+    {
+      "kennung": "M47",
+      "ebene": "bund",
+      "beschreibung": "Gegen Scheinselbstständigkeit, Missbrauch von Werkverträgen und Schwarzarbeit entschieden vorgehen.",
+      "zitat": "Gegen Scheinselbstständigkeit, etwa bei Plattformunternehmen, den Missbrauch von Werkverträgen und Schwarzarbeit wollen wir entschieden vorgehen.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "dfd566ac3b89471c"
+    },
+    {
+      "kennung": "M48",
+      "ebene": "bund",
+      "beschreibung": "Bürgergeld in der jetzigen Form abschaffen und durch eine Neue Grundsicherung ersetzen.",
+      "zitat": "Das sogenannte „Bürgergeld“ in der jetzigen Form schaffen wir ab und ersetzen es durch eine Neue Grundsicherung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7406
+      ],
+      "pruefsumme": "217e58ebec96eaa3"
+    },
+    {
+      "kennung": "M49",
+      "ebene": "bund",
+      "beschreibung": "Arbeitszeiterfassung für alle Beschäftigte digital und unbürokratisch ermöglichen und gesetzlich regeln; in Schwarzarbeitsbranchen manipulationssicher.",
+      "zitat": "Die Arbeitszeiterfassung muss für alle Beschäftigten unbürokratisch und digital möglich sein und im Arbeitszeitgesetz geregelt werden. In Branchen, die von Schwarzarbeit betroffen sind, muss dies manipulationssicher erfolgen.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "3bb13678aa6b3508"
+    },
+    {
+      "kennung": "M50",
+      "ebene": "bund",
+      "beschreibung": "Reform des Allgemeinen Gleichbehandlungsgesetzes mit längeren Klagefristen",
+      "zitat": "Zudem fordern wir eine grundlegende Reform des Allgemeinen Gleichbehandlungsgesetzes (AGG), die insbesondere die Klagefristen verlängert",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7407
+      ],
+      "pruefsumme": "1871019ec5ecf54a"
+    },
+    {
+      "kennung": "M51",
+      "ebene": "bund",
+      "beschreibung": "Finanzkontrolle Schwarzarbeit stärken und härter gegen illegale Beschäftigung vorgehen.",
+      "zitat": "Die Finanzkontrolle Schwarzarbeit stärken wir weiter und gehen so härter gegen die vor, die illegale Beschäftigung betreiben oder „schwarz“ arbeiten.",
+      "ursachen_ids": [
+        7405
+      ],
+      "pruefsumme": "9fc2ac7bc2fa287b"
+    }
+  ]
+}
