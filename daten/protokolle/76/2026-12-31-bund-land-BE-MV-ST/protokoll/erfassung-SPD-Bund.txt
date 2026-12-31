@@ -1,0 +1,24 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Vereinfachte Baustandards wie den Gebäudetyp E weiterentwickeln", "ursachen_ids": [], "ursachen_offen": [7601], "zitat": "Vereinfachte Baustandards wie der Gebäudetyp E müssen weiterentwickelt werden.", "seite": 22 },
+    { "beschreibung": "Wohnraummangel überwinden und Planungs- und Genehmigungsverfahren beschleunigen", "ursachen_ids": [], "ursachen_offen": [7603], "zitat": "Wir wollen den akuten Wohnraummangel mit einer Investitions-, Steuer- und Entbürokratisierungsoffensive überwinden und Planungs- und Genehmigungsverfahren beschleunigen.", "seite": 20 },
+    { "beschreibung": "Personalaufbau bei den Sicherheitsbehörden fortsetzen, auch für den Ruhestand der Kolleginnen und Kollegen", "ursachen_ids": [], "ursachen_offen": [7605], "zitat": "Auch dafür wollen wir den Personalaufbau bei den Sicherheitsbehörden konsequent fortsetzen und sichern so auch ihre Stärke, wenn Kolleginnen und Kollegen in den kommenden Jahren verstärkt in den Ruhestand gehen.", "seite": 42 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7602, "seiten": [20, 21, 42, 43, 52], "grund": "Keine Schiedsämter, Schlichtung, Mediation oder Nachbarschaftsberatung. Wohnen (S. 20–22), Sicherheit (S. 42–43) und Kommunen (S. 52) gelesen; Stichwortsuche ohne Treffer." },
+    { "ursache": 7604, "seiten": [42, 43], "grund": "Keine Dienstzeiten, kein Nachtdienst und keine Zuständigkeit des Ordnungsdienstes bei Ruhestörung. Sicherheitskapitel (S. 42–43) gelesen; Feuerwerk-Prüfauftrag (S. 43) ist kein Dienstzeitbezug." },
+    { "ursache": 7606, "seiten": [42, 53], "grund": "Keine Regeln zu Hunden, Sachkunde, Halterschulung oder Rasselisten. Stichwortsuche ohne Treffer; Tierschutz (S. 53) nur allgemein." }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Kapitel 6 Wohnen (S. 20–22), Kapitel 16 Sicherheit (S. 40–46), Kapitel 19 Kommunen (S. 52–53), S. 35 (Schienenlärm). Stichwortsuche im Gesamttext für Lärm, Schall, Baustelle, Nachbar, Hund, Ordnungsamt, Schiedsstelle, Ruhestörung: keine einschlägigen Treffer außer den genannten.
+Maßnahme 1 (S. 22): Gebäudetyp E ohne Schallbezug – R1 verlangt dafür ursachen_offen.
+Maßnahme 2 (S. 20): Planungsbeschleunigung allgemein – R3 nur als ursachen_offen, ohne Lärmbezug.
+Maßnahme 3 (S. 42): Personalaufbau bei Polizei und Sicherheitsbehörden – R4 nur als ursachen_offen, ohne Bezug zu Ordnungsdienst oder Störungen.
+Nicht erfasst: S. 35 Lärmschutz an der Schiene (Schienenlärm, R3 ausgeschlossen). S. 43 Feuerwerk (Prüfauftrag für Kommunen, kein Dienstzeit- oder Personalbezug). S. 42 Pensionsaltersgrenze Polizei (kein Ordnungsdienst). S. 20 Eigenbedarf und Mietrecht (Streit mit Vermietern, nicht 7602). S. 46 Bevölkerungsschutz (Thema 41).
+Richtungen ohne Maßnahme: 7602, 7604, 7606 (siehe nicht_erfasst). 7601, 7603, 7605 nur als ursachen_offen.
+Seiten ohne Text: 1, 2, 67, 68 – keine Rolle gespielt.
+Stand: Beschlussfassung 11. Januar 2025 (S. 68), stimmt mit dem Auftrag überein.

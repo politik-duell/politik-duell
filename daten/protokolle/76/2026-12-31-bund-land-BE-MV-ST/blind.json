@@ -1,0 +1,1229 @@
+{
+  "pruefsumme": "53d481a58247874b9433a8aaab6dcbf9636c04b121c4d04a82c35c1f93360730",
+  "thema": {
+    "id": 76,
+    "name": "Lärm, Streit und Hunde nebenan",
+    "ziel": "Menschen leben zu Hause und im Wohnumfeld ungestört und ohne Gefahr, und Ärger mit Nachbarn wird geklärt, bevor er sich verhärtet."
+  },
+  "ursachen": [
+    {
+      "id": 7601,
+      "beschreibung": "Der vorgeschriebene Mindestschallschutz schließt Belästigungen durch Geräusche aus Nachbarwohnungen nicht aus, auch wenn er eingehalten wird.",
+      "ebene": "land"
+    },
+    {
+      "id": 7602,
+      "beschreibung": "Ärger über Nachbarlärm hängt mit dem Verhältnis zueinander zusammen: Wo es schlechter ist, wird der Lärm eher als Belästigung empfunden.",
+      "ebene": "land"
+    },
+    {
+      "id": 7603,
+      "beschreibung": "Baustellen gehören zu den besonders lästigen Lärmquellen: Baumaschinen laufen im Freien und häufig in unmittelbarer Nähe zu Wohnungen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 7604,
+      "beschreibung": "Das Ordnungsamt ist nicht rund um die Uhr erreichbar: Nachts und am Wochenende springt die Polizei bei Ruhestörungen nur im Eilfall ein.",
+      "ebene": "land"
+    },
+    {
+      "id": 7605,
+      "beschreibung": "Stellen in Ordnungsämtern bleiben unbesetzt: In Berlin waren 2025 von rund 2.483 Vollzeitstellen der bezirklichen Ämter rund 686 nicht besetzt.",
+      "ebene": "land"
+    },
+    {
+      "id": 7606,
+      "beschreibung": "Gefahren durch Hunde werden nicht immer früh erkannt und beherrscht; dabei kommt es unter anderem auf die Sachkunde der Halter an (Studie 2020).",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        7601
+      ],
+      "text": "Zu 1 gehören Schallschutz-Anforderungen für Wohngebäude, Trittschall, Nachrüstung im Bestand und Lärm aus Haustechnik zwischen Wohnungen. Nicht dazu: Verkehrs- und Fluglärm, Clubs, Schimmel. Senkung von Baustandards mit Schallschutzbezug gehört hierher; allgemeines einfacheres Bauen ohne Schallbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        7602
+      ],
+      "text": "Zu 2 gehören Schiedsämter, Schlichtung, Mediation und Konfliktberatung unter Nachbarn, auch bei Streit um Grenze oder Hecke. Nicht dazu: allgemeine Begegnung im Viertel (Thema Zusammenleben im Viertel), Streit mit Vermietern. Behördliches Einschreiten bei Ruhestörung zählt zu 4 oder 5. Nur Nachbarrecht ändern, Ruhezeiten neu regeln oder Gerichte beschleunigen: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        7603
+      ],
+      "text": "Zu 3 gehören Regeln, Überwachung, Arbeitszeiten, lärmarme Maschinen und Anwohnerinformation bei Baustellen, auch gelockerte Lärmauflagen für schnelleres Bauen, wenn Lärm ausdrücklich genannt ist. Nicht dazu: Straßen- und Schienenlärm im Betrieb, Sanierungstempo ohne Lärmbezug. Allgemeine Planungsbeschleunigung: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        7604,
+        7605
+      ],
+      "text": "Zu 4: Dienstzeiten, Nachtdienst, Zuständigkeit, Erreichbarkeit bei Störungen. Zu 5: Stellen, Einstellung, Ausbildung, Bezahlung im Ordnungsdienst, auch mehr Kontrollen (Ruhe, Leinen, Hundekot) mit Personal. Mehr Personal ausdrücklich für Nacht oder Wochenende: beide. Nicht dazu: Polizei gegen Kriminalität, Bürgerämter. Mehr Polizei ohne Bezug zu Störungen oder Kontrollen ohne Angabe zu Personal oder Zeiten: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        7606
+      ],
+      "text": "Zu 6 gehören Sachkundenachweis, Hundeführerschein, Halterschulung, Wesenstest, Leinen-, Maulkorb- und Haltungsauflagen, auch Rasselisten (einführen, ändern, abschaffen). Nur die Durchsetzung durch mehr Personal zählt zu 5, durch längere Dienstzeiten zu 4. Nicht dazu: Hundesteuer ohne Bezug zur Gefahr, Kotbeutel, Tierheime, Wölfe, Tierarztkosten."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Kommunale Ordnungsbehörden für Gewerbe- und Handwerksverstöße in Befugnissen und Kapazitäten stärken",
+      "zitat": "Zudem werden wir die Digitalisierung der Maßnahmen zur Bekämpfung der Schwarzarbeit beschleunigen und die nach Landesrecht für die Kontrolle von handwerks- und gewerberechtlichen Verstößen zuständigen kommunalen Ordnungsbehörden in ihren Befugnissen und Kapazitäten stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "d99ff21b55c89341"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Die Landesbauordnung soll weiter entschlackt und mittelfristig bundesweit vereinheitlicht werden.",
+      "zitat": "Wir werden die Landesbauordnung weiter entschlacken und mittelfristig bundesweit vereinheitlichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "06d03dab3fed9ed5"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Erprobung von Pfefferspray für kommunale Vollzugsbedienstete in einzelnen Kommunen, um deren Eigensicherung zu verbessern.",
+      "zitat": "Die Sicherheit derjenigen erhöhen, die für unsere Sicherheit sorgen: […] Deshalb wollen wir den Einsatz von polizeilichem Pfefferspray in einzelnen Kommunen erproben, um die Eigensicherung der kommunalen Vollzugsbediensteten in bedrohlichen Situationen zu verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "5316f927dd873c19"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Kontaktbereichsbeamtinnen und -beamte sollen intensiver eingesetzt und von zusätzlichen Tätigkeiten entlastet werden.",
+      "zitat": "Um das Sicherheitsgefühl der Bürgerinnen und Bürger zu steigern und den niedrigschwelligen Austausch zwischen Polizei und Bevölkerung zu verbessern, fordern wir, die Kontaktbereichsbeamtinnen und -beamten intensiver einzusetzen und dafür von zusätzlichen Tätigkeiten zu entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "7892bbc67877476f"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Präventionsarbeit vor Ort, um Konflikte frühzeitig zu entschärfen; kommunale Präventionsräte werden unterstützt.",
+      "zitat": "Sicherheit beginnt vor Ort. Präventionsarbeit in Kommunen, Schulen und Vereinen hilft, Konflikte frühzeitig zu entschärfen und Straftaten zu verhindern. Kommunale Präventionsräte und soziale Präventionsangebote werden unterstützt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "8a08b6188d419388"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Gerichtsnahe Mediation in zivil- und verwaltungsrechtlichen Streitigkeiten ausweiten.",
+      "zitat": "Deshalb wollen wir Angebote einer gerichtsnahen Mediation in zivil- und verwaltungsrechtlichen Streitigkeiten ausweiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "0d978d106bc06873"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "land",
+      "beschreibung": "Kontrolle und Registrierung von Hunden, um den illegalen Welpenhandel einzudämmen.",
+      "zitat": "Zugleich wollen wir den illegalen Welpenhandel eindämmen, indem Herkunft, Gesundheit und Registrierung von Hunden konsequent kontrolliert und transparent nachvollziehbar gemacht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7606
+      ],
+      "pruefsumme": "33e31cbe4811f9d2"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Stellenbesetzungsverfahren im Landesdienst gesetzlich auf ein Minimum kürzen, Ziel: ein Monat bis zur Vertragsunterzeichnung.",
+      "zitat": "Grund für die langen Stellenbesetzungsverfahren sind bürokratische Regularien und Beteiligungsvorgaben. Diese wollen wir gesetzlich auf ein Minimum reduzieren. Ziel muss sein, dass binnen eines Monats ein Stellenbesetzungsverfahren abgeschlossen ist und ein Arbeitsvertrag unterzeichnet werden kann.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "05acc6df399671cb"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Ein eigenes Nachbarrechtsgesetz für [Land] einführen, das Streit unter Nachbarn klärt.",
+      "zitat": "Nachbarrechtsgesetz einführen. [Land] ist neben [Land] und [Land] das einzige Bundesland, das kein Nachbarrechtsgesetz hat. […] Ein eigenes auf die hiesigen Verhältnisse zugeschnittenes Nachbarrechtsgesetz ist aber die bessere und verlässlichere Lösung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "9d621dbed0b7151e"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche gemeinsame Kontrollen von Ordnungsamt, Polizei und Zoll, auch im öffentlichen Raum.",
+      "zitat": "Für eine saubere Stadt und die Bekämpfung von Drogenmissbrauch führen wir zusätzliche gemeinsame Kontrollen des Ordnungsamts mit der Polizei und den Zollbehörden ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "bdc6e791d2670987"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Justiz digitalisieren: Videotechnik ermöglicht dezentrale Videovernehmungen und Mediationssitzungen im ganzen Land.",
+      "zitat": "Zweitens treiben wir die Digitalisierung der Justiz weiter voran, damit Verfahren einfacher, schneller und zugleich rechtsstaatlich sicher werden. […] der Einsatz von Videotechnik ermöglicht dezentrale Videovernehmungen, Mediationssitzungen, Beratungsgespräche und Befragungen in ganz [Land].",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "d09ae65a252cd73d"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Mehr sichtbare Polizei in Stadt und Land; Polizeivollzugsdienst bei 7.000 Stellen halten.",
+      "zitat": "Wir sorgen für sichtbar mehr Polizei in Stadt und Land durch eine klare Aufgabentrennung nach Qualifikation. Der auf Initiative [Partei] in der aktuellen Legislatur begonnene Stellenaufwuchs auf 7.000 Stellen im Polizeivollzugsdienst konnte fast erreicht werden. Wir halten an der Zielzahl fest",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "07736c054aafba18"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "land",
+      "beschreibung": "Bauen mit vereinfachten technischen Standards erleichtern, um Baukosten zu senken (ohne Schallbezug im Text).",
+      "zitat": "Um Baukosten zu senken, wollen wir: […] das Bauen mit vereinfachten technischen Standards erleichtern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "144ac0624f003c45"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "500 zusätzliche Polizeistellen bis 2030.",
+      "zitat": "500 neue Polizeistellen bis 2030 bedeuten nicht nur mehr Präsenz auf der Straße, sondern vor allem mehr Zeit für echte Bürger:innennähe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "8c5d09ea767cf498"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Konflikte zwischen Anwohnenden und Clubs sollen früh per Mediation gelöst werden, etwa über das Büro des Nachtlebens.",
+      "zitat": "Konflikte zwischen Anwohnerinnen und Anwohnern, Bezirken und Clubbetreibenden sollen durch frühzeitige Mediation, insbesondere über das „Büro des Nachtlebens“, gelöst werden.",
+      "ursachen_ids": [
+        7602
+      ],
+      "pruefsumme": "8f8c907e5de47163"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Rasseliste abschaffen; stattdessen verhaltensbasierte Gefahreneinschätzung und verpflichtender Hundeführerschein.",
+      "zitat": "Dazu gehört die Abschaffung der wissenschaftlich nicht haltbaren Rasseliste. Ersetzt werden soll sie durch eine verhaltensbasierte Gefahreneinschätzung und einen verpflichtenden Hundeführerschein.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "e2fe8a82c83c4087"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Digitale Verfahren, Online-Anträge und automatisierte Fristenkontrollen in der Justiz, um Verfahren zu beschleunigen.",
+      "zitat": "Wir wollen: […] digitale Verfahren, Online-Anträge und automatisierte Fristenkontrollen,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "252774adb5635554"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Personalschlüssel der Landespolizei anpassen und mehr Polizeibeamte im operativen Dienst einsetzen, damit Präsenz steigt.",
+      "zitat": "Wir werden: den Personalschlüssel der Landespolizei bedarfs- und aufgabengerecht anpassen, und wieder mehr Polizeibeamte im operativen Dienst einsetzen. Sicherheit entsteht durch Präsenz.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "06684e8eb1972c72"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Kommunale und genossenschaftliche Wohnungsunternehmen sollen unter anderem durch vereinfachte Vorschriften entlastet werden.",
+      "zitat": "Stärkung kommunaler und gemeinnütziger […] sowie […] durch gezielte finanzielle Entlastung, vereinfachte […], zinsvergünsƟgte Kredite, um bezahlbaren Wohnraum zu schaffen, zu erhalten und Leerstand entgegenzuwirken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "fc10ce63d6d9883e"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Personalaufwuchs im Polizeivollzugsdienst fortsetzen.",
+      "zitat": "Angesichts steigender Anforderungen an die innere Sicherheit, zunehmender Einsatzlagen und wachsender Aufgabenbereiche werden wir den Personalaufwuchs im Polizeivollzugsdienst weiter fortsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "2c3280f1fae71696"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Müll-Sheriffs in den Ordnungsämtern einsetzen.",
+      "zitat": "Zur besseren Umsetzung setzen wir „Müll - Sheriffs“ in den Ordnungsämtern ein und verbessern die Zusammenarbeit mit Polizei und BSR.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "e3a000956d16c644"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Programme zur gewaltfreien Konfliktlösung und Prävention in den Kiezen fördern.",
+      "zitat": "Wir fördern ressortübergreifende Programme zur gewaltfreien Konfliktlösung und Prävention in den Kiezen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "e9c655855b93382c"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter besser ausstatten.",
+      "zitat": "Die Fahrradstaffel der Polizei bauen wir aus und statten die Ordnungsämter besser aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "61bbdf72c862f942"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Mehr Polizei in Innenstädten und an Schwerpunkten, höherer Kontrolldruck und wirksamere Platzverweise für mehr Ordnung im öffentlichen Raum",
+      "zitat": "Wir sorgen für mehr Sicherheit und Ordnung im öffentlichen Raum, durch mehr Polizei in den Innenstädten und an Kriminalitätsschwerpunkten, höheren Kontrolldruck sowie wirksamere Platzverweise und Aufenthaltsverbote.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "ea74bdac71fb9309"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "bund",
+      "beschreibung": "Befristete Sonderregelung für angespannte Wohnungsmärkte: Ausnahmen vom geltenden Planungsrecht beim Wohnungsbau.",
+      "zitat": "Mit einer befristeten Sonderregelung für angespannte Wohnungsmärkte erlauben wir bei Wohnungsbauvorhaben Ausnahmen vom geltenden Planungsrecht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7603
+      ],
+      "pruefsumme": "88cc862cc3db8af1"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Ein Schiedsstellen-Angebot zur Mediation bei Konflikten in stadtentwicklungspolitischen Streitfällen unterstützen.",
+      "zitat": "„Schiedsstelle“ zur Mediation und ständigen Begleitung von Konflikten in stadtentwicklungspolitischen Streitfällen unterstützen wir.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "c4519dcd13e89f99"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "bund",
+      "beschreibung": "Vereinfachte Baustandards wie den Gebäudetyp E weiterentwickeln",
+      "zitat": "Vereinfachte Baustandards wie der Gebäudetyp E müssen weiterentwickelt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "02cc7d3b8b976d2c"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Erhalt und Ausweitung von Freilaufflächen für Hunde an geeigneten Standorten, mit bereitgestellten Mitteln.",
+      "zitat": "Wir streben die Erhaltung und Ausweitung von Freilaufflächen für Hunde an geeigneten Standorten an und stellen Mittel dafür bereit.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7606
+      ],
+      "pruefsumme": "7914e2ee1a85078f"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "bund",
+      "beschreibung": "Übertriebene Anforderungen an bauliche Standards auf ein sinnvolles Maß zurückführen.",
+      "zitat": "Übertriebene Anforderungen an bauliche Standards werden wir auf ein sinnvolles Maß zurückführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "dcb4daffd95fd87b"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "land",
+      "beschreibung": "Die Dauer von Gerichtsverfahren deutlich verringern, vor allem in der ordentlichen Gerichtsbarkeit und in Verwaltungsverfahren.",
+      "zitat": "Die Verfahrensdauer von Gerichtsprozessen muss deshalb deutlich verringert werden, hier vor allem in der ordentlichen Gerichtsbarkeit und in Verwaltungsverfahren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "bcc4113c7a393684"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Gefahrenabwehr bei Hundehaltenden ansetzen, die ihre Eignung zur Hundehaltung nachweisen müssen.",
+      "zitat": "Stattdessen sollen Strategien zur Gefahrenabwehr bei den Hundehalter*innen ansetzen, die ihre Eignung zur Hundehaltung nachweisen müssen.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "32a81e78b387a9a3"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Parkraumüberwachung über Scan Cars, um die Mitarbeitenden der Ordnungsämter zu entlasten.",
+      "zitat": "Wir werden daher eine konsequente Parkraumüberwachung umsetzen. Die Parkraumüberwachung soll so bald wie möglich über Scan Cars erfolgen. Damit entlasten wir die Mitarbeiter*innen der «Ordnungsämter» und ermöglichen ihnen einen Einsatz in anderen Bereichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "c0a162ac8dc736db"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Feste Kiezreinigungsteams, die bestimmten Bereichen zugeordnet sind und regelmäßig kontrollieren.",
+      "zitat": "Wir wollen feste Kiezreinigungsteams, die klaren Bereichen zugeordnet sind und regelmäßig kontrollieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "d2ec1d52eaab1049"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter durch digitale Parkraumkontrolle mit Scan-Cars entlasten.",
+      "zitat": "Mit digitaler Parkraumkontrolle durch Scan-Cars entlasten wir die Ordnungsämter und schaffen eine gerechtere Nutzung öffentlicher Flächen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "eef6f9c903213c5d"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Landespolizei auf mindestens 7.500 Vollzugsbeamte aufstocken",
+      "zitat": "Wir werden deshalb die Landespolizei auf mindestens 7.500 Vollzugsbeamte aufstocken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "319a0a93b7569eac"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Strukturelle Benachteiligungen der Bezirke bei Personalgewinnung und Personalbindung abbauen.",
+      "zitat": "Strukturelle Benachteiligungen bei der Personalgewinnung und bei der Personalbindung in den Bezirken wollen wir abbauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "ed95e30feee7d565"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "bund",
+      "beschreibung": "Bauauflagen abbauen und Mindeststandards reduzieren, etwa nach dem Vorbild des Gebäudetyps E",
+      "zitat": "Wir werden überzogene Bau-Auflagen abbauen und auf sinnvolle Mindeststandards bei Gebäudeenergie, Brand- und Gesundheitsschutz sowie Statik reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "e694b1a21c241a30"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Einführung eines verpflichtenden Hundeführerscheins nach niedersächsischem Vorbild, um Sicherheit und Verantwortungsbewusstsein der Halter zu erhöhen.",
+      "zitat": "Wir setzen uns für die Einführung eines verpflichtenden Hundeführerscheins nach dem Vorbild [Land] ein, um die Sicherheit zu erhöhen und das Verantwortungsbewusstsein der Halter*innen zu fördern.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "fecaa8feeda88f73"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Generationenübergreifendes Wohnprogramm: Soziale Träger begleiten das Zusammenleben und vermitteln bei Konflikten.",
+      "zitat": "[Partei] entwickelt ein generationenübergreifendes Programm, welches ältere Menschen mit substanziellen finanziellen Anreizen dazu motiviert, junge wohnungssuchende Menschen bei sich aufzunehmen. Soziale Träger begleiten dabei mit einem abgestimmten Konzept das Zusammenleben, vermitteln bei Konflikten und schaffen Sicherheit für beide Seiten – finanziell und menschlich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "5c53df7072fac33a"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter ahnden Verstöße gegen die Mehrwegangebotspflicht und werden dafür personell gestärkt.",
+      "zitat": "Künftig werden Verstöße gegen die Mehrwegangebotspflicht systematisch durch die «Ordnungsämter» geahndet, die hierfür und entsprechend ihren vielfältigen Aufgaben personell und finanziell gestärkt werden.",
+      "ursachen_ids": [
+        7605
+      ],
+      "pruefsumme": "bb1f01ccd2f56473"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Bauen einfacher und günstiger machen: Einfach-Bauen-Gesetz umsetzen, Modulbau und Gebäudetyp E anschieben.",
+      "zitat": "Wir wollen den Mangel an bezahlbarem Wohnraum durch innovatives, schnelles und günstigeres Bauen verringern. Dazu setzen wir das Einfach-Bauen-Gesetz konsequent um und entwickeln es bedarfsgerecht weiter. Zudem werden wir verstärkt Projekte in Modulbauweise und nach dem neuen Standard „Gebäudetyp E” anschieben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "cddb8dee6ac00924"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Landespolizei personell aufstocken und modern ausstatten, um schnelle Reaktionszeiten in der Fläche sicherzustellen",
+      "zitat": "Wir werden die Landespolizei dauerhaft stärken, personell aufstocken und modern ausstatten, um flächendeckend in [Land] schnelle Reaktionszeiten sicherzustellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604,
+        7605
+      ],
+      "pruefsumme": "39a045cb761b23ef"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Mehr Richter*innen, Staatsanwält*innen und Justizbedienstete einstellen, damit Verfahren zügiger laufen.",
+      "zitat": "Für eine unabhängige Justiz werden wir: […] für den Ausgleich der Altersabgänge deutlich mehr Richter*innen, Staatsanwält*innen und Justizbedienstete einstellen und angemessen bezahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "5ccf936379f88cfc"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Freiwillige Bürgerwacht als Hilfe für das Ordnungsamt aufbauen",
+      "zitat": "Wir werden deshalb als eine dritte Säule der Sicherheitsarchitektur vor Ort eine freiwillige Bürgerwacht aufbauen. Die freiwillige Bürgerwacht soll dem Ordnungsamt unterstehen. Sie unterstützt die Arbeit des Ordnungsamtes und der Polizei mit Hilfstätigkeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "3709d08ff80d6abc"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter personell aufstocken, besser ausstatten und regelmäßig im Einsatz trainieren.",
+      "zitat": "Wir setzen uns für eine umfassende Stärkung der Ordnungsämter ein. Dazu gehören eine deutliche personelle Aufstockung, bessere Ausstattung (z.B. mit Bodycams), regelmäßiges Einsatztraining durch die Polizeiakademie [Land] […]",
+      "ursachen_ids": [
+        7605
+      ],
+      "pruefsumme": "b039d6cc97536d1c"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Erhalt von Polizeirevieren, vor allem auf dem Land, um kurze Reaktionszeiten zu sichern.",
+      "zitat": "Erhalt von Polizeirevieren, insbesondere in ländlichen Regionen, zur Sicherung kurzer Reaktionszeiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "4351fd1b3ce38fe9"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Ausreichende Neueinstellungen bei der Landespolizei.",
+      "zitat": "Für eine bürger*innennahe Polizei wollen wir: […] ausreichende Neueinstellungen und eine Reform der Aus- und Fortbildung der Landespolizei […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "ccaa67336bd2b423"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Das Parkläufer-Projekt soll dauerhaft finanziert werden, um Konflikte in Grünanlagen zu deeskalieren und Parkordnungen durchzusetzen.",
+      "zitat": "Wir verstetigen die Finanzierung des „Parkläufer“-Projekts, um Konflikte zwischen Nutzern und Anwohnern öffentlicher Grünanlagen niedrigschwellig zu deeskalieren und die Einhaltung der Parkordnungen sicherzustellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602,
+        7605
+      ],
+      "pruefsumme": "b69fa2e788d4d0f5"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Mehr Polizeipräsenz im öffentlichen Raum, dauerhaft.",
+      "zitat": "Unser Ziel ist eine verstärkte Polizeipräsenz. Die Polizei soll dauerhaft Präsenz im öffentlichen Raum zeigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "d82d8d87f5055259"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "land",
+      "beschreibung": "Ausfinanzierung der Polizei-Dienstposten und bessere Besoldung der Polizeibeschäftigten.",
+      "zitat": "Die Ausfinanzierung der Dienstposten in der Landespolizei und die seit Jahren fehlerhafte amtsangemessene Alimentierung der Polizeibeschäftigten wird umfassend verbessert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "465ae065c54503da"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter sollen rund um die Uhr aktiv sein und Verursacher konsequent ahnden.",
+      "zitat": "Wir setzen uns dafür ein, dass Ordnungsämter rund um die Uhr aktiv sind und Verursacher konsequent ahnden.",
+      "ursachen_ids": [
+        7604
+      ],
+      "pruefsumme": "2bfcaff55a12668a"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Gesetzliche Lärmschutz-Vorgaben für Treffpunkte junger Menschen im öffentlichen Raum anpassen.",
+      "zitat": "Wir schützen junge Menschen zudem vor Verdrängung aus dem öffentlichen Raum, in dem wir die gesetzlichen Vorgaben zum Lärmschutz anpassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "bffc273204b4bee9"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Hunderasseliste abschaffen und ein verhaltensbasiertes Gefährlichkeitskonzept einführen, mit Sachkunde der Halter als Kriterium.",
+      "zitat": "Deshalb setzen wir uns für die Abschaffung der Hunderasseliste und die Einführung eines verhaltensbasierten Gefährlichkeitskonzepts ein, das verhaltensauffällige Hunde nicht pauschal nach Rasse, sondern individuell nach ihrem tatsächlichen Verhalten bewertet. Objektive Kriterien, Sachkunde der Halter und eine behördliche Einzelfallprüfung sollen im Mittelpunkt stehen […]",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "5a2dc910605a0418"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Polizei schneller am Tatort eintreffen lassen und ein Notfall-Funksystem erproben",
+      "zitat": "Die Polizei muss schneller am Tatort eintreffen. Dazu soll das Polizeifunk- und Informationssystem zur digitalen automatischen Bearbeitung von Notfällen in den Streifenwagen erprobt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "a1bd9154c553cadc"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Attraktiver öffentlicher Dienst und verlässliche Personalentwicklung.",
+      "zitat": "Der öffentliche Dienst in [Land] soll ein attraktiver, moderner und tarifgebundener Arbeitgeber sein. Wir sorgen für eine verlässliche Personalentwicklung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "c6d03e2abc7a1024"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Personalaufwuchs bei der Polizei festhalten und die Präsenz von Schutzpolizei und Kriminalpolizei in der Fläche sichern.",
+      "zitat": "Deshalb werden wir am weiteren Personalaufwuchs auf mindestens […] festhalten und weiterhin die bewährte Präsenz von Schutzpolizei, Kriminalpolizei und Wasserschutzpolizei in der Fläche sichern helfen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "b68c814f5b6e0495"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "land",
+      "beschreibung": "Rasseliste abschaffen.",
+      "zitat": "Für mehr Tierschutz und Sicherheit schaffen wir die ungerechte Rasseliste ab und führen einen verpflichtenden Hundeführerschein ein.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "30d49cf1a9dd3462"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "bund",
+      "beschreibung": "Wohnraummangel überwinden und Planungs- und Genehmigungsverfahren beschleunigen",
+      "zitat": "Wir wollen den akuten Wohnraummangel mit einer Investitions-, Steuer- und Entbürokratisierungsoffensive überwinden und Planungs- und Genehmigungsverfahren beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7603
+      ],
+      "pruefsumme": "00606af44de85b74"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Hundeführerschein als Sachkundenachweis für Hundehalter; er ersetzt die Rasseliste.",
+      "zitat": "Der Hundeführerschein ersetzt die Rasseliste und schafft Sicherheit durch Wissen.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "910b5761b9e04d9d"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Mehr Kontaktbereichsbeamt*innen als lokale Ansprechpersonen der Polizei, Präsenz an Hotspots.",
+      "zitat": "Wir wollen Ansätze des „Community Policing“ in die Fläche bringen, um das Vertrauen in die Sicherheitsbehörden zu erhöhen und das Sicherheitsgefühl zu stärken. Dazu zählen mehr Kontaktbereichsbeamt*innen als lokale Ansprechpersonen […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "05ae731a0edfd289"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Polizei personell und sachlich besser ausstatten.",
+      "zitat": "Die Polizei durch ausreichende personelle und sachliche Ausstattung unterstützen, Demokratie- und Grundrechtsbildung in Ausbildung und Fortbildung stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604,
+        7605
+      ],
+      "pruefsumme": "c6efc4ffca7e8e7c"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Stellen und bessere Ausstattung in den Veterinär- und Tierschutzbehörden (kein Ordnungsamt).",
+      "zitat": "Tierschutz setzt ausreichend Personal und gut ausgestattete Behörden voraus. Deshalb sind zusätzliche Stellen, bessere Ausstattung und regelmäßige fachliche Weiterbildung in den zuständigen Ämtern unerlässlich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "6cf33c8f1fd65b5b"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter und Polizei sollen an touristischen Hotspots stärker präsent sein.",
+      "zitat": "Wir wollen die Polizei und die Ordnungsämter befähigen, an touristischen Hotspots stärker präsent zu sein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "bafcb00d1b3fd962"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Multiprofessionelle Krisen-Interventionsteams außerhalb der Polizei, an die Notrufzentralen angebunden.",
+      "zitat": "Wir wollen stattdessen Fähigkeiten im Umgang mit Menschen in psychischen Ausnahmesituationen stärken. Das betrifft Aus- und Fortbildung der Polizeibeamt*innen, vor allem aber die Stärkung nicht-polizeilicher Ressourcen in der Krisenintervention u. a. durch den Aufbau multiprofessioneller Interventionsteams, die nicht Teil der Polizei und an die Notrufzentralen angebunden sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "df553ff41dc56512"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Bezirkspolizei bei den Ordnungsämtern einführen, Befugnisse der Ordnungsamtskräfte erweitern.",
+      "zitat": "Wir wollen die Polizei entlasten, indem wir eine Bezirkspolizei, die bei den Ordnungsämtern angesiedelt ist, einführen. Die Befugnisse der Ordnungsamtskräfte sollen auf Durchgriffsrechte bei nicht erheblichen Straftaten (z. B. Sachbeschädigung) erweitert werden.",
+      "ursachen_ids": [
+        7604
+      ],
+      "pruefsumme": "af6618fef7c75c49"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Baugenehmigungen vereinfachen und beschleunigen, digitales Bauamt unterstützen.",
+      "zitat": "Bauen einfacher, schneller und digitaler machen: Wir vereinfachen und beschleunigen Baugenehmigungen und unterstützen die Kommunen bei der Schaffung eines durchgängig digitalen Bauamtes, für weniger Bürokratie und mehr Tempo beim Wohnungsbau.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "2802393076b4117f"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Schnellere Planungs- und Genehmigungsverfahren beim Bauen, Musterbauten mit Genehmigungsfiktion.",
+      "zitat": "Planungs- und Genehmigungsverfahren werden beschleunigt. Planfeststellungen werden reduziert, Vergaberecht vereinfacht, Musterbauten mit Genehmigungsfiktion ermöglicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "788c9f65fab1816f"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Einstellungsoffensive bei Polizei und Feuerwehr mit Auswahl nach Eignung.",
+      "zitat": "Wir fordern eine Einstellungsoffensive bei Polizei und Feuerwehr – mit Fokus auf qualitativ hochwertiger Auswahl, basierend auf Sprachkenntnissen, körperlicher und charakterlicher Eignung, statt auf Quoten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "62d934611e1a0d10"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Die Personalsituation in den Gerichten und bei Polizei und Feuerwehr soll verbessert werden.",
+      "zitat": "Wir wollen die Personalsituation in den Gerichten, bei der Staatsanwaltschaft, dem Justizvollzug, der Feuerwehr und der Polizei verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "86e4a9124bdb06e2"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Im Sonderwirtschaftsgebiet Frei-Kiez sollen Bauvorschriften maximal entschlackt werden.",
+      "zitat": "Wir schaffen für einen definierten Zeitraum mit definierten Zielen unter dem Namen „Frei-Kiez“ eine wissenschaftlich begleitete Sonderwirtschaftszone […] [Land] nutzt dort konsequent alle bestehenden Experimentierklauseln und regulatorischen Sandboxes, beschleunigt Genehmigungsverfahren auf ein Minimum und entschlackt Bauvorschriften maximal.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "cf4f6664529711a8"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Zielzeiten für zentrale Verfahrensarten festlegen und eine digitale Infrastruktur für schnellere Gerichtsverfahren einführen.",
+      "zitat": "Hierfür werden wir Zielzeiten für zentrale Verfahrensarten definieren und eine digitale Infrastruktur einführen, die Verfahren beschleunigt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "89d266f8d5298583"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Fuß- und Fahrradstreifen der Polizei stadtweit ausweiten.",
+      "zitat": "Fuß- und Fahrradstreifen weiten wir stadtweit aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "9a104258389b8f61"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Personalaufbau bei den Sicherheitsbehörden fortsetzen, auch für den Ruhestand der Kolleginnen und Kollegen",
+      "zitat": "Auch dafür wollen wir den Personalaufbau bei den Sicherheitsbehörden konsequent fortsetzen und sichern so auch ihre Stärke, wenn Kolleginnen und Kollegen in den kommenden Jahren verstärkt in den Ruhestand gehen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "b6ed4370d834524f"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Erleichterung des mehrgeschossigen Holzbaus durch die Umsetzung der Holzbaurichtlinie.",
+      "zitat": "Der mehrgeschossige Holzbau soll durch die Umsetzung der Holzbaurichtlinie erleichtert und gefördert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "b5f4aa5ece1b6f30"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Standardisiertes Mehrfamilienhaus mit vereinfachten, zügigen Genehmigungen und Anerkennung von Typengenehmigungen.",
+      "zitat": "Ein zentraler Baustein ist dabei die Einführung eines standardisierten [Land] Mehrfamilienhauses („[Land]-MFH“). Durch klare Typenbauweisen und serielle Fertigung werden wir Baukosten senken und Planungs- und Genehmigungsprozesse erheblich beschleunigen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "509cb067b9e7ea51"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Stellen im Allgemeinen Ordnungsdienst, Überwachung der illegalen Müllentsorgung hat Vorrang.",
+      "zitat": "Die Überwachung der illegalen Müllentsorgung soll durch die Ordnungsämter gegenüber anderen Aufgaben priorisiert werden. Dazu sollen zusätzliche Stellen im Allgemeinen Ordnungsdienst geschaffen werden.",
+      "ursachen_ids": [
+        7605
+      ],
+      "pruefsumme": "64f3fec8e7e0d667"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Bezirkliche Ordnungsämter stärken, damit die Polizei die Gefahrenabwehr nicht regelmäßig auffangen muss.",
+      "zitat": "Die bezirklichen Ordnungsämter wollen wir stärken, damit sie ihren Aufgaben im Bereich der Gefahrenabwehr endlich gerecht werden können und diese nicht regelmäßig von der Polizei aufgefangen werden müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604,
+        7605
+      ],
+      "pruefsumme": "95a012ea72ea1a01"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Moratorium für neue Bauvorschriften und Entschlackung der Normen (ohne ausgewiesenen Schallschutzbezug).",
+      "zitat": "Ein Moratorium für immer neue Bauvorschriften und eine Entschlackung der Normen ist ebenso notwendig wie Typengenehmigungen für serielles und modulares Bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "f564b2c4fe7500cd"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Personelle Stärkung des Ordnungsamts (und der Polizei), um Ordnung auf den Straßen durchzusetzen.",
+      "zitat": "Ordnung und Sicherheit auf den Straßen setzen wir durch die personelle Stärkung von Ordnungsamt und Polizei durch, auch um der Vision Zero näherzukommen und gefährliches Verhalten im Verkehr umfassender zu ahnden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "4a1cd095ad430fde"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "land",
+      "beschreibung": "Kooperationen mit geprüften privaten Sicherheitsdiensten, um Ordnungsämter zu entlasten.",
+      "zitat": "Gezielte Kooperationen mit geprüften seriösen privaten Sicherheitsdiensten sowie der Einsatz digitaler Technologien sollen darüber hinaus zur Entlastung und effektiveren Verfolgung von Ordnungswidrigkeiten beitragen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "d8bbe75c7e5f5ca4"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Rasselisten für Hunde abschaffen, da sie pauschal diskriminieren.",
+      "zitat": "Wir wollen: […] die bestehenden Rasselisten abschaffen, da sie pauschal diskriminieren und nicht zu mehr Sicherheit beitragen,",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "5bdb6dc2aa476975"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Die Rasseliste für Hunde abschaffen.",
+      "zitat": "Wir lehnen die Vorverurteilung von Hunden aufgrund ihrer Rasse ab und wollen deshalb auch in [Land] die Rasseliste abschaffen.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "a916d91c8fcb3167"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Verbot von Beiß- und Angriffstraining im privaten Gebrauchshundesport.",
+      "zitat": "Zudem fordern wir ein Verbot von Beiß- und Angriffstraining im privaten Gebrauchshundesport, um die Sicherheit der Gesellschaft und das Wohl der Tiere zu gewährleisten.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "d001326c82aefccb"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Wer neu neben bestehende Clubs baut, soll selbst für ausreichenden Schallschutz sorgen (Agent-of-Change).",
+      "zitat": "Gleichzeitig unterstützen wir das sogenannte Agent-of-Change-Prinzip: Wer neu in die Nachbarschaft bestehender Clubs baut, muss selbst für ausreichenden Schallschutz sorgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "1f41d998fa584587"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Verwaltung gezielt über Ausbildungsbetriebe, duale Studiengänge und Quereinstieg für Personal gewinnen.",
+      "zitat": "Die Verwaltung leidet unter Fachkräftemangel. Um diesen zu beheben, soll die öffentliche Hand verstärkt an alle relevanten Ausbildungsbetriebe herantreten, um geeignete Bewerber zu finden. Auch duale Studiengänge in der Verwaltung sollen stärker ausgebaut werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7605
+      ],
+      "pruefsumme": "04d1b847d8b4b91e"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Bauordnungsrechtliche Vorschriften sollen für den Umbau von Bürohäusern zu Wohnraum vereinfacht werden.",
+      "zitat": "Wir werden bauordnungsrechtliche Vorschriften so vereinfachen, dass Bürohäuser schneller in Mehrfamilienhäuser oder zumindest für eine temporäre wohnliche Nutzung (wie etwa studentisches Wohnen) umgebaut werden können und so innerstädtischer Wohnraum geschaffen wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "976fb880fa530f68"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Personalausbau bei der Polizei bis zu einer Zielgröße von 7.000 Vollzugsstellen.",
+      "zitat": "Der Personalausbau bei den Vollzugsbeamt*innen soll konsequent bis zur Zielgröße von 7.000 Stellen fortgesetzt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "95880cecf4d682f4"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämter so aufstellen, dass sie ihre Aufgaben möglichst rund um die Uhr wahrnehmen können.",
+      "zitat": "Wir werden die Ordnungsämter auch fachlich und strukturell weiterentwickeln. Ziel ist es, die Ordnungsämter perspektivisch so aufzustellen, dass sie ihre Aufgaben umfassend und möglichst rund um die Uhr wahrnehmen können, um die Polizei spürbar zu entlasten.",
+      "ursachen_ids": [
+        7604
+      ],
+      "pruefsumme": "fc2b6fd6ada67b44"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "land",
+      "beschreibung": "Konfliktmediation: Fachleute sollen bei Nachbarschaftsstreit helfen und Eskalationen vermeiden.",
+      "zitat": "Konfliktmediator:innen für Nachbarschaftsstreitigkeiten helfen, Eskalationen zu vermeiden – eine präventive Kultur, die Sicherheit durch Verständnis schafft.",
+      "ursachen_ids": [
+        7602
+      ],
+      "pruefsumme": "1e53c08134e20d40"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "bund",
+      "beschreibung": "Genehmigungsverfahren beschleunigen und dem Wohnungsbau Vorrang geben",
+      "zitat": "Wir beschleunigen Genehmigungsverfahren, schaffen überflüssige Umweltgutachten ab und geben dem Wohnungsbau Vorrang.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7603
+      ],
+      "pruefsumme": "e7104eb2c9c5ae77"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "[Land] Bauordnung entschlacken und vereinfachen, damit Bauen schneller geht.",
+      "zitat": "Damit Bauen in [Land] wieder schneller geht, werden wir die umfangreichen Regelungen der [Land] Bauordnung entschlacken und weiter vereinfachen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "e0c1c79bdd1c7238"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "bund",
+      "beschreibung": "Gebäudetyp E: kostengünstigeres, aber sicheres Bauen durch Vorschriften-Abbau im Bauordnungsrecht.",
+      "zitat": "Mit dem Gebäudetyp E – wie „Einfach“ – schaffen wir die Voraussetzungen für kostengünstigeres, aber sicheres Bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "660b0ddd40cb4213"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Landesbauordnung weiterentwickeln: weniger Bürokratie, mehr Spielräume für bezahlbares Bauen.",
+      "zitat": "Die Landesbauordnung weiterentwickeln – weniger Bürokratie, mehr Nachhaltigkeit, mehr Spielräume für bezahlbares Bauen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "e8bf80266197d09e"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Die Rasseliste im Hundegesetz abschaffen.",
+      "zitat": "[Partei] setzen sich dafür ein, die im Gesetz zur Vorsorge gegen die von Hunden ausgehenden Gefahren (HundeG) aufgeführte sogenannte Rasseliste abzuschaffen.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "27119e0b46e1b65b"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "land",
+      "beschreibung": "Die Rasseliste im [Land] Hundegesetz soll abgeschafft werden.",
+      "zitat": "Wir setzen uns für die Abschaffung der Rasseliste im Hundegesetz [Land] (HundeG Bln) ein.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "865612aa96b81e48"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "bund",
+      "beschreibung": "Bauvorhaben durch vereinfachtes serielles Bauen und ein vereinfachtes Genehmigungsverfahren für sozialen Wohnungsbau beschleunigen.",
+      "zitat": "Notwendig ist auch die Beschleunigung von Bauvorhaben, etwa durch die Vereinfachung von seriellem Bauen und die Einführung eines vereinfachten Genehmigungsverfahrens für sozialen Wohnungsbau.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "b802218372bfef19"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Schnellere Verfahren und Vollstreckung im Strafrecht, damit Strafen zeitnah folgen.",
+      "zitat": "Schnellere Verfahren und Vollstreckung im Strafrecht, damit auf die Tat zeitnah die Strafe folgt und Verfahren nicht an Kapazitätsgrenzen scheitern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "65418fa78aadc3a5"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Überflüssige Bauvorschriften abschaffen, um Bauvorhaben zu beschleunigen.",
+      "zitat": "Wir werden überflüssige Bauvorschriften abschaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "ed4405b5dee16dd9"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Polizei stärker im Alltag präsent machen, etwa Beamt*innen zu Fuß in den Quartieren als Ansprechpartner.",
+      "zitat": "Für ein sicheres [Land] wollen wir: […] eine „Bürger*innen-Polizei“ nach skandinavischem Vorbild stärken, mit mehr Präsenz vor Ort, etwa durch Beamt*innen zu Fuß in den Quartieren […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "2806cb1b607b172c"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Staatlich finanzierte Mediationshilfe, damit Bürger:innen Mediation kostenfrei oder stark vergünstigt nutzen können.",
+      "zitat": "Wir wollen: eine staatlich finanzierte „Mediationshilfe“, damit Bürger:innen Mediation kostenfrei oder stark vergünstigt in Anspruch nehmen können,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7602
+      ],
+      "pruefsumme": "9b2ccb31d7650b7e"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Landespolizei bis 2028 auf rund 7.000 Beamte aufstocken (Polizei ohne ausgewiesenen Bezug zu Ruhestörungen).",
+      "zitat": "Wir fordern deshalb eine deutliche Stärkung der Landespolizei. Bis spätestens 2028 braucht [Land] insgesamt rund 7.000 Polizeibeamte, um Einsatzfähigkeit, Präsenz und Ermittlungsarbeit dauerhaft sicherzustellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7604
+      ],
+      "pruefsumme": "1b16c1e11b80ce62"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Landesweite Kennzeichnungs- und Registrierungspflicht für alle Heimtiere.",
+      "zitat": "Wir wollen: […] eine landesweite Kennzeichnungs- und Registrierungspflicht für alle Heimtiere einführen, um Tierhaltung nachvollziehbar zu machen und Aussetzungen sowie Wiederholungsfälle zu verhindern,",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7606
+      ],
+      "pruefsumme": "e7596a51ef408486"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Verpflichtenden Hundeführerschein einführen.",
+      "zitat": "Für mehr Tierschutz und Sicherheit schaffen wir die ungerechte Rasseliste ab und führen einen verpflichtenden Hundeführerschein ein.",
+      "ursachen_ids": [
+        7606
+      ],
+      "pruefsumme": "39016aa7f96f4515"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Sicherheitspartnerschaften zwischen Polizei und Ordnungsämtern ausbauen; gemeinsame Einsätze sollen Regelfall werden.",
+      "zitat": "Wir bauen Sicherheitspartnerschaften zwischen Polizei und Ordnungsämtern flächendeckend aus und machen gemeinsame Einsätze zum Regelfall. Klare Zuständigkeiten, feste Absprachen und abgestimmtes Handeln verhindern Kompetenzgerangel, erhöhen die Präsenz im öffentlichen Raum und sorgen dafür, dass staatliche Autorität geschlossen, effizient und für die Bürger sichtbar wahrgenommen wird.",
+      "ursachen_ids": [
+        7604
+      ],
+      "pruefsumme": "79d37de1008070b0"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Schiedspersonen, Mediation und andere Formen der außergerichtlichen Streitbeilegung gezielt stärken.",
+      "zitat": "Außergerichtliche Streitbeilegung stärken: Schiedspersonen und außergerichtliche Mediatorinnen und Mediatoren sind ein tragender Bestandteil des Rechtsstaates. Sie ermöglichen schnelle, bürgernahe und kostengünstige Lösungen von Konflikten. Wir werden diese Formen der Streitbeilegung gezielt stärken […]",
+      "ursachen_ids": [
+        7602
+      ],
+      "pruefsumme": "221c7e29be7e7ab7"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "Bauordnung vereinfachen: Regelungen für Umbauten, Aufstockungen und bauliche Nebenanlagen vereinfachen, mehr Vorhaben genehmigungsfrei stellen",
+      "zitat": "Zudem werden wir Regelungen für Umbauten, Aufstockungen und bauliche Nebenanlagen vereinfachen und die Landesbauordnung weiter an den Bedürfnissen unserer Bürgerinnen und Bürger und Unternehmen ausrichten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7601
+      ],
+      "pruefsumme": "c0e30290884c834e"
+    }
+  ]
+}

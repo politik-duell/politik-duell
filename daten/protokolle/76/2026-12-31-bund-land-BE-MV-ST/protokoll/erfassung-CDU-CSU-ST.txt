@@ -1,0 +1,54 @@
+{
+  "partei_id": 11,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Schiedspersonen, Mediation und andere Formen der außergerichtlichen Streitbeilegung gezielt stärken.",
+      "ursachen_ids": [7602],
+      "zitat": "Außergerichtliche Streitbeilegung stärken: Schiedspersonen und außergerichtliche Mediatorinnen und Mediatoren sind ein tragender Bestandteil des Rechtsstaates. Sie ermöglichen schnelle, bürgernahe und kostengünstige Lösungen von Konflikten. Wir werden diese Formen der Streitbeilegung gezielt stärken […]",
+      "seite": 59
+    },
+    {
+      "beschreibung": "Zielzeiten für zentrale Verfahrensarten festlegen und eine digitale Infrastruktur für schnellere Gerichtsverfahren einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7602],
+      "zitat": "Hierfür werden wir Zielzeiten für zentrale Verfahrensarten definieren und eine digitale Infrastruktur einführen, die Verfahren beschleunigt.",
+      "seite": 58
+    },
+    {
+      "beschreibung": "Personalaufwuchs im Polizeivollzugsdienst fortsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7605],
+      "zitat": "Angesichts steigender Anforderungen an die innere Sicherheit, zunehmender Einsatzlagen und wachsender Aufgabenbereiche werden wir den Personalaufwuchs im Polizeivollzugsdienst weiter fortsetzen.",
+      "seite": 6
+    },
+    {
+      "beschreibung": "Erprobung von Pfefferspray für kommunale Vollzugsbedienstete in einzelnen Kommunen, um deren Eigensicherung zu verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7605],
+      "zitat": "Die Sicherheit derjenigen erhöhen, die für unsere Sicherheit sorgen: […] Deshalb wollen wir den Einsatz von polizeilichem Pfefferspray in einzelnen Kommunen erproben, um die Eigensicherung der kommunalen Vollzugsbediensteten in bedrohlichen Situationen zu verbessern.",
+      "seite": 9
+    },
+    {
+      "beschreibung": "Baugenehmigungen vereinfachen und beschleunigen, digitales Bauamt unterstützen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7601],
+      "zitat": "Bauen einfacher, schneller und digitaler machen: Wir vereinfachen und beschleunigen Baugenehmigungen und unterstützen die Kommunen bei der Schaffung eines durchgängig digitalen Bauamtes, für weniger Bürokratie und mehr Tempo beim Wohnungsbau.",
+      "seite": 65
+    }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7604, "seiten": [6, 9, 59], "grund": "Sicherheitskapitel (S. 4–9) und Justizkapitel (S. 56–59) gelesen; keine Aussage zu Dienstzeiten, Nachtdienst, Erreichbarkeit bei Ruhestörung oder Zuständigkeit des Ordnungsdienstes." },
+    { "ursache": 7606, "seiten": [6, 9, 59], "grund": "Sicherheitskapitel (S. 4–9) und Justizkapitel (S. 56–59) gelesen; keine Aussage zu Hunden, Sachkunde, Leinen- oder Rasseregeln." }
+  ]
+}
+
+Protokoll:
+- Gelesen: Inhaltsverzeichnis (S. 2); Kapitel „Sicherheit. Ordnung. Migrationswende.“ (S. 4–9); Kapitel „Wohnraum schaffen, Regionen st�rken“ (S. 64–65); Kapitel „Staat effizient und bürgernah“ (S. 53–56); Kapitel „Entschlossener Rechtsstaat“ (S. 56–59); Fundstellen S. 6 und S. 59 vollständig.
+- Ursache 7601 (Schallschutz): kein Schallschutz-Treffer; einzige Stelle ist das allgemeine Bauen (S. 65) → ursachen_offen.
+- Ursache 7602 (Schlichtung): S. 59 Streitbeilegung → Maßnahme. S. 58 Zielzeiten für Gerichte → nach Leitfaden R2 ursachen_offen.
+- Ursache 7604 (Erreichbarkeit/Dienstzeiten): nichts gefunden.
+- Ursache 7605 (Personal Ordnungsdienst): Polizeipersonal (S. 6) ist nach R4 ohne Bezug zu Störungen nur ursachen_offen. Pfefferspray für kommunale Vollzugsbedienstete (S. 9) ist kein Personal, nur Eigensicherung → ursachen_offen (Grenzfall).
+- Ursache 7606 (Hunde): kein Treffer zu Hunden, Leinen, Sachkunde.
+- Nicht erfasst: S. 9 Verschmutzungen im öffentlichen Raum (kein Personal- oder Kontrollbezug angegeben); S. 55 Planungs- und Genehmigungsverfahren beschleunigen (allgemeines Bauen, Planung, kein Schallbezug); S. 59 Schiedsgerichtsbarkeit für Wirtschaft (kein Nachbarschaftsbezug); S. 64 LKW-Stellplätze lärmschutzfreundlich (Verkehrslärm, R1 ausgeschlossen); S. 66–67 Tierheime (Tierschutz, R5 ausgeschlossen).
+- Seiten ohne Text: keine in den passenden Kapiteln.
