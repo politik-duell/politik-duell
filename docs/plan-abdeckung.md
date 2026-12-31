@@ -21,7 +21,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 - [ ] 3 Löcher in vorhandenen Themen
 - [ ] 4 Neue Themen – Themen 47–77 in allen Programmen erfasst (31. 12. 2026); Folgen über das Thema hinaus offen (`/nebenwirkungen-erfassen`)
 - [ ] 5 Neue Haltungen und Forderungen – Block 1 (Haltungen 38–52) und Block 2 (53–62, ohne 57) erledigt; Forderungen nachgetragen (28. 12. 2026)
-- [ ] 6 Nachmessen – Messliste und drei frische Proben; Ziel bei frischen Eingaben noch nicht erreicht
+- [ ] 6 Nachmessen – Messliste und vier frische Proben; Ziel bei frischen Eingaben noch nicht erreicht
 
 ### Trefferquote
 
@@ -42,6 +42,10 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 **Zweite frische Probe (28. 12. 2026, nach den Themen 71–73):** 33 von 40 Eingaben mit Ergebnis (83 %; Probleme 22 von 28, Forderungen 6 von 7, Haltungen 5 von 5; `docs/abdeckung/frisch-2026-12-28-b.json`), gespeichert vor dem Abgleich. Ohne Ergebnis: Strafe wegen vergessenem Ticket, Schulden nach dem Studium, Lärm durch Nachbarn, Belastung von Soldatenfamilien, zunehmende Allergien, lange Wartezeit auf Handwerker, Hundeführerschein. **Maßgeblich für das Ziel „9 von 10“ sind die frischen Proben (zusammen 58 von 70, 83 %), nicht die Messliste.**
 
 **Dritte frische Probe (31. 12. 2026, nach den Themen 74–77):** 35 von 40 Eingaben mit Ergebnis (88 %, `docs/abdeckung/frisch-2026-12-31.json`), gespeichert vor dem Abgleich. **Die Zahl ist zu günstig:** 22 der 40 Eingaben nennen ein Anliegen, das schon in der Messliste oder einer früheren Probe steht (`wiederholt`), eine davon wortgleich. Von den 18 wirklich neuen haben 15 ein Ergebnis (83 %, sehr kleine Zahl). Ohne Ergebnis: kein Wohnheimplatz, volle Tierheime, Spritpreisdeckel, Deutsch lernen als Pflicht, Adoption durch gleichgeschlechtliche Paare. **Folge:** Selbst geschriebene Proben sind erschöpft; die nächste Probe braucht eine unabhängige Quelle für die Anliegen.
+
+**Vierte Probe, unabhängige Themenquelle (31. 12. 2026):** 23 von 40 Anliegen mit Ergebnis (58 %, `docs/abdeckung/petitionen-2026-12-31.json`), gezogen per Zufall aus Titeln öffentlicher Petitionen, gespeichert vor dem Abgleich. Petitionen sind örtlicher und spezieller als typische Eingaben, die Zahl ist also eher eine Untergrenze. Bei 8 der 17 Fehlstellen gibt es ein verwandtes Thema, aber keine passende Ursache. Die übrigen: Handys im Bundestag, ausländischer Führerschein, neue Gaskraftwerke, freie Schulen, Roaming außerhalb der EU, Prüfungen im Studium, Kinderkrankentage, Absatzkrise im Weinbau, Vertragsstrafen auf Parkplätzen.
+
+**Themenblock 4 (aus allen vier Proben):** Studium (Platz, Wohnheim, Prüfungen, Schulden) · Kita- und Schulwege, Schließungen, freie Schulen · Strafgebühren (vergessenes Ticket, Parkplatz) · Haustiere und Tierheime.
 
 **Grenzen der Messung:** Eingaben, Häufigkeit (1–3) und Zuordnung stammen von der KI (`docs/abdeckung/eingaben.json`); der Katalog war ihr beim Schreiben in Umrissen schon bekannt. Ob die Spiel-KI jede Eingabe wirklich so zuordnet, zeigt erst die Stichprobe mit `ki:testset`.
 
