@@ -1,0 +1,29 @@
+{
+  "partei_id": 15,
+  "land": "BE",
+  "massnahmen": [
+    { "beschreibung": "Zweites landeseigenes Tierheim schaffen", "ursachen_ids": [8103], "zitat": "Die Schaffung eines zweiten, landeseigenen Tierheims.", "seite": 83 },
+    { "beschreibung": "Landeszuschuss für die Energiekosten des Tierheims Berlin", "ursachen_ids": [8103], "zitat": "Einen Landeszuschuss für die Energiekosten des Tierheims Berlin.", "seite": 83 },
+    { "beschreibung": "Personalaufstockung der Veterinärämter", "ursachen_ids": [], "ursachen_offen": [8106], "zitat": "Die Personalaufstockung der Veterinärämter.", "seite": 83 },
+    { "beschreibung": "Zentralisierung der Bekämpfung des illegalen Welpenhandels", "ursachen_ids": [], "ursachen_offen": [8106], "zitat": "Die Zentralisierung der Bekämpfung des illegalen Welpenhandels.", "seite": 83 },
+    { "beschreibung": "Stelle der Tierschutzbeauftragten in ein vom Senat unabhängiges Ehrenamt umwandeln", "ursachen_ids": [], "ursachen_offen": [8106], "zitat": "Die Umwandlung der Stelle der Tierschutzbeauftragten in ein vom Senat unabhängiges Ehrenamt.", "seite": 83 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 8108, "seiten": [82, 83], "grund": "Kapitel Natur & Umwelt gelesen (S. 79–84): keine Aussage zu Kastration, Kennzeichnung, Katzenschutzverordnung oder Streunerkatzen. Nebelkrähe und invasive Arten gehören zum Artenschutz (Thema 60)." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "welpenhandel", "ursache": 8106, "richtung": "Mehr kontrollieren" }
+  ]
+}
+
+Protokoll (Thema 81, Haustiere und Tierheime)
+
+Gelesen: Inhaltsverzeichnis (S. 1–6); Kapitel Natur & Umwelt (S. 79–84, Abschnitt „Tierschutz in Berlin stärken“ S. 82–83, Müll und Verwahrlosung S. 83–84); Sport (S. 65–67) und Gesundheit (S. 69–73) nach Stichworten (Tier, Veterinär, Heim, Katze). Fundstellen S. 82 und 83 vollständig gelesen.
+
+Nicht erfasst:
+- S. 83: Abschaffung der Hundesteuer. Keine Tierheim-Finanzierung, nicht zu 8103 und nicht zu 8106.
+- S. 81–82: Invasive Arten, Nebelkrähe, Wanderratte. Artenschutz (Thema 60), nicht Haltung oder Heimtiere.
+- S. 82: Lage des Tierheims Berlin in Hohenschönhausen und die Feststellung, Tierschutz sei eine öffentliche Aufgabe. Lage bzw. Ziel, keine Zusage.
+- Keine Aussage zu Katzen, Kastrationspflicht, Katzenschutzverordnung, Kennzeichnung oder Streunern (8108).
+
+Grenzfälle: Veterinärämter-Personal (S. 83) ist im Tierschutz-Abschnitt genannt, die Forderung selbst nennt aber keinen Bereich (zusammen mit Lebensmittelhygiene in S. 82). Deshalb nur als ursachen_offen 8106. Welpenhandel und Tierschutzbeauftragte (S. 83) ebenfalls nur offen 8106, weil nicht eindeutig „Kontrolle der Haltung“.

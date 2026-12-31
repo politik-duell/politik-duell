@@ -1,0 +1,38 @@
+{
+  "partei_id": 15,
+  "land": "MV",
+  "massnahmen": [
+    {
+      "beschreibung": "Land gleicht Kommunen bei übertragenen Pflichten die Kosten vollständig aus (Konnexität, ohne Tierbezug)",
+      "ursachen_ids": [],
+      "ursachen_offen": [8103],
+      "zitat": "Überträgt das Land oder der Bund den Kommunen neue Pflichten oder höhere Standards, gleicht es die entstehenden Kosten vollständig aus.",
+      "seite": 57
+    }
+  ],
+  "nicht_erfasst": [
+    {
+      "ursache": 8103,
+      "seiten": [57, 71, 74, 75, 76],
+      "grund": "Tierheime, Fundtierpauschalen und Zuschüsse für Tierheime nicht erwähnt; Konnexität (S. 57) ohne Tierbezug als ursachen_offen erfasst."
+    },
+    {
+      "ursache": 8106,
+      "seiten": [74, 75, 76, 79],
+      "grund": "Kontroll- und Meldestellen für Heimtiere, Tierhalteverbote oder Schutz vor Kontrollen nicht erwähnt; Tierschutz-Passagen betreffen Nutztiere, Tiertransporte und Jagd."
+    },
+    {
+      "ursache": 8108,
+      "seiten": [74, 75, 76, 79],
+      "grund": "Katzen, Kastration, Streuner oder Katzenschutzverordnung nicht erwähnt; Jagd und Artenschutz allgemein sind Thema 60."
+    }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Inhaltsverzeichnis (S. 2–3); Landwirtschaftskapitel mit Tierhaltung und Tierwohl (S. 73–76, vollständig); Jagdpassage (S. 79); Konnexität (S. 57); Radwege-Pflichtaufgabe (S. 71, Auszug).
+Volltextsuche im Gesamttext nach Tierheim, Fundtier, Tierschutzverein, Haustier, Katze, Kastration, Streuner, Heimtier, Veterinäramt, Tierhalter: keine Treffer zu Heimtieren oder Tierheimen.
+Nicht erfasst: S. 75 Tierhaltungsstandards und Schlachtstrukturen (Nutztiere, Landwirtschaft, Thema 5501/Tierwohl, nicht Heimtiere); S. 79 Jagd als Tierschutz (Thema 60).
+Grenzfall: Konnexität (S. 57) allgemein, ursachen_offen 8103.
+Richtungen ohne Maßnahme: 8103 Tierheim-Finanzierung und Kommunen; 8106 Kontrolle; 8108 Katzenkastration und Freigang.
+Seiten ohne Text: keine relevanten.

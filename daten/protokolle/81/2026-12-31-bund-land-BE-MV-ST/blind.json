@@ -1,0 +1,976 @@
+{
+  "pruefsumme": "37f7e02b5bd70ad3ba546bbddd7a3b020a2dda79fc3f4f5ccc73d26f843407cf",
+  "thema": {
+    "id": 81,
+    "name": "Haustiere und Tierheime",
+    "ziel": "Menschen und ihre Haustiere finden verlässlich Hilfe und ein Zuhause, die Haltung ist bezahlbar, und Tiere müssen nicht unter Zucht, Handel oder schlechter Haltung leiden."
+  },
+  "ursachen": [
+    {
+      "id": 8101,
+      "beschreibung": "Bei exotischen Heimtieren gibt es Haltungsmängel, auch weil die Informationsquellen unzureichend sind und fundierte Haltungsstandards fehlen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8102,
+      "beschreibung": "Tierfutter ist deutlich teurer geworden: für Hunde und Katzen 2025 um 35,8 % gegenüber 2020 (alle Preise 21,9 %). Manche Halter geraten in Geldnot.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8103,
+      "beschreibung": "Fund- und Abgabetiere in Tierheimen aufzunehmen und zu vermitteln, ist für den privaten Tierschutz in der Regel nicht kostendeckend (Landesregierung NRW, 2023).",
+      "ebene": "land"
+    },
+    {
+      "id": 8104,
+      "beschreibung": "Im Internet können Händler Tiere anonym oder unter falschem Namen anbieten; Herkunft und Gesundheit lassen sich schwer prüfen.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8105,
+      "beschreibung": "Das Qualzuchtverbot ist schwer durchzusetzen, weil der Nachweis im Einzelfall schwierig ist, und Käufern fehlt häufig das Problembewusstsein.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8106,
+      "beschreibung": "Private Tierhaltungen werden nicht regelmäßig kontrolliert, sondern meist erst nach einer Anzeige oder einem Hinweis.",
+      "ebene": "land"
+    },
+    {
+      "id": 8107,
+      "beschreibung": "Vermieter entscheiden über Hunde und Katzen im Einzelfall, und ein Teil der Mietangebote schließt Haustiere aus; Wohnen mit Tier ist unsicher.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8108,
+      "beschreibung": "Unkastrierte Katzen mit Freigang und freilebende Katzen vermehren sich und lassen die Zahl der Streuner immer wieder wachsen.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        8101
+      ],
+      "text": "Zu 1: Sachkunde, Information, Haltungsstandards, Zubehör und Handel bei Exoten und Kleintieren, Positivlisten; Sachkunde für alle Heimtiere. Nicht: Sachkunde nur für Hunde oder Gefahrhunde (Ursache 7606); Identität von Onlineanbietern (4). Vorgaben nur für Hunde oder Katzen: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        8102
+      ],
+      "text": "Zu 2: Futterpreise und -steuern, Hundesteuer, Hilfen für Halter mit wenig Geld, Tiertafeln. Nicht: Tierarztgebühren und Tierarztkosten (Ursache 5508); Zahlungen an Tierheime (3). Hilfen nur für Behandlungskosten: 5508. Allgemeine Entlastungen ohne Tierbezug: nicht zuordnen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        8103
+      ],
+      "text": "Zu 3: Geld für Tierheime: Fundtierpauschalen, Zuschüsse für Betrieb, Bau und Sanierung, Vergütung für Abgabe- und beschlagnahmte Tiere, rechtliche Stellung, Spendenrecht mit Tierheimbezug. Nicht: Kastrationsprogramme (8); Hilfen für Halter (2). Allgemeine Kommunalfinanzen ohne Tierbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        8104
+      ],
+      "text": "Zu 4: Identitätspflicht, Pflichten für Plattformen, Chip und Register gegen illegalen Handel, Import- und Grenzkontrollen, Strafen für Händler. Nicht: Zuchtmerkmale (5). Chippflicht allein für Katzen gegen Streuner: 8."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        8105
+      ],
+      "text": "Zu 5: Qualzuchtverbot, Merkmalslisten, Ausstellungs- und Werbeverbote, Zuchtauflagen, Aufklärung zu Qualzucht, Erhalt der Zuchtfreiheit. Nicht: Zucht von Nutztieren (Thema 55). Onlineverbot für Qualzuchttiere: 5, nicht 4."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        8106
+      ],
+      "text": "Zu 6: Kontrollrechte und Personal für den Heimtierschutz, Meldestellen, Tierhalteverbote, Schutz der Wohnung vor Kontrollen. Nicht: Stallkontrollen (5501); Haltungsstandards (1). Mehr Veterinärpersonal ohne Angabe zum Bereich: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        8107
+      ],
+      "text": "Zu 7: Anspruch auf oder Zustimmungsregeln für Tierhaltung in Mietwohnungen, Rechte der Vermieter, Haftung und Kaution für Tierschäden. Nicht: Miethöhe und Wohnungsbau (Thema 2); Lärm und Hunde nebenan (Thema 76)."
+    },
+    {
+      "nr": 8,
+      "ursachen": [
+        8108
+      ],
+      "text": "Zu 8: Kastrations-, Kennzeichnungs- und Registrierpflicht für Katzen, Katzenschutzverordnungen, Geld für Kastrationen, Umgang mit Streunern. Nicht: Jagd und Artenschutz allgemein (Thema 60). Abschuss wildernder Katzen: 8."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "land",
+      "beschreibung": "Katzenkastrationsverordnung landesweit anwenden, um die Zahl der Streunerkatzen zu mindern.",
+      "zitat": "Insbesondere werden wir die Katzenkastrationsverordnung landesweit anwenden, um die Menge und das Leid der Streuner-Population zu mindern und auch einen Beitrag zum Schutz heimischer Vögel zu leisten.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "1b4d07180d663277"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "land",
+      "beschreibung": "Positivliste für Privathaltung, damit nur geeignete Arten gehalten werden.",
+      "zitat": "Wir fordern die Einführung einer Positivliste für die Privathaltung von Tieren, um sicherzustellen, dass nur geeignete Arten in Privathaushalten gehalten werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "cce91bd80f3f9dfa"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "land",
+      "beschreibung": "Tierquälerei und Verstöße gegen den Tierschutz konsequenter verfolgen und ahnden.",
+      "zitat": "Gleichzeitig sind Tierquälerei und Verstöße konsequenter zu verfolgen und zu ahnden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "07d7ea1209778052"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "land",
+      "beschreibung": "Landesweite Kennzeichnungs- und Registrierungspflicht für alle Heimtiere",
+      "zitat": "Wir wollen: […] eine landesweite Kennzeichnungs- und Registrierungspflicht für alle Heimtiere einführen, um Tierhaltung nachvollziehbar zu machen und Aussetzungen sowie Wiederholungsfälle zu verhindern",
+      "ursachen_ids": [
+        8106
+      ],
+      "ursachen_offen": [
+        8108
+      ],
+      "pruefsumme": "0a5f8813f1e78e0b"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "land",
+      "beschreibung": "Zentrales Landesregister für Tierhaltungs- und Betreuungsverbote schaffen",
+      "zitat": "Wir wollen: […] ein zentrales Landesregister für Tierhaltungs- und Betreuungsverbote schaffen, damit Verstöße nachvollziehbar sind und Verbote nicht durch Wohnortswechsel umgangen werden können",
+      "ursachen_ids": [
+        8106
+      ],
+      "pruefsumme": "0ccc1a321ba0bd89"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "land",
+      "beschreibung": "Funktionierende Konzepte für Katzenkastrationen fördern.",
+      "zitat": "Wir sichern die Finanzierung des Tierheims und fördern funktionierende Konzepte für Katzenkastrationen und Stadttaubenmanagement.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "af22e52f372dde75"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "land",
+      "beschreibung": "Tierheimhunde dauerhaft von der Hundesteuer befreien, um Adoptionen zu fördern.",
+      "zitat": "Zur Förderung von Adoptionen sollen Hunde aus Tierheimen dauerhaft von der Hundesteuer befreit werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "f24845137695079e"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "land",
+      "beschreibung": "Sondervereinbarungen mit Tierärzten zur Durchführung und Finanzierung von Kastrationen.",
+      "zitat": "Mit den Tierärzten im Land sollen Sondervereinbarungen für die Durchführung und Finanzierung von Kastrationen erzielt werden.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "e3c163b03ee5759c"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "land",
+      "beschreibung": "Neue Aufgaben dürfen Kommunen nur übertragen werden, wenn sie vollständig gegenfinanziert sind (Konnexität).",
+      "zitat": "Neue Aufgaben dürfen Kommunen nur übertragen werden, wenn sie vollständig gegenfinanziert sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "c6cd874249f2e62f"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "land",
+      "beschreibung": "Finanzielle Unterstützung für die Kastration freilebender Katzen fortsetzen.",
+      "zitat": "Die finanzielle Unterstützung zur Kastration freilebender Katzen wollen wir fortsetzen.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "338d2af14699eb1f"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "land",
+      "beschreibung": "Echte Konnexität: Kommunen sollen die tatsächlichen Kosten übertragener Aufgaben ausgeglichen bekommen.",
+      "zitat": "Außerdem fordern wir echte Konnexität in Form einer Spitzabrechnung für kommunale Leistungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "ae3fc57836d91d1a"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "land",
+      "beschreibung": "Kostenübernahme nach Beschlagnahmen verbindlich regeln.",
+      "zitat": "Die Kostenübernahme nach Beschlagnahmen muss endlich verbindlich geregelt werden.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "09628277b77ec82b"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "land",
+      "beschreibung": "Versorgung von Fund- und beschlagnahmten Tieren dauerhaft und auskömmlich finanzieren",
+      "zitat": "Wir wollen: […] die Finanzierung staatlicher Aufgaben wie die Versorgung von Fund- und beschlagnahmten Tieren dauerhaft und auskömmlich sichern, um die Kommunen zu entlasten",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "435727f9df2f1ebf"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Handel mit Tieren, besonders im Internet, streng kontrollieren.",
+      "zitat": "Der Handel – insbesondere im Internet – mit Tieren muss streng kontrolliert werden.",
+      "ursachen_ids": [
+        8104
+      ],
+      "pruefsumme": "677edcb8a014e9d2"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Wer eine Leistung veranlasst oder ausweitet, muss für ihre Finanzierung aufkommen (Konnexität), auch bei Mehrkosten für Länder und Kommunen",
+      "zitat": "Wer bestellt, bezahlt. Wir orientieren uns am Grundsatz der Konnexität. Für uns ist klar: Wer eine Leistung veranlasst oder ausweitet, muss für ihre Finanzierung aufkommen. Besonders darauf zu achten ist, wenn Bundesgesetze oder andere Maßnahmen des Bundes bei den Ländern und Kommunen zu Mehrausgaben oder Mindereinnahmen führen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "6d9436c0c7ec68bf"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "land",
+      "beschreibung": "Kommunale Finanzausstattung stärken und stabilisieren.",
+      "zitat": "Die kommunale Finanzausstattung stärken und stabilisieren",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "ee46eaacb8ebe15c"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "land",
+      "beschreibung": "Finanzierung von Tierheimen, Tiertafeln und Wildtierstationen dauerhaft sichern, ergänzt durch einen Notfallfonds.",
+      "zitat": "Die Finanzierung von Tierheim, Tiertafel und Wildtierstationen soll dauerhaft gesichert werden – ergänzt durch einen Notfallfonds für akute Versorgungslagen.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "7508f3339f04620e"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "land",
+      "beschreibung": "Ein unabhängiger hauptamtlicher Landestierschutzbeauftragter soll wiederbelebt werden, mit Budget für Veranstaltungen und Weiterbildungen.",
+      "zitat": "Die Einrichtung eines*r unabhängig agierenden hauptamtlichen Landestierschutzbeauftragten mit einem angemessenen Budget für Veranstaltungen und Weiterbildungen wird wiederbelebt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "ff74d34415b22c22"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "land",
+      "beschreibung": "Hunderasseliste abschaffen und Gefährlichkeit von Hunden nach ihrem Verhalten statt nach der Rasse bewerten.",
+      "zitat": "Deshalb setzen wir uns für die Abschaffung der Hunderasseliste und die Einführung eines verhaltensbasierten Gefährlichkeitskonzepts ein […]. Objektive Kriterien, Sachkunde der Halter und eine behördliche Einzelfallprüfung sollen im Mittelpunkt stehen, um Tierschutz zu stärken, Tierheime zu entlasten und eine sachgerechte Regelung zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "c23924b14002998a"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "land",
+      "beschreibung": "Vollständige Kostenübernahme des Bundes, wenn er Aufgaben auf [Land] überträgt.",
+      "zitat": "Um [Land] Handlungsfähigkeit wieder herzustellen, fordern wir klare gesetzliche Vorgaben zur vollständigen Kostenübernahme bei Aufgabenübertragungen durch den Bund.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "c2da0f18b90c5278"
+    },
+    {
+      "kennung": "M21",
+      "ebene": "land",
+      "beschreibung": "Veterinärämter stärken, damit sie illegalen Tierhandel und Qualzuchten konsequent kontrollieren können.",
+      "zitat": "Wir stärken die Veterinärämter, damit sie illegalen Tierhandel und Qualzuchten konsequent kontrollieren können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "4c2240e9c2466ffd"
+    },
+    {
+      "kennung": "M22",
+      "ebene": "land",
+      "beschreibung": "Zusätzliche Stellen, Ausstattung und Weiterbildung in den zuständigen Tierschutzämtern.",
+      "zitat": "Tierschutz setzt ausreichend Personal und gut ausgestattete Behörden voraus. Deshalb sind zusätzliche Stellen, bessere Ausstattung und regelmäßige fachliche Weiterbildung in den zuständigen Ämtern unerlässlich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "6d5ce3ec7a4ffe70"
+    },
+    {
+      "kennung": "M23",
+      "ebene": "land",
+      "beschreibung": "Tierheime über eine dauerhafte, unkomplizierte Landesfinanzierung für Instandhaltung, Modernisierung und Neubau unterstützen.",
+      "zitat": "Daher sollen die Tierheime im Land mit einer unkomplizierten dauerhaften Finanzierung für Instandhaltung, Modernisierung und Neubau unterstützt werden.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "e77e28afa0cc3cc9"
+    },
+    {
+      "kennung": "M24",
+      "ebene": "bund",
+      "beschreibung": "Strikte Einhaltung des Konnexitätsprinzips, wonach die veranlassende Ebene die Kosten trägt.",
+      "zitat": "Das Konnexitätsprinzip wird im Artikel 104a des Grundgesetzes geregelt. Es besagt, dass diejenige staatliche Ebene, die eine Ausgabe veranlasst, auch die damit verbundene Finanzierung zu leisten hat („Wer bestellt, bezahlt“). In der Praxis wird dieses Prinzip zulasten insbesondere der Kommunen nicht durchgehend eingehalten, was dort zu erheblichen finanziellen Belastungen führt. Wir fordern die strikte Einhaltung des verfassungsrechtlich geregelten Prinzips.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "f8c7c0cba7c74dc4"
+    },
+    {
+      "kennung": "M25",
+      "ebene": "land",
+      "beschreibung": "Katzenschutzverordnungen für Kreise und Gemeinden, mit Hilfen für Kommunen; das Landesgesetz wird angepasst.",
+      "zitat": "Zudem möchten wir Informations- und Aufklärungsangebote für Kommunen und Landkreise bereitstellen, um die Einführung von Katzenschutzverordnungen, beispielsweise zur Kastrationspflicht für Freigängerkatzen, zu erleichtern. Flächendeckende Katzenschutzverordnungen sollen sowohl von Kreisen als auch Gemeinden erlassen werden können, kreisweite Regelungen sind vorrangig anzustreben. Das Landesgesetz wird entsprechend angepasst.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "9b5897f558c79e6b"
+    },
+    {
+      "kennung": "M26",
+      "ebene": "land",
+      "beschreibung": "Tierheime weiterhin finanziell unterstützen, ebenso die ehrenamtliche Tierschutzarbeit.",
+      "zitat": "Wir wollen unsere Tierheime weiterhin unterstützen, ebenso die ehrenamtliche Tierschutzarbeit.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "41196fffd19783a2"
+    },
+    {
+      "kennung": "M27",
+      "ebene": "land",
+      "beschreibung": "Mehrjahresförderungen und ein Krisenfonds für Großeinsätze und Beschlagnahmen.",
+      "zitat": "[Land] braucht Mehrjahresförderungen statt Projektflickwerk und einen Krisenfonds für Großeinsätze oder Beschlagnahmen.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "331f39047f243e11"
+    },
+    {
+      "kennung": "M28",
+      "ebene": "land",
+      "beschreibung": "Auskömmliche Finanzierung der Bezirke sicherstellen, die ihre Handlungsfähigkeit dauerhaft stärkt.",
+      "zitat": "Wir setzen uns für eine auskömmliche, transparente und verlässliche Finanzierung der Bezirke ein, die ihre Handlungsfähigkeit und Eigenverantwortlichkeit dauerhaft stärkt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "c2027c2b546d8611"
+    },
+    {
+      "kennung": "M29",
+      "ebene": "bund",
+      "beschreibung": "Allen, die Tiere halten, Zugang zu den notwendigen Kenntnissen geben.",
+      "zitat": "Wir wollen allen Menschen, die Tiere halten, Zugang zu den notwendigen Kenntnissen geben.",
+      "ursachen_ids": [
+        8101
+      ],
+      "pruefsumme": "1a4e0f21d63e89f9"
+    },
+    {
+      "kennung": "M30",
+      "ebene": "bund",
+      "beschreibung": "Haltungsstandards in Zoos, Gewerbe und Haushalten an die Bedürfnisse der Tiere anpassen.",
+      "zitat": "Die Haltungsstandards in Zoos, im Gewerbe und in Haushalten müssen an die Tiere angepasst werden",
+      "ursachen_ids": [
+        8101
+      ],
+      "pruefsumme": "7f58e9f894a2387e"
+    },
+    {
+      "kennung": "M31",
+      "ebene": "land",
+      "beschreibung": "Auskömmliche und verlässliche Finanzierung der Tierheime sicherstellen",
+      "zitat": "Wir wollen eine auskömmliche und verlässliche Finanzierung der Tierheime sicherstellen, damit diese ihre wichtige Arbeit dauerhaft leisten können.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "c073de9d24d24aef"
+    },
+    {
+      "kennung": "M32",
+      "ebene": "bund",
+      "beschreibung": "Kommerzielle Importe von Wildfängen beenden.",
+      "zitat": "Kommerzielle Importe von Wildfängen und die Einfuhr von Jagdtrophäen wollen wir beenden.",
+      "ursachen_ids": [
+        8101
+      ],
+      "ursachen_offen": [
+        8104
+      ],
+      "pruefsumme": "c397824513f04db9"
+    },
+    {
+      "kennung": "M33",
+      "ebene": "land",
+      "beschreibung": "Stärkere Kontrolle von Online-Plattformen, über die ein Großteil des Heimtierhandels läuft.",
+      "zitat": "Gleichzeitig setzen wir uns für eine stärkere Kontrolle von Online-Plattformen ein, über die ein Großteil des Handels abgewickelt wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "9e876b603e1dc22b"
+    },
+    {
+      "kennung": "M34",
+      "ebene": "land",
+      "beschreibung": "Lebensmittel- und Veterinärüberwachung in den Bezirken stärken.",
+      "zitat": "Gleichzeitig stärken wir die Lebensmittel- und Veterinärüberwachung in den Bezirken",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "8d0d11f973ae7a86"
+    },
+    {
+      "kennung": "M35",
+      "ebene": "land",
+      "beschreibung": "Auf Bundesebene ein bundesweites Register für Tierhaltungs- und Betreuungsverbote.",
+      "zitat": "Auf nationaler Ebene setzen wir uns für ein bundesweites Register für Tierhaltungs- und Betreuungsverbote ein, um die Einhaltung solcher Vorschriften zu gewährleisten.",
+      "ursachen_ids": [
+        8106
+      ],
+      "pruefsumme": "5a1a6e72046bc087"
+    },
+    {
+      "kennung": "M36",
+      "ebene": "land",
+      "beschreibung": "Verlässliche Finanzierung der Tierheime durch das Land und ein Tierschutzfonds.",
+      "zitat": "Wir setzen uns für eine verlässliche Finanzierung von Tierheimen durch das Land ein und fordern die Einrichtung eines Tierschutzfonds, da die derzeitige Förderung häufig unzureichend ist.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "9d5682e884f65068"
+    },
+    {
+      "kennung": "M37",
+      "ebene": "land",
+      "beschreibung": "Landesweite Katzenschutzverordnung nach dem Paderborner Modell und Landesprogramm für Kastration",
+      "zitat": "Wir wollen: […] die Einführung einer landesweiten Katzenschutzverordnung nach dem Paderborner Modell sowie die Auflage eines Landesprogramms zur Förderung von Kastration, Kennzeichnung und Aufklärung",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "45aa1148c7215f00"
+    },
+    {
+      "kennung": "M38",
+      "ebene": "land",
+      "beschreibung": "Katzenschutzverordnung für das gesamte Land",
+      "zitat": "Für einen verantwortungsvollen Tierschutz wollen wir: […] eine Katzenschutzverordnung für das gesamte Land [Land] einführen.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "9042ef2abb736eb6"
+    },
+    {
+      "kennung": "M39",
+      "ebene": "land",
+      "beschreibung": "Unabhängige Tierschutzbeauftragte in der Landesregierung und Verbandsklagerecht für anerkannte Tierschutzorganisationen",
+      "zitat": "Für einen verantwortungsvollen Tierschutz wollen wir: […] einen unabhängigen Tierschutzbeauftragte*n in der Landesregierung einsetzen und ein Verbandsklagerecht für anerkannte Tierschutzorganisationen einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "622be1049eb18ac1"
+    },
+    {
+      "kennung": "M40",
+      "ebene": "land",
+      "beschreibung": "Stärkung der Veterinärämter für die Kontrolle des Qualzuchtverbots.",
+      "zitat": "Wir setzen uns für die Stärkung der Veterinärämter ein, um die Kontrolle und Durchsetzung des Verbots von Qualzuchten anhand der Leitlinien des Bundesministeriums für Landwirtschaft, Ernährung und Heimat (BMLEH) zu verbessern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "ad00fe73aaddda95"
+    },
+    {
+      "kennung": "M41",
+      "ebene": "bund",
+      "beschreibung": "Positivliste zur Haltung von Haustieren, damit exotische Tiere nicht aus der Natur entnommen werden.",
+      "zitat": "Wir fordern eine Positivliste zur Haltung von Haustieren, um exotische Tiere vor der Entnahme aus der Natur zu schützen",
+      "ursachen_ids": [
+        8101
+      ],
+      "pruefsumme": "f7df6a630945377d"
+    },
+    {
+      "kennung": "M42",
+      "ebene": "land",
+      "beschreibung": "Stadttaubenmanagement mit betreuten Taubenschlägen, tierärztlicher Versorgung und Eieraustausch etablieren, um den Nachwuchs zu reduzieren.",
+      "zitat": "In Zusammenarbeit mit den Bezirken und Initiativen wollen wir ein tierschutzgerechtes Stadttaubenmanagement mit betreuten Taubenschlägen, tierärztlicher Versorgung und Eieraustausch flächendeckend etablieren, um den Taubennachwuchs deutlich zu reduzieren.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8108
+      ],
+      "pruefsumme": "e80b24cc49adb16d"
+    },
+    {
+      "kennung": "M43",
+      "ebene": "bund",
+      "beschreibung": "Tierschutzgesetz besser durchsetzen und härtere Strafen bei Verstößen vorsehen.",
+      "zitat": "Wir setzen uns für eine umfassende Reformierung des Tierschutzgesetzes ein Das Gesetz soll besser durchgesetzt werden und härtere Strafen vorsehen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "4e15777375b636bb"
+    },
+    {
+      "kennung": "M44",
+      "ebene": "land",
+      "beschreibung": "Kommunen erhalten für übertragene Aufgaben die nötigen Mittel („Wer bestellt, bezahlt“).",
+      "zitat": "Der Grundsatz „Wer bestellt, bezahlt“ bleibt Leitlinie: Wenn Bund oder Land Kommunen zusätzliche Aufgaben übertragen, müssen sie die dafür die nötigen Mittel bereitstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "88b680045cdddd70"
+    },
+    {
+      "kennung": "M45",
+      "ebene": "land",
+      "beschreibung": "Zweites landeseigenes Tierheim schaffen",
+      "zitat": "Die Schaffung eines zweiten, landeseigenen Tierheims.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "0e93f6e01545559e"
+    },
+    {
+      "kennung": "M46",
+      "ebene": "land",
+      "beschreibung": "Landestierschutzbeauftragten gesetzlich verankern und mit eigenem Budget und ausreichend Personal ausstatten.",
+      "zitat": "Wir wollen Tierschutz wieder stärken, indem wir das Amt einer*eines unabhängigen und weisungsfreien Landestierschutzbeauftragten endlich gesetzlich verankern und mit eigenem Budget und ausreichend Personal ausstatten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "19588407b98efd3b"
+    },
+    {
+      "kennung": "M47",
+      "ebene": "land",
+      "beschreibung": "Steuerausfälle und Mehrkosten von Land und Kommunen durch Bundesgesetze vollständig ausgleichen (Konnexität).",
+      "zitat": "Dass Steuerausfälle oder Mehrkosten des Landes und seiner Kommunen durch Bundesgesetze auch durch die Bundesebene vollständig ausgeglichen werden (Konnexitätsprinzip).",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "6d10616566d86ee6"
+    },
+    {
+      "kennung": "M48",
+      "ebene": "land",
+      "beschreibung": "Das Konnexitätsprinzip umsetzen: Wer Aufgaben bestellt, soll sie vollständig finanzieren.",
+      "zitat": "Das Konnexitätsprinzip muss gelten: Wer Aufgaben bestellt, finanziert sie vollständig.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "d99bfaa5ddd0ae94"
+    },
+    {
+      "kennung": "M49",
+      "ebene": "land",
+      "beschreibung": "Konnexität: Wer Aufgaben an die Kommunen überträgt, muss auch die Finanzierung sicherstellen.",
+      "zitat": "Das Konnexitätsprinzip ist strikt einzuhalten: Wer Aufgaben an die Kommunen überträgt, muss dementsprechend auch die Finanzierung sicherstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "7d568f2a88153027"
+    },
+    {
+      "kennung": "M50",
+      "ebene": "land",
+      "beschreibung": "Die Finanzierung des Tierheims sichern.",
+      "zitat": "Wir sichern die Finanzierung des Tierheims […]",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "0b1d5d738f25f844"
+    },
+    {
+      "kennung": "M51",
+      "ebene": "land",
+      "beschreibung": "Konnexität zwischen Land und Kommunen umsetzen: Wer bestellt, muss auch bezahlen",
+      "zitat": "Wir sorgen dafür, dass unsere Kommunen funktionieren, indem wir: […] eine echte Umsetzung von Konnexität zwischen Land und den Kommunen fördern: Wer bestellt, muss auch bezahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "01d757ad32e9fb45"
+    },
+    {
+      "kennung": "M52",
+      "ebene": "land",
+      "beschreibung": "Zentralisierung der Bekämpfung des illegalen Welpenhandels",
+      "zitat": "Die Zentralisierung der Bekämpfung des illegalen Welpenhandels.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "f7a54ff4a61b97b3"
+    },
+    {
+      "kennung": "M53",
+      "ebene": "land",
+      "beschreibung": "Verbandsklagerecht für Tierschutzverbände einführen",
+      "zitat": "Wir wollen: […] ein Verbandsklagerecht für Tierschutzverbände einführen, damit Verstöße gegen das Tierschutzrecht wirksam geprüft und gerichtlich verfolgt werden können",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "95721286d6732b4d"
+    },
+    {
+      "kennung": "M54",
+      "ebene": "bund",
+      "beschreibung": "Importverbot für Tiere, die in Zoos und Aquarien nicht artgerecht gehalten werden können.",
+      "zitat": "Wir streiten für ein Importverbot von Tieren, die in Zoos und Aquarien nicht artgerecht gehalten werden können",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8104
+      ],
+      "pruefsumme": "7f09c70001ad3265"
+    },
+    {
+      "kennung": "M55",
+      "ebene": "land",
+      "beschreibung": "Landeszuschuss für die Energiekosten des Tierheims [Land]",
+      "zitat": "Einen Landeszuschuss für die Energiekosten des Tierheims [Land].",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "df50c6e4a45e748a"
+    },
+    {
+      "kennung": "M56",
+      "ebene": "land",
+      "beschreibung": "Dauerhafte Grundfinanzierung der Tierheime, statt Projekt- und Spendenfinanzierung.",
+      "zitat": "Wir fordern eine dauerhafte Grundfinanzierung, damit Aufnahme, Versorgung, Prävention und Bildungsarbeit planbar werden.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "e0bef18dcc74a35e"
+    },
+    {
+      "kennung": "M57",
+      "ebene": "land",
+      "beschreibung": "Stelle der Tierschutzbeauftragten in ein vom [Land] unabhängiges Ehrenamt umwandeln",
+      "zitat": "Die Umwandlung der Stelle der Tierschutzbeauftragten in ein vom [Land] unabhängiges Ehrenamt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "22f6e710a1e907cc"
+    },
+    {
+      "kennung": "M58",
+      "ebene": "land",
+      "beschreibung": "Verpflichtende Kastration von Freigängerkatzen",
+      "zitat": "Deshalb setzen wir uns für konkrete Maßnahmen ein, die den Schutz und das Wohl von Tieren in [Land] nachhaltig verbessern. Dazu gehört die verpflichtende Kastration von Freigängerkatzen, um unkontrollierte Vermehrung und damit verbundenes Tierleid zu verhindern.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "048e9e1af8eab8f2"
+    },
+    {
+      "kennung": "M59",
+      "ebene": "land",
+      "beschreibung": "Mindestanforderungen an Haltung in privater Haltung sollen durchgesetzt werden.",
+      "zitat": "Die Mindestanforderungen an Haltung, Platzangebot und Beschäftigung müssen entsprechend den artspezifischen Bedürfnissen durchgesetzt werden, um das Wohlbefinden der Tiere in privater Haltung zu sichern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "4b43804444cc2a96"
+    },
+    {
+      "kennung": "M60",
+      "ebene": "land",
+      "beschreibung": "Konnexitätsgesetz einführen: Wer Aufgaben bestellt, bezahlt; gilt für Land und Bezirke.",
+      "zitat": "Um dieses Ziel zu erreichen, werden wir das in der [Land] Verfassung verankerte Konnexitätsgesetz im Rahmen der Finanzierung der Bezirke etablieren. Das heißt, wir werden mit Blick auf Land und Bezirke das Prinzip „Wer bestellt, bezahlt“ konsequent umsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "9338991229e8df69"
+    },
+    {
+      "kennung": "M61",
+      "ebene": "land",
+      "beschreibung": "Tierheime und Tierschutzvereine stärker fördern, auch mit Blick auf Investitionsbedarf und Kostendruck.",
+      "zitat": "Die Tierheime und Tierschutzvereine sowie Gnadenhöfe leisten wertvolle Arbeit im Tierschutz. Wir werden sie stärker fördern und dabei auch den gestiegenen Investitionsbedarf und Kostendruck berücksichtigen.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "7a8a285e49b30970"
+    },
+    {
+      "kennung": "M62",
+      "ebene": "land",
+      "beschreibung": "Für die Kastration von Straßenkatzen sollen Gelder bereitgestellt werden.",
+      "zitat": "Für die Kastration von Straßenkatzen sollen Gelder bereitgestellt werden.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "5b6677985fa71a46"
+    },
+    {
+      "kennung": "M63",
+      "ebene": "bund",
+      "beschreibung": "Tierheime und Auffangstrukturen finanziell besser unterstützen und entlasten.",
+      "zitat": "Tierheime und andere Auffangstrukturen sowie Notfallnummern sind bundesweit am Limit. Wir wollen, dass sie finanziell besser unterstützt und entlastet werden.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "f9e6bc362f4c41fb"
+    },
+    {
+      "kennung": "M64",
+      "ebene": "land",
+      "beschreibung": "Pauschale Zuweisungen an Kommunen erhöhen.",
+      "zitat": "Eine Erhöhung der pauschalen Zuweisungen an Kommunen, z. B. der Infrastrukturpauschale oder der Regionalbudgets.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "bd1a7f85780a4a07"
+    },
+    {
+      "kennung": "M65",
+      "ebene": "land",
+      "beschreibung": "Landesweites Kastrationsprogramm für Katzen umsetzen.",
+      "zitat": "Landesweites Kastrationsprogramm für Katzen umsetzen",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "5152164f45eae2bb"
+    },
+    {
+      "kennung": "M66",
+      "ebene": "land",
+      "beschreibung": "Tierheime, Auffangstationen und Tierschutzorganisationen verlässlich finanziell unterstützen",
+      "zitat": "Für einen verantwortungsvollen Tierschutz wollen wir: […] Tierheime und Auffangstationen für Wildtiere sowie Tierschutzorganisationen verlässlich finanziell unterstützen.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "c7b1574af76fe5e1"
+    },
+    {
+      "kennung": "M67",
+      "ebene": "land",
+      "beschreibung": "Gezielte Landesmittel für Fälle von Animal Hoarding bereitstellen",
+      "zitat": "Wir wollen: […] im Landeshaushalt gezielte Mittel für Fälle von Animal Hoarding bereitstellen",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "391f356424ea09e4"
+    },
+    {
+      "kennung": "M68",
+      "ebene": "land",
+      "beschreibung": "Das [Land] Tierheim soll ausreichend finanziert werden, damit es Tierschutzbildung und Aufklärung anbieten kann.",
+      "zitat": "Das Tierheim [Land] wird ausreichend finanziert, damit es Tierschutzbildung und Aufklärung rund um die tiergerechte Haltung anbieten kann.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "23584b12a59dfc44"
+    },
+    {
+      "kennung": "M69",
+      "ebene": "bund",
+      "beschreibung": "Zucht stärker auf Tiergesundheit ausrichten und Qualzuchten endgültig beenden.",
+      "zitat": "Wir werden die Zucht stärker auf Tiergesundheit ausrichten und die bereits verbotenen Qualzuchten von Tieren endgültig beenden.",
+      "ursachen_ids": [
+        8105
+      ],
+      "pruefsumme": "abd9cbdc65b4ec03"
+    },
+    {
+      "kennung": "M70",
+      "ebene": "land",
+      "beschreibung": "Landesweite Kastrationspflicht für freigehende Katzen.",
+      "zitat": "Weiterhin setzen wir uns für eine landesweite Kastrationspflicht für freigehende Katzen ein.",
+      "ursachen_ids": [
+        8108
+      ],
+      "pruefsumme": "de89716965d38c62"
+    },
+    {
+      "kennung": "M71",
+      "ebene": "land",
+      "beschreibung": "Taubenmanagement mit betreuten Taubenschlägen, in denen die Population durch Austausch der Eier reguliert wird.",
+      "zitat": "Wir wollen ein Taubenmanagement einführen, mit dem das Tierwohl mit Aspekten der Stadtsauberkeit verknüpft wird. In betreuten Taubenschlägen in Zuständigkeit der Bezirke soll gesundes Futter und Wasser bereitstehen, die Schläge gereinigt und durch Austausch der Eier die Population reguliert werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8108
+      ],
+      "pruefsumme": "8e1389536807b390"
+    },
+    {
+      "kennung": "M72",
+      "ebene": "land",
+      "beschreibung": "Land gleicht Kommunen bei übertragenen Pflichten die Kosten vollständig aus (Konnexität, ohne Tierbezug)",
+      "zitat": "Überträgt das Land oder der Bund den Kommunen neue Pflichten oder höhere Standards, gleicht es die entstehenden Kosten vollständig aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "d6003c9d8120fb4e"
+    },
+    {
+      "kennung": "M73",
+      "ebene": "land",
+      "beschreibung": "Tierheime und Veterinärämter finanziell und strukturell stärken, Fördermittel unbürokratischer vergeben.",
+      "zitat": "Tierheime und Veterinärämter benötigen eine erheblich bessere finanzielle und strukturelle Unterstützung, und Fördermittel müssen unbürokratischer vergeben werden.",
+      "ursachen_ids": [
+        8103
+      ],
+      "pruefsumme": "14cbd75f90e0b72f"
+    },
+    {
+      "kennung": "M74",
+      "ebene": "bund",
+      "beschreibung": "Qualzuchten und medizinisch nicht notwendige Eingriffe verbieten.",
+      "zitat": "Qualzuchten und medizinisch nicht notwendige Eingriffe in die körperliche Unversehrtheit wollen wir verbieten",
+      "ursachen_ids": [
+        8105
+      ],
+      "pruefsumme": "c3f55bfef733f709"
+    },
+    {
+      "kennung": "M75",
+      "ebene": "land",
+      "beschreibung": "Herkunft, Gesundheit und Registrierung von Hunden sollen konsequent kontrolliert werden, um illegalen Welpenhandel einzudämmen.",
+      "zitat": "Zugleich wollen wir den illegalen Welpenhandel eindämmen, indem Herkunft, Gesundheit und Registrierung von Hunden konsequent kontrolliert und transparent nachvollziehbar gemacht werden.",
+      "ursachen_ids": [
+        8106
+      ],
+      "pruefsumme": "f2cdbd15439e747f"
+    },
+    {
+      "kennung": "M76",
+      "ebene": "bund",
+      "beschreibung": "Wild gefangene Tiere dürfen nicht in Zootierhandlungen verkauft werden.",
+      "zitat": "Wild gefangene Tiere dürfen nicht in Zootierhandlungen verkauft werden",
+      "ursachen_ids": [
+        8101
+      ],
+      "pruefsumme": "8208e222f2bf3e29"
+    },
+    {
+      "kennung": "M77",
+      "ebene": "land",
+      "beschreibung": "Landesweites Verbot der Haltung und Nutzung von Wildtieren durch Privatpersonen und in Zirkussen",
+      "zitat": "Schließlich setzen wir uns für ein landesweites Verbot der Haltung und Nutzung von Wildtieren in Zirkussen und durch Privatpersonen ein, um Tierleid konsequent zu verhindern und artgerechte Alternativen zu fördern.",
+      "ursachen_ids": [
+        8106
+      ],
+      "pruefsumme": "fd3994384bdda9d2"
+    },
+    {
+      "kennung": "M78",
+      "ebene": "bund",
+      "beschreibung": "Illegalen Tierhandel und Qual von Tieren als Straftaten konsequent bestrafen",
+      "zitat": "Umweltkriminalität ist kein Kavaliersdelikt. Umweltverschmutzung, illegaler Tierhandel, illegale Tötung und Qual von Tieren sind Straftaten, die genauso konsequent bestraft werden müssen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8104
+      ],
+      "pruefsumme": "2749b8145fa00252"
+    },
+    {
+      "kennung": "M79",
+      "ebene": "land",
+      "beschreibung": "Personalaufstockung der Veterinärämter",
+      "zitat": "Die Personalaufstockung der Veterinärämter.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "c63364b2af73b1b4"
+    },
+    {
+      "kennung": "M80",
+      "ebene": "bund",
+      "beschreibung": "Handel mit Tieren streng regulieren und Anonymität im Internet bekämpfen.",
+      "zitat": "Der Handel mit Tieren muss streng reguliert werden Anonymität im Internet, Wilderei und der illegale Wildtierhandel müssen bekämpft werden",
+      "ursachen_ids": [
+        8104
+      ],
+      "pruefsumme": "b6b006921f196746"
+    },
+    {
+      "kennung": "M81",
+      "ebene": "land",
+      "beschreibung": "Landestierschutzbeauftragte mit eigenem Budget und unabhängiger Arbeit ausstatten",
+      "zitat": "Wir wollen: […] die/den Landestierschutzbeauftragten mit einem eigenen Budget und klaren Bedingungen für unabhängige Arbeit ausstatten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8106
+      ],
+      "pruefsumme": "fb7104f128194f78"
+    },
+    {
+      "kennung": "M82",
+      "ebene": "land",
+      "beschreibung": "Aufgabenübertragungen an Kommunen vollständig finanzieren und das Konnexitätsprinzip anwenden.",
+      "zitat": "Wir stehen dafür ein, dass Aufgabenübertragungen an die Kommunen zukünftig vollständig finanziert werden. Das Konnexitätsprinzip wird uneingeschränkt angewendet, bestehende Aufgabenübertragungen werden überprüft und nachfinanziert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8103
+      ],
+      "pruefsumme": "01cb27d06a7f950f"
+    }
+  ]
+}
