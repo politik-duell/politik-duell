@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { MOCK_DATEN, type Daten } from '../data/quelle'
-import { fortschritt, fuerBeideErfasst, haltungStand, instrumentStand, statistik, themenStand } from './stand'
+import { fortschritt, fuerBeideErfasst, haltungStand, instrumentStand, statistik, suchTreffer, themenStand } from './stand'
 
 describe('Datenstand (#/themen)', () => {
   it('zählt Themen, Ursachen und Maßnahmen', () => {
@@ -154,4 +154,14 @@ it('kennzeichnet eine noch nicht gesuchte Ursache trotz vorhandener Bundesprogra
     })),
   }
   expect(fortschritt(daten).themen).toEqual({ gesamt: 1, vollstaendig: 0, begonnen: 1 })
+})
+
+describe('Suche in der Übersicht', () => {
+  const text = 'Müll, Verpackung und Verschwendung – Geräte lassen sich nicht reparieren'
+  it('findet Wortteile, unabhängig von Groß- und Kleinschreibung, Umlauten und Reihenfolge', () => {
+    for (const b of ['müll', 'MUELL', 'verpack', ' reparieren  müll ']) expect(suchTreffer(text, b)).toBe(true)
+  })
+  it('verlangt jedes Wort', () => {
+    expect(suchTreffer(text, 'müll rente')).toBe(false)
+  })
 })
