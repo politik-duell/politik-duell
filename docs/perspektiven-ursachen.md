@@ -2221,3 +2221,113 @@ Verworfenes und wörtliche Zitate: [Recherchebericht 77](ursachen-berichte/77.md
 - 7703: Es gilt die erste Fassung des Agenten (SIPRI 2026). Die zweite nannte die NATO-Erweiterung als Mitursache „laut Friedensforschung“, gestützt auf einen einzelnen Blogbeitrag des PRIF (2022), dessen Aussage den neuen Ost-West-Konflikt betrifft. Der verlinkte Beleg trug außerdem den Teil zur Eskalation nicht.
 - Verworfen deshalb: NATO-Erweiterung als Ursache des Krieges. Sie wird in der Forschung vertreten, zwei neuere Fachaufsätze (Hauter 2026; Goldgeier und Taylor 2026) widersprechen. Maßnahmen zur NATO-Erweiterung und zur Sicherheitsordnung werden nach dem Leitfaden trotzdem bei 7703 erfasst. Vor der menschlichen Freigabe erneut prüfen.
 - 7708: Die 45 Prozent aus der Studie von 2012 betreffen unerkannte oder unbehandelte Fälle; die Beschreibung ist darauf angepasst.
+
+## Studium: Studienplatz, Wohnheim, Abschluss und Schulden (78)
+
+Stand: 31. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Probe mit Petitionstiteln und früheren Proben (`docs/plan-abdeckung.md`). Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Studierende bekommen einen Platz in ihrem Fach und ein Zimmer, erhalten zustehende Förderung rechtzeitig, schließen ohne drückende Schulden ab und finden passende Arbeit.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7801 | In einigen Fächern gibt es viel mehr Bewerbungen als Plätze: Im Wintersemester 2025/26 kamen an Universitäten je Studienanfänger 3,0 Bewerbende in Medizin und 5,5 in Psychologie. | Land | [destatis.de](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Tabellen/studierende-anfaenger-bewerber-sfh.html) (A) | Zu wenige Plätze (Fachschaften, Ärzteverbände, Opposition); Vergabe und Auswahlkriterien ungeeignet (Hochschuldebatte); Nachfrage ballt sich auf wenige Fächer und Orte (Hochschulen, wirtschaftsnah); zusätzliche Bewerbende von privaten und ausländischen Hochschulen (Fachverbände) |
+| 7802 | Das Wohnangebot für Studierende reicht nicht für die Nachfrage. 2025 lag in 33 von 70 untersuchten Städten die Miete für kleine Wohnungen oder WG-Zimmer über der BAföG-Pauschale von 380 Euro. | Land | [bbsr.bund.de](https://www.bbsr.bund.de/BBSR/DE/startseite/topmeldungen/wohnen-studierende-auszubildende.html) (B; Destatis A) | Zu wenig geförderter Neubau (gewerkschaftsnah, links, Studierendenwerke); Bauen zu teuer und langsam (wirtschaftsnah, liberal); Nachfrage wächst, auch durch Zuzug und internationale Studierende (konservativ, rechts); Pauschale hinkt Mieten nach (Studierendenvertretungen) |
+| 7803 | Studienförderung läuft teils über Schulden: BAföG gibt es an Hochschulen in der Regel zur Hälfte als Darlehen. Studienkredite kommen mit Zinsen hinzu. | Bund | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/baf_g/__17.html) (A) | Darlehensanteil ist falsch (links, gewerkschaftsnah); Kreditzinsen zu hoch oder schwankend (Studierendenvertretungen); Eigenbeitrag durch Darlehen ist angemessen (wirtschaftsnah, liberal, konservativ) |
+| 7804 | Bis zu 70 % der Berechtigten beziehen kein BAföG (Studie 2025). Ohne Antrag halten sich 82,2 % fälschlich für nicht förderfähig; nur 13,2 % kennen den Anspruch, davon scheuen 62 % Schulden. | Bund | [fit.fraunhofer.de](https://www.fit.fraunhofer.de/de/geschaeftsfelder/mikrosimulation-und-oekonometrische-datenanalyse/bildung-und-beruf.html) (B) | Berechtigte sind schlecht informiert (Forschung); Schuldenangst (links); Antrag zu kompliziert (alle Richtungen); Förderung zu eng an das Elterneinkommen gebunden, elternunabhängig fördern (liberal, links); Familie ist vorrangig zuständig (konservativ) |
+| 7805 | BAföG-Ämter kommen teils nicht nach: In München dauerte die Bearbeitung Ende 2026 im Schnitt sechs bis neun Monate, laut Stadt wegen vieler Anträge und Personalengpässen. | Land | [stadt.muenchen.de](https://stadt.muenchen.de/news/bafoeg-aktuelle-hinweise.html) (A, eine Stadt) | Zu wenig Personal (gewerkschaftsnah); Recht zu kompliziert (Bundesrat, wirtschaftsnah); Verfahren nicht durchgehend digital (liberal) |
+| 7806 | Hochschulen fehlt Geld: In Hessen müssen sie 2026 rund 30 Millionen Euro (1,3 % des Budgets 2025) einsparen, Stellen fallen weg. Viele Gebäude sind zudem sanierungsbedürftig. | Land | [hessen.de](https://hessen.de/presse/hochschulpakt-2026-2031-unterzeichnet) (A, ein Land; Wissenschaftsrat B) | Grundfinanzierung zu niedrig oder gekürzt (links, gewerkschaftsnah, Rektorate); Mittel zu stark befristet und projektgebunden (Gewerkschaften); Hochschulen sollen Schwerpunkte setzen und wenig gefragte Angebote aufgeben (Länder, Haushaltspolitik); Bauverfahren zu langsam (wirtschaftsnah) |
+| 7807 | Voraussetzungen der Studierenden und Anforderungen des Studiums passen oft nicht zusammen. 28 % der deutschen Bachelorstudierenden der Anfangsjahrgänge 2016/17 brachen ab. | Land | [idw-online.de](https://idw-online.de/de/news799836) (B) | Vorbereitung durch die Schule reicht nicht (konservativ); Fachwahl passt nicht (CHE); Betreuung und Lehre zu schwach (progressiv); Anforderungen zu hoch oder Studium zu verschult (Studierendenvertretungen); Zulassung zu offen (konservativ, liberal) |
+| 7808 | Für Einsteiger gibt es weniger Stellen, vor allem wegen schwacher Wirtschaft, auch durch Transformation und KI. Arbeitslose Akademiker unter 30: 23.000 (Sept. 2021), rund 46.000 (Sept. 2026). | Bund | [arbeitsagentur.de](https://www.arbeitsagentur.de/presse/2026-44-arbeitsmarkt-fuer-akademikerinnen-hoehere-arbeitslosigkeit-aber-weiterhin-gute-beschaeftigungschancen) (A) | Schwache Konjunktur (alle); Standortbedingungen und Kosten (wirtschaftsnah); zu wenig öffentliche Investitionen (gewerkschaftsnah); KI und Strukturwandel (alle); zu viele studieren, zu wenige in Ausbildung (konservativ, rechts) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 78](ursachen-berichte/78.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate und Zahlen am Original bestätigt, auch der Sanierungsstau (Wissenschaftsrat, Drs. 9470-22).
+- 7804: In der ersten Fassung standen Fehleinschätzung des Anspruchs und Angst vor Schulden gleichwertig nebeneinander. Die 62 Prozent gelten nur für die 13,2 Prozent, die ihren Anspruch kennen.
+- 7805 ruht auf einer Stadt (München), 7806 bei den Kürzungen auf einem Land (Hessen).
+- Offene Lücke: wechselnde Prüfungsordnungen, dazu fand sich kein Beleg.
+
+## Schulweg, Schulschließungen und freie Schulen (79)
+
+Stand: 31. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Probe mit Petitionstiteln und früheren Proben (`docs/plan-abdeckung.md`). Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Kinder erreichen eine passende Schule oder Kita sicher und mit zumutbarem Weg; Familien können sich auf den Standort verlassen und die gewählte Schule bezahlen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7901 | Es gibt weniger kleine Kinder. In Ostdeutschland sank die Zahl der unter Dreijährigen 2020 bis 2025 um 21,4 %; das IW hält dort einen Rückbau der Kita-Plätze für unvermeidbar. | Land | [iwkoeln.de](https://www.iwkoeln.de/studien/wido-geis-thoene-weniger-kinder-brauchen-weniger-kitaplaetze-eine-betrachtung-der-entwicklung-von-bedarf-und-bestand-an-betreuungsplaetzen.html) (C, arbeitgebernah; Destatis A) | Zu wenige Kinder, Standorte zurückbauen (Fachleute, Haushälter); Standorte trotz weniger Kinder halten, Finanzierung nach Kopfzahl gefährdet sie (Gewerkschaften, ländliche Vertreter); mehr Familien und Geburten nötig (konservativ, rechts) |
+| 7902 | Länder knüpfen Schulen an Mindestzahlen, in Sachsen etwa 15 Kinder für die erste Grundschulklasse (Stand 2024). Werden sie nicht erreicht, kann der Standort infrage stehen. | Land | [revosax.sachsen.de](https://www.revosax.sachsen.de/vorschrift/4192-Saechsisches-Schulgesetz) (A; ZDF C) | Vorgaben zu streng, „Kurze Beine, kurze Wege“ (Opposition, Kommunen); kleine Schulen zu teuer oder pädagogisch schwach, größere Einheiten nötig (Haushälter, Ministerien) |
+| 7903 | Kreise sparen bei der Schülerbeförderung. 2026 strich der Landkreis Freudenstadt wegen seiner Haushaltslage Zuschüsse zu Schülerfahrkarten und erhöhte Eigenanteile. | Land | [kreis-fds.de](https://www.kreis-fds.de/aenderung-schuelerbefoerderungskosten) (A, einzelne Kreise) | Kreise überfordert, Land soll zahlen (Kommunen); Eigenanteile und Anspruchsgrenzen zu eng (sozialpolitisch); Kosten zu hoch, Leistungen begrenzen (Haushälter) |
+| 7904 | Morgens häufen sich Fahrten zu Ausbildung und Beruf, der Nahverkehr wird überlastet. In Ingolstadt ist er laut Uni-Studie (2022) vor allem zwischen 7 und 8 Uhr stark gefragt. | Land | [ku.de](https://www.ku.de/fileadmin/190803/Publikationen/Bericht_Staffelung_Unterrichtsbeginnzeiten_Ingolstadt_2022.pdf) (B; MiD 2023 B) | Zu wenige oder zu kleine Busse (Eltern, Interviewte in Ingolstadt); alle Schulen beginnen zur selben Zeit (Verkehrsforschung); Fahrten anders organisieren (Interviewte) |
+| 7905 | Neun von zehn Eltern halten den Schulweg 2025 für sehr oder eher sicher. Wer ihn unsicher findet, nennt häufiger fehlende Radwege, schwer einsehbare Kreuzungen oder marode Straßen. | Land | [dguv.de](https://dguv.de/de/mediencenter/pm/barometer-bildung-2025.jsp) (B) | Infrastruktur für Rad und Fuß fehlt (ökologisch, links); Tempo zu hoch (ökologisch); pauschale Tempolimits sind nicht die Lösung (liberal, konservativ) |
+| 7906 | Autos und Elterntaxis vor der Schule gefährden Kinder. 2025 sagten rund zwei Drittel der befragten Eltern, ihre Schule habe ein Problem mit Elterntaxis. | Land | [dguv.de](https://dguv.de/de/mediencenter/pm/barometer-bildung-2025.jsp) (B) | Zu viel Autoverkehr vor Schulen (ökologisch, Verbände); Eltern fahren, weil Wege unsicher oder lang sind (Autoklubs, liberal); Halteplätze fehlen (Autoklubs) |
+| 7907 | Der Staat ersetzt freien Schulen nicht alle Kosten. In Sachsen erhalten neue Schulen anfangs 40 % des Ausgabensatzes; freie Schulen verlangen dort in der Regel Schulgeld. | Land | [schule.sachsen.de](https://www.schule.sachsen.de/finanzierung-4561.html) (A) | Zuschüsse zu niedrig (freie Träger, liberal, konservativ); Privatschulen gut finanziert, öffentliche Schulen haben Vorrang (Gewerkschaften, links); Länder setzen das Sonderungsverbot nicht durch (progressiv); Schulgeld ist Folge zu knapper Finanzhilfe und Teil der Privatschulfreiheit (liberal, Träger) |
+| 7908 | Wo sich mehr Kinder anmelden, als Plätze da sind, gehen Erstwünsche leer aus. In Schleswig-Holstein geschah das 2025 an Gemeinschaftsschulen mit Oberstufe in 946 Fällen. | Land | [schleswig-holstein.de](https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/III/Presse/PI/2025/April/20250430_weiterfuehrende_Schulen) (A) | Zu wenige Plätze oder zu wenig Schulbau (alle); Nachfrage ballt sich an einzelnen Schulen (Fachleute); Wahlfreiheit durch Schulbezirke beschränkt (liberal); Zuzug erhöht den Bedarf (rechts, Kommunen); Übergangsempfehlung steuert die Nachfrage (konservativ) |
+
+Symptomgruppen: „Der Schulweg meines Kindes ist gefährlich“ (7905, 7906).
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 79](ursachen-berichte/79.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate am Original bestätigt.
+- 7904 (voller Schulbus) blieb unter einer Bedingung des Agenten: Der Ergebnisbericht „Mobilität in Deutschland 2023“ (S. 113) nennt eine „sehr prägnante Morgenspitze im ÖPNV, die zwischen 7:00 und 8:00 Uhr liegt und stark durch den Schülerverkehr geprägt ist“. Die Überlastung selbst belegt nur die Studie aus Ingolstadt, und zwar als Ausgangslage.
+- 7903 stützt sich auf einzelne Landkreise. Freudenstadt streicht Zuschüsse, kürzt aber ausdrücklich keine Fahrten; der Ortenaukreis stellt einen Direktbus ein.
+- 7901: Hauptquelle ist arbeitgebernah. Schulen sind dort nicht belegt und laufen über 7902.
+
+## Bußgelder, Strafen und Vertragsstrafen (80)
+
+Stand: 31. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Probe mit Petitionstiteln und früheren Proben (`docs/plan-abdeckung.md`). Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen zahlen nur Strafen und Zusatzkosten, die nachvollziehbar und für sie tragbar sind, und Regeln gelten spürbar für alle.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 8001 | Ohne gültigen Fahrschein kann pauschal bis zu 60 Euro verlangt werden, auch bei eigenem Versehen. Nur wer eine persönliche Zeitkarte binnen einer Woche nachweist, zahlt 7 Euro. | Bund | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/befbedv/__9.html) (A) | Versehen wird wie Absicht behandelt (Verbraucherschutz); Ticketkauf und Tarife sind zu fehleranfällig (Fahrgastvertretungen); der Aufschlag ist zur Abschreckung nötig (Verkehrsunternehmen) |
+| 8002 | Fahren ohne Fahrschein ist eine Straftat. Wer die Geldstrafe nicht zahlen kann, kommt oft in Haft: In Berlin traf das laut Studie von 2026 die Hälfte der deshalb Bestraften. | Bund | [uni-koeln.de](https://uni-koeln.de/en/research/research-news/detail-forschungsmeldung-en/massnahmen-zur-vermeidung-von-haft-erreichen-vulnerable-menschen-oft-nicht) (B) | Strafrecht kriminalisiert Armut (eher links, grün, Teile SPD, Anwaltverein); Strafbarkeit ist nötig, weil sonst Zahlende die Dummen sind (eher konservativ, Richterbund teils, Verkehrsunternehmen); Betroffenen fehlt Hilfe und Alternative zur Zahlung (Sozialverbände) |
+| 8003 | Bußgelder haben meist feste Beträge. Bei geringfügigen Verstößen zählt das Einkommen in der Regel nicht, sodass dieselbe Summe Menschen mit wenig Geld härter trifft. | Bund | [bundestag.de](https://www.bundestag.de/resource/blob/1170340/WD-7-002-26.pdf) (A; WD 7-002/26 B) | Gleiche Summe belastet ungleich (eher links); gleicher Verstoß, gleiche Strafe ist gerecht (eher liberal, konservativ) |
+| 8004 | Auch kleine Forderungen werden durch Inkasso teurer: Bis 50 Euro unbestrittener Forderung errechnen sich die Kosten aus einem Gebührenwert von 31,50 Euro (Stand Dezember 2026). | Bund | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/rvg/__13.html) (A; vzbv 2019 B) | Kosten stehen in keinem Verhältnis (Verbraucher- und Schuldnerberatung); Schuldner zahlen nicht, Gläubiger dürfen nicht auf Kosten sitzen bleiben (Inkassowirtschaft) |
+| 8005 | Auf privaten Parkplätzen kann schon durch das Abstellen eine Vertragsstrafe anfallen (BGH 2019). Die Verbraucherzentrale Rheinland-Pfalz rügte 2026 schlecht lesbare Schilder eines Betreibers. | Bund | [bundesgerichtshof.de](https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2019/2019164.html) (A; Verbraucherzentrale RP C) | Regeln unklar, Forderungen hoch (Verbraucherschutz); Betreiber müssen Kundenplätze vor Fremdparkern schützen, Fehler liegen bei Nutzenden (Betreiber, Handel) |
+| 8006 | Beim Parken kann sich der Verstoß rechnen: In Freiburg (Daten 2019) war Nichtbezahlen wegen seltener Kontrollen und niedriger Bußgelder im Zentrum in 86 % der Ort-Zeit-Einheiten günstiger. | Land | [ideas.repec.org](https://ideas.repec.org/a/eee/trapol/v116y2022icp248-257.html) (B) | Zu wenige Kontrollen und Personal (Polizeigewerkschaften, Verkehrsverbände); Kontrollen zielen auf Einnahmen statt auf Sicherheit (eher liberal, AfD-nahe Debatte, Autofahrerverbände); Strafen schrecken nicht ab (eher grün, links, Unfallforschung); Bußgelder sind schon zu hoch und treffen Pendler (eher FDP, AfD, Autofahrerverbände) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 80](ursachen-berichte/80.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate am Original bestätigt. Der Kölner Abschlussbericht zu 8002 war nicht abrufbar; es gilt die Meldung der Universität.
+- 8001: Wer eine persönliche Zeitkarte nachweist, zahlt 7 Euro. Die erste Fassung überging das.
+- 8006 gilt nur fürs Parken in einer Stadt mit Daten von 2019. Rasen bleibt bei Thema 64.
+- Verworfen mangels Beleg: Bußgelder generell zu niedrig oder zu hoch, Kontrollen als Einnahmequelle.
+
+## Haustiere und Tierheime (81)
+
+Stand: 31. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Probe mit Petitionstiteln und früheren Proben (`docs/plan-abdeckung.md`). Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen und ihre Haustiere finden verlässlich Hilfe und ein Zuhause, die Haltung ist bezahlbar, und Tiere müssen nicht unter Zucht, Handel oder schlechter Haltung leiden.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 8101 | Bei exotischen Heimtieren gibt es Haltungsmängel, auch weil die Informationsquellen unzureichend sind und fundierte Haltungsstandards fehlen. | Bund | [service.ble.de](https://service.ble.de/ptdb/index2.php?detail_id=57204&site_key=141) (B) | Halter wissen zu wenig, Sachkunde fehlt (Tierschutz, Tierärzte); Information und Beratung beim Kauf reichen nicht (Zoofachhandel, liberal); zu leichte Verfügbarkeit (Tierschutz) |
+| 8102 | Tierfutter ist deutlich teurer geworden: für Hunde und Katzen 2025 um 35,8 % gegenüber 2020 (alle Preise 21,9 %). Manche Halter geraten in Geldnot. | Bund | [destatis.de](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_N069_73.html) (A; Tierschutzbund C) | Gebührenordnung für Tierärzte treibt Kosten (Halter, marktliberal); allgemeine Teuerung, wenig Einkommen (sozialpolitisch); Gebühren sind nötig für die Versorgung (Tierärzteschaft) |
+| 8103 | Fund- und Abgabetiere in Tierheimen aufzunehmen und zu vermitteln, ist für den privaten Tierschutz in der Regel nicht kostendeckend (Landesregierung NRW, 2023). | Land | [landtag.nrw.de](https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-5629.pdf) (A; WD 5-108/20 B) | Kommunen erstatten zu wenig (Tierschutz); Kommunen und Länder sind finanziell überlastet (Kommunalseite); Bund und Länder fördern Bau und Betrieb zu wenig (Tierschutz, links-grün); Fundtiere sind Pflicht der Kommune, Abgabetiere Sache der Halter (ordnungspolitisch) |
+| 8104 | Im Internet können Händler Tiere anonym oder unter falschem Namen anbieten; Herkunft und Gesundheit lassen sich schwer prüfen. | Bund | [bundesrat.de](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/24/1041/16.html) (C; EU-Kommission A) | Anbieter nicht identifizierbar (Länder, Tierschutz); Rückverfolgbarkeit und Grenzkontrolle fehlen (EU, sicherheitsorientiert); Nachfrage nach billigen Welpen (breit) |
+| 8105 | Das Qualzuchtverbot ist schwer durchzusetzen, weil der Nachweis im Einzelfall schwierig ist, und Käufern fehlt häufig das Problembewusstsein. | Bund | [lgl.bayern.de](https://www.lgl.bayern.de/tiergesundheit/tierschutz/tierhaltung_heimtiere/et_qualzuchten.htm) (A; Uni Gießen C) | Verbot zu unbestimmt, Vollzug schwach (Tierschutz, Veterinäre); Käufer wollen das Aussehen trotz Wissen (Wissenschaft); Züchter können selbst gegensteuern, pauschale Verbote treffen die Falschen (Zuchtverbände, liberal) |
+| 8106 | Private Tierhaltungen werden nicht regelmäßig kontrolliert, sondern meist erst nach einer Anzeige oder einem Hinweis. | Land | [gesetze-im-internet.de](https://www.gesetze-im-internet.de/tierschg/__16.html) (A; Landratsamt Dachau A) | Kontrolle nur bei Anlass (Tierschutz); Schutz der Wohnung setzt Grenzen (liberal, konservativ); Ämter überlastet (nur für Nutztiere gefunden); verbindliche Haltungsvorgaben fehlen (Tierschutz) |
+| 8107 | Vermieter entscheiden über Hunde und Katzen im Einzelfall, und ein Teil der Mietangebote schließt Haustiere aus; Wohnen mit Tier ist unsicher. | Bund | [lexetius.com](https://lexetius.com/2013,972) (A; ImmoScout24 C) | Mietende hängen von Einzelfallentscheidung ab (Mieterseite); Vermieter haben berechtigte Sorge um Schäden und Nachbarn (Eigentümerseite) |
+| 8108 | Unkastrierte Katzen mit Freigang und freilebende Katzen vermehren sich und lassen die Zahl der Streuner immer wieder wachsen. | Land | [presse.sachsen-anhalt.de](https://presse.sachsen-anhalt.de/not-rated/2021/01/05/informationskampagne-kastration-von-katzen-ist-tierschutz) (A; YouGov B) | Halterkatzen sind unkastriert (Tierschutz); Regeln gelten nur stellenweise (Tierschutz); Halterverantwortung statt Pflicht (liberal); Kastration der Streuner braucht Geld (Kommunen, Vereine) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 81](ursachen-berichte/81.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate am Original bestätigt, bei 8103 in der Drucksache 18/5629 des Landtags NRW (S. 3).
+- 8105: Die zunächst genannte Interviewstudie stammt nach dem Abstract aus der Schweiz und entfiel; an ihre Stelle trat das Bayerische Landesamt für Gesundheit und Lebensmittelsicherheit.
+- 8101 gilt nur für exotische Heimtiere. Unüberlegt angeschaffte Hunde und Katzen sind nicht abgedeckt, weil nur Verbandsangaben lesbar waren. Vor der menschlichen Freigabe erneut suchen.
+- Tierarztkosten bleiben bei 5508.
