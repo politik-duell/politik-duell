@@ -62,5 +62,495 @@
   "freigabe": {
     "datum": "2026-12-31",
     "art": "ki"
-  }
+  },
+  "instrumente": [
+    {
+      "id": 15298,
+      "name": "Parkverstöße mit Scan-Fahrzeugen kontrollieren (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt an seltenen Kontrollen an; ein Pilot in Heidelberg war etwa zwölfmal so effizient wie eine Fußstreife. Ob dadurch weniger falsch geparkt wird, ist kaum gemessen; Technik, Personal und Kosten sind vor dem Regelbetrieb zu klären.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/effizientere-parkraumkontrolle-mit-scan-fahrzeug-in-heidelberg-1",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15299,
+      "name": "Falschparken konsequent ahnden, ohne konkretes Mittel (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Eine Freiburger Studie nennt spürbares Entdeckungsrisiko als Voraussetzung, damit Regeln wirken. Offen bleibt, mit welchem Personal oder Verfahren öfter kontrolliert werden soll; Kontrollen liegen meist bei den Kommunen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://researchonline.ljmu.ac.uk/id/eprint/29337/",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [8001, 8002, 8003, 8004, 8005, 8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Recht und Ordnung (S. 38–40) und Verkehr (S. 74–75), Verbraucher und Staat (S. 77–79) gelesen. Nichts zu erhöhtem Beförderungsentgelt, Schwarzfahren, Bußgeldbemessung, Inkasso, Vertragsstrafen oder Parkverstößen. Das Umwidmen von Parkplätzen wird abgelehnt (S. 74), betrifft aber keine Strafen.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "massnahmen": [
+        {
+          "id": 15300,
+          "instrument": 15299,
+          "beschreibung": "Gegen Falschparker, die den Verkehr behindern, konsequent vorgehen.",
+          "ursachen_ids": [8006],
+          "zitat": "Gegen Falschparker, die den fließenden Verkehr behindern, ist konsequent vorzugehen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=69",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15301,
+          "instrument": 15298,
+          "beschreibung": "Scan-Cars einsetzen, um Kontrollen im Parkraum effizienter und weniger personalintensiv zu machen.",
+          "ursachen_ids": [8006],
+          "zitat": "Darüber hinaus sprechen wir uns für den Einsatz von Scan-Cars aus, um Kontrollen effizienter und weniger personalintensiv zu machen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=70",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Kommunen (S. 40–43, Abschnitt 6 Sicherheit und Ordnung) und Mobilität (S. 124–127) gelesen; Stichwortsuche Parken, Parkverstoß, Bußgeld, Verwarnung, Ordnungsamt ohne Treffer zu Parkverstößen. Nur Ordnungsdienste und Videoüberwachung allgemein (R6 nicht dazu).",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel „Staat effizient“ (S. 53–55), „Entschlossener Rechtsstaat“ (S. 56–59) und „Bezahlbare Mobilität“ (S. 60–63) gelesen; nichts zu Parkverstößen, Parkkontrollen oder Bußgeldhöhe.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [8001, 8002, 8003, 8004, 8005, 8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Verkehr (S. 34–36), Staat (S. 37–38) und Finanzen (S. 16–17) gelesen; Stichwortsuche im Gesamttext (Bußgeld, Strafe, Schwarzfahren, Inkasso, Vertragsstrafe, Parkverstoß). Nichts zu Beförderungsentgelt, Bußgeldhöhe, Inkassokosten oder Parkplatz-Vertragsstrafen.",
+        "stand": "2026-12-31",
+        "treffer": 1,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "massnahmen": [
+        {
+          "id": 15302,
+          "instrument": 15298,
+          "beschreibung": "Parkraumbewirtschaftung ausweiten und Parkverstöße mit Scan-Cars effizienter kontrollieren.",
+          "ursachen_ids": [8006],
+          "zitat": "Wir weiten Parkraumbewirtschaftungszonen aus, entlasten Anwohnende bei der Parkplatzsuche und kontrollieren effizienter mit Scan-Cars.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=26",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15303,
+          "beschreibung": "Bußgelder und Parkgebühren an aktuelle Preisentwicklungen anpassen.",
+          "ursachen_ids": [8006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Höhere Bußgelder können Falschparken unattraktiver machen; laut Freiburger Studie reicht das ohne mehr Kontrollen nicht, und ein Preisausgleich ist gering. Die Bußgeldsätze legt der Bund fest, das Land kann nur im Bundesrat darauf hinwirken.",
+          "zitat": "Zudem führen wir eine Verpackungssteuer ein (→ siehe Kapitel MÜLL VERMEIDEN UND RECYCELN) und passen Bußgelder sowie Parkgebühren an aktuelle Preisentwicklungen an (→ siehe Kapitel PARKPLÄTZE).",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=63",
+          "beleg_studie_url": "https://www.auto-motor-und-sport.de/verkehr/forschung-falsch-parken-lohnt-sich/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Verkehr (S. 24–27) und Sicherheit (S. 46–47) gelesen; Volltextsuche nach Parken, Parkverstößen, Bußgeld, Verwarnung und Ordnungsamt. Keine Zusage zu Kontrolle oder Bußgeldhöhe bei Parkverstößen.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Verkehrskapitel (S. 41–43) gelesen, Sicherheitskapitel (S. 28–33) auf Stichworte geprüft; nichts zu Parkverstößen, Parkkontrollen oder Höhe von Bußgeldern.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [8001, 8002, 8003, 8004, 8005, 8006],
+      "massnahmen": [
+        {
+          "id": 15304,
+          "beschreibung": "Vor einer Ersatzfreiheitsstrafe stärker die Ursache der Nichtzahlung und Alternativen betrachten.",
+          "ursachen_ids": [8002],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eine Evaluation aus Nordrhein-Westfalen sieht persönliche Ansprache und Hilfe als geeignet, Haft abzuwenden. Dagegen: Die Strafbarkeit bleibt, der Prüfumfang ist offen, und die Länder müssten Personal für den Vollzug stellen.",
+          "zitat": "Wir wollen, dass vor Einleitung einer Ersatzfreiheitsstrafe die Ursache der Nichtzahlung und Alternativen stärker betrachtet werden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=114",
+          "beleg_studie_url": "https://www.lto.de/recht/hintergruende/h/strafvollzug-geldstrafen-abarbeiten-ersatzfreiheitsstrafe-gemeinnuetzige-arbeit",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "massnahmen": [
+        {
+          "id": 15305,
+          "instrument": 15298,
+          "beschreibung": "Parkraumkontrolle digital mit Scan-Cars ausweiten, um Ordnungsämter zu entlasten und Kontrollen zu verbessern.",
+          "ursachen_ids": [8006],
+          "zitat": "Mit digitaler Parkraumkontrolle durch Scan-Cars entlasten wir die Ordnungsämter und schaffen eine gerechtere Nutzung öffentlicher Flächen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=90",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15306,
+          "beschreibung": "Nicht ordnungsgemäß abgestellte Leihräder und E-Scooter sollen für die Anbieter nicht ohne Konsequenzen bleiben.",
+          "ursachen_ids": [8006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Vorgaben für Anbieter sind über Sondernutzungsregeln möglich; in Stuttgart gingen Beschwerden zurück, Zahlen zu falsch abgestellten Rollern fehlen. Betrifft nur einen kleinen Teil der Parkverstöße, die Art der Konsequenzen bleibt offen.",
+          "zitat": "Aber auch außerhalb dieser Bereiche werden wir dafür sorgen, dass nicht ordnungsgemäß abgestellte Leihräder und E-Scooter für die Anbieter*innen nicht ohne Konsequenzen bleiben.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=86",
+          "beleg_studie_url": "https://www.stuttgart.de/pressemitteilungen/2026/oktober/zwei-jahre-sondernutzungskonzept-fuer-e-scooter-in-stuttgart-stadt-zieht-positive-bilanz-7211557",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel 3 Mobilität (S. 20–25) gelesen; Parken, Parkverstöße, Kontrollen und Bußgelder kommen darin nicht vor. Park-and-Ride und Parkplätze nur als Mobilitätsstandorte (S. 22, 24). Gesamttext auf Bußgeld, Ordnungsamt und Parkverstöße durchsucht, ohne Fund.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel 1.8 Mobilität (S. 27–33) und Fundstellen S. 31 gelesen; nichts zu Kontrolle oder Bußgeldhöhe bei Parkverstößen. Digitale Parkraumbewirtschaftung und Parkgebühren sind keine Bußgelder; Ordnungsamt-Personal und Ahndung gefährlichen Verhaltens im Verkehr sind nach dem Leitfaden nicht dazu.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [8001, 8002, 8003, 8004, 8005, 8006],
+      "massnahmen": [
+        {
+          "id": 15307,
+          "beschreibung": "Beförderungserschleichung („Schwarzfahren“) als Ordnungswidrigkeit statt Straftat einstufen; überholte Straftatbestände prüfen.",
+          "ursachen_ids": [8002],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ohne Straftat entfällt die Ersatzfreiheitsstrafe, der Bund kann das selbst regeln. Dagegen: Ein Bußgeld bleibt zu zahlen, Erzwingungshaft wäre theoretisch möglich; Verkehrsunternehmen befürchten weniger Abschreckung, belastbare Daten dazu fehlen.",
+          "zitat": "Wir wollen das Strafgesetzbuch systematisch überprüfen und überholte Straftatbestände anpassen oder streichen. Hierzu gehören etwa § 142 StGB (Unerlaubtes Entfernen vom Unfallort) und § 265a StGB (Erschleichen von Leistungen); die Beförderungserschleichung, \"Schwarzfahren\", soll als Ordnungswidrigkeit gelten.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=23",
+          "beleg_studie_url": "https://www.zdfheute.de/politik/deutschland/hubig-schwarzfahren-entkriminalisieren-100.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "massnahmen": [
+        {
+          "id": 15308,
+          "instrument": 15299,
+          "beschreibung": "Konsequente Ahndung von Verstößen, wenn Autos, E-Scooter oder andere Hindernisse Gehwege blockieren.",
+          "ursachen_ids": [8006],
+          "zitat": "Gehwege dürfen nicht durch parkende Autos, E-Scooter oder andere Hindernisse blockiert werden. Wir setzen auf konsequente Ahndung von Verstößen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=61",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Stellen S. 61 und 133 gelesen (Verkehr, Polizei und Bußgeldstellen); Stichwortsuche im ganzen Programm ohne Treffer zu Parkkontrolle, Parkbußgeld oder Ordnungsamt. Nur Parkleitsysteme mit Bezahlfunktion (S. 61) und Zusammenlegung von Bußgeldstellen (S. 133, Polizei) – keine Zusage zu Parkverstößen.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Sicherheit (S. 47–48), Kommunales (S. 49–51) und Verkehr (S. 65–69) gelesen. Nichts zu Parkverstößen, Kontrolle oder Bußgeldhöhe; Blitzer-Warn-Apps (S. 47) gehören zu Rasen und Blitzern, Sicherheitspartnerschaften mit Ordnungsämtern (S. 47) nicht zu Parken.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [8001, 8002, 8003, 8004, 8005, 8006],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 120) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 1,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Verkehr (S. 41–44) und Ordnungs- und Sauberkeitsthemen (S. 13, 83–84) gelesen; Parkraumbewirtschaftung und Anwohnerparken sind Gebühren, nichts zu Kontrolle oder Bußgeld bei Parkverstößen.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Verkehr (S. 70–71: Individualverkehr, ÖPNV, Verkehrsverbund) und Sicherheit/Ordnung (S. 36–50) gelesen; Volltextsuche nach Parken, Parkverstoß, Bußgeld, Ordnungsamt, Verwarnung, Knöllchen. Nichts zu Kontrolle oder Höhe von Parkbußgeldern.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8006],
+      "massnahmen": [
+        {
+          "id": 15309,
+          "beschreibung": "Einheitliches Verfahren schaffen, damit Kommunen Parkverstöße von LKW ab 7,5 Tonnen ahnden können.",
+          "ursachen_ids": [8006],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein einheitliches Verfahren kann Kommunen das Ahnden erleichtern. Es betrifft nur schwere LKW und ändert weder Bußgeldhöhe noch Kontrolldichte; Untersuchungen zur Wirkung wurden nicht gefunden.",
+          "zitat": "Wir werden ein einheitliches Verfahren für alle Kommunen schaffen, um Verstöße von LKW ab 7,5 Tonnen im ruhenden Verkehr (Parksünder) ahnden zu können.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=202",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [8001, 8002, 8003, 8004, 8005, 8006],
+      "massnahmen": [
+        {
+          "id": 15310,
+          "beschreibung": "Missbräuchliche Inkassokosten sollen beendet werden.",
+          "ursachen_ids": [8004],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Der Bund kann Inkassokosten gesetzlich begrenzen. Es fehlt aber ein konkretes Mittel wie ein Deckel; nach der Reform von 2021 sehen Verbraucherschützer weiter zu hohe Kosten, unabhängige Zahlen zur Wirkung sind knapp.",
+          "zitat": "Die Inkasso-Abzocke muss beendet werden",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=56",
+          "beleg_studie_url": "https://www.vzbv.de/pressemitteilungen/auch-nach-inkassoreform-regelungen-bieten-keinen-hinreichenden-verbraucherschutz",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "massnahmen": [
+        {
+          "id": 15311,
+          "instrument": 15298,
+          "beschreibung": "Konsequente Parkraumüberwachung, künftig möglichst über Scan Cars, damit Ordnungsämter entlastet werden.",
+          "ursachen_ids": [8006],
+          "zitat": "Wir werden daher eine konsequente Parkraumüberwachung umsetzen. Die Parkraumüberwachung soll so bald wie möglich über Scan Cars erfolgen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=68",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Verkehr (S. 20–21), Kapitel Innere Sicherheit (S. 19), Kapitel Kommunen (S. 25) und Inhaltsverzeichnis gelesen; nichts zu Parkverstößen, Parkkontrollen, Bußgeldhöhe, Ordnungsamt oder Verwarngeld. Nur allgemeine Aussagen zu Straßeninfrastruktur und Ortsumgehungen.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Verkehrspolitik (S. 101–106) gelesen, Fundstellen ohne Text. Nichts zu Parkverstößen, Parkkontrolle oder Bußgeldhöhe. Bußgeld steht nur im Bildungskapitel (S. 30, Schulbesuch).",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [8001, 8002, 8003, 8004, 8005, 8006],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 41) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Verkehr (S. 48–50), Ordnungsamt und Sicherheit (S. 40–41), Sauberkeit (S. 58) und Justiz/Verbraucherschutz (S. 60–61) gelesen. Nichts zu Kontrolle oder Bußgeld bei Parkverstößen; Parkraummanagement (S. 49) und Müllsanktionen (S. 58, Abfall ausgeschlossen) sind nicht dazu.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Innere Sicherheit (S. 65–72), Kommunen (S. 75–76) und Verkehr (S. 88–90) gelesen; nichts zu Parkverstößen, Parkkontrollen oder Bußgeldhöhen im Verkehr. Die Erstattung von Corona-Strafen (S. 71) hat keinen Parkbezug.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8006],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Mobilität (S. 31–33), Sicherheit durch Rechtsstaatlichkeit (S. 64–69) und Kommunen (S. 73–76) gelesen; nichts zu Parkverstößen, Parkkontrollen oder Bußgeldhöhe im ruhenden Verkehr.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    }
+  ]
 }
