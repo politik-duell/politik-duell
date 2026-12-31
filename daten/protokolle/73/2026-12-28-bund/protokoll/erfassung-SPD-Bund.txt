@@ -1,0 +1,37 @@
+{
+  "partei_id": 12,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Tankstellen verpflichten, Schnellademöglichkeiten anzubieten.", "ursachen_ids": [7306], "zitat": "Wir werden beim Ladesäulenausbau weiter Tempo machen und Tankstellen verpflichten, Schnelllademöglichkeiten anzubieten.", "seite": 7 },
+    { "beschreibung": "Ladesäulenausbau entlang von Straßen und Autobahnen sowie in Depots und Betriebshöfen vorantreiben.", "ursachen_ids": [7306], "zitat": "Wir machen weiter Tempo beim Ladesäulenausbau – entlang der Straßen und Autobahnen und in Depots und Betriebshöfen.", "seite": 7 },
+    { "beschreibung": "Europäische Schnellladesäulen-Offensive fordern.", "ursachen_ids": [], "ursachen_offen": [7306], "zitat": "Damit auch der Urlaub oder die Geschäftsreise elektrisch werden, fordern wir eine europäische Schnellladesäulen-Offensive.", "seite": 7 },
+    { "beschreibung": "Deutschlandfonds mit öffentlichem und privatem Kapital schaffen, unter anderem für Investitionen in E-Ladesäulen.", "ursachen_ids": [], "ursachen_offen": [7306], "zitat": "Wir schaffen einen Deutschlandfonds, der öffentliches und privates Kapital mobilisiert, um die wichtigen Investitionsbedarfe erfüllen zu können – etwa bei Strom- und Wärmenetzen, beim Wasserstoffnetz, bei den E-Ladesäulen oder beim Wohnungsbau.", "seite": 8 },
+    { "beschreibung": "Einheitliches, kontaktloses Bezahlsystem an allen Ladesäulen einführen.", "ursachen_ids": [7308], "zitat": "Wir wollen ein kontaktloses und einheitliches Bezahlsystem an allen Ladesäulen", "seite": 36 },
+    { "beschreibung": "Das eigene Auto als Stromspeicher zu Hause ermöglichen.", "ursachen_ids": [], "ursachen_offen": [7305], "zitat": "Wir wollen […] das eigene Auto als Stromspeicher zu Hause ermöglichen.", "seite": 36 },
+    { "beschreibung": "Preisaufschläge an öffentlichen Ladesäulen verhindern, ohne konkreten Weg dorthin.", "ursachen_ids": [], "ursachen_offen": [7307], "zitat": "Das Tanken an der öffentlichen Ladesäule darf nicht mit hohen Preisaufschlägen bestraft werden.", "seite": 36 },
+    { "beschreibung": "Dezentrale Energieversorgung vereinfachen, vom Balkonkraftwerk bis zum Bürgerwindpark.", "ursachen_ids": [], "ursachen_offen": [7301], "zitat": "Wir wollen darum die dezentrale Versorgung mit Energie weiter vereinfachen, vom Balkonkraftwerk bis zum Bürgerwindpark (Energy Sharing).", "seite": 34 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7302, "seiten": [7, 8, 34, 36], "grund": "Kapitel Energie und Klimaschutz (S. 6–8, 33–36) gelesen: nichts zu Mieterstrom, Stromlieferung oder Abrechnung im Haus. Energy Sharing (S. 34) betrifft Bürgerwindparks außerhalb des Gebäudes und ist nach R2 nicht 7302." },
+    { "ursache": 7303, "seiten": [7, 8, 34], "grund": "Gelesene Seiten zu Energie und Netzen: keine Aussage zu digitalen Zählern, Einbau, Pflichten oder Rückmeldungen der Netzbetreiber." },
+    { "ursache": 7304, "seiten": [7, 34], "grund": "Gelesene Seiten zu Energiepreisen: Netzentgelte und Stromsteuer, aber keine Aussage zur Einspeisevergütung kleiner Dachanlagen oder zur Direktvermarktung." }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Bezahlsystem", "ursache": 7308, "richtung": "Transparenz und einfaches Bezahlen" },
+    { "begriff": "Stromspeicher", "ursache": 7305, "richtung": "Speichern und steuern" }
+  ]
+}
+
+Gelesen: Kapitel 1 Wirtschaft und Energiepreise (S. 6–8), S. 11 (Speicher und Wasserstoff, ohne Bezug zu Solarstrom), Kapitel 12 Klimaschutz (S. 33–34), Kapitel 13 Mobilität (S. 34–36). Fundstellen S. 7, 8, 19, 33, 34, 36 gelesen.
+Nicht erfasst:
+- S. 7: Deckelung der Übertragungsnetzentgelte, Absenkung der Stromsteuer, Strompreiskompensation – Energiepreise allgemein (R7: nur für Ladesäulen zu 7307).
+- S. 34: „Die Einbindung von Speichern macht unsere Energieversorgung sicher und dauerhaft bezahlbar.“ – Bekenntnis ohne Handlung (7305).
+- S. 34: „werden wir darauf achten, dass die Netzentgelte nicht weiter steigen“ – Energiepreise allgemein.
+- S. 36: „Den flächendeckenden Ausbau der Ladeinfrastruktur für Pkw und Lkw treiben wir weiterhin zielgerichtet voran.“ – gleicher Hebel wie S. 7 (Ausbau), nur im Protokoll.
+- S. 36: „Unser Ziel sind Schnellladesäulen auf jedem Supermarktparkplatz und an jeder Tankstelle.“ – Ziel, ohne eigene Vorgabe; Tankstellenpflicht steht schon auf S. 7.
+- S. 7–8: Kaufanreize und Steuerabzug für E-Autos – Kaufprämie, nicht Ladepunkte (Thema Autofahren).
+- S. 19: Erbschaft- und Schenkungsteuer („Privilegierung“ großer Unternehmensvermögen) – Fundstelle ohne Bezug zum Thema.
+- S. 36: Führerscheinzuschuss, Mobilitätspass – nicht an Ursachen 7301–7308.
+Richtungen ohne Maßnahme: 7302 Mieterstrom, Abrechnung, Vergünstigungen begrenzen; 7303 digitale Zähler und Einbaupflichten; 7304 Einspeisevergütung; 7305 Verteilnetz und Abregelung (Stromspeicher nur als ursachen_offen); 7306 Markt statt Pflicht (technologieoffen): nicht gefunden.
+Grenzfälle: Europäische Schnellladesäulen-Offensive (S. 7) und Deutschlandfonds (S. 8) als ursachen_offen 7306; Auto als Stromspeicher (S. 36) als ursachen_offen 7305; Preisaufschläge ohne Weg (S. 36) als ursachen_offen 7307; Balkonkraftwerk und dezentrale Versorgung (S. 34) als ursachen_offen 7301.
+Seiten ohne Text: 1, 2, 67, 68 – nicht relevant.

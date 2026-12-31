@@ -2030,3 +2030,83 @@ Vor der KI-Freigabe der Themen 1, 5, 7, 11 und 13 wurden die Quellen aller 20 Ur
 - **702:** Die alte Quelle belegt Arbeitslosigkeit und Teilzeit, aber keine niedrigen Löhne; die neue nennt beides, ist aber von 2017.
 - **1101:** Alte Seite meldet einen Serverfehler, Link auf das PDF (S. 20). „Stark“ und der Preisschub ab 2021 waren dort nicht zu finden und sind gestrichen.
 - **1301:** Verdrängung privaten Ausbaus nennt die Studie nur als Risiko.
+
+## Ausbildungsplatz und Berufswahl (71)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Junge Menschen finden einen Beruf, der zu ihnen passt, bekommen einen erreichbaren Ausbildungsplatz und können ihre Ausbildung erfolgreich abschließen.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7101 | Betriebe bieten weniger Ausbildungsplätze an: 2026 sank ihr Angebot um 4,9 Prozent, und 16,8 Prozent der Nachfragenden suchten Ende September noch. | Bund | [bibb.de](https://www.bibb.de/de/pressemitteilung_231959.php) (A) | Betriebe ziehen sich zurück, Jugendliche brauchen Absicherung (Gewerkschaften, SPD-nah, links); Konjunktur und Lasten hemmen die Betriebe (Arbeitgeber, wirtschaftsliberal, konservativ); öffentliche oder außerbetriebliche Plätze fehlen (links) |
+| 7102 | Ausbildungsangebote sind regional ungleich verteilt. Ein Umzug scheitert oft an Bindungen ans Umfeld und hohen Wohnkosten; nur 47 Prozent halten ihn für denkbar (Befragung 2024). | Land | [iab-forum.de](https://iab-forum.de/https-iab-forum-de-knapp-die-haelfte-der-ausbildungsinteressierten-jugendlichen-koennte-sich-einen-umzug-vorstellen/) (B) | Wohnen und Verkehr machen Mobilität zu teuer (links, grün); zu wenig Wirtschaft und Berufsschulen auf dem Land (konservativ, regional); Jugendliche sind zu wenig mobil (Arbeitgeber) |
+| 7103 | Unbesetzte Plätze häufen sich in bestimmten Berufen, während Bewerber für andere Berufe erfolglos bleiben (BIBB, Daten bis 2020). | Bund | [bibb.de](https://www.bibb.de/de/33214.php) (A/B) | Manche Berufe haben schlechte Bedingungen (Gewerkschaften, links); Ausbildung gilt weniger als Studium (Handwerk, konservativ, liberal); Wunschberufe haben zu wenige Plätze (Jugendverbände) |
+| 7104 | Betriebe stellen oft Mindestanforderungen an den Schulabschluss. Jugendliche mit Erstem Schulabschluss (Hauptschulabschluss) haben Schwierigkeiten, einen Platz zu finden. | Land | [bibb.de](https://www.bibb.de/de/pressemitteilung_209794.php) (B) | Schule vermittelt zu wenig Grundlagen (konservativ, liberal, AfD-nah, Arbeitgeber); Betriebe verlangen zu viel und fördern zu wenig (Gewerkschaften, links, grün) |
+| 7105 | Die meisten Jugendlichen in Abschlussklassen haben ein Berufsziel, 16 Prozent aber noch keines (Befragung ab 2024). | Land | [iab-forum.de](https://iab-forum.de/berufsziele-junger-menschen-die-mehrheit-hat-einen-oder-mehrere-berufe-im-blick/) (B) | Schulische Orientierung reicht nicht (breit); Angebote sind da, aber unübersichtlich (breit); zu viel Lenkung Richtung Studium (konservativ, Handwerk) |
+| 7106 | Ausbildungsverträge werden oft vorzeitig gelöst (2022: 29,5 Prozent). Auszubildende nennen vor allem Konflikte, mangelhafte Ausbildungsqualität und ungünstige Arbeitsbedingungen. | Bund | [ueberaus.de](https://www.ueberaus.de/wws/vorzeitige-vertragsloesungen-in-der-dualen-berufsausbildung.php) (B) | Schlechte Qualität und Bedingungen im Betrieb (Gewerkschaften, links); Jugendliche sind zu wenig vorbereitet oder motiviert (Arbeitgeber, konservativ); falsche Berufswahl (breit, siehe 5) |
+
+Symptomgruppen: „Ich bewerbe mich oft und bekomme trotzdem keinen Ausbildungsplatz“ (7101, 7103): Bei sinkendem Angebot bleiben mehr Suchende erfolglos; häufen sich freie Plätze in anderen Berufen, ebenso.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 71](ursachen-berichte/71.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate und Zahlen aller sechs Quellen am Original bestätigt.
+- Verworfen: Benachteiligung wegen eines ausländisch klingenden Namens (Überschneidung mit 1901, Beleg nur Stufe C).
+- 7103 stützt sich auf Daten bis 2020; vor der menschlichen Freigabe eine neuere Quelle suchen.
+
+## Hürden bei Ämtern und Online-Diensten (72)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Alle können ihr Anliegen bei Ämtern und Diensten mit vertretbarem Aufwand erledigen, verstehen, was gilt, und werden richtig und respektvoll behandelt.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7201 | Viele Angebote von Ämtern und Diensten setzen Internet und Übung voraus. Beides fehlt einem Teil der Menschen, vor allem Älteren: 2025 waren 10 % der 65- bis 74-Jährigen offline. | Bund | [destatis.de](https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_09_p002.html) (A) | Menschen ohne Netz werden abgehängt, analoge Wege sichern (Seniorenverbände, Sozialverbände); Kompetenzen fehlen, Hilfe und Schulung (quer); Online-Angebote zu umständlich, etwa eID (Digitalverbände); digital als Regelweg, Doppelstrukturen kosten (wirtschaftsliberal, Länder-Digitalminister) |
+| 7202 | Termine und Ansprechpersonen bei Behörden sind oft schwer zu bekommen. 2025 hatte mehr als die Hälfte (58 %) Mühe, für den letzten Behördenbesuch überhaupt einen Termin zu bekommen. | Land | [bitkom.org](https://www.bitkom.org/Presse/Presseinformation/Behoerdenbesuch-dauert-im-Schnitt-2-Stunden) (C; amtlich-einfach A) | zu wenig Personal (Gewerkschaften, links); zu viele Aufgaben und Gesetzesänderungen (Behörden, Kommunen, liberal-konservativ); Organisation und zu wenig Digitalisierung (wirtschaftsnah); zu viele Fälle, etwa durch Zuwanderung oder Leistungsbezug (rechts-konservativ) |
+| 7203 | Verständlichkeit ist eine Schwachstelle: 2023 bewerteten Privatpersonen bei Ämtern die Verständlichkeit des Rechts schlechter als alle anderen Punkte (0,5 auf einer Skala von -2 bis +2). | Bund | [amtlich-einfach.de](https://www.amtlich-einfach.de/DE/Zufriedenheitsbefragung/Ergebnisse_fuer_Privatpersonen/ergebnisse_fuer_privatpersonen_node.html) (A) | Amtsdeutsch (quer); Recht zu komplex, zu viele Einzelfallregeln (NKR, Behördenbeschäftigte, liberal-konservativ); Beratung fehlt (Sozialverbände) |
+| 7204 | Amtssprache ist Deutsch, Übersetzung fehlt oft. 2023 hatte fast jedes dritte befragte Jobcenter keinen oder nur teilweisen Zugang zu Dolmetschdiensten. | Bund | [iab-forum.de](https://iab-forum.de/kommunikation-mit-gefluechteten-wie-jobcenter-mit-sprachlicher-diversitaet-umgehen/) (B) | Dolmetschen und Mehrsprachigkeit fehlen (links-grün, Beratungsstellen); Deutschkenntnisse reichen nicht, mehr Spracherwerb (konservativ, rechts); Behörden fehlt Personal mit Sprachkenntnis (Beschäftigte) |
+| 7205 | Im Jobcenter hängt Geld an Pflichten und Terminen. Konflikte drehen sich um erlebten Druck wie um versäumte Pflichten. 2023 hatten 67 % der befragten Beziehenden Angst vor Kürzungen. | Bund | [iab-forum.de](https://iab-forum.de/die-angst-vor-einer-kuerzung-des-existenzminimums-ist-unter-grundsicherungsbeziehenden-weit-verbreitet/) (B; BA A) | Sanktionsdrohung schafft Angst und Misstrauen (links, gewerkschaftsnah); Pflichten und Termine werden nicht eingehalten, mehr Verbindlichkeit (konservativ, liberal, viele Jobcenter-Beschäftigte); zu wenig Zeit für Beratung (Beschäftigte, IAB) |
+| 7206 | Jobcenter-Bescheide sind teils falsch. 2025 entschieden die Jobcenter 476.728 Widersprüche; in 42.303 Fällen lag eine fehlerhafte Rechtsanwendung vor. | Bund | [arbeitsagentur.de](https://www.arbeitsagentur.de/vor-ort/saarland/presse/2026-3-burgergeld-widerspruche-und-klagen-im-jahr-2025) (A) | Jobcenter arbeiten fehlerhaft oder überlastet (Sozialverbände, links); Recht zu kompliziert, Pauschalen nötig (Behörden, liberal-konservativ); ein großer Teil der Änderungen geht auf nachgereichte Unterlagen zurück (BA) |
+
+Symptomgruppen: keine.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 72](ursachen-berichte/72.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate und Zahlen zu 7201 bis 7206 am Original bestätigt.
+- Verworfen: Ungleichbehandlung durch Behörden (Überschneidung mit 1904).
+- 7202: Die 58 Prozent stammen aus einer Verbandsbefragung (Stufe C); die amtliche Zweitquelle belegt mangelnde Erreichbarkeit, aber ohne Anteil.
+- 7203: Der Wert 0,5 liegt noch im positiven Bereich; belegt ist nur, dass die Verständlichkeit am schwächsten abschneidet.
+- 7205: In derselben Befragung fühlt sich die Mehrheit (73 Prozent) vom Jobcenter nicht ungerecht behandelt.
+
+## Eigener Solarstrom und E-Auto laden (73)
+
+Stand: 28. 12. 2026 · KI-Entwurf, KI-Freigabe für die Testphase. Aufnahmegrund: Lücke aus der Messliste (`docs/plan-abdeckung.md`), auf Wunsch der Betreiberin. Recherche durch einen Agenten `ursachen-recherche` ohne Zugriff auf Programme (`npm run phase-a` aktiv).
+
+Ziel: „Menschen können eigenen Solarstrom mit vertretbarem Aufwand und verlässlicher Rechnung nutzen und ihr E-Auto leicht und zu nachvollziehbaren, angemessenen Preisen laden.“
+
+| ID | Ursache | Ebene | Quelle (Belegstufe) | Diagnose aus der Debatte |
+| --- | --- | --- | --- | --- |
+| 7301 | Wer zur Miete oder in einer Eigentümergemeinschaft wohnt, kann über eine Solaranlage, auch ein Balkonkraftwerk, nicht allein entscheiden. Zustimmung ist nötig, und darüber gibt es Streit. | Bund | [kfw.de](https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-KfW-Energiewendebarometer/KfW-Energiewendebarometer-2026.pdf) (B; BGH A) | Mietende und Eigentümer scheitern an Zustimmung und Auflagen (eher Verbraucher- und Mieterverbände); Vermieter und Gemeinschaft tragen Risiken bei Sicherheit, Haftung und Optik, ihre Mitsprache ist nötig (eher Vermieter- und Eigentümerverbände) |
+| 7302 | Solarstrom vom Dach eines Mehrfamilienhauses an die Bewohner zu liefern, verlangt aufwendige Messung, Abrechnung und Meldungen. Oft lohnt es sich nicht. | Bund | [iwkoeln.de](https://www.iwkoeln.de/studien/christopher-breddermann-ralph-henger-grosses-ungenutztes-potenzial-beim-mieterstrom.html) (B, arbeitgebernah; Ariadne B) | Zu viel Bürokratie und Pflichten (eher wirtschaftsnah); zu wenig Zuschlag und Förderung (eher Solarbranche, ökologisch orientierte); Netzbetreiber setzen die Abläufe nicht um (eher Bürgerenergie); Vergünstigungen für Eigenstrom gehen zulasten anderer (eher Beitragszahler-Sicht) |
+| 7303 | Digitale Stromzähler kommen schleppend an: 2026 liefen viele Aufsichtsverfahren wegen Rückstands. Eingebaute Geräte bleiben teils lange ungenutzt, auch weil Rückmeldungen der Netzbetreiber fehlen. | Bund | [bundesnetzagentur.de](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260921_Rollout.html) (A; vzbv C) | Zu viele Betreiber, uneinheitlich und wenig digital (eher Verbraucher, Solarbranche, Handel); Antragsflut, begrenzte Netze und Personal (eher Netzbetreiber); zu viele Vorgaben und zu teure Zählertechnik (eher wirtschaftsliberal) |
+| 7304 | Der Ertrag aus eingespeistem Strom ist gering und wird unsicherer: Für neue kleine Dachanlagen sinkt die feste Vergütung, ab 2031 entfällt der feste Satz (Gesetz vom Dezember 2026). | Bund | [bundesrat.de](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/01a.html) (A) | Förderung wird zu stark gekürzt und ist unsicher (eher Solarbranche, ökologisch); feste Vergütung ist zu teuer und nicht mehr nötig (eher wirtschaftsliberal, Haushalts- und Beitragszahler-Sicht) |
+| 7305 | Kleine Solaranlagen speisen ein, auch wenn niemand den Strom braucht. Mittags entstehen Überschüsse, die Preise fallen bis unter null und Netze können überlastet werden. | Bund | [smard.de](https://www.smard.de/page/en/topic-article/5892/217174/the-challenge-of-solar-peaks) (A) | Speicher, Steuerung und flexible Tarife fehlen (lager-übergreifend); Netze sind zu schwach ausgebaut (eher Solarbranche, ökologisch); zu viel ungesteuerter Zubau, Anlagen müssen an den Markt (eher wirtschaftsliberal, Netzbetreiber) |
+| 7306 | Öffentliche Ladepunkte sind regional ungleich verteilt: In vier ostdeutschen Ländern gibt es wenige, in dünn besiedelten Gegenden dauert die Fahrt zur nächsten teils bis zu 30 Minuten. | Bund | [destatis.de](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_N005_46_51.html) (A) | Ausbau zu langsam und lückenhaft, der Staat muss nachhelfen (eher ökologisch, sozialdemokratisch, Autoindustrie); Säulen sind wenig ausgelastet, der Markt soll ausbauen (eher wirtschaftsliberal, konservativ); Flächen und Netzanschluss bremsen (eher Betreiber) |
+| 7307 | Beim öffentlichen Laden fehlt vielerorts Wettbewerb, auch weil Flächen ohne faires Verfahren vergeben werden. Das lässt viele zu viel für Ladestrom zahlen. | Bund | [monopolkommission.de](https://www.monopolkommission.de/publikationen/energie/presse/wettbewerb-und-effizienz-als-schluessel-fuer-eine-gelungene-energiewende) (B) | Lokale Marktmacht (eher wettbewerbsorientiert); Versorger nehmen zu hohe Preise, Preisregeln nötig (eher links); Kosten, Netzentgelte und Abgaben treiben den Preis (eher Betreiber) |
+| 7308 | Die Preise an öffentlichen Ladesäulen sind schwer zu durchschauen und zu vergleichen. Auch deshalb zahlen viele zu viel. | Bund | [monopolkommission.de](https://www.monopolkommission.de/publikationen/energie/presse/wettbewerb-und-effizienz-als-schluessel-fuer-eine-gelungene-energiewende) (B) | Preise und Tarife sind undurchschaubar (eher Verbraucherschutz); zusätzliche Transparenz- und Meldepflichten belasten Betreiber oder können Wettbewerb dämpfen (eher Betreiber, teils Bundeskartellamt) |
+
+Symptomgruppen: „Vom Solarstrom, den unser Mehrfamilienhaus liefern könnte, haben wir Bewohner nichts“ (7301, 7302): Ohne Zustimmung keine Anlage, bei zu hohem Aufwand kein Angebot. „Laden unterwegs ist für mich teurer, als es sein müsste“ (7307, 7308): Die Monopolkommission nennt beides als Grund.
+
+Verworfenes und wörtliche Zitate: [Recherchebericht 73](ursachen-berichte/73.md).
+
+**Von der Koordination nachgelesen oder entschieden**
+
+- Tragende Zitate am Original bestätigt, auch KfW-Energiewendebarometer 2026 (S. 13).
+- 7306 auf die regionale Ungleichverteilung begrenzt: Laut Monopolkommission (Sektorgutachten Energie 2025, S. 118) waren im ersten Halbjahr 2025 im Schnitt nur 15 Prozent der öffentlichen Ladepunkte zeitgleich belegt.
+- Verworfen: lange Anmeldung und Netzanschluss von Solaranlagen (kein Beleg der Stufe A oder B). „anmelden“ deshalb aus Beschreibung und Schlagwörtern des Themas gestrichen.
+- Verworfen: hohe Betreiberkosten als Grund für teures Laden (das Gutachten nennt Wettbewerbsprobleme).

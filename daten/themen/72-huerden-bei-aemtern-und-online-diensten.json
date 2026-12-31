@@ -1,0 +1,2001 @@
+{
+  "id": 72,
+  "name": "Hürden bei Ämtern und Online-Diensten",
+  "beschreibung": "Menschen kommen bei Ämtern und Online-Diensten nicht weiter, verstehen Schreiben nicht, erreichen niemanden oder geraten in Konflikte.",
+  "ziel": "Alle können ihr Anliegen bei Ämtern und Diensten mit vertretbarem Aufwand erledigen, verstehen, was gilt, und werden richtig und respektvoll behandelt.",
+  "schlagwoerter": ["amt", "behoerde", "jobcenter", "online", "termin", "bescheid", "formular", "sachbearbeiter", "buergeramt"],
+  "ursachen": [
+    {
+      "id": 7201,
+      "beschreibung": "Viele Angebote von Ämtern und Diensten setzen Internet und Übung voraus. Beides fehlt einem Teil der Menschen, vor allem Älteren: 2025 waren 10 % der 65- bis 74-Jährigen offline.",
+      "alltag": "Ich komme mit Online-Wegen bei Ämtern und Diensten nicht zurecht oder habe kein Internet – gerade im Alter",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_09_p002.html",
+      "ebene": "bund",
+      "schlagwoerter": ["online", "internet", "digital", "app", "senioren", "alter", "smartphone", "nur noch online"]
+    },
+    {
+      "id": 7202,
+      "beschreibung": "Termine und Ansprechpersonen bei Behörden sind oft schwer zu bekommen. 2025 hatte mehr als die Hälfte (58 %) Mühe, für den letzten Behördenbesuch überhaupt einen Termin zu bekommen.",
+      "alltag": "Ich bekomme beim Amt keinen Termin und erreiche niemanden, der sich um mein Anliegen kümmert",
+      "quelle_url": "https://www.bitkom.org/Presse/Presseinformation/Behoerdenbesuch-dauert-im-Schnitt-2-Stunden",
+      "ebene": "land",
+      "schlagwoerter": ["termin", "erreichbarkeit", "telefon", "warteschleife", "ansprechpartner", "oeffnungszeiten"]
+    },
+    {
+      "id": 7203,
+      "beschreibung": "Verständlichkeit ist eine Schwachstelle: 2023 bewerteten Privatpersonen bei Ämtern die Verständlichkeit des Rechts schlechter als alle anderen Punkte (0,5 auf einer Skala von -2 bis +2).",
+      "alltag": "Ich verstehe Bescheide, Formulare und Regeln vom Amt nicht",
+      "quelle_url": "https://www.amtlich-einfach.de/DE/Zufriedenheitsbefragung/Ergebnisse_fuer_Privatpersonen/ergebnisse_fuer_privatpersonen_node.html",
+      "ebene": "bund",
+      "schlagwoerter": ["bescheid", "formular", "antrag", "amtsdeutsch", "unverstaendlich", "kompliziert"]
+    },
+    {
+      "id": 7204,
+      "beschreibung": "Amtssprache ist Deutsch, Übersetzung fehlt oft. 2023 hatte fast jedes dritte befragte Jobcenter keinen oder nur teilweisen Zugang zu Dolmetschdiensten.",
+      "alltag": "Ich spreche nicht gut Deutsch und verstehe auf dem Amt nicht, was man von mir will",
+      "quelle_url": "https://iab-forum.de/kommunikation-mit-gefluechteten-wie-jobcenter-mit-sprachlicher-diversitaet-umgehen/",
+      "ebene": "bund",
+      "schlagwoerter": ["deutsch", "sprache", "dolmetscher", "uebersetzung", "auslaenderamt"]
+    },
+    {
+      "id": 7205,
+      "beschreibung": "Im Jobcenter hängt Geld an Pflichten und Terminen. Konflikte drehen sich um erlebten Druck wie um versäumte Pflichten. 2023 hatten 67 % der befragten Beziehenden Angst vor Kürzungen.",
+      "alltag": "Beim Jobcenter geht es um Auflagen, Termine und mögliche Kürzungen; das belastet den Umgang, ich fühle mich unter Druck",
+      "quelle_url": "https://iab-forum.de/die-angst-vor-einer-kuerzung-des-existenzminimums-ist-unter-grundsicherungsbeziehenden-weit-verbreitet/",
+      "ebene": "bund",
+      "schlagwoerter": ["jobcenter", "schikane", "sanktion", "kuerzung", "buergergeld", "grundsicherung", "druck"]
+    },
+    {
+      "id": 7206,
+      "beschreibung": "Jobcenter-Bescheide sind teils falsch. 2025 entschieden die Jobcenter 476.728 Widersprüche; in 42.303 Fällen lag eine fehlerhafte Rechtsanwendung vor.",
+      "alltag": "Mein Bescheid vom Jobcenter war falsch, und ich musste mich erst dagegen wehren",
+      "quelle_url": "https://www.arbeitsagentur.de/vor-ort/saarland/presse/2026-3-burgergeld-widerspruche-und-klagen-im-jahr-2025",
+      "ebene": "bund",
+      "schlagwoerter": ["bescheid falsch", "widerspruch", "klage", "rueckforderung", "jobcenter"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 14684,
+      "name": "Persönliche und analoge Zugänge neben digitalen erhalten (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Viele bevorzugen Telefon oder Gespräch, der persönliche Weg bliebe offen. Dagegen: Der bloße Erhalt schafft keine zusätzlichen Termine oder Ansprechpersonen; die Wirkung solcher Zusagen ist kaum untersucht.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.senat.fr/rap/r24-895/r24-8958.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14685,
+      "name": "Anspruch auf persönliche Beratung oder gleichwertigen nichtdigitalen Zugang (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine verbindliche Zusage sichert Gespräch, Telefon oder Schriftweg, die viele bevorzugen. Dagegen: Ohne genug Personal bleibt der Anspruch schwer einlösbar; Wirkungsstudien zu solchen Ansprüchen fehlen.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.senat.fr/rap/r24-895/r24-8958.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14686,
+      "name": "Betreute Anlaufstellen und Lotsen für Anträge und Online-Dienste (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: In Frankreich werden betreute Servicestellen stark genutzt, über 90 % sind zufrieden. Dagegen: Dauerhafte Kosten, teils überlastete Stellen; digital selbstständig werden viele dadurch nicht.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.ccomptes.fr/fr/publications/programme-france-services-2020-2023",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14687,
+      "name": "Mobile Bürgerdienste und mobile Bürgerämter (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Kürzere Wege und persönlicher Kontakt, vor allem auf dem Land und für wenig mobile Menschen. Dagegen: Kleine Kapazität, seltene Haltezeiten und hoher Aufwand je Fall; die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14688,
+      "name": "Gebündelte Anlaufstellen für Beratung und Sozialleistungen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine Stelle statt vieler spart Wege; das französische Netz zeigt gute Erreichbarkeit und hohe Zufriedenheit. Dagegen: Dauerhafte Kosten und viel Abstimmung zwischen Trägern, teils überlastete Stellen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.ccomptes.fr/fr/publications/programme-france-services-2020-2023",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14689,
+      "name": "Zentrale Ansprechstellen für zugewanderte Fachkräfte (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Feste Ansprechpersonen erleichtern Anerkennung und Aufenthaltsfragen. Dagegen: Erreicht nur eine kleine Gruppe; Termine bei anderen Ämtern werden nicht leichter. Die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14690,
+      "name": "Klare Zuständigkeit und feste Ansprechstelle je Anliegen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine verantwortliche Stelle verhindert, dass Menschen weiterverwiesen werden. Dagegen: Erfordert Umbau über Ämtergrenzen hinweg und Personal; gemessene Wirkungen auf die Erreichbarkeit gibt es kaum.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14691,
+      "name": "Mehr Personal für Ämter mit Publikumsverkehr (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: In Berlin stieg der Anteil der Termine binnen 14 Tagen mit neuen Stellen, Standorten und Springerpool deutlich (Angabe des Senats). Dagegen: Einzelwirkung unklar, Fachkräfte und Geld sind knapp.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1671216.php",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14692,
+      "name": "Bessere Erreichbarkeit von Behörden ohne konkretes Mittel (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Benennt schwer erreichbare Ämter als Problem und ist rechtlich möglich. Dagegen: Offen bleibt, mit welchem Personal oder welchen Vorgaben; ohne konkretes Mittel ist die Wirkung nicht untersuchbar.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14693,
+      "name": "Gerichtsstandorte in der Fläche erhalten (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Kurze Wege zum Gericht bleiben, vor allem auf dem Land. Dagegen: Bewahrt den heutigen Stand, betrifft nur Gerichte und verbessert Termine bei Ämtern nicht; Folgen für Rechtsuchende sind hierzulande wenig untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14694,
+      "name": "Beauftragte und Ombudsstellen für Beschwerden über Behörden (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Feste Ansprechstelle, wenn es mit einem Amt hakt. Dagegen: Hilft meist erst nach dem Konflikt; eine Studie aus Österreich zeigt, dass Jüngere, Frauen und Zugewanderte solche Stellen seltener nutzen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.cambridge.org/core/product/3A99D7BCBD81A6043F0B3958C865762E/core-reader",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14695,
+      "name": "KI und digitale Assistenten für Routineaufgaben und Auskünfte in Ämtern (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: In einem Versuch in einer Behörde ging Textarbeit mit KI schneller. Dagegen: Bei anderen Aufgaben sank die Qualität; ob mehr Zeit für Gespräche bleibt, ist nicht gezeigt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://arxiv.org/html/2502.09479v1",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14696,
+      "name": "Spezialisierte Ansprechpersonen für Betroffene bei Polizei und Staatsanwaltschaft (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Betroffene haben eine feste, geschulte Ansprechperson. Dagegen: Hilft nur einer kleinen Gruppe und ändert an Terminen und Erreichbarkeit der übrigen Behörden nichts; dazu ist wenig untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14697,
+      "name": "Gesetzliches Recht auf nichtdigitale Zugänge (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Wer offline ist, behält Zugang; viele bevorzugen Telefon oder Gespräch. Dagegen: Doppelte Wege kosten Geld, für Landes- und Kommunalämter braucht es die Länder; die Wirkung eines solchen Rechts ist kaum untersucht.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.senat.fr/rap/r24-895/r24-8958.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14698,
+      "name": "Persönliche Hilfe vor Ort bei Online-Wegen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: In Frankreich werden betreute Servicestellen stark genutzt, über 90 % sind zufrieden. Dagegen: Dauerhafte Kosten; digital selbstständig werden viele nicht, vor Ort sind meist Kommunen zuständig.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.ccomptes.fr/fr/publications/programme-france-services-2020-2023",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14699,
+      "name": "Einfachere Bedienung digitaler Behördenwege durch App oder KI-Assistenz (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine einfache Oberfläche oder Hilfe im Dialog erleichtert Online-Wege bei wenig Übung. Dagegen: Wer kein Internet hat, wird nicht erreicht; Wirkung auf ungeübte Menschen kaum untersucht, Länder müssen mitwirken.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14700,
+      "name": "Sozialleistungen aus einer Hand über gemeinsame Anlaufstellen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Weniger Wege und eine Ansprechstelle; das französische Netz zeigt gute Erreichbarkeit und hohe Zufriedenheit. Dagegen: Viele Träger, Länder und Kommunen müssen mitziehen, der Betrieb kostet dauerhaft.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.ccomptes.fr/fr/publications/programme-france-services-2020-2023",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14701,
+      "name": "Gebündelte Einwanderungsverfahren bei einer Stelle (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Eine Stelle statt mehrerer erspart Zugewanderten Wege und Termine. Dagegen: Hilft nur dieser Gruppe, braucht Umbau und Abstimmung mit den Ländern; Wirkung auf die Erreichbarkeit ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14702,
+      "name": "Antragsverfahren einzelner Sozialleistungen vereinfachen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Große Feldversuche zeigen, dass einfachere Anträge die Zufriedenheit deutlich erhöhen. Dagegen: Die Inanspruchnahme stieg nur mäßig; einfachere Kriterien können Kosten und Ungenauigkeit erhöhen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/benefits-design-impact-shifting-administrative-burdens-citizens",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14703,
+      "name": "Sozial- und Steuersystem insgesamt vereinfachen und pauschalieren (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Weniger Sonderregeln machen Ansprüche leichter verständlich; einfachere Anträge wirken nachweislich. Dagegen: Umfang bleibt offen, Pauschalen treffen Einzelfälle schlechter, Gesamtreformen sind wenig untersucht.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/benefits-design-impact-shifting-administrative-burdens-citizens",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14704,
+      "name": "Verständlichere Gesetzessprache und einheitliche Rechtsbegriffe (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Versuche zeigen, dass Laien wie Fachleute einfach formulierte Rechtstexte besser verstehen. Dagegen: Viele lesen Bescheide statt Gesetze, und die Umstellung bestehender Regeln dauert Jahre.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://news.mit.edu/2023/new-study-lawyers-legalese-0529",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14705,
+      "name": "Jobcenter mit mehr Personal und Geld für Beratung ausstatten (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Mehr Vermittlungskräfte verkürzten in einem Modellversuch der Arbeitsagenturen die Arbeitslosigkeit und schaffen Zeit je Fall. Dagegen: Dort gab es auch mehr Kontrolle und Sanktionen; es kostet dauerhaft.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://iab.de/publikationen/publikation/?id=528554",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14706,
+      "name": "Intensivere Betreuung und dichtere Kontakte im Jobcenter (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Mehr Beratung hilft vor allem arbeitsmarktnahen Menschen. Dagegen: Bei schwierigen Lagen bleibt der Effekt oft aus; Fachkräfte halten starre Kontaktvorgaben für hinderlich, und es braucht mehr Personal.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/4/beitrag/der-job-turbo-fuer-gefluechtete-aus-sicht-von-vermittlungsfachkraeften-eine-kritische-bilanz.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14707,
+      "name": "Vermittlungs- und Förderangebote der Jobcenter fachlich weiterentwickeln (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Passendere Angebote können Gespräche hilfreicher machen. Dagegen: Zielt vor allem auf Vermittlung in Arbeit, weniger auf Druck und Umgang; Beratung wirkt je nach Gruppe unterschiedlich.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/4/beitrag/der-job-turbo-fuer-gefluechtete-aus-sicht-von-vermittlungsfachkraeften-eine-kritische-bilanz.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14708,
+      "name": "Mitwirkungspflichten und Leistungskürzungen im Jobcenter verschärfen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Kürzungen erhöhen die Verbindlichkeit und beschleunigen zunächst die Arbeitsaufnahme. Dagegen: Nach vier Jahren ist die Beschäftigung etwas geringer; häufige Kürzungen können das Vertrauen im Amt belasten.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://iab-forum.de/sanktionen-in-der-grundsicherung-ausgewaehlte-forschungsergebnisse-aus-veroeffentlichungen-der-jahre-2021-bis-2024-im-ueberblick/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14709,
+      "name": "Pflicht zu gemeinnütziger Arbeit im Leistungsbezug (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Geförderte Beschäftigung kann die soziale Teilhabe verbessern, wenn sie regulärer Arbeit ähnelt. Dagegen: Als Pflicht kann sie Konflikte im Jobcenter verschärfen; Plätze und Betreuung müssen aufgebaut werden.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://econpapers.repec.org/RePEc:iab:iabkbe:201503",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [7201, 7202, 7203, 7204, 7205, 7206],
+      "massnahmen": [
+        {
+          "id": 14710,
+          "instrument": 14701,
+          "beschreibung": "Digitale Bundesagentur für Einwanderung einrichten, die Fachkräften Service aus einer Hand bietet.",
+          "ursachen_ids": [7202],
+          "zitat": "Schnellere und digitale Prozesse für Erwerbszuwanderer. Dazu richten wir eine digitale Bundesagentur für Einwanderung („Work-and-Stay-Agentur“) ein. Fachkräfte erhalten so Service aus einer Hand: von der Anwerbung und Arbeitsplatzvermittlung über die Prüfung der Einreisevoraussetzungen und Visavergabe bis hin zum Aufenthaltstitel.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14711,
+          "instrument": 14700,
+          "beschreibung": "Sozialleistungen integriert planen, sodass für Bürgerinnen und Bürger nicht mehr wichtig ist, wie viele Träger zuständig sind.",
+          "ursachen_ids": [7202],
+          "zitat": "Leistungen aus einer Hand. Unser Ziel ist es, eine integrierte Leistungsplanung einzuführen. Für den Bürger soll es keine Rolle mehr spielen, wie viele Sozialleistungsträger gerade für ihn zuständig sind.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=62",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14712,
+          "beschreibung": "KI in den Ämtern einsetzen, um individuelle Beratung gezielt zu unterstützen und zeitliche Freiräume zu schaffen.",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: In einem Versuch in einer Behörde ging Textarbeit mit KI schneller. Dagegen: Bei anderen Aufgaben sank die Qualität; ob mehr Zeit für Beratung bleibt, ist nicht gezeigt.",
+          "zitat": "Einsatz von KI stärken. KI in den Ämtern ist sinnvoll, weil sie die individuelle Beratung gezielt unterstützt und zeitliche Freiräume schafft.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=32",
+          "beleg_studie_url": "https://arxiv.org/html/2502.09479v1",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14713,
+          "instrument": 14708,
+          "beschreibung": "Mitwirkungspflichten von Grundsicherungsbeziehenden konsequenter einfordern und sanktionieren; Karenzzeit abschaffen.",
+          "ursachen_ids": [7205],
+          "zitat": "Mitwirkungspflicht stärken, Karenzzeit abschaffen. Persönliche Gespräche mit den Arbeitsvermittlern sind essenziell für die Beratung, Qualifizierung und Vermittlung. Wir […] werden die Mitwirkungspflichten der Grundsicherungsbezieher konsequenter einfordern und sanktionieren.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14714,
+          "beschreibung": "Bürgergeld durch eine Neue Grundsicherung ersetzen, Vermittlungsvorrang einführen und Leistungen bei fehlender Arbeitsbereitschaft streichen.",
+          "ursachen_ids": [7205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Drohende Kürzungen beschleunigen zunächst die Arbeitsaufnahme. Dagegen: Langfristig sinkt die Beschäftigung etwas, Vertrauen kann leiden; ein voller Wegfall ist verfassungsrechtlich nur in engen Grenzen möglich.",
+          "zitat": "„Bürgergeld“ abschaffen. Das sogenannte „Bürgergeld“ in der jetzigen Form schaffen wir ab und ersetzen es durch eine Neue Grundsicherung. Den Vermittlungsvorrang führen wir wieder ein. Wenn jemand grundsätzlich nicht bereit ist, Arbeit anzunehmen, muss der Staat davon ausgehen, dass er nicht bedürftig ist. Dann muss die Grundsicherung komplett gestrichen werden.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=31",
+          "beleg_studie_url": "https://iab-forum.de/sanktionen-in-der-grundsicherung-ausgewaehlte-forschungsergebnisse-aus-veroeffentlichungen-der-jahre-2021-bis-2024-im-ueberblick/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14715,
+          "instrument": 14706,
+          "beschreibung": "Jobcenter auf intensive und qualifizierende Unterstützung der Hilfeempfangenden ausrichten.",
+          "ursachen_ids": [7205],
+          "zitat": "Vermitteln, vermitteln, vermitteln. Viele Menschen sind seit vielen Jahren auf Unterstützung angewiesen. Wir legen den Fokus der Jobcenter auf eine intensive und qualifizierende Unterstützung der Hilfeempfänger.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14716,
+          "instrument": 14704,
+          "beschreibung": "Steuergesetze verständlicher machen: Gesetzessprache vereinfachen und veraltete Vorschriften streichen.",
+          "ursachen_ids": [7203],
+          "zitat": "Steuergesetze lesen und verstehen. Sie müssen für Bürger, Unternehmen und Verwaltung verständlicher werden. Dazu vereinfachen wir vor allem die Gesetzessprache und streichen veraltete Vorschriften, die nicht mehr angewendet werden.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=18",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14717,
+          "instrument": 14702,
+          "beschreibung": "Aufwändige Antragsprozesse für Hilfsmittel, besonders für Kinder mit Behinderungen, vereinfachen.",
+          "ursachen_ids": [7203],
+          "zitat": "Aufwändige Antragsprozesse für Hilfsmittel, insbesondere für Kinder mit Behinderungen, werden wir vereinfachen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=62",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14718,
+          "beschreibung": "Ein digitales Portal für alle Familienleistungen schaffen, damit Familien Leistungen einfach und unbürokratisch erhalten.",
+          "ursachen_ids": [7203],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein Überblick an einem Ort zeigt Familien, was ihnen zusteht. Dagegen: Regeln und Formulare selbst werden nicht verständlicher, und es braucht Internet; die Wirkung ist kaum untersucht.",
+          "zitat": "Überblick für Familienleistungen schaffen. Wir wollen ein übergreifendes digitales Portal für alle Familienleistungen, damit Familien die ihnen zustehenden Leistungen einfach und unbürokratisch erhalten können.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=63",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14719,
+          "instrument": 14702,
+          "beschreibung": "Einheitliches Antragsverfahren für Reha-Verfahren einführen.",
+          "ursachen_ids": [7203],
+          "zitat": "Reha-Verfahren vereinfachen. Wir setzen uns für ein einheitliches Antragsverfahren ein.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14720,
+          "instrument": 14702,
+          "beschreibung": "BAföG-Anträge einfacher und vollständig digital stellen und bearbeiten, damit schneller beschieden wird.",
+          "ursachen_ids": [7203],
+          "zitat": "Wir sorgen dafür, dass BAföG-Anträge künftig einfacher und vollständig digital gestellt, bearbeitet und damit schneller beschieden werden können.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14721,
+          "beschreibung": "Auf Gendersprache in der Verwaltung verzichten.",
+          "ursachen_ids": [7203],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Manche empfinden gegenderte Texte als schwerer verständlich. Dagegen: Ein Versuch fand keine messbaren Unterschiede beim Textverständnis; der Bund kann es nur für eigene Behörden regeln.",
+          "zitat": "Deutsch ohne Beipackzettel und Bevormundung. Wir stehen zur geschlechtergerechten Sprache. Den Gender-Zwang aus ideologischen Gründen aber lehnen wir ab, weil er Barrieren errichtet, Menschen ausgrenzt und bevormunden will. Wir setzen uns dafür ein, dass im öffentlichen Raum – an Schulen und Universitäten, im Rundfunk und der Verwaltung – auf die Gendersprache verzichtet wird.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=58",
+          "beleg_studie_url": "https://www.fernuni-hagen.de/bigsi/forschung/projekte/horizon.shtml",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14722,
+          "instrument": 14688,
+          "beschreibung": "Bezirke als zentrale Anlaufstellen für Wohnungsfragen stärken und wohnortnahe Mieterberatungsstellen schaffen.",
+          "ursachen_ids": [7202],
+          "zitat": "Die Bezirke wollen wir als zentrale Anlaufstellen für Wohnungsfragen stärken und ihre Kompetenzen gezielt ausbauen. Dazu wollen wir flächendeckend gut ausgestattete, wohnortnahe Mieterberatungsstellen schaffen, die insbesondere Haushalte mit geringem Einkommen und ältere Menschen rechtlich und sozial kompetent unterstützen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14723,
+          "instrument": 14689,
+          "beschreibung": "Willkommensmanager als zentrale Ansprechpersonen für Fachkräfte und ihre Familien im Berliner Willkommenszentrum.",
+          "ursachen_ids": [7202],
+          "zitat": "Das Berliner Willkommenszentrum werden wir weiterentwickeln und durch Willkommensmanager ergänzen, die Fachkräfte und ihre Familien als zentrale Ansprechpartner begleiten, Verfahren beschleunigen und die Integration in Arbeit und Gesellschaft erleichtern sollen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=41",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14724,
+          "instrument": 14689,
+          "beschreibung": "Fast-Track-Programm für internationale Fachkräfte mit zentralen Ansprechpersonen und mehrsprachigen Services.",
+          "ursachen_ids": [7202],
+          "zitat": "Mit dem „Berlin Creative Tech Programm für Start-ups“ werden wir ein Fast-Track-Programm für internationale Gründer und Fachkräfte aus dem Tech-Bereich etablieren. Im Fokus stehen dabei beschleunigte Visa-Verfahren, mehrsprachige Services und zentrale Ansprechpartner.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=45",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14725,
+          "instrument": 14688,
+          "beschreibung": "Familienservicebüros erweitern, Leistungen für Familien an einer Stelle bündeln, damit Beratung und Unterstützung aus einer Hand erfolgen.",
+          "ursachen_ids": [7202],
+          "zitat": "Außerdem setzen wir uns dafür ein, die Familienservicebüros in ihrem Leistungsumfang zu erweitern. Alle Leistungen, die Familien in unserer Stadt zustehen, sollen hier gebündelt beantragt werden können, damit Beratung und Unterstützung aus einer Hand erfolgen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=109",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14726,
+          "beschreibung": "Behörden familienfreundlicher gestalten mit priorisierten Zugängen für Familien und angepassten Öffnungszeiten.",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Passende Öffnungszeiten und Vorrang erleichtern Familien den Amtsbesuch. Dagegen: Ohne mehr Personal warten andere länger, die Zahl der Termine steigt nicht; die Wirkung ist kaum untersucht.",
+          "zitat": "Behörden wollen wir familienfreundlicher gestalten – mit priorisierten Zugängen („Überholspuren“) für Familien, angepassten Öffnungszeiten und kinderfreundlichen Angeboten wie Spielecken vor Ort.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=109",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14727,
+          "instrument": 14688,
+          "beschreibung": "Zentrale staatliche Integrationszentren in allen Bezirken, in denen Sprachkurse und Beratung gebündelt werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen daher in allen Bezirken zentrale staatliche Integrationszentren schaffen, in denen Sprachkurse, Beratungsangebote und Unterstützungsleistungen gebündelt und koordiniert werden. So verkürzen wir Wege, beschleunigen Verfahren und entlasten ehrenamtliche Helferinnen und Helfer.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=118",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14728,
+          "instrument": 14686,
+          "beschreibung": "Betreute Anlaufstellen in kommunalen Einrichtungen, an denen ältere Menschen digitale Verwaltungsangebote mit Unterstützung nutzen können.",
+          "ursachen_ids": [7202],
+          "zitat": "Um älteren Menschen den Zugang zu digitalen Dienstleistungen zu erleichtern, wollen wir in kommunalen Einrichtungen betreute Anlaufstellen schaffen, an denen digitale Angebote wie Verwaltungsportale, Online-Banking oder Postdienste mit Unterstützung von geschulten und zur Vertraulichkeit verpflichteten Helfern sicher genutzt werden können.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=110",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14729,
+          "instrument": 14687,
+          "beschreibung": "Mobile Bürgerdienste und digitale Verwaltungsangebote fördern, damit Verwaltung in der Fläche erreichbar bleibt.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir werden digitale Verwaltungsangebote und mobile Bürgerdienste fördern und die interkommunale Zusammenarbeit ausbauen.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14730,
+          "instrument": 14692,
+          "beschreibung": "Verwaltung am Bürger ausrichten und erreichbar und serviceorientiert machen, digital wie vor Ort",
+          "ursachen_ids": [7202],
+          "zitat": "Wir werden […] Verwaltung konsequent am Bürger ausrichten: Wir machen die Verwaltung in Sachsen-Anhalt verständlich, erreichbar und serviceorientiert.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14731,
+          "instrument": 14693,
+          "beschreibung": "Gerichtsstandorte sichern und anwaltliche Versorgung im ländlichen Raum stärken",
+          "ursachen_ids": [7202],
+          "zitat": "Gleicher Zugang zum Recht überall: Recht muss für jeden leicht zugänglich und verständlich sein. Gerichtsstandorte sichern und anwaltliche Versorgung im ländlichen Raum stärken.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=57",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [7201, 7202, 7203, 7204, 7205, 7206],
+      "massnahmen": [
+        {
+          "id": 14732,
+          "instrument": 14705,
+          "beschreibung": "Jobcenter personell und finanziell so ausstatten, dass sie individuelle und engmaschige Beratung leisten können.",
+          "ursachen_ids": [7205],
+          "zitat": "Wir wollen die Jobcenter dafür personell und finanziell so ausstatten, dass sie eine individuelle und engmaschige Beratung sicherstellen können.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14733,
+          "instrument": 14700,
+          "beschreibung": "Zentrale, wohnortnahe Anlaufstellen für den Sozialstaat schaffen, die mehrsprachig und auch digital erreichbar sind.",
+          "ursachen_ids": [7202, 7204],
+          "zitat": "Wir arbeiten auf zentrale Anlaufstellen hin, die für alle wohnortnah, sozialräumlich, niedrigschwellig, mehrsprachig, barrierefrei und auch digital erreichbar sind.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=37",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14734,
+          "beschreibung": "Bundeskompetenzzentrum für Leichte Sprache einrichten.",
+          "ursachen_ids": [7203],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine Fachstelle kann Behörden bei verständlichen Texten unterstützen. Dagegen: Sie ändert Bescheide und Formulare nicht selbst, Leichte Sprache richtet sich an eine kleinere Gruppe; Wirkung kaum untersucht.",
+          "zitat": "Wir wollen die Deutsche Gebärdensprache bundesweit fördern und möglichst viele Menschen beim Erlernen dieser Sprache unterstützen – ob sie darauf angewiesen sind oder nicht. Auf Bundesebene werden wir dazu ein Bundeskompetenzzentrum für Leichte Sprache und Gebärdensprache einrichten.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=39",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14735,
+          "instrument": 14702,
+          "beschreibung": "Antragsverfahren vereinfachen und Leistungen aufeinander abstimmen, damit niemand von einer Stelle zur nächsten verwiesen wird.",
+          "ursachen_ids": [7203],
+          "zitat": "Indem wir Antragsverfahren vereinfachen, Leistungen zusammenfassen und aufeinander abstimmen, wollen wir verhindern, dass man von einer Stelle zur nächsten verwiesen wird.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=37",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14736,
+          "instrument": 14701,
+          "beschreibung": "Ausländerbehörden stärken und One-Stop-Verfahren einführen, um Verfahren zu beschleunigen.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir werden durch mehr Zentralisierung, Digitalisierung und Entbürokratisierung die Ankunftsstrukturen optimieren, um Verfahren zu beschleunigen und klare Perspektiven zu schaffen. Dazu stärken wir die Ausländerbehörden, verbessern den Datenaustausch und etablieren One-Stop-Government-Verfahren.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14737,
+          "instrument": 14687,
+          "beschreibung": "Neben digitalen Angeboten bleiben persönliche Beratung und Hilfe bei Anträgen möglich; mobile Angebote in den Kiezen sollen ausgebaut werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Neben digitalen Services bleibt persönliche Beratung und Hilfe bei der Antragsstellung möglich. Mobile Angebote in den Kiezen bauen wir aus, um Bürger*innen zu entlasten.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=61",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14738,
+          "instrument": 14694,
+          "beschreibung": "Die Ombudsstelle soll zu einer Schlichtungsstelle mit wohnortnahen Ansprechpersonen und verlässlichen Sprechzeiten werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Die Ombudsstelle entwickeln wir zu einer echten Schlichtungsstelle weiter und sorgen für wohnortnahe Ansprechpartner*innen mit verlässlichen Sprechzeiten.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14739,
+          "instrument": 14686,
+          "beschreibung": "Verwaltungslotsen und andere niedrigschwellige Angebote sollen bei der Nutzung digitaler Services unterstützen.",
+          "ursachen_ids": [7202],
+          "zitat": "Digitale Teilhabe darf kein Privileg sein. Wir bieten Unterstützung bei der Nutzung von digitalen Services durch Verwaltungslotsen, Chatbots und andere niedrigschwellige Angebote.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=61",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14740,
+          "instrument": 14692,
+          "beschreibung": "Anwendungen sollen die Verwaltung erreichbarer, schneller und ansprechbarer machen.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir koordinieren die vielen Baustellen und entwickeln Anwendungen, die Verwaltung erreichbarer, schneller, produktiver und ansprechbarer machen sollen",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=7",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14741,
+          "instrument": 14688,
+          "beschreibung": "Das Willkommenszentrum Berlin soll zur zentralen, mehrsprachigen Anlaufstelle mit digitalen und bezirklichen Angeboten ausgebaut werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir bauen das Willkommenszentrum Berlin aus. Es wird zur zentralen, mehrsprachigen Anlaufstelle mit digitalen und bezirklichen Angeboten.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=53",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14742,
+          "instrument": 14689,
+          "beschreibung": "Fachkräfteservicezentrale mit zentraler Zuständigkeit fortsetzen.",
+          "ursachen_ids": [7202],
+          "zitat": "Als Bundesland reagierten wir mit dem Aufbau der Fachkräfteservicezentrale in Kooperation mit den Wirtschaftskammern darauf, um auch im Land eine zentrale Zuständigkeit bei Fragen der Anerkennung, der Anwerbung und des Zuzugs von Fachkräften aus dem Ausland zu haben. Wir setzen diese gemeinsame Anstrengung zur Sicherung von Fach- und Arbeitskräften engagiert fort.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14743,
+          "beschreibung": "Landesbehörden und Verwaltungseinheiten in Mittelzentren und ländlichen Regionen ansiedeln, um die Erreichbarkeit öffentlicher Dienstleistungen zu verbessern.",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Behörden in der Fläche können Wege verkürzen. Dagegen: Viele Landesbehörden haben kaum Publikumsverkehr, Umzüge dauern und kosten; die Wirkung auf die Erreichbarkeit ist kaum untersucht.",
+          "zitat": "Die Ansiedlung von Landesbehörden und Verwaltungseinheiten in Mittelzentren und ländlichen Regionen stärkt regionale Wirtschaftskreisläufe, schafft Arbeitsplätze und verbessert die Erreichbarkeit öffentlicher Dienstleistungen.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=59",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14744,
+          "instrument": 14684,
+          "beschreibung": "Verwaltungsleistungen persönlich erreichbar halten, wo Beratung notwendig ist.",
+          "ursachen_ids": [7202],
+          "zitat": "Verwaltungsleistungen sollen dort digital angeboten werden, wo es sinnvoll ist, und persönlich erreichbar bleiben, wo Beratung notwendig ist.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=56",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14745,
+          "beschreibung": "Beratungsfunktion der Ausländerbehörden stärken.",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Beratung hilft Zugewanderten, ihr Anliegen im Amt zu klären. Dagegen: Ohne genanntes Personal oder zusätzliche Termine bleibt die Wirkung begrenzt; dazu ist kaum etwas untersucht.",
+          "zitat": "Ausländerbehörden sollen neben der rechtssicheren Umsetzung des Aufenthaltsrechts ihre Beratungsfunktion stärken.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=11",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14746,
+          "instrument": 14688,
+          "beschreibung": "Beratungsangebote für Familien bündeln und zu Familienberatungszentren weiterentwickeln, um Hilfe aus einer Hand zu ermöglichen.",
+          "ursachen_ids": [7202],
+          "zitat": "Beratungsangebote sollen gebündelt und zu Familienberatungszentren weiterentwickelt werden, um Hilfe aus einer Hand zu ermöglichen.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=26",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14747,
+          "instrument": 14688,
+          "beschreibung": "Jugendberufsagenturen als zentrale Anlaufstellen fördern und weiterentwickeln, Beratung aus einer Hand.",
+          "ursachen_ids": [7202],
+          "zitat": "Jugendberufsagenturen haben sich als zentrale Anlaufstellen bewährt. Ihre Förderung und Weiterentwicklung sichern Beratung, Ausbildung und Unterstützung aus einer Hand.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [7201, 7202, 7203, 7204, 7205, 7206],
+      "massnahmen": [
+        {
+          "id": 14748,
+          "instrument": 14698,
+          "beschreibung": "Strukturen schaffen, die älteren Menschen digitale Kenntnisse vermitteln oder erneuern; Pförtner- und Lotsendienste.",
+          "ursachen_ids": [7201],
+          "zitat": "Damit auch ältere Menschen die vielfältigen Möglichkeiten der digitalen Welt nutzen können, arbeiten wir an Strukturen, die digitale Kenntnisse vermitteln oder erneuern können. […] Dafür setzen wir uns auch für Pförtner- und Lotsendienste ein.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=87",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14749,
+          "instrument": 14699,
+          "beschreibung": "Deutschland-App als einfache Bedienungsoberfläche für Verwaltungsangebote.",
+          "ursachen_ids": [7201],
+          "zitat": "Deshalb werden wir gemeinsam mit den Ländern und Kommunen eine plattformunabhängige Deutschland-App auf Open-Source-Basis einführen. Darin sollen schrittweise alle staatlichen Verwaltungsangebote und Leistungen sicher, unkompliziert, barrierefrei und anwendungsfreundlich zur Verfügung stehen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=34",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14750,
+          "instrument": 14700,
+          "beschreibung": "Eingliederungshilfe verbessern und vereinfachen, damit Betroffene niedrigschwellig, digital und aus einer Hand Zugang zu Leistungen erhalten.",
+          "ursachen_ids": [7202],
+          "zitat": "Die Eingliederungshilfe wollen wir verbessern und vereinfachen, damit Betroffene niedrigschwellig, möglichst digital, schnell und aus einer Hand Zugang zu Leistungen erhalten.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=123",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14751,
+          "beschreibung": "Peer-Beratung der unabhängigen Teilhabeberatung (EUTB) in allen Regionen weiterentwickeln.",
+          "ursachen_ids": [7203],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Laut Evaluation sind Ratsuchende sehr zufrieden, Anliegen klären sich oft; Bund ist zuständig und fördert bereits. Dagegen: Ergebnisse beruhen auf Selbsteinschätzung, Bescheide und Formulare bleiben schwer verständlich.",
+          "zitat": "Die Peer-Beratung der Ergänzenden unabhängigen Teilhabeberatung (EUTB) wollen wir in allen Regionen weiterentwickeln.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=123",
+          "beleg_studie_url": "https://www.der-paritaetische.de/alle-meldungen/bmas-evaluation-der-ergaenzenden-unabhaengigen-teilhabeberatung-veroeffentlicht/",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14752,
+          "instrument": 14703,
+          "beschreibung": "Sozialstaat einfacher, unbürokratischer und transparenter machen; Leistungen so pauschal wie möglich.",
+          "ursachen_ids": [7203],
+          "zitat": "Damit sich die Menschen in unserem Sozialstaat zurechtfinden und ihn wieder als gerecht empfinden, muss er einfacher, unbürokratischer und transparenter werden. Die Leistungen sollen so pauschal wie möglich und so individuell wie nötig sein.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=100",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14753,
+          "instrument": 14704,
+          "beschreibung": "Digital- und Praxischecks ausbauen; einheitliche Rechtsbegriffe und Verfahren in der Gesetzgebung nutzen.",
+          "ursachen_ids": [7203],
+          "zitat": "Die Digital- und Praxischecks wollen wir dafür ausbauen und ressortübergreifend einheitliche Rechtsbegriffe und Verfahren nutzen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=33",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14754,
+          "beschreibung": "Sprachmittlung als Bestandteil des Sozialgesetzbuchs V verankern, auch mit digitalen Anwendungen.",
+          "ursachen_ids": [7204],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine Übersichtsarbeit zeigt bessere Verständigung mit professionellem Dolmetschen in der Behandlung. Dagegen: Hilft bei Arzt und Klinik, nicht bei Ämtern; Kosten für die Kassen und Mangel an Fachkräften.",
+          "zitat": "Um den Zugang zur Gesundheitsversorgung für alle zu verbessern, setzen wir uns dafür ein, dass Sprachmittlung, auch mithilfe digitaler Anwendungen, Bestandteil des Fünften Sozialgesetzbuches (SGB V) wird.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=95",
+          "beleg_studie_url": "https://psnet.ahrq.gov/issue/do-professional-interpreters-improve-clinical-care-patients-limited-english-proficiency",
+          "evidenz": "belegt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14755,
+          "instrument": 14707,
+          "beschreibung": "Jobcenter sollen Geflüchtete früher bei der Integration in den Arbeitsmarkt unterstützen.",
+          "ursachen_ids": [7205],
+          "zitat": "Wir wollen, dass die Jobcenter Geflüchteten frühzeitiger Unterstützung bei der Integration in den Arbeitsmarkt geben.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=67",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14756,
+          "instrument": 14707,
+          "beschreibung": "Angebote der Jobcenter weiterentwickeln: individuelles Coaching, Arbeitsgelegenheiten und geförderte Beschäftigung.",
+          "ursachen_ids": [7205],
+          "zitat": "Es gibt individuelles Coaching, Arbeitsgelegenheiten und geförderte Beschäftigung durch den sozialen Arbeitsmarkt. Diese Angebote der Jobcenter wollen wir weiterentwickeln.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=100",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14757,
+          "instrument": 14692,
+          "beschreibung": "Die Terminvergabe im Landesamt für Einwanderung soll verbessert und verlässlicher werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Die Terminvergabe werden wir weiter verbessern und verlässlicher gestalten.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=146",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14758,
+          "instrument": 14694,
+          "beschreibung": "Die Ombudsstelle im Landesamt für Einwanderung soll wieder eingerichtet und weiterentwickelt werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Zudem werden wir die Ombudsstelle im LEA wieder einrichten und zu einer mitwirkungsberechtigten Ombudsstelle weiterentwickeln, um Transparenz, Rechtsschutz und Vertrauen zu stärken.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=146",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14759,
+          "instrument": 14691,
+          "beschreibung": "Springerpools (Flex:Units) sollen ausgebaut werden, damit bürgernahe Leistungen in den Bezirksämtern zeitnah bearbeitet werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Zur Sicherung der zeitnahen Bearbeitung bürger*innennaher Dienstleistungen in den Bezirksämtern wollen wir das Konzept der Springer*innenpools (Flex:Units) ausbauen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=245",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14760,
+          "instrument": 14687,
+          "beschreibung": "Niedrigschwellige Unterstützung vor Ort, unter anderem in mobilen Bürgerämtern, soll geschaffen werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Parallel dazu schaffen wir niedrigschwellige Unterstützungsangebote vor Ort: in Stadtteilzentren, Pflegestützpunkten, mobilen Bürger*innenämtern und durch direkte Unterstützung bei der Antragstellung.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=249",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14761,
+          "beschreibung": "Ein digitales Bürgeramt mit Videoberatung und Echtzeit-Statusanzeigen für Anträge soll geschaffen werden.",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Videoberatung schafft einen weiteren Weg zur Ansprechperson, die Statusanzeige erspart Nachfragen. Dagegen: Setzt Internet und Übung voraus und braucht Personal für die Gespräche; Wirkung kaum untersucht.",
+          "zitat": "Wir schaffen Services, die sich an den Bedürfnissen der Menschen orientieren. Unser Ziel ist ein digitales Bürger*innenamt mit Videoberatung, Einfacher Sprache, digitalen Assistenzen, barrierefreier mobiler Nutzung und Echtzeit-Statusanzeigen für Anträge.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=249",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14762,
+          "instrument": 14690,
+          "beschreibung": "Eine nutzerorientierte Verwaltung mit klaren Zuständigkeiten soll das Behörden-Pingpong beenden.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen eine konsequent nutzer*innenorientierte Verwaltung etablieren, in der klare Zuständigkeiten existieren, damit „Behörden-Pingpong“ der Vergangenheit angehört.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=248",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14763,
+          "instrument": 14688,
+          "beschreibung": "Leistungen der Eingliederungshilfe sollen wie aus einer Hand erbracht werden.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen, dass alle Leistungen der Eingliederungshilfe wie „aus einer Hand“ geleistet werden.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=153",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14764,
+          "beschreibung": "Ein QR-Code und Termine bei einem Familienservicebüro sollen den Zugang zur Kitaplatzvermittlung erleichtern.",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Familien bekommen einen Termin mit Beratung in der Nähe. Dagegen: Gilt nur für die Kitaplatzsuche und ändert an knappen Terminen anderer Ämter nichts; die Wirkung ist kaum untersucht.",
+          "zitat": "Ein beiliegender QR-Code zu wohnortnahen Kitas sowie Termine bei einem Familienservicebüro in der Nähe zur Kitaplatzvermittlung und Beratung unterstützen darüber hinaus dabei, den Zugang zu guter frühkindlicher Bildung für alle Familien in Berlin zu vereinfachen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=220",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 46, 48, 52, 76, 60) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 13,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14765,
+          "instrument": 14691,
+          "beschreibung": "Ausländerbehörden im Land besser ausstatten und zu Migrationszentren weiterentwickeln.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir werden die Ausländerbehörden im Land besser ausstatten und zu Migrationszentren konzeptionell weiterentwickeln.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14766,
+          "instrument": 14688,
+          "beschreibung": "Kommunale oder regionale Ankommenszentren schaffen, in denen Beratung und Behördenangebote gebündelt sind.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen flächendeckende kommunale oder regionale Ankommenszentren schaffen, in denen alle wichtigen Unterstützungsangebote gebündelt sind: Beratung, Ausländerbehörde, Jobcenter, Sprachkursberatung, Ehrenamtsvermittlung, psychosoziale Unterstützung, Kinderbetreuung und Rechtsberatung.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=77",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [7201, 7202, 7203, 7204, 7205, 7206],
+      "massnahmen": [
+        {
+          "id": 14767,
+          "instrument": 14698,
+          "beschreibung": "Einfache Terminals vor Ort in Behörden und menschliche Digitallotsen für Menschen, die digitale Wege nicht allein nutzen können.",
+          "ursachen_ids": [7201],
+          "zitat": "Wir setzen auf einfache Lösungen vor Ort: Zum Beispiel einfach zu bedienende Terminals vor Ort in den Behörden und Unterstützung durch menschliche Digitallotsen, damit niemand ausgeschlossen wird.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14768,
+          "instrument": 14699,
+          "beschreibung": "Einen KI-Bürgerassistenten einführen, der bei digitalen Behördengängen unterstützt.",
+          "ursachen_ids": [7201],
+          "zitat": "Außerdem wollen wir einen KI-Bürgerassistenten einführen, der Bürgerinnen und Bürger bei digitalen Behördengängen unterstützt.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14769,
+          "beschreibung": "Analoge Verwaltungsprozesse konsequent abschaffen und durch digitale Lösungen ersetzen.",
+          "ursachen_ids": [7201],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ohne doppelte Wege wird Verwaltung günstiger und für Geübte schneller. Dagegen: Wer offline oder ungeübt ist, verliert den Zugang; in einer französischen Erhebung haben 44 % Mühe mit Online-Verfahren.",
+          "zitat": "Wir Freie Demokraten wollen keine analog-digitalen Doppelstrukturen. Wir wollen analoge Prozesse konsequent abschaffen und durch moderne, effizientere digitale Lösungen ersetzen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=39",
+          "beleg_studie_url": "https://www.senat.fr/rap/r24-895/r24-8958.html",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14770,
+          "beschreibung": "Eine Digitaloffensive für Seniorinnen und Senioren.",
+          "ursachen_ids": [7201],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Lernangebote können Älteren den Umgang mit Online-Diensten erleichtern. Dagegen: Inhalt, Umfang und Bezug zu Ämtern bleiben offen, und wer offline bleibt, hat nichts davon; die Wirkung ist wenig gemessen.",
+          "zitat": "Wir fordern die Einführung des „Lebenschancen-BaföG“ […] sowie einer Digitaloffensive für Seniorinnen und Senioren.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=31",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14771,
+          "beschreibung": "Steuerfinanzierte Sozialleistungen in einer Leistung und an einer staatlichen Stelle zusammenfassen.",
+          "ursachen_ids": [7202, 7203],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine Leistung an einer Stelle erspart Wege und macht Ansprüche übersichtlicher. Dagegen: Großer Umbau von Recht, Ämtern und Finanzierung mit den Ländern; Wirkungen einer solchen Zusammenlegung sind kaum untersucht.",
+          "zitat": "Wir Freie Demokraten wollen das bürokratische Wirr-Warr der verschiedenen Sozialleistungen reduzieren, indem wir die steuerfinanzierten Sozialleistungen – wie das Bürgergeld und das Wohngeld – in einer Leistung und an einer staatlichen Stelle zusammenfassen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=20",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14772,
+          "instrument": 14708,
+          "beschreibung": "Erwerbsfähige Arbeitslose zu einer aktiven Bringschuld und Eigeninitiative mit Beweislast verpflichten.",
+          "ursachen_ids": [7205],
+          "zitat": "Hierzu wollen wir erwerbsfähige Arbeitslose zu einer aktiven Bringschuld und Eigeninitiative inklusive Beweislast verpflichten.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14773,
+          "instrument": 14708,
+          "beschreibung": "Sozialleistungen bei fehlender Initiative schrittweise kürzen und die Sanktionen wirksamer gestalten.",
+          "ursachen_ids": [7205],
+          "zitat": "Bei fehlender Initiative sollen die Sozialleistungen Stück für Stück reduziert werden. Dazu wollen wir die Sanktionen wirksamer gestalten.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14774,
+          "instrument": 14706,
+          "beschreibung": "In den ersten zwölf Monaten des Leistungsbezugs eine Intensivphase mit besonders hoher Kontaktdichte zum Jobcenter einführen.",
+          "ursachen_ids": [7205],
+          "zitat": "Intensivphase zu Beginn des Leistungsbezugs einführen, sodass in den ersten 12 Monaten die Kontaktdichte zum Jobcenter besonders hoch ist.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14775,
+          "instrument": 14709,
+          "beschreibung": "Arbeitsgelegenheiten für sogenannte Totalverweigerer einführen.",
+          "ursachen_ids": [7205],
+          "zitat": "Zusätzlich wollen wir Arbeitsgelegenheiten für Totalverweigerer einführen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14776,
+          "beschreibung": "KI-System optimiert Terminslots beim Bürgeramt und anderen Behörden; freiwerdende Termine gehen über eine digitale Warteliste",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Abgesagte Termine werden sofort neu vergeben, knappe Zeiten besser genutzt. Dagegen: Es entstehen keine zusätzlichen Kapazitäten, und wer offline ist, profitiert kaum; die Wirkung ist kaum untersucht.",
+          "zitat": "Für Termine beim Bürgeramt und anderen Behörden führen wir ein KI-System ein, das Terminslots in Echtzeit optimiert. Stornierte Termine werden sofort erkannt und proaktiv an Bürgerinnen und Bürger auf einer digitalen Warteliste via Pushnachricht vergeben.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=91",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14777,
+          "instrument": 14695,
+          "beschreibung": "KI unterstützt Verwaltungsmitarbeitende bei Routineaufgaben, damit mehr Zeit für individuelle Beratung bleibt",
+          "ursachen_ids": [7202],
+          "zitat": "Ein intelligenter Einsatz von KI unterstützt die Verwaltungsmitarbeiterinnen und -mitarbeiter bei Routineaufgaben und Standardvorgängen, damit ihnen mehr Zeit für die individuelle Beratung bleibt.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=91",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14778,
+          "instrument": 14690,
+          "beschreibung": "Für jedes Verfahren eine federführende Stelle mit Gesamtverantwortung als feste Ansprechstelle bestimmen",
+          "ursachen_ids": [7202],
+          "zitat": "Für jedes Verfahren wird eine federführende Stelle mit klarer Gesamtverantwortung bestimmt („one face to the customer“).",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14779,
+          "instrument": 14695,
+          "beschreibung": "Digitale Büroassistenten vereinfachen die Kommunikation zwischen Bürgerinnen und Bürgern und Behörden",
+          "ursachen_ids": [7202],
+          "zitat": "Wir setzen „digitale Büroassistenten“ ein, die die Kommunikation zwischen Bürgerinnen und Bürgern und Behörden vereinfachen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=91",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14780,
+          "instrument": 14687,
+          "beschreibung": "Die kommunale Verwaltung soll für alle Bürger erreichbar bleiben, auch durch mobile Dienste und digitale Angebote.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir Freie Demokraten werden: […] sicherstellen, dass die kommunale Verwaltung schlank, effizient und für alle Bürger erreichbar bleibt – auch durch mobile Dienste und digitale Angebote.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14781,
+          "instrument": 14686,
+          "beschreibung": "Ergänzend zum Serviceportal sollen die Kommunen Anlaufstellen für persönliche Hilfe erhalten.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir Freie Demokraten werden: […] das MV-Serviceportal zum echten One-Stop-Shop ausbauen – mit Ende-zu-Ende-Verfahren, Status-Tracking und verbindlichen Fristen. Ergänzend schaffen wir in den Kommunen Anlaufstellen für persönliche Hilfe.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=56",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14782,
+          "instrument": 14685,
+          "beschreibung": "Einen Rechtsanspruch auf digitale, barrierefreie Verwaltungsleistungen einführen, mit gleichwertiger Alternative ohne digitalen Zugang.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir Freie Demokraten werden: […] einen Rechtsanspruch auf digitale, barrierefreie Verwaltungsleistungen einführen – mit gleichwertiger Alternative für Menschen ohne digitalen Zugang.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=56",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14783,
+          "instrument": 14694,
+          "beschreibung": "Ombudspersonen in den Jugendämtern der Kreise und kreisfreien Städte einsetzen.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir Freie Demokraten werden: […] uns für den Einsatz von Ombudspersonen in den Jugendämtern der Kreise und kreisfreien Städte einsetzen.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=38",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14784,
+          "instrument": 14691,
+          "beschreibung": "Ausländerbehörden personell und organisatorisch stärken, damit Verfahren schneller abgeschlossen werden können.",
+          "ursachen_ids": [7202],
+          "zitat": "Wir Freie Demokraten werden: […] Ausländerbehörden personell und organisatorisch stärken, damit Verfahren schneller abgeschlossen werden können.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=144",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14785,
+          "instrument": 14693,
+          "beschreibung": "Erhalt der bestehenden Gerichtsstandorte für eine gut erreichbare Justiz",
+          "ursachen_ids": [7202],
+          "zitat": "Eine moderne, leistungsfähige und gut erreichbare Justiz ist das Aushängeschild unseres demokratischen Rechtsstaates. Deshalb setzen wir uns für die Erhaltung der vorhandenen Gerichtsstandorte in Sachsen-Anhalt ein.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=45",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [7201, 7202, 7203, 7204, 7205, 7206],
+      "massnahmen": [
+        {
+          "id": 14786,
+          "instrument": 14703,
+          "beschreibung": "Grundlegende, vereinfachende Reformen für eine bessere Verständlichkeit des Steuer- und Sozialsystems",
+          "ursachen_ids": [7203],
+          "zitat": "Diese Ziele wollen wir verwirklichen durch: […] grundlegende, vereinfachende Reformen zur besseren Verständlichkeit des Steuer- und Sozialsystems,",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14787,
+          "beschreibung": "Steuerrecht durch wenige Einkommensteuerstufen vereinfachen und übersichtlicher machen",
+          "ursachen_ids": [7203],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein Tarif mit wenigen Stufen ist leichter zu überblicken. Dagegen: Schwer verständlich sind vor allem Formulare und Abzugsregeln, nicht der Tarif; die Gegenfinanzierung bleibt offen, Wirkung kaum untersucht.",
+          "zitat": "Die AfD wird das Steuerrecht durch einen geänderten Einkommensteuertarif mit wenigen Stufen vereinfachen. […] Durch diese Maßnahmen werden die Steuern übersichtlicher, die Erhebung der Steuern wird einfacher, zeitsparend und kostengünstig.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=57",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14788,
+          "beschreibung": "Deutsch als Staats- und Amtssprache im Grundgesetz festschreiben",
+          "ursachen_ids": [7204],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Schafft Klarheit über die Amtssprache. Dagegen: Deutsch ist nach § 23 Verwaltungsverfahrensgesetz seit Langem Amtssprache; fehlende Übersetzung bleibt bestehen, und nötig wäre eine Grundgesetzänderung.",
+          "zitat": "Wir fordern, dass die deutsche Sprache im Grundgesetz als Staats- und Amtssprache festgeschrieben und damit ihrer Bedeutung für die Einheit der Deutschen Ausdruck verliehen wird.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=173",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14789,
+          "instrument": 14697,
+          "beschreibung": "Recht auf analoges Leben außerhalb digitalisierter Verwaltungsabläufe als allgemeines Bürgerrecht anerkennen",
+          "ursachen_ids": [7201],
+          "zitat": "Darum setzt sich die AfD für die Anerkennung des Rechts der Bürger auf ein analoges Leben außerhalb der digitalisierten Verwaltungs- und Alltagsabläufe als allgemeines Bürgerrecht ein",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=48",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14790,
+          "instrument": 14709,
+          "beschreibung": "Erwerbsfähige Bürgergeld-Beziehende nach sechs Monaten zu gemeinnütziger Arbeit heranziehen",
+          "ursachen_ids": [7205],
+          "zitat": "Dabei gehen wir vom Grundsatz aus, dass jeder, der arbeiten kann, auch arbeiten soll […] Dazu wollen wir erwerbsfähige Bürgergeldempfänger, die nach 6 Monaten noch immer im Leistungsbezug sind, zu gemeinnütziger Arbeit heranziehen,",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=26",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14791,
+          "instrument": 14707,
+          "beschreibung": "Jobcenter berufsfeldorientiert organisieren und mit branchenerfahrenen Vermittlern besetzen",
+          "ursachen_ids": [7205],
+          "zitat": "Arbeitsagenturen und Jobcenter berufsfeldorientiert organisieren und vorrangig mit branchenerfahrenen Vermittlern besetzen,",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=26",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14792,
+          "beschreibung": "Nicht erwerbsfähige Bürgergeld-Beziehende an Sozialämter übergeben, damit Jobcenter entlastet werden",
+          "ursachen_ids": [7205],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Weniger Fälle je Fachkraft schaffen im Jobcenter Zeit für Beratung. Dagegen: Die Arbeit verlagert sich auf die Sozialämter, Familien hätten teils zwei Ämter; die Wirkung ist kaum untersucht.",
+          "zitat": "Dazu wollen wir […] die tatsächlich nicht erwerbsfähigen Bürgergeld-Bezieher aus den Jobcentern in die personengerechte Betreuung durch die Sozialämter überstellen bei gleichbleibender finanzieller Unterstützung, um die Jobcenter zu entlasten,",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=26",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14793,
+          "instrument": 14684,
+          "beschreibung": "Analoge Behördenzugänge als verlässliche Alternative zur Digitalisierung sichern.",
+          "ursachen_ids": [7202],
+          "zitat": "Die Sicherung analoger Behörden- und Lebenszugänge als verlässliche Alternative zur Digitalisierung.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=51",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 57, 56) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-28",
+        "treffer": 12,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14794,
+          "instrument": 14684,
+          "beschreibung": "Kommunen sollen modernen Online-Zugang zur Verwaltung erhalten; Bürgerdienste per Web und App werden ausgebaut, mit der Möglichkeit eines menschlichen Ansprechpartners.",
+          "ursachen_ids": [7202],
+          "zitat": "Jede Kommune wird modernen E-Verwaltungszugang erhalten, Bürgerdienste per Web und App werden ausgebaut, wobei wir die Möglichkeit eines menschlichen Ansprechpartners erhalten.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=193",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14795,
+          "beschreibung": "Verbindliche Vorgaben für Antwortzeiten und hilfsbereite Beratung in Ämtern, deren Einhaltung regelmäßig kontrolliert wird.",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Verbindliche, kontrollierte Antwortzeiten machen Ämter verlässlicher erreichbar. Dagegen: Ohne Personal und Folgen bei Verstößen drohen formale Antworten; die Wirkung solcher Vorgaben ist kaum untersucht.",
+          "zitat": "Ämter sollen die Menschen freundlich, schnell und unbürokratisch bedienen. Klare Vorgaben wie zügige Antwortzeiten, transparente Verfahren und hilfsbereite Beratung werden festgeschrieben und deren Einhaltung regelmäßig kontrolliert.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=215",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [7201, 7202, 7203, 7204, 7205, 7206],
+      "massnahmen": [
+        {
+          "id": 14796,
+          "instrument": 14697,
+          "beschreibung": "Alle bestehenden Angebote sollen digital und analog ohne finanziellen Aufschlag angeboten werden.",
+          "ursachen_ids": [7201],
+          "zitat": "Alle vorhandenen Angebote sollen sowohl digital als auch «analog» ohne finanziellen Aufschlag zur Verfügung gestellt werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14797,
+          "instrument": 14698,
+          "beschreibung": "Öffentliche Stellen stellen Geräte und Fachpersonal bereit, die vor Ort beim Ausfüllen von Online-Anträgen helfen.",
+          "ursachen_ids": [7201],
+          "zitat": "Öffentliche Stellen müssen Geräte und fachkundiges Personal bereitstellen, um vor Ort beim Ausfüllen von Onlineanträgen zu helfen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=57",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14798,
+          "instrument": 14702,
+          "beschreibung": "Wohngeld-Antragsverfahren stark vereinfachen und von unnötigen Kriterien befreien.",
+          "ursachen_ids": [7203],
+          "zitat": "Das Antragsverfahren für das Wohngeld ist so kompliziert, dass nur etwa ein Drittel der Anspruchsberechtigten es tatsächlich erhalten. Wir wollen das Verfahren daher stark vereinfachen und von unnötigen Kriterien befreien.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14799,
+          "beschreibung": "Menschen mit Minderheitensprachen sollen ihre Sprachen auch auf Ämtern sprechen dürfen.",
+          "ursachen_ids": [7204],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Minderheiten könnten Anliegen in ihrer Sprache klären. Dagegen: Betrifft kleine Gruppen, die meist auch Deutsch sprechen, und gilt teils schon, etwa für Sorbisch; Länder müssen mitwirken, kaum untersucht.",
+          "zitat": "Sie alle müssen das Recht haben, ihre Sprachen (auch auf Ämtern und vor Gericht) zu sprechen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=50",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14800,
+          "beschreibung": "Bürgergeld zu einer sanktionsfreien individuellen Mindestsicherung umbauen.",
+          "ursachen_ids": [7205],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Die Angst vor Kürzungen entfiele, häufige Kürzungen können Vertrauen belasten. Dagegen: Sanktionen beschleunigen zunächst die Arbeitsaufnahme, Termine würden unverbindlicher; der Umbau zur individuellen Leistung kostet.",
+          "zitat": "Wir wollen das Bürgergeld zu einer «sanktionsfrei»en individuellen Mindestsicherung umbauen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=15",
+          "beleg_studie_url": "https://iab-forum.de/sanktionen-in-der-grundsicherung-ausgewaehlte-forschungsergebnisse-aus-veroeffentlichungen-der-jahre-2021-bis-2024-im-ueberblick/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14801,
+          "instrument": 14685,
+          "beschreibung": "Verwaltungsangelegenheiten auch persönlich, telefonisch oder schriftlich erledigen können, mit Assistent*innen in den Bürgerämtern",
+          "ursachen_ids": [7202],
+          "zitat": "Wir setzen uns deshalb dafür ein, dass es auch für Menschen, die digitale Medien nicht nutzen können oder wollen, zuverlässige und ausreichend Möglichkeiten geben muss, z. B. ihre Verwaltungsangelegenheiten auf anderen Zugangswegen zu erledigen: durch persönliche Vorsprache, auf telefonischem oder schriftlichem Weg oder durch die Etablierung von Assistent*innen in den Bürgerämtern.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=149",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14802,
+          "instrument": 14685,
+          "beschreibung": "Anspruch auf Information und Beratung durch eine reale Person in der Verwaltung gewährleisten",
+          "ursachen_ids": [7202],
+          "zitat": "Bei Verwaltungsleistungen gewährleisten wir den Anspruch auf Information und Beratung durch eine reale Person in der Verwaltung.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=258",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14803,
+          "beschreibung": "Berlinpass-Beantragung über die Bürgerämter wieder einführen",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Der Ausweis ist wieder persönlich beim Amt zu bekommen. Dagegen: Betrifft nur eine Leistung und bindet zusätzliche Termine in den Bürgerämtern; die Wirkung ist kaum untersucht.",
+          "zitat": "Außerdem werden wir eine digitale Option zum Nachweis der Berechtigung für das Berlin-Ticket S etablieren und das alte Verfahren für die Beantragung des Berlinpasses über die Bürgerämter wieder einführen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=57",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14804,
+          "instrument": 14691,
+          "beschreibung": "Zugang zu Leistungen der Berliner Ämter durch personelle Entlastung und einfachere Verfahren erleichtern",
+          "ursachen_ids": [7202],
+          "zitat": "Den Zugang zu Leistungen und Hilfen durch die Berliner Ämter wollen wir durch personelle Entlastung und zeitgemäße Verfahren für die Menschen vor und hinter dem Schalter vereinfachen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14805,
+          "instrument": 14687,
+          "beschreibung": "Mobile Bürgerämter für Dienstleistungen vor Ort einsetzen",
+          "ursachen_ids": [7202],
+          "zitat": "Mobile Bürgerämter ergänzen diese Struktur, indem sie Dienstleistungen vor Ort anbieten und so räumliche Hürden abbauen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=254",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14806,
+          "instrument": 14691,
+          "beschreibung": "Sozialämter mit mehr Personal ausstatten und digitale Prozesse für schnellere Hilfe gestalten",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen die Sozialämter daher mit mehr Personal ausstatten und digitale Prozesse so gestalten, dass sie zu einer schnellen Hilfe für Bürger*innen und einer Entlastung der Beschäftigten führen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=114",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14807,
+          "instrument": 14692,
+          "beschreibung": "Jobcenter und Sozialämter besser erreichbar machen, auch mobil und digital.",
+          "ursachen_ids": [7202],
+          "zitat": "Eine bessere Erreichbarkeit von Jobcentern und Sozialämtern, auch mobil und digital.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=12",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14808,
+          "instrument": 14693,
+          "beschreibung": "Bürgernähe der Justiz sichern: erreichbare Standorte und verlässliche Öffnungszeiten.",
+          "ursachen_ids": [7202],
+          "zitat": "Bürgernähe sichern und ausbauen: durch erreichbare Standorte, verlässliche Öffnungszeiten, digitale und analoge Zugänge […]",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=24",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14809,
+          "instrument": 14694,
+          "beschreibung": "Einen Bürgerbeauftragten einführen als direkte Schnittstelle zwischen Bevölkerung und Verwaltung, der Beschwerden über Behörden entgegennimmt und bearbeitet",
+          "ursachen_ids": [7202],
+          "zitat": "Um den Bedürfnissen und Anliegen unserer Bürger:innen noch effektiver gerecht zu werden, planen wir neben dem Petitionsausschuss die Einführung eines Bürgerbeauftragten. Diese Position wird geschaffen, um eine direkte Schnittstelle zwischen der Bevölkerung und der Verwaltung herzustellen.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14810,
+          "instrument": 14691,
+          "beschreibung": "Mehr Personal in Bürgerbüros und Beratungsstellen, damit der persönliche Kontakt zur Verwaltung erhalten bleibt",
+          "ursachen_ids": [7202],
+          "zitat": "Wir verbinden Digitalisierung mit einer Personalgarantie. Wir stärken die Service-Orientierung der Verwaltung durch mehr Personal in Bürgerbüros und Beratungsstellen und stellen damit sicher, dass der menschliche Kontakt zur Verwaltung und zum Staat nicht verlorengeht.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=145",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14811,
+          "instrument": 14687,
+          "beschreibung": "Den Ausbau mobiler Verwaltungsangebote für den ländlichen Raum voranbringen",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen: […] den Ausbau mobiler Verwaltungsangebote für den ländlichen Raum.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=145",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14812,
+          "instrument": 14690,
+          "beschreibung": "Eine erreichbare erste Anlaufstelle für Jugendhilfe und Kinderschutz (Telefon, online, vor Ort) mit klaren Fristen sichern",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen: Erstkontakt und Rückmeldung sichern – eine erreichbare erste Anlaufstelle (Telefon, online, vor Ort) mit klaren Fristen,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=60",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14813,
+          "instrument": 14696,
+          "beschreibung": "Feste Ansprechpersonen in Staatsanwaltschaften für Fälle häuslicher Gewalt einrichten",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen: […] feste Ansprechpartner:innen in Staatsanwaltschaften speziell für Fälle häuslicher Gewalt.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=139",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14814,
+          "instrument": 14686,
+          "beschreibung": "Digital-Points mit Geräten und fachkundiger Beratung in Bürgerämtern und kleinen Orten einrichten",
+          "ursachen_ids": [7202],
+          "zitat": "In allen Kommunen richten wir an zentralen Stellen wie etwa in Bürgerämtern oder in kleineren Orten im Tante-Emma-Laden Digital-Points mit Geräten, WLAN und fachkundiger Beratung ein.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=149",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14815,
+          "instrument": 14684,
+          "beschreibung": "Analoge Alternativen bei allen Behördengängen beibehalten",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen: […] Beibehaltung analoger Alternativen bei allen Behördengängen,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=149",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14816,
+          "instrument": 14696,
+          "beschreibung": "Spezialisierte Ansprechpersonen in jeder Polizeibehörde und jedem Landkreis gegen Hasskriminalität einsetzen",
+          "ursachen_ids": [7202],
+          "zitat": "Hasskriminalität wird durch spezialisierte Ansprechpartner:innen in jeder Polizeibehörde und jedem Landkreis bekämpft – damit Opfer von Hass und Hetze ernst genommen werden.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=127",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14817,
+          "instrument": 14693,
+          "beschreibung": "Wohnortnahe Gerichte und bürgernahe Justizzentren erhalten und stärken",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen: […] den Erhalt und die Stärkung bürgerfreundlicher Standorte durch wohnortnahe Gerichte, bürgernahe Justizzentren,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=136",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14818,
+          "instrument": 14690,
+          "beschreibung": "Präventionsketten verbindlich machen, mit festen Ansprechstellen und klaren Zuständigkeiten, damit weniger Hin und Her entsteht",
+          "ursachen_ids": [7202],
+          "zitat": "Wir wollen: […] Präventionsketten verbindlich machen – Zuständigkeiten, Fristen, feste Ansprechstellen, spürbar weniger Hin-und-Her.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=65",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14819,
+          "instrument": 14686,
+          "beschreibung": "Mobile Bürokratie-Lotsen sollen Familien bei behördlichen Anträgen unterstützen",
+          "ursachen_ids": [7202],
+          "zitat": "Bürokratie für Familien senken mit Unterstützung von mobilen „Bürokratie-Lotsen“.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [7201, 7202, 7203, 7204, 7205, 7206],
+      "massnahmen": [
+        {
+          "id": 14820,
+          "instrument": 14697,
+          "beschreibung": "Gesetzlich geschütztes Recht auf nichtdigitale Teilhabe am öffentlichen Leben, damit Ämter nicht nur digital erreichbar sind.",
+          "ursachen_ids": [7201],
+          "zitat": "Wir treten für ein gesetzlich geschütztes Recht auf nichtdigitale Teilhabe am öffentlichen Leben ein.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=44",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14821,
+          "beschreibung": "Unnötige Stellen in Ministerien abbauen und dort aufbauen, wo Bürger mehr Service und Unterstützung brauchen.",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Personal mit Bürgerkontakt kann die Erreichbarkeit verbessern. Dagegen: Die meisten Ämter mit Publikum gehören Ländern und Kommunen, Ministeriumsstellen lassen sich nur begrenzt umwidmen; kaum untersucht.",
+          "zitat": "Um den Teufelskreislauf zu durchbrechen, wollen wir unnötige Stellen in Ministerien abbauen und dafür dort aufbauen, wo Bürger und Wirtschaft mehr Service und Unterstützung brauchen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=19",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14822,
+          "instrument": 14708,
+          "beschreibung": "Mehr Mitwirkungspflichten bei Qualifizierungsangeboten im Jobcenter, mit Konsequenzen bei ungerechtfertigter Ablehnung.",
+          "ursachen_ids": [7205],
+          "zitat": "Mitwirkungspflichten bei Qualifizierungsangeboten sind notwendig, um Perspektiven zu schaffen. Wer Maßnahmen ohne triftige Gründe ablehnt, muss mit Konsequenzen rechnen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14823,
+          "instrument": 14705,
+          "beschreibung": "Jobcenter personell und finanziell besser ausstatten, damit Beratung und Unterstützung wirksam sind.",
+          "ursachen_ids": [7205],
+          "zitat": "Die Jobcenter müssen personell und finanziell besser ausgestattet werden, um eine effektive Beratung und Unterstützung sicherzustellen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14824,
+          "beschreibung": "Antwortpflicht der politisch verantwortlichen Dezernenten gegenüber Bürgern im Bezirksverwaltungsgesetz festlegen",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bürgerinnen und Bürger bekommen verbindlich eine Antwort. Dagegen: Gilt nur für die politische Leitung, nicht für Termine und Sachbearbeitung im Alltag; die Wirkung ist kaum untersucht.",
+          "zitat": "Zu oft werden direkte Anliegen der Menschen als lästig abgetan und nicht beantwortet, weil sie missliebig sind. Wir wollen eine Antwortpflicht von politisch verantwortlichen Dezernenten gegenüber den Bürgern rechtlich im Bezirksverwaltungsgesetz festlegen.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=63",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14825,
+          "instrument": 14684,
+          "beschreibung": "Bürgerämter sollen Menschen ohne Smartphone oder Computer einbeziehen; analoge Angebote bleiben gleichwertig zugänglich",
+          "ursachen_ids": [7202],
+          "zitat": "Über Bürgerämter und Bürgerdienste sollen gezielt Möglichkeiten geschaffen werden, […] Analoge Angebote müssen gleichwertig zugänglich bleiben.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=64",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14826,
+          "beschreibung": "Pilotprojekt an einem Berliner Gericht: Eingaben auch per einfacher E-Mail ermöglichen",
+          "ursachen_ids": [7202],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Einfache E-Mails senken die Schwelle für Eingaben. Dagegen: Es geht um ein einziges Gericht, und die Form elektronischer Eingaben regelt Bundesrecht, das ein Land nicht allein ändern kann; kaum untersucht.",
+          "zitat": "Da Digitalisierung oft mit hohen Kosten verbunden ist, schlagen wir ein Pilotprojekt an einem Berliner Gericht vor, inspiriert vom Verwaltungsgericht Wien. Dort sind seit Jahren alle Eingaben in Schriftform auch per einfacher E-Mail möglich, ohne dass es bisher zu Manipulationsversuchen gekommen ist.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=66",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14827,
+          "instrument": 14693,
+          "beschreibung": "Erhalt aller bestehenden Gerichtsstandorte, besonders im ländlichen Raum.",
+          "ursachen_ids": [7202],
+          "zitat": "Erhalt aller bestehenden Gerichtsstandorte und Prüfung der Wiederaufwertung von Zweigstellen zu vollwertigen Gerichten, insbesondere im ländlichen Raum;",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=69",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14828,
+          "instrument": 14684,
+          "beschreibung": "Erhalt analoger Zugänge zu Verwaltungsleistungen und praktische Unterstützung bei digitalen Anwendungen.",
+          "ursachen_ids": [7202],
+          "zitat": "Erhalt analoger Zugänge und praktische Unterstützung bei digitalen Anwendungen.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=91",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7202],
+      "massnahmen": [
+        {
+          "id": 14829,
+          "instrument": 14687,
+          "beschreibung": "Mobile Dienste ausbauen, u. a. für Terminvereinbarungen bei Behörden.",
+          "ursachen_ids": [7202],
+          "zitat": "Zur Entlastung von Bürgern und Verwaltung wollen wir mobile Dienste ausbauen, etwa für Kfz-An- und Abmeldungen, Terminvereinbarungen oder andere häufig genutzte Verwaltungsleistungen.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=75",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14830,
+          "instrument": 14684,
+          "beschreibung": "Klassische Behördengänge weiterhin ermöglichen.",
+          "ursachen_ids": [7202],
+          "zitat": "Gleichzeitig bleibt der Staat verpflichtet, klassische Behördengänge weiterhin zu ermöglichen.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=74",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14831,
+          "instrument": 14688,
+          "beschreibung": "Unabhängige Sozialberatung vor Ort ausbauen.",
+          "ursachen_ids": [7202],
+          "zitat": "Das BSW setzt sich für eine flächendeckende unabhängige Sozialberatung vor Ort, eine hieran angebundene zentralisierte Antragsbearbeitung sowie eine Reduzierung der einzureichenden Formulare ein.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14832,
+          "instrument": 14691,
+          "beschreibung": "Bearbeitungszeiten verkürzen und Sozialbehörden personell stärken.",
+          "ursachen_ids": [7202],
+          "zitat": "Unsere Ziele: […] Bearbeitungszeiten verkürzen und Sozialbehörden personell stärken",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

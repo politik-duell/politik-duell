@@ -1,0 +1,32 @@
+{
+  "partei_id": 17,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Kostenfreier öffentlicher Nahverkehr für Schulkinder und Auszubildende.", "ursachen_ids": [7102], "zitat": "Kostenfreier ÖPNV für Schulkinder und Auszubildende.", "seite": 90 },
+    { "beschreibung": "Investitionen in Berufsschulen für moderne Ausstattung und wohnortnahe Beschulung.", "ursachen_ids": [7102], "zitat": "Investitionsoffensive für Berufsschulen, insbesondere für moderne Ausstattung und wohnortnahe Beschulung.", "seite": 31 },
+    { "beschreibung": "Duale Ausbildung stärken und ausbauen, auch durch Entlastung der Ausbildungsbetriebe.", "ursachen_ids": [], "ursachen_offen": [7102], "zitat": "Duale Ausbildung stärken und ausbauen, einschließlich gezielter Entlastung von Ausbildungsbetrieben.", "seite": 31 },
+    { "beschreibung": "Erhöhung der Ausbildungsquote im öffentlichen Dienst und in großen Unternehmen.", "ursachen_ids": [], "ursachen_offen": [7102], "zitat": "Erhöhung der Ausbildungsquote im öffentlichen Dienst und in großen Unternehmen, um Vorbildwirkung und zusätzliche Ausbildungsplätze zu schaffen.", "seite": 50 },
+    { "beschreibung": "Förderung der Ausbildung durch Prämien für zusätzliche Ausbildungsplätze und Zuschüsse zu Ausbildungskosten leistungsschwächerer Jugendlicher.", "ursachen_ids": [], "ursachen_offen": [7102, 7104], "zitat": "Wir fördern Ausbildung durch z.B. Prämien für zusätzliche Ausbildungsplätze, Erstausbilder, durch Zuschüsse zu Ausbildungskosten von leistungsschwachen Jugendlichen", "seite": 50 },
+    { "beschreibung": "Landesweite Sicherung von Übergangs- und Nachqualifizierungsprogrammen, vor allem in Sprache, Mathematik und sozialen Kompetenzen.", "ursachen_ids": [7104], "zitat": "Landesweite Sicherung von Übergangs- und Nachqualifizierungsprogrammen, insbesondere in den Bereichen Sprache, Mathematik und soziale Kompetenzen.", "seite": 49 },
+    { "beschreibung": "Ausbau praxisnaher Lernangebote mit sozialpädagogischer Begleitung für Jugendliche ohne direkten Ausbildungsplatz.", "ursachen_ids": [7104], "zitat": "Ausbau praxisnaher Lernangebote mit sozialpädagogischer Begleitung, um individuelle Förderung und Stabilisierung zu ermöglichen.", "seite": 50 },
+    { "beschreibung": "Absicherung und Weiterentwicklung von Produktionsschulen, um praktische Fähigkeiten und Zugänge zu Berufsfeldern zu eröffnen.", "ursachen_ids": [7104], "zitat": "Landesweite Absicherung und Weiterentwicklung von Produktionsschulkonzepten, um praktische Fähigkeiten zu fördern und Zugänge zu unterschiedlichen Berufsfeldern zu eröffnen.", "seite": 50 },
+    { "beschreibung": "Berufsreife-Abschluss nach bundeseinheitlichen Standards vergeben.", "ursachen_ids": [], "ursachen_offen": [7104], "zitat": "Berufsreife-Abschluss nach bundeseinheitlichen Standards, Mittlere Reife nach klaren und leistungsbezogenen Kriterien vergeben.", "seite": 48 },
+    { "beschreibung": "Regionale Kooperationsbündnisse am Übergang von Schule und Beruf stärken, etwa durch Jugendberufsagenturen.", "ursachen_ids": [7105], "zitat": "Regionale Kooperationsbündnisse am Übergang von Schule und Beruf stärken, etwa durch Jugendberufsagenturen.", "seite": 20 },
+    { "beschreibung": "Frühe, praxisnahe Berufsorientierung mit Projekttagen, Betriebsbesuchen und Praktika.", "ursachen_ids": [7105], "zitat": "Frühe, praxisnahe Berufsorientierung, insbesondere im Handwerk und in sozialen Berufen, etwa durch Projekttage, Betriebsbesuche und Praktika.", "seite": 49 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7102, "seiten": [31, 89, 90], "grund": "Erreichbarkeit: Azubiticket und Berufsschulen erfasst; Verkehrsausbau und Wohnungsbau ohne Bezug zu Auszubildenden (R2 ausgeschlossen)." },
+    { "ursache": 7104, "seiten": [47, 48, 49, 50], "grund": "Grundschul-Mindeststandard Lesen, Schreiben, Rechnen ohne Ausbildungsbezug (R4 ausgeschlossen); Prüfauftrag Ausbildung mit Abitur; Jugendliche mit Behinderung nur als Ziel ohne Handlung." },
+    { "ursache": 7105, "seiten": [48, 49, 82], "grund": "Berufsorientierung in Regionalschulen (S. 48) und Kooperation Schule-Betrieb (S. 49) sind Doppelungen der erfassten Stellen; Landwirtschaft im Unterricht (S. 82) ist Wissensvermittlung über Landwirtschaft, keine Berufsorientierung." }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: Inhaltsverzeichnis (S. 1 bis 6), Kapitel 3.1 Fachkräfte (S. 30 bis 31) und 3.2 Ausbildung in Kernbranchen (S. 38 bis 39), S. 20 (Langzeitarbeitslosigkeit, Übergang Schule und Beruf), Kapitel 4.1 Bildung (S. 43 bis 50), S. 82 (Bildung im ländlichen Raum), Kapitel 9.1 Mobilität (S. 89 bis 90). S. 43 ist eine Seite ohne eigenen Bildungstext (Ende Wirtschaftskapitel), kein Bild-Befund für das Thema.
+
+Nicht erfasst (Stellen gelesen und nicht aufgenommen): S. 48 Regionalschulen, durchgehende Berufsorientierung als Beschreibung des Modells (Doppelung zu S. 49, dort erfasst). S. 49 Kooperation zwischen Schulen, Betrieben und Förderangeboten (Doppelung zu S. 20 Kooperationsbündnisse). S. 49 berufliche Schulen modernisieren (Ausstattung, keine Erreichbarkeit). S. 50 Jugendliche mit Behinderung in den Fokus nehmen (Ziel ohne konkrete Handlung). S. 49 Prüfung von Konzepten der Berufsausbildung mit Abitur (Prüfauftrag). S. 38 und 39 Ausbildungsverbünde, Ausbau der Ausbildung in Gesundheits- und Ernährungsberufen, Ausbildung in der Maritimen Wirtschaft (branchenspezifisch, keine der drei Ursachen). S. 82 Landwirtschaft im Unterricht und Förderung der Nachwuchsgewinnung in der Landwirtschaft (branchenspezifisch). S. 21 Wohnungsfrage ohne Bezug zu Auszubildenden.
+
+Richtungen ohne Maßnahme: keine. Alle drei Ursachen haben mindestens eine Maßnahme.
+
+Ursache 7102 hat Grenzfälle: allgemeine Ausbildungsförderung (Duale Ausbildung, Ausbildungsquote, Prämien) ist nicht eindeutig regional; offen gelassen.

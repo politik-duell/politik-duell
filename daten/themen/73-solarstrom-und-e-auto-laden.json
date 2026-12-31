@@ -1,0 +1,612 @@
+{
+  "id": 73,
+  "name": "Eigener Solarstrom und E-Auto laden",
+  "beschreibung": "Eigenen Solarstrom anzubringen und zu nutzen oder das E-Auto unterwegs zu laden ist mühsam, unsicher oder teuer.",
+  "ziel": "Menschen können eigenen Solarstrom mit vertretbarem Aufwand und verlässlicher Rechnung nutzen und ihr E-Auto leicht und zu nachvollziehbaren, angemessenen Preisen laden.",
+  "schlagwoerter": ["solaranlage", "photovoltaik", "pv", "balkonkraftwerk", "solarstrom", "mieterstrom", "einspeiseverguetung", "netzbetreiber", "zaehler", "ladesaeule", "laden", "ladestrom", "e-auto"],
+  "ursachen": [
+    {
+      "id": 7301,
+      "beschreibung": "Wer zur Miete oder in einer Eigentümergemeinschaft wohnt, kann über eine Solaranlage, auch ein Balkonkraftwerk, nicht allein entscheiden. Zustimmung ist nötig, und darüber gibt es Streit.",
+      "alltag": "Ich wohne zur Miete oder in einer Eigentümergemeinschaft und kann über eine Solaranlage, auch am Balkon, nicht selbst entscheiden",
+      "gilt_fuer": "Mietwohnungen und Wohnungen in Eigentümergemeinschaften",
+      "quelle_url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-KfW-Energiewendebarometer/KfW-Energiewendebarometer-2026.pdf",
+      "ebene": "bund",
+      "schlagwoerter": ["vermieter", "miete", "eigentuemergemeinschaft", "weg", "balkonkraftwerk", "erlaubnis", "verbot"]
+    },
+    {
+      "id": 7302,
+      "beschreibung": "Solarstrom vom Dach eines Mehrfamilienhauses an die Bewohner zu liefern, verlangt aufwendige Messung, Abrechnung und Meldungen. Oft lohnt es sich nicht.",
+      "alltag": "Auf unserem Mehrfamilienhaus gibt es keinen Solarstrom für uns, weil Messung und Abrechnung zu aufwendig sind und es sich kaum lohnt",
+      "gilt_fuer": "Dachanlagen auf Mehrfamilienhäusern, nicht das eigene Balkonkraftwerk",
+      "quelle_url": "https://www.iwkoeln.de/studien/christopher-breddermann-ralph-henger-grosses-ungenutztes-potenzial-beim-mieterstrom.html",
+      "ebene": "bund",
+      "schlagwoerter": ["mieterstrom", "gebaeudeversorgung", "mehrfamilienhaus", "abrechnung", "solardach"]
+    },
+    {
+      "id": 7303,
+      "beschreibung": "Digitale Stromzähler kommen schleppend an: 2026 liefen viele Aufsichtsverfahren wegen Rückstands. Eingebaute Geräte bleiben teils lange ungenutzt, auch weil Rückmeldungen der Netzbetreiber fehlen.",
+      "alltag": "Mein digitaler Stromzähler kommt nicht oder läuft noch nicht, weil Einbau und Rückmeldungen der zuständigen Betreiber hinterherhinken",
+      "quelle_url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260921_Rollout.html",
+      "ebene": "bund",
+      "schlagwoerter": ["zaehler", "smart meter", "zaehlertausch", "messstellenbetreiber", "netzbetreiber", "warten"]
+    },
+    {
+      "id": 7304,
+      "beschreibung": "Der Ertrag aus eingespeistem Strom ist gering und wird unsicherer: Für neue kleine Dachanlagen sinkt die feste Vergütung, ab 2031 entfällt der feste Satz (Gesetz vom Dezember 2026).",
+      "alltag": "Meine Solaranlage rechnet sich kaum, weil ich für abgegebenen Strom wenig bekomme und bald kein fester Satz mehr gilt",
+      "gilt_fuer": "Neue Anlagen auf dem Dach, die Strom ins Netz abgeben",
+      "quelle_url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/01a.html",
+      "ebene": "bund",
+      "schlagwoerter": ["einspeiseverguetung", "lohnt sich nicht", "rendite", "foerderung", "eeg"]
+    },
+    {
+      "id": 7305,
+      "beschreibung": "Kleine Solaranlagen speisen ein, auch wenn niemand den Strom braucht. Mittags entstehen Überschüsse, die Preise fallen bis unter null und Netze können überlastet werden.",
+      "alltag": "Mein Solarstrom fällt vor allem mittags an, wenn ihn kaum jemand braucht; dann ist er wenig wert oder darf nicht voll ins Netz",
+      "quelle_url": "https://www.smard.de/page/en/topic-article/5892/217174/the-challenge-of-solar-peaks",
+      "ebene": "bund",
+      "schlagwoerter": ["solarspitzen", "negative strompreise", "speicher", "abregelung", "mittags"]
+    },
+    {
+      "id": 7306,
+      "beschreibung": "Öffentliche Ladepunkte sind regional ungleich verteilt: In vier ostdeutschen Ländern gibt es wenige, in dünn besiedelten Gegenden dauert die Fahrt zur nächsten teils bis zu 30 Minuten.",
+      "alltag": "In meiner Gegend gibt es kaum öffentliche Ladesäulen für mein E-Auto, und bis zur nächsten ist es weit",
+      "gilt_fuer": "Schlecht versorgte und dünn besiedelte Gegenden, nicht der Anschluss zu Hause",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_N005_46_51.html",
+      "ebene": "bund",
+      "schlagwoerter": ["ladesaeule", "ladepunkt", "ladenetz", "keine ladesaeule", "laendlich"]
+    },
+    {
+      "id": 7307,
+      "beschreibung": "Beim öffentlichen Laden fehlt vielerorts Wettbewerb, auch weil Flächen ohne faires Verfahren vergeben werden. Das lässt viele zu viel für Ladestrom zahlen.",
+      "alltag": "Laden ist bei mir teuer, weil an den Säulen kaum Wettbewerb zwischen Anbietern herrscht",
+      "gilt_fuer": "Laden an öffentlichen Säulen",
+      "quelle_url": "https://www.monopolkommission.de/publikationen/energie/presse/wettbewerb-und-effizienz-als-schluessel-fuer-eine-gelungene-energiewende",
+      "ebene": "bund",
+      "schlagwoerter": ["ladepreise", "teuer laden", "monopol", "anbieter", "stadtwerke"]
+    },
+    {
+      "id": 7308,
+      "beschreibung": "Die Preise an öffentlichen Ladesäulen sind schwer zu durchschauen und zu vergleichen. Auch deshalb zahlen viele zu viel.",
+      "alltag": "Laden unterwegs ist ein Tarifdschungel: Ich weiß kaum, was es kostet, und kann schlecht vergleichen",
+      "gilt_fuer": "Laden an öffentlichen Säulen",
+      "quelle_url": "https://www.monopolkommission.de/publikationen/energie/presse/wettbewerb-und-effizienz-als-schluessel-fuer-eine-gelungene-energiewende",
+      "ebene": "bund",
+      "schlagwoerter": ["tarifdschungel", "ladekarte", "ladetarif", "roaming", "preise unklar"]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Vom Solarstrom, den unser Mehrfamilienhaus liefern könnte, haben wir Bewohner nichts",
+      "ursachen_ids": [7301, 7302],
+      "ki_entwurf": true
+    },
+    {
+      "nr": 2,
+      "alltag": "Laden unterwegs ist für mich teurer, als es sein müsste",
+      "ursachen_ids": [7307, 7308],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 14648,
+      "name": "Öffentliche Ladeinfrastruktur mit Bundesmitteln ausbauen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Mehr öffentliche Ladepunkte verkürzen Wege; in Norwegen stieg nach der ersten Station vor Ort die Zahl der E-Autos deutlich. Ohne Vorrang für dünn versorgte Regionen bleibt offen, ob die Lücken dort schließen.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://ideas.repec.org/a/eee/enepol/v160y2022ics0301421521005255.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14649,
+      "name": "Verbrauch über digitale Netze, dynamische Tarife und Netzentgelte flexibel machen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Preissignale können Verbrauch in sonnenreiche Stunden verschieben und laut Modellrechnung Netzkosten senken. Der Nutzen hängt von digitalen Zählern und Beteiligung ab; über Netzentgelte entscheidet die Bundesnetzagentur.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.pv-magazine.de/2023/12/11/agora-studie-elektroautos-heimspeicher-und-waermepumpen-koennen-bedarf-an-wasserstoff-kraftwerken-verringern/",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14650,
+      "name": "Speicher und Energiemanagement in Haushalten und Betrieben voranbringen (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Speicher nehmen Mittagsüberschüsse auf und erhöhen den Eigenverbrauch. Ohne vorausschauendes Laden sind Heimspeicher laut HTW Berlin oft schon vormittags voll und entlasten das Netz kaum; die Finanzierung ist offen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.topagrar.com/energie/news/wenige-klicks-warum-sie-ihren-solarstromspeicher-mittags-laden-lassen-sollten-20013272.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14651,
+      "name": "Netze, Speicher und Erneuerbare allgemein ausbauen und abstimmen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Mehr Speicher und ein abgestimmter Netzausbau können Überschüsse mindern. Ein Weg für kleine Dachanlagen oder Verteilnetze ist nicht genannt, die Wirkung auf Solarspitzen bleibt daher unbestimmt.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14652,
+      "name": "Einheitliches Bezahlen an öffentlichen Ladesäulen, per Karte oder kontaktlos (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Einheitliches Bezahlen erleichtert den Zugang, macht Preise aber kaum vergleichbar; Laden ohne Vertrag kostet teils bis zu 62 Prozent mehr. Für neue Schnelllader gilt eine Kartenpflicht schon seit April 2024 (EU-Recht).",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.autohaus.de/nachrichten/autohandel/adac-test-auf-autobahnen-ad-hoc-laden-bis-zu-62-prozent-teurer-3691826",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [7301, 7302, 7303, 7304, 7305, 7306, 7307, 7308],
+      "massnahmen": [
+        {
+          "id": 14653,
+          "instrument": 14649,
+          "beschreibung": "Stromnutzung durch Smart Meter und Digitalisierung steuerbar machen, damit Verbraucherinnen und Verbraucher flexibel auf den Strompreis reagieren.",
+          "ursachen_ids": [7305],
+          "zitat": "Smarte Energie. Verbraucher sollen flexibler auf den Strompreis reagieren können. Dazu muss die Stromnutzung durch Smart Meter und Digitalisierung intelligenter werden. So erreichen wir eine bessere Lastverteilung. So sinken Verbrauch und Kosten.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14654,
+          "instrument": 14651,
+          "beschreibung": "Netze, Speicher und Erneuerbare ausbauen, um Versorgungssicherheit zu sichern.",
+          "ursachen_ids": [7305],
+          "zitat": "Wir bauen Netze, Speicher und alle Erneuerbaren aus und setzen auf Bezahlbarkeit und Versorgungssicherheit. Nur mehr Angebot senkt die Preise.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=4",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14655,
+          "instrument": 14648,
+          "beschreibung": "Ladeinfrastruktur für Elektromobilität angemessen ausbauen.",
+          "ursachen_ids": [7306],
+          "zitat": "Für die E-Mobilität muss die Ladeinfrastruktur angemessen ausgebaut werden.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14656,
+          "beschreibung": "Befugnisse des Bundeskartellamts zum Markteingriff wieder an einen Rechtsverstoß binden.",
+          "ursachen_ids": [7307],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Gibt Unternehmen mehr Rechtssicherheit. Das Kartellamt könnte gestörten Wettbewerb, etwa beim Ladestrom, aber nicht mehr ohne Rechtsverstoß beheben; diese Befugnis hat es seit 2023.",
+          "zitat": "„Grundgesetz der Sozialen Marktwirtschaft“ rechtssicher machen. Wir binden die wettbewerbsrechtlichen Befugnisse des Bundeskartellamts zum Markteingriff wieder an einen Rechtsverstoß.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=19",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [7301, 7302, 7303, 7304, 7305, 7306, 7307, 7308],
+      "massnahmen": [
+        {
+          "id": 14657,
+          "beschreibung": "Tankstellen verpflichten, Schnellademöglichkeiten anzubieten.",
+          "ursachen_ids": [7306],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Tankstellen liegen verkehrsgünstig, freiwillige Zusagen der Branche wurden verfehlt. Eine Pflicht brächte mehr Schnelllader; Kosten und Netzanschlüsse sind Hürden, und die Wirkung auf dem Land ist kaum untersucht.",
+          "zitat": "Wir werden beim Ladesäulenausbau weiter Tempo machen und Tankstellen verpflichten, Schnelllademöglichkeiten anzubieten.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=7",
+          "beleg_studie_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1021856",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14658,
+          "instrument": 14648,
+          "beschreibung": "Ladesäulenausbau entlang von Straßen und Autobahnen sowie in Depots und Betriebshöfen vorantreiben.",
+          "ursachen_ids": [7306],
+          "zitat": "Wir machen weiter Tempo beim Ladesäulenausbau – entlang der Straßen und Autobahnen und in Depots und Betriebshöfen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=7",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14659,
+          "beschreibung": "Europäische Schnellladesäulen-Offensive fordern.",
+          "ursachen_ids": [7306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Mehr Schnelllader in Europa erleichtern vor allem lange Reisen. Lücken in dünn besiedelten Gegenden Deutschlands schließt das kaum, und die Umsetzung hängt von EU-Entscheidungen ab.",
+          "zitat": "Damit auch der Urlaub oder die Geschäftsreise elektrisch werden, fordern wir eine europäische Schnellladesäulen-Offensive.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=7",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14660,
+          "beschreibung": "Deutschlandfonds mit öffentlichem und privatem Kapital schaffen, unter anderem für Investitionen in E-Ladesäulen.",
+          "ursachen_ids": [7306],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein Fonds kann zusätzliches Kapital für Ladesäulen gewinnen. Privates Kapital sucht Rendite, die in dünn besiedelten Gegenden oft fehlt; der Anteil für Ladesäulen ist offen.",
+          "zitat": "Wir schaffen einen Deutschlandfonds, der öffentliches und privates Kapital mobilisiert, um die wichtigen Investitionsbedarfe erfüllen zu können – etwa bei Strom- und Wärmenetzen, beim Wasserstoffnetz, bei den E-Ladesäulen oder beim Wohnungsbau.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=8",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14661,
+          "instrument": 14652,
+          "beschreibung": "Einheitliches, kontaktloses Bezahlsystem an allen Ladesäulen einführen.",
+          "ursachen_ids": [7308],
+          "zitat": "Wir wollen ein kontaktloses und einheitliches Bezahlsystem an allen Ladesäulen",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=36",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14662,
+          "beschreibung": "Das eigene Auto als Stromspeicher zu Hause ermöglichen.",
+          "ursachen_ids": [7305],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Das Auto kann Solarstrom vom Mittag für den Abend speichern und den Eigenverbrauch erhöhen. Laut einer Studie bringt das ohne Solaranlage finanziell kaum Vorteile; Zählerausbau und teure Technik bremsen.",
+          "zitat": "Wir wollen […] das eigene Auto als Stromspeicher zu Hause ermöglichen.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=36",
+          "beleg_studie_url": "https://www.electrive.net/2025/11/04/bidi-laden-agora-studie-nennt-fuer-2030-erloespotenzial-von-500-euro-im-jahr/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [7301, 7302, 7303, 7304, 7305, 7306, 7307, 7308],
+      "massnahmen": [
+        {
+          "id": 14663,
+          "instrument": 14648,
+          "beschreibung": "Gezielte Förderung der Ladeinfrastruktur, um den Hochlauf der Elektromobilität zu beschleunigen.",
+          "ursachen_ids": [7306],
+          "zitat": "Wir beschleunigen den Hochlauf der Elektromobilität durch gezielte Förderung für die Ladeinfrastruktur",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14664,
+          "beschreibung": "Zudem kostensenkender Wettbewerb beim Laden und Schluss mit überzogenen Preisen an Ladesäulen.",
+          "ursachen_ids": [7307],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Das Bundeskartellamt sieht fehlenden Wettbewerb, etwa durch exklusive Flächenvergabe, als wichtigen Grund für hohe Ladepreise. Der Weg zu mehr Wettbewerb bleibt offen, und viele Flächen vergeben die Kommunen.",
+          "zitat": "Zudem sorgen wir für kostensenkenden Wettbewerb und stärken den Verbraucherschutz. Damit beenden wir überzogene Preise an Ladesäulen, sodass alle günstigen erneuerbaren Ladestrom nutzen können.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=40",
+          "beleg_studie_url": "https://www.noerr.com/de/insights/zu-hohe-preise-an-der-ladesaeule-zum-abschlussbericht-der-sektoruntersuchung-zur-ladeinfrastruktur",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14665,
+          "instrument": 14652,
+          "beschreibung": "Ladekarte für das Tanken an öffentlichen Ladesäulen.",
+          "ursachen_ids": [7308],
+          "zitat": "Hierzu gehören unter anderem eine Ladekarte für das Tanken an öffentlichen Ladesäulen",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=40",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14666,
+          "instrument": 14649,
+          "beschreibung": "Mit digitalen, flexiblen Stromnetzen und dynamischen Stromtarifen Solarstrom zeitlich passend speichern oder das E-Auto laden.",
+          "ursachen_ids": [7305],
+          "zitat": "Mit digitalen und flexiblen Stromnetzen und dynamischen Stromtarifen werden künftig die Bürger*innen in die Lage versetzt, in Zeiten von viel Wind und Sonne den Strom per Batterie oder Wärmepumpe systemdienlich zu speichern oder das E-Auto laden zu lassen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14667,
+          "instrument": 14650,
+          "beschreibung": "Speicher aller Arten und Nutzung von Flexibilität in Haushalten, Gewerbe und Verkehr, um Angebot und Nachfrage abzustimmen.",
+          "ursachen_ids": [7305],
+          "zitat": "Daher müssen wir Angebot und Nachfrage optimal und möglichst dezentral aufeinander abstimmen. Dies erreichen wir durch kosteneffizienten Netzausbau und bessere Netznutzung, Speicher aller Arten, die effiziente Nutzung der enormen Flexibilitätspotenziale von Industrie, Gewerbe, Verkehr und privaten Verbraucher*innen […].",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=41",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14668,
+          "beschreibung": "Verteilnetze technisch und regulatorisch auf die Integration erneuerbarer Energien ausrichten.",
+          "ursachen_ids": [7305],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Stärkere und besser steuerbare Verteilnetze können mehr Solarstrom aufnehmen. Der Ausbau braucht laut dena hohe Investitionen und Fachkräfte; Überschüsse am Strommarkt verschwinden dadurch allein nicht.",
+          "zitat": "Die Verteilnetze richten wir technisch und regulatorisch auf die effiziente und effektive Integration der erneuerbaren Energien in regionale Wärme- und Mobilitätsmärkte aus.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=42",
+          "beleg_studie_url": "https://www.solarserver.de/2025/07/01/dena-verteilnetzstudie-ii-liefert-betriebswirtschaftlich-fokussierte-analyse/",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14669,
+          "beschreibung": "Dezentrale Solar- und Windstromerzeuger unterstützen: Bürokratieabbau, Planungssicherheit, rentable Geschäftsmodelle.",
+          "ursachen_ids": [7304],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Planungssicherheit und tragfähige Geschäftsmodelle können den Ertrag kleiner Erzeuger verlässlicher machen. Höhe oder Dauer einer Vergütung sind nicht genannt, die Wirkung bleibt daher unbestimmt.",
+          "zitat": "Dazu werden wir auch in Zukunft dezentrale Erzeuger von Solar- und Windenergie sowie Speicher und Elektrolyseure durch konsequenten Bürokratieabbau, Planungssicherheit und rentable Geschäftsmodelle unterstützen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=41",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [7301, 7302, 7303, 7304, 7305, 7306, 7307, 7308],
+      "massnahmen": [
+        {
+          "id": 14670,
+          "beschreibung": "Erneuerbare Energien vollständig in den Markt überführen; EEG-Subventionen für neue Anlagen sollen wegfallen.",
+          "ursachen_ids": [7304],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Spart Fördergeld und setzt stärker auf Marktpreise. Für neue kleine Dachanlagen sinkt der Ertrag und wird unsicherer; laut Fraunhofer ISE ist die Direktvermarktung für sie noch aufwendig und lohnt sich weniger.",
+          "zitat": "Wir Freie Demokraten wollen die erneuerbaren Energien vollständig in den Markt überführen. Da auf diese bereits heute mehr als 60 Prozent der Stromproduktion entfallen, sind die EEG-Subventionen für neue Anlagen nicht mehr zu rechtfertigen.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=18",
+          "beleg_studie_url": "https://www.solarserver.de/2026/02/04/kleine-dach-pv-ise-studie-warnt-vor-abschaffung-der-eeg-verguetung",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14671,
+          "instrument": 14649,
+          "beschreibung": "Netze digitalisieren und die Nachfrage über dynamische Netzentgelte flexibler machen.",
+          "ursachen_ids": [7305],
+          "zitat": "Um die Netzkosten zu senken, wollen wir die Netze durch Digitalisierung und die Nachfrage durch dynamische Netzentgelte flexibilisieren.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14672,
+          "beschreibung": "Neue Anlagen nur ans Netz anschließen, wenn dies systemdienlich und rentabel ist.",
+          "ursachen_ids": [7305],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Weniger neue Anschlüsse können Netze entlasten, erschweren aber den Anschluss eigener Solaranlagen. EU-Recht erlaubt eine Verweigerung laut Rechtsstudie nur bei konkret festgestellten Engpässen.",
+          "zitat": "Wir wollen den Netzanschlusszwang abschaffen, sodass neue Anlagen nur ans Netz angeschlossen werden, wenn dies systemdienlich und rentabel ist.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=17",
+          "beleg_studie_url": "https://idw-online.de/de/news874655",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14673,
+          "instrument": 14651,
+          "beschreibung": "Netzausbau besser mit dem Ausbau erneuerbarer Energien, Kraftwerken und Speichern abstimmen.",
+          "ursachen_ids": [7305],
+          "zitat": "Gleichzeitig fordern wir eine bessere Synchronisierung des Netzausbaus mit dem Ausbau von Erneuerbaren Energien, Kraftwerke, Speichern und der Wasserstoffwirtschaft",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=17",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [7301, 7302, 7303, 7304, 7305, 7306, 7307, 7308],
+      "massnahmen": [
+        {
+          "id": 14674,
+          "beschreibung": "Anlagen für erneuerbare Energien sollen ihren Nutzen ohne Vorrangeinspeisung und Subvention nachweisen",
+          "ursachen_ids": [7304],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Entlastet öffentliche Kassen, senkt aber Ertrag und Sicherheit für Dachanlagen. EU-Recht gibt kleinen Anlagen einen Einspeisevorrang, den Staaten nur unter Bedingungen für neue Anlagen einschränken dürfen.",
+          "zitat": "Zukünftig müssen Anlagen zur Erzeugung „Erneuerbarer Energien“ ihre uneingeschränkte Umweltverträglichkeit sowie ihren ökonomischen Nutzen durch den Verzicht auf Vorrangeinspeisung und Subvention nachweisen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=41",
+          "beleg_studie_url": "https://www.solarserver.de/2026/02/04/kleine-dach-pv-ise-studie-warnt-vor-abschaffung-der-eeg-verguetung",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14675,
+          "beschreibung": "Vertraglich zugesagte Subventionen für bestehende Anlagen bleiben bestehen",
+          "ursachen_ids": [7304],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Schützt den Ertrag bestehender Anlagen, deren Vergütung schon nach geltendem Recht in der Regel für 20 Jahre zugesagt ist. Für neue Dachanlagen ändert sich nichts.",
+          "zitat": "Vertraglich zugesagte Subventionen für bestehende Anlagen bleiben bestehen.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=42",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14676,
+          "beschreibung": "Energieerzeugung zum Eigenverbrauch steuer- und abgabenfrei halten",
+          "ursachen_ids": [7304],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Bestätigt weitgehend geltendes Recht: Die EEG-Umlage auf Eigenverbrauch entfiel 2022, kleine Anlagen sind seit 2022 einkommensteuerfrei. Das sichert den Vorteil, verbessert den Ertrag aber kaum zusätzlich.",
+          "zitat": "Die Technologieoffenheit wird gewährleistet, und für die Industrie sowie die Bürger wird die Energieerzeugung zum Eigenverbrauch steuer- und abgabenfrei gehalten.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=42",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14677,
+          "beschreibung": "Bevorzugung der Elektromobilität und öffentliche Finanzierung der Ladeinfrastruktur beenden",
+          "ursachen_ids": [7306],
+          "wirksamkeit": 0,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Ein Förderstopp spart öffentliches Geld, schließt aber keine Versorgungslücken. Wo sich Ladesäulen wirtschaftlich noch nicht tragen, dürfte der Ausbau langsamer werden.",
+          "zitat": "Die heutige einseitige Bevorzugung von Elektromobilität ist sofort zu stoppen, ebenso die Finanzierung der Ladeinfrastruktur aus öffentlichen Mitteln.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=44",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [7301, 7302, 7303, 7304, 7305, 7306, 7307, 7308],
+      "massnahmen": [
+        {
+          "id": 14678,
+          "instrument": 14650,
+          "beschreibung": "Bürger*innen und Betriebe als Prosument*innen stärken: Energiemanagement- und Speichertechnik fördern.",
+          "ursachen_ids": [7305],
+          "zitat": "Wir stärken die aktive Rolle von Bürger*innen und Betrieben in der Energiewende als Prosument*innen, die selbst produzierte Energie konsumieren, und fördern hierfür Energiemanagement- und Speichertechnik.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14679,
+          "beschreibung": "Flexibilisierung der industriellen Stromnachfrage anregen, statt gleichbleibende Nachfrage zu belohnen.",
+          "ursachen_ids": [7305],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Flexible Betriebe können mittags mehr Strom abnehmen und so Überschüsse mindern. An der Einspeisung in örtlichen Netzen ändert das wenig, und über die Netzentgelte der Industrie entscheidet die Bundesnetzagentur.",
+          "zitat": "Die Flexibilisierung der industriellen Stromnachfrage muss angeregt werden, anstatt eine gleichbleibende Nachfrage zu belohnen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=32",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14680,
+          "instrument": 14648,
+          "beschreibung": "Umfassende Investitionen in die öffentliche Ladeinfrastruktur mit Auflagen für mehr Ladepunkte an Tankstellen, im Einzelhandel und am Arbeitsplatz.",
+          "ursachen_ids": [7306],
+          "zitat": "Wir wollen endlich umfassende Investitionen in die öffentliche Ladeinfrastruktur, verbunden mit günstigen Tarifen und Auflagen für mehr Ladepunkte an Tankstellen, im Einzelhandel und am Arbeitsplatz.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [7301, 7302, 7303, 7304, 7305, 7306, 7307, 7308],
+      "massnahmen": [
+        {
+          "id": 14681,
+          "beschreibung": "Intelligente Netze und Messstellen in öffentliche Hand bringen, Kommunen dabei unterstützen.",
+          "ursachen_ids": [7303],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Öffentliche Betreiber könnten Einbau und Datenschutz stärker steuern. Dass die Eigentumsform den Einbau beschleunigt, ist kaum untersucht; Übernahmen kosten viel Geld und Zeit, die Finanzierung ist offen.",
+          "zitat": "Intelligente Netze und Messstellen ermöglichen eine flexiblere Energieversorgung. Auch sie sollten aus Gründen des Datenschutzes in öffentlicher Hand sein. Zur Erreichung dieses Ziels wollen wir Kommunen unterstützen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=11",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14682,
+          "beschreibung": "Bundeskartellamt mit Ressourcen und Kompetenzen ausstatten, um Fusionen wirksam zu kontrollieren.",
+          "ursachen_ids": [7307],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Eine starke Fusionskontrolle kann weitere Konzentration bei Ladesäulen verhindern. Das Hauptproblem, die Vergabe von Flächen ohne faires Verfahren, löst sie nicht.",
+          "zitat": "Wir wollen das Bundeskartellamt mit den nötigen Ressourcen und Kompetenzen ausstatten, um eine wirksame Fusionskontrolle zu betreiben.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=15",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14683,
+          "beschreibung": "Forschung und Entwicklung bei Speichertechnologien fördern.",
+          "ursachen_ids": [7305],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Forschung kann Speicher langfristig günstiger und besser machen. Sie bringt kurzfristig keine zusätzlichen Speicher in Häuser oder Netze; der Bund fördert Energieforschung bereits.",
+          "zitat": "Im Bereich der Speichertechnologien gibt es eine große Zahl vielversprechender Ansätze. Hier wollen wir die Forschungs- und Entwicklungsarbeit fördern.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=11",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

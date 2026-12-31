@@ -1,0 +1,3030 @@
+{
+  "id": 71,
+  "name": "Ausbildungsplatz und Berufswahl",
+  "beschreibung": "Junge Menschen finden keinen passenden Ausbildungsplatz, wissen nicht, welcher Beruf zu ihnen passt, oder brechen die Ausbildung ab.",
+  "ziel": "Junge Menschen finden einen Beruf, der zu ihnen passt, bekommen einen erreichbaren Ausbildungsplatz und können ihre Ausbildung erfolgreich abschließen.",
+  "schlagwoerter": ["ausbildung", "ausbildungsplatz", "lehrstelle", "azubi", "berufswahl", "bewerbung ausbildung", "berufsorientierung", "ausbildungsabbruch"],
+  "ursachen": [
+    {
+      "id": 7101,
+      "beschreibung": "Betriebe bieten weniger Ausbildungsplätze an: 2026 sank ihr Angebot um 4,9 Prozent, und 16,8 Prozent der Nachfragenden suchten Ende September noch.",
+      "alltag": "Betriebe bieten immer weniger Ausbildungsplätze an, und auf meine vielen Bewerbungen kommen Absagen",
+      "quelle_url": "https://www.bibb.de/de/pressemitteilung_231959.php",
+      "ebene": "bund",
+      "schlagwoerter": ["absagen", "keine lehrstelle", "zu wenige ausbildungsplaetze", "betriebe bilden nicht aus"]
+    },
+    {
+      "id": 7102,
+      "beschreibung": "Ausbildungsangebote sind regional ungleich verteilt. Ein Umzug scheitert oft an Bindungen ans Umfeld und hohen Wohnkosten; nur 47 Prozent halten ihn für denkbar (Befragung 2024).",
+      "alltag": "Einen passenden Ausbildungsplatz gibt es nur weit weg, und ein Umzug ist mir zu teuer oder zu schwer",
+      "quelle_url": "https://iab-forum.de/https-iab-forum-de-knapp-die-haelfte-der-ausbildungsinteressierten-jugendlichen-koennte-sich-einen-umzug-vorstellen/",
+      "ebene": "land",
+      "schlagwoerter": ["weit weg", "umzug", "pendeln", "azubiwohnung", "land ohne ausbildungsplaetze"]
+    },
+    {
+      "id": 7103,
+      "beschreibung": "Unbesetzte Plätze häufen sich in bestimmten Berufen, während Bewerber für andere Berufe erfolglos bleiben (BIBB, Daten bis 2020).",
+      "alltag": "In meinem Wunschberuf finde ich keinen Platz, obwohl in anderen Berufen noch Ausbildungsplätze frei sind",
+      "quelle_url": "https://www.bibb.de/de/33214.php",
+      "ebene": "bund",
+      "schlagwoerter": ["wunschberuf", "traumberuf", "handwerk", "unbesetzte lehrstellen"]
+    },
+    {
+      "id": 7104,
+      "beschreibung": "Betriebe stellen oft Mindestanforderungen an den Schulabschluss. Jugendliche mit Erstem Schulabschluss (Hauptschulabschluss) haben Schwierigkeiten, einen Platz zu finden.",
+      "alltag": "Betriebe nehmen mich nicht, weil mein Schulabschluss nicht reicht",
+      "quelle_url": "https://www.bibb.de/de/pressemitteilung_209794.php",
+      "ebene": "land",
+      "schlagwoerter": ["hauptschulabschluss", "ohne abschluss", "schulabschluss reicht nicht"]
+    },
+    {
+      "id": 7105,
+      "beschreibung": "Die meisten Jugendlichen in Abschlussklassen haben ein Berufsziel, 16 Prozent aber noch keines (Befragung ab 2024).",
+      "alltag": "Ich weiß nach der Schule nicht, was ich beruflich machen soll",
+      "quelle_url": "https://iab-forum.de/berufsziele-junger-menschen-die-mehrheit-hat-einen-oder-mehrere-berufe-im-blick/",
+      "ebene": "land",
+      "schlagwoerter": ["berufswahl", "orientierungslos", "berufsberatung", "praktikum", "nach der schule"]
+    },
+    {
+      "id": 7106,
+      "beschreibung": "Ausbildungsverträge werden oft vorzeitig gelöst (2022: 29,5 Prozent). Auszubildende nennen vor allem Konflikte, mangelhafte Ausbildungsqualität und ungünstige Arbeitsbedingungen.",
+      "alltag": "In meiner Ausbildung gibt es Streit, schlechte Bedingungen oder ich lerne zu wenig, sodass ich ans Aufhören denke",
+      "gilt_fuer": "Wer bereits in einer Ausbildung ist oder sie abgebrochen hat",
+      "quelle_url": "https://www.ueberaus.de/wws/vorzeitige-vertragsloesungen-in-der-dualen-berufsausbildung.php",
+      "ebene": "bund",
+      "schlagwoerter": ["ausbildungsabbruch", "ausbildung abbrechen", "chef", "ueberstunden", "lehre schmeissen"]
+    }
+  ],
+  "symptome": [
+    {
+      "nr": 1,
+      "alltag": "Ich bewerbe mich oft und bekomme trotzdem keinen Ausbildungsplatz",
+      "ursachen_ids": [7101, 7103],
+      "ki_entwurf": true
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-28",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 14833,
+      "name": "Wohnheime und Wohnraum für Auszubildende schaffen, auch über Azubiwerke (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Wohnheimplätze für Azubis sind laut IW-Studie knapp, hohe Mieten erschweren den Umzug. Dagegen: Ob Wohnheime mehr Plätze besetzen, ist kaum untersucht; Bau kostet viel und dauert Jahre.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.iwkoeln.de/studien/michael-voigtlaender-philipp-deschermeier-ralph-henger-christian-oberst-pekka-sagner-wohnraumversorgung-und-wohnraumbedarfe-von-studierenden-und-auszubildenden.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14834,
+      "name": "Wohnheime für Auszubildende und Azubiwerke fördern (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Wohnheimplätze für Azubis sind laut IW-Studie knapp, der Bund fördert junges Wohnen bereits. Dagegen: Die Wirkung auf besetzte Ausbildungsplätze ist kaum untersucht, neue Plätze entstehen erst nach Jahren.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.iwkoeln.de/studien/michael-voigtlaender-philipp-deschermeier-ralph-henger-christian-oberst-pekka-sagner-wohnraumversorgung-und-wohnraumbedarfe-von-studierenden-und-auszubildenden.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14835,
+      "name": "Vergünstigtes Nahverkehrsticket für Auszubildende (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Das Ticket senkt die Fahrtkosten. Dagegen: Nach einer Studie zum Deutschlandticket pendelten Azubis trotz niedrigerer Preise nicht weiter; Angebot und Takt bleiben gleich.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/p/iso/educat/0246.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14836,
+      "name": "Kostenloses Nahverkehrsticket für Auszubildende (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Fahrtkosten entfallen ganz. Dagegen: Nach einer Studie zum Deutschlandticket erweiterten niedrigere Preise allein den Pendelradius von Azubis nicht; die dauerhaften Kosten für das Land sind hoch.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/p/iso/educat/0246.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14837,
+      "name": "Berufsschulstandorte und wohnortnahen Unterricht sichern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Kürzere Wege erleichtern die Ausbildung auf dem Land, wo das Angebot je Beruf ausgedünnt ist. Dagegen: Kleine Klassen brauchen mehr Lehrkräfte und Geld; die Wirkung auf Verträge ist kaum untersucht.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://publishup.uni-potsdam.de/opus4-ubp/frontdoor/index/index/year/2016/docId/8982",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14838,
+      "name": "Fahrt- und Unterkunftskosten für den Berufsschulbesuch bezuschussen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Zuschüsse mildern Kosten durch weite Wege zur Berufsschule. Dagegen: Sie schaffen weder nähere Angebote noch mehr Plätze; die Wirkung auf die Wahl des Ausbildungsorts ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14839,
+      "name": "Digitale Lernangebote für Auszubildende in der Fläche (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Digitaler Unterricht kann einzelne Fahrten zur Berufsschule ersparen. Dagegen: Wege zum Betrieb bleiben, Praxisunterricht braucht Präsenz; die Wirkung auf die Erreichbarkeit ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14840,
+      "name": "Schulabschluss für Jugendliche durch praxisnahe Lernwege und Förderschulangebote (Land)",
+      "wirksamkeit": 3,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Ein nachgeholter Abschluss erhöhte laut NEPS-Auswertung die Ausbildungschancen von Jugendlichen ohne Abschluss um rund 40 Prozentpunkte. Dagegen: Der Ausbau braucht Lehrkräfte und Praxisplätze.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.bpb.de/themen/bildung/dossier-bildung/303513/besser-als-ihr-ruf-uebergangsmassnahmen-erhoehen-ausbildungschancen-bei-leistungsschwachen-jugendlichen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14841,
+      "name": "Schulabschlüsse im Erwachsenenalter nachholen: Volkshochschulen, Abendschulen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Ein nachgeholter Abschluss verbessert die Ausbildungschancen laut NEPS-Auswertung deutlich. Dagegen: Untersucht wurden Jugendliche, nicht Erwachsene; das Angebot besteht vielerorts schon.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bpb.de/themen/bildung/dossier-bildung/303513/besser-als-ihr-ruf-uebergangsmassnahmen-erhoehen-ausbildungschancen-bei-leistungsschwachen-jugendlichen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14842,
+      "name": "Ausbildungsvorbereitung und begleitete Übergangsangebote ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Übergangsangebote erhöhen laut NEPS-Auswertung die Chancen, vor allem ohne Abschluss und mit Betriebsnähe. Dagegen: Etwa die Hälfte findet trotzdem keinen Platz, für manche ist es eine Warteschleife.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bpb.de/themen/bildung/dossier-bildung/303513/besser-als-ihr-ruf-uebergangsmassnahmen-erhoehen-ausbildungschancen-bei-leistungsschwachen-jugendlichen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14843,
+      "name": "Einstiegsqualifizierung und assistierte Ausbildung ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Betriebsnahe Angebote erhöhen laut NEPS-Auswertung die Ausbildungschancen deutlich. Dagegen: Eine IAB-Studie fand für den Ausbau der Berufseinstiegsbegleitung keine Wirkung; zuständig ist vor allem der Bund.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bpb.de/themen/bildung/dossier-bildung/303513/besser-als-ihr-ruf-uebergangsmassnahmen-erhoehen-ausbildungschancen-bei-leistungsschwachen-jugendlichen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14844,
+      "name": "Teilqualifizierung und nachgeholte Berufsabschlüsse fördern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Teilqualifizierte sind laut IAB-Studie 10 bis 15 Prozentpunkte häufiger beschäftigt. Dagegen: Viele absolvieren nur ein Modul und erreichen keinen vollen Abschluss; Förderung liegt meist beim Bund.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://iab.de/publication/?id=1619671",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14845,
+      "name": "Teilqualifizierung und nachgeholte Berufsabschlüsse fördern (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Teilqualifizierte sind laut IAB-Studie 10 bis 15 Prozentpunkte häufiger beschäftigt; der Bund fördert dies bereits. Dagegen: Viele absolvieren nur ein Modul und erreichen keinen vollen Abschluss.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://iab.de/publication/?id=1619671",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14846,
+      "name": "Zuschüsse und Entlastung für ausbildende Betriebe (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Geld senkt die Kosten der Ausbildung, auch für Jugendliche mit Förderbedarf. Dagegen: Die Ausbildungsprämie des Bundes erhöhte die Zahl neuer Azubis laut Studie nicht; Mitnahmeeffekte sind wahrscheinlich.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.boeckler.de/de/suchergebnis-forschungsfoerderungsprojekte-detailseite-2732.htm?projekt=2023-22-5",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14847,
+      "name": "Durchlässige und flexible Ausbildungswege in der Pflege (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Gestufte Wege ab der Assistenz erleichtern den Einstieg mit niedrigerem Schulabschluss. Dagegen: Das hilft nur in einem Berufsfeld, vieles regelt der Bund; die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14848,
+      "name": "Praktika und Praxistage in Betrieben ausweiten (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Betriebliche Erfahrungen helfen laut BIBB, Berufswünsche zu klären und den Übergang zu schaffen. Dagegen: Genaue Wirkungen sind je nach Angebot verschieden; es braucht genug Betriebe und Begleitung.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bibb.de/de/120122.php",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14849,
+      "name": "Berufsorientierung an Schulen verbindlich verankern und ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Berufsorientierung kann laut BIBB die Berufswahl verbessern, auch durch einmalige Angebote. Dagegen: Die Wirkung hängt stark von Umsetzung und Praxisanteil ab, vieles gibt es schon.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bibb.de/de/120122.php",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14850,
+      "name": "Berufsorientierung an Schulen stärken (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Berufsorientierung kann laut BIBB die Berufswahl verbessern, der Bund kann Programme fördern. Dagegen: Die Wirkung hängt von der Umsetzung ab, für Schulen sind die Länder zuständig.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bibb.de/de/120122.php",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14851,
+      "name": "Kooperationen und Netzwerke von Schulen und Betrieben fördern (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Feste Kontakte erleichtern Einblicke in Berufe. Dagegen: Vernetzung allein schafft noch keine Praktika oder Beratung für Jugendliche; die eigenständige Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14852,
+      "name": "Informationstage, Botschafter und Besuche zu einzelnen Berufen (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Auch einmalige Angebote können laut BIBB einen Unterschied machen. Dagegen: Sie zeigen nur einzelne Berufe und ersetzen weder eigene Praxiserfahrung noch Beratung.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bibb.de/de/120122.php",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14853,
+      "name": "Prämien für freiwillige Praktika (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Prämien regen zu zusätzlichen Praktika an, die bei der Berufswahl helfen; mehrere Länder nutzen sie. Dagegen: Sie erreichen eher schon Interessierte, eine unabhängige Wirkungsstudie wurde nicht gefunden.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14854,
+      "name": "Klischeefreie Berufsorientierung (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Angebote können laut BIBB Geschlechterunterschiede in der Berufswahl verringern und den Blick weiten. Dagegen: Jugendlichen ganz ohne Berufsziel hilft das nur am Rand.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bibb.de/de/120122.php",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14855,
+      "name": "Lehrkräfte und Schulteams für Berufsorientierung stärken (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Zuständige mit mehr Zeit und Wissen können besser beraten. Dagegen: Eine Studie fand, dass Beratung durch die Schule Pläne für eine Ausbildung teils eher senkt; Lehrerstunden sind knapp.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/p/zbw/zewdip/19009.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14856,
+      "name": "Jugendberufsagenturen ausbauen und besser verzahnen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Hilfe aus einer Hand; Beratung der Arbeitsagentur erhöht laut Studie die Bewerbung um Ausbildung. Dagegen: Für Jugendberufsagenturen selbst wurden keine Studien mit Vergleichsgruppe gefunden.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/p/zbw/zewdip/19009.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14857,
+      "name": "Jugendberufsagenturen ausbauen und stärken (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Hilfe aus einer Hand; Beratung der Arbeitsagentur erhöht laut Studie die Bewerbung um Ausbildung. Dagegen: Studien mit Vergleichsgruppe wurden nicht gefunden, Länder und Kommunen müssen mitwirken.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/p/zbw/zewdip/19009.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14858,
+      "name": "Berufsberatung für Schülerinnen und Schüler ausbauen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Beratung der Arbeitsagentur erhöht laut Studie die Bewerbung um eine Ausbildung. Dagegen: Beratung durch die Schule wirkte teils umgekehrt; das Land braucht Personal und die Arbeitsagentur.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://ideas.repec.org/p/zbw/zewdip/19009.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14859,
+      "name": "Ausbildungsumlage: nicht ausbildende Betriebe zahlen mit (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: In der Pflege stieg die Zahl neuer Azubis nach der Umlage um 12 bis 36 Prozent. Dagegen: Ob das auf alle Branchen übertragbar ist, ist offen; fehlen passende Bewerber, hilft sie wenig.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/3/beitrag/zur-diskussion-einer-ausbildungsumlage-fuer-die-duale-berufsausbildung.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14860,
+      "name": "Bestehende Ausbildungsgarantie fortführen oder weiterentwickeln (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Die Garantie sichert Jugendlichen ohne Platz Hilfe zu. Dagegen: Sie gilt seit August 2024; ohne genannte Erweiterung entstehen kaum zusätzliche Plätze.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/publikationen/publikation/did/volkswirtschaftliche-effekte-einer-ausbildungsgarantie-all",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14861,
+      "name": "Ausbildungskapazitäten für Erzieherinnen und Erzieher ausbauen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Es entstehen zusätzliche Ausbildungsplätze in einem gesuchten Beruf. Dagegen: Das betrifft nur ein Berufsfeld, nicht das Angebot der Betriebe; die Länder müssen mitwirken.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14862,
+      "name": "Aufstiegs-BAföG ausbauen (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Bessere Förderung macht Aufstiege nach der Lehre attraktiver. Dagegen: Bei Meisterprämien fand eine Studie keinen sicheren Effekt auf die Zahl der Prüfungen; die Berufswahl wird nur indirekt berührt.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2021/heft/5/beitrag/handwerk-wirksamkeit-von-meisterpraemien.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14863,
+      "name": "Deutschen Qualifikationsrahmen rechtlich verankern (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: Das Signal der Gleichwertigkeit kann die Ausbildung aufwerten. Dagegen: Unbeliebte Berufe werden dadurch kaum attraktiver; die Wirkung auf die Berufswahl ist kaum untersucht, die Länder müssen mitwirken.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14864,
+      "name": "Ausbildung in Gesundheits- und Sozialberufen ohne Schulgeld (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Dafür: In Rheinland-Pfalz begannen nach Wegfall des Schulgelds rund 20 Prozent mehr eine Ausbildung an privaten Gesundheitsfachschulen. Dagegen: Es hilft nur einzelnen Berufen, die Länder müssen mitwirken.",
+      "evidenz": "belegt",
+      "beleg_studie_url": "https://www.aerzteblatt.de/news/mehr-azubis-in-gesundheitsberufen-dank-schulgeldfreiheit-73115e10-dd73-4411-be97-8ca024422ce2",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14865,
+      "name": "Mitbestimmung von Auszubildenden und ihrer Vertretung stärken (Bund)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Betriebsräte senken laut Studie Fehlzeiten von Azubis, Vertretungen können Mängel melden. Dagegen: Ein Effekt auf gelöste Verträge ist nicht klar belegt; viele Kleinbetriebe haben keine Vertretung.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://econpapers.repec.org/RePEc:sae:ecoind:v:41:y:2020:i:3:p:672-692",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 14866,
+      "name": "Ausbildungsbedingungen und -qualität in Pflege und Gesundheitsberufen verbessern (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Dafür: Bessere Praxisanleitung und einheitliche Regeln setzen an Mängeln an, die Azubis als Grund für Vertragslösungen nennen. Dagegen: Es gilt nur für ein Berufsfeld, die Wirkung ist kaum untersucht.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [7101, 7102, 7103, 7104, 7105, 7106],
+      "massnahmen": [
+        {
+          "id": 14867,
+          "instrument": 14863,
+          "beschreibung": "Gleichwertigkeit beruflicher und akademischer Bildung verbindlich regeln; Deutschen Qualifikationsrahmen per Staatsvertrag rechtlich verankern.",
+          "ursachen_ids": [7103],
+          "zitat": "Gleichwertigkeit von beruflicher und akademischer Bildung verbindlich regeln. Bund und Länder verankern den Deutschen Qualifikationsrahmen rechtlich in einem Staatsvertrag.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=67",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14868,
+          "beschreibung": "Aus- und Fortbildungsordnungen regelmäßig prüfen und an veränderte Berufsbilder anpassen.",
+          "ursachen_ids": [7103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Zeitgemäße Berufsbilder können Ausbildungen attraktiver machen. Dagegen: Ordnungen werden bereits laufend überarbeitet, Bedingungen im Beruf ändern sich dadurch nicht; die Wirkung ist kaum untersucht.",
+          "zitat": "Veränderungen im Berufsbild erkennen. Die erforderlichen Fähigkeiten in einem Beruf wandeln sich. Deshalb prüfen wir regelmäßig die Aus- und Fortbildungsordnungen und passen sie an.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=67",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14869,
+          "instrument": 14845,
+          "beschreibung": "Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen, damit Geringqualifizierte schrittweise zum Berufsabschluss kommen.",
+          "ursachen_ids": [7104],
+          "zitat": "Aufgeben ist keine Option. […] Geringqualifizierte finden leichter Schritt für Schritt zum Berufsabschluss. Deshalb werden wir Teil- und Weiterqualifizierungen stärken und in weiteren Berufen einführen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=67",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14870,
+          "instrument": 14850,
+          "beschreibung": "Berufsorientierung in allen Schulformen als strukturierten, individuellen Prozess ausbauen; bestehende Maßnahmen aufeinander abstimmen.",
+          "ursachen_ids": [7105],
+          "zitat": "Berufsorientierung fördern. Wir wollen die Zahl der Jugendlichen senken, die weder zur Schule gehen noch eine Ausbildung absolvieren oder einer Beschäftigung nachgehen. Ein strukturierter, individueller Prozess einer Berufsorientierung in allen Schulformen ist hierfür entscheidend. Zusammen mit den Akteuren, die sich bundesweit und regional in der Berufsorientierung engagieren, wollen wir sämtliche bestehenden Maßnahmen aufeinander abstimmen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=67",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14871,
+          "instrument": 14845,
+          "beschreibung": "Erwachsene in Helfertätigkeit fördern und Anreize zum Nachholen eines Berufsabschlusses schaffen.",
+          "ursachen_ids": [7104],
+          "zitat": "Berufsabschluss nachholen. Menschen in Helfertätigkeiten fördern wir auf ihrem Weg zu einer qualifizierten Fachkraft und entwickeln Anreize zum Erwerb beruflicher Qualifikationen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14872,
+          "instrument": 14833,
+          "beschreibung": "Wohnheime für Auszubildende aufbauen, in Zusammenarbeit mit landeseigenen Betrieben.",
+          "ursachen_ids": [7102],
+          "zitat": "Auch das Azubi-Wohnen wollen wir durch den Aufbau von Wohnheimen in Zusammenarbeit mit den landeseigenen Betrieben stärken.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=41",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14873,
+          "instrument": 14833,
+          "beschreibung": "Azubiwerk Berlin gründen als zentrale Anlaufstelle für Wohnraum, Beratung und Unterstützung von Auszubildenden.",
+          "ursachen_ids": [7102],
+          "zitat": "Die Gründung eines Azubiwerks Berlin werden wir zudem zügig vorantreiben. Es soll als zentrale Anlaufstelle Wohnraum, Beratung und Unterstützung für Auszubildende bündeln.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=41",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14874,
+          "beschreibung": "Neues Vermietungskonzept der landeseigenen Wohnungsunternehmen für Studierende und Auszubildende, um bezahlbaren Wohnraum in der ganzen Stadt zugänglich zu machen.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Azubis kommen leichter an günstige Wohnungen landeseigener Unternehmen. Dagegen: Es entstehen keine zusätzlichen Wohnungen, andere Suchende gehen leer aus; die Wirkung ist kaum untersucht.",
+          "zitat": "Gleichzeitig wollen wir „Junges Wohnen“ stärken und Studierenden und Auszubildenden mit einem neuen Vermietungskonzept bei den landeseigenen Wohnungsunternehmen den Zugang zu bezahlbarem Wohnraum in der ganzen Stadt erleichtern.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=33",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14875,
+          "instrument": 14841,
+          "beschreibung": "Schulabschluss auch später an Abendschulen nachholen können.",
+          "ursachen_ids": [7104],
+          "zitat": "Darüber hinaus muss es immer die Möglichkeit geben, auch zu einem späteren Zeitpunkt an Abendschulen einen Schulabschluss nachzuholen.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=56",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14876,
+          "beschreibung": "Ein elftes Pflichtschuljahr für Jugendliche ohne Ausbildungsplatz.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Übergangsangebote können die Chancen auf Ausbildung erhöhen. Dagegen: Das Pflichtjahr wird als schon eingeführt beschrieben, eine Erweiterung ist nicht genannt; für manche bleibt es eine Warteschleife.",
+          "zitat": "Das neue 11. Pflichtschuljahr gibt Jugendlichen ohne Ausbildungsplatz eine klare Perspektive.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=54",
+          "beleg_studie_url": "https://www.bpb.de/themen/bildung/dossier-bildung/303513/besser-als-ihr-ruf-uebergangsmassnahmen-erhoehen-ausbildungschancen-bei-leistungsschwachen-jugendlichen",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14877,
+          "beschreibung": "Jedem jungen Menschen ein Ausbildungs- oder Arbeitsangebot mit Integrationsbegleitung unterbreiten, bei Arbeitslosmeldung spätestens.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein frühes Angebot mit enger Begleitung kann Jugendliche mit schlechten Chancen in Ausbildung bringen. Dagegen: Für den Ausbau ähnlicher Begleitung fand das IAB keine Wirkung; zuständig ist die Bundesagentur.",
+          "zitat": "Die Bundesagentur für Arbeit in Berlin macht dafür jedem jungen Menschen ein Angebot für Ausbildung oder Arbeit. Vor oder spätestens bei Arbeitslosmeldung wird ein passendes Arbeits- oder Ausbildungsangebot mit intensiver Integrationsbegleitung unterbreitet.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=63",
+          "beleg_studie_url": "https://ideas.repec.org/p/iab/iabfob/202415.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14878,
+          "instrument": 14849,
+          "beschreibung": "Berufsorientierung verbindlich und kontinuierlich an allen weiterführenden Schulen ab der 7. Klasse.",
+          "ursachen_ids": [7105],
+          "zitat": "Berufsorientierung soll an allen weiterführenden Schulen verbindlich und kontinuierlich ab der 7. Klasse stattfinden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=62",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14879,
+          "instrument": 14848,
+          "beschreibung": "Feste Partnerschaften zwischen Schulen und Betrieben aufbauen und Betriebsbesuche, Praxiscamps und Schülerpraktika ausweiten.",
+          "ursachen_ids": [7105],
+          "zitat": "Die Schulen werden dabei unterstützt, feste Partnerschaften mit regionalen Unternehmen, Handwerksbetrieben, sozialen Einrichtungen und öffentlichen Arbeitgebern aufzubauen. Betriebsbesuche, Projekttage, Produktives Lernen, Praxiscamps und Schülerpraktika müssen deutlich ausgeweitet werden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=62",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14880,
+          "instrument": 14852,
+          "beschreibung": "Tag des Handwerks an weiterführenden Schulen, an dem sich regionale Betriebe vorstellen.",
+          "ursachen_ids": [7105],
+          "zitat": "Mit der Einführung eines „Tag des Handwerks“ an weiterführenden Schulen, an dem sich regionale Betriebe vorstellen können, sollen Schülerinnen und Schüler hautnah mehr über die beruflichen Perspektiven im Handwerk erfahren.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=43",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14881,
+          "instrument": 14851,
+          "beschreibung": "Eigenes Landesinstitut für berufliche Bildung, das Schulen, Wirtschaft, Handwerk und Ausbildungsträger vernetzt und Berufsorientierung koordiniert.",
+          "ursachen_ids": [7105],
+          "zitat": "Das eigene Landesinstitut für berufliche Bildung zur Stärkung der Berufsorientierung an Bildungseinrichtungen soll Schulen, Wirtschaft, Handwerk und Ausbildungsträger besser vernetzen sowie praxisnahe Angebote koordinieren und Qualitätsstandards entwickeln.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=62",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14882,
+          "instrument": 14856,
+          "beschreibung": "Zusammenarbeit von Schulen, Jugendberufsagenturen und Bundesagentur für Arbeit intensivieren.",
+          "ursachen_ids": [7105],
+          "zitat": "Die Zusammenarbeit zwischen Schulen, Jugendberufsagenturen und der Bundesagentur für Arbeit soll intensiviert werden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14883,
+          "instrument": 14855,
+          "beschreibung": "Lehrkräfte erhalten feste Ansprechpersonen für Berufs- und Studienorientierung.",
+          "ursachen_ids": [7105],
+          "zitat": "Die Lehrerinnen und Lehrer sollen feste Ansprechpartner für Berufs- und Studienorientierung erhalten.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14884,
+          "instrument": 14851,
+          "beschreibung": "Zusammenarbeit von Oberstufenzentren und Integrierten Sekundarschulen ausbauen, damit Schülerinnen und Schüler berufliche Wege kennenlernen.",
+          "ursachen_ids": [7105],
+          "zitat": "Zugleich wollen wir die Zusammenarbeit zwischen Oberstufenzentren und Integrierten Sekundarschulen weiter ausbauen. Frühzeitige Kooperationen, gemeinsame Projekte und bessere Übergänge sollen Schülerinnen und Schülern helfen, berufliche Wege kennenzulernen und passgenaue Anschlüsse nach der Schulzeit zu finden.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=62",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14885,
+          "instrument": 14852,
+          "beschreibung": "Stärkere Präsenz der Bundeswehr im Unterricht und durch Jugendoffiziere zur politischen Bildung und Berufsberatung.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir unterstützen eine stärkere Präsenz der Bundeswehr im Politikunterricht, bei Schulprojekten sowie durch Jugendoffiziere zur politischen Bildung und Berufsberatung.",
+          "beleg_programm_url": "https://berlin-wird.de/image/uploads/data/regierungsprogramm2026_2031.pdf#page=64",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14886,
+          "instrument": 14836,
+          "beschreibung": "Für Auszubildende ein Gratis-Ticket für Bus und Bahn während der Ausbildung oder ein Zuschuss zum Führerschein, damit sie zur Arbeitsstelle und Berufsschule kommen.",
+          "ursachen_ids": [7102],
+          "zitat": "Für Auszubildende schaffen wir die Wahlmöglichkeit, entweder ein Gratis-Ticket für Bus und Bahn für die Dauer der Ausbildung oder einen Zuschuss für die Kosten des Führerscheins in Anspruch zu nehmen. Damit jede und jeder zur Arbeitsstelle und Berufsschule kommt.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=124",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14887,
+          "instrument": 14839,
+          "beschreibung": "Berufsschulen vor Ort zu digitalen Lernorten ausbauen; bestehende dezentrale Standorte sollen durch digitale Angebote gestärkt werden.",
+          "ursachen_ids": [7102],
+          "zitat": "Die Berufsschule vor Ort soll […] zum digitalen Lernort werden […] Durch digitale Angebote können bestehende dezentrale Standorte gestärkt und bei Bedarf auch neu ausgerichtet werden.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=55",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14888,
+          "instrument": 14848,
+          "beschreibung": "Berufsorientierung in der Schule intensivieren: mehr Praktikumszeiten und flexible Wahl des Praktikumsbetriebes.",
+          "ursachen_ids": [7105],
+          "zitat": "In der Schule wird die Berufsorientierung intensiviert. Dazu sollen die Praktikumszeiten erhöht werden und die Wahl des Praktikumsbetriebes flexibel und orientiert an bereits bestehenden Interessen erfolgen dürfen.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14889,
+          "instrument": 14851,
+          "beschreibung": "Außerunterrichtliche Berufsorientierungsprojekte in Kooperation mit regionalen Betrieben fördern.",
+          "ursachen_ids": [7105],
+          "zitat": "Außerunterrichtliche Projekte in Kooperation mit regionalen Betrieben werden gefördert.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14890,
+          "instrument": 14856,
+          "beschreibung": "Zusammenarbeit der Schulen mit Jugendberufsagenturen und Berufsschulen für eine frühe Berufswegeplanung stärken.",
+          "ursachen_ids": [7105],
+          "zitat": "Für eine frühe Berufswegeplanung stärken wir die Zusammenarbeit der Schulen mit Jugendberufsagenturen und Berufsschulen.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14891,
+          "beschreibung": "Unterstützung einer verpflichtenden Berufsberatung für junge Menschen ohne berufliche Perspektive (auf Bundesebene).",
+          "ursachen_ids": [7105],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Beratung der Arbeitsagentur erhöht laut Studie die Bewerbung um eine Ausbildung. Dagegen: Ob eine Pflicht ebenso wirkt, ist offen; regeln kann es nur der Bund.",
+          "zitat": "Wir unterstützen die Bundesregierung dabei, für junge Menschen ohne berufliche Perspektive eine verpflichtende Berufsberatung einzuführen.",
+          "beleg_programm_url": "https://cdu-mv.de/wp-content/uploads/2026/06/Wahlprogramm-CDU-MV-2026.pdf#page=54",
+          "beleg_studie_url": "https://ideas.repec.org/p/zbw/zewdip/19009.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14892,
+          "instrument": 14848,
+          "beschreibung": "Ab Klasse 7 bis 9 an Oberschulen und Gesamtschulen ein verbindlicher wöchentlicher Praxislerntag oder digital gestützter Lerntag",
+          "ursachen_ids": [7105],
+          "zitat": "4+1-Modell flächendeckend einführen: In den Klassenstufen 7 bis 9 den neuen Oberschulen und Gesamtschulen sowie an geeigneten Förderschulen wollen wir einen verbindlichen wöchentlichen Praxislerntag oder digital gestützten Lerntag einführen.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14893,
+          "instrument": 14849,
+          "beschreibung": "Alle Oberschulen sollen ein zertifiziertes Berufsorientierungsprogramm verfolgen; Praktika sollen verbindlicher Teil der Berufsorientierung werden",
+          "ursachen_ids": [7105],
+          "zitat": "Alle Oberschulen sollen ein zertifiziertes Berufsorientierungsprogramm verfolgen, denn sie sind die Schulen der Praxis. Praktika, zum Beispiel in Handwerk und in sozialen Einrichtungen, sollen verbindlicher Bestandteil der Berufsorientierung werden.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14894,
+          "instrument": 14853,
+          "beschreibung": "Finanziell geförderte Praktika und Hinweise auf Ferienarbeit, um Schülerinnen und Schüler früh mit Unternehmen zusammenzubringen",
+          "ursachen_ids": [7105],
+          "zitat": "Durch frühzeitige Berufsorientierung und Praxisorientierung in allen Schulformen, finanziell geförderte Praktika und den Hinweis auf Möglichkeiten der Ferienarbeit führen wir Unternehmen und Schülerinnen und Schüler früh zusammen.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14895,
+          "instrument": 14851,
+          "beschreibung": "Monitoring der Übergänge in die Ausbildung und Förderung von Kooperationen zwischen Schulen, Unternehmen und Kammern",
+          "ursachen_ids": [7105],
+          "zitat": "Mit einem effektiven Monitoring verbessern wir die Übergänge in die Ausbildung und fördern Kooperationen zwischen Schulen, Unternehmen und Kammern.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14896,
+          "instrument": 14849,
+          "beschreibung": "Berufsorientierung an den neuen Oberschulen systematisch stärker an der beruflichen Wirklichkeit ausrichten",
+          "ursachen_ids": [7105],
+          "zitat": "Die Berufsorientierung wird systematisch stärker an der beruflichen Wirklichkeit ausgerichtet.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14897,
+          "instrument": 14852,
+          "beschreibung": "Freiwillige Kooperationen mit Pflegeeinrichtungen, damit Schülerinnen und Schüler früh soziale und pflegerische Berufe kennenlernen",
+          "ursachen_ids": [7105],
+          "zitat": "Freiwillige Kooperationen mit Pflegeeinrichtungen ermöglichen Schülerinnen und Schülern frühzeitig Einblicke in soziale und pflegerische Berufe.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14898,
+          "instrument": 14844,
+          "beschreibung": "Anerkannte, abschlussorientierte Teilqualifizierungen, um Quereinstiege und beruflichen Umstieg zu erleichtern",
+          "ursachen_ids": [7104],
+          "zitat": "Wir wollen Quereinstiege sowie das berufliche Auf- und Umsteigen durch anerkannte, abschlussorientierte Teilqualifizierungen erleichtern.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=14",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14899,
+          "instrument": 14840,
+          "beschreibung": "Hauptschulabschluss an Förderschulen Lernen in Klasse 10 erwerbbar machen, mit tragfähigem Übergang in berufliche Schulen",
+          "ursachen_ids": [7104],
+          "zitat": "In Klasse 10 soll an Förderschulen „Lernen“ der Hauptschulabschluss erworben werden können. Wir werden dieses Angebot so ausgestalten, dass der Übergang in die Berufsbildenden Schulen tragfähig gelingt.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14900,
+          "instrument": 14840,
+          "beschreibung": "Programme Produktives Lernen und Praxislerntage flächendeckend ausbauen, damit mehr Schülerinnen und Schüler schulische Abschlüsse erreichen",
+          "ursachen_ids": [7104],
+          "zitat": "Die Programme „Produktives Lernen“ und „Praxislerntage“ werden flächendeckend ausgebaut. Sie bieten individuelle Wege für Schülerinnen und Schüler, schulische Abschlüsse zu erreichen.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14901,
+          "instrument": 14837,
+          "beschreibung": "Berufsbildende Schulen in der Fläche in ihrer Struktur erhalten; verlässliche Beförderungs- und Unterbringungsstrukturen für Auszubildende",
+          "ursachen_ids": [7102],
+          "zitat": "Gut erreichbare und gut ausgestattete Berufsbildenden Schulen sind für uns unverzichtbar und werden in ihrer Struktur erhalten. Verlässliche Beförderungs- und Unterbringungsstrukturen sowie eine bedarfsgerechte Entlastung von Auszubildenden tragen zur Stärkung der Beruflichen Bildung insbesondere in den ländlichen Regionen bei.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [7101, 7102, 7103, 7104, 7105, 7106],
+      "massnahmen": [
+        {
+          "id": 14902,
+          "instrument": 14860,
+          "beschreibung": "Ausbildungsgarantie fortsetzen, damit genug Ausbildungsplätze entstehen.",
+          "ursachen_ids": [7101],
+          "zitat": "Wir setzen unseren Weg der Ausbildungsgarantie fort.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14903,
+          "instrument": 14859,
+          "beschreibung": "Umlagen oder Fonds unterstützen, aus denen Betriebe, die unterhalb des Bedarfs ausbilden, beteiligt werden.",
+          "ursachen_ids": [7101],
+          "zitat": "Wir unterstützen das Mittel der Umlagen bzw. Fonds, beispielsweise branchenbezogen, dort, wo unterhalb des Bedarfs ausgebildet wird.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14904,
+          "instrument": 14861,
+          "beschreibung": "Fachkräfteoffensive für Kitas und Schulen mit Ausbau von Ausbildungskapazitäten (Erzieherinnen und Erzieher).",
+          "ursachen_ids": [7101],
+          "zitat": "Wir wollen daher eine Fachkräfteoffensive für Kitas und Schulen verbindlich zwischen allen Bundesländern vereinbaren, die unter anderem den Ausbau von Ausbildungskapazitäten […] umfasst.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14905,
+          "instrument": 14857,
+          "beschreibung": "Die erfolgreiche Arbeit der Jugendberufsagenturen weiter stärken.",
+          "ursachen_ids": [7105],
+          "zitat": "Die erfolgreiche Arbeit der Jugendberufsagenturen werden wir weiter stärken.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14906,
+          "instrument": 14834,
+          "beschreibung": "Azubi-Wohnheime ausbauen und die Mittel dafür verstetigen und erhöhen, damit Azubis höchstens 400 Euro für ein WG-Zimmer zahlen.",
+          "ursachen_ids": [7102],
+          "zitat": "Wir wollen sicherstellen, dass Studierende und Azubis für ein WG-Zimmer möglichst nicht mehr als 400 Euro zahlen. Dafür wollen wir die Mittel in den Ausbau von Studierenden- und Azubi-Wohnheimen verstetigen und erhöhen",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14907,
+          "beschreibung": "Mietpreisbremse auf Azubis ausweiten und eine kostenlose Plattform für ihre Ansprüche schaffen.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Azubis könnten überhöhte Mieten leichter senken. Dagegen: Es entstehen keine zusätzlichen Wohnungen am Ausbildungsort; die Wirkung auf die Mobilität von Azubis ist kaum untersucht.",
+          "zitat": "Indem wir den Anwendungsbereich der Mietpreisbremse ausweiten, werden deutlich mehr Azubis und Studierende erfasst. Indem wir in Kooperation mit Studierenden- und Azubi-Werken eine Onlineplattform schaffen, die als Rechtsdienstleister kostenlos und unkompliziert die Ansprüche von Azubis und Studierenden aus der Mietpreisbremse geltend macht",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=21",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14908,
+          "beschreibung": "Schutzrechte des Berufsbildungsgesetzes auf das duale Studium ausweiten.",
+          "ursachen_ids": [7106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Klare Schutzrechte beugen schlechten Bedingungen in den Praxisphasen vor. Dagegen: Es betrifft nur dual Studierende, nicht die übrigen Auszubildenden; die Wirkung ist kaum untersucht.",
+          "zitat": "Darüber hinaus werden wir das duale Studium stärker fördern und die Schutzrechte des Berufsbildungsgesetzes auch auf diesen Ausbildungsweg ausweiten.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=16",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14909,
+          "instrument": 14864,
+          "beschreibung": "Attraktivität der Ausbildungen steigern und Gesundheitsfachberufe praxisnah und kostenfrei ausbilden.",
+          "ursachen_ids": [7103],
+          "zitat": "Gleichzeitig wollen wir die Attraktivität der Ausbildungen steigern, denn die Auszubildenden von heute sind die Fachkräfte von morgen. Deshalb setzen wir uns für praxisnahe und kostenfreie Ausbildungen in den Gesundheitsfachberufen ein.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14910,
+          "instrument": 14866,
+          "beschreibung": "Einheitliche Standards für die Ausbildung in Gesundheitsfachberufen und mehr Ausbildungsqualität, besonders bei der Praxisanleitung in der Pflege.",
+          "ursachen_ids": [7106],
+          "zitat": "Einheitliche Standards sollen sicherstellen, dass alle Berufe in diesem Bereich von hoher Ausbildungsqualität profitieren […] Gleichzeitig muss die Ausbildungsqualität insgesamt gestärkt werden: In den Pflegeberufen setzen wir uns insbesondere für Nachbesserungen bei der Praxisanleitung […] ein.",
+          "beleg_programm_url": "https://www.spd.de/fileadmin/Dokumente/Beschluesse/Programm/2025_SPD_Regierungsprogramm.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14911,
+          "instrument": 14833,
+          "beschreibung": "Ein Azubi-Werk soll Auszubildende in Berlin beraten, vernetzen und unterstützen und vor allem bezahlbaren Wohnraum für sie schaffen.",
+          "ursachen_ids": [7102],
+          "zitat": "Deshalb schaffen wir ein Azubi-Werk nach dem Vorbild anderer großer Städte. Es soll die Auszubildenden in Berlin beraten, vernetzen und unterstützen und vor allem bezahlbaren Wohnraum für sie schaffen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14912,
+          "instrument": 14835,
+          "beschreibung": "Das Azubi-Ticket wird weiter finanziert.",
+          "ursachen_ids": [7102],
+          "zitat": "Außerdem finanzieren wir das Azubi-Ticket weiter.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14913,
+          "instrument": 14833,
+          "beschreibung": "Unternehmen sollen beim Bau von Werks- und Azubiwohnungen unterstützt werden.",
+          "ursachen_ids": [7102],
+          "zitat": "Wohnraummangel erschwert die Personalgewinnung. Deshalb treiben wir den Bau von Beschäftigtenwohnungen voran und unterstützen auch Unternehmen beim […] von Werks- und Azubiwohnungen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=61",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14914,
+          "instrument": 14842,
+          "beschreibung": "Die Integrierte Berufsausbildungsvorbereitung soll gestärkt werden, damit junge Menschen ohne Abschluss einen Einstieg finden.",
+          "ursachen_ids": [7104],
+          "zitat": "Gleichzeitig stärken wir die Integrierte Berufsausbildungsvorbereitung (IBA), damit junge Menschen ohne Abschluss einen erfolgreichen Einstieg finden.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14915,
+          "instrument": 14842,
+          "beschreibung": "Das 11. Pflichtschuljahr soll an die Bedürfnisse Jugendlicher und beruflicher Bildung angepasst werden.",
+          "ursachen_ids": [7104],
+          "zitat": "Das 11. Pflichtschuljahr entwickeln wir weiter, damit es besser zu den Bedürfnissen der Jugendlichen und den Anforderungen beruflicher Bildung passt.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14916,
+          "instrument": 14855,
+          "beschreibung": "Die Berufsorientierung an Schulen soll ab der Grundschule durch den Ausbau von BO-Teams gestärkt werden.",
+          "ursachen_ids": [7105],
+          "zitat": "Berufsorientierung (BO) beginnt ab der Grundschule. Deshalb bauen wir BO-Teams aus.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14917,
+          "instrument": 14851,
+          "beschreibung": "Die Zusammenarbeit zwischen Schulen und Wirtschaft soll gefördert werden, um die duale Ausbildung sichtbar zu machen.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir stärken dafür die derzeitigen Angebote und Kooperationen im Rahmen der Sekundarstufen I und II und fördern die Zusammenarbeit zwischen Schulen und Wirtschaft, um die duale Ausbildung sichtbar zu machen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14918,
+          "instrument": 14856,
+          "beschreibung": "Die Jugendberufsagentur und die Jugendberufshilfe sollen weiterentwickelt werden, damit alle Jugendlichen Anschluss und Abschluss erreichen.",
+          "ursachen_ids": [7105],
+          "zitat": "Jugendberufsagentur und Jugendberufshilfe entwickeln wir weiter, damit alle Jugendlichen Anschluss und Abschluss erreichen.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=42",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14919,
+          "instrument": 14833,
+          "beschreibung": "Neubau und Ausbau von Wohnheimen für Auszubildende und Studierende; Förderung weiterentwickeln.",
+          "ursachen_ids": [7102],
+          "zitat": "Im Rahmen der durch den Bund zur Verfügung gestellten Förderkulisse werden wir die Möglichkeiten der Förderung der Errichtung von spezifischen Wohnangeboten für junge Menschen weiterentwickeln, um eine möglichst zielgerichtete und unbürokratische Förderung zu ermöglichen. Wir setzen dabei insbesondere auf die Neuerrichtung und den Ausbau von Wohnheimen für Auszubildende und Studierende.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=54",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14920,
+          "instrument": 14835,
+          "beschreibung": "Azubiticket fortführen.",
+          "ursachen_ids": [7102],
+          "zitat": "Das Seniorenticket und das Azubiticket für mehr Mobilität haben sich bewährt. Wir werden beide fortführen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=5",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14921,
+          "beschreibung": "Investitionen in Schulen und Berufsschulen einschließlich ihrer Internate.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bessere Internate erleichtern den Besuch entfernter Berufsschulen. Dagegen: Das Geld ist für Schulen insgesamt gedacht, der Anteil für Internate bleibt offen; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir stärken massiv die gute Bildung. Gemeinsam mit Bund, Land und Kommunen investieren wir über eine Milliarde Euro in moderne Schulen und Berufsschulen inkl. ihrer Internate.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=4",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14922,
+          "instrument": 14837,
+          "beschreibung": "Netz der beruflichen Schulen landesweit sichern und Ausbildungsgänge ausbauen.",
+          "ursachen_ids": [7102],
+          "zitat": "Wir werden das Netz der beruflichen Schulen landesweit sichern und wollen Ausbildungsgänge - auch durch neue digitale Unterstützungs - und Vernetzungsmöglichkeiten - ausbauen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14923,
+          "instrument": 14839,
+          "beschreibung": "Digitale Elemente in Aus- und Weiterbildung für die Fläche des Landes anbieten.",
+          "ursachen_ids": [7102],
+          "zitat": "Für die Fläche des Landes sollen zudem auch digitale Elemente in einer fortschrittlichen Aus - oder Weiterbildung angeboten werden.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14924,
+          "instrument": 14838,
+          "beschreibung": "Unterstützung für Unterkunftskosten von Auszubildenden beibehalten und weiterentwickeln.",
+          "ursachen_ids": [7102],
+          "zitat": "Wir werden die Unterstützung für die Unterkunftskosten von Auszubildenden beibehalten und gegebenenfalls weiterentwickeln, insbesondere wenn sich Kostensteigerungen bei den Unterkunftskosten ergeben sollten[…].",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14925,
+          "instrument": 14844,
+          "beschreibung": "Teilqualifizierungen in der beruflichen Bildung ermöglichen; berufliche Bildung inklusiver gestalten.",
+          "ursachen_ids": [7104],
+          "zitat": "Inhaltlich wollen wir mehr Wahlmöglichkeiten für Schülerinnen und Schüler schaffen und die berufliche Bildung inklusiver gestalten, um niemanden zurückzulassen und berufliche Perspektiven auch über Teilqualifizierungen zu eröffnen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14926,
+          "instrument": 14841,
+          "beschreibung": "Volkshochschulen und Abendgymnasien unterstützen, damit Bildungsabschlüsse nachgeholt werden können.",
+          "ursachen_ids": [7104],
+          "zitat": "Die Volkshochschulen und Abendgymnasien sind wichtige Pfeiler unseres Bildungssystems. Sie eröffnen zweite und dritte Chancen, alle Bildungsabschlüsse bis zum Abitur zu erlangen und bieten Kurse der Grundbildung als Weg zur Alphabetisierung. Wir werden sie weiter unterstützen, diese Angebote in Stadt und Land aufrechtzuerhalten.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=71",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14927,
+          "instrument": 14842,
+          "beschreibung": "Jobmotor für unter 25-Jährige im ganzen Land umsetzen, mit dem Ziel Schulabschluss, Ausbildung oder Berufsabschluss.",
+          "ursachen_ids": [7104],
+          "zitat": "Wir werden uns dafür einsetzen, den in Schwerin erprobten Jobmotor für unter 25 - Jährige im ganzen Land umzusetzen. Ziel ist es, alle jungen Menschen in Schulabschluss, Ausbildung oder Berufsabschluss zu bringen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=22",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14928,
+          "instrument": 14853,
+          "beschreibung": "Praktikumsprämie aus dem Handwerk auf weitere Wirtschaftsbereiche ausweiten.",
+          "ursachen_ids": [7105],
+          "zitat": "Die erfolgreiche Praktikumsprämie im Handwerk werden wir auf weitere Bereiche der Wirtschaft ausweiten.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=3",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14929,
+          "instrument": 14849,
+          "beschreibung": "Berufsorientierung an Schulen systematisch weiterentwickeln.",
+          "ursachen_ids": [7105],
+          "zitat": "Die Berufsorientierung an Schulen werden wir systematisch weiterentwickeln, die Bezüge zwischen Schule, Lebenswelt und Berufs stärken und die Übergänge zwischen Schule und Ausbildung unterstützen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14930,
+          "instrument": 14856,
+          "beschreibung": "Jugendberufsagenturen als zentrale Anlaufstelle für junge Menschen gestalten und flächendeckend einbeziehen.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir haben den Anspruch, niemanden in diesem Übergang zu verlieren, und wollen dafür mit den bestehenden Jugendberufsagenturen eine zentrale Anlaufstelle für junge Menschen gestalten und gleichzeitig helfen, Strukturen, Prozesse und Angebote vor Ort gemeinsam besser zu machen. Sie sollen flächendeckend als Partner einbezogen werden.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=70",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14931,
+          "instrument": 14837,
+          "beschreibung": "Das Netz der berufsbildenden Schulen sichern und Ausbildungsgänge erhalten; Mobilität für Auszubildende unterstützen.",
+          "ursachen_ids": [7102],
+          "zitat": "Das Netz der berufsbildenden Schulen wird gesichert. Berufliche Bildung ist gleichwertig mit akademischer Bildung. Ausbildungsgänge werden gesichert, Mobilität unterstützt",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14932,
+          "instrument": 14833,
+          "beschreibung": "Sozialen Wohnungsbau für Auszubildende (junges Wohnen) stärken; Investitionen in Wohnheimplätze haben Priorität.",
+          "ursachen_ids": [7102],
+          "zitat": "Der soziale Wohnungsbau wird gestärkt, insbesondere für altersgerechte und barrierefreie Wohnungen, Wohnraum für Familien in Oberzentren sowie junges Wohnen für Studierende und Auszubildende. Investitionen in Wohnheimplätze haben Priorität.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=43",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14933,
+          "instrument": 14835,
+          "beschreibung": "Vergünstigung des Deutschlandtickets, damit Ausbildungsplätze besser erreichbar sind.",
+          "ursachen_ids": [7102],
+          "zitat": "Mobilität ist Voraussetzung für Ausbildung. Eine Vergünstigung des Deutschlandtickets verbessert die Erreichbarkeit von Ausbildungsplätzen.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14934,
+          "instrument": 14843,
+          "beschreibung": "Einstiegsqualifizierung und assistierte Ausbildung für Jugendliche ohne Schulabschluss unterstützen und begleiten.",
+          "ursachen_ids": [7104],
+          "zitat": "Auch Jugendliche ohne Schulabschluss und mit gebrochenen Bildungsbiografien sollen eine Chance auf Ausbildung erhalten. Einstiegsqualifizierung und Assistierte Ausbildung unterstützen und begleiten diesen Weg.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14935,
+          "instrument": 14842,
+          "beschreibung": "Zugang ohne Abschluss in Ausbildung verbessern und praxisorientierte Alternativen zum berufsvorbereitenden Jahr ausbauen.",
+          "ursachen_ids": [7104],
+          "zitat": "Der Zugang von Schulabbrecherinnen und Schulabbrechern ohne Abschluss in Ausbildung wird verbessert. Praxisorientierte Alternativen zum berufsvorbereitenden Jahr werden ausgebaut.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14936,
+          "instrument": 14840,
+          "beschreibung": "Kooperationsklassen ausbauen und den Ersten Schulabschluss an Förderschulen ermöglichen.",
+          "ursachen_ids": [7104],
+          "zitat": "Für die Förderschulen wollen wir die Kooperationsklassen für das Erreichen des Ersten Schulabschlusses wie auch den Erwerb des Ersten Schulabschlusses an der Förderschule ausbauen.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=19",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14937,
+          "instrument": 14849,
+          "beschreibung": "Landesprogramm BRAFO zur Berufsorientierung fortführen, weiterentwickeln und auf alle weiterführenden Schulen ausweiten.",
+          "ursachen_ids": [7105],
+          "zitat": "Das Landesprogramm BRAFO wird fortgeführt, weiterentwickelt und auf alle weiterführenden Schulen ausgeweitet, einschließlich der Gymnasien.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14938,
+          "instrument": 14856,
+          "beschreibung": "Jugendberufsagenturen als zentrale Beratungsstellen fördern und weiterentwickeln.",
+          "ursachen_ids": [7105],
+          "zitat": "Jugendberufsagenturen haben sich als zentrale Anlaufstellen bewährt. Ihre Förderung und Weiterentwicklung sichern Beratung, Ausbildung und Unterstützung aus einer Hand.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14939,
+          "instrument": 14853,
+          "beschreibung": "Praktikumsprämie auf alle Berufe, insbesondere Sozial-, Gesundheits- und Pflegeberufe, ausweiten.",
+          "ursachen_ids": [7105],
+          "zitat": "Durch Praktika erhalten junge Menschen Einblicke in die Berufswelt. Wir setzen uns dafür ein, die Praktikumsprämie auf alle Berufe, insbesondere in den Sozial-, Gesundheits- und Pflegeberufen auszuweiten.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14940,
+          "instrument": 14854,
+          "beschreibung": "Geschlechtersensible Berufsorientierung mit gezielter Förderung und Kampagnen stärken, um mehr Frauen für MINT und Handwerk zu gewinnen.",
+          "ursachen_ids": [7105],
+          "zitat": "Geschlechtersensible Berufsorientierung soll mehr Frauen für MINT-Berufe und das Handwerk gewinnen. Gezielte Förderung und Kampagnen unterstützen diesen Weg.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [7101, 7102, 7103, 7104, 7105, 7106],
+      "massnahmen": [
+        {
+          "id": 14941,
+          "instrument": 14860,
+          "beschreibung": "Ausbildungsgarantie inklusiv weiterentwickeln.",
+          "ursachen_ids": [7101],
+          "zitat": "Wir werden […] die Ausbildungsgarantie inklusiv weiterentwickeln.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14942,
+          "instrument": 14859,
+          "beschreibung": "Solidarische Ausbildungsumlage: finanzieller Ausgleich, um die Ausbildungsbereitschaft kleiner und mittlerer Betriebe zu fördern.",
+          "ursachen_ids": [7101],
+          "zitat": "Mit einer solidarischen Ausbildungsumlage sorgen wir dabei für einen finanziellen Ausgleich, um die Ausbildungsbereitschaft kleiner und mittlerer Betriebe zu fördern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14943,
+          "beschreibung": "Förderung der überbetrieblichen Lehrlingsunterweisung für das Handwerk weiter erhöhen.",
+          "ursachen_ids": [7101],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Förderung senkt die Kosten kleiner Handwerksbetriebe für überbetriebliche Kurse. Dagegen: Ob Betriebe deshalb mehr ausbilden, ist kaum untersucht; Mitnahmeeffekte sind möglich.",
+          "zitat": "Zur Unterstützung des Handwerks erhöhen wir die Förderung der überbetrieblichen Lehrlingsunterweisung weiter.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14944,
+          "beschreibung": "Ausbildungsverbünde stärken, um die Zahl passender Ausbildungsstellen zu erhöhen.",
+          "ursachen_ids": [7101],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Im Verbund können auch Betriebe ausbilden, die es allein nicht könnten. Dagegen: Abstimmung kostet Aufwand; wie viele zusätzliche Plätze entstehen, ist kaum untersucht.",
+          "zitat": "Außerdem stärken wir Ausbildungsverbünde, um die Anzahl passender Stellen für Auszubildende und Betriebe zu erhöhen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14945,
+          "instrument": 14834,
+          "beschreibung": "Auszubildendenwerke nach dem Vorbild der Studierendenwerke fördern, mit Auszubildendenwohnheimen im Fokus.",
+          "ursachen_ids": [7102],
+          "zitat": "Wir fördern Auszubildendenwerke nach dem Vorbild der Studierendenwerke. Im Fokus stehen Auszubildendenwohnheime, Betreuung ausländischer Auszubildender, psychologische, soziale und rechtliche Beratung sowie kulturelle Angebote.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14946,
+          "beschreibung": "Lösung für ein Azubi-Deutschland-Ticket finden und den ÖPNV für Auszubildende attraktiver machen.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein günstiges Ticket senkt die Fahrtkosten. Dagegen: Nach einer Studie zum Deutschlandticket pendelten Azubis trotz niedrigerer Preise nicht weiter; Länder und Verkehrsverbünde müssen mitmachen.",
+          "zitat": "Wir wollen für Menschen in Ausbildung auch den Führerscheinerwerb fördern, eine Lösung für ein Azubi-Deutschland-Ticket finden und den öffentlichen Personennahverkehr (ÖPNV) für Auszubildende attraktiver machen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "beleg_studie_url": "https://ideas.repec.org/p/iso/educat/0246.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14947,
+          "beschreibung": "Führerscheinerwerb für Menschen in Ausbildung fördern.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein Führerschein macht Betriebe ohne guten Nahverkehr erreichbar. Dagegen: Minderjährige und Azubis ohne Auto profitieren wenig; Umfang, Finanzierung und Wirkung sind offen.",
+          "zitat": "Wir wollen für Menschen in Ausbildung auch den Führerscheinerwerb fördern",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14948,
+          "beschreibung": "Der Meisterbrief soll kostenlos werden.",
+          "ursachen_ids": [7103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ohne Kosten wird der Aufstieg nach der Lehre attraktiver. Dagegen: Bei Meisterprämien fand eine Studie keinen sicheren Effekt auf die Zahl der Prüfungen; die Berufswahl wird nur indirekt berührt.",
+          "zitat": "Der Meisterbrief soll kostenlos werden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=26",
+          "beleg_studie_url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2021/heft/5/beitrag/handwerk-wirksamkeit-von-meisterpraemien.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14949,
+          "instrument": 14862,
+          "beschreibung": "Aufstiegs-BAföG reformieren, auch Teilzeit beim Unterhaltszuschuss für Berufstätige mit Meisterziel.",
+          "ursachen_ids": [7103],
+          "zitat": "Für Berufstätige, die beispielsweise einen Meister machen wollen, reformieren wir das Aufstiegs-BAföG und ermöglichen den Bezug des Unterhaltszuschusses auch in Teilzeit.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14950,
+          "instrument": 14863,
+          "beschreibung": "Deutschen Qualifikationsrahmen gesetzlich verankern; berufliche Ausbildung und Studium gleichwertig.",
+          "ursachen_ids": [7103],
+          "zitat": "Daher werden wir den Deutschen Qualifikationsrahmen gesetzlich verankern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14951,
+          "instrument": 14864,
+          "beschreibung": "Im Fachkräftepaket für schulgeldfreie, vergütete Ausbildungen in Kita- und Sozialberufen eintreten.",
+          "ursachen_ids": [7103],
+          "zitat": "Wir setzen ein Maßnahmenpaket zur Fachkräftesicherung um. Darin machen wir uns für schulgeldfreie, vergütete Ausbildungen, einen attraktiven Arbeitsplatz, berufsbegleitende Anerkennungsverfahren, schnellere Anerkennung ausländischer Abschlüsse und flexiblere Weiterbildungen und Umschulungen stark.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=75",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14952,
+          "beschreibung": "Assistierte Ausbildung verbessern, damit allen jungen Menschen eine Ausbildung möglich ist.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Begleitung im Betrieb hilft Jugendlichen mit schwachem Abschluss, betriebsnahe Hilfen wirken laut NEPS-Auswertung. Dagegen: Für den Ausbau ähnlicher Begleitung fand das IAB keine Wirkung.",
+          "zitat": "Wir werden […] das Instrument der Assistierten Ausbildung verbessern, um wirklich allen jungen Menschen eine Ausbildung zu ermöglichen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "beleg_studie_url": "https://www.bpb.de/themen/bildung/dossier-bildung/303513/besser-als-ihr-ruf-uebergangsmassnahmen-erhoehen-ausbildungschancen-bei-leistungsschwachen-jugendlichen",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14953,
+          "instrument": 14850,
+          "beschreibung": "Berufsorientierung verbessern und dort informieren, wo junge Menschen sind, insbesondere an Schulen.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir verbessern die Berufsorientierung für junge Menschen und informieren dort, wo junge Menschen sind, insbesondere an Schulen.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14954,
+          "instrument": 14857,
+          "beschreibung": "Jugendberufsagenturen flächendeckend einrichten und stärken als zentrale Anlaufstelle.",
+          "ursachen_ids": [7105],
+          "zitat": "Durch eine flächendeckende Einrichtung und Stärkung von Jugendberufsagenturen bieten wir eine zentrale Anlaufstelle für Berufsorientierung, Ausbildungsplatzsuche und Begleitung während der Ausbildung.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=79",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14955,
+          "beschreibung": "Maßnahmen der Ausbildungsbegleitung für junge Menschen aus der Jugendhilfe fördern.",
+          "ursachen_ids": [7106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Begleitung kann helfen, die Ausbildung bei Problemen durchzuhalten. Dagegen: Sie erreicht nur eine kleine Gruppe und ändert nichts an Mängeln im Betrieb; die Wirkung ist kaum untersucht.",
+          "zitat": "Junge Menschen, die die Jugendhilfe verlassen, wollen wir im Übergang ins Erwachsenenleben besser unterstützen und Maßnahmen der Ausbildungsbegleitung fördern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=86",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14956,
+          "instrument": 14866,
+          "beschreibung": "Ausbildungsbedingungen in der Pflege verbessern; Pflegeassistenzausbildung bundesweit einheitlich regeln.",
+          "ursachen_ids": [7106],
+          "zitat": "Wir wollen die Ausbildungsbedingungen verbessern und die Pflegeassistenzausbildung bundesweit einheitlich regeln.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=92",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14957,
+          "beschreibung": "Nationale Strategie gegen Schulabbrüche mit präventiven und begleitenden Maßnahmen.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Wer einen Abschluss schafft, hat deutlich bessere Ausbildungschancen. Dagegen: Die Strategie nennt keine konkreten Mittel, zuständig sind die Länder; ihre Wirkung ist kaum untersucht.",
+          "zitat": "Mit einer Nationalen Strategie wollen wir Schulabbrüche durch präventive und begleitende Maßnahmen verhindern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=78",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14958,
+          "instrument": 14865,
+          "beschreibung": "Mitbestimmung stärken, auch der Jugend- und Ausbildungsvertretungen im Betrieb.",
+          "ursachen_ids": [7106],
+          "zitat": "Daher wollen wir die betriebliche Mitbestimmung – also Betriebsräte, […] Personalräte, Schwerbehinderten-, Jugend- und Ausbildungsvertretungen – stärken, indem wir die Mitbestimmungsrechte in Sachen Klima- und Umweltschutz, Qualifizierungsmaßnahmen, Personalentwicklung sowie Gleichstellung im Betrieb erweitern.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=67",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14959,
+          "instrument": 14854,
+          "beschreibung": "Klischeefreie Berufsorientierung wird verbindlicher Standard in allen Schulformen.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir verankern klischeefreie Berufsorientierung als verbindlichen Standard in allen Schulformen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=196",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14960,
+          "instrument": 14848,
+          "beschreibung": "Schülerinnen und Schüler der Klassen 8 bis 10 sollen mindestens fünf Betriebe in Praktika und Praxistagen kennenlernen.",
+          "ursachen_ids": [7105],
+          "zitat": "Damit Jugendliche frühzeitig ausreichend Einblicke in verschiedene Branchen und Berufe erhalten, sollen alle Schüler*innen in der 8. bis 10. Klasse mindestens fünf Betriebe in Form von Praktika und Praxistagen kennenlernen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=196",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14961,
+          "instrument": 14856,
+          "beschreibung": "Jugendberufsagenturen in den Bezirken werden zu One-Stop-Shops weiterentwickelt und ausreichend ausgestattet.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir entwickeln die Jugendberufsagenturen in den Bezirken zu echten „One-Stop-Shops“ weiter. Sie erhalten ausreichende Ressourcen und Handlungsmöglichkeiten.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=196",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14962,
+          "instrument": 14858,
+          "beschreibung": "Niedrigschwellige Beratungsangebote sollen ausgebaut werden, damit Schülerinnen und Schüler die Berufswelt kennenlernen.",
+          "ursachen_ids": [7105],
+          "zitat": "Auch niedrigschwellige Beratungsangebote wollen wir ausbauen, um Schüler*innen vielfältige Einblicke in die Berufswelt zu ermöglichen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=196",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14963,
+          "instrument": 14855,
+          "beschreibung": "Lehrkräfte sollen systematisch zu Berufsbildung und Arbeitsmarkt fortgebildet werden.",
+          "ursachen_ids": [7105],
+          "zitat": "Lehrkräfte werden systematisch zu Durchlässigkeit, Berufsbildung und Arbeitsmarkt fortgebildet.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=196",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14964,
+          "instrument": 14842,
+          "beschreibung": "Wer nach zehn Schuljahren ohne Abschluss oder ohne Ausbildungsplatz bleibt, wird in einem Perspektivenjahr gefördert.",
+          "ursachen_ids": [7104],
+          "zitat": "Wer nach zehn Schuljahren keinen Abschluss hat oder trotz Abschluss keinen Ausbildungsplatz, wird in einem Perspektivenjahr gefördert.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=188",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14965,
+          "instrument": 14843,
+          "beschreibung": "Mehr Plätze für assistierte Ausbildung und Ausbildung in Teilzeit sowie umfassende Beratung sind nötig.",
+          "ursachen_ids": [7104],
+          "zitat": "Um mehr Menschen eine Ausbildung zu ermöglichen, braucht es umfassende Beratungsangebote, ausreichend Plätze für „assistierte Ausbildung“, Angebote von Ausbildung in Teilzeit […]",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=107",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14966,
+          "beschreibung": "Schulische und außerbetriebliche Ausbildungsangebote werden dort ausgebaut, wo betriebliche Ausbildungsplätze fehlen.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Öffentliche Plätze füllen Lücken dort, wo Betriebe fehlen; Österreich nutzt dieses Modell. Dagegen: Es ist teuer, strittig sind Verdrängung betrieblicher Plätze und Qualität.",
+          "zitat": "Schulische und außerbetriebliche Ausbildungsangebote bauen wir gezielt aus, insbesondere dort, wo betriebliche Ausbildungsplätze fehlen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=197",
+          "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/publikationen/publikation/did/volkswirtschaftliche-effekte-einer-ausbildungsgarantie-all",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14967,
+          "instrument": 14833,
+          "beschreibung": "Ein Azubiwerk soll günstige Wohnheime für Auszubildende betreiben.",
+          "ursachen_ids": [7102],
+          "zitat": "Zur Steigerung der Attraktivität von Ausbildungen gehört auch die Einrichtung eines Azubiwerks, das günstige Wohnheime betreibt und Beratung gewährleistet.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=197",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14968,
+          "instrument": 14835,
+          "beschreibung": "Ein Azubiticket nach dem Vorbild des Semestertickets wird angestrebt.",
+          "ursachen_ids": [7102],
+          "zitat": "Außerdem setzen wir uns für ein »Azubiticket« nach dem Vorbild des Semestertickets ein.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=82",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14969,
+          "instrument": 14836,
+          "beschreibung": "Kostenfreies Ticket für alle unter 27, damit Mobilität im Alltag, in der Ausbildung und in der Freizeit bezahlbar ist.",
+          "ursachen_ids": [7102],
+          "zitat": "Für ein Mecklenburg-Vorpommern, in dem alle günstig und zuverlässig von Ahlbeck bis Zarrentin kommen, fordern wir: […] sowie ein kostenfreies Ticket für alle unter 27, damit Mobilität für alle bezahlbar ist, im Alltag, in der Ausbildung und in der Freizeit.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14970,
+          "instrument": 14833,
+          "beschreibung": "Mehr bezahlbarer Wohnraum für Azubis.",
+          "ursachen_ids": [7102],
+          "zitat": "Gleichzeitig schaffen wir mehr bezahlbaren Wohnraum für Azubis und stärken gezielt Ausbildungen in Berufen, die dringend gebraucht werden.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14971,
+          "instrument": 14851,
+          "beschreibung": "Patenschaften zwischen Schulen und Betrieben für eine frühe Berufsorientierung.",
+          "ursachen_ids": [7105],
+          "zitat": "Damit wir Fachkräfte in MV halten, braucht es: […] Patenschaften zwischen Schulen und Betrieben zur frühzeitigen Berufsorientierung.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14972,
+          "instrument": 14847,
+          "beschreibung": "Teilzeit- und berufsbegleitende Ausbildungswege in den Pflegeberufen stärken, durchlässig von der Assistenz bis zum Studium.",
+          "ursachen_ids": [7104],
+          "zitat": "Für gute Arbeitsbedingungen werden wir: […] Teilzeit- und berufsbegleitende Ausbildungswege stärken und eine echte Durchlässigkeit von der Assistenz bis zur akademischen Ausbildung schaffen.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=58",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14973,
+          "instrument": 14833,
+          "beschreibung": "Wohnheime für Auszubildende in der Fläche bauen; bestehende und künftige Studierendenwohnheime auch für Auszubildende öffnen.",
+          "ursachen_ids": [7102],
+          "zitat": "Um die Ausbildung in der Fläche attraktiver zu machen, unterstützen wir den Bau von Wohnheimen für Auszubildende nach dem Vorbild klassischer Studierendenwohnheime. Bestehende und künftige Wohnheime für Studierende wollen wir perspektivisch sowohl für Studierende als auch für Auszubildende öffnen.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=65",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14974,
+          "instrument": 14835,
+          "beschreibung": "Vergünstigtes Deutschlandticket für Auszubildende.",
+          "ursachen_ids": [7102],
+          "zitat": "Zudem setzen wir uns für vergünstigte Deutschlandtickets für Auszubildende, Freiwilligendienstleistende und Menschen mit geringen Einkommen ein.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14975,
+          "instrument": 14837,
+          "beschreibung": "Berufsschulstandorte im ganzen Land erhalten; in jedem Landkreis mindestens eine Berufsschule.",
+          "ursachen_ids": [7102],
+          "zitat": "Gleichzeitig sichern wir den Erhalt der Berufsschulstandorte im ganzen Land und garantieren, dass in jedem Landkreis mindestens eine Schule bestehen bleibt.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=65",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14976,
+          "instrument": 14837,
+          "beschreibung": "Modell entwickeln, damit Berufsschulunterricht möglichst nah am Ausbildungsbetrieb stattfindet.",
+          "ursachen_ids": [7102],
+          "zitat": "Wir wollen als Land gemeinsam mit den Berufsvertretungen ein Modell entwickeln, das im Berufsschulanteil einer jeden Ausbildung im Land so viel Unterricht wie möglich in der Nähe zum Ausbildungsbetrieb absichert.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=65",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14977,
+          "instrument": 14849,
+          "beschreibung": "Berufsorientierung an allen weiterführenden Schulen verbindlich anbieten.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir fordern, dass an allen weiterführenden Schulen, unabhängig von der Schulform, verbindlich sowohl eine Berufs- als auch Studienorientierung angeboten wird, um Schüler*innen frühzeitig auf ihre künftige Berufs- und Bildungswelt vorzubereiten.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=59",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14978,
+          "instrument": 14848,
+          "beschreibung": "Praxisnahe Angebote wie Praktika oder Werkstatttage in überbetrieblichen Ausbildungsverbünden ausweiten.",
+          "ursachen_ids": [7105],
+          "zitat": "Überbetriebliche Ausbildungsverbünde, insbesondere in Klimaberufen, sollen gezielt unterstützt werden, um Fachkräfte für zukunftsträchtige Berufe auszubilden. Hierfür sollen praxisnahe Angebote wie Praktika oder Werkstatttage ausgeweitet werden.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=66",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14979,
+          "instrument": 14856,
+          "beschreibung": "Jugendberufsagenturen im ganzen Land erhalten und ausbauen, um Übergänge von der Schule in Ausbildung zu begleiten.",
+          "ursachen_ids": [7105],
+          "zitat": "Der Erhalt und Ausbau rechtskreisübergreifender Jugendberufsagenturen im ganzen Land ist uns ein zentrales Anliegen, um Übergänge von Schule in Ausbildung und Arbeit zuverlässig zu begleiten.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=65",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14980,
+          "instrument": 14842,
+          "beschreibung": "Besonders benachteiligte Jugendliche durch stärkere sozialpädagogische Begleitung unterstützen.",
+          "ursachen_ids": [7104],
+          "zitat": "Besonders benachteiligte Jugendliche sollen durch stärkere sozialpädagogische Begleitung unterstützt werden, damit sie motiviert bleiben und erfolgreich ins Berufsleben starten […] können.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=65",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14981,
+          "instrument": 14841,
+          "beschreibung": "Grundbildung ausweiten und den zweiten Bildungsweg ausbauen, damit Erwachsene Schulabschlüsse nachholen können.",
+          "ursachen_ids": [7104],
+          "zitat": "Wir weiten Alphabetisierungs- und Grundbildungsprogramme aus, beispielsweise an Volkshochschulen in Kooperation mit Betrieben. Zudem bauen wir den zweiten Bildungsweg aus, etwa durch Abendschulen oder Online-Lernangebote, damit Erwachsene in jedem Alter und besonders in ländlichen Räumen Schulabschlüsse nachholen können.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=66",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [7101, 7102, 7103, 7104, 7105, 7106],
+      "massnahmen": [
+        {
+          "id": 14982,
+          "instrument": 14857,
+          "beschreibung": "Angebote zur Berufsorientierung, Azubi-Botschafter und Jugendberufsagenturen stärken.",
+          "ursachen_ids": [7105],
+          "zitat": "Die Angebote zur Berufsorientierung, wie z. B. Azubi-Botschafter, Frauen in MINT-Berufen, und Jugendberufsagenturen wollen wir stärken.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14983,
+          "beschreibung": "Ein berufliches Orientierungsjahr nach dem Vorbild des Freiwilligen Sozialen Jahres schaffen.",
+          "ursachen_ids": [7105],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein Jahr mit Einblicken in Berufe hilft Unentschlossenen bei der Wahl. Dagegen: Es erreicht nur Freiwillige und verschiebt den Ausbildungsstart; Finanzierung und Wirkung sind offen.",
+          "zitat": "Zudem wollen wir analog zum Freiwilligen Sozialen Jahr (FSJ) ein berufliches Orientierungsjahr schaffen",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=9",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14984,
+          "beschreibung": "Exzellenzinitiative Berufliche Bildung weiterentwickeln, um mehr junge Menschen für die berufliche Bildung zu gewinnen.",
+          "ursachen_ids": [7103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Die Förderung innovativer Projekte kann die berufliche Bildung aufwerten. Dagegen: Sie zielt kaum auf Berufe mit vielen unbesetzten Plätzen; die Wirkung auf die Berufswahl ist kaum untersucht.",
+          "zitat": "Wir Freie Demokraten wollen mehr junge Menschen für die berufliche Bildung gewinnen. Dazu wollen wir die Exzellenzinitiative Berufliche Bildung weiterentwickeln.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=9",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14985,
+          "beschreibung": "Anerkennung beruflicher Ausbildungen und praktischer Erfahrungen im öffentlichen Dienst verbessern.",
+          "ursachen_ids": [7103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bessere Aufstiege ohne Studium werten berufliche Abschlüsse auf. Dagegen: Es betrifft nur den öffentlichen Dienst und macht unbeliebte Berufe kaum attraktiver; die Wirkung ist kaum untersucht.",
+          "zitat": "Im öffentlichen Dienst soll die Anerkennung beruflicher Ausbildungen und praktischer Erfahrungen verbessert werden.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=9",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14986,
+          "instrument": 14862,
+          "beschreibung": "Das Aufstiegs-BAföG ausbauen und die Förderung einer zweiten Fortbildung auf derselben Stufe ermöglichen.",
+          "ursachen_ids": [7103],
+          "zitat": "Das Aufstiegs-BAföG bauen wir zielgerichtet aus und ermöglichen die Förderung einer zweiten Fortbildung auf derselben Stufe.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14987,
+          "instrument": 14861,
+          "beschreibung": "Ausbildung von Erzieherinnen und Erziehern schulgeldfrei stellen und die Ausbildungskapazitäten der Länder erhöhen.",
+          "ursachen_ids": [7101],
+          "zitat": "Indem wir die Erzieheraus- und Weiterbildung generell schulgeldfrei stellen und angemessen vergüten sowie die Ausbildungskapazitäten der Länder erhöhen, ermöglichen wir mehr Menschen den Zugang zur Ausbildung.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=8",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14988,
+          "beschreibung": "Ausbildung von Erzieherinnen und Erziehern modularisieren, um die Ausbildungsqualität bundesweit anzuheben.",
+          "ursachen_ids": [7106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Einheitliche Module können die Qualität vergleichbarer machen. Dagegen: Es betrifft nur ein Berufsfeld, zuständig sind die Länder; die Wirkung auf Abbrüche ist kaum untersucht.",
+          "zitat": "Wir modularisieren die Ausbildung, um die Ausbildungsqualität bundesweit auf ein hohes einheitliches Niveau anzuheben.",
+          "beleg_programm_url": "https://www.fdp.de/sites/default/files/2024-12/fdp-wahlprogramm_2025.pdf#page=8",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14989,
+          "instrument": 14833,
+          "beschreibung": "Mehr Ausbildungswohnheime bereitstellen, damit Auszubildende günstigen Wohnraum finden",
+          "ursachen_ids": [7102],
+          "zitat": "Wir möchten mehr Ausbildungswohnheime in Berlin bereitstellen, damit Auszubildende günstigen Wohnraum finden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=13",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14990,
+          "beschreibung": "Schulpflicht für junge geflüchtete Menschen ohne Berufsausbildung; fehlende Schulbildung soll nachgeholt werden",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein nachgeholter Schulabschluss verbessert die Ausbildungschancen deutlich. Dagegen: Ob eine Pflicht bis 25 ebenso wirkt, ist offen; es braucht viele Plätze und Lehrkräfte.",
+          "zitat": "Wir setzen uns für eine Schulpflicht für junge geflüchtete Menschen unter 25 Jahren ohne Berufsausbildung ein, um ihre dauerhafte Integration in unseren Arbeitsmarkt zu ermöglichen. Fehlt die für eine Berufsausbildung notwendige Schulbildung, muss sie nachgeholt werden.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=97",
+          "beleg_studie_url": "https://www.bpb.de/themen/bildung/dossier-bildung/303513/besser-als-ihr-ruf-uebergangsmassnahmen-erhoehen-ausbildungschancen-bei-leistungsschwachen-jugendlichen",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14991,
+          "beschreibung": "Mehr Deutschkurse an Berufsschulen, damit Deutsch während einer Ausbildung gelernt werden kann",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Deutschkurse in der Berufsschule helfen, Unterricht und Prüfung zu schaffen. Dagegen: Es braucht mehr Lehrkräfte; die Wirkung auf den Ausbildungserfolg ist kaum untersucht.",
+          "zitat": "Es muss einfacher werden, im Rahmen einer (dualen) Ausbildung die deutsche Sprache durch gezielte Förderung zu erlernen. Hierfür benötigen wir mehr Deutschkurse an den Berufsschulen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=98",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14992,
+          "beschreibung": "Berliner Bündnis für die Ausbildung, damit mehr junge Menschen die Voraussetzungen für eine Ausbildung erfüllen",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein Bündnis kann Hilfen für Jugendliche mit schlechten Startchancen abstimmen. Dagegen: Es nennt keine konkreten Angebote; die Wirkung solcher Bündnisse ist kaum untersucht.",
+          "zitat": "Wir wollen mehr junge Menschen zur Ausbildungsreife begleiten. Deshalb setzen wir uns für ein Berliner Bündnis für die Ausbildung ein, damit möglichst viele junge Menschen die Voraussetzungen erfüllen, eine Ausbildung beginnen und abschließen und selbstbestimmt ihren Lebensweg starten können.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=12",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14993,
+          "instrument": 14858,
+          "beschreibung": "Berufsberatung in der Schule ausbauen, individuell und bedarfsgerecht",
+          "ursachen_ids": [7105],
+          "zitat": "Wir setzen uns für mehr regelmäßige Beratungsangebote, insbesondere individuell bedarfsgerechte Berufsberatung, in der Schule ein.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14994,
+          "instrument": 14848,
+          "beschreibung": "Unterrichtsbegleitende Praktika weiter ausbauen",
+          "ursachen_ids": [7105],
+          "zitat": "Zudem wollen wir unterrichtsbegleitende Praktika weiter ausbauen.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=10",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14995,
+          "instrument": 14849,
+          "beschreibung": "Berufsorientierungsprogramme an allgemeinbildenden Schulen evaluieren und dort ausbauen, wo sie sinnvoll sind",
+          "ursachen_ids": [7105],
+          "zitat": "Wir möchten die vielen unterschiedlichen Berufsorientierungsprogramme an den allgemeinbildenden Schulen daraufhin evaluieren lassen, inwieweit sie zielführend sind, und sie dort ausbauen, wo sie sinnvoll sind.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=16",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14996,
+          "beschreibung": "Berufsorientierung an allgemeinbildenden Schulen durch Vorbilder oder Patinnen und Paten stärken",
+          "ursachen_ids": [7105],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Persönliches Mentoring verbessert laut Studie den Übergang benachteiligter Jugendlicher in den Beruf stark. Dagegen: Ob Vorbilder ohne enge Begleitung ähnlich wirken, ist nicht belegt.",
+          "zitat": "Die Berufsorientierung an allgemeinbildenden Schulen möchten wir deshalb durch „Role Models“ (Vorbilder) oder Patinnen und Paten stärken.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=16",
+          "beleg_studie_url": "https://www.iwh-halle.de/en/publications/detail/mentoring-improves-the-school-to-work-transition-of-disadvantaged-adolescents",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14997,
+          "instrument": 14852,
+          "beschreibung": "Ausbildungsbotschafter besuchen flächendeckend Schulen im Rahmen der Berufsorientierung",
+          "ursachen_ids": [7105],
+          "zitat": "Wir setzen vor allem auf „Ausbildungsbotschafter\"innen und -botschafter, die im Rahmen der Berufsorientierung flächendeckend Schulen besuchen, um ein positives Bild der MINT-Berufe zu vermitteln.",
+          "beleg_programm_url": "https://www.fdp-berlin.de/sites/default/files/2026-07/Wahlprogramm_FDP%20Berlin_Abgeordnetenhauswahl%202026_FINAL.pdf#page=81",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 14998,
+          "instrument": 14851,
+          "beschreibung": "Berufliche Ausbildung soll in der schulischen Berufsorientierung eine zentrale Rolle spielen, mit besseren Netzwerken aus Betrieben, Kammern und Schulen.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir Freie Demokraten werden: sicherstellen, dass die berufliche Ausbildung schon bei der Berufsorientierung in den Schulen eine zentrale Rolle spielt. Dafür braucht es bessere Netzwerke aus Unternehmen, Kammern, Verbänden, Arbeitsagenturen und Schulen.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=109",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 14999,
+          "instrument": 14852,
+          "beschreibung": "Individuelle Beratung, Ausbildungsbotschafter und Karrieremessen sollen junge Menschen über die betriebliche Ausbildung informieren.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir Freie Demokraten werden: […] umsetzen, dass durch individuelle Beratung, Ausbildungsbotschafter und Karrieremessen junge Menschen gezielt über die Chancen einer betrieblichen Ausbildung aufgeklärt werden.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=109",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15000,
+          "instrument": 14849,
+          "beschreibung": "Berufsorientierung verbessern und stärker über Handwerksberufe informieren, mit Schnupperjahr und Informationstag.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir Freie Demokraten werden: […] die Berufsorientierung verbessern und stärker über Handwerksberufe informieren. Dazu fördern wir Aktivitäten wie ein Handwerksschnupperjahr und einen Informationstag zur Ausbildung im Handwerk (Craftmen‘s Day).",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=16",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15001,
+          "instrument": 14849,
+          "beschreibung": "Das Schulfach Arbeit/Wirtschaft/Technik mit Beruflicher Orientierung in der Orientierungsstufe weiter stärken.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir Freie Demokraten werden: […] das Fach Arbeit/Wirtschaft/Technik/Berufliche Orientierung inklusive praktischem Werkunterricht in der Orientierungsstufe weiter stärken.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=85",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15002,
+          "beschreibung": "Schülerdatennorm umsetzen, damit die Berufsberatung junge Menschen früh und gezielt erreicht.",
+          "ursachen_ids": [7105],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Die Beratung erreicht auch Jugendliche, die sich nicht selbst melden; Beratung erhöht laut Studie die Bewerbungen. Dagegen: Die Wirkung der Datenweitergabe selbst ist kaum untersucht.",
+          "zitat": "Wir Freie Demokraten werden: […] den Vorbildern von Hamburg, Bremen und Nordrhein-Westfalen folgen und die Umsetzung der Schülerdatennorm (§ 31a SGB III) realisieren, um eine proaktive und gezielte Berufsberatung zu ermöglichen",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=112",
+          "beleg_studie_url": "https://ideas.repec.org/p/zbw/zewdip/19009.html",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15003,
+          "instrument": 14835,
+          "beschreibung": "Kostengünstige Azubi-Tickets für den ÖPNV weiter fördern.",
+          "ursachen_ids": [7102],
+          "zitat": "Wir Freie Demokraten werden: […] kostengünstige Azubi-Tickets zur ÖPNV-Nutzung weiter fördern.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=109",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15004,
+          "beschreibung": "Mehr Azubiwohnungen durch weniger Bürokratie und schnellere Genehmigungen ermöglichen, statt neue Förderprogramme aufzulegen.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Schnellere Genehmigungen können Wohnungsbau erleichtern. Dagegen: Ohne Förderung ist günstiger Wohnraum für Azubis kaum gesichert; die Wirkung auf Azubiwohnungen ist kaum untersucht.",
+          "zitat": "Wir Freie Demokraten werden: […] für mehr Mitarbeiter- und Azubiwohnungen auf weniger Bürokratie, schnellere Genehmigungen und flexiblere baurechtliche Rahmenbedingungen setzen, statt auf neue Förderprogramme.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=16",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15005,
+          "beschreibung": "Den Einstieg in Ausbildung für benachteiligte Jugendliche erleichtern: Zuständigkeiten bündeln, Verfahren beschleunigen, Unterstützung nutzbar machen.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Klare Zuständigkeiten erleichtern den Zugang zu vorhandenen Hilfen. Dagegen: Es entstehen keine neuen Angebote, die Anforderungen der Betriebe bleiben; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir Freie Demokraten werden: […] den Einstieg in Ausbildung für benachteiligte Jugendliche und rechtmäßig im Land bleibende junge Menschen mit Migrationsgeschichte erleichtern, indem Zuständigkeiten gebündelt, Verfahren beschleunigt und bereits bestehende Unterstützungsinstrumente unbürokratisch nutzbar gemacht werden.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=109",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15006,
+          "instrument": 14846,
+          "beschreibung": "Anreize für Betriebe, die jungen Menschen mit Förderbedarf oder Fluchtgeschichte einen Ausbildungsplatz anbieten.",
+          "ursachen_ids": [7104],
+          "zitat": "Wir Freie Demokraten werden: […] Anreize setzen, wenn Arbeitgeber jungen Menschen mit besonderem Förderbedarf und jugendlichen, geduldeten oder bleibeberechtigten Flüchtlingen einen Ausbildungsplatz anbieten.",
+          "beleg_programm_url": "https://www.fdp-mv.de/sites/default/files/2026-06/Landtagswahlprogramm_2026.pdf#page=109",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15007,
+          "instrument": 14848,
+          "beschreibung": "Ab Klasse 7 regelmäßige Unternehmensbesuche und Praktika an den weiterführenden Schulen",
+          "ursachen_ids": [7105],
+          "zitat": "Daher etablieren wir ab Klasse 7 regelmäßige Unternehmensbesuche und Praktika.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15008,
+          "instrument": 14853,
+          "beschreibung": "Fortführung der bewährten Praktikumsprämie",
+          "ursachen_ids": [7105],
+          "zitat": "Wir setzen uns für eine Fortführung der bewährten Praktikumsprämie ein.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15009,
+          "instrument": 14847,
+          "beschreibung": "Pflegeausbildung mit differenzierten Wegen und besserer Durchlässigkeit, Eignungsprüfungen zur Ausdifferenzierung",
+          "ursachen_ids": [7104],
+          "zitat": "Die Ausbildung reformieren wir: Sie muss praxisnah und durchlässig sein. […] Differenzierte Ausbildungswege und eine bessere Durchlässigkeit – etwa über eine „Y - Struktur“ – schaffen individuelle Entwicklungsmöglichkeiten. Ergänzend ermöglichen wir eine stärkere Ausdifferenzierung, beispielsweise durch Eignungsprüfungen oder Empfehlungen der Pflegeschulen, damit Talente gezielt gefördert werden können.",
+          "beleg_programm_url": "https://www.fdp-lsa.de/sites/default/files/2026-07/fdpwahlprogrammltw2026.pdf#page=64",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [7101, 7102, 7103, 7104, 7105, 7106],
+      "massnahmen": [
+        {
+          "id": 15010,
+          "instrument": 14850,
+          "beschreibung": "Frühere Berufsorientierung an Schulen; Leistungsprinzip stärken, damit mehr Schulabgänger ausbildungsfähig sind",
+          "ursachen_ids": [7105],
+          "zitat": "Stärkung von Handwerk und Gewerbe durch mehr ausbildungsfähige Schulabgänger, indem eine frühere Berufsorientierung in den Schulen praktiziert und das Leistungsprinzip an unseren Schulen wieder gestärkt wird.",
+          "beleg_programm_url": "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=21",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15011,
+          "instrument": 14833,
+          "beschreibung": "Azubi-Wohnheime nach dem Vorbild von Studentenwohnheimen schaffen.",
+          "ursachen_ids": [7102],
+          "zitat": "Nach dem Vorbild von Studentenwohnheimen werden wir Azubi-Wohnheime schaffen.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15012,
+          "instrument": 14844,
+          "beschreibung": "Förderung von Berufsabschlüssen und gezielte Umschulungen für Menschen, die schon hier leben.",
+          "ursachen_ids": [7104],
+          "zitat": "Deshalb setzen wir auf die Förderung von Berufsabschlüssen, gezielte Umschulungen und lebenslanges Lernen.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15013,
+          "instrument": 14849,
+          "beschreibung": "Berufsorientierung im Rahmenlehrplan Wirtschaft-Arbeit-Technik stärker verankern, mit praktischen Einblicken in Betriebe.",
+          "ursachen_ids": [7105],
+          "zitat": "Im Rahmenlehrplan Wirtschaft-Arbeit-Technik (WAT) werden wir die Berufsorientierung stärker abbilden. Die Berufsorientierung muss praxisnah erfolgen, d. h. durch praktische Einblicke in Betriebe.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15014,
+          "instrument": 14856,
+          "beschreibung": "Jugendberufsagenturen ausbauen.",
+          "ursachen_ids": [7105],
+          "zitat": "Um die Ausbildungsbereitschaft und die Ausbildungsfähigkeit zu verbessern, fordern wir […] den Ausbau der Jugendberufsagenturen und gezielte Förderprogramme für Ausbildungsbetriebe.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15015,
+          "instrument": 14848,
+          "beschreibung": "Berufspraktika ab der Sekundarstufe I systematisch in den Schulen verankern, als echter Einblick in Berufswelten.",
+          "ursachen_ids": [7105],
+          "zitat": "Praktika in Unternehmen, Werften, Forschungseinrichtungen und Handwerksbetrieben werden wir bereits ab der Sekundarstufe I systematisch verankern. Nicht als Pflichtveranstaltung, sondern als echten Einblick in reale Berufswelten.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15016,
+          "instrument": 14853,
+          "beschreibung": "An der Praktikumsprämie im Handwerk festhalten.",
+          "ursachen_ids": [7105],
+          "zitat": "Deshalb werden wir an der bewährten Praktikumsprämie im Handwerk festhalten […]",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=34",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15017,
+          "instrument": 14835,
+          "beschreibung": "Ein landesweites Azubi-Ticket und einen attraktiven Nahverkehr für Lehrlinge schaffen.",
+          "ursachen_ids": [7102],
+          "zitat": "Neben einem landesweiten Azubi-Ticket und einem attraktiven öffentlichen Nahverkehr für Lehrlinge ist die Berufsschuldichte in Mecklenburg-Vorpommern wieder zu erhöhen.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=34",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15018,
+          "instrument": 14837,
+          "beschreibung": "Mindestschülerzahlen für Berufsschulklassen deutlich senken, damit wieder mehr Berufsschulstandorte entstehen, vor allem im Osten.",
+          "ursachen_ids": [7102],
+          "zitat": "Berufliche Bildung muss wohnortnah erreichbar bleiben. Deshalb werden wir die Mindestschülerzahlen für Berufsschulklassen deutlich absenken, um die Anzahl der Berufsschulstandorte insbesondere im Osten des Landes wieder zu erhöhen.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=34",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15019,
+          "beschreibung": "Regionale Schulen so stärken, dass sie gezielt zur qualifizierten Berufsausbildung befähigen; die Berufsreife soll durch Rahmenpläne belastbar werden.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein verlässlicherer Abschluss kann das Vertrauen der Betriebe stärken. Dagegen: Neue Rahmenpläne allein verbessern Leistungen kaum; die Wirkung auf Ausbildungschancen ist kaum untersucht.",
+          "zitat": "Regionale Schulen sind so zu stärken, dass sie durch ihren Praxisbezug gezielt zur qualifizierten Berufsausbildung befähigen. Die dort zu vermittelnde Berufsreife muss durch entsprechende Rahmenpläne eine belastbare und nachhaltige Grundlage für die berufliche Zukunft im Handwerk und anderen Ausbildungsberufen werden.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=28",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15020,
+          "instrument": 14841,
+          "beschreibung": "Volkshochschulen, die nachzuholende Schulabschlüsse ermöglichen, landesseitig deutlich stärker fördern.",
+          "ursachen_ids": [7104],
+          "zitat": "Die gesicherte Perspektive der traditionsreichen Volkshochschulen ist für unsere Bildungslandschaft von besonderem Wert, da diese Einrichtungen u. a. nachzuholende Schulabschlüsse von der Berufsreife bis zur Mittleren Reife ermöglichen […] Die Landesförderung der Volkshochschulen gemäß Weiterbildungsförderungsgesetz werden wir demnach deutlich anheben.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=28",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15021,
+          "instrument": 14844,
+          "beschreibung": "Verzahnung von Schule, Berufsausbildung und Betrieb sowie Nachqualifizierungsangebote für Geringqualifizierte, damit Arbeitskräfte auf Engpassberufe vorbereitet werden.",
+          "ursachen_ids": [7104],
+          "zitat": "Eine engere Verzahnung von Schule, Berufsausbildung und Betrieb sowie gezielte Nachqualifizierungsangebote für Geringqualifizierte sollen dazu beitragen, vorhandene Arbeitskräfte passgenauer auf Berufe mit Engpässen vorzubereiten.",
+          "beleg_programm_url": "https://afd-vg.de/wp-content/uploads/2026/06/AfD-Regierungsprogramm-Mecklenburg-Vorpommern-2026.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15022,
+          "instrument": 14849,
+          "beschreibung": "Handwerkliche Bildung mit Werkstätten, Projekttagen und Kooperationen mit Handwerksbetrieben fester Bestandteil des Unterrichts machen; Berufsorientierung soll erlebbar sein.",
+          "ursachen_ids": [7105],
+          "zitat": "Wir setzen uns dafür ein, handwerkliche Bildung stärker in den Schulalltag zu integrieren – in Theorie und vor allem in der Praxis. […] Werkstätten, Projekttage, Bau- und Technikmodule sowie Kooperationen mit regionalen Handwerksbetrieben sollen fester Bestandteil schulischer Bildung werden.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=72",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15023,
+          "beschreibung": "Freiwilliges Handwerksjahr: Schulabsolventen lernen innerhalb eines Jahres vier Handwerksberufe und mehrere Betriebe kennen und sammeln praktische Erfahrung.",
+          "ursachen_ids": [7105],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Vier Berufe praktisch kennenzulernen hilft Unentschlossenen bei der Wahl. Dagegen: Es zeigt nur das Handwerk, erreicht nur Freiwillige und verschiebt den Start; die Wirkung ist kaum untersucht.",
+          "zitat": "Um diesen Trend umzukehren, wird eine AfD-geführte Landesregierung ein Freiwilliges Handwerksjahr einführen. Die Maßnahme soll dazu dienen, Schulabsolventen das Handwerk als attraktive Karrieremöglichkeit nahezubringen. Im Laufe eines Jahres sollen sie die Möglichkeit haben, vier verschiedene Handwerksberufe kennenzulernen.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=147",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15024,
+          "beschreibung": "Führerschein-Zuschuss von 1.500 Euro für Auszubildende, der auch die Mobilität junger Menschen im ländlichen Raum verbessern soll.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Der Zuschuss hilft, Betriebe ohne guten Nahverkehr zu erreichen. Dagegen: Er deckt nur einen Teil der Kosten und nützt ohne Auto und Minderjährigen wenig; die Wirkung ist kaum untersucht.",
+          "zitat": "Deshalb wird eine AfD-Landesregierung einen Führerschein-Zuschuss für Auszubildende in Höhe von 1.500 Euro einführen. […] Er soll auch dazu dienen, die Mobilität von jungen Leuten insbesondere im ländlichen Raum zu ermöglichen.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=147",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [7101, 7102, 7103, 7104, 7105, 7106],
+      "massnahmen": [
+        {
+          "id": 15025,
+          "instrument": 14859,
+          "beschreibung": "Solidarische Ausbildungsumlage: Betriebe, die nicht ausbilden, zahlen in einen Fonds, aus dem Ausbildungsplätze und Verbundausbildungen für andere Betriebe finanziert werden.",
+          "ursachen_ids": [7101],
+          "zitat": "Solidarische Ausbildungsumlage: Betriebe, die nicht ausbilden, sollen in einen Fonds einzahlen, um Ausbildungsplätze und Verbundausbildungen für andere Betriebe zu finanzieren.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15026,
+          "beschreibung": "Sofortiges 0-Euro-Ticket für Schüler*innen, Azubis, Studierende und Senior*innen.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Fahrtkosten entfallen ganz. Dagegen: Niedrigere Preise erweiterten den Pendelradius von Azubis laut Studie nicht; für so viele Gruppen ist die Finanzierung ungeklärt, die Länder müssen zustimmen.",
+          "zitat": "Für Schüler*innen, Azubis, Studierende und Senior*innen wollen wir ein sofortiges 0-Euro-Ticket.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=36",
+          "beleg_studie_url": "https://ideas.repec.org/p/iso/educat/0246.html",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15027,
+          "beschreibung": "Unternehmen beteiligen sich, besonders im ländlichen Raum, finanziell an bezahlbaren Wohnheimplätzen für Auszubildende.",
+          "ursachen_ids": [7102],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Wohnheimplätze auf dem Land erleichtern den Umzug. Dagegen: Eine Zahlungspflicht für Unternehmen hat hohe rechtliche Hürden und kann Ausbildung verteuern; die Wirkung ist kaum untersucht.",
+          "zitat": "Unternehmen sollten dazu verpflichtet werden, sich insbesondere im ländlichen Raum an der Schaffung von öffentlichem Wohnraum, etwa bezahlbaren Wohnheimplätzen für Auszubildende, finanziell zu beteiligen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=39",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15028,
+          "instrument": 14862,
+          "beschreibung": "Dreijährige schulische Fachausbildungen bleiben erhalten; Absolvent*innen haben Anspruch auf Aufstiegs-BaföG.",
+          "ursachen_ids": [7103],
+          "zitat": "Schulische Ausbildungen (Fachschulausbildungen nach DQR 6) sollen erhalten bleiben. Wer eine solche dreijährige Ausbildung durchläuft, soll Anspruch auf das sogenannte Aufstiegs-BaföG (AFBG) haben und keinerlei Sanktionen unterliegen.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=39",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15029,
+          "beschreibung": "Das Kriterium der Ausbildungsreife der Arbeitsagentur abschaffen.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Mehr Jugendliche würden als Bewerber geführt und vermittelt. Dagegen: Die Anforderungen der Betriebe an den Schulabschluss bleiben bestehen; die Wirkung ist kaum untersucht.",
+          "zitat": "Das Kriterium der „Ausbildungsreife“ der Arbeitsagentur muss abgeschafft werden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=40",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15030,
+          "beschreibung": "Berufsvorbereitende Maßnahmen sollen mit einem verbindlichen Ausbildungsangebot enden.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Ein sicheres Angebot verhindert Warteschleifen; etwa die Hälfte findet laut NEPS-Auswertung sonst keinen Platz. Dagegen: Offen ist, wer die Plätze stellt, wenn Betriebe nicht einstellen.",
+          "zitat": "Berufsvorbereitende Maßnahmen sollen mit einem verbindlichen Ausbildungsangebot enden.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=40",
+          "beleg_studie_url": "https://www.bpb.de/themen/bildung/dossier-bildung/303513/besser-als-ihr-ruf-uebergangsmassnahmen-erhoehen-ausbildungschancen-bei-leistungsschwachen-jugendlichen",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15031,
+          "beschreibung": "Berufsbildungsgesetz reformieren: Ausbildungsqualität im Mittelpunkt und Rechtsanspruch auf eine vollqualifizierende Ausbildung.",
+          "ursachen_ids": [7106],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Bessere Ausbildungsqualität setzt an einem Hauptgrund für gelöste Verträge an. Dagegen: Offen ist, welche Vorgaben gelten und wer sie prüft; die Wirkung solcher Regeln ist kaum untersucht.",
+          "zitat": "Das Berufsbildungsgesetzes (BBiG) muss so reformiert werden, dass die Verbesserung der Ausbildungsqualität im Mittelpunkt steht und ein Rechtsanspruch auf eine vollqualifizierende Ausbildung verankert wird.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=40",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15032,
+          "instrument": 14865,
+          "beschreibung": "Mitbestimmungsrechte von Auszubildenden stärken, auch in den Personalvertretungen.",
+          "ursachen_ids": [7106],
+          "zitat": "Wir wollen die Mitbestimmungsrechte von Auszubildenden stärken.",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=40",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15033,
+          "instrument": 14833,
+          "beschreibung": "Programm für den Bau von Studierenden- und Azubiwohnheimen mit erweiterten Krediten, Zuschüssen und Umnutzung von Gebäuden",
+          "ursachen_ids": [7102],
+          "zitat": "Wir werden ein Programm für den Bau von Studierenden- und Azubiwohnheimen durch erweiterte Kreditmöglichkeiten und öffentliche Zuschüsse sowie die Umnutzung von Gebäuden auflegen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=29",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15034,
+          "instrument": 14836,
+          "beschreibung": "Dauerhaft kostenloses ÖPNV-Ticket für Auszubildende, Schüler*innen und weitere Gruppen einsetzen",
+          "ursachen_ids": [7102],
+          "zitat": "Auch Mobilität ist ein Schlüssel zur Teilhabe: Wir setzen uns für das dauerhaft kostenlose ÖPNV-Ticket für alle Schüler*innen, Auszubildenden, Freiwilligendienstleistenden und Careleaver in Berlin ein.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=178",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15035,
+          "instrument": 14842,
+          "beschreibung": "Elftes Pflichtschuljahr zum Chancenjahr weiterentwickeln, mit Unterstützung für den Wechsel in die duale Ausbildung",
+          "ursachen_ids": [7104],
+          "zitat": "Das elfte Pflichtschuljahr wollen wir zu einem echten Chancenjahr weiterentwickeln. Schüler*innen im Bildungsgang Integrierte Berufsausbildungsvorbereitung sollen verstärkt unterstützt werden, auch unterjährig in die duale Ausbildung zu wechseln.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=173",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15036,
+          "instrument": 14841,
+          "beschreibung": "Nachholen von Schul- und Berufsabschlüssen und mehr Teilzeitausbildungsplätze für Alleinerziehende",
+          "ursachen_ids": [7104],
+          "zitat": "Die Linke will bestehende Landesprogramme für Alleinerziehende fortführen und ausbauen: durch bessere Möglichkeiten, Schul- und Berufsabschlüsse nachzuholen, mehr Teilzeitausbildungsplätze sowie eine verlässliche, langfristige Begleitung und Beratung.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=212",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15037,
+          "instrument": 14849,
+          "beschreibung": "Berufsorientierung als Aufgabe der gesamten Schule etablieren und kontrollieren, bereits ab der Grundschule",
+          "ursachen_ids": [7105],
+          "zitat": "Die Berufsorientierung ist als wichtige Aufgabe der gesamten Schule zu etablieren und zu kontrollieren. Sie muss bereits in der Grundschule ansetzen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=172",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15038,
+          "instrument": 14848,
+          "beschreibung": "Qualität und Anzahl der Praktika erhöhen",
+          "ursachen_ids": [7105],
+          "zitat": "Qualität und Anzahl der Praktika müssen erhöht werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=172",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15039,
+          "instrument": 14855,
+          "beschreibung": "Teams für Berufs- und Studienorientierung an den Schulen stärken, mit mehr Anrechnungsstunden",
+          "ursachen_ids": [7105],
+          "zitat": "Die Teams für Berufs- und Studienorientierung (BSO-Teams/-Tandems) an den Schulen wollen wir stärken und mit mehr Anrechnungsstunden ausstatten.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=172",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15040,
+          "instrument": 14848,
+          "beschreibung": "Angebote des Produktiven Lernens und der Praxislerngruppen an Schulen ausbauen",
+          "ursachen_ids": [7105],
+          "zitat": "Angebote wie das Produktive Lernen und die Praxislerngruppen wollen wir ausbauen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=172",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15041,
+          "instrument": 14851,
+          "beschreibung": "Projekte wie Schulpatenschaften zur Berufsorientierung ausbauen",
+          "ursachen_ids": [7105],
+          "zitat": "Projekte wie den Berliner Schulpaten wollen wir ausbauen.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=172",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15042,
+          "instrument": 14856,
+          "beschreibung": "Jugendberufsagentur weiterentwickeln und besonders die aufsuchende Beratung stärken",
+          "ursachen_ids": [7105],
+          "zitat": "Die Arbeit der Jugendberufsagentur wollen wir weiterentwickeln und insbesondere die aufsuchende Beratung stärken.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=173",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15043,
+          "instrument": 14833,
+          "beschreibung": "Wohnheimplätze für Auszubildende schaffen und Bundesmittel für „Junges Wohnen“ gezielt einsetzen.",
+          "ursachen_ids": [7102],
+          "zitat": "Mehr Wohnheimplätze für Studierende und Auszubildende schaffen und die Mittel aus dem Bundesförderprogramm „Junges Wohnen“ dafür zielgerichtet einsetzen.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=6",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15044,
+          "instrument": 14835,
+          "beschreibung": "Ermäßigtes Deutschlandticket für Auszubildende auf 29 Euro deckeln.",
+          "ursachen_ids": [7102],
+          "zitat": "Das ermäßigte Deutschlandticket für Azubis und Senior:innen auch für Studierende auf 29 Euro deckeln.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15045,
+          "instrument": 14854,
+          "beschreibung": "Berufsorientierung fördern, die Berufswahl nach Interessen ermöglicht; Girls’ Day und Boys’ Day in Klasse 9 verpflichtend.",
+          "ursachen_ids": [7105],
+          "zitat": "Eine Berufsorientierung fördern, die jungen Menschen ermöglicht, ihre Fähigkeiten unabhängig von Geschlechterstereotypen zu entwickeln. Den Girls’ Day und den Boys’ Day wollen wir in der 9. Klasse verpflichtend durchführen.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15046,
+          "instrument": 14842,
+          "beschreibung": "Produktionsschulen und Beschäftigungsgesellschaften unterstützen.",
+          "ursachen_ids": [7104],
+          "zitat": "Beschäftigungsgesellschaften und Produktionsschulen unterstützen und die Regionalbeiräte Arbeitsmarktpolitik fortführen.",
+          "beleg_programm_url": "https://wahlprogramm26.die-linke-mv.de/wp-content/uploads/sites/77/2026/08/LINKE-MV_LTW26_Langwahlprogramm_A4_web.pdf#page=9",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15047,
+          "instrument": 14833,
+          "beschreibung": "Landesmittel für Wohnheimplätze für Auszubildende im Förderprogramm „Junges Wohnen“ deutlich erhöhen",
+          "ursachen_ids": [7102],
+          "zitat": "Wir wollen: das Bundesförderprogramm für „Junges Wohnen“ mit einem deutlich höheren Landesmittel-Anteil ausstatten, damit Auszubildende ebenso von Wohnheimplätzen profitieren können,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=85",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15048,
+          "instrument": 14838,
+          "beschreibung": "Finanzielle Härten durch Fahrt- und Unterbringungskosten für den Besuch Berufsbildender Schulen mit Landesmitteln und Arbeitgeberbeteiligung abfedern",
+          "ursachen_ids": [7102],
+          "zitat": "Die Linke will die Attraktivität der beruflichen Bildung steigern, indem: […] finanzielle Härten durch unvermeidbare Fahrt- und Unterbringungskosten für den Besuch Berufsbildender Schulen durch Landesmittel und angemessene Arbeitgeberbeteiligung abgefedert werden,",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15049,
+          "instrument": 14839,
+          "beschreibung": "Unverzichtbare technische Hilfsmittel für die Ausbildung (etwa Laptops, Software) den Auszubildenden kostenlos zur Verfügung stellen; so sollen Fahrtwege verringert werden",
+          "ursachen_ids": [7102],
+          "zitat": "Technische Hilfsmittel, die für die Ausbildung unverzichtbar sind – etwa Laptops oder Tablets, branchenspezifische Software, digitale Lernplattformen – sollen den Auszubildenden kostenlos zur Verfügung gestellt werden. So können u.a. in Phasen digitalen Lernens auch unnötig lange Fahrtwege in die Berufsbildenden Schulen (vor allem im ländlichen Raum) verringert werden.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15050,
+          "instrument": 14840,
+          "beschreibung": "Möglichkeiten zum Erlangen eines Schulabschlusses verbessern und erweitern, etwa Produktives Lernen und Werkstatt-Schule-Angebote",
+          "ursachen_ids": [7104],
+          "zitat": "Wir werden die Möglichkeiten der Förderung zur Erlangung eines Schulabschlusses verbessern und erweitern. Dazu zählen u.a. die bedarfsgerechte Fortführung des „Produktiven Lernens“ und die Unterstützung von Werk-statt-Schule-Angeboten.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15051,
+          "instrument": 14843,
+          "beschreibung": "Brückenangebote, Einstiegsqualifizierungen und assistierte Ausbildung für Jugendliche ohne Schulabschluss ausbauen",
+          "ursachen_ids": [7104],
+          "zitat": "Jugendliche ohne Schulabschluss, junge Menschen mit Fluchterfahrung oder mit Behinderungen erfordern besondere Begleitung in der beruflichen Ausbildung. Für sie sollen Brückenangebote, Einstiegsqualifizierungen und assistierte Ausbildung ausgebaut werden.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=32",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15052,
+          "instrument": 14849,
+          "beschreibung": "Berufspraktischen Unterricht für alle Schulen der Sekundarstufe I einführen",
+          "ursachen_ids": [7105],
+          "zitat": "Dafür werden wir: […] für alle Schulen der Sekundarstufe I berufspraktischen Unterricht einführen.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=30",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15053,
+          "beschreibung": "Arbeitsagentur soll schon mit Beginn des Asylverfahrens als Berufsberatung und Arbeitsvermittlung eingebunden werden",
+          "ursachen_ids": [7105],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Frühe Berufsberatung hilft Geflüchteten, sich zu orientieren. Dagegen: Sie erreicht nur eine kleine Gruppe junger Menschen; über den Einsatz der Arbeitsagentur entscheidet das Land nicht allein.",
+          "zitat": "Beratung und Arbeitsmarktintegration: Bereits mit Start des Asylverfahrens wird die Arbeitsagentur zur Berufsberatung und Arbeitsvermittlung aktiv durch Mitarbeit im Willkommensnetzwerk bedarfsorientiert eingebunden.",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=100",
+          "evidenz": "offen",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [7101, 7102, 7103, 7104, 7105, 7106],
+      "massnahmen": [
+        {
+          "id": 15054,
+          "beschreibung": "Recht auf einen Ausbildungsplatz für jeden jungen Menschen garantieren.",
+          "ursachen_ids": [7101],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Eine Garantie mit öffentlichen Plätzen schafft in Österreich Angebote für Jugendliche ohne Betrieb. Dagegen: Für Deutschland gibt es nur Modellrechnungen, strittig sind Kosten und Verdrängung.",
+          "zitat": "Jedem jungen Menschen ist das Recht auf einen Ausbildungsplatz zu garantieren.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=25",
+          "beleg_studie_url": "https://www.bertelsmann-stiftung.de/de/publikationen/publikation/did/volkswirtschaftliche-effekte-einer-ausbildungsgarantie-all",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15055,
+          "beschreibung": "Berufsvorbereitung in der Sekundarstufe I an weiterführenden Schulen stärken.",
+          "ursachen_ids": [7104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Dafür: Frühe Vorbereitung kann den Start in die Ausbildung erleichtern. Dagegen: Es bleibt offen, was genau geschieht; für Schulen sind die Länder zuständig, die Wirkung ist je nach Angebot verschieden.",
+          "zitat": "Wir wollen die Berufsvorbereitung in der Sekundarstufe I an weiterführenden Schulen stärken.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=25",
+          "beleg_studie_url": "https://www.bibb.de/de/120122.php",
+          "evidenz": "gemischt",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15056,
+          "instrument": 14850,
+          "beschreibung": "Bundesweites Praktikumskonzept, mit dem Betriebe und Unternehmen enger mit Schulen zusammenarbeiten.",
+          "ursachen_ids": [7105],
+          "zitat": "Mit einem bundesweiten Praktikumskonzept sollen Unternehmen und Betriebe in enge Kooperation mit den Schulen kommen.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=25",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15057,
+          "instrument": 14848,
+          "beschreibung": "Schülerpraktika an allgemeinbildenden Schulen auf drei Blockpraktika in Betrieben von je zwei Wochen erhöhen",
+          "ursachen_ids": [7105],
+          "zitat": "Den Umfang der Schülerpraktika an Berliner allgemeinbildenden Schulen erhöhen wir auf drei Blockpraktika in verschiedenen Betrieben für die Dauer von jeweils zwei Wochen.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=15",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15058,
+          "instrument": 14836,
+          "beschreibung": "Kostenfreier öffentlicher Nahverkehr für Schulkinder und Auszubildende.",
+          "ursachen_ids": [7102],
+          "zitat": "Kostenfreier ÖPNV für Schulkinder und Auszubildende.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=90",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15059,
+          "instrument": 14837,
+          "beschreibung": "Investitionen in Berufsschulen für moderne Ausstattung und wohnortnahe Beschulung.",
+          "ursachen_ids": [7102],
+          "zitat": "Investitionsoffensive für Berufsschulen, insbesondere für moderne Ausstattung und wohnortnahe Beschulung.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=31",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15060,
+          "instrument": 14846,
+          "beschreibung": "Förderung der Ausbildung durch Prämien für zusätzliche Ausbildungsplätze und Zuschüsse zu Ausbildungskosten leistungsschwächerer Jugendlicher.",
+          "ursachen_ids": [7104],
+          "zitat": "Wir fördern Ausbildung durch z.B. Prämien für zusätzliche Ausbildungsplätze, Erstausbilder, durch Zuschüsse zu Ausbildungskosten von leistungsschwachen Jugendlichen",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15061,
+          "instrument": 14842,
+          "beschreibung": "Landesweite Sicherung von Übergangs- und Nachqualifizierungsprogrammen, vor allem in Sprache, Mathematik und sozialen Kompetenzen.",
+          "ursachen_ids": [7104],
+          "zitat": "Landesweite Sicherung von Übergangs- und Nachqualifizierungsprogrammen, insbesondere in den Bereichen Sprache, Mathematik und soziale Kompetenzen.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=49",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15062,
+          "instrument": 14842,
+          "beschreibung": "Ausbau praxisnaher Lernangebote mit sozialpädagogischer Begleitung für Jugendliche ohne direkten Ausbildungsplatz.",
+          "ursachen_ids": [7104],
+          "zitat": "Ausbau praxisnaher Lernangebote mit sozialpädagogischer Begleitung, um individuelle Förderung und Stabilisierung zu ermöglichen.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15063,
+          "instrument": 14842,
+          "beschreibung": "Absicherung und Weiterentwicklung von Produktionsschulen, um praktische Fähigkeiten und Zugänge zu Berufsfeldern zu eröffnen.",
+          "ursachen_ids": [7104],
+          "zitat": "Landesweite Absicherung und Weiterentwicklung von Produktionsschulkonzepten, um praktische Fähigkeiten zu fördern und Zugänge zu unterschiedlichen Berufsfeldern zu eröffnen.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=50",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15064,
+          "instrument": 14856,
+          "beschreibung": "Regionale Kooperationsbündnisse am Übergang von Schule und Beruf stärken, etwa durch Jugendberufsagenturen.",
+          "ursachen_ids": [7105],
+          "zitat": "Regionale Kooperationsbündnisse am Übergang von Schule und Beruf stärken, etwa durch Jugendberufsagenturen.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=20",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15065,
+          "instrument": 14848,
+          "beschreibung": "Frühe, praxisnahe Berufsorientierung mit Projekttagen, Betriebsbesuchen und Praktika.",
+          "ursachen_ids": [7105],
+          "zitat": "Frühe, praxisnahe Berufsorientierung, insbesondere im Handwerk und in sozialen Berufen, etwa durch Projekttage, Betriebsbesuche und Praktika.",
+          "beleg_programm_url": "https://mv.bsw-vg.de/wp-content/uploads/2026/04/Landeswahlprogramm-2026.pdf#page=49",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [7102, 7104, 7105],
+      "massnahmen": [
+        {
+          "id": 15066,
+          "instrument": 14837,
+          "beschreibung": "Wohnortnahe Berufsschulangebote stärken.",
+          "ursachen_ids": [7102],
+          "zitat": "Wohnortnahe Berufsschulangebote stärken die Attraktivität der Ausbildung.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15067,
+          "instrument": 14833,
+          "beschreibung": "Schülerwohnheime für spezialisierte Berufe bereitstellen.",
+          "ursachen_ids": [7102],
+          "zitat": "Wohnortnahe Berufsschulangebote stärken die Attraktivität der Ausbildung; für spezialisierte Berufe sind Schülerwohnheime bereitzustellen.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=23",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15068,
+          "instrument": 14836,
+          "beschreibung": "Ganzjährig kostenfreien Nahverkehr für Schüler und Azubis einführen.",
+          "ursachen_ids": [7102],
+          "zitat": "Unsere Ziele: […] Ganzjährigen, kostenfreien Nahverkehr für Schüler und Azubis einführen.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=33",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15069,
+          "instrument": 14848,
+          "beschreibung": "Intensivierte Berufsorientierung mit verpflichtenden Praktika.",
+          "ursachen_ids": [7105],
+          "zitat": "Eine intensivierte Berufsorientierung mit verpflichtenden Praktika soll qualifizierten Nachwuchs gewinnen und langfristig an den Standort binden.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=27",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15070,
+          "instrument": 14841,
+          "beschreibung": "Erwachsenenbildung, in der Schulabschlüsse nachgeholt und eine niedrigschwellige Berufsausbildung ermöglicht werden.",
+          "ursachen_ids": [7104],
+          "zitat": "Wir brauchen ein neues System der Erwachsenenbildung und -qualifizierung für jene, die ohne Grundbildung, ohne Schulabschluss oder ohne Beruf zu uns kommen und für die es auf dem […] Arbeitsmarkt kaum Arbeitsmöglichkeiten gibt. Dieses System sollte das Nachholen von Schulabschlüssen und eine zumindest niedrigschwellige Berufsausbildung ermöglichen.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=63",
+          "stand": "2026-12-28",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

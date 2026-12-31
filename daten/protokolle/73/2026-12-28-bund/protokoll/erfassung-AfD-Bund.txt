@@ -1,0 +1,40 @@
+{
+  "partei_id": 15,
+  "land": null,
+  "massnahmen": [
+    { "beschreibung": "Anlagen für erneuerbare Energien sollen ihren Nutzen ohne Vorrangeinspeisung und Subvention nachweisen", "ursachen_ids": [7304], "zitat": "Zukünftig müssen Anlagen zur Erzeugung „Erneuerbarer Energien“ ihre uneingeschränkte Umweltverträglichkeit sowie ihren ökonomischen Nutzen durch den Verzicht auf Vorrangeinspeisung und Subvention nachweisen.", "seite": 41 },
+    { "beschreibung": "Vertraglich zugesagte Subventionen für bestehende Anlagen bleiben bestehen", "ursachen_ids": [7304], "zitat": "Vertraglich zugesagte Subventionen für bestehende Anlagen bleiben bestehen.", "seite": 42 },
+    { "beschreibung": "Energieerzeugung zum Eigenverbrauch steuer- und abgabenfrei halten", "ursachen_ids": [], "ursachen_offen": [7304], "zitat": "Die Technologieoffenheit wird gewährleistet, und für die Industrie sowie die Bürger wird die Energieerzeugung zum Eigenverbrauch steuer- und abgabenfrei gehalten.", "seite": 42 },
+    { "beschreibung": "EEG-Umlage, CO₂-Steuer und Gebäudeenergiegesetz abschaffen", "ursachen_ids": [], "ursachen_offen": [7304], "zitat": "Ideologiegetriebene Kosten wie EEG-Umlage, CO₂-Steuer und das Gebäudeenergiegesetz (GEG) werden wir abschaffen.", "seite": 37 },
+    { "beschreibung": "Subventionen für Techniken grundsätzlich ablehnen", "ursachen_ids": [], "ursachen_offen": [7304], "zitat": "Die AfD lehnt Subvention von Techniken ab.", "seite": 165 },
+    { "beschreibung": "Großflächige Wind- und Photovoltaikanlagen in Wäldern, auf Feldern und Äckern sofort beenden", "ursachen_ids": [], "ursachen_offen": [7305], "zitat": "Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen sofort beenden.", "seite": 40 },
+    { "beschreibung": "Akkumulatoren und Wasserstofftechnik für die Stromversorgung nicht vorsehen", "ursachen_ids": [], "ursachen_offen": [7305], "zitat": "[…] Teure Techniken, wie Akkumulatoren, Brennstoffzellen und Wasserstofftechnik, werden dafür nicht benötigt.", "seite": 43 },
+    { "beschreibung": "Bevorzugung der Elektromobilität und öffentliche Finanzierung der Ladeinfrastruktur beenden", "ursachen_ids": [7306], "zitat": "Die heutige einseitige Bevorzugung von Elektromobilität ist sofort zu stoppen, ebenso die Finanzierung der Ladeinfrastruktur aus öffentlichen Mitteln.", "seite": 44 },
+    { "beschreibung": "Verbot des Verbrennungsmotors aufheben", "ursachen_ids": [], "ursachen_offen": [7306], "zitat": "Im Verkehrssektor wird sich die AfD auf allen Ebenen dafür einsetzen, das Verbot des Verbrennungsmotors aufzuheben.", "seite": 42 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7301, "seiten": [37, 38], "grund": "Keine Aussage zu Balkonkraftwerken, Solaranlagen in Mietshäusern oder zur Zustimmung von Mietenden und Eigentümergemeinschaften. Das Wohnkapitel (S. 37–38) betrifft Eigentumsbildung und Wohngeld." },
+    { "ursache": 7302, "seiten": [40, 41, 42], "grund": "Kein Vorschlag zu Mieterstrom, gemeinschaftlicher Gebäudeversorgung oder zum Teilen von Strom im Haus." },
+    { "ursache": 7303, "seiten": [41, 42, 44], "grund": "Keine Aussage zu digitalen Stromzählern, Einbaupflichten, Fristen oder Rückmeldungen der Netzbetreiber." },
+    { "ursache": 7307, "seiten": [43, 44], "grund": "Kein Vorschlag zu Ausschreibung von Ladesäulen-Standorten, Wettbewerb, Durchleitung oder Preisregeln für Ladestrom." },
+    { "ursache": 7308, "seiten": [44], "grund": "Keine Aussage zu Preisanzeige, Vergleichsstellen oder einheitlichem Bezahlen an Ladesäulen." }
+  ]
+}
+
+## Protokoll
+
+Gelesen: Inhaltsverzeichnis (S. 4–5). Kapitel „Bauen, Wohnen, Infrastruktur, Energie, Verkehr und Digitales“ (S. 37–44 vollständig: Wohnen, Baurecht, Energiepolitik, Verkehr und Elektromobilität). Fundstellen S. 14, 16, 37, 38, 41, 42, 44, 74 gelesen; zusätzlich S. 40 (Baurecht und Windkraft/Freiflächen-PV), S. 43 (Verkehrspolitik), S. 81 (Agro-PV und Windkraft, Richtung Zubau) und S. 165 (Subventionen) wegen Fundstelle beziehungsweise Richtung „Zubau“ und „Subventionen“ gelesen.
+
+Nicht erfasst:
+- S. 14: „Verhinderung immer höherer Netzentgelte durch Windenergie-Ausbaustopp“ – Stelle steht in der Liste zur Energiepolitik; inhaltlich mit dem Zubaustopp auf S. 40 zusammengefasst, nicht separat erfasst.
+- S. 81: „Den Neubau von Photovoltaikanlagen als Agro-PV … lehnen wir … ab“ – gleicher Hebel wie S. 40, dort einmal erfasst.
+- S. 37–38: Mieter zu Eigentümern, Wohngeld statt sozialem Wohnungsbau – nicht Solar oder Mietenden-Zustimmung zur Anlage.
+- S. 74–75: Direktvermarktung für Landwirte – betrifft landwirtschaftliche Erzeugerpreise, nicht die Vergütung von Dachanlagen.
+- S. 42: „Die AfD wird … den Dreiklang der Energieversorgung … wieder herstellen“ und „Kohle und Gas … Wasserstoff nicht wettbewerbsfähig“ – Bekenntnis und Lage, keine konkrete Maßnahme zu Solar oder Ladepunkten.
+- S. 44: „Fahrzeuge mit synthetischem Kraftstoff … Gleichbehandlung“ bei Abgaben – betrifft Verbrenner-Abgaben, nicht Ladepunkte oder Solarstrom.
+
+Richtungen ohne Maßnahme: 7301 (Anbringen erleichtern, Mitsprache wahren), 7302 (Vereinfachen, Fördern, Vergünstigungen begrenzen), 7303 (Einbau beschleunigen, Betreiber in die Pflicht, Einbaupflichten zurücknehmen, Anmeldung beschleunigen), 7305 nur Zubau-/Speicher-Grenzfälle (siehe offen), 7307 (Wettbewerb, Preise, Kosten), 7308 (Transparenz, Betreiberpflichten).
+
+Grenzfälle: M3 (S. 42, Eigenverbrauch) und M4 (S. 37, EEG-Umlage) betreffen Abgaben und Umlagen, nicht die Einspeisevergütung – nur 7304 offen. M5 (S. 165) ist eine allgemeine Ablehnung von Subventionen. M6 (S. 40) betrifft großflächige Anlagen und ist nur 7305 offen. M7 (S. 43) betrifft Speicher, nur 7305 offen. M9 (S. 42) betrifft den Verbrennungsmotor, nach R6 nur offen.
+
+Seiten ohne Text: 1, 2, 35, 36, 85, 86 (aus dem Auftrag) – keines liegt im Kapitel Energie oder Verkehr. Die Textseite 36 steht vor dem Wohnkapitel und ist laut Auftrag ohne Text.
