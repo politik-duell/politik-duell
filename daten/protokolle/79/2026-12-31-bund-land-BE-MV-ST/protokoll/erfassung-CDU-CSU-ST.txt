@@ -1,0 +1,72 @@
+{
+  "partei_id": 11,
+  "land": "ST",
+  "massnahmen": [
+    {
+      "beschreibung": "Belastbares Konzept für Kita-Bedarf und stabile Finanzierung bei sinkenden Geburtenzahlen vorlegen.",
+      "ursachen_ids": [7901],
+      "zitat": "Sinkende Geburtenzahlen führen regional zu Unterauslastung und nicht übernommenen Fachkräften, während Tarifsteigerungen die Kosten erhöhen. Auf diese Entwicklung wollen wir reagieren: Wir werden ein belastbares Konzept vorlegen, das den tatsächlichen Bedarf realistisch erfasst, eine stabile Finanzierung gewährleistet und gleichzeitig den Personalschlüssel verbessert.",
+      "seite": 49
+    },
+    {
+      "beschreibung": "Kita-Strukturen bei sinkender Nachfrage erhalten, etwa durch Kooperationen und Zusammenschlüsse.",
+      "ursachen_ids": [7901],
+      "zitat": "Qualität sichern, Strukturen anpassen: Gerade kleinere Einrichtungen brauchen Planungssicherheit und Unterstützung. Wir wollen eine wohnortnahe Betreuung in Stadt und Land erhalten, zugleich aber realistisch und vorausschauend auf Rückgänge bei der Nachfrage reagieren. Unser Ziel ist es, Strukturen nicht zu zerschlagen, sondern tragfähige Lösungen zu schaffen, auch durch flexible Modelle, Kooperationen und intelligente Zusammenschlüsse.",
+      "seite": 49
+    },
+    {
+      "beschreibung": "Schulverbünde und Campusschulen fördern, um Bildungsangebote wohnortnah zu sichern.",
+      "ursachen_ids": [7902],
+      "zitat": "Ein neuer Schulentwicklungsplanungsansatz soll innovative Modelle wie z.B. Schulverbünde und Campusschulen fördern, um Bildungsangebote wohnortnah zu sichern.",
+      "seite": 20
+    },
+    {
+      "beschreibung": "Berufsbildende Schulen in ihrer Struktur erhalten.",
+      "ursachen_ids": [7902],
+      "zitat": "Gut erreichbare und gut ausgestattete Berufsbildenden Schulen sind für uns unverzichtbar und werden in ihrer Struktur erhalten.",
+      "seite": 23
+    },
+    {
+      "beschreibung": "Radfahrausbildung der Grundschulkinder durch Landespolizei und Schulen fortführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7905],
+      "zitat": "Bei der Radfahrausbildung im Grundschulalter setzen wir weiterhin auf die Durchführung durch die Landespolizei gemeinsam mit den Schulen und den Verkehrssicherheitsakteuren vor Ort.",
+      "seite": 63
+    },
+    {
+      "beschreibung": "Bekenntnis zu Schulen in freier Trägerschaft als verlässlichem Partner.",
+      "ursachen_ids": [],
+      "ursachen_offen": [7907],
+      "zitat": "Verlässlicher Partner für unsere Schulen in freier Trägerschaft bleiben: Freie Schulen sind ein unverzichtbarer Bestandteil unserer vielfältigen Bildungslandschaft. […] Als CDU bekennen wir uns zur Bedeutung von Schulen in freier Trägerschaft – in der Kinder- und Jugendbildung ebenso wie in der Erwachsenenbildung.",
+      "seite": 24
+    }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7903, "seiten": [23, 29, 61, 62, 63], "grund": "Keine Zusage zu Geld, Anspruch, Eigenanteil oder Fahrtenangebot der Schülerbeförderung; S. 23 nur Wirkungsaussage zu Beförderungsstrukturen für Berufsbildende Schulen; ÖPNV allgemein nicht zuzuordnen." },
+    { "ursache": 7904, "seiten": [61, 62], "grund": "Keine Aussage zu vollen Bussen, Zusatzbussen, Sitzplatzanspruch oder versetztem Schulbeginn; Sachsen-Anhalt-Takt ist allgemeiner ÖPNV." },
+    { "ursache": 7906, "seiten": [20, 23, 63], "grund": "Keine Aussage zu Schulstraßen, Hol- und Bringzonen oder Elterntaxis; S. 63 Radwegeausbau ohne Schulbezug nicht erfasst." },
+    { "ursache": 7908, "seiten": [20, 21, 22, 23], "grund": "Keine Zusage zu Schulneubau, Aufnahmeverfahren, Schulbezirken oder Wunschschulen; Schulform-Bekenntnisse (Oberschule, Gymnasium) sind Haltungen." }
+  ]
+}
+
+--- Protokoll ---
+
+Gelesen: S. 18–24 (Kapitel Bildung, vollständig), S. 47–49 (Frühkindliche Bildung, vollständig), S. 60–63 (Mobilität, vollständig, auf Schulweg und Schülerverkehr geprüft), S. 1–6 (Inhalt).
+
+Grenzfälle:
+- S. 63 Radfahrausbildung (7905): Verhalten schulen, keine Radwege oder Kreuzungen; daher ursachen_offen.
+- S. 24 Bekenntnis zu freien Schulen (7907): nach Leitfaden R6 als ursachen_offen, sonst keine konkrete Zusage.
+- S. 49 Kita-Strukturen (7901): Mittel „Kooperationen und Zusammenschlüsse“ stehen im Satz, Ziel ist vorangestellt; aufgenommen, weil es den Rückgang der Nachfrage direkt beantwortet.
+
+Nicht erfasst:
+- S. 19 Überschrift „Wir erhalten die Schulen im ländlichen Raum“ und S. 20 „Zukunftsfähiges Schulnetz“: Ziel und Bekenntnis ohne eigene Maßnahme.
+- S. 20 „Am gegliederten Schulsystem festhalten“, Schulpflicht, Gymnasium/Oberschule: Haltungen, nicht Ursachen 7902 bis 7908.
+- S. 20 Nachmittagsangebote an Schulen und Horten: Ganztag (5207), nicht Schulstandort.
+- S. 22 Oberschule und Brennpunktschulen: Schulform und Ausstattung, kein Standort- oder Platzbezug.
+- S. 61–63 Radwegeausbau allgemein (ohne Schulbezug, R4), Deutschlandticket, Sachsen-Anhalt-Takt: allgemeine Mobilität (801, 1204).
+- S. 48 Sinkende Kinderzahlen als Lagebeschreibung.
+- S. 29 „Eigenanteil“ betrifft Pflegeversicherung, nicht Schülerbeförderung (7903).
+
+Richtungen ohne Maßnahme: 7903 Kostenfrei und mehr Angebot, Zuständigkeit und Finanzierung; 7904 Mehr Kapazität, Nachfrage verteilen; 7906 Autos fernhalten, Halten ermöglichen, Zu Fuß fördern; 7908 Mehr Plätze, Wahl und Verteilung, Nachfrage steuern; 7907 Schulgeld begrenzen, Mehr Zuschüsse (nur Bekenntnis, siehe oben).
+
+Seiten ohne Text: keine im Teilauftrag betroffen.

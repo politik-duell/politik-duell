@@ -1,0 +1,43 @@
+{
+  "partei_id": 14,
+  "land": "MV",
+  "massnahmen": [
+    { "beschreibung": "Mehr Studienplätze in medizinischen Fächern an Landeshochschulen", "ursachen_ids": [7801], "zitat": "Wir Freie Demokraten werden: […] uns für eine Erhöhung der Studienkapazitäten an Hochschulen des Landes in den medizinischen Fächern einsetzen", "seite": 43 },
+    { "beschreibung": "Studienplätze vorrangig an Absolventinnen und Absolventen vergeben, die sich im Land niederlassen; Stipendien für Landeskinder", "ursachen_ids": [7801], "zitat": "Studienplätze an diejenigen vergeben, die sich nach dem Abschluss in Mecklenburg-Vorpommern niederlassen, ergänzt durch ein gezieltes Stipendiensystem für Landeskinder.", "seite": 44 },
+    { "beschreibung": "Mehr Bauen ermöglichen, damit ein größeres Wohnungsangebot die Mieten auch für Studierende senkt", "ursachen_ids": [7802], "zitat": "Wir Freie Demokraten werden: […] nicht nur neue staatliche Wohnheimprogramme auflegen, sondern endlich mehr Bauen ermöglichen, damit ein größeres Wohnungsangebot die Mieten auch für Studierende wieder senkt.", "seite": 113 },
+    { "beschreibung": "Antragsverfahren für das Meister-BAföG vereinfachen", "ursachen_ids": [], "ursachen_offen": [7805], "zitat": "Wir Freie Demokraten werden: […] den Beantragungsprozess für Empfänger des „Meister-BAföG“ vereinfachen, um die Heranbildung von qualifizierten Fach- und Führungskräften zu fördern.", "seite": 109 },
+    { "beschreibung": "Zwangsrücklagen an Hochschulen verhindern; Rücklagen nicht je nach Kassenlage des Landes entziehen", "ursachen_ids": [7806], "buendel": "Grundfinanzierung der Hochschulen", "zitat": "Zwangsrücklagen an den Hochschulen verhindern und gebildeten Rücklagen nicht die Zweckbindung entziehen je nach Kassenlage des Landes.", "seite": 114 },
+    { "beschreibung": "Mittel auf Angebote konzentrieren, die den Studienerfolg nachweislich verbessern; Maßnahmen gegen Studienabbruch evaluieren", "ursachen_ids": [7807], "ursachen_offen": [7806], "zitat": "Maßnahmen gegen Studienabbrüche evidenzbasiert evaluieren und Mittel auf die Angebote konzentrieren, die nachweislich den Studienerfolg verbessern.", "seite": 114 },
+    { "beschreibung": "Regelversorgung für Studierende um digitale Mental-Health-Angebote erweitern", "ursachen_ids": [7807], "zitat": "Wir Freie Demokraten werden: […] die Regelversorgung um digitale Mental Health-Angebote erweitern, indem dezentrale Selbstmanagement-Programme an den Hochschulen und für Studierende bekannt gemacht werden", "seite": 115 },
+    { "beschreibung": "Online-Studiengänge, Übertragung von Lehrveranstaltungen im Internet und Teilzeitangebote ausweiten", "ursachen_ids": [7807], "zitat": "Online-Studiengänge und die Übertragung von Lehrveranstaltungen im Internet, sowie Teilzeitangebote ausweiten.", "seite": 114 }
+  ],
+  "neue_buendel": [
+    { "ursache": 7802, "name": "Bauen erleichtern", "seite": 114 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Teilzeitangebot", "ursache": 7807, "richtung": "Betreuung und Flexibilität" },
+    { "begriff": "Studienkapazität", "ursache": 7801, "richtung": "Mehr Plätze" }
+  ]
+}
+
+Protokoll Thema 78 (Studium: Studienplatz, Wohnheim, Abschluss und Schulden), FDP MV
+
+Gelesen: Inhaltsverzeichnis (S. 2); Bildungskapitel S. 81 bis 120 gezielt (Berufsbildung S. 109–110, Frühe Bildung S. 82–84, Schule S. 85–108 per Stichwortsuche, Hochschulen S. 113–115 vollständig); Fundstellen S. 10, 44, 56, 66, 78, 113–115, 141, 149 geprüft.
+
+Erfasst: 8 Maßnahmen, siehe JSON. Ursache 7805 nur als Grenzfall (Meister-BAföG, Aufstiegsfortbildung statt Studium).
+
+Nicht erfasst:
+- S. 10, 56, 78, 141: „Once-Only“ und Digitalisierung der Verwaltung allgemein, kein BAföG-Bezug (R5).
+- S. 44: BAföG-Konditionen für Staatsexamen bei Überschreitung der Regelstudienzeit. Das betrifft den Anspruch (Ursache 4 bzw. nicht im Auftrag), nicht die Bearbeitung.
+- S. 114: „das elternunabhängige BAföG“. Ausweitung des Anspruchs, keine Ursache dieses Teilauftrags.
+- S. 114: Bezahlbarer Wohnraum auch über Bauen hinaus; Hochschulmedizin „Studienkapazitäten bedarfsorientiert weiterentwickeln“ (S. 114) gleichartig zu Mehr Plätze, deshalb nicht separat.
+- S. 113: Autonomie bei Personal-, Lehr- und Budgetentscheidungen; S. 114: Globalhaushalte. Gleichartig zum Bündel „Grundfinanzierung der Hochschulen“ (Zwangsrücklagen, S. 114). Nicht separat, sie betreffen die Verwendung, nicht mehr Geld.
+- S. 115: Genehmigungsvorbehalte bei Ersuchen von Studierenden entbürokratisieren, Finanzierung der psychosozialen Beratung evaluieren. Gleicher Hebel wie die Mental-Health-Maßnahme (S. 115), deshalb nicht separat.
+- S. 149: Bologna-Reform, EU-Ausbildung. Forderung „Wir fordern …“, keine Zusage; Ursache 7807 nicht getroffen.
+- S. 109: Ausweitung des dualen Studiums, Anrechnung von Ausbildung auf Studium (Durchlässigkeit). Eher Wechsel in Ausbildung/Studium als Abbruch; nicht erfasst.
+
+Richtungen ohne Maßnahme: 7807 Vorbereitung und Auswahl (Studierfähigkeit, Vorkurse, Studienorientierung) nicht gefunden; 7806 Personalstruktur (Dauerstellen, Lehrstellen) nicht gefunden; 7801 Vergabe ändern: Auswahlverfahren/NC nicht erwähnt außer der Vergabe nach Niederlassung (erfasst).
+
+Bündel „Förderung von Wohnheimbau“ (7802): Stichwortsuche im ganzen Programm, keine Zusage zu eigenem Wohnheimbau oder Förderung; S. 113 f. sagen eher „nicht nur neue Wohnheimprogramme“. Deshalb kein buendel.
+
+Seiten ohne Text: S. 81 und 130 sind Kapitel-Titelseiten, kein fehlender Inhalt.

@@ -1,0 +1,49 @@
+{
+  "partei_id": 12,
+  "land": "BE",
+  "massnahmen": [
+    { "beschreibung": "Vorhandene Studienplätze an den Hochschulen erhalten statt sie zu kürzen.", "ursachen_ids": [], "ursachen_offen": [7801], "zitat": "Statt Studienplätze zu kürzen, erhalten wir die vorhandenen Plätze an unseren Hochschulen.", "seite": 43 },
+    { "beschreibung": "Bezahlbaren, barrierefreien Wohnraum für Studierende ausbauen und das Angebot an Studierendenwohnungen stark erhöhen.", "ursachen_ids": [7802], "buendel": "Förderung von Wohnheimbau", "zitat": "Bezahlbaren und barrierefreien Wohnraum für Studierende bauen wir aus und verdoppeln die Quote an Studierendenwohnungen.", "seite": 44 },
+    { "beschreibung": "Ortsabhängige Wohnkostenpauschale für Studierende einführen, die sich für das Leben in Berlin an den realen Kosten orientiert.", "ursachen_ids": [7802], "zitat": "Trotzdem bleibt die Finanzierung schwierig, weil das BAföG für ein Leben in Berlin zu niedrig ist. Wir setzen uns deshalb für eine ortsabhängige Wohnkostenpauschale ein.", "seite": 44 },
+    { "beschreibung": "Zuschuss an das Studierendenwerk im nächsten Rahmenvertrag deutlich erhöhen.", "ursachen_ids": [], "ursachen_offen": [7802], "zitat": "Das Studierendenwerk Berlin unterstützen wir weiter: Wir nutzen das Instrument des Rahmenvertrags und erhöhen den Zuschuss im nächsten Vertrag deutlich.", "seite": 44 },
+    { "beschreibung": "Mit Landesgesellschaften und Genossenschaften bezahlbare Wohngemeinschaften schaffen, auch für Azubis und Studierende.", "ursachen_ids": [], "ursachen_offen": [7802], "zitat": "Gemeinsam mit landeseigenen Wohnungsbaugesellschaften und Genossenschaften schaffen wir gezielt barrierefreie bezahlbare Wohnangebote für Alleinerziehende, Menschen mit Behinderungen und auch für Wohngemeinschaften, wie WGs für junge Menschen, die zum Beispiel Azubis und Studierende zusammenbringen.", "seite": 17 },
+    { "beschreibung": "Hochschulfinanzierung stabil und verlässlich gestalten, angelehnt an den Pakt für Forschung und Innovation.", "ursachen_ids": [7806], "buendel": "Grundfinanzierung der Hochschulen", "zitat": "Die Hochschulfinanzierung gestalten wir stabil und verlässlich, analog zum Pakt für Forschung und Innovation (PFI).", "seite": 43 },
+    { "beschreibung": "Hochschulgebäude sanieren und neu bauen über eine vom Land ausfinanzierte Hochschulbaugesellschaft.", "ursachen_ids": [7806], "zitat": "Wissenschaftsgebäude sanieren, modernisieren und bauen wir neu – über eine vom Land ausfinanzierte Hochschulbaugesellschaft.", "seite": 43 },
+    { "beschreibung": "Mehr dauerhafte Stellen für wissenschaftliches Personal, unbefristete Beschäftigung für Promovierte zum Regelfall machen.", "ursachen_ids": [7806], "zitat": "Wir schaffen frühzeitiger Perspektiven und mehr dauerhafte Stellen für wissenschaftliches Personal. Unbefristete Beschäftigung für promovierte Wissenschaftler*innen machen wir zum Regelfall.", "seite": 45 },
+    { "beschreibung": "Mentoring- und Trägerprogramme stärken, damit mehr junge Menschen aus Familien ohne Hochschulerfahrung ihr Studium schaffen.", "ursachen_ids": [7807], "zitat": "Mentoring- und Trägerprogramme stärken wir, damit mehr junge Menschen aus Nicht-Akademikerfamilien erfolgreich ins Studium finden.", "seite": 45 },
+    { "beschreibung": "Flexiblere Einstiegsmodelle mit Sprach- und Brückenkursen sowie studienvorbereitenden Angeboten erproben.", "ursachen_ids": [7807], "zitat": "Für Studierende aus Familien mit Flucht- und Migrationsgeschichte ist besonders die Studieneingangsphase sensibel. Deshalb erproben wir flexiblere Einstiegsmodelle mit Sprach- und Brückenkursen sowie studienvorbereitenden Angeboten, verbunden mit einer BAföG-fähigen Verlängerung.", "seite": 45 },
+    { "beschreibung": "Zentrale Anlaufstellen für Beratung und Orientierung schaffen, besonders für junge Menschen ohne akademischen Hintergrund.", "ursachen_ids": [7807], "zitat": "Besonders unterstützen wir junge Menschen ohne akademischen Hintergrund durch Beratung, Orientierung und Mentoring. Dafür schaffen wir zentrale Anlaufstellen (One-Stop-Agencies) sowie barrierefreie digitale Angebote.", "seite": 44 },
+    { "beschreibung": "Berufsbegleitende, hybride und duale Studienangebote ausbauen, damit erwerbstätige Studierende weniger belastet werden.", "ursachen_ids": [7807], "zitat": "Weil viele Studierende erwerbstätig sind, müssen Studienstrukturen stärker darauf reagieren. Wir bauen berufsbegleitende, hybride und duale Angebote aus, um Belastungen zu senken und Studienerfolg zu fördern.", "seite": 44 },
+    { "beschreibung": "Betreuungsschlüssel verbessern und Lehrverpflichtungen flexibilisieren, um die Betreuung im Studium zu stärken.", "ursachen_ids": [7807], "ursachen_offen": [7806], "zitat": "Studium soll forschungs- und kompetenzorientiert sein. Dafür verbessern wir Betreuungsschlüssel, flexibilisieren Lehrverpflichtungen und stärken Hochschuldidaktik.", "seite": 44 }
+  ],
+  "nicht_erfasst": [
+    { "ursache": 7805, "seiten": [62, 63], "grund": "Digitalisierung, Bearbeitungszeiten und proaktive Verwaltung nur allgemein für die Verwaltung, nicht für das BAföG. Nach dem Leitfaden nicht zu 5." }
+  ],
+  "neue_buendel": [
+    { "ursache": 7802, "name": "Wohnkostenpauschale", "seite": 44 },
+    { "ursache": 7806, "name": "Hochschulbau und Sanierung", "seite": 43 },
+    { "ursache": 7806, "name": "Dauerstellen und Befristung", "seite": 45 },
+    { "ursache": 7807, "name": "Mentoring und Trägerprogramme", "seite": 45 },
+    { "ursache": 7807, "name": "Einstiegsmodelle und Vorkurse", "seite": 45 },
+    { "ursache": 7807, "name": "Studienorientierung und Anlaufstellen", "seite": 44 },
+    { "ursache": 7807, "name": "Teilzeit- und duale Studienangebote", "seite": 44 },
+    { "ursache": 7807, "name": "Betreuungsschlüssel", "seite": 44 }
+  ],
+  "eigene_synonyme": [
+    { "begriff": "Studierendenwohnungen", "ursache": 7802, "richtung": "Geförderter Bau" },
+    { "begriff": "Brückenkurse", "ursache": 7807, "richtung": "Vorbereitung und Auswahl" }
+  ]
+}
+
+--- Protokoll ---
+Gelesen: Inhaltsverzeichnis (S. 3–5); Kapitel „Hochschule, Wissenschaft, Forschung“ (S. 43–45); Wohnen (S. 17, 21); Medizin (S. 33); Digitale Verwaltung und Haushalt (S. 62–63). Fundstellen aus dem Auftrag (S. 18, 21, 36, 44, 45, 62, 63) gelesen.
+Nicht erfasst:
+- S. 21: Ausnahme für Wohnformen für Studierende vom Mikroappartement-Verbot; keine eigene Zusage zum Wohnangebot, Thema 2.
+- S. 44: elternunabhängiges BAföG als Anspruch; gehört zu einer Ursache außerhalb dieses Auftrags.
+- S. 44: Semesterticket; Mobilität, nicht 78.
+- S. 44: Studium bleibt gebührenfrei; keine Ursache dieses Auftrags.
+- S. 33: Charité als Ausbildungsstätte für medizinische Berufe; keine Zusage zu Studienplätzen oder Zulassung.
+- S. 62–63: Once-Only und proaktive Verwaltung allgemein; kein BAföG-Bezug (R5).
+- S. 36: Investitionen in Lehre und Studienbedingungen; gleicher Hebel wie Grundfinanzierung (S. 43), dort erfasst.
+Richtungen ohne Maßnahme: 7801 Zulassung, NC, Auswahlverfahren, Vergabe (nichts gefunden); 7805 Bearbeitungszeit und Personal der BAföG-Ämter (nichts gefunden).
+Seiten ohne Text: 1, 2, 57, 65, 66 nicht betroffen.

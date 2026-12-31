@@ -1,0 +1,1936 @@
+{
+  "pruefsumme": "5bd781ad33ee5fda7f5cbe481bd5ebbe8717f06c6808837cebb9a423188ce282",
+  "thema": {
+    "id": 79,
+    "name": "Schulweg, Schulschließungen und freie Schulen",
+    "ziel": "Kinder erreichen eine passende Schule oder Kita sicher und mit zumutbarem Weg; Familien können sich auf den Standort verlassen und die gewählte Schule bezahlen."
+  },
+  "ursachen": [
+    {
+      "id": 7901,
+      "beschreibung": "Es gibt weniger kleine Kinder. In Ostdeutschland sank die Zahl der unter Dreijährigen 2020 bis 2025 um 21,4 %; das IW hält dort einen Rückbau der Kita-Plätze für unvermeidbar.",
+      "ebene": "land"
+    },
+    {
+      "id": 7902,
+      "beschreibung": "Länder knüpfen Schulen an Mindestzahlen, in Sachsen etwa 15 Kinder für die erste Grundschulklasse (Stand 2024). Werden sie nicht erreicht, kann der Standort infrage stehen.",
+      "ebene": "land"
+    },
+    {
+      "id": 7903,
+      "beschreibung": "Kreise sparen bei der Schülerbeförderung. 2026 strich der Landkreis Freudenstadt wegen seiner Haushaltslage Zuschüsse zu Schülerfahrkarten und erhöhte Eigenanteile.",
+      "ebene": "land"
+    },
+    {
+      "id": 7904,
+      "beschreibung": "Morgens häufen sich Fahrten zu Ausbildung und Beruf, der Nahverkehr wird überlastet. In Ingolstadt ist er laut Uni-Studie (2022) vor allem zwischen 7 und 8 Uhr stark gefragt.",
+      "ebene": "land"
+    },
+    {
+      "id": 7905,
+      "beschreibung": "Neun von zehn Eltern halten den Schulweg 2025 für sehr oder eher sicher. Wer ihn unsicher findet, nennt häufiger fehlende Radwege, schwer einsehbare Kreuzungen oder marode Straßen.",
+      "ebene": "land"
+    },
+    {
+      "id": 7906,
+      "beschreibung": "Autos und Elterntaxis vor der Schule gefährden Kinder. 2025 sagten rund zwei Drittel der befragten Eltern, ihre Schule habe ein Problem mit Elterntaxis.",
+      "ebene": "land"
+    },
+    {
+      "id": 7907,
+      "beschreibung": "Der Staat ersetzt freien Schulen nicht alle Kosten. In Sachsen erhalten neue Schulen anfangs 40 % des Ausgabensatzes; freie Schulen verlangen dort in der Regel Schulgeld.",
+      "ebene": "land"
+    },
+    {
+      "id": 7908,
+      "beschreibung": "Wo sich mehr Kinder anmelden, als Plätze da sind, gehen Erstwünsche leer aus. In Schleswig-Holstein geschah das 2025 an Gemeinschaftsschulen mit Oberstufe in 946 Fällen.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        7901,
+        7902
+      ],
+      "text": "Zu 1: Erhalt, Rückbau oder Finanzierung von Kitas bei sinkenden Kinderzahlen. Schulen gehören zu 2. Nicht: neue Kitaplätze oder Ausfälle (Thema 17), allgemeine Abwanderung (Thema 24). Geburtenförderung ohne Bezug zu Standorten: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        7902
+      ],
+      "text": "Zu 2: Mindestschüler- und Klassenzahlen, Schulverbünde, Außenstellen, Garantien für Schulstandorte, auch „Dorfschulen erhalten“. Nicht: Kitas (1). Schulzentren ohne Bezug zu kleinen Standorten: nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        7903,
+        7904
+      ],
+      "text": "Zu 3: Geld, Anspruch, Eigenanteil und Fahrtenangebot der Schülerbeförderung. Zu 4: volle Busse, Zusatzbusse, Sitzplatzanspruch, versetzter Schulbeginn. Nicht: allgemeiner ÖPNV (801), Fahrermangel (803). Verbilligte Tickets für Junge ohne Bezug zur Schulfahrt nicht."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        7905
+      ],
+      "text": "Zu 5: Radwege, Übergänge, Kreuzungen und Wegezustand mit ausdrücklichem Bezug zu Schulweg oder Kindern. Nicht: Radfahren allgemein (1204), zu schnelles Fahren (6405), Tempo 30 auch vor Schulen (6406), Straßensanierung (Thema 12). Ohne Schulbezug: nicht erfassen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        7906,
+        7905
+      ],
+      "text": "Zu 6: Schulstraßen, Hol- und Bringzonen, Halteverbote und Aktionen gegen Elterntaxis. Nicht: Parken allgemein (Thema 64). Sichere Wege ohne Bezug zu Autos vor der Schule gehören zu 5."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        7907
+      ],
+      "text": "Zu 7: Zuschüsse, Wartefrist, Bau- und Sachkosten freier Schulen sowie Höhe, Staffelung und Kontrolle von Schulgeld (Sonderungsverbot). Nicht: Schulgeld in Pflege- und Gesundheitsausbildungen. Bloßes Bekenntnis zu freien Schulen: nur als ursachen_offen."
+    },
+    {
+      "nr": 7,
+      "ursachen": [
+        7908
+      ],
+      "text": "Zu 8: Schulneubau mit Bezug zu fehlenden Plätzen, Aufnahmeverfahren, Schulbezirke, freie Schulwahl. Nicht: Sanierung (402), Ganztag (5207). Schulformfragen sind Haltungen. Zuzugssteuerung oder Übergangsempfehlung ohne Bezug zu Plätzen: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M001",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Schulwegeplanung einführen, um den täglichen Weg zur Schule sicherer zu machen.",
+      "zitat": "Um die Sicherheit von Kindern auf ihrem täglichen Weg zur Schule zu erhöhen, werden wir eine verbindliche Schulwegeplanung einführen.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "6e15d5a6cafdc745"
+    },
+    {
+      "kennung": "M002",
+      "ebene": "land",
+      "beschreibung": "Schulplätze nach Noten und Wohnortnähe vergeben, Losverfahren abschaffen",
+      "zitat": "Die Vergabe von Plätzen an weiterführenden Schulen muss sich konsequent an den Noten und der Wohnortnähe orientieren […] Die Vergabe von 30 % der Schulplätze über das Losverfahren werden wir abschaffen.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "b176a6dc9a6564d8"
+    },
+    {
+      "kennung": "M003",
+      "ebene": "land",
+      "beschreibung": "Private Schulen, die verstärkt Kinder aus benachteiligten Haushalten aufnehmen, sollen gezielt staatlich unterstützt werden.",
+      "zitat": "Private Schulen, die verstärkt Kinder aus benachteiligten Haushalten aufnehmen, sollen gezielt staatlich unterstützt werden, um soziale Selektion zu verhindern und gute Bildungschancen unabhängig vom Elternhaus zu gewährleisten.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "201eb41ddf2647c6"
+    },
+    {
+      "kennung": "M004",
+      "ebene": "land",
+      "beschreibung": "Schulentwicklungsplanung verbindlich koordinieren; Neu- und Ausbau dort, wo die Nachfrage hoch ist.",
+      "zitat": "Damit überall ausreichend Oberschulplätze vor Ort vorhanden sind, muss der [Land] die Schulentwicklungsplanung gemeinsam mit den Bezirken verbindlich koordinieren. […] Neu- und Ausbau müssen dort schnell entstehen, wo eine hohe Nachfrage ist.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "da1ddccd8dd59732"
+    },
+    {
+      "kennung": "M005",
+      "ebene": "land",
+      "beschreibung": "Kostenfreier Zugang zum Nahverkehr für Schulkinder, unabhängig vom Wohnort.",
+      "zitat": "Für Schulkinder und Auszubildende fordern wir einen kostenfreien Zugang zum Nahverkehr – unabhängig vom Wohnort und ohne bürokratische Hürden.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "8304e828caa7ed37"
+    },
+    {
+      "kennung": "M006",
+      "ebene": "land",
+      "beschreibung": "Mindestschülerzahlen senken: Der Bestand einer Grundschule soll schon ab 40 statt 60 Schülern gesichert sein.",
+      "zitat": "Wir werden deshalb die Verordnung zur Schulentwicklungsplanung überarbeiten und die Mindestschülerzahlen absenken. Der Bestand einer Grundschule soll nicht bis 60, sondern bis 40 Schülern gesichert sein.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "f074175a5b40b61c"
+    },
+    {
+      "kennung": "M007",
+      "ebene": "bund",
+      "beschreibung": "Kostenfreie Beförderung von Schüler*innen, damit gute Bildung nicht vom Geldbeutel abhängt.",
+      "zitat": "Wir fordern außerdem eine kostenfreie Verpflegung in Kitas und Schulen sowie eine kostenfreie Beförderung von Schüler*innen, damit gute Bildung nicht vom Geldbeutel abhängt",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "6510c17c75f30e7a"
+    },
+    {
+      "kennung": "M008",
+      "ebene": "land",
+      "beschreibung": "Kostenlose Beförderung von Schülern, Auszubildenden und Freiwilligendienstleistenden anstreben",
+      "zitat": "Wir streben eine kostenlose Beförderung von Schülern, Auszubildenden und Freiwilligendienstleistenden an.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "8b6d4d83c23d4afe"
+    },
+    {
+      "kennung": "M009",
+      "ebene": "land",
+      "beschreibung": "Fahrt- und Unterbringungskosten Berufsbildender Schulen durch Landesmittel abfedern",
+      "zitat": "[Partei] will die Attraktivität der beruflichen Bildung steigern, indem: […] finanzielle Härten durch unvermeidbare Fahrt- und Unterbringungskosten für den Besuch Berufsbildender Schulen durch Landesmittel und angemessene Arbeitgeberbeteiligung abgefedert werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "5f09d69a73bff722"
+    },
+    {
+      "kennung": "M010",
+      "ebene": "land",
+      "beschreibung": "Bildungsräume: Schulbauprogramm des Landes für Neu- und Erweiterungsbauten",
+      "zitat": "Bei der Planung und Errichtung von Neu- oder Erweiterungsbauten werden wir die Schulträger durch ein Schulbauprogramm des Landes unterstützen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7908
+      ],
+      "pruefsumme": "fdfbcb830ecbeeb8"
+    },
+    {
+      "kennung": "M011",
+      "ebene": "land",
+      "beschreibung": "Schülerbeförderung: Das Deutschlandticket für alle Schüler, mit Landeszuschüssen für die Kreise.",
+      "zitat": "Wir werden als Landesregierung dafür sorgen, dass alle Schüler das Deutschlandticket erhalten und dazu den Kreisen finanzielle Zuschüsse gewähren, wenn sie die Finanzierung nicht aus eigenen Mitteln bewältigen können.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "dda123e4f3547171"
+    },
+    {
+      "kennung": "M012",
+      "ebene": "land",
+      "beschreibung": "Ein größerer Anteil der Schulplätze soll über Losverfahren vergeben werden; Härtefall- und Geschwisterquote bleiben.",
+      "zitat": "Beim Übergangsverfahren an die weiterführende Schule wollen wir die Quote für Härtefälle und Geschwisterkinder beibehalten und den Anteil der über Los vergebenen Plätze ausbauen.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "1d70481edef8dfae"
+    },
+    {
+      "kennung": "M013",
+      "ebene": "bund",
+      "beschreibung": "Ehegattensplitting zum Familiensplitting ausweiten, um Familien mit Kindern steuerlich zu entlasten.",
+      "zitat": "Als eine der wichtigsten Maßnahmen […] fordern wir eine Ausweitung des Ehegattensplittings auf das Familiensplitting. […] Angesichts der in Deutschland deutlich zu geringen Geburtenrate schaffen wir dadurch auch einen Anreiz für mehr Kinder.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "f678a331ac6d5feb"
+    },
+    {
+      "kennung": "M014",
+      "ebene": "land",
+      "beschreibung": "Verkehrserziehung stärken und den Schulwegerlass überarbeiten",
+      "zitat": "Verkehrserziehung, Prävention und die Arbeit der Verkehrswachten werden gestärkt. Der Verkehrssicherheitsbeirat wird weiterentwickelt, der Schulwegerlass überarbeitet und Unfallprävention ausgebaut.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "18e9559753e8c41b"
+    },
+    {
+      "kennung": "M015",
+      "ebene": "land",
+      "beschreibung": "Echte Konnexität: Kommunen sollen die tatsächlichen Kosten übertragener Aufgaben ausgeglichen bekommen.",
+      "zitat": "Außerdem fordern wir echte Konnexität in Form einer Spitzabrechnung für kommunale Leistungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "4fcfc9abc8d7a1dc"
+    },
+    {
+      "kennung": "M016",
+      "ebene": "land",
+      "beschreibung": "Privatschulen für alle Kinder unabhängig von der finanziellen Lage der Eltern öffnen (Sonderungsverbot).",
+      "zitat": "Die Privatschulen öffnen wir entsprechend des verfassungsrechtlichen Sonderungsverbots weiter für alle Kinder, unabhängig von der finanziellen Situation der Eltern.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "0ae9a39f5ee1abca"
+    },
+    {
+      "kennung": "M017",
+      "ebene": "land",
+      "beschreibung": "Sicherere Schulwege, Kreuzungen und Querungen für schwächere Verkehrsteilnehmende, etwa mit Zebrastreifen und Ampeln",
+      "zitat": "Mit ausgebauten Kreuzungen, besseren Schulwegen und angepassten Geschwindigkeiten sorgen wir dafür, dass alle Menschen sicher an ihr Ziel kommen. Für den Weg zur Vision Zero werden wir: die Verkehrswege im Land so gestalten, dass schwächere Verkehrsteilnehmende sichere Wegeverbindungen haben, unter anderem durch mehr Beleuchtung, mehr „Zebrastreifen“ oder moderne Ampelanlagen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7905
+      ],
+      "pruefsumme": "cf0d1afdef87eeec"
+    },
+    {
+      "kennung": "M018",
+      "ebene": "land",
+      "beschreibung": "Einfachere Anordnung von Zebrastreifen, mit besonderem Fokus auf den Schutz von Kindern.",
+      "zitat": "Zudem wollen wir, dass Schulungen und Weiterbildungen durch die obere Verkehrsbehörde gezielt auf die Möglichkeiten der StVO-Novelle aufmerksam machen. Dazu gehört insbesondere die einfachere Anordnung von Zebrastreifen und weiterer Maßnahmen zur Verbesserung der Verkehrssicherheit, mit besonderem Fokus auf den Schutz von Kindern.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "c07edb32c9be5646"
+    },
+    {
+      "kennung": "M019",
+      "ebene": "land",
+      "beschreibung": "Dauerhafter Erhalt und Weiterentwicklung von Förderschulen als gleichwertige Wahlmöglichkeit.",
+      "zitat": "DauerhaŌer Erhalt und Weiterentwicklung von Förderschulen als gleichwerƟge Wahlmöglichkeit",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "b40ae9b9f2ad1f69"
+    },
+    {
+      "kennung": "M020",
+      "ebene": "land",
+      "beschreibung": "Kosten der Schulwegbeförderung und der Schwimmbusse sollen den Bezirken vom Land erstattet werden.",
+      "zitat": "Die Kosten für Schulwegbeförderung und Schwimmbusse müssen den Bezirken vom Land erstattet werden.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "a3de26051c9ca3ab"
+    },
+    {
+      "kennung": "M021",
+      "ebene": "land",
+      "beschreibung": "Gleichstellungsbeauftragten durch einen Familienbeauftragten ersetzen, der die Auswirkungen auf die Geburtenrate bewertet.",
+      "zitat": "So werden wir etwa den „Gleichstellungsbeauftragten“ durch einen „Familienbeauftragten“ ersetzen. Zu seinen Aufgaben gehören die Bewertung der Auswirkungen allen staatlichen Handelns auf die Geburtenrate",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "e4c7f9e3f5c8bffb"
+    },
+    {
+      "kennung": "M022",
+      "ebene": "land",
+      "beschreibung": "Deckelung der Plätze an grundständigen Gymnasien aufheben",
+      "zitat": "Die Deckelung der Plätze an grundständigen Gymnasien wollen wir aufheben.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "bf7849216e43b007"
+    },
+    {
+      "kennung": "M023",
+      "ebene": "land",
+      "beschreibung": "Kommunen sollen Schulen in ländlichen Räumen zu Dritten Orten mit Mehrzwecknutzung weiterentwickeln können.",
+      "zitat": "Eine weitere Möglichkeit, Schulen in ländlichen Räumen zu erhalten, ist es, den Kommunen zu ermöglichen, diese zu Dritten Orten weiterzuentwickeln und so eine Mehrzwecknutzung der Gebäude nach dem Unterricht sowie am Wochenende zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "94706bd09ccf7be7"
+    },
+    {
+      "kennung": "M024",
+      "ebene": "land",
+      "beschreibung": "Bezirke verlässlich finanzieren und das Konnexitätsprinzip umsetzen, auch für Schulen.",
+      "zitat": "Jugend- und Sozialämter, saubere Straßen, Schulen und soziale Einrichtungen sichern den Alltag in den Kiezen. Wir stehen für eine verlässliche Finanzierung dieser Aufgaben. Dafür reformieren wir das Finanzierungsmodell der Bezirke, setzen das Konnexitätsprinzip konsequent um",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "91691d788ba5d20a"
+    },
+    {
+      "kennung": "M025",
+      "ebene": "land",
+      "beschreibung": "Bildungsfrieden verhandeln, damit sichere Schulstandorte sichergestellt werden.",
+      "zitat": "Einen Bildungsfrieden verhandeln, damit insbesondere durchgängige Bildungsbiografien, sichere Schulstandorte, gute Arbeitsbedingungen und zuverlässige Unterrichtsversorgung sichergestellt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "c903c022d208f094"
+    },
+    {
+      "kennung": "M026",
+      "ebene": "land",
+      "beschreibung": "Schulverbünde und Campusschulen fördern, um Bildungsangebote wohnortnah zu sichern.",
+      "zitat": "Ein neuer Schulentwicklungsplanungsansatz soll innovative Modelle wie z.B. Schulverbünde und Campusschulen fördern, um Bildungsangebote wohnortnah zu sichern.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "a756ad5c0c95a486"
+    },
+    {
+      "kennung": "M027",
+      "ebene": "land",
+      "beschreibung": "Faire Entwicklungsbedingungen für bestehende Schulen in freier Trägerschaft",
+      "zitat": "Wir setzen uns ebenso für faire Entwicklungsbedingungen der bestehenden Schulen in freier Trägerschaft ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7907
+      ],
+      "pruefsumme": "212c6b887b8e5511"
+    },
+    {
+      "kennung": "M028",
+      "ebene": "land",
+      "beschreibung": "Keine Schullaufbahnempfehlung mehr am Ende der Grundschulzeit",
+      "zitat": "Für die Schulwahl am Ende der Grundschulzeit sollen die Eltern dann Beratungsangebote, aber keine Schullaufbahnempfehlung mehr erhalten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7908
+      ],
+      "pruefsumme": "3bf51d54d9917acd"
+    },
+    {
+      "kennung": "M029",
+      "ebene": "land",
+      "beschreibung": "Höhere Kapazitäten auf stark genutzten Regionalstrecken des Schienenverkehrs",
+      "zitat": "Der Schienenverkehr wird gezielt gestärkt: durch höhere Kapazitäten auf stark genutzten Regionalstrecken, die Sicherung bestehender Verbindungen wie der RB 20, die Reaktivierung stillgelegter Strecken und zusätzliche Haltepunkte.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7904
+      ],
+      "pruefsumme": "9bbdd946b4dfddf2"
+    },
+    {
+      "kennung": "M030",
+      "ebene": "bund",
+      "beschreibung": "Schulgeldfreie, vergütete Ausbildungen im Maßnahmenpaket zur Fachkräftesicherung.",
+      "zitat": "Wir setzen ein Maßnahmenpaket zur Fachkräftesicherung um. Darin machen wir uns für schulgeldfreie, vergütete Ausbildungen […] stark.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7907
+      ],
+      "pruefsumme": "ddada568f145d357"
+    },
+    {
+      "kennung": "M031",
+      "ebene": "land",
+      "beschreibung": "Schulverbünde flexibler machen: bis zu drei Schulen ab 100 Schülern ohne weitere Vorgaben.",
+      "zitat": "Der Schulverbund muss flexibler werden: Bis zu drei Schulen bei einer Gesamtschülerzahl von mindestens 100 ohne weitere Vorgaben.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "a2dd194b01f75d4c"
+    },
+    {
+      "kennung": "M032",
+      "ebene": "land",
+      "beschreibung": "Rechtsverbindlicher Anspruch auf Beförderung zum schulischen Schwimmunterricht",
+      "zitat": "Im Schulgesetz wird [Partei] einen rechtsverbindlichen Anspruch auf Beförderung […]",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "6f7633faa2f054d6"
+    },
+    {
+      "kennung": "M033",
+      "ebene": "land",
+      "beschreibung": "Garantie für eine wohnortnahe Tagesbetreuung für jedes Kind.",
+      "zitat": "Eine Garantie für eine wohnortnahe Tagesbetreuung für jedes Kind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "2c4648dc9ae782cb"
+    },
+    {
+      "kennung": "M034",
+      "ebene": "land",
+      "beschreibung": "Mindestjahrgangsstärken für Anfangsklassen aufheben; Schulträger entscheiden über Standorte",
+      "zitat": "[Partei] wird deshalb die Mindestjahrgangsstärken für die Bildung von Anfangsklassen an öffentlichen Schulen aufheben und durch globale Personalzuweisungen ersetzen, damit Schulstandorte nicht mehr durch schwankende Schüler:innenzahlen zur Disposition gestellt werden",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "60890c7b4a52d766"
+    },
+    {
+      "kennung": "M035",
+      "ebene": "land",
+      "beschreibung": "Sinkende Kinderzahlen nicht für Personalabbau in der Kita nutzen, sondern für kleinere Gruppen",
+      "zitat": "Sinkende Geburtenzahlen dürfen deshalb kein Vorwand für Stellenabbau sein. […] Wir verbessern die Betreuungsschlüssel deutlich und nutzen sinkende Geburtenzahlen für kleinere Gruppen statt für Personalabbau.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "796b5e63eb0200c9"
+    },
+    {
+      "kennung": "M036",
+      "ebene": "land",
+      "beschreibung": "Neue Aufgaben an Kommunen nur mit vollständiger Gegenfinanzierung übertragen (Konnexität).",
+      "zitat": "Neue Aufgaben dürfen Kommunen nur übertragen werden, wenn sie vollständig gegenfinanziert sind.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "a6212c445b5595ca"
+    },
+    {
+      "kennung": "M037",
+      "ebene": "land",
+      "beschreibung": "Landesweites Radverkehrsnetz mit sicheren Schulwegen ausbauen",
+      "zitat": "Ein landesweites, geschlossenes Radverkehrsnetz wird ausgebaut: sichere Schulwege, Verbindungen zwischen Orten, Radinfrastruktur an Bahnhöfen und Haltepunkten sowie Radschnellverbindungen im Umfeld der Oberzentren.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "d618af78ffd46ec1"
+    },
+    {
+      "kennung": "M038",
+      "ebene": "land",
+      "beschreibung": "Beförderung von Schülern nicht aus Regionalisierungsmitteln finanzieren",
+      "zitat": "Die Beförderung von Schülern, Auszubildenen und Freiwilligendienstleistenden wird nicht aus Regionalisierungsmitteln finanziert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "fbef93b5df166eec"
+    },
+    {
+      "kennung": "M039",
+      "ebene": "land",
+      "beschreibung": "Online-Portal mit schulscharfen Daten zur Über- und Unternachfrage bei den Schulanmeldungen",
+      "zitat": "Für größtmögliche Transparenz bei der Schulwahl schafft [Partei] ein Online-Portal: mit schulscharfen Daten zur Über- und Unternachfrage bei den Anmeldungen",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "66babe26a9138f3c"
+    },
+    {
+      "kennung": "M040",
+      "ebene": "land",
+      "beschreibung": "Der Eigenanteil der Kitaträger an der Platzfinanzierung soll schrittweise abgeschmolzen werden.",
+      "zitat": "Kitas sind strukturell unterfinanziert. Wir werden den derzeitigen Eigenanteil der Kitaträger zur Platzfinanzierung von 5 Prozent schrittweise abschmelzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "64b0c6bc5073df90"
+    },
+    {
+      "kennung": "M041",
+      "ebene": "land",
+      "beschreibung": "Erhalt aller Kita-, Schul- und Hortstandorte im Land",
+      "zitat": "Wir wollen: […] den Erhalt aller Kita-, Schul- und Hortstandorte im Land",
+      "ursachen_ids": [
+        7901,
+        7902
+      ],
+      "pruefsumme": "57b9554b92087f23"
+    },
+    {
+      "kennung": "M042",
+      "ebene": "land",
+      "beschreibung": "Kita-Eigenbetriebe finanziell stabilisieren, damit es auch bei schwankender Geburtenrate ein wohnortnahes Kita-Angebot in allen Bezirken gibt.",
+      "zitat": "[Partei] steht fest zu den Kita-Eigenbetrieben des Landes [Land]. Sie sichern die Daseinsvorsorge in der Grundstruktur. Wir stabilisieren ihre Finanzierung durch zusätzliche Investitionsmittel, berücksichtigen dabei schwankende Geburtenrate und ermöglichen mit den Eigenbetrieben ein wohnortnahes Kita-Angebot in allen Bezirken.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "ae2a8f42c973335a"
+    },
+    {
+      "kennung": "M043",
+      "ebene": "land",
+      "beschreibung": "Sichere Gehwege, Zebrastreifen und Querungshilfen vorrangig im Umfeld von Schulen ausbauen.",
+      "zitat": "Sichere Gehwege, abgesenkte Bordsteine, Zebrastreifen, Querungshilfen und gut geschaltete Ampeln sind Teil einer funktionierenden Daseinsvorsorge. Gerade im Umfeld von Schulen, Kitas, Senioreneinrichtungen, Krankenhäusern und Arztpraxen müssen sichere Wege oberste Priorität haben.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "6f4d7a5c45f66855"
+    },
+    {
+      "kennung": "M044",
+      "ebene": "land",
+      "beschreibung": "Schulen in freier Trägerschaft verlässlicher unterstützen, Förderprogramme öffnen und Zuschüsse jährlich anpassen.",
+      "zitat": "Deshalb werden wir dafür sorgen, dass das Land die Schulen in freier Trägerschaft verlässlicher als bisher unterstützt und an Förderprogrammen beteiligt. Für mehr Planungssicherheit soll die Anpassung der Kopfsätze künftig jährlich erfolgen.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "c9909c5047819147"
+    },
+    {
+      "kennung": "M045",
+      "ebene": "land",
+      "beschreibung": "Kostenloses Schülerticket in der gesamten Region [Land]-[Land] anstreben.",
+      "zitat": "Deshalb wollen wir die Tarifstruktur zwischen [Land] und [Land] neu ordnen, Pendlerverkehre stärker berücksichtigen und uns für ein kostenloses Schülerticket in der gesamten Region einsetzen.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "79180b5c109fa260"
+    },
+    {
+      "kennung": "M046",
+      "ebene": "land",
+      "beschreibung": "Bus und Bahn auf Stundenplan und Vereinszeiten abstimmen, Schul- und Praktikumswege ohne Auto ermöglichen",
+      "zitat": "Wir wollen: […] verlässliche Verbindungen schaffen – Bus/Bahn auf Stundenplan und Vereinszeiten abstimmen, auch abends und am Wochenende, Schul-/Praktikumswege ohne Auto ermöglichen",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7904
+      ],
+      "pruefsumme": "eba60ec44a8d4dd9"
+    },
+    {
+      "kennung": "M047",
+      "ebene": "land",
+      "beschreibung": "Integrierte Sekundarschulen beim Ausbau mit Werkstätten bevorzugen",
+      "zitat": "Integrierte Sekundarschulen, die über keine eigene gymnasiale Oberstufe verfügen, wollen wir beim Ausbau mit Werkstätten privilegieren.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "872487dfcf2ed849"
+    },
+    {
+      "kennung": "M048",
+      "ebene": "land",
+      "beschreibung": "Freie Schulen sollen dieselben Kostensätze pro Kind wie staatliche Spezialschulen erhalten; Inklusionskosten werden angerechnet.",
+      "zitat": "Freie Schulen sollen die gleichen Kostensätze pro Kind bekommen wie staatliche Spezialschulen und Inklusionskosten müssen dabei nach Förderschwerpunkten angemessen berücksichtigt und angerechnet werden.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "9e7be377d0f6d305"
+    },
+    {
+      "kennung": "M049",
+      "ebene": "land",
+      "beschreibung": "Kostenlose Schülerbeförderung, auch zur nicht zuständigen Schule",
+      "zitat": "Eine kostenlose Schülerbeförderung, die auch den Besuch der örtlich nicht zuständigen Schule umfassen kann, ist für uns selbstverständlich.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "f61ef48b1b2be78f"
+    },
+    {
+      "kennung": "M050",
+      "ebene": "bund",
+      "beschreibung": "Strikte Einhaltung des Konnexitätsprinzips, wonach die veranlassende Ebene die Kosten trägt.",
+      "zitat": "Das Konnexitätsprinzip wird im Artikel 104a des Grundgesetzes geregelt. Es besagt, dass diejenige staatliche Ebene, die eine Ausgabe veranlasst, auch die damit verbundene Finanzierung zu leisten hat („Wer bestellt, bezahlt“). In der Praxis wird dieses Prinzip zulasten insbesondere der Kommunen nicht durchgehend eingehalten, was dort zu erheblichen finanziellen Belastungen führt. Wir fordern die strikte Einhaltung des verfassungsrechtlich geregelten Prinzips.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "2eadaee3fa1b7969"
+    },
+    {
+      "kennung": "M051",
+      "ebene": "land",
+      "beschreibung": "Freie Schulwahl auch über Landkreisgrenzen hinweg ermöglichen.",
+      "zitat": "Freie Schulwahl auch über Landkreisgrenzen ermöglichen",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "ab7120151cff7c0e"
+    },
+    {
+      "kennung": "M052",
+      "ebene": "land",
+      "beschreibung": "Leerstehende Schulräume erfassen und anderen Schulen zur Verfügung stellen, bevor Schulen umgewandelt werden.",
+      "zitat": "Vor Schulumwandlungen sind vorhandene Kapazitäten konsequent zu nutzen. Leer stehende oder untergenutzte Räume, etwa an Oberstufenzentren, sollen systematisch erfasst und anderen Schulen zur Verfügung gestellt werden.",
+      "ursachen_ids": [
+        7908
+      ],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "1551951c0c6dfe6f"
+    },
+    {
+      "kennung": "M053",
+      "ebene": "land",
+      "beschreibung": "Mindestklassenstärke von 15 Schülern in ländlichen Regionen beibehalten, damit Grundschulen nicht schließen.",
+      "zitat": "Um weitere Schließungen von Grundschulen zu vermeiden, muss die Mindestklassenstärke in ländlichen Regionen von 15 Schülern beibehalten und die Zweizügigkeit nicht zur Bedingung werden.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "c6512951fb6d7a02"
+    },
+    {
+      "kennung": "M054",
+      "ebene": "land",
+      "beschreibung": "Ein Deutschlandticket für alle Schülerinnen und Schüler",
+      "zitat": "Ein Deutschlandticket für alle Schülerinnen und Schüler verbessert die Mobilität im Alltag.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "802ef18541ff2598"
+    },
+    {
+      "kennung": "M055",
+      "ebene": "land",
+      "beschreibung": "Baukostenzuschüsse für freie Schulen stärken, um zusätzliche Schulplätze zu schaffen.",
+      "zitat": "Mit einer Stärkung des Baukostenzuschussprogramms für Schulen in freier Trägerschaft wollen wir zusätzliche Schulplätze schaffen, die Wahlfreiheit der Eltern stärken und öffentliche Schulen entlasten.",
+      "ursachen_ids": [
+        7907,
+        7908
+      ],
+      "pruefsumme": "5b6707b60324a907"
+    },
+    {
+      "kennung": "M056",
+      "ebene": "land",
+      "beschreibung": "Baby-Begrüßungsgeld von 3.000 Euro für Eltern mit Hauptwohnsitz in [Land]",
+      "zitat": "Wir werden ein Baby-Begrüßungsgeld in Höhe von 3.000 Euro einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "1e779810bb3a5d84"
+    },
+    {
+      "kennung": "M057",
+      "ebene": "bund",
+      "beschreibung": "Bessere Nahmobilität mit sicheren Schulwegen und Radwegen.",
+      "zitat": "Zudem setzen wir auf bessere Nahmobilität wie sichere Schulwege und Radwege.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "0667f02190cc7b6b"
+    },
+    {
+      "kennung": "M058",
+      "ebene": "land",
+      "beschreibung": "Finanzierung freier Schulen rechtssicher, transparent und planbar ausgestalten; Berechnungsgrundlagen offenlegen",
+      "zitat": "Wir werden: […] die Finanzierung der Schulen in freier Trägerschaft rechtssicher, transparent und planbar ausgestalten, die Berechnungsgrundlagen regelmäßig offenlegen und Benachteiligungen gegenüber vergleichbaren öffentlichen Angeboten abbauen",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "0eaa340418ce3975"
+    },
+    {
+      "kennung": "M059",
+      "ebene": "land",
+      "beschreibung": "Weiter für ein wohnortnahes Grundschulangebot einsetzen, auch als Abteilungen größerer Schulverbünde",
+      "zitat": "Wir werden uns weiter für ein wohnortnahes Grundschulangebot einsetzen. Besonders dem ländlichen Raum kommt dies zugute. Grundschulen können dabei, ähnlich einer Dorfschule, als Abteilungen größerer Schulverbünde geführt werden.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "25405bfb4a80ad7a"
+    },
+    {
+      "kennung": "M060",
+      "ebene": "land",
+      "beschreibung": "Berufsbildende Schulen in ihrer Struktur erhalten.",
+      "zitat": "Gut erreichbare und gut ausgestattete Berufsbildenden Schulen sind für uns unverzichtbar und werden in ihrer Struktur erhalten.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "1eac3f438c5a9deb"
+    },
+    {
+      "kennung": "M061",
+      "ebene": "land",
+      "beschreibung": "Fortbestand der Förderschulen sichern",
+      "zitat": "Dem Elternwillen entsprechend wird [Partei] den Fortbestand der Förderschulen sichern.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "52cc9417876949d7"
+    },
+    {
+      "kennung": "M062",
+      "ebene": "land",
+      "beschreibung": "Wartezeit für Freie Schulen auf ein Jahr begrenzen, Kosten danach nachträglich erstatten",
+      "zitat": "Wir setzen uns für eine leichtere Gründung von Freien Schulen ein. Die Wartezeit sollte auf ein Jahr beschränkt werden, die Kosten müssen dann nachträglich erstattet werden.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "c992b96b81f11600"
+    },
+    {
+      "kennung": "M063",
+      "ebene": "bund",
+      "beschreibung": "Erhalt der Förderschulen als Regelfall für Schüler mit sonderpädagogischem Förderbedarf.",
+      "zitat": "[Partei] setzt sich deshalb für den Erhalt der Förderschulen ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "cfd0c98ae680e5c7"
+    },
+    {
+      "kennung": "M064",
+      "ebene": "land",
+      "beschreibung": "Schulnetzwerke statt Schließung: Standorte organisatorisch zusammenführen, Unterricht und Fachpersonal teilen.",
+      "zitat": "Deshalb setzen wir auf Schulnetzwerke statt kalter Schließungslogik: Mehrere Standorte können organisatorisch zusammengeführt werden, Unterrichtsangebote und Fachpersonal werden geteilt – und dort, wo es sinnvoll ist, kommt die Lehrkraft zum Standort, nicht das Kind zum entfernten Zentrum.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "795710a994f4bf87"
+    },
+    {
+      "kennung": "M065",
+      "ebene": "land",
+      "beschreibung": "Sonderstatus „Dorfgrundschule“ für kleine Grundschulen in ländlichen Räumen, mit Modellen für jahrgangsübergreifendes Lernen.",
+      "zitat": "Darum sollen kleine Grundschulen in ländlichen Räumen erhalten bleiben, um kurze Schulwege zu gewährleisten und lebendige Dorfgemeinschaften zu erhalten. Dafür soll der Sonderstatus „Dorfgrundschule“ geschaffen und modellhaft Lösungen mit jahrgangsübergreifendem Lernen, digitaler Unterstützung und multiprofessionellen Schulteams entwickelt werden.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "9b56a4923c57cc38"
+    },
+    {
+      "kennung": "M066",
+      "ebene": "land",
+      "beschreibung": "Finanzierung der Landesmittel für frühkindliche Betreuung in Kitas überprüfen und an die tatsächlichen Notwendigkeiten anpassen",
+      "zitat": "Wir werden: […] die Finanzierung des Landes für die frühkindliche Betreuung in Kitas und Kindertagespflegestellen überprüfen und an die tatsächlichen Notwendigkeiten anpassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "a0911bad21f46510"
+    },
+    {
+      "kennung": "M067",
+      "ebene": "land",
+      "beschreibung": "Kita-Netz auch bei sinkenden Kinderzahlen erhalten, besonders im ländlichen Raum, mit zusätzlichen Personalmitteln",
+      "zitat": "Diese Stärke soll erhalten bleiben – auch bei sinkenden Kinderzahlen. Mit Kita STABIL werden zusätzliche Personalmittel bereitgestellt, um Fachkräfte zu entlasten und das Kita-Netz insbesondere im ländlichen Raum zu sichern.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "b911681e47271d79"
+    },
+    {
+      "kennung": "M068",
+      "ebene": "land",
+      "beschreibung": "Kommunale Finanzierung von Aufgabenübertragungen vollständig sichern, Konnexitätsprinzip anwenden.",
+      "zitat": "Wir stehen dafür ein, dass Aufgabenübertragungen an die Kommunen zukünftig vollständig finanziert werden. Das Konnexitätsprinzip wird uneingeschränkt angewendet, bestehende Aufgabenübertragungen werden überprüft und nachfinanziert.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "9f324ba0daa665de"
+    },
+    {
+      "kennung": "M069",
+      "ebene": "land",
+      "beschreibung": "Landeseinheitlich subventioniertes Deutschlandticket für Schüler*innen; Schülerverkehr nicht mehr aus Regionalisierungsmitteln.",
+      "zitat": "Schüler*innen sollen landeseinheitlich ein subventioniertes Deutschlandticket erhalten; der Schülerverkehr darf dabei nicht länger aus den Regionalisierungsmitteln finanziert werden.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "ab5ef871314e8812"
+    },
+    {
+      "kennung": "M070",
+      "ebene": "land",
+      "beschreibung": "Keine öffentlichen Baukostenzuschüsse und keine verkürzten Wartezeiten für die Neugründung freier Schulen.",
+      "zitat": "Öffentliche Baukostenzuschüsse, verkürzte Wartezeiten und andere Anreize für die Neugründung von Schulen in freier Trägerschaft lehnen wir ab, insbesondere im Primarbereich.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "34d09f198f107700"
+    },
+    {
+      "kennung": "M071",
+      "ebene": "land",
+      "beschreibung": "Übernahme der Transportkosten für Kinder mit Beeinträchtigungen, die für den Schulweg einen Fahrdienst brauchen, in Schul- und Ferienzeiten.",
+      "zitat": "Für uns darf das Recht auf Bildung und Teilhabe am sozialen Leben nicht am Schulweg scheitern. Deshalb übernehmen wir die Transportkosten für alle Kinder mit Beeinträchtigungen, die für den Weg zur Schule auf einen Fahrdienst angewiesen sind, sowohl in den Schul- wie auch in den Ferienzeiten.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "fdb5347b5d366e7b"
+    },
+    {
+      "kennung": "M072",
+      "ebene": "land",
+      "beschreibung": "Vollkostenmodell für Freie Schulen statt 93 % der vergleichbaren Personalkosten",
+      "zitat": "Für die Freien Schulen wollen wir ein bedingungsloses Vollkostenmodell statt nur 93 % der vergleichbaren Personalkosten.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "b8abc3ed5f26d7f8"
+    },
+    {
+      "kennung": "M073",
+      "ebene": "bund",
+      "beschreibung": "Schulstraßen unterstützen, um den Weg zur Schule sicherer zu machen.",
+      "zitat": "Wir wollen die Verkehrssicherheit auf dem Weg zur Schule verbessern und unterstützen daher u a das Modell der Schulstraße",
+      "ursachen_ids": [
+        7906
+      ],
+      "ursachen_offen": [
+        7905
+      ],
+      "pruefsumme": "2fa1b0d37664dae0"
+    },
+    {
+      "kennung": "M074",
+      "ebene": "land",
+      "beschreibung": "Landeseigenes Familiengeld, besonders für Mehrkindfamilien, ab Geburt jedes Kindes.",
+      "zitat": "Zur weiteren Entlastung der Familien werden wir ein landeseigenes Kindergeld einführen. Dieses „Familiengeld“ soll insbesondere Mehrkindfamilien finanziell stärken.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "5b2709b3285859a4"
+    },
+    {
+      "kennung": "M075",
+      "ebene": "land",
+      "beschreibung": "Land gleicht Kommunen bei übertragenen Pflichten die Kosten vollständig aus (Konnexität)",
+      "zitat": "Überträgt das Land oder der Bund den Kommunen neue Pflichten oder höhere Standards, gleicht es die entstehenden Kosten vollständig aus.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "e3ed8035e1420947"
+    },
+    {
+      "kennung": "M076",
+      "ebene": "land",
+      "beschreibung": "Beitragsfreie Kita sichern, bei höherer Kostenbeteiligung des Landes, um Kommunen zu entlasten.",
+      "zitat": "Beitragsfreie Kita sichern, bei gleichzeitig höherer Kostenbeteiligung des Landes, um Kommunen zu entlasten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "3ec6f58bb4d7cc40"
+    },
+    {
+      "kennung": "M077",
+      "ebene": "land",
+      "beschreibung": "Sichere Schulwege mit Tempo 30, gut markierten Querungen und weniger Elterntaxis",
+      "zitat": "Wir wollen: […] sichere Schulwege stärken – Tempo 30, gut markierte Querungen, weniger Elterntaxis, mehr Selbstständigkeit",
+      "ursachen_ids": [
+        7905,
+        7906
+      ],
+      "pruefsumme": "566ec1ee15b8bc20"
+    },
+    {
+      "kennung": "M078",
+      "ebene": "land",
+      "beschreibung": "Förderschulen dauerhaft erhalten und weiterentwickeln",
+      "zitat": "Diese Schulen wollen und werden wir deshalb dauerhaft erhalten und weiterentwickeln.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "9face3fa9a6f9637"
+    },
+    {
+      "kennung": "M079",
+      "ebene": "land",
+      "beschreibung": "Verteilungsquoten beim Übergang in die Grundschulen, für eine bessere Durchmischung der Klassen.",
+      "zitat": "Darüber hinaus soll durch Verteilungsquoten beim Übergang in die Grundschulen eine bessere Durchmischung von Schülern mit unterschiedlichem deutschen Sprachstand innerhalb der Bezirke erreicht werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7908
+      ],
+      "pruefsumme": "b61b0fece95ddf7c"
+    },
+    {
+      "kennung": "M080",
+      "ebene": "bund",
+      "beschreibung": "Privatisierungen im Bildungssektor ausschließen.",
+      "zitat": "Privatisierungen müssen für den Bildungssektor ausgeschlossen werden",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7907
+      ],
+      "pruefsumme": "5e4185f7cf63d7e1"
+    },
+    {
+      "kennung": "M081",
+      "ebene": "land",
+      "beschreibung": "Angebot an Kita-Plätzen erhalten und bedarfsgerecht ausbauen",
+      "zitat": "Wir werden das Angebot an Kita-Plätzen erhalten und bedarfsgerecht ausbauen.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "1049f64e9b5961d5"
+    },
+    {
+      "kennung": "M082",
+      "ebene": "land",
+      "beschreibung": "Fusionen und Umwandlungen von Schulen sollen durch verbindliche Verfahren unterstützt und beschleunigt werden.",
+      "zitat": "Durch verbindliche Verfahren mit klaren Zuständigkeiten sollen aber auch Fusionen und Umwandlungen unterstützt und beschleunigt werden.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "b1f9918ffc1fc9ef"
+    },
+    {
+      "kennung": "M083",
+      "ebene": "land",
+      "beschreibung": "Dauerhafter Erhalt der sonderpädagogischen Förderzentren als eigenständige Bildungsorte.",
+      "zitat": "Wir fordern deshalb den dauerhaften Erhalt der Förderzentren",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "7b23d23c42218851"
+    },
+    {
+      "kennung": "M084",
+      "ebene": "land",
+      "beschreibung": "Beleuchtung von Fußwegen verbessern, auch auf Schulwegen.",
+      "zitat": "Die Beleuchtung von Fußwegen werden wir weiter verbessern, insbesondere an Haltestellen, auf Schulwegen, in Parks sowie an schlecht einsehbaren Orten.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "a6463d78a4bb20a4"
+    },
+    {
+      "kennung": "M085",
+      "ebene": "land",
+      "beschreibung": "Schülerverkehr zusätzlich vom Land finanzieren, Regionalisierungsmittel vollständig in Bus und Bahn",
+      "zitat": "Wir wollen: […] die Bundes-Regionalisierungsmittel zu 100 Prozent in Bus und Bahn des Landes fließen lassen. Der Schülerverkehr wird zusätzlich finanziert.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "607f13a1c063347c"
+    },
+    {
+      "kennung": "M086",
+      "ebene": "land",
+      "beschreibung": "Bildungscampus unter einem Dach für verschiedene Schularten unterstützen, mit kurzen Wegen vor Ort.",
+      "zitat": "Wir wollen die Verbindung verschiedener Schularten und Institutionen unter dem Dach eines Bildungscampus strukturell, finanziell und inhaltlich unterstützen […]",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "a1ba9dd7967cbde2"
+    },
+    {
+      "kennung": "M087",
+      "ebene": "land",
+      "beschreibung": "Straßen vor Schulen und Kitas per rechtlicher Grundlage und Absperrungen als temporäre Schulstraßen sichern.",
+      "zitat": "Nach dem Pariser Modell der „temporären Schulstraßen“ werden wir die rechtlichen Voraussetzungen schaffen, geeignete Straßen vor Schulen und Kitas auch durch Absperrungen zu sichern.",
+      "ursachen_ids": [
+        7906
+      ],
+      "pruefsumme": "1b18b9ee178ee8c6"
+    },
+    {
+      "kennung": "M088",
+      "ebene": "land",
+      "beschreibung": "Bildungsgutscheine: Staatliche Finanzierung folgt dem Kind, Eltern wählen frei zwischen öffentlichen und privaten Ersatzschulen.",
+      "zitat": "Freie Schulauswahl und Einführung von Bildungsgutscheinen. Um Qualität und echte Chancengerechtigkeit zu ermöglichen, fordern wir mittelfristig die Einführung eines Systems von Bildungsgutscheinen. Staatliche Bildungsfinanzierung soll dem Schüler folgen und Eltern eine echte Wahlfreiheit zwischen öffentlichen und privaten Ersatz- und Ergänzungsschulen ermöglichen.",
+      "ursachen_ids": [
+        7907,
+        7908
+      ],
+      "pruefsumme": "b992f2985aae6bfa"
+    },
+    {
+      "kennung": "M089",
+      "ebene": "bund",
+      "beschreibung": "Soziales Marketing, um Paare zu ermutigen, ihre Kinderwünsche zu erfüllen.",
+      "zitat": "Durch soziales Marketing sollen Paare ermutigt werden, ihre Kinderwünsche zu erfüllen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "c3d7bfc3bd72e9ea"
+    },
+    {
+      "kennung": "M090",
+      "ebene": "land",
+      "beschreibung": "Radfahrausbildung der Grundschulkinder durch Landespolizei und Schulen fortführen.",
+      "zitat": "Bei der Radfahrausbildung im Grundschulalter setzen wir weiterhin auf die Durchführung durch die Landespolizei gemeinsam mit den Schulen und den Verkehrssicherheitsakteuren vor Ort.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7905
+      ],
+      "pruefsumme": "d701fee8205a3c60"
+    },
+    {
+      "kennung": "M091",
+      "ebene": "land",
+      "beschreibung": "Mindestschülerzahlen für Berufsschulklassen deutlich absenken, um Berufsschulstandorte zu erhalten",
+      "zitat": "Deshalb werden wir die Mindestschülerzahlen für Berufsschulklassen deutlich absenken, um die Anzahl der Berufsschulstandorte insbesondere im Osten des Landes wieder zu erhöhen.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "0586effedb03a5ef"
+    },
+    {
+      "kennung": "M092",
+      "ebene": "land",
+      "beschreibung": "Bei der Unterbringung Geflüchteter die Infrastruktur, unter anderem Kita- und Schulplätze, von Anfang an einplanen.",
+      "zitat": "Die Senatskommission Unterbringung soll sicherstellen, dass neue Standorte zügig identifiziert und beschlossen werden und notwendige Verbesserungen der lokalen Infrastruktur von Anfang an eingeplant sind, insbesondere beim Ausbau von Kita- und Schulplätzen sowie der Verkehrsinfrastruktur.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7908
+      ],
+      "pruefsumme": "4022db6db4a05928"
+    },
+    {
+      "kennung": "M093",
+      "ebene": "land",
+      "beschreibung": "Schullaufbahnempfehlung wieder verbindlich machen, entschieden anhand zentraler Klassenarbeiten.",
+      "zitat": "Deshalb werden wir die Schullaufbahnempfehlung wieder verbindlich machen. Um die Beurteilung zu objektivieren, sollen zentrale Klassenarbeiten durchgeführt werden, deren Ergebnis darüber entscheidet, welche Schulart empfohlen wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7908
+      ],
+      "pruefsumme": "9868245e6c3add5f"
+    },
+    {
+      "kennung": "M094",
+      "ebene": "land",
+      "beschreibung": "Frei werdende Lehrkraftkapazitäten für kleinere Klassen und Unterrichtsausfall-Abbau nutzen.",
+      "zitat": "Rechnerisch freiwerdende Personalkapazitäten nutzen wir für eine Beendigung des Unterrichtsausfalls, kleinere Klassen und eine bessere Förderung der Schülerinnen und Schüler.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "7a75612797ff6013"
+    },
+    {
+      "kennung": "M095",
+      "ebene": "bund",
+      "beschreibung": "Ehe-Start-Kredit für junge Paare bei Familiengründung, mit jedem Kind ein Teil erlassen.",
+      "zitat": "Junge Paare erhalten für die Erstanschaffungen bei Familiengründung unter bestimmten Voraussetzungen einen Ehe-Start-Kredit. Mit jedem Kind wird ein Teil des Kredits erlassen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "3206b3abf1c086a1"
+    },
+    {
+      "kennung": "M096",
+      "ebene": "land",
+      "beschreibung": "Bestehende [Land]-Rallye an den Schulen fortführen, zur Verkehrssicherheit auf dem Schulweg.",
+      "zitat": "Bereits bestehende Instrumente wie die „[Land] - Rallye“ an den Schulen wollen wir […]. Damit stärken wir auch die Verkehrssicherheit auf dem Weg zur Schule.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7905
+      ],
+      "pruefsumme": "970118c446a0edea"
+    },
+    {
+      "kennung": "M097",
+      "ebene": "land",
+      "beschreibung": "Verkehrsinfrastruktur an den Bedürfnissen von Schulen ausrichten.",
+      "zitat": "Die Verkehrsinfrastruktur werden wir an den Bedürfnissen von Schulen, Pendlern und regionalen Wirtschaftsstandorten ausrichten",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7904
+      ],
+      "pruefsumme": "876bc99273b52189"
+    },
+    {
+      "kennung": "M098",
+      "ebene": "land",
+      "beschreibung": "Sichere Wege für Kinder und Familien bei Baumaßnahmen an Radverkehrswegen",
+      "zitat": "Für ein [Land], in dem alle günstig und zuverlässig von Ahlbeck bis Zarrentin kommen, fordern wir: […] mehr Sicherheit für den Radverkehr: indem bei Baumaßnahmen alle Verkehrsteilnehmenden gleichberechtigt berücksichtigt werden und sichere, alltagstaugliche Wege für Kinder, Familien und Pendler entstehen.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "df17cc9b55a85143"
+    },
+    {
+      "kennung": "M099",
+      "ebene": "land",
+      "beschreibung": "Konnexität: Wer Aufgaben an die Kommunen überträgt, muss auch die Finanzierung sicherstellen.",
+      "zitat": "Das Konnexitätsprinzip ist strikt einzuhalten: Wer Aufgaben an die Kommunen überträgt, muss dementsprechend auch die Finanzierung sicherstellen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "d24ebad5c8ef7739"
+    },
+    {
+      "kennung": "M100",
+      "ebene": "land",
+      "beschreibung": "Finanzieller Ausgleich für Freie Schulen bei der Anwendung der Schulgeldtabelle",
+      "zitat": "Für die Anwendung der Schulgeldtabelle muss es künftig für die Schulen einen finanziellen Ausgleich geben.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "a7c3d26a10b98419"
+    },
+    {
+      "kennung": "M101",
+      "ebene": "land",
+      "beschreibung": "Kita-Räume und Personal sollen bei rückläufigen Kinderzahlen im System gehalten werden.",
+      "zitat": "In Zeiten rückläufiger Kinderzahlen wollen wir mit aller Kraft Kita-Ressourcen wie Raum und Personal im System halten, sodass sie weiterhin den Kindern und Familien dieser Stadt zugutekommen.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "78fd0690e8b81d3f"
+    },
+    {
+      "kennung": "M102",
+      "ebene": "land",
+      "beschreibung": "Gemeinsames Lernen bis Klasse 6 möglichst an einem Schulstandort",
+      "zitat": "Das gemeinsame Lernen bis Klasse 6 soll künftig möglichst an einem Schulstandort erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "ecc19bfb0d16f9ac"
+    },
+    {
+      "kennung": "M103",
+      "ebene": "land",
+      "beschreibung": "Verkehrssicherheit für Kinder verstärken, etwa durch Verkehrsberuhigung, Schulstraßen und Mobilitätsmanagement an Schulen.",
+      "zitat": "Die Maßnahmen zur Erhöhung der Verkehrssicherheit für Kinder und Jugendliche werden wir verstärken, bspw. durch Verkehrsberuhigung, Schulstraßen, das Mobilitätsmanagement an Schulen, familiengerechte Öffnungszeiten an Jugendverkehrsschulen und Mobilitätsbildung von der Kita bis zum Erwachsenenalter.",
+      "ursachen_ids": [
+        7905,
+        7906
+      ],
+      "pruefsumme": "6c25c248a6433b33"
+    },
+    {
+      "kennung": "M104",
+      "ebene": "land",
+      "beschreibung": "Den Probeunterricht für Gymnasien durch ein zugangsorientiertes Aufnahmeverfahren ersetzen.",
+      "zitat": "Die Instrumentalisierung des „Probeunterrichts“ in seiner aktuellen Form werden wir beenden und durch ein zugangsorientiertes Verfahren zu Aufnahmeprüfung für Gymnasien ersetzen, indem wir das Aufnahmeverfahren beim Notendurchschnitt, den einbezogenen Fächern und der wissenschaftlichen Belastbarkeit des Eignungstests anpassen.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "bc53a4ef6b5810e2"
+    },
+    {
+      "kennung": "M105",
+      "ebene": "land",
+      "beschreibung": "Oberstufenzentren als Schulverbund ermöglichen; Mindestjahrgangsstärke der gymnasialen Oberstufe auf 50 absenken",
+      "zitat": "Außerdem wollen wir die Bildung gymnasialer Oberstufenzentren als Kooperation mehrerer Gemeinschafts- und Gesamtschulen ermöglichen; die Mindestjahrgangsstärke in der gymnasialen Oberstufe soll allgemein wieder auf 50 Schüler:innen abgesenkt werden",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "094bf4f06b8c8006"
+    },
+    {
+      "kennung": "M106",
+      "ebene": "land",
+      "beschreibung": "PPP-Modelle für den bedarfsgerechten Ausbau schulischer Bildungsinfrastruktur.",
+      "zitat": "[Land] unterstützt gezielt Public Private Partnership-Modelle (PPP) für den Ausbau, die Modernisierung und den langfristigen Betrieb frühkindlicher und schulischer Bildungsinfrastruktur, um qualitativ hochwertige Lernräume bedarfsgerecht, zeitnah und kosteneffizient zu schaffen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7908
+      ],
+      "pruefsumme": "9c0d8218d0fc8402"
+    },
+    {
+      "kennung": "M107",
+      "ebene": "bund",
+      "beschreibung": "Betreuungsgehalt für Eltern, das nach Angabe des Programms die Nachfrage nach Kita-Plätzen deutlich senken soll.",
+      "zitat": "Der bestehende Fachkräftemangel kann vor allem durch das von uns geforderte Betreuungsgehalt reduziert werden, das die Nachfrage nach Kita-Plätzen deutlich senken wird.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "d72c4702078efd0b"
+    },
+    {
+      "kennung": "M108",
+      "ebene": "bund",
+      "beschreibung": "Bei der Geburt jedes Kindes Rückzahlung von 20.000 Euro an Rentenbeiträgen oder entsprechende Freistellung.",
+      "zitat": "Zur Herstellung der Lastengerechtigkeit soll bei der Geburt jedes Kindes eine Rückzahlung von 20.000 € an Rentenbeiträgen oder eine entsprechende Freistellung von künftigen Zahlungen erfolgen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "b1313a24e0306469"
+    },
+    {
+      "kennung": "M109",
+      "ebene": "land",
+      "beschreibung": "Der Probeunterricht beim Übergang an die weiterführende Schule soll abgeschafft werden.",
+      "zitat": "Den Probeunterricht wollen wir abschaffen.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "6c727dfc0a0aef92"
+    },
+    {
+      "kennung": "M110",
+      "ebene": "land",
+      "beschreibung": "[Land] Schulbauoffensive fortführen, um neue Schulplätze bedarfsgerecht zu schaffen.",
+      "zitat": "Deshalb werden wir die [Land] Schulbauoffensive konsequent fortführen. Sie ist ein Erfolgsmodell, um neue Schulplätze bedarfsgerecht zu schaffen […]",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "7432a297d665a9dc"
+    },
+    {
+      "kennung": "M111",
+      "ebene": "land",
+      "beschreibung": "Bekenntnis zu Schulen in freier Trägerschaft als verlässlichem Partner.",
+      "zitat": "Verlässlicher Partner für unsere Schulen in freier Trägerschaft bleiben: Freie Schulen sind ein unverzichtbarer Bestandteil unserer vielfältigen Bildungslandschaft. […] Als [Partei] bekennen wir uns zur Bedeutung von Schulen in freier Trägerschaft – in der Kinder- und Jugendbildung ebenso wie in der Erwachsenenbildung.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7907
+      ],
+      "pruefsumme": "3b6a133c619ddde5"
+    },
+    {
+      "kennung": "M112",
+      "ebene": "bund",
+      "beschreibung": "Erzieherausbildung und -weiterbildung generell schulgeldfrei stellen und angemessen vergüten.",
+      "zitat": "Indem wir die Erzieheraus- und Weiterbildung generell schulgeldfrei stellen und angemessen vergüten sowie die Ausbildungskapazitäten der Länder erhöhen, ermöglichen wir mehr Menschen den Zugang zur Ausbildung.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "1ef670f23dd1fb36"
+    },
+    {
+      "kennung": "M113",
+      "ebene": "land",
+      "beschreibung": "Konnexität zwischen Land und Kommunen umsetzen: Wer bestellt, muss auch bezahlen",
+      "zitat": "Wir sorgen dafür, dass unsere Kommunen funktionieren, indem wir: […] eine echte Umsetzung von Konnexität zwischen Land und den Kommunen fördern: Wer bestellt, muss auch bezahlen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "4754738174438ebf"
+    },
+    {
+      "kennung": "M114",
+      "ebene": "land",
+      "beschreibung": "Das Angebot an grundständigen Gymnasialplätzen erhöhen.",
+      "zitat": "Wir werden […] das Angebot an grundständigen Gymnasialplätzen erhöhen.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "29f825e452fa8181"
+    },
+    {
+      "kennung": "M115",
+      "ebene": "land",
+      "beschreibung": "Zuweisungsregeln aufheben, nach denen Kinder wegen des Landkreises eine entfernte statt der wohnortnahen Schule besuchen müssen.",
+      "zitat": "Regelungen, wonach Kinder nicht die wohnortnahe Schule besuchen dürfen, sondern eine entfernte Schule, weil sie in ihrem Landkreis liegt, sind aufzuheben.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "5510f8fc56391b0a"
+    },
+    {
+      "kennung": "M116",
+      "ebene": "land",
+      "beschreibung": "Sichtbeziehungen an Querungen und im Schulumfeld kontrollieren und verbessern",
+      "zitat": "Die Sichtbeziehungen an Knotenpunkten, Querungsstellen, Haltestellen sowie im Schulumfeld konsequent zu kontrollieren und zu verbessern.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "ae7edb863885bf47"
+    },
+    {
+      "kennung": "M117",
+      "ebene": "land",
+      "beschreibung": "Beförderung von Schüler*innen mit Behinderung soll sichergestellt und per Rechtsanspruch gesetzlich verankert werden.",
+      "zitat": "Die Beförderung von Schüler*innen, die aufgrund einer Behinderung nicht in der Lage sind, ihre Schule selbstständig zu erreichen, muss sichergestellt werden. […] Dafür wollen wir einen Rechtsanspruch gesetzlich verankern.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "244ac441069598ab"
+    },
+    {
+      "kennung": "M118",
+      "ebene": "land",
+      "beschreibung": "Vereinfachung der Finanzierung freier Schulen, Entlastung von Berichtspflichten und Verwaltung",
+      "zitat": "Freie Schulen mit unterschiedlichen pädagogischen Konzepten bereichern die Schullandschaft. Ihre Finanzierung wird partnerschaftlich vereinfacht und von übermäßigen Berichtspflichten und Verwaltung entlastet.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "d1377bdc6440fb8b"
+    },
+    {
+      "kennung": "M119",
+      "ebene": "land",
+      "beschreibung": "Zebrastreifen, Fahrradstreifen und sichere Kreuzungen an Schulwegen umsetzen.",
+      "zitat": "Zudem setzen wir konsequent […] Zebrastreifen, gut ausgebaute Fahrradstreifen und sichere Kreuzungen an Schulwegen um.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "25d99089bdf8ada8"
+    },
+    {
+      "kennung": "M120",
+      "ebene": "land",
+      "beschreibung": "Förderung freier Schulen stärker an sozialer Verantwortung ausrichten; Schulen mit mehr Kindern aus ärmeren Familien stärker fördern.",
+      "zitat": "Ihre Finanzierung soll zukünftig stärker die Übernahme sozialer Verantwortung widerspiegeln. Das bedeutet konkret, dass Privatschulen, die mehr Kinder aus ärmeren, bildungsfernen Familien unterrichten, stärker durch die öffentliche Hand gefördert werden.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "86687004871a66ad"
+    },
+    {
+      "kennung": "M121",
+      "ebene": "land",
+      "beschreibung": "Landesweites Schulwegsicherungsprogramm, vom Land gefördert, mit Beratung der Kommunen zur Schulwegplanung.",
+      "zitat": "Wir setzen uns für landesweit sichere Schulwege ein, um die Sicherheit und Mobilität von Kindern im Bildungsalltag zu gewährleisten. Hierfür haben wir uns die Einführung eines Schulwegsicherungsprogramms als Ziel gesetzt, welches durch das Land gefördert wird, um Kommunen aktiv bei der Schulwegplanung zu unterstützen und zu beraten.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "6e8f2544a5889d11"
+    },
+    {
+      "kennung": "M122",
+      "ebene": "land",
+      "beschreibung": "Bis 2030 in möglichst allen Kiezen Schulstraßen und Schulzonen einrichten.",
+      "zitat": "Damit Kinder sicher ankommen können – ohne gefährliche Rangiermanöver, unübersichtliche Situationen und Lärm –, schaffen wir bis 2030 in möglichst allen Kiezen Schulstraßen und Schulzonen nach dem Vorbild in der Singerstraße in Mitte, der Scharnweberstraße in Friedrichshain und der Wönnichstraße in [Land].",
+      "ursachen_ids": [
+        7906
+      ],
+      "pruefsumme": "2f0cf2b1d733e73e"
+    },
+    {
+      "kennung": "M123",
+      "ebene": "land",
+      "beschreibung": "Sichere Verbindungen unter anderem zu Schulen gezielt ausbauen.",
+      "zitat": "Vor allem in den Randlagen fehlen oft sichere Verbindungen zwischen Ortsteilen, Schulen, Wohngebieten und Bahnhöfen. Diese Verbindungen wollen wir gezielt ausbauen.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "b046c69dcef1decc"
+    },
+    {
+      "kennung": "M124",
+      "ebene": "land",
+      "beschreibung": "Belastbares Konzept für Kita-Bedarf und stabile Finanzierung bei sinkenden Geburtenzahlen vorlegen.",
+      "zitat": "Sinkende Geburtenzahlen führen regional zu Unterauslastung und nicht übernommenen Fachkräften, während Tarifsteigerungen die Kosten erhöhen. Auf diese Entwicklung wollen wir reagieren: Wir werden ein belastbares Konzept vorlegen, das den tatsächlichen Bedarf realistisch erfasst, eine stabile Finanzierung gewährleistet und gleichzeitig den Personalschlüssel verbessert.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "3b6e7e58c2dad89e"
+    },
+    {
+      "kennung": "M125",
+      "ebene": "land",
+      "beschreibung": "Kostengünstige, ganzjährig geltende Schüler:innentickets einführen",
+      "zitat": "Wir wollen: […] in einem ersten Schritt kostengünstige und ganzjährig geltende Schüler:innen-, Azubi-, Freiwilligendienstleistende-, Studierenden- und Sozialtickets durchsetzen",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "a32f7ed978e0e809"
+    },
+    {
+      "kennung": "M126",
+      "ebene": "land",
+      "beschreibung": "Flächendeckende, regelmäßige Verkehrserziehung in Kitas und Schulen.",
+      "zitat": "Ebenso setzen wir uns für eine flächendeckende, regelmäßige Verkehrserziehung in Kitas und Schulen, auch in höheren Klassen als Vorbereitung auf den Führerschein, ein",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7905
+      ],
+      "pruefsumme": "0a830984b5895427"
+    },
+    {
+      "kennung": "M127",
+      "ebene": "land",
+      "beschreibung": "Schulbauoffensive mit landesweiter und bezirklicher Schulentwicklungsplanung fortsetzen und wo möglich beschleunigen.",
+      "zitat": "Die [Land] Schulbauoffensive hat seit 2016 50.000 Schulplätze geschaffen, dennoch fehlen nach wie vor über 25.000 Schulplätze. Deshalb wollen wir die Schulbauoffensive ausgehend von einer wiedereinzuführenden landesweiten Schulentwicklungsplanung, die durch verbindliche bezirkliche Schulentwicklungsplanungen ergänzt wird, fortsetzen und wo möglich beschleunigen.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "747a9ab4c2e23bdf"
+    },
+    {
+      "kennung": "M128",
+      "ebene": "land",
+      "beschreibung": "Baby-Begrüßungsgeld: 2.000 Euro für die ersten beiden Kinder, 4.000 Euro für jedes weitere.",
+      "zitat": "Als Zeichen der Unterstützung für angehende Eltern werden wir ein Baby-Begrüßungsgeld in Höhe von 2.000 Euro für die ersten beiden Kinder und von 4.000 Euro für jedes weitere Kind einführen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "525ee944009fc324"
+    },
+    {
+      "kennung": "M129",
+      "ebene": "bund",
+      "beschreibung": "ÖPNV-Taktverkehr mit Schwerpunkt auf der Anbindung von Schulen.",
+      "zitat": "Der öffentliche Nahverkehr soll mittelfristig im ganzen Land ein alltagstaugliches Angebot mit verlässlichen Taktverkehren garantieren, mit Schwerpunkt auf die gute Anbindung von Schulen, Ausbildungsstätten und Freizeiteinrichtungen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "f61908d85b379a37"
+    },
+    {
+      "kennung": "M130",
+      "ebene": "land",
+      "beschreibung": "Kostenfreier ÖPNV für Schulkinder und Auszubildende.",
+      "zitat": "Kostenfreier ÖPNV für Schulkinder und Auszubildende.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "d1388f4a43e9d483"
+    },
+    {
+      "kennung": "M131",
+      "ebene": "land",
+      "beschreibung": "Schulneubauten ermöglichen, wo nötig.",
+      "zitat": "Wo nötig, werden auch Schulneubauten ermöglicht.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7908
+      ],
+      "pruefsumme": "fdf7ca7ecbf8022d"
+    },
+    {
+      "kennung": "M132",
+      "ebene": "land",
+      "beschreibung": "Programm „HeimatKita“: Kita-Versorgung in jedem Ort, Kleinst-Kitas werden vom Land unterstützt.",
+      "zitat": "Mit einem Programm „HeimatKita“ soll das Land ein Versprechen für jeden Ort im Land geben: Die nächste Kindertagesbetreuung ist entweder in derselben Ortschaft oder maximal 15 Minuten entfernt! Mit dem Programm werden auch Kleinst-Kitas finanziell, personell und organisatorisch vom Land unterstützt.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "caaa1724ffcfcb19"
+    },
+    {
+      "kennung": "M133",
+      "ebene": "land",
+      "beschreibung": "Konnexitätsgesetz einführen: Wer Aufgaben bestellt, bezahlt; gilt für Land und Bezirke.",
+      "zitat": "Um dieses Ziel zu erreichen, werden wir das in der [Land] Verfassung verankerte Konnexitätsgesetz im Rahmen der Finanzierung der Bezirke etablieren. Das heißt, wir werden mit Blick auf Land und Bezirke das Prinzip „Wer bestellt, bezahlt“ konsequent umsetzen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "d9c8074e3e50ac3c"
+    },
+    {
+      "kennung": "M134",
+      "ebene": "land",
+      "beschreibung": "Die Zahl der Gemeinschaftsschulen soll ausgebaut werden; die Bezirke sollen bis 2031 je mindestens zwei neue auf den Weg bringen.",
+      "zitat": "Wir werden die Anzahl der [Land] Gemeinschaftsschulen […] deutlich ausbauen. Dabei muss der [Land] eine stärker steuernde Rolle einnehmen und die Bezirke verpflichten, bis 2031 jeweils mindestens zwei neue Gemeinschaftsschulen auf den Weg zu bringen.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "dababfc4b0181361"
+    },
+    {
+      "kennung": "M135",
+      "ebene": "land",
+      "beschreibung": "Statt Schließungen: Unterstützung für Kitas und Erhalt kleiner Grundschulstandorte im ländlichen Raum.",
+      "zitat": "Der demografische Wandel stellt viele Kommunen vor zusätzliche Herausforderungen. Statt Schließungen braucht es Unterstützung: bessere Betreuungsschlüssel in Kitas, den Erhalt kleiner Grundschulstandorte im ländlichen Raum und eine vorausschauende Schulentwicklungsplanung.",
+      "ursachen_ids": [
+        7902
+      ],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "1fc19e096d2d0eb2"
+    },
+    {
+      "kennung": "M136",
+      "ebene": "land",
+      "beschreibung": "Kreuzungen entschärfen und Querungen sichern, besonders für Kinder.",
+      "zitat": "Wir entschärfen Kreuzungen, sichern Querungen und verbessern Wegweisungen – besonders wichtig für Kinder sowie Seniorinnen und Senioren.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "b5c21ff5dcd4dd31"
+    },
+    {
+      "kennung": "M137",
+      "ebene": "land",
+      "beschreibung": "Sichere Radwege für Kinder und Jugendliche mit Querungen, Beleuchtung und Abstellanlagen an Schule und Haltestelle",
+      "zitat": "Wir wollen: […] sichere Radwege für Kinder und Jugendliche ausbauen – durchgehende, geschützte Routen, gut sichtbare Querungen, Beleuchtung/Winterdienst, Abstellanlagen an Schule/Jugendort und Haltestelle",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "1bf6ce6aa1eae38d"
+    },
+    {
+      "kennung": "M138",
+      "ebene": "land",
+      "beschreibung": "Kostenfreies Deutschlandticket für alle unter 27, auch für den Schulweg",
+      "zitat": "Damit Mobilität für alle bezahlbar ist, werden wir: […] das Deutschlandticket für alle unter 27 kostenfrei machen, damit sie nicht nur zur Schule, Uni, Hochschule oder zum Ausbildungsplatz, sondern auch zu Freund*innen, Jugendclubs und Freizeiteinrichtungen mobil sein können.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "872a05a94a4fa37e"
+    },
+    {
+      "kennung": "M139",
+      "ebene": "land",
+      "beschreibung": "Vorübergehend nicht benötigte Kitaräume sollen für Kinder- und Jugendhilfe, Ganztagsgrundschule, Familienzentren und andere Nutzungen geöffnet werden.",
+      "zitat": "Wir werden vorübergehend nicht benötigte Kitaräume unbürokratisch für die Kinder- und Jugendhilfe, die Ganztagsgrundschule und das Familienzentrum aus dem Kiez öffnen, ebenso für Gemeinschaftsunterkünfte und Volkshochschulen.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "0f5e8b64b9b85744"
+    },
+    {
+      "kennung": "M140",
+      "ebene": "land",
+      "beschreibung": "Qualitative Mindeststandards für Schulen, darunter das Recht auf eine eigene Oberstufe und auf Zügigkeit in Grund- und Mittelstufe.",
+      "zitat": "Zudem wollen wir qualitative Mindeststandards etablieren, u. a. das Recht auf eine eigene Oberstufe und zur Zügigkeit in Grund- und Mittelstufe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "0c413f11bf258bc0"
+    },
+    {
+      "kennung": "M141",
+      "ebene": "land",
+      "beschreibung": "Bezirke mit zusätzlichen Mitteln für Verkehrssicherheit unterstützen, unter anderem für sichere Schulwege.",
+      "zitat": "Wir unterstützen sie mit zusätzlichen Mitteln für die Verkehrssicherheit – für attraktive Gehwege, sichere Schulwege, Kreuzungsumbau in Nebenstraßen, Bordsteinabsenkungen",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "c3a00b5a56f3a562"
+    },
+    {
+      "kennung": "M142",
+      "ebene": "land",
+      "beschreibung": "Freien Schulen, die wie öffentliche Schulen arbeiten, eine Vollfinanzierung ermöglichen.",
+      "zitat": "Auch an Privatschulen fördern wir soziale Durchlässigkeit und Bildungsgerechtigkeit. Freien Schulen, die wie öffentliche Schulen arbeiten, ermöglichen wir eine Vollfinanzierung.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "03d976864dc74caf"
+    },
+    {
+      "kennung": "M143",
+      "ebene": "land",
+      "beschreibung": "Anmeldeverfahren für Oberschulen digitalisieren: zuerst Erstwunsch, dann zweite Runde mit freien Plätzen.",
+      "zitat": "Künftig soll zunächst über den Erstwunsch entschieden werden. Ist dieser nicht erfüllbar, erfolgt eine zweite Wahlrunde auf Basis freier Plätze.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "ee9d915aa79eba35"
+    },
+    {
+      "kennung": "M144",
+      "ebene": "land",
+      "beschreibung": "Im Schülerverkehr überfüllte Busse vermeiden und Abfahrts- und Ankunftszeiten kindgerecht gestalten",
+      "zitat": "Im Schülerverkehr sind überfüllte Busse zu vermeiden, Abfahrts- und Ankunftszeiten kindgerecht und familienfreundlich zu gestalten und möglichst kurze Transportwege sicherzustellen.",
+      "ursachen_ids": [
+        7904
+      ],
+      "pruefsumme": "3890d042a71dc57a"
+    },
+    {
+      "kennung": "M145",
+      "ebene": "land",
+      "beschreibung": "Mangel an Schulplätzen für Kinder mit Einschränkungen beheben",
+      "zitat": "[Partei] wird den Mangel an Schulplätzen für Kinder mit Einschränkungen, insbesondere für Kinder mit dem Förderschwerpunkt Geistige Entwicklung, beheben.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "03d95f0392f864a9"
+    },
+    {
+      "kennung": "M146",
+      "ebene": "land",
+      "beschreibung": "Das kostenfreie Schüler*innenticket für alle [Land] Schüler*innen soll beibehalten werden.",
+      "zitat": "Wir wollen nicht nur das kostenfreie Schüler*innenticket für alle [Land] Schüler*innen beibehalten",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "567e97b82acab021"
+    },
+    {
+      "kennung": "M147",
+      "ebene": "land",
+      "beschreibung": "Kindergärten durch bedarfsgerechte Landesmittel und Finanzausgleich sanierbar halten.",
+      "zitat": "Jedes Gemeindehaus und jeder Kindergarten muss sanierbar sein – das garantieren wir durch bedarfsgerechte Mittel des Landes und einen echten Finanzausgleich.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "452cd253e304d165"
+    },
+    {
+      "kennung": "M148",
+      "ebene": "land",
+      "beschreibung": "Verbindliche Schulgeldtabelle und Einhaltung des Sonderungsverbots an freien Schulen.",
+      "zitat": "Wir sprechen uns deshalb für eine verbindliche Schulgeldtabelle aus und pochen auf die Einhaltung des im Grundgesetz festgeschriebenen Sonderungsverbots.",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "752a16a62b792d03"
+    },
+    {
+      "kennung": "M149",
+      "ebene": "land",
+      "beschreibung": "Schulgeldfreiheit in Ausbildungsberufen, bei schulischen Ausbildungen komplett abschaffen.",
+      "zitat": "Die generelle Schulgeldfreiheit in allen Ausbildungsberufen ist für uns ein zentrales Ziel, damit der Zugang zu Bildung nicht vom Geldbeutel abhängt. Das gilt insbesondere für schulische Ausbildungen und Gesundheitsberufe, bei denen wir das Schulgeld künftig komplett abschaffen wollen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7907
+      ],
+      "pruefsumme": "f038033c96d336ba"
+    },
+    {
+      "kennung": "M150",
+      "ebene": "land",
+      "beschreibung": "Frei werdende Personalmittel bei sinkenden Kinderzahlen für bessere Betreuung in Kitas einsetzen statt Plätze abzubauen.",
+      "zitat": "Die mit sinkenden Kinderzahlen rechnerisch freiwerdenden Personalkapazitäten werden genutzt , um die Qualität der frühkindlichen Bildung deutlich zu verbessern. […] Deshalb werden freiwerdende Ressourcen weitgehend für eine Verbesserung der Betreuungsschlüssel und spezifische Fördermaßnahmen eingesetzt.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "eb5ae5008468011d"
+    },
+    {
+      "kennung": "M151",
+      "ebene": "land",
+      "beschreibung": "Landesweit einheitliche Schülerbeförderung einführen; Wahlfreiheit nicht an den Kosten für den Schulweg scheitern lassen",
+      "zitat": "Wir werden: […] eine landesweit einheitliche Schülerbeförderung einführen. […] Diese Wahlfreiheit darf nicht an den Kosten für den Schulweg scheitern.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "e9c8609dc6f07c73"
+    },
+    {
+      "kennung": "M152",
+      "ebene": "land",
+      "beschreibung": "Sicherung und Stärkung regionaler Schulen, damit wohnortnahe Bildungsangebote dauerhaft erhalten bleiben.",
+      "zitat": "Sicherung und Stärkung der Attraktivität regionaler Schulen, um wohnortnahe Bildungsangebote dauerhaft zu erhalten.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "99104f5eccb2af2d"
+    },
+    {
+      "kennung": "M153",
+      "ebene": "land",
+      "beschreibung": "Programm „Kita STABIL“ sichert das Kita-Personal bis 2028 auch bei sinkenden Kinderzahlen.",
+      "zitat": "Mit dem Programm „Kita STABIL“ sichert das Land aktuell das Personal in den Kitas bis 2028 auch bei sinkenden Kinderzahlen.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "ef085121ac1a1fe5"
+    },
+    {
+      "kennung": "M154",
+      "ebene": "land",
+      "beschreibung": "Schulstandorte im ländlichen Raum erhalten; flexible Modelle auch dort, wo Schülerzahlen sinken",
+      "zitat": "Schulstandorte im ländlichen Raum werden erhalten und weiterentwickelt. Flexible Modelle und schulbezogene Lösungen ermöglichen Bildung auch dort, wo Schülerzahlen sinken.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "c970daa933d138c5"
+    },
+    {
+      "kennung": "M155",
+      "ebene": "land",
+      "beschreibung": "Spezialklassen an Grundschulen mit hohem Anteil nicht-deutscher Herkunftssprache, Aufnahme nach Sprachtest",
+      "zitat": "An [Land] Grundschulen mit einem hohen Anteil von Schülern nicht-deutscher Herkunftssprache (ndH) wollen wir Spezialklassen einrichten, in die nur Kinder aufgenommen werden, die – nachgewiesen durch ein wissenschaftlich fundiertes Testverfahren – eine hohe Kompetenz im Bereich der deutschen Sprache aufweisen.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "3d6d26eb5f1ae753"
+    },
+    {
+      "kennung": "M156",
+      "ebene": "land",
+      "beschreibung": "Landesweites Unterstützungsprogramm „Sichere Schulwege 2030“",
+      "zitat": "Ein landesweites Unterstützungsprogramm „Sichere Schulwege 2030“.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "b0990bb7494acc61"
+    },
+    {
+      "kennung": "M157",
+      "ebene": "land",
+      "beschreibung": "Frei werdende Kapazitäten bei sinkenden Schülerzahlen für kleinere Klassen nutzen.",
+      "zitat": "Sinkende Schüler*innenzahlen begreifen wir als Chance für bessere Bildung. Dafür wollen wir die frei werdenden Kapazitäten nutzen, um kleinere Klassen, intensivere Betreuung und mehr Bildungsqualität zu ermöglichen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "f59b6232507e9536"
+    },
+    {
+      "kennung": "M158",
+      "ebene": "land",
+      "beschreibung": "Schulsanierungen und Schulneubauten nicht weiter verschieben",
+      "zitat": "Es darf keine weitere Verschiebung geplanter Schulsanierungen oder Schulneubauten geben.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "be72d166e459f310"
+    },
+    {
+      "kennung": "M159",
+      "ebene": "land",
+      "beschreibung": "Runde Tische mit den Kommunen je Landkreis für eine verlässliche Bedarfsplanung der Kitas.",
+      "zitat": "Für eine verlässliche Bedarfsplanung und sichere Arbeitsplatzperspektiven richten wir mit den Kommunen je Landkreis und kreisfreier Stadt Runde Tische ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7901
+      ],
+      "pruefsumme": "ab57d46bc5d94f7d"
+    },
+    {
+      "kennung": "M160",
+      "ebene": "land",
+      "beschreibung": "Förderschulen dort erhalten, wo sie besonderen Bedarfen gerecht werden",
+      "zitat": "Förderschulen bleiben dort erhalten, wo sie besonderen Bedarfen gerecht werden, und werden weiterentwickelt.",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "172556ab458f1a6b"
+    },
+    {
+      "kennung": "M161",
+      "ebene": "land",
+      "beschreibung": "Landesweites Verkehrsverbundsystem, das Kindern einen verlässlichen Schulweg ermöglicht",
+      "zitat": "Zu diesem Zweck werden wir mit den Landkreisen, kreisfreien Städten und lokalen Akteuren im öffentlichen Nahverkehr darauf hinwirken, ein landesweites Verkehrsverbundsystem einzuführen, das unseren Kindern einen verlässlichen und unkomplizierten Schulweg ermöglicht.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "fe63ffc6fbae1a61"
+    },
+    {
+      "kennung": "M162",
+      "ebene": "land",
+      "beschreibung": "Einzugszwang nach Postleitzahlen für alle Schulformen aufheben.",
+      "zitat": "Der bestehende Einzugszwang nach Postleitzahlen ist für alle Schulformen aufzuheben.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "e7ed84728e19e50e"
+    },
+    {
+      "kennung": "M163",
+      "ebene": "land",
+      "beschreibung": "Landeseinheitlicher Schülerkostensatz je Schulform, der für öffentliche und freie Schulen gleichermaßen gilt.",
+      "zitat": "Wir fordern: Einführung eines landeseinheitlichen Schülerkostensatzes je Schulform, der gleichermaßen für alle öffentlichen und freien Schulen in [Land] gilt",
+      "ursachen_ids": [
+        7907
+      ],
+      "pruefsumme": "be985eaaf71f26c7"
+    },
+    {
+      "kennung": "M164",
+      "ebene": "bund",
+      "beschreibung": "Wer eine Leistung veranlasst oder ausweitet, muss für ihre Finanzierung aufkommen (Konnexität), besonders bei Bundesgesetzen mit Mehrkosten für Länder und Kommunen",
+      "zitat": "Wer bestellt, bezahlt. Wir orientieren uns am Grundsatz der Konnexität. Für uns ist klar: Wer eine Leistung veranlasst oder ausweitet, muss für ihre Finanzierung aufkommen. Besonders darauf zu achten ist, wenn Bundesgesetze oder andere Maßnahmen des Bundes bei den Ländern und Kommunen zu Mehrausgaben oder Mindereinnahmen führen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "fc69f82e2b77977d"
+    },
+    {
+      "kennung": "M165",
+      "ebene": "land",
+      "beschreibung": "Kita-Strukturen bei sinkender Nachfrage erhalten, etwa durch Kooperationen und Zusammenschlüsse.",
+      "zitat": "Qualität sichern, Strukturen anpassen: Gerade kleinere Einrichtungen brauchen Planungssicherheit und Unterstützung. Wir wollen eine wohnortnahe Betreuung in Stadt und Land erhalten, zugleich aber realistisch und vorausschauend auf Rückgänge bei der Nachfrage reagieren. Unser Ziel ist es, Strukturen nicht zu zerschlagen, sondern tragfähige Lösungen zu schaffen, auch durch flexible Modelle, Kooperationen und intelligente Zusammenschlüsse.",
+      "ursachen_ids": [
+        7901
+      ],
+      "pruefsumme": "28190b7917955a1e"
+    },
+    {
+      "kennung": "M166",
+      "ebene": "land",
+      "beschreibung": "In den Schulgremien für einen späteren Schulstart werben.",
+      "zitat": "Wir werden deshalb in den zuständigen Schulgremien für einen späteren Schulstart werben.",
+      "ursachen_ids": [
+        7904
+      ],
+      "pruefsumme": "657ffc48f4da1b82"
+    },
+    {
+      "kennung": "M167",
+      "ebene": "land",
+      "beschreibung": "Freie Schulen finanziell fair und verlässlich ausstatten (Ziel, Bekenntnis)",
+      "zitat": "Ziel ist eine faire, verlässliche Finanzierung, die diese Vielfalt stärkt, statt sie zu behindern.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7907
+      ],
+      "pruefsumme": "8e19bb0bb38d3a4d"
+    },
+    {
+      "kennung": "M168",
+      "ebene": "land",
+      "beschreibung": "Kosten der Schülerbeförderung künftig aus dem Landeshaushalt finanzieren.",
+      "zitat": "Die Kosten der Schülerbeförderung der Landkreise und kreisfreien Städte wollen wir künftig aus dem Landeshaushalt finanzieren, um mehr Regionalisierungsmittel für den öffentlichen Nahverkehr zur Verfügung zu haben.",
+      "ursachen_ids": [
+        7903
+      ],
+      "pruefsumme": "4aa0bbb2d456d764"
+    },
+    {
+      "kennung": "M169",
+      "ebene": "land",
+      "beschreibung": "Zentraler Landesdienstleister für den Schulbau, damit Neubauten schneller und klarer zuständig umgesetzt werden.",
+      "zitat": "Mit einem neu zu schaffenden zentralen Landesdienstleister nach dem Vorbild [Land] oder Oslos schaffen wir klare Zuständigkeiten, schnellere Verfahren und eine verbindliche Steuerung aus einer Hand.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7908
+      ],
+      "pruefsumme": "5d857ecc2e68b704"
+    },
+    {
+      "kennung": "M170",
+      "ebene": "bund",
+      "beschreibung": "Deutschlandticket soll bundeseinheitlich zu einem reduzierten Preis für bestimmte Gruppen angeboten werden, unter anderem für Schülerinnen und Schüler.",
+      "zitat": "Außerdem setzen wir uns für ein bundeseinheitlich vergünstigtes Deutschlandticket zu einem reduzierten Preis für bestimmte soziale Gruppen wie Seniorinnen und Senioren, Familien mit Kindern, Auszubildende, Studierende, Schülerinnen und Schüler oder Menschen mit Behinderung ein.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7903
+      ],
+      "pruefsumme": "3b46f2629b05da30"
+    },
+    {
+      "kennung": "M171",
+      "ebene": "land",
+      "beschreibung": "Die Schulbauoffensive fortsetzen, um zusätzliche Schulplätze zu schaffen, mit mehr Gewicht auf Sanierung.",
+      "zitat": "Seit Beginn der Schulbauoffensive haben wir durch Erweiterungen und Neubauten deutlich über 50.000 Schulplätze geschaffen. Wir setzen diese Offensive in gleicher Intensität fort und verlagern den Schwerpunkt stärker auf Sanierungen der Bestandsgebäude.",
+      "ursachen_ids": [
+        7908
+      ],
+      "pruefsumme": "be64c62b9d94f35c"
+    },
+    {
+      "kennung": "M172",
+      "ebene": "land",
+      "beschreibung": "Sichere Schulwege durch abgegrenzte Radwege, getrennte Abbiegespuren und temporäre Spielstraßen, dazu Verkehrskonzepte, Lotsendienste und Verkehrserziehung.",
+      "zitat": "Kinder schützen wir mit abgegrenzten Radwegen, getrennten Abbiegespuren, temporären Spielstraßen und anderen baulichen Maßnahmen sowie speziellen Verkehrskonzepten, Lotsendiensten und Verkehrserziehung.",
+      "ursachen_ids": [
+        7905
+      ],
+      "pruefsumme": "8609fd6ab48e37a6"
+    },
+    {
+      "kennung": "M173",
+      "ebene": "land",
+      "beschreibung": "Finanzierung der freien Schulen fair und transparent gestalten (Bekenntnis).",
+      "zitat": "Darüber hinaus streben wir eine faire und transparente Finanzierung der freien Schulen in [Land] an.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        7907
+      ],
+      "pruefsumme": "f7a08b62c98c8b96"
+    },
+    {
+      "kennung": "M174",
+      "ebene": "land",
+      "beschreibung": "Kleinere Schulen in ländlichen Regionen über PPP-Lösungen sichern.",
+      "zitat": "Besonders in ländlichen Regionen und strukturschwachen Kommunen wollen wir mit PPP-Lösungen kleinere Schulen, moderne Fachräume, digitale Lerninfrastruktur und Ganztagsangebote sichern",
+      "ursachen_ids": [
+        7902
+      ],
+      "pruefsumme": "83d0a6e788638cb4"
+    },
+    {
+      "kennung": "M175",
+      "ebene": "land",
+      "beschreibung": "Familiengrundschulzentren weiter unterhalten, deren Finanzierung gefährdet ist",
+      "zitat": "Die noch jungen, aber in ihrer Finanzierung gefährdeten Familiengrundschulzentren wollen wir weiter unterhalten.",
+      "ursachen_ids": [
+        7901
+      ],
+      "ursachen_offen": [
+        7902
+      ],
+      "pruefsumme": "ae6d7797a4bbc5d2"
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "id": 81,
+  "name": "Haustiere und Tierheime",
+  "beschreibung": "Tierheime sind voll, Tiere werden abgegeben, schlecht gehalten oder dubios gehandelt, und nicht jede Wohnung steht mit Tier offen.",
+  "ziel": "Menschen und ihre Haustiere finden verlässlich Hilfe und ein Zuhause, die Haltung ist bezahlbar, und Tiere müssen nicht unter Zucht, Handel oder schlechter Haltung leiden.",
+  "schlagwoerter": ["tierheim", "haustier", "hund", "katze", "welpen", "tierschutz", "qualzucht", "streuner"],
+  "ursachen": [
+    {
+      "id": 8101,
+      "beschreibung": "Bei exotischen Heimtieren gibt es Haltungsmängel, auch weil die Informationsquellen unzureichend sind und fundierte Haltungsstandards fehlen.",
+      "alltag": "Reptilien, Vögel, Fische oder andere Exoten werden falsch gehalten, weil verlässliche Infos und klare Standards fehlen",
+      "gilt_fuer": "exotische Vögel und Säugetiere, Reptilien, Amphibien, Fische; Hunde und Katzen nicht untersucht",
+      "quelle_url": "https://service.ble.de/ptdb/index2.php?detail_id=57204&site_key=141",
+      "ebene": "bund",
+      "schlagwoerter": ["exoten", "reptilien", "kleintiere", "haltung", "sachkunde"]
+    },
+    {
+      "id": 8102,
+      "beschreibung": "Tierfutter ist deutlich teurer geworden: für Hunde und Katzen 2025 um 35,8 % gegenüber 2020 (alle Preise 21,9 %). Manche Halter geraten in Geldnot.",
+      "alltag": "Futter und Unterhalt sind so teuer, dass Menschen ihr Tier kaum noch bezahlen können oder es abgeben",
+      "gilt_fuer": "laufende Haltungskosten, nicht Tierarztrechnungen",
+      "quelle_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_N069_73.html",
+      "ebene": "bund",
+      "schlagwoerter": ["futterkosten", "teuer", "geldnot", "abgeben", "hundesteuer"]
+    },
+    {
+      "id": 8103,
+      "beschreibung": "Fund- und Abgabetiere in Tierheimen aufzunehmen und zu vermitteln, ist für den privaten Tierschutz in der Regel nicht kostendeckend (Landesregierung NRW, 2023).",
+      "alltag": "Dem Tierheim fehlt Geld, weil das Aufnehmen und Vermitteln der Tiere mehr kostet, als dafür hereinkommt",
+      "quelle_url": "https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-5629.pdf",
+      "ebene": "land",
+      "schlagwoerter": ["tierheim", "geld", "kostendeckung", "fundtiere", "abgabetiere", "spenden"]
+    },
+    {
+      "id": 8104,
+      "beschreibung": "Im Internet können Händler Tiere anonym oder unter falschem Namen anbieten; Herkunft und Gesundheit lassen sich schwer prüfen.",
+      "alltag": "Im Netz werden Welpen aus dubiosen Quellen verkauft, und man weiß nicht, wer wirklich dahintersteckt",
+      "quelle_url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/24/1041/16.html",
+      "ebene": "bund",
+      "schlagwoerter": ["welpenhandel", "kleinanzeigen", "onlinehandel", "anonym"]
+    },
+    {
+      "id": 8105,
+      "beschreibung": "Das Qualzuchtverbot ist schwer durchzusetzen, weil der Nachweis im Einzelfall schwierig ist, und Käufern fehlt häufig das Problembewusstsein.",
+      "alltag": "Tiere werden so gezüchtet, dass sie leiden, trotzdem werden sie gekauft und kaum jemand stoppt das",
+      "quelle_url": "https://www.lgl.bayern.de/tiergesundheit/tierschutz/tierhaltung_heimtiere/et_qualzuchten.htm",
+      "ebene": "bund",
+      "schlagwoerter": ["qualzucht", "mops", "bulldogge", "zucht", "atemnot"]
+    },
+    {
+      "id": 8106,
+      "beschreibung": "Private Tierhaltungen werden nicht regelmäßig kontrolliert, sondern meist erst nach einer Anzeige oder einem Hinweis.",
+      "alltag": "Ein Tier wird zu Hause schlecht gehalten, aber keiner schaut hin, solange niemand etwas meldet",
+      "gilt_fuer": "private Haltung von Haustieren, nicht Ställe oder gewerbliche Betriebe",
+      "quelle_url": "https://www.gesetze-im-internet.de/tierschg/__16.html",
+      "ebene": "land",
+      "schlagwoerter": ["veterinaeramt", "kontrolle", "vernachlaessigt", "tierquaelerei"]
+    },
+    {
+      "id": 8107,
+      "beschreibung": "Vermieter entscheiden über Hunde und Katzen im Einzelfall, und ein Teil der Mietangebote schließt Haustiere aus; Wohnen mit Tier ist unsicher.",
+      "alltag": "Mein Vermieter erlaubt kein Haustier, oder ich finde mit Tier keine Wohnung",
+      "gilt_fuer": "Mietwohnungen",
+      "quelle_url": "https://lexetius.com/2013,972",
+      "ebene": "bund",
+      "schlagwoerter": ["vermieter", "mietwohnung", "haustierverbot", "hund"]
+    },
+    {
+      "id": 8108,
+      "beschreibung": "Unkastrierte Katzen mit Freigang und freilebende Katzen vermehren sich und lassen die Zahl der Streuner immer wieder wachsen.",
+      "alltag": "Bei uns gibt es viele streunende Katzen, weil unkastrierte Katzen ständig Nachwuchs bekommen",
+      "quelle_url": "https://presse.sachsen-anhalt.de/not-rated/2021/01/05/informationskampagne-kastration-von-katzen-ist-tierschutz",
+      "ebene": "land",
+      "schlagwoerter": ["streuner", "katzen", "kastration", "katzenschutzverordnung"]
+    }
+  ],
+  "freigabe": {
+    "datum": "2026-12-31",
+    "art": "ki"
+  },
+  "instrumente": [
+    {
+      "id": 15312,
+      "name": "Landesweite Kastrationspflicht oder Katzenschutzverordnung für Freigängerkatzen (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt an der Vermehrung durch Freigängerkatzen an. Für allgemeine Kastrationspflichten fehlt laut ASPCA aber ein belastbarer Wirkungsnachweis; Erfolg hängt von Kontrolle und Kosten ab. Eine landesweite Regel muss die Vorgaben von § 13b TierSchG erfüllen.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.aspca.org/about-us/aspca-policy-and-position-statements/position-statement-mandatory-spayneuter-laws",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15313,
+      "name": "Kastration von Katzen mit Landesgeld oder Landesprogramm fördern (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 3,
+      "begruendung": "Langfristige Kastrationsprogramme senkten in einer Übersichtsarbeit die Zahl freilebender Katzen, kurze Programme zeigten gemischte Ergebnisse. Nötig sind Dauer und Aufklärung. Fördermittel kann ein Land selbst vergeben.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10854515",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15314,
+      "name": "Tierheime dauerhaft und auskömmlich aus Landesmitteln mitfinanzieren (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Verringert die Finanzierungslücke der Tierheime direkt und macht Aufnahme planbar. Höhe und Verteilung bleiben meist offen, die Wirkung solcher Förderungen ist kaum untersucht; nötig sind dauerhaft zusätzliche Haushaltsmittel.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.uni-muenster.de/news/view.php?cmdid=9744",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15315,
+      "name": "Kosten für Fund- und beschlagnahmte Tiere verbindlich und auskömmlich erstatten (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt an der Lücke zwischen Kosten und Erstattung an, die eine Dissertation für Fundtiere beschreibt. Wie stark eine Neuregelung Tierheime entlastet, ist kaum untersucht; Abgabetiere bleiben außen vor, Land und Kommunen brauchen Mittel.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://www.uni-muenster.de/news/view.php?cmdid=9744",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15316,
+      "name": "Veterinärämter für Tierschutzkontrollen personell und fachlich stärken (Land)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Mehr Personal ermöglicht mehr Kontrollen; eine Studie zur Nutztierhaltung nennt fehlende Kapazitäten, aber auch geringe Erfolgsaussichten von Anzeigen. Für Heimtiere ist die Wirkung kaum untersucht. Stellen kosten Geld, Fachkräfte sind knapp.",
+      "evidenz": "gemischt",
+      "beleg_studie_url": "https://www.topagrar.com/rind/news/studie-vergehen-gegen-das-tierschutzgesetz-unter-der-lupe-20986.html",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15317,
+      "name": "Kontrollen gegen illegalen Welpenhandel bündeln oder verstärken (Land)",
+      "wirksamkeit": 1,
+      "umsetzbarkeit": 2,
+      "begruendung": "Kann Verstöße beim Hundehandel eher aufdecken, erfasst private Haltungen aber nur am Rand und nennt kein zusätzliches Personal. Wirkung kaum untersucht. Der Vollzug liegt beim Land, der Handel läuft oft über Landesgrenzen.",
+      "evidenz": "offen",
+      "entwurf_herkunft": "blind"
+    },
+    {
+      "id": 15318,
+      "name": "Tierhandel, besonders im Internet, streng regulieren und kontrollieren (Bund)",
+      "wirksamkeit": 2,
+      "umsetzbarkeit": 2,
+      "begruendung": "Setzt am schwer prüfbaren Onlinehandel an. Die EU-Verordnung 2026/1818 führt Prüfnachweise für Hunde und Katzen ein und lässt strengere nationale Regeln zu; Wirkungsdaten fehlen, Pflichten für Plattformen sind EU-rechtlich begrenzt.",
+      "evidenz": "offen",
+      "beleg_studie_url": "https://eur-lex.europa.eu/eli/reg/2026/1818/oj/eng",
+      "entwurf_herkunft": "blind"
+    }
+  ],
+  "abdeckung": [
+    {
+      "partei_id": 11,
+      "durchsucht_fuer": [8101, 8102, 8103, 8104, 8105, 8106, 8107, 8108],
+      "massnahmen": [
+        {
+          "id": 15319,
+          "beschreibung": "Illegalen Tierhandel und Qual von Tieren als Straftaten konsequent bestrafen",
+          "ursachen_ids": [8104],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Konsequente Strafen können Händler abschrecken, helfen aber wenig, solange Anbieter im Netz anonym bleiben. Tierschutzverfahren werden laut Fachgesprächen oft eingestellt. Strafrecht regelt der Bund, die Verfolgung liegt bei den Ländern.",
+          "zitat": "Umweltkriminalität ist kein Kavaliersdelikt. Umweltverschmutzung, illegaler Tierhandel, illegale Tötung und Qual von Tieren sind Straftaten, die genauso konsequent bestraft werden müssen.",
+          "beleg_programm_url": "https://www.cdu.de/app/uploads/2025/01/km_btw_2025_wahlprogramm_langfassung_ansicht.pdf#page=26",
+          "beleg_studie_url": "https://ideas.repec.org/p/zbw/jhtiwp/41.html",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 11,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 83, 89) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 4,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 11,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 41) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 11,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15320,
+          "instrument": 15314,
+          "beschreibung": "Tierheime und Tierschutzvereine stärker fördern, auch mit Blick auf Investitionsbedarf und Kostendruck.",
+          "ursachen_ids": [8103],
+          "zitat": "Die Tierheime und Tierschutzvereine sowie Gnadenhöfe leisten wertvolle Arbeit im Tierschutz. Wir werden sie stärker fördern und dabei auch den gestiegenen Investitionsbedarf und Kostendruck berücksichtigen.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=68",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15321,
+          "instrument": 15312,
+          "beschreibung": "Katzenkastrationsverordnung landesweit anwenden, um die Zahl der Streunerkatzen zu mindern.",
+          "ursachen_ids": [8108],
+          "zitat": "Insbesondere werden wir die Katzenkastrationsverordnung landesweit anwenden, um die Menge und das Leid der Streuner-Population zu mindern und auch einen Beitrag zum Schutz heimischer Vögel zu leisten.",
+          "beleg_programm_url": "https://www.cdulsa.de/sites/www.cdulsa.de/files/downloads/regierungsprogramm_ltw_web.pdf#page=68",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "durchsucht_fuer": [8101, 8102, 8103, 8104, 8105, 8106, 8107, 8108],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Landwirtschaft und ländlicher Raum (S. 52–54) und Verbraucherschutz (S. 39) gelesen; Stichwortsuche im Gesamttext (Haustier, Heimtier, Tierheim, Katze, Hund, Qualzucht, Mietwohnung). Nichts zu Haustieren, Tierheimen, Handel oder Haltung; nur Tierschutz als Nebensatz zur Agrarförderung (S. 53).",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 12,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15322,
+          "instrument": 15314,
+          "beschreibung": "Die Finanzierung des Tierheims sichern.",
+          "ursachen_ids": [8103],
+          "zitat": "Wir sichern die Finanzierung des Tierheims […]",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=23",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15323,
+          "instrument": 15316,
+          "beschreibung": "Veterinärämter stärken, damit sie illegalen Tierhandel und Qualzuchten konsequent kontrollieren können.",
+          "ursachen_ids": [8106],
+          "zitat": "Wir stärken die Veterinärämter, damit sie illegalen Tierhandel und Qualzuchten konsequent kontrollieren können.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=23",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15324,
+          "instrument": 15313,
+          "beschreibung": "Funktionierende Konzepte für Katzenkastrationen fördern.",
+          "ursachen_ids": [8108],
+          "zitat": "Wir sichern die Finanzierung des Tierheims und fördern funktionierende Konzepte für Katzenkastrationen und Stadttaubenmanagement.",
+          "beleg_programm_url": "https://library.fes.de/pdf-files/bibliothek/ltw-programme/SPD_Berlin_Wahlprogramm_20260521-v3-4_7942063.pdf#page=23",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15325,
+          "beschreibung": "Tierheime weiterhin finanziell unterstützen, ebenso die ehrenamtliche Tierschutzarbeit.",
+          "ursachen_ids": [8103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Sichert die bisherige Unterstützung der Tierheime, sagt aber keine zusätzlichen Mittel zu; die Lücke zwischen Kosten und Einnahmen bliebe bestehen. Als Fortführung ist das im Haushalt gut darstellbar.",
+          "zitat": "Wir wollen unsere Tierheime weiterhin unterstützen, ebenso die ehrenamtliche Tierschutzarbeit.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=90",
+          "beleg_studie_url": "https://www.uni-muenster.de/news/view.php?cmdid=9744",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15326,
+          "instrument": 15313,
+          "beschreibung": "Finanzielle Unterstützung für die Kastration freilebender Katzen fortsetzen.",
+          "ursachen_ids": [8108],
+          "zitat": "Die finanzielle Unterstützung zur Kastration freilebender Katzen wollen wir fortsetzen.",
+          "beleg_programm_url": "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/SPD_MV_Programm_2026.pdf#page=90",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 12,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15327,
+          "instrument": 15314,
+          "beschreibung": "Auskömmliche und verlässliche Finanzierung der Tierheime sicherstellen",
+          "ursachen_ids": [8103],
+          "zitat": "Wir wollen eine auskömmliche und verlässliche Finanzierung der Tierheime sicherstellen, damit diese ihre wichtige Arbeit dauerhaft leisten können.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=47",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15328,
+          "instrument": 15312,
+          "beschreibung": "Verpflichtende Kastration von Freigängerkatzen",
+          "ursachen_ids": [8108],
+          "zitat": "Deshalb setzen wir uns für konkrete Maßnahmen ein, die den Schutz und das Wohl von Tieren in Sachsen-Anhalt nachhaltig verbessern. Dazu gehört die verpflichtende Kastration von Freigängerkatzen, um unkontrollierte Vermehrung und damit verbundenes Tierleid zu verhindern.",
+          "beleg_programm_url": "https://spdsachsenanhalt.de/wp-content/uploads/sites/63/2026/03/SPD-Wahlprogramm-2026.pdf#page=47",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "durchsucht_fuer": [8101, 8102, 8103, 8104, 8105, 8106, 8107, 8108],
+      "massnahmen": [
+        {
+          "id": 15329,
+          "beschreibung": "Allen, die Tiere halten, Zugang zu den notwendigen Kenntnissen geben.",
+          "ursachen_ids": [8101],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt an den unzureichenden Informationsquellen an; die EXOPET-Studie empfiehlt einheitliche, fundierte Informationen für Halter. Als freiwilliges Angebot erreicht es nicht alle, die Wirkung auf die Haltung ist kaum untersucht.",
+          "zitat": "Wir wollen allen Menschen, die Tiere halten, Zugang zu den notwendigen Kenntnissen geben.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=61",
+          "beleg_studie_url": "https://idw-online.de/de/news692014",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15330,
+          "beschreibung": "Kommerzielle Importe von Wildfängen beenden.",
+          "ursachen_ids": [8101],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Importverbote wirken auf den Handel: Nach dem EU-Verbot für Wildvögel sank er weltweit um rund 90 %. Haltungswissen und Standards für Exoten verbessert das nur am Rand. Einfuhrverbote sind weitgehend Sache der EU.",
+          "zitat": "Kommerzielle Importe von Wildfängen und die Einfuhr von Jagdtrophäen wollen wir beenden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=62",
+          "beleg_studie_url": "https://www.eurekalert.org/news-releases/826702",
+          "evidenz": "belegt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15331,
+          "beschreibung": "Tierheime und Auffangstrukturen finanziell besser unterstützen und entlasten.",
+          "ursachen_ids": [8103],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Zusätzliches Geld verringert die Finanzierungslücke der Tierheime direkt; Höhe und Weg bleiben offen, die Wirkung ist kaum untersucht. Zuständig sind vor allem Kommunen und Länder, der Bund kann mit einem Programm beitragen.",
+          "zitat": "Tierheime und andere Auffangstrukturen sowie Notfallnummern sind bundesweit am Limit. Wir wollen, dass sie finanziell besser unterstützt und entlastet werden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=62",
+          "beleg_studie_url": "https://www.uni-muenster.de/news/view.php?cmdid=9744",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15332,
+          "beschreibung": "Zucht stärker auf Tiergesundheit ausrichten und Qualzuchten endgültig beenden.",
+          "ursachen_ids": [8105],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Gesundheitsvorgaben für die Zucht setzen am schwer durchsetzbaren Verbot an. Die Niederlande lassen Zuchttiere nach festen Kriterien messen; Wirkungsdaten fehlen dort, und Importe unterlaufen die Regeln. Konkrete Merkmale bleiben hier offen.",
+          "zitat": "Wir werden die Zucht stärker auf Tiergesundheit ausrichten und die bereits verbotenen Qualzuchten von Tieren endgültig beenden.",
+          "beleg_programm_url": "https://cms.gruene.de/uploads/assets/20250318_Regierungsprogramm_DIGITAL_DINA5.pdf#page=61",
+          "beleg_studie_url": "https://www.fecava.org/in-the-netherlands-brachycephalic-dogs-need-veterinary-approval-for-breeding/",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15333,
+          "instrument": 15314,
+          "beschreibung": "Finanzierung von Tierheimen, Tiertafeln und Wildtierstationen dauerhaft sichern, ergänzt durch einen Notfallfonds.",
+          "ursachen_ids": [8103],
+          "zitat": "Die Finanzierung von Tierheim, Tiertafel und Wildtierstationen soll dauerhaft gesichert werden – ergänzt durch einen Notfallfonds für akute Versorgungslagen.",
+          "beleg_programm_url": "https://gruene.berlin/fileadmin/BE/lv_berlin/files/Wahlprogramm_2026_Online.pdf#page=30",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15334,
+          "instrument": 15314,
+          "beschreibung": "Tierheime, Auffangstationen und Tierschutzorganisationen verlässlich finanziell unterstützen",
+          "ursachen_ids": [8103],
+          "zitat": "Für einen verantwortungsvollen Tierschutz wollen wir: […] Tierheime und Auffangstationen für Wildtiere sowie Tierschutzorganisationen verlässlich finanziell unterstützen.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=17",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15335,
+          "instrument": 15312,
+          "beschreibung": "Katzenschutzverordnung für das gesamte Land",
+          "ursachen_ids": [8108],
+          "zitat": "Für einen verantwortungsvollen Tierschutz wollen wir: […] eine Katzenschutzverordnung für das gesamte Land Mecklenburg-Vorpommern einführen.",
+          "beleg_programm_url": "https://gruene-mv.de/?wpdmdl=33772#page=17",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 13,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15336,
+          "instrument": 15314,
+          "beschreibung": "Verlässliche Finanzierung der Tierheime durch das Land und ein Tierschutzfonds.",
+          "ursachen_ids": [8103],
+          "zitat": "Wir setzen uns für eine verlässliche Finanzierung von Tierheimen durch das Land ein und fordern die Einrichtung eines Tierschutzfonds, da die derzeitige Förderung häufig unzureichend ist.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=21",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15337,
+          "instrument": 15317,
+          "beschreibung": "Herkunft, Gesundheit und Registrierung von Hunden sollen konsequent kontrolliert werden, um illegalen Welpenhandel einzudämmen.",
+          "ursachen_ids": [8106],
+          "zitat": "Zugleich wollen wir den illegalen Welpenhandel eindämmen, indem Herkunft, Gesundheit und Registrierung von Hunden konsequent kontrolliert und transparent nachvollziehbar gemacht werden.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=20",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15338,
+          "beschreibung": "Auf Bundesebene ein bundesweites Register für Tierhaltungs- und Betreuungsverbote.",
+          "ursachen_ids": [8106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Würde das Umgehen von Haltungsverboten durch Umzug bundesweit erschweren, führt aber nicht zu mehr Kontrollen; zur Wirkung ähnlicher Register gibt es kaum Daten. Das Land kann es nur anstoßen, entscheiden muss der Bund.",
+          "zitat": "Auf nationaler Ebene setzen wir uns für ein bundesweites Register für Tierhaltungs- und Betreuungsverbote ein, um die Einhaltung solcher Vorschriften zu gewährleisten.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=20",
+          "beleg_studie_url": "https://faunalytics.org/should-advocates-support-animal-abuse-registries/",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15339,
+          "beschreibung": "Katzenschutzverordnungen für Kreise und Gemeinden, mit Hilfen für Kommunen; das Landesgesetz wird angepasst.",
+          "ursachen_ids": [8108],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Erleichtert Kreisen und Gemeinden eigene Kastrationspflichten, überlässt ihnen aber die Entscheidung und bringt kein Geld für Kastrationen. Die Wirkung solcher Pflichten ist umstritten. Die Zuständigkeit kann das Land selbst regeln.",
+          "zitat": "Zudem möchten wir Informations- und Aufklärungsangebote für Kommunen und Landkreise bereitstellen, um die Einführung von Katzenschutzverordnungen, beispielsweise zur Kastrationspflicht für Freigängerkatzen, zu erleichtern. Flächendeckende Katzenschutzverordnungen sollen sowohl von Kreisen als auch Gemeinden erlassen werden können, kreisweite Regelungen sind vorrangig anzustreben. Das Landesgesetz wird entsprechend angepasst.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=20",
+          "beleg_studie_url": "https://www.aspca.org/about-us/aspca-policy-and-position-statements/position-statement-mandatory-spayneuter-laws",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15340,
+          "beschreibung": "Mindestanforderungen an Haltung in privater Haltung sollen durchgesetzt werden.",
+          "ursachen_ids": [8106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Zielt auf bessere Durchsetzung in privaten Haltungen, nennt aber weder zusätzliche Kontrollen noch Personal. Ohne Anlass sind Kontrollen in Wohnungen rechtlich eng begrenzt; die Wirkung ist kaum untersucht.",
+          "zitat": "Die Mindestanforderungen an Haltung, Platzangebot und Beschäftigung müssen entsprechend den artspezifischen Bedürfnissen durchgesetzt werden, um das Wohlbefinden der Tiere in privater Haltung zu sichern.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=21",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15341,
+          "instrument": 15316,
+          "beschreibung": "Stärkung der Veterinärämter für die Kontrolle des Qualzuchtverbots.",
+          "ursachen_ids": [8106],
+          "zitat": "Wir setzen uns für die Stärkung der Veterinärämter ein, um die Kontrolle und Durchsetzung des Verbots von Qualzuchten anhand der Leitlinien des Bundesministeriums für Landwirtschaft, Ernährung und Heimat (BMLEH) zu verbessern.",
+          "beleg_programm_url": "https://www.gruene-lsa.de/wp-content/uploads/2026/05/Programm-zur-Landtagswahl-2026.pdf#page=20",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 14,
+      "durchsucht_fuer": [8101, 8102, 8103, 8104, 8105, 8106, 8107, 8108],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Verbraucherschutz (S. 25), Datenschutz und Rechtsstaat (S. 22–24), Mietrecht (S. 44), Landwirtschaft und Tierschutz (S. 45–46) und Jagd (S. 46) gelesen; nichts zu Heimtierhaltung, Tierheimen, Qualzucht, Onlinehandel mit Tieren, Katzen oder Haustieren in Mietwohnungen. Tierschutz im Grundgesetz wird nur als Bekenntnis genannt.",
+        "stand": "2026-12-31",
+        "treffer": 0,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "keine_massnahme": {
+        "begruendung": "Kapitel Sicherheit und Sauberkeit (S. 64 bis 72) und Fundstelle S. 69 gelesen; nur Abschaffung der Rasseliste und Vermittlungschancen im Tierheim, Stadttauben und Ratten. Keine Zusage zu Tierheim-Finanzierung, Kontrollen privater Tierhaltung oder Katzenkastration.",
+        "stand": "2026-12-31",
+        "treffer": 1,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "keine_massnahme": {
+        "begruendung": "Landwirtschaftskapitel S. 23 und 31 gelesen: nur Tierwohl und Haltung von Nutztieren. Stichwortsuche im ganzen Programm (Tierheim, Tierschutz, Katze, Kastration, Haustier, Fundtier) ohne Treffer zu Heimtieren.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 14,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 50) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "durchsucht_fuer": [8101, 8102, 8103, 8104, 8105, 8106, 8107, 8108],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 56) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 4,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15342,
+          "beschreibung": "Zweites landeseigenes Tierheim schaffen",
+          "ursachen_ids": [8103],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Das Land trägt Aufnahme und Versorgung dort selbst und entlastet private Träger. Die Kostenlücke im bestehenden Tierheim bleibt aber, und die Wirkung ist kaum untersucht. Standort, Bau und Betrieb brauchen Jahre und dauerhafte Mittel.",
+          "zitat": "Die Schaffung eines zweiten, landeseigenen Tierheims.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=83",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15343,
+          "beschreibung": "Landeszuschuss für die Energiekosten des Tierheims Berlin",
+          "ursachen_ids": [8103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Senkt einen einzelnen Kostenblock des Tierheims, deckt aber Personal, Futter und Tierarzt nicht ab. Der Betrag ist überschaubar und als freiwilliger Zuschuss im Landeshaushalt möglich.",
+          "zitat": "Einen Landeszuschuss für die Energiekosten des Tierheims Berlin.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=83",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15344,
+          "instrument": 15317,
+          "beschreibung": "Zentralisierung der Bekämpfung des illegalen Welpenhandels",
+          "ursachen_ids": [8106],
+          "zitat": "Die Zentralisierung der Bekämpfung des illegalen Welpenhandels.",
+          "beleg_programm_url": "https://lichtenberg.afd.berlin/wp-content/uploads/2026/07/AfD-WK-Berlin-Wahlprogramm-Webversion.pdf#page=83",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 15,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 57) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 2,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 15,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15345,
+          "instrument": 15314,
+          "beschreibung": "Tierheime über eine dauerhafte, unkomplizierte Landesfinanzierung für Instandhaltung, Modernisierung und Neubau unterstützen.",
+          "ursachen_ids": [8103],
+          "zitat": "Daher sollen die Tierheime im Land mit einer unkomplizierten dauerhaften Finanzierung für Instandhaltung, Modernisierung und Neubau unterstützt werden.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=185",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15346,
+          "instrument": 15312,
+          "beschreibung": "Landesweite Kastrationspflicht für freigehende Katzen.",
+          "ursachen_ids": [8108],
+          "zitat": "Weiterhin setzen wir uns für eine landesweite Kastrationspflicht für freigehende Katzen ein.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=185",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15347,
+          "instrument": 15313,
+          "beschreibung": "Sondervereinbarungen mit Tierärzten zur Durchführung und Finanzierung von Kastrationen.",
+          "ursachen_ids": [8108],
+          "zitat": "Mit den Tierärzten im Land sollen Sondervereinbarungen für die Durchführung und Finanzierung von Kastrationen erzielt werden.",
+          "beleg_programm_url": "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=185",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "durchsucht_fuer": [8101, 8102, 8103, 8104, 8105, 8106, 8107, 8108],
+      "massnahmen": [
+        {
+          "id": 15348,
+          "beschreibung": "Positivliste zur Haltung von Haustieren, damit exotische Tiere nicht aus der Natur entnommen werden.",
+          "ursachen_ids": [8101],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Lässt nur geeignete Arten zu und gilt als leichter durchsetzbar als Verbotslisten; für Belgien wird weniger Handel berichtet. Belastbare Wirkungsdaten sind knapp, EXOPET-Fachleute lehnen generelle Verbote ab. Die Liste muss rechtssicher begründet sein.",
+          "zitat": "Wir fordern eine Positivliste zur Haltung von Haustieren, um exotische Tiere vor der Entnahme aus der Natur zu schützen",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=43",
+          "beleg_studie_url": "https://www.mdpi.com/2076-2615/10/12/2371",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15349,
+          "beschreibung": "Haltungsstandards in Zoos, Gewerbe und Haushalten an die Bedürfnisse der Tiere anpassen.",
+          "ursachen_ids": [8101],
+          "wirksamkeit": 2,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Setzt an fehlenden Haltungsstandards an; die EXOPET-Studie belegt deutliche Haltungsmängel. Ob neue Standards in Haushalten ankommen, hängt von Information und Kontrolle ab und ist kaum untersucht. Der Bund kann sie per Verordnung regeln.",
+          "zitat": "Die Haltungsstandards in Zoos, im Gewerbe und in Haushalten müssen an die Tiere angepasst werden",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=43",
+          "beleg_studie_url": "https://idw-online.de/de/news692014",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15350,
+          "beschreibung": "Wild gefangene Tiere dürfen nicht in Zootierhandlungen verkauft werden.",
+          "ursachen_ids": [8101],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Nimmt Wildfänge aus dem Zoohandel und mindert Tierleid beim Fang. Wissen und Standards für die Haltung verbessert das nur am Rand, der Verkauf kann auf Börsen und ins Internet ausweichen. National regelbar, der EU-Binnenmarkt setzt Grenzen.",
+          "zitat": "Wild gefangene Tiere dürfen nicht in Zootierhandlungen verkauft werden",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=43",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15351,
+          "instrument": 15318,
+          "beschreibung": "Handel mit Tieren streng regulieren und Anonymität im Internet bekämpfen.",
+          "ursachen_ids": [8104],
+          "zitat": "Der Handel mit Tieren muss streng reguliert werden Anonymität im Internet, Wilderei und der illegale Wildtierhandel müssen bekämpft werden",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=43",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15352,
+          "beschreibung": "Qualzuchten und medizinisch nicht notwendige Eingriffe verbieten.",
+          "ursachen_ids": [8105],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Qualzucht ist nach § 11b Tierschutzgesetz seit rund 40 Jahren verboten; das Problem ist der schwierige Nachweis. Dafür nennt die Maßnahme keinen Weg wie Merkmalslisten. Rechtlich ist ein Verbot unproblematisch.",
+          "zitat": "Qualzuchten und medizinisch nicht notwendige Eingriffe in die körperliche Unversehrtheit wollen wir verbieten",
+          "beleg_programm_url": "https://www.die-linke.de/fileadmin/user_upload/Wahlprogramm_Langfassung_Linke-BTW25_01.pdf#page=43",
+          "beleg_studie_url": "https://www.fecava.org/in-the-netherlands-brachycephalic-dogs-need-veterinary-approval-for-breeding/",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15353,
+          "instrument": 15314,
+          "beschreibung": "Das Berliner Tierheim soll ausreichend finanziert werden, damit es Tierschutzbildung und Aufklärung anbieten kann.",
+          "ursachen_ids": [8103],
+          "zitat": "Das Tierheim Berlin wird ausreichend finanziert, damit es Tierschutzbildung und Aufklärung rund um die tiergerechte Haltung anbieten kann.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=209",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15354,
+          "instrument": 15313,
+          "beschreibung": "Für die Kastration von Straßenkatzen sollen Gelder bereitgestellt werden.",
+          "ursachen_ids": [8108],
+          "zitat": "Für die Kastration von Straßenkatzen sollen Gelder bereitgestellt werden.",
+          "beleg_programm_url": "https://dielinke.berlin/fileadmin/download/2026/Wahlprogramm_AGH_2026_Die_Linke_Berlin.pdf#page=209",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 16,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 8, 25) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 1,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 16,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15355,
+          "instrument": 15315,
+          "beschreibung": "Versorgung von Fund- und beschlagnahmten Tieren dauerhaft und auskömmlich finanzieren",
+          "ursachen_ids": [8103],
+          "zitat": "Wir wollen: […] die Finanzierung staatlicher Aufgaben wie die Versorgung von Fund- und beschlagnahmten Tieren dauerhaft und auskömmlich sichern, um die Kommunen zu entlasten",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=118",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15356,
+          "beschreibung": "Gezielte Landesmittel für Fälle von Animal Hoarding bereitstellen",
+          "ursachen_ids": [8103],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 3,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Fängt teure Einzelfälle mit vielen Tieren auf, ändert aber nichts an der laufenden Kostenlücke bei Fund- und Abgabetieren. Der Betrag ist begrenzt und im Landeshaushalt darstellbar; die Wirkung ist kaum untersucht.",
+          "zitat": "Wir wollen: […] im Landeshaushalt gezielte Mittel für Fälle von Animal Hoarding bereitstellen",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=118",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15357,
+          "beschreibung": "Zentrales Landesregister für Tierhaltungs- und Betreuungsverbote schaffen",
+          "ursachen_ids": [8106],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 2,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Erschwert es, Haltungsverbote durch Umzug im Land zu umgehen, führt aber nicht zu mehr Kontrollen und endet an der Landesgrenze. Zur Wirkung ähnlicher Register gibt es kaum Daten. Nötig ist eine Rechtsgrundlage für den Datenschutz.",
+          "zitat": "Wir wollen: […] ein zentrales Landesregister für Tierhaltungs- und Betreuungsverbote schaffen, damit Verstöße nachvollziehbar sind und Verbote nicht durch Wohnortswechsel umgangen werden können",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=119",
+          "beleg_studie_url": "https://faunalytics.org/should-advocates-support-animal-abuse-registries/",
+          "evidenz": "offen",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15358,
+          "beschreibung": "Landesweite Kennzeichnungs- und Registrierungspflicht für alle Heimtiere",
+          "ursachen_ids": [8106, 8108],
+          "wirksamkeit": 1,
+          "umsetzbarkeit": 1,
+          "entwurf_herkunft": "blind",
+          "begruendung": "Macht Halter auffindbar, bringt aber keine Kontrollen und begrenzt die Vermehrung nicht. In Großbritannien bleiben trotz Chippflicht viele Halterdaten veraltet. Für alle Heimtierarten sind Landeskompetenz und Aufwand ungeklärt.",
+          "zitat": "Wir wollen: […] eine landesweite Kennzeichnungs- und Registrierungspflicht für alle Heimtiere einführen, um Tierhaltung nachvollziehbar zu machen und Aussetzungen sowie Wiederholungsfälle zu verhindern",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=119",
+          "beleg_studie_url": "https://www.battersea.org.uk/what-we-do/animal-welfare-campaigning/compulsory-microchipping",
+          "evidenz": "gemischt",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15359,
+          "instrument": 15312,
+          "beschreibung": "Landesweite Katzenschutzverordnung nach dem Paderborner Modell und Landesprogramm für Kastration",
+          "ursachen_ids": [8108],
+          "zitat": "Wir wollen: […] die Einführung einer landesweiten Katzenschutzverordnung nach dem Paderborner Modell sowie die Auflage eines Landesprogramms zur Förderung von Kastration, Kennzeichnung und Aufklärung",
+          "beleg_programm_url": "https://www.dielinke-sachsen-anhalt.de/fileadmin/aaa_download_lsa/Parteitage/10._LPT_2._Tagung_VV_LTW_2026/Beschluesse/2026-03-19_Landtagswahlprogramm__final_.pdf#page=119",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "durchsucht_fuer": [8101, 8102, 8103, 8104, 8105, 8106, 8107, 8108],
+      "massnahmen": [
+        {
+          "id": 15360,
+          "instrument": 15318,
+          "beschreibung": "Handel mit Tieren, besonders im Internet, streng kontrollieren.",
+          "ursachen_ids": [8104],
+          "zitat": "Der Handel – insbesondere im Internet – mit Tieren muss streng kontrolliert werden.",
+          "beleg_programm_url": "https://bsw-vg.de/wp-content/themes/bsw/assets/downloads/BSW%20Wahlprogramm%202025.pdf#page=20",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "BE",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15361,
+          "instrument": 15314,
+          "beschreibung": "Dauerhafte Grundfinanzierung der Tierheime, statt Projekt- und Spendenfinanzierung.",
+          "ursachen_ids": [8103],
+          "zitat": "Wir fordern eine dauerhafte Grundfinanzierung, damit Aufnahme, Versorgung, Prävention und Bildungsarbeit planbar werden.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=59",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15362,
+          "instrument": 15314,
+          "beschreibung": "Mehrjahresförderungen und ein Krisenfonds für Großeinsätze und Beschlagnahmen.",
+          "ursachen_ids": [8103],
+          "zitat": "Berlin braucht Mehrjahresförderungen statt Projektflickwerk und einen Krisenfonds für Großeinsätze oder Beschlagnahmen.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=59",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15363,
+          "instrument": 15315,
+          "beschreibung": "Kostenübernahme nach Beschlagnahmen verbindlich regeln.",
+          "ursachen_ids": [8103],
+          "zitat": "Die Kostenübernahme nach Beschlagnahmen muss endlich verbindlich geregelt werden.",
+          "beleg_programm_url": "https://bsw.berlin/wp-content/uploads/Wahlprogramm-BSW-Berlin-AGH-Wahl-2026.pdf#page=59",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    },
+    {
+      "partei_id": 17,
+      "land": "MV",
+      "landtagswahl": "2026-09-20",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "keine_massnahme": {
+        "begruendung": "Erfasste Stellen (S. 94) setzen laut Bewertung ohne Parteinamen an keiner der Ursachen an.",
+        "stand": "2026-12-31",
+        "treffer": 1,
+        "geprueft": false,
+        "ki_entwurf": true
+      }
+    },
+    {
+      "partei_id": 17,
+      "land": "ST",
+      "landtagswahl": "2026-09-06",
+      "durchsucht_fuer": [8103, 8106, 8108],
+      "massnahmen": [
+        {
+          "id": 15364,
+          "instrument": 15314,
+          "beschreibung": "Tierheime und Veterinärämter finanziell und strukturell stärken, Fördermittel unbürokratischer vergeben.",
+          "ursachen_ids": [8103],
+          "zitat": "Tierheime und Veterinärämter benötigen eine erheblich bessere finanzielle und strukturelle Unterstützung, und Fördermittel müssen unbürokratischer vergeben werden.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=86",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15365,
+          "instrument": 15316,
+          "beschreibung": "Zusätzliche Stellen, Ausstattung und Weiterbildung in den zuständigen Tierschutzämtern.",
+          "ursachen_ids": [8106],
+          "zitat": "Tierschutz setzt ausreichend Personal und gut ausgestattete Behörden voraus. Deshalb sind zusätzliche Stellen, bessere Ausstattung und regelmäßige fachliche Weiterbildung in den zuständigen Ämtern unerlässlich.",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=87",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        },
+        {
+          "id": 15366,
+          "instrument": 15313,
+          "beschreibung": "Landesweites Kastrationsprogramm für Katzen umsetzen.",
+          "ursachen_ids": [8108],
+          "zitat": "Landesweites Kastrationsprogramm für Katzen umsetzen",
+          "beleg_programm_url": "https://st.bsw-vg.de/wp-content/uploads/2026/04/BSW_Landtagswahlprogramm_SachsenAnhalt.pdf#page=87",
+          "stand": "2026-12-31",
+          "geprueft": false,
+          "ki_entwurf": true
+        }
+      ]
+    }
+  ]
+}

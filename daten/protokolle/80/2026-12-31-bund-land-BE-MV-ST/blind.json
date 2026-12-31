@@ -1,0 +1,298 @@
+{
+  "pruefsumme": "bd9fc0e3b29bccfaddba549298899aecb6d55d68e328f17677e943d8c30944c4",
+  "thema": {
+    "id": 80,
+    "name": "Bußgelder, Strafen und Vertragsstrafen",
+    "ziel": "Menschen zahlen nur Strafen und Zusatzkosten, die nachvollziehbar und für sie tragbar sind, und Regeln gelten spürbar für alle."
+  },
+  "ursachen": [
+    {
+      "id": 8001,
+      "beschreibung": "Ohne gültigen Fahrschein kann pauschal bis zu 60 Euro verlangt werden, auch bei eigenem Versehen. Nur wer eine persönliche Zeitkarte binnen einer Woche nachweist, zahlt 7 Euro.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8002,
+      "beschreibung": "Fahren ohne Fahrschein ist eine Straftat. Wer die Geldstrafe nicht zahlen kann, kommt oft in Haft: In Berlin traf das laut Studie von 2026 die Hälfte der deshalb Bestraften.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8003,
+      "beschreibung": "Bußgelder haben meist feste Beträge. Bei geringfügigen Verstößen zählt das Einkommen in der Regel nicht, sodass dieselbe Summe Menschen mit wenig Geld härter trifft.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8004,
+      "beschreibung": "Auch kleine Forderungen werden durch Inkasso teurer: Bis 50 Euro unbestrittener Forderung errechnen sich die Kosten aus einem Gebührenwert von 31,50 Euro (Stand Dezember 2026).",
+      "ebene": "bund"
+    },
+    {
+      "id": 8005,
+      "beschreibung": "Auf privaten Parkplätzen kann schon durch das Abstellen eine Vertragsstrafe anfallen (BGH 2019). Die Verbraucherzentrale Rheinland-Pfalz rügte 2026 schlecht lesbare Schilder eines Betreibers.",
+      "ebene": "bund"
+    },
+    {
+      "id": 8006,
+      "beschreibung": "Beim Parken kann sich der Verstoß rechnen: In Freiburg (Daten 2019) war Nichtbezahlen wegen seltener Kontrollen und niedriger Bußgelder im Zentrum in 86 % der Ort-Zeit-Einheiten günstiger.",
+      "ebene": "land"
+    }
+  ],
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        8001
+      ],
+      "text": "Zu 1: Höhe, Kulanz, Nachzeigen und Einspruch beim erhöhten Beförderungsentgelt, auch bei defektem Automaten oder App. Nicht dazu: Strafbarkeit und Haft (2), Ticketpreise und Sozialtickets (Thema Bus und Bahn). Einfachere Tarife ohne Bezug zum Aufschlag: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        8002
+      ],
+      "text": "Zu 2: Strafbarkeit von Fahren ohne Fahrschein (streichen, herabstufen, beibehalten) und Ersatzfreiheitsstrafe, auch gemeinnützige Arbeit und Raten. Nicht dazu: Höhe des Entgelts (1). Sozialticket nur, wenn ausdrücklich mit Schwarzfahren begründet, sonst nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        8003
+      ],
+      "text": "Zu 3: Bemessung von Bußgeldern nach Einkommen oder ausdrücklich einheitlich, Raten und Erlass. Nicht dazu: Erhöhung oder Senkung ohne Einkommensbezug (bei Parkverstößen 6, sonst nicht hier). Tagessätze wegen Schwarzfahrens zu 2. Sonstige Geldstrafen: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        8004
+      ],
+      "text": "Zu 4: Höhe, Deckel und Aufsicht bei Mahn- und Inkassokosten auf kleine Forderungen. Nicht dazu: Schuldnerberatung, Überschuldung, Pfändung, Miet- oder Energieschulden (Thema Schulden und Wohnungslosigkeit), Abofallen (Verbraucherschutz). Leichtere Durchsetzung für Gläubiger: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        8005
+      ],
+      "text": "Zu 5: Vertragsstrafen, Beschilderung, Kennzeichenerfassung und Inkasso privater Parkplatzbetreiber. Nicht dazu: öffentliche Parkgebühren und Parkplatzmangel (Thema Verkehr und Parken vor Ort). Inkassokosten allgemein zu 4. Kennzeichenscanner ohne Parkstrafenbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        8006
+      ],
+      "text": "Zu 6: Kontrolle und Bußgeldhöhe bei Parkverstößen, verschärfend wie lockernd. Nicht dazu: Rasen und Blitzer (Thema Verkehr und Parken vor Ort), Personal im Ordnungsamt allgemein (ebenda), Abfall, Straftaten. Kataloge ohne Nennung von Parkverstößen: nur als ursachen_offen."
+    }
+  ],
+  "instrumente": [],
+  "massnahmen": [
+    {
+      "kennung": "M01",
+      "ebene": "land",
+      "beschreibung": "Scan-Cars einsetzen, um Kontrollen im Parkraum effizienter und weniger personalintensiv zu machen.",
+      "zitat": "Darüber hinaus sprechen wir uns für den Einsatz von Scan-Cars aus, um Kontrollen effizienter und weniger personalintensiv zu machen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8006
+      ],
+      "pruefsumme": "7af37953609beab1"
+    },
+    {
+      "kennung": "M02",
+      "ebene": "land",
+      "beschreibung": "Nicht ordnungsgemäß abgestellte Leihräder und E-Scooter sollen für die Anbieter nicht ohne Konsequenzen bleiben.",
+      "zitat": "Aber auch außerhalb dieser Bereiche werden wir dafür sorgen, dass nicht ordnungsgemäß abgestellte Leihräder und E-Scooter für die Anbieter*innen nicht ohne Konsequenzen bleiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8006
+      ],
+      "pruefsumme": "d568369ee62db945"
+    },
+    {
+      "kennung": "M03",
+      "ebene": "bund",
+      "beschreibung": "Beförderungserschleichung („Schwarzfahren“) als Ordnungswidrigkeit statt Straftat einstufen; überholte Straftatbestände prüfen.",
+      "zitat": "Wir wollen das Strafgesetzbuch systematisch überprüfen und überholte Straftatbestände anpassen oder streichen. Hierzu gehören etwa § 142 StGB (Unerlaubtes Entfernen vom Unfallort) und § 265a StGB (Erschleichen von Leistungen); die Beförderungserschleichung, \"Schwarzfahren\", soll als Ordnungswidrigkeit gelten.",
+      "ursachen_ids": [
+        8002
+      ],
+      "pruefsumme": "f047bf4529a0e325"
+    },
+    {
+      "kennung": "M04",
+      "ebene": "bund",
+      "beschreibung": "Länder, Kommunen und Verbünde bei fahrscheinlosem Nahverkehr unterstützen.",
+      "zitat": "Auch wollen wir die Länder, Kommunen und Verbünde dabei unterstützen, fahrscheinlosen Nahverkehr anzubieten und neue Finanzierungsquellen wie eine Beitragsfinanzierung zu erschließen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8001
+      ],
+      "pruefsumme": "ec16800de7877e73"
+    },
+    {
+      "kennung": "M05",
+      "ebene": "land",
+      "beschreibung": "Parkraumkontrolle digital mit Scan-Cars ausweiten, um Ordnungsämter zu entlasten und Kontrollen zu verbessern.",
+      "zitat": "Mit digitaler Parkraumkontrolle durch Scan-Cars entlasten wir die Ordnungsämter und schaffen eine gerechtere Nutzung öffentlicher Flächen.",
+      "ursachen_ids": [
+        8006
+      ],
+      "pruefsumme": "4cb9c94d83a8a71a"
+    },
+    {
+      "kennung": "M06",
+      "ebene": "land",
+      "beschreibung": "Gegen Falschparker, die den Verkehr behindern, konsequent vorgehen.",
+      "zitat": "Gegen Falschparker, die den fließenden Verkehr behindern, ist konsequent vorzugehen.",
+      "ursachen_ids": [
+        8006
+      ],
+      "pruefsumme": "f61d4cb9aae22d6b"
+    },
+    {
+      "kennung": "M07",
+      "ebene": "land",
+      "beschreibung": "Einheitliches Verfahren schaffen, damit Kommunen Parkverstöße von LKW ab 7,5 Tonnen ahnden können.",
+      "zitat": "Wir werden ein einheitliches Verfahren für alle Kommunen schaffen, um Verstöße von LKW ab 7,5 Tonnen im ruhenden Verkehr (Parksünder) ahnden zu können.",
+      "ursachen_ids": [
+        8006
+      ],
+      "pruefsumme": "9d496c1abf745273"
+    },
+    {
+      "kennung": "M08",
+      "ebene": "land",
+      "beschreibung": "Konsequente Ahndung von Verstößen, wenn Autos, E-Scooter oder andere Hindernisse Gehwege blockieren.",
+      "zitat": "Gehwege dürfen nicht durch parkende Autos, E-Scooter oder andere Hindernisse blockiert werden. Wir setzen auf konsequente Ahndung von Verstößen.",
+      "ursachen_ids": [
+        8006
+      ],
+      "pruefsumme": "326470070beb9b11"
+    },
+    {
+      "kennung": "M09",
+      "ebene": "bund",
+      "beschreibung": "Missbräuchliche Inkassokosten sollen beendet werden.",
+      "zitat": "Die Inkasso-Abzocke muss beendet werden",
+      "ursachen_ids": [
+        8004
+      ],
+      "pruefsumme": "e6ba04375d6df2a4"
+    },
+    {
+      "kennung": "M10",
+      "ebene": "land",
+      "beschreibung": "Konsequente Parkraumüberwachung, künftig möglichst über Scan Cars, damit Ordnungsämter entlastet werden.",
+      "zitat": "Wir werden daher eine konsequente Parkraumüberwachung umsetzen. Die Parkraumüberwachung soll so bald wie möglich über Scan Cars erfolgen.",
+      "ursachen_ids": [
+        8006
+      ],
+      "pruefsumme": "7d2ad745e87fc29d"
+    },
+    {
+      "kennung": "M11",
+      "ebene": "bund",
+      "beschreibung": "Vor einer Ersatzfreiheitsstrafe stärker die Ursache der Nichtzahlung und Alternativen betrachten.",
+      "zitat": "Wir wollen, dass vor Einleitung einer Ersatzfreiheitsstrafe die Ursache der Nichtzahlung und Alternativen stärker betrachtet werden.",
+      "ursachen_ids": [
+        8002
+      ],
+      "pruefsumme": "908a2182cdd70dc4"
+    },
+    {
+      "kennung": "M12",
+      "ebene": "bund",
+      "beschreibung": "Bundesweit vergünstigtes ÖPNV-Angebot für Menschen mit geringem Einkommen entwickeln.",
+      "zitat": "Neben dem Deutschland-Semesterticket wollen wir auch Lösungen für Auszubildende und Freiwilligendienstleistende finden und zudem ein bundesweit vergünstigtes Angebot für Menschen mit geringem Einkommen entwickeln.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8002
+      ],
+      "pruefsumme": "c7b5f977a7c5d6f9"
+    },
+    {
+      "kennung": "M13",
+      "ebene": "land",
+      "beschreibung": "Ordnungsämtern mehr Befugnisse geben, unter anderem Fahndungsabfragen bei falsch abgestellten Fahrzeugen.",
+      "zitat": "Wir setzen uns für eine umfassende Stärkung der Ordnungsämter ein. Dazu gehören […] mehr Befugnisse – einschließlich der Wiederherstellung von Fahndungsabfragen bei verdächtigen oder falsch abgestellten Fahrzeugen.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8006
+      ],
+      "pruefsumme": "4c543b77b3ce3359"
+    },
+    {
+      "kennung": "M14",
+      "ebene": "bund",
+      "beschreibung": "Corona-Amnestiegesetz, das erhobene Bußgelder zurückerstattet; schwere Vergehen und Bereicherung bleiben ausgenommen.",
+      "zitat": "Wir fordern ein Corona-Amnestiegesetz, das Verfahren aufgrund willkürlicher Regelungen beendet und erhobene Bußgelder zurückerstattet, während Strafverfahren wegen tatsächlicher Bereicherung oder schwerwiegender Vergehen ausgenommen bleiben.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8003
+      ],
+      "pruefsumme": "5aa5d8c51b235e22"
+    },
+    {
+      "kennung": "M15",
+      "ebene": "bund",
+      "beschreibung": "Getrennte Unterbringung von Kurzzeithäftlingen und Ersatzfreiheitsstrafen-Verbüßenden vom regulären Strafvollzug.",
+      "zitat": "Neben der Modernisierung der noch aus dem 19. Jahrhundert stammenden Prozessordnung fordern wir die Schaffung gesetzlicher Voraussetzungen für: […] Getrennte Unterbringung von Kurzzeithäftlingen und Personen, die eine Ersatzfreiheitsstrafe verbüßen, vom regulären Strafvollzug",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8002
+      ],
+      "pruefsumme": "4dde25a093e81fbb"
+    },
+    {
+      "kennung": "M16",
+      "ebene": "land",
+      "beschreibung": "Bußgeldstelle personell stärken und Abläufe beschleunigen, damit Verstöße geahndet werden.",
+      "zitat": "Damit Verstöße auch wirklich geahndet werden, stärken wir die Bußgeldstelle personell und sorgen für schnellere Abläufe.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8006
+      ],
+      "pruefsumme": "c6538fd95452bfca"
+    },
+    {
+      "kennung": "M17",
+      "ebene": "land",
+      "beschreibung": "Bezirke sollen finanziell unterstützt werden, die Parkraumbewirtschaftung auszuweiten.",
+      "zitat": "Alle Bezirke sollen finanziell dabei unterstützt werden, die Parkraumbewirtschaftung auszuweiten.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8006
+      ],
+      "pruefsumme": "852f27a37a4d9206"
+    },
+    {
+      "kennung": "M18",
+      "ebene": "land",
+      "beschreibung": "Amnestiegesetz für Corona-Geldbußen und Verwarnungsgelder; noch nicht vollstreckte nicht mehr vollstrecken.",
+      "zitat": "Die Einführung eines Amnestiegesetzes zur Aufhebung von Geldbußen und Verwarnungsgeldern im Zusammenhang mit der Bewältigung der COVID-19-Pandemie ist daher zwingend notwendig. Noch nicht vollstreckte Strafen und Geldbußen werden nicht mehr vollstreckt.",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8006
+      ],
+      "pruefsumme": "d3bb165d12ac3105"
+    },
+    {
+      "kennung": "M19",
+      "ebene": "land",
+      "beschreibung": "Bußgelder und Parkgebühren an aktuelle Preisentwicklungen anpassen.",
+      "zitat": "Zudem führen wir eine Verpackungssteuer ein (→ siehe Kapitel MÜLL VERMEIDEN UND RECYCELN) und passen Bußgelder sowie Parkgebühren an aktuelle Preisentwicklungen an (→ siehe Kapitel PARKPLÄTZE).",
+      "ursachen_ids": [],
+      "ursachen_offen": [
+        8006
+      ],
+      "pruefsumme": "2e6ae479146ccd5b"
+    },
+    {
+      "kennung": "M20",
+      "ebene": "land",
+      "beschreibung": "Parkraumbewirtschaftung ausweiten und Parkverstöße mit Scan-Cars effizienter kontrollieren.",
+      "zitat": "Wir weiten Parkraumbewirtschaftungszonen aus, entlasten Anwohnende bei der Parkplatzsuche und kontrollieren effizienter mit Scan-Cars.",
+      "ursachen_ids": [
+        8006
+      ],
+      "pruefsumme": "3f7424e695c97a0c"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "thema_id": 80,
+  "stand": "2026-12-31",
+  "herkunft": "Perspektivenprüfung 31. 12. 2026",
+  "regeln": [
+    {
+      "nr": 1,
+      "ursachen": [
+        8001
+      ],
+      "text": "Zu 1: Höhe, Kulanz, Nachzeigen und Einspruch beim erhöhten Beförderungsentgelt, auch bei defektem Automaten oder App. Nicht dazu: Strafbarkeit und Haft (2), Ticketpreise und Sozialtickets (Thema Bus und Bahn). Einfachere Tarife ohne Bezug zum Aufschlag: nur als ursachen_offen."
+    },
+    {
+      "nr": 2,
+      "ursachen": [
+        8002
+      ],
+      "text": "Zu 2: Strafbarkeit von Fahren ohne Fahrschein (streichen, herabstufen, beibehalten) und Ersatzfreiheitsstrafe, auch gemeinnützige Arbeit und Raten. Nicht dazu: Höhe des Entgelts (1). Sozialticket nur, wenn ausdrücklich mit Schwarzfahren begründet, sonst nur als ursachen_offen."
+    },
+    {
+      "nr": 3,
+      "ursachen": [
+        8003
+      ],
+      "text": "Zu 3: Bemessung von Bußgeldern nach Einkommen oder ausdrücklich einheitlich, Raten und Erlass. Nicht dazu: Erhöhung oder Senkung ohne Einkommensbezug (bei Parkverstößen 6, sonst nicht hier). Tagessätze wegen Schwarzfahrens zu 2. Sonstige Geldstrafen: nur als ursachen_offen."
+    },
+    {
+      "nr": 4,
+      "ursachen": [
+        8004
+      ],
+      "text": "Zu 4: Höhe, Deckel und Aufsicht bei Mahn- und Inkassokosten auf kleine Forderungen. Nicht dazu: Schuldnerberatung, Überschuldung, Pfändung, Miet- oder Energieschulden (Thema Schulden und Wohnungslosigkeit), Abofallen (Verbraucherschutz). Leichtere Durchsetzung für Gläubiger: nur als ursachen_offen."
+    },
+    {
+      "nr": 5,
+      "ursachen": [
+        8005
+      ],
+      "text": "Zu 5: Vertragsstrafen, Beschilderung, Kennzeichenerfassung und Inkasso privater Parkplatzbetreiber. Nicht dazu: öffentliche Parkgebühren und Parkplatzmangel (Thema Verkehr und Parken vor Ort). Inkassokosten allgemein zu 4. Kennzeichenscanner ohne Parkstrafenbezug: nur als ursachen_offen."
+    },
+    {
+      "nr": 6,
+      "ursachen": [
+        8006
+      ],
+      "text": "Zu 6: Kontrolle und Bußgeldhöhe bei Parkverstößen, verschärfend wie lockernd. Nicht dazu: Rasen und Blitzer (Thema Verkehr und Parken vor Ort), Personal im Ordnungsamt allgemein (ebenda), Abfall, Straftaten. Kataloge ohne Nennung von Parkverstößen: nur als ursachen_offen."
+    }
+  ],
+  "suchbegriffe": {
+    "8001": {
+      "Entgelt senken oder Kulanz": [
+        "erhöhtes beförderungsentgelt",
+        "nachzeigen",
+        "fahrpreisnacherhebung"
+      ],
+      "Aufschlag und Kontrolle stärken": [
+        "fahrscheinkontrolle",
+        "ticketkontrolle"
+      ]
+    },
+    "8002": {
+      "Entkriminalisieren": [
+        "fahren ohne fahrschein",
+        "schwarzfahr",
+        "beförderungserschleich",
+        "265a"
+      ],
+      "Haft vermeiden": [
+        "ersatzfreiheitsstraf",
+        "schwitzen statt sitzen",
+        "gemeinnützige arbeit"
+      ],
+      "Strafbarkeit beibehalten": [
+        "leistungserschleich",
+        "bagatelldelikt"
+      ]
+    },
+    "8003": {
+      "Nach Einkommen staffeln": [
+        "einkommensabhäng",
+        "einkommensbezogene bußgeld"
+      ],
+      "Einheitlich lassen": [
+        "einheitliche bußgeld",
+        "gleiches bußgeld"
+      ]
+    },
+    "8004": {
+      "Kosten begrenzen": [
+        "inkassokost",
+        "inkassogebühr",
+        "mahngebühr"
+      ],
+      "Durchsetzung erleichtern": [
+        "inkassodienstleist",
+        "zahlungsmoral",
+        "forderungsdurchsetz"
+      ]
+    },
+    "8005": {
+      "Kundschaft schützen": [
+        "vertragsstrafe",
+        "parkraumbewirtschaft",
+        "supermarktparkpl",
+        "kennzeichenerfass"
+      ],
+      "Eigentümerrechte stärken": [
+        "fremdpark",
+        "private parkfläch"
+      ]
+    },
+    "8006": {
+      "Strenger ahnden": [
+        "falschpark",
+        "parkverstoß",
+        "parkverstöße",
+        "parkraumüberwach"
+      ],
+      "Lockern": [
+        "knöllchen",
+        "parkbußgelder senk"
+      ]
+    }
+  }
+}
