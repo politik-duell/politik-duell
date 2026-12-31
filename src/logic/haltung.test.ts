@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { kartenHaltungen, MOCK_DATEN, type Daten } from '../data/quelle'
 import { gespraechsKarten, mitKarte, teilenText, vergleichsSeite, type RundenErgebnis, type Spieler } from '../spiel'
-import { haltungskarte, POSITION_TEXT } from './haltung'
+import { haltungskarte, wenigPositionenHinweis, POSITION_TEXT } from './haltung'
 
 // Beispieldaten (daten/beispiel/haltungen/): Haltung 1 (Tempolimit) und 2 (Zuwanderung) sind für alle fünf
 // Parteien erfasst, Haltung 3 (Betreuung zu Hause) nur für zwei – dafür gibt es keine Karte.
@@ -106,5 +106,18 @@ describe('teilenText', () => {
     expect(teilenText([runde('ungeprueft')], 'KI-Entwurf')).toBe(
       'Wir haben im Politik-Duell ein Alltagsproblem verglichen. Welche Partei hat dafür die wirksamste Lösung – mit Beleg? Spielt es selbst. (Testphase – KI-Entwurf.)',
     )
+  })
+})
+
+describe('wenigPositionenHinweis', () => {
+  const karte = (...werte: ('ja' | 'nein' | 'teils' | 'keine_aussage')[]) =>
+    ({ positionen: werte.map((position) => ({ position: { position } })) }) as unknown as Parameters<typeof wenigPositionenHinweis>[0]
+
+  it('nennt die Zahl, wenn sich weniger als drei Programme erkennbar äußern', () => {
+    expect(wenigPositionenHinweis(karte('ja', 'nein', 'keine_aussage', 'keine_aussage'))).toMatch(/^Nur 2 von 4 Bundesprogrammen/)
+  })
+
+  it('schweigt ab drei erkennbaren Positionen', () => {
+    expect(wenigPositionenHinweis(karte('ja', 'nein', 'teils', 'keine_aussage'))).toBeNull()
   })
 })

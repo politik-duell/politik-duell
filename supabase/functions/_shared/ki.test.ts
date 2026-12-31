@@ -781,6 +781,18 @@ describe('ordneEin', () => {
     }
   })
 
+  it('reicht verwandte Themen weiter, wenn kein Thema passt – nur aus dem Katalog, höchstens drei', async () => {
+    const r1 = { typ: 'problem', thema_id: null, thema_kandidaten: [8, 99, 14, 8, 1, 2], einschaetzung: 'Möglicher Grund …', zusammenfassung: 'x' }
+    const { frage, aufrufe } = kiMit(r1)
+    const { antwort } = await ordneEin(frage, amt, katalog, () => 0)
+    expect(aufrufe).toHaveLength(1)
+    expect(antwort).toMatchObject({ typ: 'problem', thema_id: null, ursachen_ids: [], nachfrage: null })
+    const erwartet = [8, 14, 1, 2].filter((id) => Z_THEMEN.some((t) => t.id === id)).slice(0, 3)
+    expect(antwort.thema_kandidaten).toEqual(erwartet)
+    const haltung = await ordneEin(kiMit({ ...r1, typ: 'wert' }).frage, amt, katalog, () => 0)
+    expect(haltung.antwort.thema_kandidaten).toBeUndefined()
+  })
+
   it('übernimmt bei einer Forderung kein Thema, bei dem die KI selbst unsicher ist', async () => {
     const r1 = { typ: 'forderung', thema_id: 14, thema_sicher: false, nachfrage: ['Was soll sich dadurch ändern?'], zusammenfassung: 'x' }
     const { frage, aufrufe } = kiMit(r1)

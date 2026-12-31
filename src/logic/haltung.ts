@@ -30,6 +30,16 @@ export interface Haltungskarte {
 }
 
 /**
+ * Hinweis, wenn sich weniger als drei Programme erkennbar äußern (in der Beta ab zwei im Spiel,
+ * docs/plan-abdeckung.md) – sonst null.
+ */
+export function wenigPositionenHinweis(karte: Pick<Haltungskarte, 'positionen'>): string | null {
+  const n = karte.positionen.filter((p) => p.position.position !== 'keine_aussage').length
+  if (n >= 3) return null
+  return `Nur ${n} von ${karte.positionen.length} Bundesprogrammen äußern sich erkennbar zu dieser Frage. Das sagt nichts darüber, wie die übrigen Parteien dazu stehen.`
+}
+
+/**
  * Baut die Karte – nur, wenn jede Partei eine Position hat („Alle sieben oder keine“). Sonst null: Eine
  * unvollständige Karte machte einzelne Parteien sichtbarer als andere.
  */

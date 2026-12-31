@@ -17,7 +17,7 @@ Das Spiel geht in der Beta an Tester und Early Adopter. Sie sollen zu Problemen,
 
 - [x] 0 Plan im Repository (27. 12. 2026)
 - [x] 1 Lücken messen – Abgleich von Hand; Stichprobe mit der Spiel-KI steht aus (Freigabe nötig)
-- [ ] 2 Spiel: Rest besser auffangen
+- [x] 2 Spiel: Rest besser auffangen (verwandte Themen, Haltungen 17, 22, 23, 36) – Deploy der Edge Function und Seed stehen aus (Freigabe nötig)
 - [ ] 3 Löcher in vorhandenen Themen
 - [ ] 4 Neue Themen
 - [ ] 5 Neue Haltungen und Forderungen

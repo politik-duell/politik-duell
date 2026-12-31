@@ -31,7 +31,7 @@ Listen aus Umfragen oder Gesprächen mischen Wertfragen, Forderungen, Alltagspro
    Regeln:
    - Eine Zeile mit Sachkern **und** Abwertung („Ausländer raus“) ist `grenze` – keine Umdeutung in eine zulässige Frage. Steckt in einer anderen Zeile eine zulässige Sachfrage (Asylrecht verschärfen), wird sie dort aufgenommen.
    - Eine Frage, die über gleiche Rechte einer Gruppe abstimmen ließe (Ausbürgerung wegen Herkunft, Vorrang nach Staatsangehörigkeit im Gesundheitswesen), ist `grenze`. Eine Frage über Regeln, die für alle gleich gelten (Geburtsortsprinzip, Doppelpass, Wartezeit für Sozialleistungen), kann `haltung` sein.
-   - `haltung` nur, wenn absehbar mehrere Programme dazu Stellung nehmen – sicher prüft das erst `/haltung-erfassen` (mindestens drei).
+   - `haltung` nur, wenn absehbar mehrere Programme dazu Stellung nehmen – sicher prüft das erst `/haltung-erfassen` (mindestens zwei).
    - Gleiche Sache in mehreren Zeilen: erste Zeile mit Vorschlag, die übrigen `doppelt`. Ähnliche Haltungen zu einer Frage zusammenlegen.
    - Vorschläge nennen keine Partei und übernehmen keine wertenden Wörter aus der Zeile.
 4. **Tabelle schreiben** (mit Write): `.cache/listen/<Datum>-<kurzname>.md` – **nicht ins Repository**, denn die Liste enthält Äußerungen im Wortlaut, auch abwertende. Ein Satz zur Herkunft der Liste, darunter `| Nr | Eintrag | Art | Vorschlag | Ziel | OK |` – Eintrag wörtlich (ein „|“ im Text als „/“), OK überall `[ ]`. Mit `--direkt` setzt du OK bei allen Zeilen auf `[x]`.

@@ -30,6 +30,12 @@ import { ohneParteinamen } from '../../supabase/functions/_shared/ki.ts'
 // ---------------------------------------------------------------------------
 
 /** Ausdrückliche Feststellung, dass ein Programm zu einem Thema nichts enthält. */
+/**
+ * Aufnahmekriterium für Haltungen: so viele Bundesprogramme müssen sich erkennbar äußern. In der Beta zwei statt drei,
+ * mit Hinweis auf der Karte (docs/plan-abdeckung.md, Entscheidung der Betreiberin vom 27. 12. 2026).
+ */
+export const MIN_ERKENNBAR = 2
+
 export interface KeineMassnahme {
   begruendung: string
   stand: string
@@ -1417,10 +1423,10 @@ export function pruefeKatalog(
     const fehlend = katalog.parteien.filter((x) => !haltung.positionen.some((p) => p.partei_id === x.id))
     if ((haltung.freigabe || katalog.fiktiv) && fehlend.length)
       warnungen.push(`${ort}: keine Position für ${fehlend.map((x) => `„${x.kurzname}“ (${x.id})`).join(', ')} – die Haltungskarte erscheint erst, wenn alle Parteien erfasst sind`)
-    // Aufnahmekriterium: Die Frage kommt in mindestens drei Programmen mit erkennbarer Position vor.
+    // Aufnahmekriterium: Die Frage kommt in mindestens MIN_ERKENNBAR Programmen mit erkennbarer Position vor.
     const erkennbar = haltung.positionen.filter((p) => p.position !== 'keine_aussage').length
-    if (!fehlend.length && erkennbar < 3)
-      warnungen.push(`${ort}: nur ${erkennbar} Programme mit erkennbarer Position – Aufnahmekriterium sind mindestens drei (docs/plan-haltungen.md, B1)`)
+    if (!fehlend.length && erkennbar < MIN_ERKENNBAR)
+      warnungen.push(`${ort}: nur ${erkennbar} Programme mit erkennbarer Position – Aufnahmekriterium sind mindestens ${MIN_ERKENNBAR} (docs/plan-haltungen.md, B1)`)
     haltung.positionen.sort((a, b) => a.partei_id - b.partei_id)
     katalog.haltungen.push(haltung)
   }

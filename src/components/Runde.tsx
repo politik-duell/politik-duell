@@ -66,6 +66,10 @@ function passtNichtAntwort(themaName: string | null): string {
 const UNBEKANNT_ANTWORT =
   'Dazu haben wir noch keine Daten im Katalog. Magst du ein anderes Problem nennen? Oder schlag vor, was fehlt.'
 
+/** Dasselbe, wenn die KI verwandte Themen nennt: Die Person kann eins antippen und dessen Ursachen ansehen. */
+const VERWANDT_ANTWORT =
+  'Genau dieses Problem haben wir noch nicht im Katalog. Vielleicht passt eins dieser Themen? Sonst nenn ein anderes Problem oder schlag vor, was fehlt.'
+
 /**
  * Schalter „nur Alltagsprobleme“ fürs Zufallsbeispiel: gilt für alle Themen bis zum Neuladen. Bewusst nicht im
  * Browser gespeichert – sonst bräuchte es einen Eintrag in der Datenschutzerklärung (§ 25 TDDDG).
@@ -192,6 +196,8 @@ export function Runde({
   const [selbstSchreiben, setSelbstSchreiben] = useState(false)
   /** Kurze, ungeprüfte Einschätzung der KI zu einem Problem ohne Thema im Katalog (ohne Punkte und Links). */
   const [einschaetzung, setEinschaetzung] = useState<string | null>(null)
+  /** Kein Thema passt: verwandte Themen zum Antippen – ohne Vorauswahl, gewertet wird erst nach bestätigten Ursachen. */
+  const [verwandt, setVerwandt] = useState<number[]>([])
   /** Stammt `hinweis` von der KI (Rückmeldung) oder ist es ein fester Satz des Spiels? */
   const [hinweisVonKi, setHinweisVonKi] = useState(false)
   const [eingabe, setEingabe] = useState('')
@@ -313,6 +319,7 @@ export function Runde({
     setHinweis(null)
     setHinweisVonKi(false)
     setEinschaetzung(null)
+    setVerwandt([])
     setSelbstSchreiben(false)
     setVorPasstNicht(null)
     setFehler(null)
@@ -429,7 +436,9 @@ export function Runde({
       setVorher(neu)
       setZusammenfassung(null)
       setEinschaetzung(analyse.einschaetzung || null)
-      setHinweis(UNBEKANNT_ANTWORT)
+      const nahe = (analyse.thema_kandidaten ?? []).filter((id) => daten.themen.some((t) => t.id === id))
+      setVerwandt(nahe)
+      setHinweis(nahe.length ? VERWANDT_ANTWORT : UNBEKANNT_ANTWORT)
       setHinweisVonKi(false)
       setVorschlagen(true)
     } else {
@@ -515,6 +524,7 @@ export function Runde({
   }
 
   const angebotThema = angebot ? (daten.themen.find((t) => t.id === angebot.thema_id) ?? null) : null
+  const verwandteThemen = verwandt.flatMap((id) => daten.themen.find((t) => t.id === id) ?? [])
   const haltungInfo = haltung !== null ? haltungskarte(daten, haltung) : null
   /**
    * Nur antippen, nicht tippen: Stehen die Ursachen zur Auswahl und wartet keine Rückfrage der KI auf Antwort, ist das
@@ -594,6 +604,32 @@ export function Runde({
         <button type="button" className="knopf-link zurueck-auswahl" onClick={zurueckZurAuswahl} disabled={denkt}>
           ← Zurück zur Auswahl
         </button>
+      )}
+
+      {verwandteThemen.length > 0 && !angebot && (
+        <div className="haltung-themen haltung-themen-box">
+          <h3>Verwandte Themen</h3>
+          <ul className="haltung-themen-liste">
+            {verwandteThemen.map((t) => (
+              <li key={t.id}>
+                <button
+                  type="button"
+                  className="ursache-chip"
+                  disabled={denkt}
+                  onClick={() => {
+                    setAngebot({ thema_id: t.id, vorauswahl: [] })
+                    setVerwandt([])
+                    setEinschaetzung(null)
+                    setHinweis(null)
+                    setVorschlagen(false)
+                  }}
+                >
+                  {t.name}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
 
       {vorschlagen && <VorschlagFormular offen />}
