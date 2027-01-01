@@ -21,7 +21,13 @@ const MAX_TOKENS_DENKEN = 4000
 export const MODELLE: Record<string, Modell> = {
   // Wie im Spiel. Der Preis steht nicht mehr in der Preisliste (nur Suchtreffer), ein Cache-Preis ist unbekannt: voll gerechnet.
   medium: { id: 'mistral-medium-latest', name: 'Medium 3.5', preis: { eingabe: 1.5, cache: 1.5, ausgabe: 7.5 }, maxTokens: 700 },
-  // Denkt immer; „low“ ist die niedrigste Stufe.
+  // Denken abgeschaltet, deshalb dieselbe Tokengrenze wie im Spiel. Kein Cache-Preis in der Preisliste: voll gerechnet.
+  small: {
+    id: 'mistral-small-2603', name: 'Small 4', preis: { eingabe: 0.15, cache: 0.15, ausgabe: 0.6 },
+    maxTokens: 700, extra: { reasoning_effort: 'none' },
+  },
+  // Denkt immer; „low“ ist die niedrigste Stufe. Vorprobe 1. 1. 2027: 26–37 s je Einordnung, für das Spiel zu langsam –
+  // deshalb nur noch mit --modelle.
   large: {
     id: 'mistral-large-4-0', name: 'Large 4', preis: { eingabe: 0.7, cache: 0.07, ausgabe: 2.1 },
     maxTokens: MAX_TOKENS_DENKEN, extra: { reasoning_effort: 'low' },
@@ -32,6 +38,9 @@ export const MODELLE: Record<string, Modell> = {
     maxTokens: MAX_TOKENS_DENKEN, ohneTemperatur: true, extra: { reasoning_effort: 'low' },
   },
 }
+
+/** Modelle für Teil 1 und 2 ohne --modelle. */
+export const AUSWAHL = ['medium', 'small', 'nano']
 
 /** 24 Alltagsprobleme (viele mit leicht verwechselbaren Themen), 3 Forderungen, 3 Wertfragen – in zwei Teilen zu höchstens 100 Aufrufen. */
 export const STICHPROBE: Record<'1' | '2', string[]> = {

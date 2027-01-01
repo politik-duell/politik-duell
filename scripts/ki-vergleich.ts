@@ -1,8 +1,8 @@
-// Modellvergleich für die Einordnung: Genauigkeit, Antwortzeit und Kosten von Medium 3.5, Large 4 und Nano 5 an 30
+// Modellvergleich für die Einordnung: Genauigkeit, Antwortzeit und Kosten von Medium 3.5, Small 4 und Nano 5 an 30
 // festen Fällen (scripts/ki-testset/vergleich.ts). Schickt nur diese erfundenen Sätze, keine Eingaben aus dem Spiel.
 //
 //   npm run -s ki:vergleich -- vorprobe | 1 | 2           – nur der Plan, KEIN KI-Aufruf
-//   MISTRAL_API_KEY=… npm run -s ki:vergleich -- vorprobe --start   – 3 Fälle mit Large und Nano (höchstens 12 Aufrufe)
+//   MISTRAL_API_KEY=… npm run -s ki:vergleich -- vorprobe --start   – 3 Fälle mit Small und Nano (höchstens 12 Aufrufe)
 //   MISTRAL_API_KEY=… npm run -s ki:vergleich -- 1 --start          – Teil 1, danach Teil 2 (je höchstens 90 Aufrufe)
 //   npm run -s ki:vergleich -- auswerten                   – Teil 1 und 2 zusammen
 //   … [--modelle medium,large] [--budget 2] [--ueberschreiben]   – ersetzt nur die Ergebnisse der gewählten Modelle
@@ -17,7 +17,7 @@ import { ordneEin, type FrageKi } from '../supabase/functions/_shared/ki.ts'
 import { beurteile, type Fall, pruefeFaelle } from './ki-testset/auswertung.ts'
 import { anfragenGrenze } from './ki-testset/grenze.ts'
 import {
-  type Aufruf, baueAnfrage, hoechstkosten, kosten, type Lauf, leseAntwort, MODELLE, STICHPROBE, unterschiede, VORPROBE, werteAus,
+  AUSWAHL, type Aufruf, baueAnfrage, hoechstkosten, kosten, type Lauf, leseAntwort, MODELLE, STICHPROBE, unterschiede, VORPROBE, werteAus,
 } from './ki-testset/vergleich.ts'
 import { pruefeDatenordner } from './katalog-laden.ts'
 
@@ -71,7 +71,7 @@ if (teil === 'auswerten') {
 }
 if (teil !== 'vorprobe' && teil !== '1' && teil !== '2') ende('Aufruf: npm run -s ki:vergleich -- vorprobe | 1 | 2 | auswerten [--start]')
 
-const modelle = option('modelle')?.split(',') ?? (teil === 'vorprobe' ? ['large', 'nano'] : Object.keys(MODELLE))
+const modelle = option('modelle')?.split(',') ?? (teil === 'vorprobe' ? ['small', 'nano'] : AUSWAHL)
 for (const m of modelle) if (!Object.hasOwn(MODELLE, m)) ende(`Unbekanntes Modell „${m}“ – möglich: ${Object.keys(MODELLE).join(', ')}`)
 const budget = Number(option('budget') ?? 2)
 if (!Number.isFinite(budget) || budget <= 0) ende('--budget braucht eine Zahl größer 0 (US-Dollar)')

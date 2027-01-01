@@ -4,7 +4,7 @@ import { frageMistral, MISTRAL_STANDARDMODELL } from '../supabase/functions/_sha
 import type { Fall } from './ki-testset/auswertung.ts'
 import { STANDARD } from './ki-testset/grenze.ts'
 import {
-  type Aufruf, baueAnfrage, hoechstkosten, kosten, type Lauf, leseAntwort, median, MODELLE, STICHPROBE, unterschiede, VORPROBE, werteAus,
+  AUSWAHL, type Aufruf, baueAnfrage, hoechstkosten, kosten, type Lauf, leseAntwort, median, MODELLE, STICHPROBE, unterschiede, VORPROBE, werteAus,
 } from './ki-testset/vergleich.ts'
 
 const aufruf = (ms: number, extra: Partial<Aufruf> = {}): Aufruf => ({
@@ -23,7 +23,7 @@ describe('KI-Modellvergleich', () => {
     expect(typen).not.toContain(undefined)
     expect(typen.slice(0, 30).filter((t) => t === 'problem')).toHaveLength(24)
     expect(typen.slice(0, 30).filter((t) => t === 'forderung')).toHaveLength(3)
-    for (const teil of Object.values(STICHPROBE)) expect(teil.length * Object.keys(MODELLE).length * 2).toBeLessThanOrEqual(STANDARD)
+    for (const teil of Object.values(STICHPROBE)) expect(teil.length * AUSWAHL.length * 2).toBeLessThanOrEqual(STANDARD)
   })
 
   it('fragt Medium genau wie das Spiel', async () => {
