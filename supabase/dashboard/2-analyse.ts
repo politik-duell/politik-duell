@@ -332,7 +332,12 @@ Regeln:
   nennen \u2013 w\xF6rtlich \xFCbernommen, h\xF6chstens acht W\xF6rter, z. B. {"204": "Miete wird jedes Jahr erh\xF6ht"}. Dieselben
   W\xF6rter st\xFCtzen nie zwei Ursachen. Findest du keine W\xF6rter, die diesen Grund nennen, ordne die Ursache nicht zu.
 - "symptom": Schildert die Person eine der Folgen unten (auch mit anderen Worten), die Nummer dieser Folge \u2013 sonst
-  null. Die Ursachen einer Folge z\xE4hlen dann alle.
+  null. Die Ursachen einer Folge z\xE4hlen dann alle. Dass die Folge zum selben Thema geh\xF6rt, gen\xFCgt nicht: Die Person
+  muss sie selbst erleben (z. B. nennt \u201EMein Bus kommt st\xE4ndig zu sp\xE4t\u201C nicht die Folge \u201EIch komme ohne Auto
+  nirgends hin\u201C).
+- "symptom_beleg": die W\xF6rter aus der Schilderung, die genau diese Folge nennen \u2013 w\xF6rtlich \xFCbernommen, h\xF6chstens acht
+  W\xF6rter. Sie d\xFCrfen nicht dieselben sein wie in "ursachen_belege" einer Ursache, die nicht zur Folge geh\xF6rt. Findest
+  du keine solchen W\xF6rter: "symptom": null und "symptom_beleg": null.
 - \u201Eim Alltag: \u2026\u201C zeigt, wie Betroffene eine Ursache typischerweise erleben. Vergleiche die Schilderung damit,
   auch wenn sie aus der Sicht anderer Beteiligter kommt (z. B. Anwohner statt Veranstalter, Eltern statt Jugendliche).
 - Unterscheide Erlebnis und Gef\xFChl: Schildert jemand vor allem ein Gef\xFChl oder eine Sorge (z. B. \u201EIch f\xFChle mich
@@ -351,7 +356,7 @@ ${symptome}
 ` : ""}
 Antworte ausschlie\xDFlich mit einem JSON-Objekt:
 {"ursachen_ids": number[], "ursachen_belege": {[id: string]: string}, "teilweise": {[id: string]: string},
- "symptom": number | null, "sicher": boolean}`;
+ "symptom_beleg": string | null, "symptom": number | null, "sicher": boolean}`;
 }
 var FUELLWOERTER = new Set("kaum nicht immer mehr sehr viel viele vielen ganz noch schon auch eben einfach mein meine meinem meinen meiner mich unser unsere unserem unseren keine keinen keinem einen einem einer eine dass weil wenn aber oder doch dann denn jetzt hier dort habe haben hatte wird werden wurde sind bist kann koennen muss muessen soll sollen gibt alle alles jeden jede jeder ihre ihren sein seine sich diese dieser dieses fuer ueber unter nach seit gegen ohne beim wieder total echt leider bald heute gerade schon etwas nichts leute menschen".split(" "));
 var grundWoerter = (s) => s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").split(/[^a-z]+/).filter((w) => w.length >= 4 && !FUELLWOERTER.has(w));
@@ -391,6 +396,20 @@ function teilweisePassend(schritt2, ursachen) {
     satz: kurz(satz, 200)
   })).filter((t) => ursachen.some((u) => u.id === t.id));
 }
+function gruppeBelegt(gruppe, eigene, genannt, schritt2, ursachen, texte) {
+  const r2 = alsObjekt(schritt2);
+  const belege = alsObjekt(r2.ursachen_belege);
+  const stamm = (w) => w.slice(0, 5);
+  const vergeben = new Set(eigene.flatMap((id) => grundWoerter(kurz(belege[String(id)], 120)).map(stamm)));
+  const zurGruppe = {
+    beschreibung: gruppe.alltag,
+    alltag: ursachen.filter((u) => gruppe.ursachen_ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ""}`).join(" ")
+  };
+  return [
+    r2.symptom_beleg,
+    ...genannt.filter((id) => gruppe.ursachen_ids.includes(id)).map((id) => belege[String(id)])
+  ].map((b) => kurz(b, 120)).filter((b) => gestuetzt(b, texte)).some((b) => belegPasstZuUrsache(grundWoerter(b).filter((w) => !vergeben.has(stamm(w))).join(" "), zurGruppe));
+}
 function genanntesSymptom(schritt2, thema) {
   const nr = alsObjekt(schritt2).symptom;
   return Number.isInteger(nr) ? thema.symptome?.find((s) => s.nr === nr) : void 0;
@@ -423,9 +442,16 @@ async function ordneEin(frage, verlauf, { themen, ursachen, parteien = [], haltu
     unsicher.push(...unsicherheit(r1, r2, kandidaten));
     const { ursachen_ids, ursachen_belege } = alsObjekt(r2);
     const verworfen = new Set(unsicher.filter((g) => g.startsWith("beleg_")).map((g) => Number(g.slice(6))));
-    const uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id));
+    let uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id));
     const themaUnsicher = unsicher.some((g) => GRUENDE_THEMA.includes(g));
     gruppe = themaUnsicher ? void 0 : genanntesSymptom(r2, thema) ?? thema.symptome?.find((s) => s.ursachen_ids.some((id) => uebrig.includes(id)));
+    const eigene = gruppe ? uebrig.filter((id) => !gruppe.ursachen_ids.includes(id)) : [];
+    const texte = verlauf.filter((n) => n.von === "spieler").map((n) => n.text);
+    if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, uebrig, r2, kandidaten, texte)) {
+      unsicher.push("beleg_gruppe");
+      uebrig = eigene;
+      gruppe = thema.symptome?.find((s) => s.ursachen_ids.some((id) => eigene.includes(id)));
+    }
     if (gruppe) {
       const weitere2 = alsObjekt(r2).sicher === true ? uebrig.filter((id) => !gruppe.ursachen_ids.includes(id)) : [];
       roh = {

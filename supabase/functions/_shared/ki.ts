@@ -332,7 +332,12 @@ Regeln:
   nennen – wörtlich übernommen, höchstens acht Wörter, z. B. {"204": "Miete wird jedes Jahr erhöht"}. Dieselben
   Wörter stützen nie zwei Ursachen. Findest du keine Wörter, die diesen Grund nennen, ordne die Ursache nicht zu.
 - "symptom": Schildert die Person eine der Folgen unten (auch mit anderen Worten), die Nummer dieser Folge – sonst
-  null. Die Ursachen einer Folge zählen dann alle.
+  null. Die Ursachen einer Folge zählen dann alle. Dass die Folge zum selben Thema gehört, genügt nicht: Die Person
+  muss sie selbst erleben (z. B. nennt „Mein Bus kommt ständig zu spät“ nicht die Folge „Ich komme ohne Auto
+  nirgends hin“).
+- "symptom_beleg": die Wörter aus der Schilderung, die genau diese Folge nennen – wörtlich übernommen, höchstens acht
+  Wörter. Sie dürfen nicht dieselben sein wie in "ursachen_belege" einer Ursache, die nicht zur Folge gehört. Findest
+  du keine solchen Wörter: "symptom": null und "symptom_beleg": null.
 - „im Alltag: …“ zeigt, wie Betroffene eine Ursache typischerweise erleben. Vergleiche die Schilderung damit,
   auch wenn sie aus der Sicht anderer Beteiligter kommt (z. B. Anwohner statt Veranstalter, Eltern statt Jugendliche).
 - Unterscheide Erlebnis und Gefühl: Schildert jemand vor allem ein Gefühl oder eine Sorge (z. B. „Ich fühle mich
@@ -348,7 +353,7 @@ ${liste}
 ${symptome ? `\nFolgen, die mehrere Ursachen gemeinsam haben:\n${symptome}\n` : ''}
 Antworte ausschließlich mit einem JSON-Objekt:
 {"ursachen_ids": number[], "ursachen_belege": {[id: string]: string}, "teilweise": {[id: string]: string},
- "symptom": number | null, "sicher": boolean}`
+ "symptom_beleg": string | null, "symptom": number | null, "sicher": boolean}`
 }
 
 /** Wörter ohne Aussage über einen Grund – sie zählen beim Abgleich von Beleg und Ursache nicht. */
@@ -424,6 +429,27 @@ function teilweisePassend(schritt2: unknown, ursachen: Ursache[]): { id: number;
     .filter((t) => ursachen.some((u) => u.id === t.id))
 }
 
+/**
+ * Stützen Wörter der Schilderung die Gruppe, obwohl die KI auch Ursachen außerhalb nennt (`eigene`)? Gesucht ist ein
+ * Beleg aus der Schilderung – zur Folge oder zu einer Ursache der Gruppe – mit einem Wort, das zur Gruppe passt und
+ * nicht schon eine eigene Ursache stützt. Sonst zöge „Miete wird jedes Jahr erhöht“ (laufender Vertrag) die ganze
+ * Gruppe zur Wohnungssuche mit (docs/plan-symptome.md → „Beleg für die Gruppe“).
+ */
+function gruppeBelegt(gruppe: Symptomgruppe, eigene: number[], genannt: number[], schritt2: unknown, ursachen: Ursache[], texte: string[]): boolean {
+  const r2 = alsObjekt(schritt2)
+  const belege = alsObjekt(r2.ursachen_belege)
+  const stamm = (w: string) => w.slice(0, 5)
+  const vergeben = new Set(eigene.flatMap((id) => grundWoerter(kurz(belege[String(id)], 120)).map(stamm)))
+  const zurGruppe = {
+    beschreibung: gruppe.alltag,
+    alltag: ursachen.filter((u) => gruppe.ursachen_ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ''}`).join(' '),
+  }
+  return [r2.symptom_beleg, ...genannt.filter((id) => gruppe.ursachen_ids.includes(id)).map((id) => belege[String(id)])]
+    .map((b) => kurz(b, 120))
+    .filter((b) => gestuetzt(b, texte))
+    .some((b) => belegPasstZuUrsache(grundWoerter(b).filter((w) => !vergeben.has(stamm(w))).join(' '), zurGruppe))
+}
+
 /** Symptomgruppe des Themas, die Schritt 2 nennt – oder undefined. */
 function genanntesSymptom(schritt2: unknown, thema: Pick<Thema, 'symptome'>): Symptomgruppe | undefined {
   const nr = alsObjekt(schritt2).symptom
@@ -476,12 +502,21 @@ export async function ordneEin(
     // Ein unpassender Beleg verwirft nur seine Ursache.
     const { ursachen_ids, ursachen_belege } = alsObjekt(r2)
     const verworfen = new Set(unsicher.filter((g) => g.startsWith('beleg_')).map((g) => Number(g.slice(6))))
-    const uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id))
+    let uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id))
     // Symptomgruppe (docs/plan-symptome.md): genannt als Folge oder über eine ihrer Ursachen erkannt – dann zählt immer
     // die ganze Gruppe. Ob jemand eine Folge oder einen ihrer Gründe schildert, unterscheidet die KI nicht verlässlich;
-    // so hängt die Wertung nicht davon ab. Nur ein unsicheres Thema verhindert das.
+    // so hängt die Wertung nicht davon ab. Ein unsicheres Thema verhindert das – und wenn die KI auch eine Ursache
+    // außerhalb der Gruppe nennt, muss die Gruppe eigene Wörter der Schilderung für sich haben.
     const themaUnsicher = unsicher.some((g) => GRUENDE_THEMA.includes(g))
     gruppe = themaUnsicher ? undefined : (genanntesSymptom(r2, thema) ?? thema.symptome?.find((s) => s.ursachen_ids.some((id) => uebrig.includes(id))))
+    const eigene = gruppe ? uebrig.filter((id) => !gruppe!.ursachen_ids.includes(id)) : []
+    const texte = verlauf.filter((n) => n.von === 'spieler').map((n) => n.text)
+    if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, uebrig, r2, kandidaten, texte)) {
+      unsicher.push('beleg_gruppe')
+      uebrig = eigene
+      // Die übrige Ursache kann zu einer anderen Gruppe des Themas gehören – dann zählt diese.
+      gruppe = thema.symptome?.find((s) => s.ursachen_ids.some((id) => eigene.includes(id)))
+    }
     if (gruppe) {
       // Weitere Ursachen außerhalb der Gruppe nur, wenn die KI sicher war; teilweise Passendes deckt die Gruppe ab.
       const weitere = alsObjekt(r2).sicher === true ? uebrig.filter((id) => !gruppe!.ursachen_ids.includes(id)) : []

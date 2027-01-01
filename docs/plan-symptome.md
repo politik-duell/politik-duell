@@ -63,6 +63,14 @@ Dazu: Die Person bestätigte den Alltagssatz (`alltag`), angezeigt und gewertet 
 
 Regel aus dem Entwurf (steht in `daten/README.md`): Weil eine erkannte Ursache die ganze Gruppe auslöst, muss **jede** Ursache die Folge selbst nach sich ziehen. Danach verworfen: Behördengänge („dauert ewig“ – unverständliche Formulare sind keine Wartezeit), Pflege „finde keinen Platz“ (Personalmangel zeigt sich auch als Zeitmangel), Abwanderung (keine Ausbildungsstelle heißt nicht wegziehen), Sexismus (Hausarbeit heißt nicht beruflich festhängen), Sucht (Tabak und Alkohol gemischt), Mediennutzung (Unsicherheit der Eltern ist kein Festhängen am Handy), Innenstadt (ungepflegte Innenstadt heißt nicht Schließungen); bei Kultur ohne Lärm (den erleben Anwohnende). Ohne Gruppe bleiben auch Themen, deren Ursachen verschiedene Erlebnisse beschreiben oder enge Lagen voraussetzen (Schule, Rente, Bus und Bahn, Sicherheit, Hitze, Diskriminierung, Jugend, Armut, Einsamkeit, Studium, Führerschein, Internet).
 
+## Beleg für die Gruppe (Januar 2027)
+
+Anlass: „Meine Miete wird jedes Jahr erhöht, obwohl ich seit zehn Jahren in derselben Wohnung wohne.“ Small 4 nennt 204 (laufender Vertrag) und zusätzlich die Gruppe „Ich finde keine bezahlbare Wohnung“; Medium tat das nicht. Von Wohnungssuche steht im Satz nichts, aber in 7 von 21 Parteipaarungen ändert die Gruppe das Rundenergebnis.
+
+- **Regel:** Nennt die KI eine Ursache außerhalb der Gruppe, zählt die Gruppe nur, wenn eigene Wörter der Schilderung sie stützen (`symptom_beleg` oder der Beleg einer ihrer Ursachen). Diese Wörter müssen in der Eingabe stehen, zur Gruppe passen und dürfen nicht schon die andere Ursache stützen (`gruppeBelegt` in `_shared/ki.ts`).
+- **Unverändert:** Nennt die KI nur die Folge oder nur Ursachen der Gruppe, zählt die ganze Gruppe.
+- **Grenze:** Die Wortprüfung ist grob. Ein unpassender Beleg mit einem gemeinsamen Wort („derselben Wohnung“) kommt noch durch; dagegen hilft nur die Anweisung im Prompt.
+
 ## Ausnahme Kita-Platz (22. 12. 2026, #178)
 
 Gruppe 2 im Thema 17 („Ich bekomme für mein Kind unter drei Jahren keinen Betreuungsplatz“) enthält 1701 und 1702. Ohne sie zählte bei „kein Kita-Platz“ nur 1701, und Maßnahmen zum Personal fielen heraus.

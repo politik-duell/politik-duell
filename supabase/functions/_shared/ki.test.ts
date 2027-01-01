@@ -841,7 +841,7 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
     const p = ursachenPrompt(S_THEMA, S_URSACHEN)
     expect(p).toContain('Ursache 204: Mieten in laufenden Verträgen steigen – gilt nur für: laufender Mietvertrag')
     expect(p).toContain('- Folge 1: „Ich finde keine bezahlbare Wohnung“ – Ursachen 201, 202, 205, 206')
-    for (const feld of ['"teilweise"', '"symptom"']) expect(p).toContain(feld)
+    for (const feld of ['"teilweise"', '"symptom"', '"symptom_beleg"']) expect(p).toContain(feld)
     expect(ursachenPrompt(Z_THEMEN[2], Z_URSACHEN)).not.toContain('Folgen, die mehrere Ursachen')
   })
 
@@ -873,7 +873,7 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
   })
 
   it('wertet bei einer genannten Folge alle Ursachen der Gruppe, zusätzlich zum genannten Grund', async () => {
-    const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'Miete ist um 15 Prozent gestiegen' }, symptom: 1, sicher: true })
+    const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'Miete ist um 15 Prozent gestiegen' }, symptom: 1, symptom_beleg: 'bezahlbare Wohnung finden wir nicht', sicher: true })
     const { antwort, unsicher } = await ordneEin(frage, wohnung, S_KATALOG, () => 0)
     expect(unsicher).toEqual([])
     expect(antwort).toMatchObject({ thema_id: 2, ursachen_ids: [204, 201, 202, 205, 206], symptom: 1, nachfrage: null })
@@ -900,9 +900,39 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
   })
 
   it('nimmt bei unsicherer KI nur die Gruppe, ohne weitere Ursachen', async () => {
-    const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'Miete ist um 15 Prozent gestiegen' }, symptom: 1, sicher: false })
+    const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'Miete ist um 15 Prozent gestiegen' }, symptom: 1, symptom_beleg: 'bezahlbare Wohnung finden wir nicht', sicher: false })
     const { antwort } = await ordneEin(frage, wohnung, S_KATALOG, () => 0)
     expect(antwort).toMatchObject({ ursachen_ids: [201, 202, 205, 206], symptom: 1, nachfrage: null })
+  })
+
+  // „Miete wird jedes Jahr erhöht“ im laufenden Vertrag: Small 4 nannte zusätzlich die Folge der Wohnungssuche.
+  describe('Beleg für die Gruppe neben einer Ursache außerhalb', () => {
+    const erhoehung = [spieler('Meine Miete wird jedes Jahr erhöht, obwohl ich seit zehn Jahren in derselben Wohnung wohne.')]
+    const r2 = (mehr: object) => ({ ursachen_ids: [204], ursachen_belege: { 204: 'Miete wird jedes Jahr erhöht' }, symptom: 1, sicher: true, ...mehr })
+
+    it.each([
+      ['ohne Beleg', {}],
+      ['mit denselben Wörtern', { symptom_beleg: 'Meine Miete wird jedes Jahr erhöht' }],
+      ['mit Wörtern, die nicht in der Schilderung stehen', { symptom_beleg: 'finde keine bezahlbare Wohnung' }],
+      ['über eine Ursache der Gruppe mit denselben Wörtern', { symptom: null, ursachen_ids: [204, 201], ursachen_belege: { 204: 'Miete wird jedes Jahr erhöht', 201: 'Miete wird jedes Jahr erhöht' } }],
+    ])('lässt die Gruppe %s weg und behält die eigene Ursache', async (_name, mehr) => {
+      const { antwort, unsicher } = await ordneEin(kiMit(s1(2), r2(mehr)), erhoehung, S_KATALOG, () => 0)
+      expect(antwort).toMatchObject({ thema_id: 2, ursachen_ids: [204], nachfrage: null })
+      expect(antwort.symptom).toBeUndefined()
+      expect(unsicher).toContain('beleg_gruppe')
+    })
+
+    it('wählt ohne Gruppe und bei unsicherer KI nichts vor', async () => {
+      const { antwort } = await ordneEin(kiMit(s1(2), r2({ sicher: false })), erhoehung, S_KATALOG, () => 0)
+      expect(antwort.ursachen_ids).toEqual([])
+      expect(antwort.nachfrage).toBeTruthy()
+    })
+
+    it('nimmt die andere Gruppe des Themas, wenn die eigene Ursache zu ihr gehört', async () => {
+      const thema = { ...S_THEMA, symptome: [...S_THEMA.symptome!, { nr: 2, alltag: 'Meine Miete steigt', ursachen_ids: [203, 204] }] }
+      const { antwort } = await ordneEin(kiMit(s1(2), r2({})), erhoehung, { ...S_KATALOG, themen: [...Z_THEMEN, thema] }, () => 0)
+      expect(antwort).toMatchObject({ ursachen_ids: [203, 204], symptom: 2 })
+    })
   })
 
   it('übernimmt keine Folge, wenn die Zuordnung sonst unsicher ist oder die Nummer nicht existiert', async () => {
