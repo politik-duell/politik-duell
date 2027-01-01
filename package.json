@@ -19,6 +19,7 @@
     "wahl:nacherfassung": "node --experimental-strip-types --no-warnings scripts/wahl/nacherfassung.ts",
     "ki:varianten": "node --experimental-strip-types --no-warnings scripts/ki-varianten.ts",
     "ki:testset": "node --experimental-strip-types --no-warnings scripts/ki-testset.ts",
+    "ki:vergleich": "node --experimental-strip-types --no-warnings scripts/ki-vergleich.ts",
     "eval:e2e": "node --experimental-strip-types --no-warnings scripts/eval-e2e.ts",
     "pruefliste": "node --experimental-strip-types scripts/erzeuge-pruefliste.ts",
     "haltung:pruefliste": "node --experimental-strip-types scripts/erzeuge-haltung-pruefliste.ts",
