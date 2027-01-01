@@ -12,7 +12,7 @@ Hochrisiko-KI-System nach Anhang III ist. Datenschutz: `docs/datenschutz-folgena
 - **KI-System:** die Edge Function `analyse` (`supabase/functions/analyse/`, Prompts in
   `supabase/functions/_shared/ki.ts`). Sie ordnet eine Äußerung als `problem` | `forderung` | `wert` |
   `grenze` ein, schlägt Thema, Ursachen, Lösungsweg oder Haltung aus einem festen Katalog vor, stellt
-  Rückfragen und formuliert eine neutrale Kurzfassung. Modell: Mistral (`mistral-medium-latest`) über die
+  Rückfragen und formuliert eine neutrale Kurzfassung. Modell: Mistral (`mistral-small-2603`, Small 4) über die
   API, Temperatur 0,1, striktes JSON.
 - **Anbieter (Art. 3 Nr. 3):** der Betreiber bzw. Trägerverein – er entwickelt das System unter eigenem
   Namen und stellt es bereit; dass es kostenlos ist, ändert daran nichts.

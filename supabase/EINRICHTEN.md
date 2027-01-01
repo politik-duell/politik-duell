@@ -72,14 +72,14 @@ Die Dateien in `supabase/dashboard/` sind zum Kopieren gedacht. Auf GitHub gibt 
    Rate-Limit (40 Anfragen pro 30 Minuten und Sitzung).
 
 Das Secret `MISTRAL_API_KEY` ist schon gespeichert ✔. Optional wechselt das Secret
-`MISTRAL_MODEL` das Modell (Standard: `mistral-medium-latest`).
+`MISTRAL_MODEL` das Modell (Standard: `mistral-small-2603`).
 
 > **Wichtig bei Mistral:** In der Mistral-Konsole unter *Billing* muss **„API pay-as-you-go“
 > aktiviert** sein – auch im Free-Plan. Sonst lehnt Mistral jeden API-Aufruf mit
 > `429 Rate limit exceeded` (code 1300) ab, obwohl der Playground funktioniert. Das enthaltene
 > Monatsguthaben wird trotzdem genutzt; ein niedriges Ausgabenlimit (z. B. 5 €) deckelt die Kosten.
 > Schnelltest ohne App:
-> `curl https://api.mistral.ai/v1/chat/completions -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" -d '{"model":"mistral-small-latest","messages":[{"role":"user","content":"Hallo"}]}'`
+> `curl https://api.mistral.ai/v1/chat/completions -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" -d '{"model":"mistral-small-2603","messages":[{"role":"user","content":"Hallo"}]}'`
 
 ### 3. App im Netz starten (Vercel, kostenlos)
 

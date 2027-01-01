@@ -26,12 +26,19 @@ describe('KI-Modellvergleich', () => {
     for (const teil of Object.values(STICHPROBE)) expect(teil.length * AUSWAHL.length * 2).toBeLessThanOrEqual(STANDARD)
   })
 
-  it('fragt Medium genau wie das Spiel', async () => {
+  it('fragt Small genau wie das Spiel', async () => {
     const holen = vi.fn(async (_url: string, _init: RequestInit) => new Response('{"choices":[{"message":{"content":"{}"}}]}'))
     vi.stubGlobal('fetch', holen)
     await frageMistral('System', [{ role: 'user', content: 'Hallo' }], { key: 'x' })
-    expect(MODELLE.medium.id).toBe(MISTRAL_STANDARDMODELL)
-    expect(baueAnfrage(MODELLE.medium, 'System', [{ role: 'user', content: 'Hallo' }])).toEqual(JSON.parse(String(holen.mock.calls[0][1].body)))
+    expect(MODELLE.small.id).toBe(MISTRAL_STANDARDMODELL)
+    expect(baueAnfrage(MODELLE.small, 'System', [{ role: 'user', content: 'Hallo' }])).toEqual(JSON.parse(String(holen.mock.calls[0][1].body)))
+  })
+
+  it('schaltet das Denken nur beim Standardmodell ab', async () => {
+    const holen = vi.fn(async (_url: string, _init: RequestInit) => new Response('{"choices":[{"message":{"content":"{}"}}]}'))
+    vi.stubGlobal('fetch', holen)
+    await frageMistral('System', [], { key: 'x', modell: MODELLE.medium.id })
+    expect(JSON.parse(String(holen.mock.calls[0][1].body))).toEqual(baueAnfrage(MODELLE.medium, 'System', []))
   })
 
   it('lässt die Temperatur nur bei Nano weg', () => {

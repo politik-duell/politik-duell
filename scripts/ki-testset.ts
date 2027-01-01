@@ -9,7 +9,7 @@
 //                                                    (varianten.json): findet Themen, die dieselbe Lage beschreiben
 //   … [--nur-thema]                                  – nur Schritt 1 (Typ und Thema), halb so viele KI-Aufrufe
 //
-// MISTRAL_MODEL wie in der Edge Function (Standard: mistral-medium-latest). Kostet echte KI-Aufrufe
+// MISTRAL_MODEL wie in der Edge Function (Standard: mistral-small-2603). Kostet echte KI-Aufrufe
 // (je Fall und Runde einer, bei einem Problem mit Thema zwei) – nicht Teil der CI. Dasselbe Konto wie das Spiel:
 // höchstens 100 Aufrufe je Lauf, mehr nur mit --max-anfragen <n> (scripts/ki-testset/grenze.ts).
 import { readFileSync, writeFileSync } from 'node:fs'

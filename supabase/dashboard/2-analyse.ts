@@ -821,8 +821,9 @@ function corsKoepfe(ursprung, erlaubt) {
 
 // _shared/mistral.ts
 var MISTRAL_URL = "https://api.mistral.ai/v1/chat/completions";
-var MISTRAL_STANDARDMODELL = "mistral-medium-latest";
+var MISTRAL_STANDARDMODELL = "mistral-small-2603";
 async function frageMistral(system, nachrichten, zugang, maxTokens = 700) {
+  const modell = zugang.modell || MISTRAL_STANDARDMODELL;
   const res = await fetch(MISTRAL_URL, {
     method: "POST",
     headers: {
@@ -830,7 +831,7 @@ async function frageMistral(system, nachrichten, zugang, maxTokens = 700) {
       "Content-Type": "application/json"
     },
     body: JSON.stringify({
-      model: zugang.modell || MISTRAL_STANDARDMODELL,
+      model: modell,
       temperature: 0.1,
       max_tokens: maxTokens,
       response_format: {
@@ -842,7 +843,11 @@ async function frageMistral(system, nachrichten, zugang, maxTokens = 700) {
           content: system
         },
         ...nachrichten
-      ]
+      ],
+      // Ohne Denktext: schneller, und `content` bleibt reiner Text. Nur beim Standardmodell – andere lehnen „none“ teils ab.
+      ...modell === MISTRAL_STANDARDMODELL ? {
+        reasoning_effort: "none"
+      } : {}
     }),
     signal: AbortSignal.timeout(2e4)
   });

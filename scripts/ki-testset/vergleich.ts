@@ -19,9 +19,9 @@ export interface Modell {
 const MAX_TOKENS_DENKEN = 4000
 
 export const MODELLE: Record<string, Modell> = {
-  // Wie im Spiel. Der Preis steht nicht mehr in der Preisliste (nur Suchtreffer), ein Cache-Preis ist unbekannt: voll gerechnet.
+  // Bis Januar 2027 im Spiel, endet am 30. 4. 2027. Der Preis steht nicht mehr in der Preisliste (nur Suchtreffer), ein Cache-Preis ist unbekannt: voll gerechnet.
   medium: { id: 'mistral-medium-latest', name: 'Medium 3.5', preis: { eingabe: 1.5, cache: 1.5, ausgabe: 7.5 }, maxTokens: 700 },
-  // Denken abgeschaltet, deshalb dieselbe Tokengrenze wie im Spiel. Kein Cache-Preis in der Preisliste: voll gerechnet.
+  // Wie im Spiel: Denken abgeschaltet, deshalb dieselbe Tokengrenze wie im Spiel. Kein Cache-Preis in der Preisliste: voll gerechnet.
   small: {
     id: 'mistral-small-2603', name: 'Small 4', preis: { eingabe: 0.15, cache: 0.15, ausgabe: 0.6 },
     maxTokens: 700, extra: { reasoning_effort: 'none' },
