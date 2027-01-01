@@ -87,6 +87,8 @@ Systemprompt-Regeln: neutral, respektvoll, keine Belehrung, keine eigenen Bewert
 
 **Zuordnung messen:** `MISTRAL_API_KEY=… npm run ki:testset` prüft die festen Fälle aus `scripts/ki-testset/faelle.json` gegen das aktuelle Arbeitsverzeichnis (nicht Teil der CI, verursacht echte KI-Aufrufe).
 
+**Modelle vergleichen:** `npm run -s ki:vergleich -- vorprobe | 1 | 2 | auswerten` misst Genauigkeit, Antwortzeit und Kosten von Medium 3.5, Large 4 und Nano 5 an 30 festen Fällen. Ohne `--start` zeigt es nur den Plan. Mit `--start` nur nach Freigabe: höchstens 100 Aufrufe und 2 US-Dollar je Lauf.
+
 ## Moderation
 
 Die Wortwolke zeigt ausschließlich kuratierte Themen aus dem Katalog, keine Nutzereingaben. Freiwillige Themenvorschläge durchlaufen vor dem Speichern einen Wortfilter (Beleidigungen, Hetze, Namen von Privatpersonen, Kontaktdaten, Links) und sind nur in der Admin-Ansicht (`#/admin`, Supabase Auth, Tabelle `admins`) sichtbar.
