@@ -332,12 +332,9 @@ Regeln:
   nennen – wörtlich übernommen, höchstens acht Wörter, z. B. {"204": "Miete wird jedes Jahr erhöht"}. Dieselben
   Wörter stützen nie zwei Ursachen. Findest du keine Wörter, die diesen Grund nennen, ordne die Ursache nicht zu.
 - "symptom": Schildert die Person eine der Folgen unten (auch mit anderen Worten), die Nummer dieser Folge – sonst
-  null. Die Ursachen einer Folge zählen dann alle. Dass die Folge zum selben Thema gehört, genügt nicht: Die Person
-  muss sie selbst erleben (z. B. nennt „Mein Bus kommt ständig zu spät“ nicht die Folge „Ich komme ohne Auto
-  nirgends hin“).
-- "symptom_beleg": die Wörter aus der Schilderung, die genau diese Folge nennen – wörtlich übernommen, höchstens acht
-  Wörter. Sie dürfen nicht dieselben sein wie in "ursachen_belege" einer Ursache, die nicht zur Folge gehört. Findest
-  du keine solchen Wörter: "symptom": null und "symptom_beleg": null.
+  null. Die Ursachen einer Folge zählen dann alle.
+- "symptom_beleg": zu "symptom" die Wörter aus der Schilderung, die diese Folge nennen – wörtlich übernommen,
+  höchstens acht Wörter; ohne Folge null.
 - „im Alltag: …“ zeigt, wie Betroffene eine Ursache typischerweise erleben. Vergleiche die Schilderung damit,
   auch wenn sie aus der Sicht anderer Beteiligter kommt (z. B. Anwohner statt Veranstalter, Eltern statt Jugendliche).
 - Unterscheide Erlebnis und Gefühl: Schildert jemand vor allem ein Gefühl oder eine Sorge (z. B. „Ich fühle mich
@@ -353,7 +350,7 @@ ${liste}
 ${symptome ? `\nFolgen, die mehrere Ursachen gemeinsam haben:\n${symptome}\n` : ''}
 Antworte ausschließlich mit einem JSON-Objekt:
 {"ursachen_ids": number[], "ursachen_belege": {[id: string]: string}, "teilweise": {[id: string]: string},
- "symptom_beleg": string | null, "symptom": number | null, "sicher": boolean}`
+ "symptom": number | null, "symptom_beleg": string | null, "sicher": boolean}`
 }
 
 /** Wörter ohne Aussage über einen Grund – sie zählen beim Abgleich von Beleg und Ursache nicht. */

@@ -69,7 +69,8 @@ Anlass: „Meine Miete wird jedes Jahr erhöht, obwohl ich seit zehn Jahren in d
 
 - **Regel:** Nennt die KI eine Ursache außerhalb der Gruppe, zählt die Gruppe nur, wenn eigene Wörter der Schilderung sie stützen (`symptom_beleg` oder der Beleg einer ihrer Ursachen). Diese Wörter müssen in der Eingabe stehen, zur Gruppe passen und dürfen nicht schon die andere Ursache stützen (`gruppeBelegt` in `_shared/ki.ts`).
 - **Unverändert:** Nennt die KI nur die Folge oder nur Ursachen der Gruppe, zählt die ganze Gruppe.
-- **Grenze:** Die Wortprüfung ist grob. Ein unpassender Beleg mit einem gemeinsamen Wort („derselben Wohnung“) kommt noch durch; dagegen hilft nur die Anweisung im Prompt.
+- **Grenze:** Die Wortprüfung ist grob. Ein unpassender Beleg mit einem gemeinsamen Wort („derselben Wohnung“) kommt noch durch.
+- **Verworfen: strengere Anweisung an die KI** („Findest du keine solchen Wörter: keine Folge“). Small 4, je fünf Durchgänge (1. 1. 2027): `miete-erhoehung` 0 → 5 richtig, aber bei `sym-hautarzt-wartezeit` fehlte die Facharzt-Gruppe in drei von fünf Durchgängen (vorher nie) und es blieb nur 101. Die Anweisung fragt den Beleg deshalb nur ab; entscheiden soll der Code.
 
 ## Ausnahme Kita-Platz (22. 12. 2026, #178)
 
