@@ -384,14 +384,24 @@ export function belegPasstZuUrsache(beleg: string, ursache: Pick<Ursache, 'besch
   return gesucht.some((w) => vorhanden.some((v) => v.includes(stamm(w)) || w.includes(stamm(v))))
 }
 
+/**
+ * Hat die Schilderung ein Wort, das im Thema nur zu dieser Ursache passt („Bahnhof“, „Gleis“)? Auffangnetz, wenn die KI
+ * die richtige Ursache nennt, aber ungünstige Wörter zitiert („Aufzug ist kaputt“). Wörter, die auch zu anderen Ursachen
+ * des Themas passen, zählen nicht – „Rente“ sagt im Thema Rente nichts.
+ */
+function schilderungKennzeichnet(ursache: Ursache, ursachen: Ursache[], texte: string[]): boolean {
+  const andere = ursachen.filter((u) => u.id !== ursache.id)
+  return andere.length > 0 && grundWoerter(texte.join(' ')).some((w) => belegPasstZuUrsache(w, ursache) && !andere.some((u) => belegPasstZuUrsache(w, u)))
+}
+
 const alsObjekt = (roh: unknown): Record<string, unknown> => (roh && typeof roh === 'object' ? (roh as Record<string, unknown>) : {})
 
 /**
  * Gründe, die Ursachen nicht zu übernehmen (leer: sicher). `schritt1`/`schritt2`: die rohen Antworten der KI;
- * `ursachen`: die Ursachen des erkannten Themas. `beleg_<id>` betrifft nur diese Ursache (siehe `ordneEin`),
+ * `ursachen`: die Ursachen des erkannten Themas; `texte`: die Schilderung der Person. `beleg_<id>` betrifft nur diese Ursache (siehe `ordneEin`),
  * alle anderen Gründe die ganze Zuordnung.
  */
-export function unsicherheit(schritt1: unknown, schritt2: unknown, ursachen: Ursache[]): string[] {
+export function unsicherheit(schritt1: unknown, schritt2: unknown, ursachen: Ursache[], texte: string[] = []): string[] {
   const r1 = alsObjekt(schritt1)
   const r2 = alsObjekt(schritt2)
   const gruende: string[] = []
@@ -409,7 +419,7 @@ export function unsicherheit(schritt1: unknown, schritt2: unknown, ursachen: Urs
   const belege = alsObjekt(r2.ursachen_belege)
   for (const id of Array.isArray(r2.ursachen_ids) ? r2.ursachen_ids.map(Number) : []) {
     const u = ursachen.find((x) => x.id === id)
-    if (u && !belegPasstZuUrsache(kurz(belege[String(id)], 120), u)) gruende.push(`beleg_${id}`)
+    if (u && !belegPasstZuUrsache(kurz(belege[String(id)], 120), u) && !schilderungKennzeichnet(u, ursachen, texte)) gruende.push(`beleg_${id}`)
   }
   return gruende
 }
@@ -435,7 +445,12 @@ function gruppeBelegt(gruppe: Symptomgruppe, eigene: number[], belege: Record<st
   const text = (ids: number[]) => ursachen.filter((u) => ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ''}`).join(' ')
   const zurGruppe = { beschreibung: gruppe.alltag, alltag: text(gruppe.ursachen_ids) }
   const zuEigenen = { beschreibung: text(eigene), alltag: eigene.map((id) => kurz(belege[String(id)], 120)).join(' ') }
-  return grundWoerter(texte.join(' ')).some((w) => belegPasstZuUrsache(w, zurGruppe) && !belegPasstZuUrsache(w, zuEigenen))
+  const woerter = grundWoerter(texte.join(' '))
+  if (woerter.some((w) => belegPasstZuUrsache(w, zurGruppe) && !belegPasstZuUrsache(w, zuEigenen))) return true
+  // Spricht auch nichts nur für die eigenen Ursachen, entscheidet der Alltagssatz der Gruppe: „findet keinen
+  // Ausbildungsplatz“ nennt die Folge selbst, auch wenn das Wort ebenso bei der eigenen Ursache steht.
+  const nurEigene = woerter.some((w) => belegPasstZuUrsache(w, { beschreibung: text(eigene), alltag: '' }) && !belegPasstZuUrsache(w, zurGruppe))
+  return !nurEigene && woerter.some((w) => belegPasstZuUrsache(w, { beschreibung: gruppe.alltag, alltag: '' }))
 }
 
 /** Symptomgruppe des Themas, die Schritt 2 nennt – oder undefined. */
@@ -486,7 +501,8 @@ export async function ordneEin(
     } catch {
       unsicher.push('ursachen_keine_antwort')
     }
-    unsicher.push(...unsicherheit(r1, r2, kandidaten))
+    const texte = verlauf.filter((n) => n.von === 'spieler').map((n) => n.text)
+    unsicher.push(...unsicherheit(r1, r2, kandidaten, texte))
     // Ein unpassender Beleg verwirft nur seine Ursache.
     const { ursachen_ids, ursachen_belege } = alsObjekt(r2)
     const verworfen = new Set(unsicher.filter((g) => g.startsWith('beleg_')).map((g) => Number(g.slice(6))))
@@ -498,7 +514,6 @@ export async function ordneEin(
     const themaUnsicher = unsicher.some((g) => GRUENDE_THEMA.includes(g))
     gruppe = themaUnsicher ? undefined : (genanntesSymptom(r2, thema) ?? thema.symptome?.find((s) => s.ursachen_ids.some((id) => uebrig.includes(id))))
     const eigene = gruppe ? uebrig.filter((id) => !gruppe!.ursachen_ids.includes(id)) : []
-    const texte = verlauf.filter((n) => n.von === 'spieler').map((n) => n.text)
     if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, alsObjekt(ursachen_belege), kandidaten, texte)) {
       unsicher.push('beleg_gruppe')
       uebrig = eigene
