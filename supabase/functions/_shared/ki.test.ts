@@ -694,6 +694,15 @@ describe('unsicherheit', () => {
     expect(unsicherheit({ thema_id: 14, mehrere_probleme: true, thema_kandidaten: [14] }, sicher2, kandidaten)).toEqual([])
   })
 
+  it('behält die Ursache trotz unpassendem Beleg, wenn die Schilderung ein Wort nur für sie hat', () => {
+    const u = (id: number, alltag: string): Ursache => ({ id, thema_id: 26, beschreibung: '', quelle_url: 'https://example.org', alltag })
+    const barrieren = [u(2601, 'Ich komme am Bahnhof nicht ohne Hilfe zum Gleis'), u(2602, 'Ich finde keine Arbeit am Bahnhof')]
+    const r2 = { ursachen_ids: [2601], ursachen_belege: { 2601: 'der Aufzug ist kaputt' }, sicher: true }
+    expect(unsicherheit({}, r2, barrieren, ['Ich komme nicht aufs Gleis, der Aufzug ist kaputt.'])).toEqual([])
+    // „Bahnhof“ passt zu beiden Ursachen und hilft deshalb nicht.
+    expect(unsicherheit({}, r2, barrieren, ['Am Bahnhof ist der Aufzug kaputt.'])).toEqual(['beleg_2601'])
+  })
+
   it('gilt als unsicher, wenn Schritt 2 nichts oder Unsinn liefert', () => {
     expect(unsicherheit({}, null, kandidaten)).toEqual(['ursachen_unsicher'])
     expect(unsicherheit({}, 'kein Objekt', kandidaten)).toEqual(['ursachen_unsicher'])
@@ -918,6 +927,13 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
       expect(antwort).toMatchObject({ thema_id: 2, ursachen_ids: [204], nachfrage: null })
       expect(antwort.symptom).toBeUndefined()
       expect(unsicher).toContain('beleg_gruppe')
+    })
+
+    it('behält die Gruppe, wenn nichts nur für die eigene Ursache spricht und die Schilderung die Folge nennt', async () => {
+      const ursachen = S_URSACHEN.map((u) => (u.id === 204 ? { ...u, beschreibung: 'Wohnungen gibt es nur weit weg', alltag: null } : u))
+      const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'keine Wohnung' }, symptom: 1, sicher: true })
+      const { antwort } = await ordneEin(frage, [spieler('Mein Sohn hat keine Wohnung.')], { ...S_KATALOG, ursachen: [...Z_URSACHEN, ...ursachen] }, () => 0)
+      expect(antwort).toMatchObject({ ursachen_ids: [204, 201, 202, 205, 206], symptom: 1 })
     })
 
     it('wählt ohne Gruppe und bei unsicherer KI nichts vor', async () => {

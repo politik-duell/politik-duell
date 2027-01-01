@@ -68,6 +68,7 @@ Regel aus dem Entwurf (steht in `daten/README.md`): Weil eine erkannte Ursache d
 Anlass: „Meine Miete wird jedes Jahr erhöht, obwohl ich seit zehn Jahren in derselben Wohnung wohne.“ Small 4 nennt 204 (laufender Vertrag) und zusätzlich die Gruppe „Ich finde keine bezahlbare Wohnung“; Medium tat das nicht. Von Wohnungssuche steht im Satz nichts, aber in 7 von 21 Parteipaarungen ändert die Gruppe das Rundenergebnis.
 
 - **Regel:** Nennt die KI eine Ursache außerhalb der Gruppe, zählt die Gruppe nur, wenn mindestens ein Wort der Schilderung zu ihr passt (Alltagssatz oder ihre Ursachen) und nicht auch zur anderen Ursache oder deren Beleg (`gruppeBelegt` in `_shared/ki.ts`). Das prüft nur der Code; die Anweisung an die KI ist unverändert.
+- **Ausnahme:** Spricht auch kein Wort nur für die andere Ursache, bleibt die Gruppe, wenn die Schilderung ein Wort aus ihrem Alltagssatz enthält („findet keinen Ausbildungsplatz“).
 - **Steuerung über die Daten:** Der Alltagssatz von 204 nennt deshalb „weiter in derselben Wohnung wohne“ – „Wohnung“ und „wohnen“ allein sprechen dann nicht mehr für die Wohnungssuche.
 - **Unverändert:** Nennt die KI nur die Folge oder nur Ursachen der Gruppe, zählt die ganze Gruppe.
 - **Verworfen: Beleg von der KI verlangen** (`symptom_beleg`). Small 4, je fünf Durchgänge (1. 1. 2027): Bei `sym-hautarzt-wartezeit` fehlte die Facharzt-Gruppe in drei Durchgängen (strenge Anweisung) bzw. zwei (nur abgefragt), ohne das Feld nie.

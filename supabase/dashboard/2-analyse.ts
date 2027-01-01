@@ -361,8 +361,12 @@ function belegPasstZuUrsache(beleg, ursache) {
   const stamm = (w) => w.slice(0, 5);
   return gesucht.some((w) => vorhanden.some((v) => v.includes(stamm(w)) || w.includes(stamm(v))));
 }
+function schilderungKennzeichnet(ursache, ursachen, texte) {
+  const andere = ursachen.filter((u) => u.id !== ursache.id);
+  return andere.length > 0 && grundWoerter(texte.join(" ")).some((w) => belegPasstZuUrsache(w, ursache) && !andere.some((u) => belegPasstZuUrsache(w, u)));
+}
 var alsObjekt = (roh) => roh && typeof roh === "object" ? roh : {};
-function unsicherheit(schritt1, schritt2, ursachen) {
+function unsicherheit(schritt1, schritt2, ursachen, texte = []) {
   const r1 = alsObjekt(schritt1);
   const r2 = alsObjekt(schritt2);
   const gruende = [];
@@ -375,7 +379,7 @@ function unsicherheit(schritt1, schritt2, ursachen) {
   const belege = alsObjekt(r2.ursachen_belege);
   for (const id of Array.isArray(r2.ursachen_ids) ? r2.ursachen_ids.map(Number) : []) {
     const u = ursachen.find((x) => x.id === id);
-    if (u && !belegPasstZuUrsache(kurz(belege[String(id)], 120), u)) gruende.push(`beleg_${id}`);
+    if (u && !belegPasstZuUrsache(kurz(belege[String(id)], 120), u) && !schilderungKennzeichnet(u, ursachen, texte)) gruende.push(`beleg_${id}`);
   }
   return gruende;
 }
@@ -401,7 +405,16 @@ function gruppeBelegt(gruppe, eigene, belege, ursachen, texte) {
     beschreibung: text(eigene),
     alltag: eigene.map((id) => kurz(belege[String(id)], 120)).join(" ")
   };
-  return grundWoerter(texte.join(" ")).some((w) => belegPasstZuUrsache(w, zurGruppe) && !belegPasstZuUrsache(w, zuEigenen));
+  const woerter = grundWoerter(texte.join(" "));
+  if (woerter.some((w) => belegPasstZuUrsache(w, zurGruppe) && !belegPasstZuUrsache(w, zuEigenen))) return true;
+  const nurEigene = woerter.some((w) => belegPasstZuUrsache(w, {
+    beschreibung: text(eigene),
+    alltag: ""
+  }) && !belegPasstZuUrsache(w, zurGruppe));
+  return !nurEigene && woerter.some((w) => belegPasstZuUrsache(w, {
+    beschreibung: gruppe.alltag,
+    alltag: ""
+  }));
 }
 function genanntesSymptom(schritt2, thema) {
   const nr = alsObjekt(schritt2).symptom;
@@ -432,14 +445,14 @@ async function ordneEin(frage, verlauf, { themen, ursachen, parteien = [], haltu
     } catch {
       unsicher.push("ursachen_keine_antwort");
     }
-    unsicher.push(...unsicherheit(r1, r2, kandidaten));
+    const texte = verlauf.filter((n) => n.von === "spieler").map((n) => n.text);
+    unsicher.push(...unsicherheit(r1, r2, kandidaten, texte));
     const { ursachen_ids, ursachen_belege } = alsObjekt(r2);
     const verworfen = new Set(unsicher.filter((g) => g.startsWith("beleg_")).map((g) => Number(g.slice(6))));
     let uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id));
     const themaUnsicher = unsicher.some((g) => GRUENDE_THEMA.includes(g));
     gruppe = themaUnsicher ? void 0 : genanntesSymptom(r2, thema) ?? thema.symptome?.find((s) => s.ursachen_ids.some((id) => uebrig.includes(id)));
     const eigene = gruppe ? uebrig.filter((id) => !gruppe.ursachen_ids.includes(id)) : [];
-    const texte = verlauf.filter((n) => n.von === "spieler").map((n) => n.text);
     if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, alsObjekt(ursachen_belege), kandidaten, texte)) {
       unsicher.push("beleg_gruppe");
       uebrig = eigene;
