@@ -820,7 +820,7 @@ const S_URSACHEN: Ursache[] = [201, 202, 203, 204, 205, 206].map((id) => ({
   alltag: `Alltag ${id}`,
 }))
 S_URSACHEN[4] = { ...S_URSACHEN[4], alltag: 'In meiner Stadt gibt es kaum freie Wohnungen' }
-S_URSACHEN[3] = { ...S_URSACHEN[3], beschreibung: 'Mieten in laufenden Verträgen steigen', alltag: 'Meine Miete steigt Jahr für Jahr', gilt_fuer: 'laufender Mietvertrag' }
+S_URSACHEN[3] = { ...S_URSACHEN[3], beschreibung: 'Mieten in laufenden Verträgen steigen', alltag: 'Meine Miete steigt Jahr für Jahr, obwohl ich weiter in derselben Wohnung wohne', gilt_fuer: 'laufender Mietvertrag' }
 const S_THEMA: Thema = {
   id: 2,
   name: 'Miete',
@@ -905,6 +905,34 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
     expect(antwort).toMatchObject({ ursachen_ids: [201, 202, 205, 206], symptom: 1, nachfrage: null })
   })
 
+  // „Miete wird jedes Jahr erhöht“ im laufenden Vertrag: Small 4 nannte zusätzlich die Folge der Wohnungssuche.
+  describe('Beleg für die Gruppe neben einer Ursache außerhalb', () => {
+    const erhoehung = [spieler('Meine Miete wird jedes Jahr erhöht, obwohl ich seit zehn Jahren in derselben Wohnung wohne.')]
+    const r2 = (mehr: object) => ({ ursachen_ids: [204], ursachen_belege: { 204: 'Miete wird jedes Jahr erhöht' }, symptom: 1, sicher: true, ...mehr })
+
+    it.each([
+      ['als Folge genannt', {}],
+      ['über eine ihrer Ursachen genannt', { symptom: null, ursachen_ids: [204, 201], ursachen_belege: { 204: 'Miete wird jedes Jahr erhöht', 201: 'Miete wird jedes Jahr erhöht' } }],
+    ])('lässt die Gruppe (%s) weg und behält die eigene Ursache', async (_name, mehr) => {
+      const { antwort, unsicher } = await ordneEin(kiMit(s1(2), r2(mehr)), erhoehung, S_KATALOG, () => 0)
+      expect(antwort).toMatchObject({ thema_id: 2, ursachen_ids: [204], nachfrage: null })
+      expect(antwort.symptom).toBeUndefined()
+      expect(unsicher).toContain('beleg_gruppe')
+    })
+
+    it('wählt ohne Gruppe und bei unsicherer KI nichts vor', async () => {
+      const { antwort } = await ordneEin(kiMit(s1(2), r2({ sicher: false })), erhoehung, S_KATALOG, () => 0)
+      expect(antwort.ursachen_ids).toEqual([])
+      expect(antwort.nachfrage).toBeTruthy()
+    })
+
+    it('nimmt die andere Gruppe des Themas, wenn die eigene Ursache zu ihr gehört', async () => {
+      const thema = { ...S_THEMA, symptome: [...S_THEMA.symptome!, { nr: 2, alltag: 'Meine Miete steigt', ursachen_ids: [203, 204] }] }
+      const { antwort } = await ordneEin(kiMit(s1(2), r2({})), erhoehung, { ...S_KATALOG, themen: [...Z_THEMEN, thema] }, () => 0)
+      expect(antwort).toMatchObject({ ursachen_ids: [203, 204], symptom: 2 })
+    })
+  })
+
   it('übernimmt keine Folge, wenn die Zuordnung sonst unsicher ist oder die Nummer nicht existiert', async () => {
     const unsicher = await ordneEin(kiMit({ ...s1(2), thema_sicher: false }, { ursachen_ids: [], symptom: 1, sicher: true }), wohnung, S_KATALOG, () => 0)
     expect(unsicher.antwort).toMatchObject({ ursachen_ids: [] })
@@ -927,7 +955,7 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
     const themen = [S_THEMA]
     const a = antwortAusAuswahl({ thema_id: 2, ursachen_ids: [201, 202, 205, 206, 204], symptom: 1 }, themen, S_URSACHEN)
     expect(a).toMatchObject({ ursachen_ids: [201, 202, 205, 206, 204], symptom: 1 })
-    expect(a.zusammenfassung).toBe('Ich finde keine bezahlbare Wohnung. Meine Miete steigt Jahr für Jahr.')
+    expect(a.zusammenfassung).toBe('Ich finde keine bezahlbare Wohnung. Meine Miete steigt Jahr für Jahr, obwohl ich weiter in derselben Wohnung wohne.')
     expect(() => antwortAusAuswahl({ thema_id: 2, ursachen_ids: [201, 203, 204], symptom: 9 }, themen, S_URSACHEN)).toThrow(EingabeFehler)
     expect(() => antwortAusAuswahl({ thema_id: 2, ursachen_ids: [201, 203, 204, 202], symptom: 1 }, [{ ...S_THEMA, symptome: [{ nr: 1, alltag: 'x', ursachen_ids: [201, 202] }] }], S_URSACHEN)).not.toThrow()
     expect(() => antwortAusAuswahl({ thema_id: 2, ursachen_ids: [203, 204, 205, 206], symptom: 1 }, [{ ...S_THEMA, symptome: [{ nr: 1, alltag: 'x', ursachen_ids: [201, 202] }] }], S_URSACHEN)).toThrow(EingabeFehler)

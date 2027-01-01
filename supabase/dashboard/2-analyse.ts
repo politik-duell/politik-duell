@@ -391,6 +391,18 @@ function teilweisePassend(schritt2, ursachen) {
     satz: kurz(satz, 200)
   })).filter((t) => ursachen.some((u) => u.id === t.id));
 }
+function gruppeBelegt(gruppe, eigene, belege, ursachen, texte) {
+  const text = (ids) => ursachen.filter((u) => ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ""}`).join(" ");
+  const zurGruppe = {
+    beschreibung: gruppe.alltag,
+    alltag: text(gruppe.ursachen_ids)
+  };
+  const zuEigenen = {
+    beschreibung: text(eigene),
+    alltag: eigene.map((id) => kurz(belege[String(id)], 120)).join(" ")
+  };
+  return grundWoerter(texte.join(" ")).some((w) => belegPasstZuUrsache(w, zurGruppe) && !belegPasstZuUrsache(w, zuEigenen));
+}
 function genanntesSymptom(schritt2, thema) {
   const nr = alsObjekt(schritt2).symptom;
   return Number.isInteger(nr) ? thema.symptome?.find((s) => s.nr === nr) : void 0;
@@ -423,9 +435,16 @@ async function ordneEin(frage, verlauf, { themen, ursachen, parteien = [], haltu
     unsicher.push(...unsicherheit(r1, r2, kandidaten));
     const { ursachen_ids, ursachen_belege } = alsObjekt(r2);
     const verworfen = new Set(unsicher.filter((g) => g.startsWith("beleg_")).map((g) => Number(g.slice(6))));
-    const uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id));
+    let uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id));
     const themaUnsicher = unsicher.some((g) => GRUENDE_THEMA.includes(g));
     gruppe = themaUnsicher ? void 0 : genanntesSymptom(r2, thema) ?? thema.symptome?.find((s) => s.ursachen_ids.some((id) => uebrig.includes(id)));
+    const eigene = gruppe ? uebrig.filter((id) => !gruppe.ursachen_ids.includes(id)) : [];
+    const texte = verlauf.filter((n) => n.von === "spieler").map((n) => n.text);
+    if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, alsObjekt(ursachen_belege), kandidaten, texte)) {
+      unsicher.push("beleg_gruppe");
+      uebrig = eigene;
+      gruppe = thema.symptome?.find((s) => s.ursachen_ids.some((id) => eigene.includes(id)));
+    }
     if (gruppe) {
       const weitere2 = alsObjekt(r2).sicher === true ? uebrig.filter((id) => !gruppe.ursachen_ids.includes(id)) : [];
       roh = {

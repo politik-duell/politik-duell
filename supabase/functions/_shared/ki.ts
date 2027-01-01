@@ -424,6 +424,20 @@ function teilweisePassend(schritt2: unknown, ursachen: Ursache[]): { id: number;
     .filter((t) => ursachen.some((u) => u.id === t.id))
 }
 
+/**
+ * Stützt die Schilderung die Gruppe, obwohl die KI auch Ursachen außerhalb nennt (`eigene`)? Gesucht ist ein Wort der
+ * Schilderung, das zur Gruppe passt, aber nicht zu den eigenen Ursachen und deren Beleg. Sonst zöge „Miete wird jedes
+ * Jahr erhöht … in derselben Wohnung“ (laufender Vertrag) die ganze Gruppe zur Wohnungssuche mit. Bewusst ohne
+ * Zutun der KI: Ein Beleg als Pflichtfeld ließ sie echte Folgen übersehen (docs/plan-symptome.md → „Beleg für die
+ * Gruppe“).
+ */
+function gruppeBelegt(gruppe: Symptomgruppe, eigene: number[], belege: Record<string, unknown>, ursachen: Ursache[], texte: string[]): boolean {
+  const text = (ids: number[]) => ursachen.filter((u) => ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ''}`).join(' ')
+  const zurGruppe = { beschreibung: gruppe.alltag, alltag: text(gruppe.ursachen_ids) }
+  const zuEigenen = { beschreibung: text(eigene), alltag: eigene.map((id) => kurz(belege[String(id)], 120)).join(' ') }
+  return grundWoerter(texte.join(' ')).some((w) => belegPasstZuUrsache(w, zurGruppe) && !belegPasstZuUrsache(w, zuEigenen))
+}
+
 /** Symptomgruppe des Themas, die Schritt 2 nennt – oder undefined. */
 function genanntesSymptom(schritt2: unknown, thema: Pick<Thema, 'symptome'>): Symptomgruppe | undefined {
   const nr = alsObjekt(schritt2).symptom
@@ -476,12 +490,21 @@ export async function ordneEin(
     // Ein unpassender Beleg verwirft nur seine Ursache.
     const { ursachen_ids, ursachen_belege } = alsObjekt(r2)
     const verworfen = new Set(unsicher.filter((g) => g.startsWith('beleg_')).map((g) => Number(g.slice(6))))
-    const uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id))
+    let uebrig = (Array.isArray(ursachen_ids) ? ursachen_ids.map(Number) : []).filter((id) => !verworfen.has(id))
     // Symptomgruppe (docs/plan-symptome.md): genannt als Folge oder über eine ihrer Ursachen erkannt – dann zählt immer
     // die ganze Gruppe. Ob jemand eine Folge oder einen ihrer Gründe schildert, unterscheidet die KI nicht verlässlich;
-    // so hängt die Wertung nicht davon ab. Nur ein unsicheres Thema verhindert das.
+    // so hängt die Wertung nicht davon ab. Ein unsicheres Thema verhindert das – und wenn die KI auch eine Ursache
+    // außerhalb der Gruppe nennt, muss die Gruppe eigene Wörter der Schilderung für sich haben.
     const themaUnsicher = unsicher.some((g) => GRUENDE_THEMA.includes(g))
     gruppe = themaUnsicher ? undefined : (genanntesSymptom(r2, thema) ?? thema.symptome?.find((s) => s.ursachen_ids.some((id) => uebrig.includes(id))))
+    const eigene = gruppe ? uebrig.filter((id) => !gruppe!.ursachen_ids.includes(id)) : []
+    const texte = verlauf.filter((n) => n.von === 'spieler').map((n) => n.text)
+    if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, alsObjekt(ursachen_belege), kandidaten, texte)) {
+      unsicher.push('beleg_gruppe')
+      uebrig = eigene
+      // Die übrige Ursache kann zu einer anderen Gruppe des Themas gehören – dann zählt diese.
+      gruppe = thema.symptome?.find((s) => s.ursachen_ids.some((id) => eigene.includes(id)))
+    }
     if (gruppe) {
       // Weitere Ursachen außerhalb der Gruppe nur, wenn die KI sicher war; teilweise Passendes deckt die Gruppe ab.
       const weitere = alsObjekt(r2).sicher === true ? uebrig.filter((id) => !gruppe!.ursachen_ids.includes(id)) : []
