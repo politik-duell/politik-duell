@@ -87,6 +87,21 @@ Zusammen rund 240 Aufrufe in drei Läufen, verteilt über den Monat, plus wenige
 - small liegt im ganzen Ablauf deutlich unter medium, vor allem bei der Themenwahl. Falsche Ursachen wählt es nicht.
 - Rohdaten nicht im Repository (Antworten der KI); Zählung aus `ki:testset --json`.
 
+## Umstellung auf Small 4 (Januar 2027)
+
+Medium 3.5 ist abgekündigt und endet am 30. 4. 2027. Vergleich vom 1. 1. 2027 (`npm run ki:vergleich`, 30 bewusst schwierige feste Fälle, eine Runde):
+
+| | Medium 3.5 | Small 4 (ohne Denken) | Nano 5 |
+| --- | --- | --- | --- |
+| ganz richtig | 20/30 | 18/30 | 14/30 |
+| Typ und Thema richtig | 21/30 | 20/30 | 20/30 |
+| Zeit je Einordnung (Median) | 1,7 s | 3,2 s | 4,2 s |
+| je 1.000 Einordnungen ohne Cache | 14,32 $ | 1,41 $ | 1,07 $ |
+
+- Entscheidung der Betreiberin: Small 4 (`mistral-small-2603`) schon jetzt als Standard, auch wenn es etwas ungenauer und langsamer ist. Der Abstand ist bei 30 Fällen nicht gesichert.
+- Large 4 war in der Vorprobe mit 26 bis 37 s je Einordnung zu langsam; Nano 5 ist „Public Preview“ ohne Abschaltung der Datensammlung.
+- **Zurück zu Medium** (bis 30. 4. 2027): in Supabase das Secret `MISTRAL_MODEL` auf `mistral-medium-latest` setzen, ohne Codeänderung.
+
 ## Danach, je nach Entscheidung
 
 - Gruppe B: Für jedes Paar festlegen, welches Thema die Ursache führt. Dann Ursache oder Beschreibung anpassen und nur diese Sätze erneut testen.

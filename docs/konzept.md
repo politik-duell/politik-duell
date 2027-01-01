@@ -53,7 +53,7 @@ Ergänzt um Begründung, Forschungsstand (`belegt` / `gemischt` / `offen`), unab
 
 - **Frontend:** React + Vite + TypeScript, mobil-first, als PWA. Hosting: Vercel.
 - **Backend:** Supabase, Region Frankfurt (Postgres mit RLS, Edge Functions).
-- **KI:** API-Aufruf ausschließlich aus der Edge Function `analyse` (API-Key nie im Frontend), Mistral (`mistral-medium-latest`), striktes JSON, Temperatur 0,1, zweistufiges Rate-Limit.
+- **KI:** API-Aufruf ausschließlich aus der Edge Function `analyse` (API-Key nie im Frontend), Mistral Small 4 (`mistral-small-2603`, ohne Denktext), striktes JSON, Temperatur 0,1, zweistufiges Rate-Limit.
 - **Eingabe:** nur Texteingabe; Diktieren über die Tastatur des Geräts. (Der frühere Push-to-talk-Knopf mit Web Speech API wurde im Oktober 2026 entfernt.)
 - **Wortwolke:** d3-cloud, sanfte Bewegung. Zeigt angelegte Themen mit belegten Ursachen, die für alle sieben Parteien im Bundesprogramm erfasst sind (`src/data/wortwolke.ts`), Größe nach Zahl der Ursachen – keine Eingaben von Spielenden.
 

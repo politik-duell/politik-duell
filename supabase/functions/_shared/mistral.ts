@@ -2,7 +2,8 @@
 // damit beide mit denselben Einstellungen fragen.
 
 const MISTRAL_URL = 'https://api.mistral.ai/v1/chat/completions'
-export const MISTRAL_STANDARDMODELL = 'mistral-medium-latest'
+/** Small 4, feste Version statt „latest“: Ein neues Modell soll erst nach einem Test ins Spiel (npm run ki:vergleich). */
+export const MISTRAL_STANDARDMODELL = 'mistral-small-2603'
 
 export interface ChatNachricht {
   role: 'system' | 'user' | 'assistant'
@@ -15,15 +16,18 @@ export async function frageMistral(
   zugang: { key: string; modell?: string | null },
   maxTokens = 700,
 ): Promise<unknown> {
+  const modell = zugang.modell || MISTRAL_STANDARDMODELL
   const res = await fetch(MISTRAL_URL, {
     method: 'POST',
     headers: { Authorization: `Bearer ${zugang.key}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      model: zugang.modell || MISTRAL_STANDARDMODELL,
+      model: modell,
       temperature: 0.1,
       max_tokens: maxTokens,
       response_format: { type: 'json_object' },
       messages: [{ role: 'system', content: system }, ...nachrichten],
+      // Ohne Denktext: schneller, und `content` bleibt reiner Text. Nur beim Standardmodell – andere lehnen „none“ teils ab.
+      ...(modell === MISTRAL_STANDARDMODELL ? { reasoning_effort: 'none' } : {}),
     }),
     signal: AbortSignal.timeout(20_000),
   })
