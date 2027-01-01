@@ -5,7 +5,7 @@
 //   MISTRAL_API_KEY=… npm run -s ki:vergleich -- vorprobe --start   – 3 Fälle mit Large und Nano (höchstens 12 Aufrufe)
 //   MISTRAL_API_KEY=… npm run -s ki:vergleich -- 1 --start          – Teil 1, danach Teil 2 (je höchstens 90 Aufrufe)
 //   npm run -s ki:vergleich -- auswerten                   – Teil 1 und 2 zusammen
-//   … [--modelle medium,large] [--budget 2] [--ueberschreiben]
+//   … [--modelle medium,large] [--budget 2] [--ueberschreiben]   – ersetzt nur die Ergebnisse der gewählten Modelle
 //
 // Dasselbe Mistral-Konto wie das Spiel: jeder Lauf nur nach Freigabe (docs/plan-themen-pruefung.md), höchstens 100
 // Aufrufe je Lauf und 2 US-Dollar (vor jedem Aufruf geprüft, mit dessen Höchstkosten). Die Aufrufe laufen einzeln und
@@ -99,6 +99,8 @@ const spielbar = spielbareHaltungen(katalog, true)
 const haltungen = vollstaendigeHaltungen(spielbar.haltungen, spielbar.positionen, katalog.parteien).map(({ id, frage }) => ({ id, frage }))
 
 const laeufe: Lauf[] = []
+/** Frühere Ergebnisse der Modelle, die dieser Lauf nicht neu misst. */
+const bisher = existsSync(datei(name)) ? lese(name).filter((l) => !modelle.includes(l.modell)) : []
 let ausgegeben = 0
 /** Grund, aus dem der ganze Lauf endet (Budget, Obergrenze, Rate-Limit). */
 let abbruch: string | null = null
@@ -185,7 +187,7 @@ messung: for (const [i, fall] of faelle.entries()) {
     // Ein durch Budget oder Limit abgebrochener Fall sagt nichts über das Modell.
     if (abbruch) break messung
     laeufe.push(lauf)
-    writeFileSync(datei(name), JSON.stringify({ datum: new Date().toISOString(), laeufe }, null, 1))
+    writeFileSync(datei(name), JSON.stringify({ datum: new Date().toISOString(), laeufe: [...bisher, ...laeufe] }, null, 1))
     const fehlerText = lauf.aufrufe.find((a) => a.fehler)?.fehler
     console.log(`${lauf.urteil?.ok ? '✓' : '✗'} ${schluessel.padEnd(6)} ${fall.id}: ${lauf.ist ?? 'keine Antwort'}${fehlerText ? ` · Fehler: ${fehlerText}` : ''}`)
   }
@@ -193,7 +195,7 @@ messung: for (const [i, fall] of faelle.entries()) {
 if (abbruch) console.log(`\nLauf vorzeitig beendet: ${abbruch}. Die Ergebnisse sind unvollständig.`)
 for (const m of raus) console.log(`\n${MODELLE[m].name}: Anfrage abgelehnt, nicht weiter getestet.`)
 if (laeufe.length) {
-  bericht(laeufe)
-  console.log(`\nGesamt ${ausgegeben.toFixed(3)} $ · Einzelergebnisse: ${datei(name)}`)
+  bericht([...bisher, ...laeufe])
+  console.log(`\nDieser Lauf ${ausgegeben.toFixed(3)} $ · Einzelergebnisse: ${datei(name)}`)
 }
 if (abbruch) process.exitCode = 1

@@ -9,6 +9,8 @@ export interface Modell {
   /** US-Dollar je 1 Mio. Token, Stand 31. 12. 2026 (docs.mistral.ai/inference/pricing). */
   preis: { eingabe: number; cache: number; ausgabe: number }
   maxTokens: number
+  /** Lehnt das Modell unsere Temperatur 0,1 ab, bleibt das Feld weg. */
+  ohneTemperatur?: boolean
   /** Zusätzliche Felder der Anfrage. */
   extra?: Record<string, unknown>
 }
@@ -24,8 +26,11 @@ export const MODELLE: Record<string, Modell> = {
     id: 'mistral-large-4-0', name: 'Large 4', preis: { eingabe: 0.7, cache: 0.07, ausgabe: 2.1 },
     maxTokens: MAX_TOKENS_DENKEN, extra: { reasoning_effort: 'low' },
   },
-  // Ob und wie sich das Denken steuern lässt, ist nicht dokumentiert: Standard des Modells.
-  nano: { id: 'mistral-5-nano', name: 'Nano 5', preis: { eingabe: 0.105, cache: 0.0125, ausgabe: 0.3 }, maxTokens: MAX_TOKENS_DENKEN },
+  // Die API lehnt temperature 0,1 ab (Vorprobe 1. 1. 2027): Die Denkstufe steuert sie. „low“ wie bei Large 4.
+  nano: {
+    id: 'mistral-5-nano', name: 'Nano 5', preis: { eingabe: 0.105, cache: 0.0125, ausgabe: 0.3 },
+    maxTokens: MAX_TOKENS_DENKEN, ohneTemperatur: true, extra: { reasoning_effort: 'low' },
+  },
 }
 
 /** 24 Alltagsprobleme (viele mit leicht verwechselbaren Themen), 3 Forderungen, 3 Wertfragen – in zwei Teilen zu höchstens 100 Aufrufen. */
@@ -47,7 +52,7 @@ export const VORPROBE = ['arzt-facharzt', 'thema-netto-abgaben', 'wert-gerechtig
 export function baueAnfrage(m: Modell, system: string, nachrichten: ChatNachricht[]) {
   return {
     model: m.id,
-    temperature: 0.1,
+    ...(m.ohneTemperatur ? {} : { temperature: 0.1 }),
     max_tokens: m.maxTokens,
     response_format: { type: 'json_object' },
     messages: [{ role: 'system', content: system }, ...nachrichten],

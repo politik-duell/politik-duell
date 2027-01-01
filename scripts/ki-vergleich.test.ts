@@ -34,6 +34,11 @@ describe('KI-Modellvergleich', () => {
     expect(baueAnfrage(MODELLE.medium, 'System', [{ role: 'user', content: 'Hallo' }])).toEqual(JSON.parse(String(holen.mock.calls[0][1].body)))
   })
 
+  it('lässt die Temperatur nur bei Nano weg', () => {
+    expect(baueAnfrage(MODELLE.nano, 'S', [])).not.toHaveProperty('temperature')
+    expect(baueAnfrage(MODELLE.large, 'S', [])).toMatchObject({ temperature: 0.1, reasoning_effort: 'low' })
+  })
+
   it('liest Text und Denkteile', () => {
     expect(leseAntwort({ choices: [{ finish_reason: 'stop', message: { content: '{"a":1}' } }] })).toEqual({
       text: '{"a":1}', gedacht: false, abgeschnitten: false, verbrauch: null,
