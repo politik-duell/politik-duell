@@ -820,7 +820,7 @@ const S_URSACHEN: Ursache[] = [201, 202, 203, 204, 205, 206].map((id) => ({
   alltag: `Alltag ${id}`,
 }))
 S_URSACHEN[4] = { ...S_URSACHEN[4], alltag: 'In meiner Stadt gibt es kaum freie Wohnungen' }
-S_URSACHEN[3] = { ...S_URSACHEN[3], beschreibung: 'Mieten in laufenden Verträgen steigen', alltag: 'Meine Miete steigt Jahr für Jahr', gilt_fuer: 'laufender Mietvertrag' }
+S_URSACHEN[3] = { ...S_URSACHEN[3], beschreibung: 'Mieten in laufenden Verträgen steigen', alltag: 'Meine Miete steigt Jahr für Jahr, obwohl ich weiter in derselben Wohnung wohne', gilt_fuer: 'laufender Mietvertrag' }
 const S_THEMA: Thema = {
   id: 2,
   name: 'Miete',
@@ -841,7 +841,7 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
     const p = ursachenPrompt(S_THEMA, S_URSACHEN)
     expect(p).toContain('Ursache 204: Mieten in laufenden Verträgen steigen – gilt nur für: laufender Mietvertrag')
     expect(p).toContain('- Folge 1: „Ich finde keine bezahlbare Wohnung“ – Ursachen 201, 202, 205, 206')
-    for (const feld of ['"teilweise"', '"symptom"', '"symptom_beleg"']) expect(p).toContain(feld)
+    for (const feld of ['"teilweise"', '"symptom"']) expect(p).toContain(feld)
     expect(ursachenPrompt(Z_THEMEN[2], Z_URSACHEN)).not.toContain('Folgen, die mehrere Ursachen')
   })
 
@@ -873,7 +873,7 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
   })
 
   it('wertet bei einer genannten Folge alle Ursachen der Gruppe, zusätzlich zum genannten Grund', async () => {
-    const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'Miete ist um 15 Prozent gestiegen' }, symptom: 1, symptom_beleg: 'bezahlbare Wohnung finden wir nicht', sicher: true })
+    const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'Miete ist um 15 Prozent gestiegen' }, symptom: 1, sicher: true })
     const { antwort, unsicher } = await ordneEin(frage, wohnung, S_KATALOG, () => 0)
     expect(unsicher).toEqual([])
     expect(antwort).toMatchObject({ thema_id: 2, ursachen_ids: [204, 201, 202, 205, 206], symptom: 1, nachfrage: null })
@@ -900,7 +900,7 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
   })
 
   it('nimmt bei unsicherer KI nur die Gruppe, ohne weitere Ursachen', async () => {
-    const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'Miete ist um 15 Prozent gestiegen' }, symptom: 1, symptom_beleg: 'bezahlbare Wohnung finden wir nicht', sicher: false })
+    const frage = kiMit(s1(2), { ursachen_ids: [204], ursachen_belege: { 204: 'Miete ist um 15 Prozent gestiegen' }, symptom: 1, sicher: false })
     const { antwort } = await ordneEin(frage, wohnung, S_KATALOG, () => 0)
     expect(antwort).toMatchObject({ ursachen_ids: [201, 202, 205, 206], symptom: 1, nachfrage: null })
   })
@@ -911,11 +911,9 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
     const r2 = (mehr: object) => ({ ursachen_ids: [204], ursachen_belege: { 204: 'Miete wird jedes Jahr erhöht' }, symptom: 1, sicher: true, ...mehr })
 
     it.each([
-      ['ohne Beleg', {}],
-      ['mit denselben Wörtern', { symptom_beleg: 'Meine Miete wird jedes Jahr erhöht' }],
-      ['mit Wörtern, die nicht in der Schilderung stehen', { symptom_beleg: 'finde keine bezahlbare Wohnung' }],
-      ['über eine Ursache der Gruppe mit denselben Wörtern', { symptom: null, ursachen_ids: [204, 201], ursachen_belege: { 204: 'Miete wird jedes Jahr erhöht', 201: 'Miete wird jedes Jahr erhöht' } }],
-    ])('lässt die Gruppe %s weg und behält die eigene Ursache', async (_name, mehr) => {
+      ['als Folge genannt', {}],
+      ['über eine ihrer Ursachen genannt', { symptom: null, ursachen_ids: [204, 201], ursachen_belege: { 204: 'Miete wird jedes Jahr erhöht', 201: 'Miete wird jedes Jahr erhöht' } }],
+    ])('lässt die Gruppe (%s) weg und behält die eigene Ursache', async (_name, mehr) => {
       const { antwort, unsicher } = await ordneEin(kiMit(s1(2), r2(mehr)), erhoehung, S_KATALOG, () => 0)
       expect(antwort).toMatchObject({ thema_id: 2, ursachen_ids: [204], nachfrage: null })
       expect(antwort.symptom).toBeUndefined()
@@ -957,7 +955,7 @@ describe('Symptomgruppen und teilweise passende Ursachen', () => {
     const themen = [S_THEMA]
     const a = antwortAusAuswahl({ thema_id: 2, ursachen_ids: [201, 202, 205, 206, 204], symptom: 1 }, themen, S_URSACHEN)
     expect(a).toMatchObject({ ursachen_ids: [201, 202, 205, 206, 204], symptom: 1 })
-    expect(a.zusammenfassung).toBe('Ich finde keine bezahlbare Wohnung. Meine Miete steigt Jahr für Jahr.')
+    expect(a.zusammenfassung).toBe('Ich finde keine bezahlbare Wohnung. Meine Miete steigt Jahr für Jahr, obwohl ich weiter in derselben Wohnung wohne.')
     expect(() => antwortAusAuswahl({ thema_id: 2, ursachen_ids: [201, 203, 204], symptom: 9 }, themen, S_URSACHEN)).toThrow(EingabeFehler)
     expect(() => antwortAusAuswahl({ thema_id: 2, ursachen_ids: [201, 203, 204, 202], symptom: 1 }, [{ ...S_THEMA, symptome: [{ nr: 1, alltag: 'x', ursachen_ids: [201, 202] }] }], S_URSACHEN)).not.toThrow()
     expect(() => antwortAusAuswahl({ thema_id: 2, ursachen_ids: [203, 204, 205, 206], symptom: 1 }, [{ ...S_THEMA, symptome: [{ nr: 1, alltag: 'x', ursachen_ids: [201, 202] }] }], S_URSACHEN)).toThrow(EingabeFehler)

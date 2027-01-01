@@ -333,8 +333,6 @@ Regeln:
   W\xF6rter st\xFCtzen nie zwei Ursachen. Findest du keine W\xF6rter, die diesen Grund nennen, ordne die Ursache nicht zu.
 - "symptom": Schildert die Person eine der Folgen unten (auch mit anderen Worten), die Nummer dieser Folge \u2013 sonst
   null. Die Ursachen einer Folge z\xE4hlen dann alle.
-- "symptom_beleg": zu "symptom" die W\xF6rter aus der Schilderung, die diese Folge nennen \u2013 w\xF6rtlich \xFCbernommen,
-  h\xF6chstens acht W\xF6rter; ohne Folge null.
 - \u201Eim Alltag: \u2026\u201C zeigt, wie Betroffene eine Ursache typischerweise erleben. Vergleiche die Schilderung damit,
   auch wenn sie aus der Sicht anderer Beteiligter kommt (z. B. Anwohner statt Veranstalter, Eltern statt Jugendliche).
 - Unterscheide Erlebnis und Gef\xFChl: Schildert jemand vor allem ein Gef\xFChl oder eine Sorge (z. B. \u201EIch f\xFChle mich
@@ -353,7 +351,7 @@ ${symptome}
 ` : ""}
 Antworte ausschlie\xDFlich mit einem JSON-Objekt:
 {"ursachen_ids": number[], "ursachen_belege": {[id: string]: string}, "teilweise": {[id: string]: string},
- "symptom": number | null, "symptom_beleg": string | null, "sicher": boolean}`;
+ "symptom": number | null, "sicher": boolean}`;
 }
 var FUELLWOERTER = new Set("kaum nicht immer mehr sehr viel viele vielen ganz noch schon auch eben einfach mein meine meinem meinen meiner mich unser unsere unserem unseren keine keinen keinem einen einem einer eine dass weil wenn aber oder doch dann denn jetzt hier dort habe haben hatte wird werden wurde sind bist kann koennen muss muessen soll sollen gibt alle alles jeden jede jeder ihre ihren sein seine sich diese dieser dieses fuer ueber unter nach seit gegen ohne beim wieder total echt leider bald heute gerade schon etwas nichts leute menschen".split(" "));
 var grundWoerter = (s) => s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").split(/[^a-z]+/).filter((w) => w.length >= 4 && !FUELLWOERTER.has(w));
@@ -393,19 +391,17 @@ function teilweisePassend(schritt2, ursachen) {
     satz: kurz(satz, 200)
   })).filter((t) => ursachen.some((u) => u.id === t.id));
 }
-function gruppeBelegt(gruppe, eigene, genannt, schritt2, ursachen, texte) {
-  const r2 = alsObjekt(schritt2);
-  const belege = alsObjekt(r2.ursachen_belege);
-  const stamm = (w) => w.slice(0, 5);
-  const vergeben = new Set(eigene.flatMap((id) => grundWoerter(kurz(belege[String(id)], 120)).map(stamm)));
+function gruppeBelegt(gruppe, eigene, belege, ursachen, texte) {
+  const text = (ids) => ursachen.filter((u) => ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ""}`).join(" ");
   const zurGruppe = {
     beschreibung: gruppe.alltag,
-    alltag: ursachen.filter((u) => gruppe.ursachen_ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ""}`).join(" ")
+    alltag: text(gruppe.ursachen_ids)
   };
-  return [
-    r2.symptom_beleg,
-    ...genannt.filter((id) => gruppe.ursachen_ids.includes(id)).map((id) => belege[String(id)])
-  ].map((b) => kurz(b, 120)).filter((b) => gestuetzt(b, texte)).some((b) => belegPasstZuUrsache(grundWoerter(b).filter((w) => !vergeben.has(stamm(w))).join(" "), zurGruppe));
+  const zuEigenen = {
+    beschreibung: text(eigene),
+    alltag: eigene.map((id) => kurz(belege[String(id)], 120)).join(" ")
+  };
+  return grundWoerter(texte.join(" ")).some((w) => belegPasstZuUrsache(w, zurGruppe) && !belegPasstZuUrsache(w, zuEigenen));
 }
 function genanntesSymptom(schritt2, thema) {
   const nr = alsObjekt(schritt2).symptom;
@@ -444,7 +440,7 @@ async function ordneEin(frage, verlauf, { themen, ursachen, parteien = [], haltu
     gruppe = themaUnsicher ? void 0 : genanntesSymptom(r2, thema) ?? thema.symptome?.find((s) => s.ursachen_ids.some((id) => uebrig.includes(id)));
     const eigene = gruppe ? uebrig.filter((id) => !gruppe.ursachen_ids.includes(id)) : [];
     const texte = verlauf.filter((n) => n.von === "spieler").map((n) => n.text);
-    if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, uebrig, r2, kandidaten, texte)) {
+    if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, alsObjekt(ursachen_belege), kandidaten, texte)) {
       unsicher.push("beleg_gruppe");
       uebrig = eigene;
       gruppe = thema.symptome?.find((s) => s.ursachen_ids.some((id) => eigene.includes(id)));

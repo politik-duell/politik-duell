@@ -333,8 +333,6 @@ Regeln:
   Wörter stützen nie zwei Ursachen. Findest du keine Wörter, die diesen Grund nennen, ordne die Ursache nicht zu.
 - "symptom": Schildert die Person eine der Folgen unten (auch mit anderen Worten), die Nummer dieser Folge – sonst
   null. Die Ursachen einer Folge zählen dann alle.
-- "symptom_beleg": zu "symptom" die Wörter aus der Schilderung, die diese Folge nennen – wörtlich übernommen,
-  höchstens acht Wörter; ohne Folge null.
 - „im Alltag: …“ zeigt, wie Betroffene eine Ursache typischerweise erleben. Vergleiche die Schilderung damit,
   auch wenn sie aus der Sicht anderer Beteiligter kommt (z. B. Anwohner statt Veranstalter, Eltern statt Jugendliche).
 - Unterscheide Erlebnis und Gefühl: Schildert jemand vor allem ein Gefühl oder eine Sorge (z. B. „Ich fühle mich
@@ -350,7 +348,7 @@ ${liste}
 ${symptome ? `\nFolgen, die mehrere Ursachen gemeinsam haben:\n${symptome}\n` : ''}
 Antworte ausschließlich mit einem JSON-Objekt:
 {"ursachen_ids": number[], "ursachen_belege": {[id: string]: string}, "teilweise": {[id: string]: string},
- "symptom": number | null, "symptom_beleg": string | null, "sicher": boolean}`
+ "symptom": number | null, "sicher": boolean}`
 }
 
 /** Wörter ohne Aussage über einen Grund – sie zählen beim Abgleich von Beleg und Ursache nicht. */
@@ -427,24 +425,17 @@ function teilweisePassend(schritt2: unknown, ursachen: Ursache[]): { id: number;
 }
 
 /**
- * Stützen Wörter der Schilderung die Gruppe, obwohl die KI auch Ursachen außerhalb nennt (`eigene`)? Gesucht ist ein
- * Beleg aus der Schilderung – zur Folge oder zu einer Ursache der Gruppe – mit einem Wort, das zur Gruppe passt und
- * nicht schon eine eigene Ursache stützt. Sonst zöge „Miete wird jedes Jahr erhöht“ (laufender Vertrag) die ganze
- * Gruppe zur Wohnungssuche mit (docs/plan-symptome.md → „Beleg für die Gruppe“).
+ * Stützt die Schilderung die Gruppe, obwohl die KI auch Ursachen außerhalb nennt (`eigene`)? Gesucht ist ein Wort der
+ * Schilderung, das zur Gruppe passt, aber nicht zu den eigenen Ursachen und deren Beleg. Sonst zöge „Miete wird jedes
+ * Jahr erhöht … in derselben Wohnung“ (laufender Vertrag) die ganze Gruppe zur Wohnungssuche mit. Bewusst ohne
+ * Zutun der KI: Ein Beleg als Pflichtfeld ließ sie echte Folgen übersehen (docs/plan-symptome.md → „Beleg für die
+ * Gruppe“).
  */
-function gruppeBelegt(gruppe: Symptomgruppe, eigene: number[], genannt: number[], schritt2: unknown, ursachen: Ursache[], texte: string[]): boolean {
-  const r2 = alsObjekt(schritt2)
-  const belege = alsObjekt(r2.ursachen_belege)
-  const stamm = (w: string) => w.slice(0, 5)
-  const vergeben = new Set(eigene.flatMap((id) => grundWoerter(kurz(belege[String(id)], 120)).map(stamm)))
-  const zurGruppe = {
-    beschreibung: gruppe.alltag,
-    alltag: ursachen.filter((u) => gruppe.ursachen_ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ''}`).join(' '),
-  }
-  return [r2.symptom_beleg, ...genannt.filter((id) => gruppe.ursachen_ids.includes(id)).map((id) => belege[String(id)])]
-    .map((b) => kurz(b, 120))
-    .filter((b) => gestuetzt(b, texte))
-    .some((b) => belegPasstZuUrsache(grundWoerter(b).filter((w) => !vergeben.has(stamm(w))).join(' '), zurGruppe))
+function gruppeBelegt(gruppe: Symptomgruppe, eigene: number[], belege: Record<string, unknown>, ursachen: Ursache[], texte: string[]): boolean {
+  const text = (ids: number[]) => ursachen.filter((u) => ids.includes(u.id)).map((u) => `${u.beschreibung} ${u.alltag ?? ''}`).join(' ')
+  const zurGruppe = { beschreibung: gruppe.alltag, alltag: text(gruppe.ursachen_ids) }
+  const zuEigenen = { beschreibung: text(eigene), alltag: eigene.map((id) => kurz(belege[String(id)], 120)).join(' ') }
+  return grundWoerter(texte.join(' ')).some((w) => belegPasstZuUrsache(w, zurGruppe) && !belegPasstZuUrsache(w, zuEigenen))
 }
 
 /** Symptomgruppe des Themas, die Schritt 2 nennt – oder undefined. */
@@ -508,7 +499,7 @@ export async function ordneEin(
     gruppe = themaUnsicher ? undefined : (genanntesSymptom(r2, thema) ?? thema.symptome?.find((s) => s.ursachen_ids.some((id) => uebrig.includes(id))))
     const eigene = gruppe ? uebrig.filter((id) => !gruppe!.ursachen_ids.includes(id)) : []
     const texte = verlauf.filter((n) => n.von === 'spieler').map((n) => n.text)
-    if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, uebrig, r2, kandidaten, texte)) {
+    if (gruppe && eigene.length && !gruppeBelegt(gruppe, eigene, alsObjekt(ursachen_belege), kandidaten, texte)) {
       unsicher.push('beleg_gruppe')
       uebrig = eigene
       // Die übrige Ursache kann zu einer anderen Gruppe des Themas gehören – dann zählt diese.

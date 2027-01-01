@@ -67,10 +67,12 @@ Regel aus dem Entwurf (steht in `daten/README.md`): Weil eine erkannte Ursache d
 
 Anlass: „Meine Miete wird jedes Jahr erhöht, obwohl ich seit zehn Jahren in derselben Wohnung wohne.“ Small 4 nennt 204 (laufender Vertrag) und zusätzlich die Gruppe „Ich finde keine bezahlbare Wohnung“; Medium tat das nicht. Von Wohnungssuche steht im Satz nichts, aber in 7 von 21 Parteipaarungen ändert die Gruppe das Rundenergebnis.
 
-- **Regel:** Nennt die KI eine Ursache außerhalb der Gruppe, zählt die Gruppe nur, wenn eigene Wörter der Schilderung sie stützen (`symptom_beleg` oder der Beleg einer ihrer Ursachen). Diese Wörter müssen in der Eingabe stehen, zur Gruppe passen und dürfen nicht schon die andere Ursache stützen (`gruppeBelegt` in `_shared/ki.ts`).
+- **Regel:** Nennt die KI eine Ursache außerhalb der Gruppe, zählt die Gruppe nur, wenn mindestens ein Wort der Schilderung zu ihr passt (Alltagssatz oder ihre Ursachen) und nicht auch zur anderen Ursache oder deren Beleg (`gruppeBelegt` in `_shared/ki.ts`). Das prüft nur der Code; die Anweisung an die KI ist unverändert.
+- **Steuerung über die Daten:** Der Alltagssatz von 204 nennt deshalb „weiter in derselben Wohnung wohne“ – „Wohnung“ und „wohnen“ allein sprechen dann nicht mehr für die Wohnungssuche.
 - **Unverändert:** Nennt die KI nur die Folge oder nur Ursachen der Gruppe, zählt die ganze Gruppe.
-- **Grenze:** Die Wortprüfung ist grob. Ein unpassender Beleg mit einem gemeinsamen Wort („derselben Wohnung“) kommt noch durch.
-- **Verworfen: strengere Anweisung an die KI** („Findest du keine solchen Wörter: keine Folge“). Small 4, je fünf Durchgänge (1. 1. 2027): `miete-erhoehung` 0 → 5 richtig, aber bei `sym-hautarzt-wartezeit` fehlte die Facharzt-Gruppe in drei von fünf Durchgängen (vorher nie) und es blieb nur 101. Die Anweisung fragt den Beleg deshalb nur ab; entscheiden soll der Code.
+- **Verworfen: Beleg von der KI verlangen** (`symptom_beleg`). Small 4, je fünf Durchgänge (1. 1. 2027): Bei `sym-hautarzt-wartezeit` fehlte die Facharzt-Gruppe in drei Durchgängen (strenge Anweisung) bzw. zwei (nur abgefragt), ohne das Feld nie.
+- **Verworfen: mindestens zwei Wörter verlangen.** Im Nachlauf aufgezeichneter Antworten verlor `tp-energie-co2` damit die richtige Gruppe (nur „heize“ passte).
+- **Grenze:** Die Wortprüfung ist grob und fällt im Zweifel für die Gruppe aus; ein zufällig passendes Wort genügt.
 
 ## Ausnahme Kita-Platz (22. 12. 2026, #178)
 
